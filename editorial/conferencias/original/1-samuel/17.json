@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-05.pdf",
+      "paginas": [
+        128,
+        141
+      ],
+      "sha256": "7eb2204d85daf2469222ecfd5532414a80b739bedcab00880e4c20da63775ef8"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Os Filistheos ajuntando as suas tropas"
+  },
+  "ultimo": {
+    "versiculo": 58,
+    "trecho": "teu servo Isai de Belém."
+  },
+  "recorte_sha256": "8105a760bceaf8efd00e6a65783988444a3f654114c9ed21f4ac0c8bc28367d9",
+  "observacao": "A data marginal acompanha 17:1. A página 128 contém acima o fim da nota (h) do capítulo 16. Na página 141 começa o capítulo 18.",
+  "ocr_sha256": "cac209064fb0a22cb0ecf21ff1abd9fcd3db80e77ecf96116bc5e7e3b3dd70c0"
+}

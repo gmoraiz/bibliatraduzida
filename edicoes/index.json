@@ -80,6 +80,14 @@
     ]
   },
   {
+    "id": "figueiredo-original",
+    "edicao": "Pe. Figueiredo (original)",
+    "idioma": "pt",
+    "livros": [
+      "edicoes/figueiredo-original/1-samuel/index.json"
+    ]
+  },
+  {
     "id": "vulgata",
     "edicao": "Vulgata Clementina",
     "idioma": "la",

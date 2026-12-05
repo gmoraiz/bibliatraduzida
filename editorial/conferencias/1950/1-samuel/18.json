@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-03.pdf",
+      "paginas": [
+        70,
+        74
+      ],
+      "sha256": "e8b28f13986a0c425aa355720df0da8d6d3322db6a5e70f3a943f1b3cf27b911"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Aconteceu pois que acabando Davi de falar"
+  },
+  "ultimo": {
+    "versiculo": 30,
+    "trecho": "o seu nome se fêz mui célebre."
+  },
+  "recorte_sha256": "b9a544b2a213ccca209c1da013fac0664e4d9e6311173b36afded0c1e1d5e129",
+  "observacao": "A página 70 também contém o fim do capítulo 17. A página 74 também contém o início do capítulo 19. O primeiro trecho do rodapé da página 71 conclui a nota (7) de 17:58.",
+  "ocr_sha256": "694eb35be87e6bed0ee7a26475385985ca3bccc573d615f77770d51e619a8efa"
+}

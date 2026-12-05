@@ -1,0 +1,22 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-03.pdf",
+      "paginas": [
+        92,
+        94
+      ],
+      "sha256": "e8b28f13986a0c425aa355720df0da8d6d3322db6a5e70f3a943f1b3cf27b911"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Saiu pois Davi dali"
+  },
+  "ultimo": {
+    "versiculo": 23,
+    "trecho": "se retirou a lugares mais seguros."
+  },
+  "recorte_sha256": "83d01004519195326e17038c31ccf06e387e5e9459ec47f75eed61b4187c26b4",
+  "ocr_sha256": "1fd5c430c317f1d9e8942c79c4675fd6318cdb541259895481a0d69918c48c94"
+}

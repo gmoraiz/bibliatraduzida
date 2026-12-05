@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-03.pdf",
+      "paginas": [
+        43,
+        46
+      ],
+      "sha256": "e8b28f13986a0c425aa355720df0da8d6d3322db6a5e70f3a943f1b3cf27b911"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "E disse Samuel a todo o Israel"
+  },
+  "ultimo": {
+    "versiculo": 25,
+    "trecho": "o vosso rei perecereis juntamente."
+  },
+  "recorte_sha256": "a039ae12af0d8941fc1b3b58f9a8a0cdbcd4c352a5f0f4d55a575516506a58e1",
+  "observacao": "A página 43 também contém o fim do capítulo 11. A página 46 também contém o início do capítulo 13.",
+  "ocr_sha256": "3b192cfe887300fc4e2d62cc647dd3af2720a25da99b78b73a68d4f9fcff0c2b"
+}

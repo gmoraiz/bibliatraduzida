@@ -1,0 +1,22 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-03.pdf",
+      "paginas": [
+        115,
+        116
+      ],
+      "sha256": "e8b28f13986a0c425aa355720df0da8d6d3322db6a5e70f3a943f1b3cf27b911"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Os filisteus porém pelejavam contra os israelitas"
+  },
+  "ultimo": {
+    "versiculo": 13,
+    "trecho": "e jejuaram sete dias."
+  },
+  "recorte_sha256": "4a6dec0165e7d2da14520f72631f4cf835e20f1e82b11a0bb0cd3965892ef7e7",
+  "ocr_sha256": "30eddccd04924d9e804423c410d81d51ec755d27537e5b0e3a276f0c8bd2d598"
+}

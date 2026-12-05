@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-03.pdf",
+      "paginas": [
+        88,
+        91
+      ],
+      "sha256": "e8b28f13986a0c425aa355720df0da8d6d3322db6a5e70f3a943f1b3cf27b911"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Noticiaram porém a Davi"
+  },
+  "ultimo": {
+    "versiculo": 28,
+    "trecho": "o Rochedo da separação."
+  },
+  "recorte_sha256": "d77edc8164675ad848c9f2563d87443b6d661e078f50865663accc6dc3c28403",
+  "observacao": "A página 88 também contém o fim do capítulo 22.",
+  "ocr_sha256": "816766ab6f7c720e6298ba40b350a61249425a5f110d1d0236f8ac22b774833a"
+}

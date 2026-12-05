@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-05.pdf",
+      "paginas": [
+        141,
+        147
+      ],
+      "sha256": "7eb2204d85daf2469222ecfd5532414a80b739bedcab00880e4c20da63775ef8"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Aconteceo, que acabando David"
+  },
+  "ultimo": {
+    "versiculo": 30,
+    "trecho": "se fez mui célebre."
+  },
+  "recorte_sha256": "58f553c204ca03a287e5b43b2844ef93c62ab40faf6a761fa8b75b22746adf4f",
+  "observacao": "A primeira folha inclui 17:56–58. O último versículo termina antes da abertura do capítulo seguinte.",
+  "ocr_sha256": "27cfc4f1b16c0d6aeb52f1b5638393d7f0fd1f173253be2e3c34d43d5167ee8e"
+}

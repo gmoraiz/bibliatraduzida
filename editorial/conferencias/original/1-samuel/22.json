@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-05.pdf",
+      "paginas": [
+        168,
+        173
+      ],
+      "sha256": "7eb2204d85daf2469222ecfd5532414a80b739bedcab00880e4c20da63775ef8"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Sahio pois David de Geth"
+  },
+  "ultimo": {
+    "versiculo": 23,
+    "trecho": "tambem tu ficarás salvo."
+  },
+  "recorte_sha256": "c4c958079fd666721849b096b4b7441bf74cfe749eadf44b671c6e9f3ce4edcf",
+  "observacao": "A página 173 contém o final de 22:22 e todo o versículo 23, seguido do título XXIII.",
+  "ocr_sha256": "298698c33a020296386b2d963ae1a369ed1335cfb342d7602a2108f2f62cafd0"
+}

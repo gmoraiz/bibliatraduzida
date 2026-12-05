@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-05.pdf",
+      "paginas": [
+        224,
+        227
+      ],
+      "sha256": "7eb2204d85daf2469222ecfd5532414a80b739bedcab00880e4c20da63775ef8"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Entretanto se deo a batalha"
+  },
+  "ultimo": {
+    "versiculo": 13,
+    "trecho": "e jejuárão sete dias."
+  },
+  "recorte_sha256": "882d2a3b1920c2e2e1973390114a2882e146475679d2ae009a80a2495699c14e",
+  "observacao": "A nota (d) de 31:13 encerra o livro na página 227. Segue-se uma página em branco.",
+  "ocr_sha256": "ab82a77ac84a8c8eed97cf7803cd3f7679d9152e07c6cb66b83fada13b987f2b"
+}

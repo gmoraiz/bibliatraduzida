@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-05.pdf",
+      "paginas": [
+        54,
+        60
+      ],
+      "sha256": "7eb2204d85daf2469222ecfd5532414a80b739bedcab00880e4c20da63775ef8"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Tendo pois estado a Arca"
+  },
+  "ultimo": {
+    "versiculo": 21,
+    "trecho": "e levai-a outra vez para vós."
+  },
+  "recorte_sha256": "eaca681a0753354bfd21403d3202b43a5e9d83b2e85f1625b22bcfca8219a879",
+  "observacao": "A nota de 6:19 continua no rodapé da página 60.",
+  "ocr_sha256": "4d6cd3d7f0f5236b1475be117a96cbe1d34cfee15eb4fc8e0b3239b0773db0ee"
+}

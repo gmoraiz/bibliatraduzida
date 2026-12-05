@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-05.pdf",
+      "paginas": [
+        25,
+        31
+      ],
+      "sha256": "7eb2204d85daf2469222ecfd5532414a80b739bedcab00880e4c20da63775ef8"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Houve hum homem"
+  },
+  "ultimo": {
+    "versiculo": 28,
+    "trecho": "E Anna orou, e disse."
+  },
+  "recorte_sha256": "a9e30506452e5fc839b7fe2f618a4b49d38e67828bd5b09b3197d9af8c47402c",
+  "ocr_sha256": "b435eb7ed2b63a02ec755b9419236a8146f2b434edb4dba2d16c7d2e8f406f8c",
+  "observacao": "Páginas impressas 1–7. A nota (a) continua na página física 26. A nota (e) de 1:28 termina na 31. O capítulo II abre na página seguinte."
+}

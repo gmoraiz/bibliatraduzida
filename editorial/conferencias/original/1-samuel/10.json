@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-05.pdf",
+      "paginas": [
+        76,
+        83
+      ],
+      "sha256": "7eb2204d85daf2469222ecfd5532414a80b739bedcab00880e4c20da63775ef8"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Tomou pois Samuel huma pequena redoma"
+  },
+  "ultimo": {
+    "versiculo": 27,
+    "trecho": "mostrando que os não ouvia."
+  },
+  "recorte_sha256": "32f4757041be7a3cbe6f60b7c615cc6845f8b48a2789db254f4587762e74833c",
+  "observacao": "As duas páginas dos extremos também contêm os capítulos adjacentes.",
+  "ocr_sha256": "bdbd543a66f579547ad51928ce8e82ed118ec7412332338dc722756b96e07169"
+}

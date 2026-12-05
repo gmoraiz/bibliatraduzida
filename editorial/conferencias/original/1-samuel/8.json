@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-05.pdf",
+      "paginas": [
+        64,
+        69
+      ],
+      "sha256": "7eb2204d85daf2469222ecfd5532414a80b739bedcab00880e4c20da63775ef8"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Tendo Samuel chegado aos annos"
+  },
+  "ultimo": {
+    "versiculo": 22,
+    "trecho": "Cada hum volte para a sua Cidade."
+  },
+  "recorte_sha256": "fe5ec5be3060b34ef6c3de4cc521a846e7dd8d0c6459a009a6e659f96a72da39",
+  "observacao": "Página 64 compartilhada com o capítulo 7 e página 69 com o capítulo 9. As notas da página 69 pertencem ao capítulo 9.",
+  "ocr_sha256": "bebcb731fc957d4f99fb0aa632fad6c4ead4409f12f8f0bfb3384265d86bd27c"
+}

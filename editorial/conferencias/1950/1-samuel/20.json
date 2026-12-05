@@ -1,0 +1,22 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-03.pdf",
+      "paginas": [
+        78,
+        82
+      ],
+      "sha256": "e8b28f13986a0c425aa355720df0da8d6d3322db6a5e70f3a943f1b3cf27b911"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Mas Davi fugiu de Naiot"
+  },
+  "ultimo": {
+    "versiculo": 43,
+    "trecho": "E Jônatas tornou para a cidade."
+  },
+  "recorte_sha256": "50bf9134c12095edee75febb2fedab11195957e61ed73dc63b89ae1d9e298ee5",
+  "ocr_sha256": "adfd68d1297fe75274d3f998679ed71a27843b6b3ca89a7dc6056403298ebfc9"
+}

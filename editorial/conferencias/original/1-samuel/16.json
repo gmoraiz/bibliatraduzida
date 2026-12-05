@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-05.pdf",
+      "paginas": [
+        122,
+        128
+      ],
+      "sha256": "7eb2204d85daf2469222ecfd5532414a80b739bedcab00880e4c20da63775ef8"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Então disse o Senhor a Samuel"
+  },
+  "ultimo": {
+    "versiculo": 23,
+    "trecho": "delle o espirito malino."
+  },
+  "recorte_sha256": "d00fc95ddcd18ac5b1bffcb79383bb434c8ccd8e7f39c986480513fdb652b622",
+  "observacao": "A data marginal acompanha 16:1. A nota (h) de 16:23 termina na página 128 antes do título XVII.",
+  "ocr_sha256": "644406edd51f5ae4e05f15139889307c3a96c3cfe22e8e1835b73fc785c77ea9"
+}

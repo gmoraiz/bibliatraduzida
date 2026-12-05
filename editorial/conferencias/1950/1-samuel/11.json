@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-03.pdf",
+      "paginas": [
+        41,
+        43
+      ],
+      "sha256": "e8b28f13986a0c425aa355720df0da8d6d3322db6a5e70f3a943f1b3cf27b911"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Quase um mês depois sucedeu"
+  },
+  "ultimo": {
+    "versiculo": 15,
+    "trecho": "se alegraram ali por extremo."
+  },
+  "recorte_sha256": "d3ada8bd0051273b0b4a05f81a40442b3b065e6d25c220da768d7c8a202a8120",
+  "observacao": "A página 41 também contém o fim do capítulo 10. A página 43 também contém o início do capítulo 12. O último versículo começa na página 42 e termina acima do título seguinte na página 43.",
+  "ocr_sha256": "c246b7e664fdab12c7eba5a94b7fde3f4f806ad9fb3d8aecfb619816d226b94a"
+}

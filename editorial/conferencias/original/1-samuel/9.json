@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-05.pdf",
+      "paginas": [
+        69,
+        76
+      ],
+      "sha256": "7eb2204d85daf2469222ecfd5532414a80b739bedcab00880e4c20da63775ef8"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Havia hum homem da Tribu"
+  },
+  "ultimo": {
+    "versiculo": 27,
+    "trecho": "o que o Senhor me disse."
+  },
+  "recorte_sha256": "2d6ae5bf515770956b694e6b1e59341e0c48e1344305f5e9905d945e9fed9ad9",
+  "observacao": "Os rodapés da página 69 pertencem ao capítulo 9, e os da 76 ao capítulo 10.",
+  "ocr_sha256": "b1e5c1e079d94a15e293b7484cece5867aaa1de0120bfa34ad2b411a6e942134"
+}

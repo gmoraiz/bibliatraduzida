@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-05.pdf",
+      "paginas": [
+        45,
+        50
+      ],
+      "sha256": "7eb2204d85daf2469222ecfd5532414a80b739bedcab00880e4c20da63775ef8"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Aconteceo naquelles dias"
+  },
+  "ultimo": {
+    "versiculo": 22,
+    "trecho": "a Arca de Deos fora cativa."
+  },
+  "recorte_sha256": "651caef19e01356fb3307bab80651a33bd40dca254a6ab60bc19942fb4e4be08",
+  "ocr_sha256": "2b944f36a5ba9505fb0a06b175b9302047df489b2672ad8e54a91e1775027753",
+  "observacao": "A página 45 contém o fim do capítulo 3 e sua nota. As duas notas de 4 estão nas páginas 49 e 50."
+}

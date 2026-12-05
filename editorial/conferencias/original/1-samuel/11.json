@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-05.pdf",
+      "paginas": [
+        83,
+        87
+      ],
+      "sha256": "7eb2204d85daf2469222ecfd5532414a80b739bedcab00880e4c20da63775ef8"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "(a) Quasi hum mez depois"
+  },
+  "ultimo": {
+    "versiculo": 15,
+    "trecho": "fizerão aquelle dia grandes festas."
+  },
+  "recorte_sha256": "919c80dcbd28d42354b1cbbd298f8a47940411803fcfd59b60dd502b9f54c231",
+  "observacao": "A nota de abertura começa na página 83 e continua na página seguinte.",
+  "ocr_sha256": "67a715b9ec76fef76076546245ed4f7d04730d52deedda5042a2db12f7b865fd"
+}

@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-05.pdf",
+      "paginas": [
+        205,
+        213
+      ],
+      "sha256": "7eb2204d85daf2469222ecfd5532414a80b739bedcab00880e4c20da63775ef8"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Neste tempo ajuntárão os Filistheos"
+  },
+  "ultimo": {
+    "versiculo": 25,
+    "trecho": "e caminhárão toda aquella noite."
+  },
+  "recorte_sha256": "6128c7853f8cb52d30da9c5e210b9334d74f9b25074bd3fbdef6701d6cd9b3b3",
+  "observacao": "A data marginal da página 205 acompanha 28:1. O último versículo precede o título XXIX na página 213.",
+  "ocr_sha256": "a5d2b2793ef1232de824e1bb2416543137088f88555d2222a288e4857e4c0291"
+}

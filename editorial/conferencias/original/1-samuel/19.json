@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-05.pdf",
+      "paginas": [
+        148,
+        153
+      ],
+      "sha256": "7eb2204d85daf2469222ecfd5532414a80b739bedcab00880e4c20da63775ef8"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Ora Saul fallou a Jonathas"
+  },
+  "ultimo": {
+    "versiculo": 24,
+    "trecho": "Tambem Saul entre os Profetas?"
+  },
+  "recorte_sha256": "1ed64d13d53212e3d699d6ccbcc3d5be19285ab9a196000d243116ad07afb734",
+  "observacao": "As notas (d) e (e) de 19:24 ficam no rodapé da página 153.",
+  "ocr_sha256": "b23ed33da42e1759cb28d9ea56dd7b1b15937bde1a28b3a416360fdf2c6366a4"
+}

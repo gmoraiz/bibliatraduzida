@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-05.pdf",
+      "paginas": [
+        213,
+        216
+      ],
+      "sha256": "7eb2204d85daf2469222ecfd5532414a80b739bedcab00880e4c20da63775ef8"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Entretanto todos os esquadrões"
+  },
+  "ultimo": {
+    "versiculo": 11,
+    "trecho": "marchárão para Jezrael."
+  },
+  "recorte_sha256": "b15e6747a9e63d67ea6daf1adfe9a90cb3395c3dccaf46dc2958b67785301850",
+  "observacao": "A nota (b) de 29:11 termina antes do título XXX na página 216.",
+  "ocr_sha256": "31185fab25e246bc592b1fa148162be9ce78bb8efb39ea0491d5eabad9fa227c"
+}

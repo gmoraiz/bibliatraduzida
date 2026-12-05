@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-03.pdf",
+      "paginas": [
+        24,
+        25
+      ],
+      "sha256": "e8b28f13986a0c425aa355720df0da8d6d3322db6a5e70f3a943f1b3cf27b911"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Os filisteus pois tomaram a arca de Deus"
+  },
+  "ultimo": {
+    "versiculo": 12,
+    "trecho": "de cada cidade subiam até ao céu."
+  },
+  "recorte_sha256": "506484b4da9150a74534d4097adcd8077c6236a368a1b6e077dd1294a6fe092b",
+  "ocr_sha256": "02620abc397e2ae0607853299f919107e9ed4b73026da9fabf2629fad48f7767",
+  "observacao": "A página 24 também contém o fim do capítulo 4."
+}

@@ -29,7 +29,7 @@ No celular, conecte o ChatGPT ao PC e escolha o projeto local `bibliatraduzida`,
 
 | Livro | Edição de 1950 | Edição original |
 | --- | --- | --- |
-| 1 Samuel (`1-samuel`) | 31 capítulos no índice. Faltam os recortes e o texto. | Faltam os recortes e o texto. |
+| 1 Samuel (`1-samuel`) | [Introdução e 31 capítulos](edicoes/figueiredo/1-samuel/index.json) em texto e PDF. [Conferência no volume III](editorial/pendencias/1950-1-samuel-livro-ocr.md). | [Prefação e 31 capítulos](edicoes/figueiredo-original/1-samuel/index.json) em texto e PDF. [Conferência no tomo V](editorial/pendencias/original-1-samuel-livro-ocr.md). |
 | 2 Samuel (`2-samuel`) | 24 PDFs em `edicoes/figueiredo/2-samuel/`. Conferir e usar para o OCR. | Faltam os recortes e o texto. |
 
 O capítulo 1 de **1 Samuel** começa na página física **25** de `material/biblia-figueiredo-original/at-05.pdf` e na página física **9** de `material/biblia-figueiredo-1950/volume-03.pdf`. Ambos trazem “Reis” e “Primeiro Livro de Samuel” na abertura. A introdução aos quatro livros precede o capítulo em cada exemplar. [Coleção original](https://drive.google.com/drive/folders/1mvO_FCFjprnPMe1lRw9zQQ5FbRCMVkFC) · [Sumário e volumes de 1950](https://alexandriacatolica.blogspot.com/2021/01/colecao-biblia-vulgata-pe-figueiredo.html)

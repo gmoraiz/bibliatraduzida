@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-05.pdf",
+      "paginas": [
+        61,
+        64
+      ],
+      "sha256": "7eb2204d85daf2469222ecfd5532414a80b739bedcab00880e4c20da63775ef8"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Tendo pois vindo os de Cariathiarim"
+  },
+  "ultimo": {
+    "versiculo": 17,
+    "trecho": "Alli tambem edificou hum Altar ao Senhor."
+  },
+  "recorte_sha256": "a3538fab84ad0b1ab49c94cb948db870c140671877982a0c13026861ee8d8690",
+  "observacao": "Página 64 compartilhada com o capítulo 8.",
+  "ocr_sha256": "174a3f1f2b741378683d1678415def02b1382d12e12fcd8698f18a90a7bda50e"
+}

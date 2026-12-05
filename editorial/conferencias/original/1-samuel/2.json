@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-05.pdf",
+      "paginas": [
+        32,
+        41
+      ],
+      "sha256": "7eb2204d85daf2469222ecfd5532414a80b739bedcab00880e4c20da63775ef8"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "O Meu coração exultou"
+  },
+  "ultimo": {
+    "versiculo": 36,
+    "trecho": "pão que coma."
+  },
+  "recorte_sha256": "11bb20f715f2edef1dd33f05153976be5e5bcb49afd25ce6611460546abdf64d",
+  "ocr_sha256": "3c55832ba0008044dd22191e4457f7000677507ad0df3801455d29e68a3014c8",
+  "observacao": "A página 41 traz o fim de 2:36 e das notas (k) e (l), antes do início do capítulo III."
+}

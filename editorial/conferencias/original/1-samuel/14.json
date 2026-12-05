@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-05.pdf",
+      "paginas": [
+        102,
+        114
+      ],
+      "sha256": "7eb2204d85daf2469222ecfd5532414a80b739bedcab00880e4c20da63775ef8"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Aconteceo hum dia, que Jonathas"
+  },
+  "ultimo": {
+    "versiculo": 52,
+    "trecho": "logo o tomava para o pé de si."
+  },
+  "recorte_sha256": "d5680a56cabdfd66363f3c08ef08ee578bd77ee058367e4e3b82fafe437d691d",
+  "observacao": "O versículo 52 começa na página 113 e termina na 114 antes do capítulo 15.",
+  "ocr_sha256": "0a0ced34aad1ef4ae8906388d6ce68b713f3cffa999e55762ab9eaa8db3bd5c4"
+}

@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-05.pdf",
+      "paginas": [
+        154,
+        163
+      ],
+      "sha256": "7eb2204d85daf2469222ecfd5532414a80b739bedcab00880e4c20da63775ef8"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Por este tempo fugio David"
+  },
+  "ultimo": {
+    "versiculo": 43,
+    "trecho": "Jonathas tornou para a Cidade."
+  },
+  "recorte_sha256": "efc5c71372460ccd36f7340e6b6fcf291faebfbb3335f7cb684296f8cd3b0d49",
+  "observacao": "A nota do capítulo 20 termina antes do título XXI. O primeiro rodapé de 21:1 inicia abaixo do novo capítulo na mesma página.",
+  "ocr_sha256": "7d1e40a26f2490607dd75393da985f8edd03356e4ac1e18759f7cc53546bc693"
+}

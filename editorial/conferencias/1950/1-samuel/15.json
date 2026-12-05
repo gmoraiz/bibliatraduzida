@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-03.pdf",
+      "paginas": [
+        56,
+        60
+      ],
+      "sha256": "e8b28f13986a0c425aa355720df0da8d6d3322db6a5e70f3a943f1b3cf27b911"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "E disse Samuel a Saul"
+  },
+  "ultimo": {
+    "versiculo": 35,
+    "trecho": "de o ter constituído rei sôbre Israel."
+  },
+  "recorte_sha256": "4a653c3f7f4268714d9890514dddc0d3947ec9a1535b74e4fc7a09f8c41d4617",
+  "observacao": "A página 56 também contém o fim do capítulo 14. A página 60 também contém o início do capítulo 16.",
+  "ocr_sha256": "e75379b227848008311b38c2edfc529e0632806a73e45f65bfd282f1c7cec9d7"
+}

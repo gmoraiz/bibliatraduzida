@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-03.pdf",
+      "paginas": [
+        60,
+        64
+      ],
+      "sha256": "e8b28f13986a0c425aa355720df0da8d6d3322db6a5e70f3a943f1b3cf27b911"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "E disse o Senhor a Samuel"
+  },
+  "ultimo": {
+    "versiculo": 23,
+    "trecho": "se retirava dêle o espírito maligno."
+  },
+  "recorte_sha256": "2990e4d9fec33db2da21a61ce9be41d3a4ceff468c3de2ebcbbfe92e21540253",
+  "observacao": "A página 60 também contém o fim do capítulo 15. A página 64 também contém o início do capítulo 17.",
+  "ocr_sha256": "e716cb2d24fef467816210556cbd9c3443f30738f2484257ece66379b2c9484a"
+}

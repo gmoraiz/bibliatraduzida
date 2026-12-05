@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-05.pdf",
+      "paginas": [
+        180,
+        185
+      ],
+      "sha256": "7eb2204d85daf2469222ecfd5532414a80b739bedcab00880e4c20da63775ef8"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Sahio pois David dalli"
+  },
+  "ultimo": {
+    "versiculo": 23,
+    "trecho": "se retirou a lugares mais seguros."
+  },
+  "recorte_sha256": "86949b5a9123e22622511b90d802ce43a43ccf6d507defbbcdbd4fb1dd3f0122",
+  "observacao": "A data marginal acompanha 24:1. A página 185 começa com o fim de 24:23 e contém o título XXV.",
+  "ocr_sha256": "d39655953eb97e8deaf4cf7d4bf7d1faeb9bd2a776e1dcf3a669cde9c8015b58"
+}

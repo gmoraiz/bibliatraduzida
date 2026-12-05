@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-03.pdf",
+      "paginas": [
+        64,
+        70
+      ],
+      "sha256": "e8b28f13986a0c425aa355720df0da8d6d3322db6a5e70f3a943f1b3cf27b911"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Ajuntando pois os filisteus as suas tropas"
+  },
+  "ultimo": {
+    "versiculo": 58,
+    "trecho": "de Belém."
+  },
+  "recorte_sha256": "0eb079db359eff0997a765a26d56bd45b9c18f02a9dc469d7986aa9d53454449",
+  "observacao": "A página 64 também contém o fim do capítulo 16. A página 70 também contém o início do capítulo 18. A nota (7) de 17:58 continua no rodapé da página física 71 do volume III, até “edições oficiais da Santa Sé”.",
+  "ocr_sha256": "60d362085feb5607bf258391c766705766febf445cc571248bdb41e5c11ba15b"
+}

@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-05.pdf",
+      "paginas": [
+        114,
+        122
+      ],
+      "sha256": "7eb2204d85daf2469222ecfd5532414a80b739bedcab00880e4c20da63775ef8"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Depois disto veio Samuel"
+  },
+  "ultimo": {
+    "versiculo": 35,
+    "trecho": "feito Rei sobre Israel."
+  },
+  "recorte_sha256": "959d4baa14778fa66ac4ac6fc437ee6fb752c7919f8d61d70d74b0cd6d89470f",
+  "observacao": "As páginas 114 e 122 são compartilhadas. A nota (h) de 15:35 termina na página 122 antes do título XVI.",
+  "ocr_sha256": "bf0c09a674dc216861f00bbb72e2bb17ae2b489764bd3412c5c4e5f7bf04bc1c"
+}
