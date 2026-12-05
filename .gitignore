@@ -1,3 +1,7 @@
+/material/*
+!/material/README.md
+__pycache__/
+
 .pdfs/
 edicoes/figueiredo/*/index.pdf
 edicoes/figueiredo-original/*/index.pdf

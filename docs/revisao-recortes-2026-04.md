@@ -1,9 +1,6 @@
-# Pendências — Separação de PDFs por capítulo (prompt antigo)
+# Histórico de revisão dos recortes em abril de 2026
 
-PDFs gerados **antes de 18/04/2026**, quando o prompt do agente Separador PDF Capítulos ainda era inferior.
-Todos estes recortes devem ser **reprocessados** com o agente atual para garantir qualidade.
-
-Total: **1.578 arquivos** distribuídos em livros abaixo.
+O levantamento de abril marcou os recortes abaixo para conferência das páginas de transição. A lista registra o estado da época. Ao retomar um capítulo, compare o recorte com a edição impressa e confira também as notas que continuam na página seguinte.
 
 ---
 
@@ -106,8 +103,6 @@ Total: **1.578 arquivos** distribuídos em livros abaixo.
 
 ## Revisão detalhada dos evangelistas — edicoes/figueiredo (19/04/2026)
 
-> ⚠️ Os PDFs fonte `.pdfs/figueiredo/{mateus,marcos,lucas,joao}.pdf` **não existem**. Os capítulos abaixo **não podem ser reprocessados** até que os PDFs fonte sejam adicionados.
-
 | Evangelho | Resultado | Observações |
 |-----------|-----------|-------------|
 | **marcos** | ✅ Reprocessado 19/04 | 16 caps + `introducao.pdf` (págs. 1–6) |
@@ -117,9 +112,4 @@ Total: **1.578 arquivos** distribuídos em livros abaixo.
 
 ---
 
-## Notas para o agente
-
-- Para cada livro, apagar os PDFs existentes na pasta antes de rodar o `extrair-capitulos.js` novamente.
-- O PDF fonte está sempre em `.pdfs/figueiredo/<livro>.pdf` (para `edicoes/figueiredo`) ou `.pdfs/figueiredo-original/<livro>.pdf` (para `edicoes/figueiredo-original`).
-- Os casos com apenas alguns capítulos isolados (eclesiastico: 41, 47; efesios: 4; esdras: 4; hebreus: 7, 11; 2-reis: 4) provavelmente são resquícios de runs parciais — reprocessar o livro inteiro.
-- salmos/figueiredo: os capítulos ausentes (1, 4, 6, 9, 12–15, 22, 32, 37, 41, 45–46, 48, 50, 52, 59, 61, 63–65, 71, 73, 76, 78, 82–83, 94, 97–99, 109, 111, 115, 118, 123–128, 130, 133–134, 141, 143, 146) foram gerados após 18/04 e portanto já têm boa qualidade — não precisam ser refeitos.
+Em Salmos (1950), os capítulos fora da lista foram recortados depois do levantamento de 18/04.

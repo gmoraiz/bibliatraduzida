@@ -1,0 +1,184 @@
+"""Inventaria os recortes de um livro e confere a estrutura dos JSONs de OCR."""
+
+import argparse
+import json
+import re
+from itertools import groupby
+from pathlib import Path
+
+
+RAIZ = Path(__file__).resolve().parents[1]
+EDICOES = {"1950": "figueiredo", "original": "figueiredo-original"}
+
+
+def faixas(numeros):
+    partes = []
+    for _, grupo in groupby(enumerate(sorted(numeros)), lambda par: par[1] - par[0]):
+        sequencia = [n for _, n in grupo]
+        inicio, fim = sequencia[0], sequencia[-1]
+        partes.append(str(inicio) if inicio == fim else f"{inicio}–{fim}")
+    return ", ".join(partes) or "nenhum"
+
+
+def texto(valor):
+    return isinstance(valor, str) and bool(valor.strip())
+
+
+def ler_json(arquivo):
+    def montar_objeto(pares):
+        dados = {}
+        for chave, valor in pares:
+            if chave in dados:
+                raise ValueError(f"chave JSON duplicada: {chave}")
+            dados[chave] = valor
+        return dados
+
+    def constante_invalida(valor):
+        raise ValueError(f"constante inválida em JSON: {valor}")
+
+    return json.loads(arquivo.read_text(encoding="utf-8"),
+                      object_pairs_hook=montar_objeto, parse_constant=constante_invalida)
+
+
+def verificar_versiculos(bloco, referencias):
+    versiculos = bloco.get("versiculos")
+    if not isinstance(versiculos, list) or not versiculos:
+        yield "versiculos deve ser uma lista preenchida"
+        return
+    anterior = -1
+    for posicao, item in enumerate(versiculos, 1):
+        if not isinstance(item, dict):
+            yield f"item {posicao} precisa ser um objeto"
+            continue
+        tipo = item.get("tipo")
+        if tipo in ("bio", "estrofe"):
+            if not texto(item.get("titulo")):
+                yield f"título ausente no item {posicao}"
+        else:
+            n = item.get("n")
+            if type(n) is not int or n < 0 or n <= anterior:
+                yield f"numeração inválida ou fora de ordem no item {posicao}"
+            else:
+                anterior = n
+        if tipo != "estrofe" and not texto(item.get("texto")):
+            yield f"texto ausente no item {posicao}"
+
+        # Há referências múltiplas em listas e em strings com vírgula no acervo.
+        referencias_item = item.get("notas", [])
+        if not isinstance(referencias_item, list):
+            yield f"lista de notas inválida no item {posicao}"
+            referencias_item = []
+        if "nota" in item:
+            nota = item["nota"]
+            if texto(nota):
+                referencias_item = referencias_item + nota.split(",")
+            elif isinstance(nota, list):
+                referencias_item = referencias_item + nota
+            else:
+                yield f"referência de nota inválida no item {posicao}"
+        for chave in referencias_item:
+            if texto(chave):
+                referencias.add(chave.strip())
+            else:
+                yield f"referência de nota inválida no item {posicao}"
+    if anterior < 1:
+        yield "o capítulo precisa conter ao menos um versículo numerado"
+
+
+def verificar_json(arquivo, numero):
+    capitulo = ler_json(arquivo)
+    if not isinstance(capitulo, dict):
+        yield "o capítulo precisa ser um objeto"
+        return
+    if type(capitulo.get("num")) is not int or capitulo["num"] != numero:
+        yield f"num precisa corresponder ao nome {arquivo.name}"
+    referencias = set()
+    blocos = [capitulo]
+    if "bis" in capitulo:
+        blocos.append(capitulo["bis"])
+    for bloco in blocos:
+        if not isinstance(bloco, dict):
+            yield "seção do capítulo inválida"
+            continue
+        if not isinstance(bloco.get("sumario", ""), str):
+            yield "sumario deve conter texto"
+        if "sumarioNota" in bloco:
+            if texto(bloco["sumarioNota"]):
+                referencias.add(bloco["sumarioNota"])
+            else:
+                yield "referência sumarioNota inválida"
+        yield from verificar_versiculos(bloco, referencias)
+    notas = capitulo.get("notas", {})
+    if not isinstance(notas, dict):
+        yield "notas precisa ser um objeto"
+        return
+    for chave, nota in notas.items():
+        if not isinstance(nota, dict) or not isinstance(nota.get("rotulo"), str) or not texto(nota.get("texto")):
+            yield f"formato inválido da nota {chave}"
+    for chave in sorted(referencias - notas.keys()):
+        yield f"nota referenciada e ausente: {chave}"
+    for chave in sorted(notas.keys() - referencias):
+        yield f"nota sem referência: {chave}"
+
+
+def numeros_em(pasta, extensao):
+    return {int(f.stem) for f in pasta.glob(f"*.{extensao}")
+            if re.fullmatch(r"[1-9][0-9]*", f.stem) and f.is_file()}
+
+
+def main():
+    cli = argparse.ArgumentParser(description=__doc__,
+        epilog="Saída 0 inclui capítulos pendentes. Saída 1 indica erro nos dados lidos.")
+    cli.add_argument("edicao", choices=EDICOES)
+    cli.add_argument("livro", help="slug do catálogo, como 1-samuel")
+    cli.add_argument("capitulos", nargs="*", type=int, help="números a conferir (padrão: livro inteiro)")
+    args = cli.parse_args()
+    if not re.fullmatch(r"[a-z0-9]+(?:-[a-z0-9]+)*", args.livro) or any(n < 1 for n in args.capitulos):
+        cli.error("use o slug do livro e capítulos positivos")
+
+    publicado = RAIZ / "edicoes" / EDICOES[args.edicao] / args.livro
+    base = RAIZ / "material" / "extracoes" / f"biblia-figueiredo-{args.edicao}"
+    indice = publicado / "index.json"
+    if not indice.is_file():
+        indice = RAIZ / "edicoes" / "figueiredo" / args.livro / "index.json"
+    if not indice.is_file():
+        cli.error(f"livro sem índice de referência: {args.livro}")
+    try:
+        dados = ler_json(indice)
+        capitulos = dados["capitulos"]
+        if not isinstance(capitulos, list) or not capitulos or not all(type(n) is int and n > 0 for n in capitulos):
+            raise ValueError("capitulos deve ser uma lista de inteiros positivos")
+        if capitulos != sorted(set(capitulos)):
+            raise ValueError("capitulos contém duplicatas ou números fora de ordem")
+    except (KeyError, TypeError, ValueError, OSError) as erro:
+        cli.exit(1, f"Índice inválido em {indice}: {erro}\n")
+
+    locais = numeros_em(base / args.livro, "pdf")
+    fac_similes = numeros_em(publicado, "pdf")
+    jsons = numeros_em(publicado, "json")
+    previstos = set(capitulos)
+    selecao = set(args.capitulos) or (previstos | locais | fac_similes | jsons)
+    print(f"{args.livro} | edição {args.edicao} | {len(selecao)} capítulos consultados")
+    print(f"Índice de referência: {indice.relative_to(RAIZ).as_posix()}")
+    if selecao - previstos:
+        print(f"Capítulos fora desse índice: {faixas(selecao - previstos)}")
+    print(f"PDF local do livro: {'presente' if (base / (args.livro + '.pdf')).is_file() else 'ausente'}")
+    for titulo, numeros in (("Recortes locais", locais), ("Fac-símiles publicados", fac_similes),
+                            ("JSONs presentes", jsons), ("JSONs pendentes", selecao - jsons)):
+        print(f"{titulo}: {faixas(selecao & numeros)}")
+    invalidos = set()
+    for numero in sorted(selecao & jsons):
+        try:
+            erros = list(verificar_json(publicado / f"{numero}.json", numero))
+        except (ValueError, OSError) as erro:
+            erros = [str(erro)]
+        if erros:
+            invalidos.add(numero)
+            print(f"{numero}.json: " + " | ".join(erros))
+    print(f"JSONs analisados estruturalmente: {len(selecao & jsons)}. Com erro estrutural: {faixas(invalidos)}.")
+    print("Para consultar a conferência visual registrada, use scripts/conferencia.py.")
+    return int(bool(invalidos))
+
+
+if __name__ == "__main__":
+    raise SystemExit(main())

@@ -1,0 +1,13 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-01.pdf",
+      "paginas": [34, 38],
+      "sha256": "0a44ed6fed04906c105badef0a5fb4515dbfd63276c30badb12e69d48b9cd484"
+    }
+  ],
+  "primeiro": {"versiculo": 1, "trecho": "Assim pois foram acabados o céu, e a terra"},
+  "ultimo": {"versiculo": 25, "trecho": "estavam nus e não se envergonhavam."},
+  "recorte_sha256": "ce03235990a4f24900ab0eb51a9248c4cd93175139c53c248e264c518604638e",
+  "observacao": "Cinco páginas comparadas em ordem com o volume. A primeira também contém o fim de Gn 1 e a última contém o começo de Gn 3. O rodapé da página 38 pertence a Gn 3:1."
+}

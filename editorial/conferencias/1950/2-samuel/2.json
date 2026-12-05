@@ -1,0 +1,13 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-03.pdf",
+      "paginas": [120, 124],
+      "sha256": "e8b28f13986a0c425aa355720df0da8d6d3322db6a5e70f3a943f1b3cf27b911"
+    }
+  ],
+  "primeiro": {"versiculo": 1, "trecho": "Depois disto consultou Davi o Senhor"},
+  "ultimo": {"versiculo": 32, "trecho": "chegou a Hebron."},
+  "recorte_sha256": "aaf7c2c8ad0f7abac88fc7de06e7a56cad3251d14677a28039079d75d37616eb",
+  "observacao": "As cinco páginas coincidem com o volume. A primeira também contém 1:27 e a última já traz o início do capítulo 3. As duas notas de 2 Samuel 2 terminam na página 121."
+}

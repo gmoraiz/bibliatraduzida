@@ -1,0 +1,14 @@
+---
+name: biblia
+description: Executa os pedidos editoriais do projeto Bíblia Traduzida, como separar PDFs, fazer ou revisar OCR de Figueiredo, buscar no Wikisource e trabalhar no quadro de pendências.
+---
+
+# Pedidos editoriais da Bíblia
+
+Interprete pedidos curtos pelos nomes do catálogo, intervalos inclusivos, versículos e notas. Use o livro e a edição do pedido ou da conversa. O padrão para português é 1950. Informe a edição no resultado. O [AGENTS.md](../../../AGENTS.md) define a ordem obrigatória e a conferência visual para todas as edições portuguesas, inclusive o acervo legado.
+
+- **Revisar** — Confira a evidência do recorte de 1950 antes de abrir o texto a revisar. Para a original, exija também a [base integral de 1950](../../../editorial/conferencias/README.md) do capítulo e o recorte conferido da própria original. Compare apenas o escopo solicitado com a imagem da mesma edição. Para livro inteiro, identifique capítulos ausentes ou bloqueados. “Revisar” relata as divergências e registra as pendências em Markdown. “Revisar e corrigir” também aplica leituras confirmadas. Para um trecho colado sem contexto, localize a fonte ou peça só a informação que faltar.
+- **Separar** — Aceite um ou mais livros. Confira os limites, a ordem das páginas e o último versículo completo, conforme o [guia dos PDFs](../../../material/README.md). Registre a ficha de cada recorte efetivamente comprovado. A preparação da original depende do recorte e do OCR de 1950 para cada capítulo solicitado. Informe os destinos, eventuais impedimentos e as páginas das notas que seguem fora do recorte.
+- **OCR** — Trabalhe um capítulo por vez e um livro por chat. Use a ficha do PDF da edição e, para a original, a base confirmada de 1950. A outra edição auxilia a localizar a passagem. Só a leitura na página da própria edição autoriza transcrever uma palavra ou frase. Deixe a dúvida no rascunho, abra um cartão para o humano e identifique-o na resposta. Preserve o texto publicado enquanto houver leitura duvidosa. Em chats paralelos, separe os rascunhos por edição e livro e preserve alterações concorrentes nos índices.
+- **Buscar no Wikisource** — Execute `scripts/extrair_wikisource.py` para o livro e a fonte pedida. Inglês corresponde a `douay-rheims` e latim a `vulgata`. Se a fonte estiver em aberto, pergunte “Inglês, latim ou ambos?”. Confira a identificação do livro e indique a cópia de revisão em `material/wikisource/`.
+- **Quadro, pendências e próxima tarefa** — Consulte o [quadro editorial](../../../editorial/README.md). Ao pedir o quadro ou a próxima tarefa disponível, mostre os cartões, as dependências e os prazos existentes. Ao pedir para *pegar* ou *executar* uma tarefa, atualize seu cartão e faça o trabalho disponível. Toda dúvida humana deve ter localização e pergunta concreta em um único cartão estável. Informe o link no resumo. Registre a decisão humana antes de encerrar a pendência de leitura.
