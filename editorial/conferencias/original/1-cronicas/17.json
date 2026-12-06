@@ -1,0 +1,22 @@
+{
+  "fontes": [
+    {
+      "volume": "at-07.pdf",
+      "paginas": [
+        133,
+        138
+      ],
+      "sha256": "0be02c1dd6d1ead3650bf816a5b0802595e00dbcfe429bd8c062e6d60455a928"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Habitando pois David no seu Palacio"
+  },
+  "ultimo": {
+    "versiculo": 27,
+    "trecho": "para sempre será abençoada."
+  },
+  "recorte_sha256": "bb1981ffdaca34d6329f6ee5547eb6741ab42fdd74d8323043ba10c01338df19",
+  "observacao": "Páginas impressas 107–112. Na página 133 termina o rodapé (f) de 16:43 antes do capítulo XVII. 17:27 termina na 138. O capítulo XVIII abre na página 139."
+}

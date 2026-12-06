@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-03.pdf",
+      "paginas": [
+        433,
+        436
+      ],
+      "sha256": "e8b28f13986a0c425aa355720df0da8d6d3322db6a5e70f3a943f1b3cf27b911"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "E os filhos de Issacar foram quatro:"
+  },
+  "ultimo": {
+    "versiculo": 40,
+    "trecho": "montava a vinte seis mil."
+  },
+  "recorte_sha256": "0d0d1103c745c55d3ff4ffe6827171d442e9462b545b6db6debded01da872993",
+  "observacao": "A página 433 contém também o fim do capítulo 6. A página 436 contém também o início do capítulo 8.",
+  "ocr_sha256": "80c555286166727f025f659cb4e5e5f25b37578e284286f61f1e6d666aae9d8c"
+}

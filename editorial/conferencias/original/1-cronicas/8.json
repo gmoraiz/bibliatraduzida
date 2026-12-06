@@ -1,0 +1,22 @@
+{
+  "fontes": [
+    {
+      "volume": "at-07.pdf",
+      "paginas": [
+        83,
+        88
+      ],
+      "sha256": "0be02c1dd6d1ead3650bf816a5b0802595e00dbcfe429bd8c062e6d60455a928"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Benjamim gerou a Bale seu primogenito,"
+  },
+  "ultimo": {
+    "versiculo": 40,
+    "trecho": "Todos estes filhos de Benjamim."
+  },
+  "recorte_sha256": "7034e5c3ace3826ebe74b444fd39e03601f1574c9da23649196816e546eb1bf0",
+  "observacao": "Páginas impressas 57–62. O versículo 40 começa na página 87 e termina na página 88, antes do capítulo IX."
+}

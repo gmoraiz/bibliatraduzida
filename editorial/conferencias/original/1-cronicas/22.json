@@ -1,0 +1,22 @@
+{
+  "fontes": [
+    {
+      "volume": "at-07.pdf",
+      "paginas": [
+        158,
+        164
+      ],
+      "sha256": "0be02c1dd6d1ead3650bf816a5b0802595e00dbcfe429bd8c062e6d60455a928"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "E disse David:"
+  },
+  "ultimo": {
+    "versiculo": 19,
+    "trecho": "que se vai a edificar ao Nome do Senhor."
+  },
+  "recorte_sha256": "382765948a2ac3184572701ba54a608fd26e4d06e9d302e07533853e08b0f4c3",
+  "observacao": "A página 164 contém 22:19 completo, seguido do título do capítulo XXIII."
+}

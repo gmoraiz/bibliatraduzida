@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-03.pdf",
+      "paginas": [
+        488,
+        491
+      ],
+      "sha256": "e8b28f13986a0c425aa355720df0da8d6d3322db6a5e70f3a943f1b3cf27b911"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "E os filhos de Israel segundo o seu número,"
+  },
+  "ultimo": {
+    "versiculo": 34,
+    "trecho": "E Joab era o generalíssimo do exército do rei."
+  },
+  "recorte_sha256": "c76a8850c13b258e965a2dd5e06f26b7f0dc95661e1ec041063bda3fa8df303b",
+  "observacao": "O capítulo 28 começa na página 491.",
+  "ocr_sha256": "c4f81cd750dca024472484a42b903be7982ce515d89060335e539631cf351062"
+}

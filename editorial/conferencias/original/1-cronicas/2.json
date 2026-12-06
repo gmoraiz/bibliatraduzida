@@ -1,0 +1,22 @@
+{
+  "fontes": [
+    {
+      "volume": "at-07.pdf",
+      "paginas": [
+        34,
+        44
+      ],
+      "sha256": "0be02c1dd6d1ead3650bf816a5b0802595e00dbcfe429bd8c062e6d60455a928"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Filhos d’Israel forão Ruben,"
+  },
+  "ultimo": {
+    "versiculo": 55,
+    "trecho": "Chefe da Casa de Reccab."
+  },
+  "recorte_sha256": "332c3459be4e58273fd7a6c5d4ee0bdf069bb21ecef7ba182428fc2a01476924",
+  "observacao": "Na página 44 terminam o versículo 55 e os rodapés (l) e (m), antes do capítulo III."
+}

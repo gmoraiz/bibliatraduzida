@@ -1,0 +1,22 @@
+{
+  "fontes": [
+    {
+      "volume": "at-07.pdf",
+      "paginas": [
+        194,
+        199
+      ],
+      "sha256": "0be02c1dd6d1ead3650bf816a5b0802595e00dbcfe429bd8c062e6d60455a928"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Convocou pois David a Jerusalem todos os Principes d’Israel,"
+  },
+  "ultimo": {
+    "versiculo": 21,
+    "trecho": "saberão executar todas as tuas ordens."
+  },
+  "recorte_sha256": "3180bd5fec951e13b4938cca5fb3810d803791e17a548ac3dd57fa9bcbfc0f9a",
+  "observacao": "A página 194 traz também o fim do capítulo XXVII. A nota (d) de 28:19 está na página 199, abaixo do versículo 21."
+}

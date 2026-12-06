@@ -1,0 +1,22 @@
+{
+  "fontes": [
+    {
+      "volume": "at-07.pdf",
+      "paginas": [
+        139,
+        142
+      ],
+      "sha256": "0be02c1dd6d1ead3650bf816a5b0802595e00dbcfe429bd8c062e6d60455a928"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Depois disto succedeo, que David escalou os Filistheos"
+  },
+  "ultimo": {
+    "versiculo": 17,
+    "trecho": "os primeiros depois do Rei."
+  },
+  "recorte_sha256": "c04fd7689dcde433790b336b6bc7e9870082872f588e4d3cf88a5ea397b3e2c4",
+  "observacao": "Páginas impressas 113–116. Na página 142 terminam 18:17, a nota sobre o Chanceller Mór e a nota (c) de 18:16 antes do capítulo XIX."
+}

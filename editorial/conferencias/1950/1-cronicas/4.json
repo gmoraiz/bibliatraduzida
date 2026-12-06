@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-03.pdf",
+      "paginas": [
+        420,
+        424
+      ],
+      "sha256": "e8b28f13986a0c425aa355720df0da8d6d3322db6a5e70f3a943f1b3cf27b911"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Filhos de Judá foram:"
+  },
+  "ultimo": {
+    "versiculo": 43,
+    "trecho": "e habitaram ali em seu lugar até ao dia de hoje."
+  },
+  "recorte_sha256": "e1b7cc0e6b8736f9a587d36ddb8986921c1148b66a102a9024285e6e5167e473",
+  "observacao": "A página 420 contém também o fim do capítulo 3. A página 424 contém também o início do capítulo 5.",
+  "ocr_sha256": "0c1638b05bbfdab12d4c2b0935a1e34a16badabb6fbd62c3f51dcbf1a4bf1f4c"
+}

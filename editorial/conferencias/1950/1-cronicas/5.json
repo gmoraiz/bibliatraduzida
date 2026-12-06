@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-03.pdf",
+      "paginas": [
+        424,
+        427
+      ],
+      "sha256": "e8b28f13986a0c425aa355720df0da8d6d3322db6a5e70f3a943f1b3cf27b911"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "E os filhos de Rúben, primogênito de Israel,"
+  },
+  "ultimo": {
+    "versiculo": 26,
+    "trecho": "e para o rio Gozan, até ao dia de hoje."
+  },
+  "recorte_sha256": "e0eb74dcf38323b662412089f9c12cc625786feece3fdffb0874e9ec93fb1dbc",
+  "observacao": "A página 424 contém também o fim do capítulo 4. A página 427 contém também o início do capítulo 6.",
+  "ocr_sha256": "d58368d4b730ecf70ce5d57194c97c0d27d62197885cff5eabe612df04ed4fd4"
+}

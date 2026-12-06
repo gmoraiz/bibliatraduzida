@@ -1,0 +1,22 @@
+{
+  "fontes": [
+    {
+      "volume": "at-07.pdf",
+      "paginas": [
+        63,
+        75
+      ],
+      "sha256": "0be02c1dd6d1ead3650bf816a5b0802595e00dbcfe429bd8c062e6d60455a928"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Filhos de Levi forão:"
+  },
+  "ultimo": {
+    "versiculo": 81,
+    "trecho": "e Jezer com os seus suburbios."
+  },
+  "recorte_sha256": "589efdd0af7508e6d2f259c5250de4554d8b5d54ac05898a098a3b45d00ba17e",
+  "observacao": "Páginas impressas 37–49. Na página 75 terminam 6:81 e a nota (q) de 6:80, antes do capítulo VII."
+}

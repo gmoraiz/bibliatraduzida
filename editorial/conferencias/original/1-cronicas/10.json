@@ -1,0 +1,22 @@
+{
+  "fontes": [
+    {
+      "volume": "at-07.pdf",
+      "paginas": [
+        96,
+        98
+      ],
+      "sha256": "0be02c1dd6d1ead3650bf816a5b0802595e00dbcfe429bd8c062e6d60455a928"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Mas os Filistheos pelejavão contra Israel"
+  },
+  "ultimo": {
+    "versiculo": 14,
+    "trecho": "o seu Reino para David filho d’Isai."
+  },
+  "recorte_sha256": "bd2872b5bf27d7cb1161534975dfb59ea24de9795e508d8b368271f304e028fb",
+  "observacao": "Páginas impressas 70–72. A página 96 abre com a continuação de 9:44. Na 98 terminam o versículo 14 e os rodapés de 10:10 e 10:12. O capítulo XI começa na página seguinte."
+}

@@ -1,0 +1,22 @@
+{
+  "fontes": [
+    {
+      "volume": "at-07.pdf",
+      "paginas": [
+        117,
+        120
+      ],
+      "sha256": "0be02c1dd6d1ead3650bf816a5b0802595e00dbcfe429bd8c062e6d60455a928"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Hirão Rei de Tyro enviou tambem mensageiros"
+  },
+  "ultimo": {
+    "versiculo": 17,
+    "trecho": "a todas as gentes."
+  },
+  "recorte_sha256": "d78237823868ffcf2b6f5a433205b2cfd692e8cbcee6682866b305c9077b14f4",
+  "observacao": "Páginas impressas 91–94. A página 117 é compartilhada com o capítulo XIII. Na 120 termina a nota às pereiras antes do capítulo XV. O rodapé (a) que continua na 121 pertence a 15:1."
+}

@@ -1,0 +1,22 @@
+{
+  "fontes": [
+    {
+      "volume": "at-07.pdf",
+      "paginas": [
+        44,
+        49
+      ],
+      "sha256": "0be02c1dd6d1ead3650bf816a5b0802595e00dbcfe429bd8c062e6d60455a928"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "David teve estes filhos que nascêrão em Hebron:"
+  },
+  "ultimo": {
+    "versiculo": 24,
+    "trecho": "e Johanan, e Dalaia, e Anani."
+  },
+  "recorte_sha256": "a1fce837db53e7249af75c2f05a238cbc222ae41e9f350dac0089f8ce4136547",
+  "observacao": "O capítulo começa após o fim de 2:55 e seus rodapés. Na página 49 terminam 3:24 e a nota (l), antes do capítulo IV."
+}

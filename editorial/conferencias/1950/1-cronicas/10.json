@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-03.pdf",
+      "paginas": [
+        443,
+        444
+      ],
+      "sha256": "e8b28f13986a0c425aa355720df0da8d6d3322db6a5e70f3a943f1b3cf27b911"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Mas os filisteus pelejavam contra Israel"
+  },
+  "ultimo": {
+    "versiculo": 14,
+    "trecho": "para Davi filho de Isai. (1)"
+  },
+  "recorte_sha256": "e322fd17a419b8bdb9793588a791600099ac1d9321709a6dfbbefa5cf1dbd9bb",
+  "observacao": "A página 444 contém o início do capítulo 11. Os dois rodapés (1) da página 444 correspondem respectivamente a 10:14 e 11:1.",
+  "ocr_sha256": "18ecbfe5a32fcc144c11d7d6f4aa11b8cda1f0cd1a2d1fd02d04d007e76b5780"
+}

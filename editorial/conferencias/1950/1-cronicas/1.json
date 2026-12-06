@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-03.pdf",
+      "paginas": [
+        411,
+        414
+      ],
+      "sha256": "e8b28f13986a0c425aa355720df0da8d6d3322db6a5e70f3a943f1b3cf27b911"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Adão, Set, Enos."
+  },
+  "ultimo": {
+    "versiculo": 54,
+    "trecho": "foram os governadores de Edom."
+  },
+  "recorte_sha256": "19ebf59bbd5479017f333d57e17eac354c562f71f1a3165771e6721f48f9d3f2",
+  "observacao": "A página 414 contém também o início do capítulo 2. Sumário, sequência dos versículos e rodapés cotejados em duas leituras.",
+  "ocr_sha256": "34c43479754118abbaca7b610d1d56fb8c64c89b69790b61026542c36a95fd1c"
+}

@@ -1,0 +1,22 @@
+{
+  "fontes": [
+    {
+      "volume": "at-07.pdf",
+      "paginas": [
+        151,
+        157
+      ],
+      "sha256": "0be02c1dd6d1ead3650bf816a5b0802595e00dbcfe429bd8c062e6d60455a928"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Levantou-se pois Satanaz contra Israel:"
+  },
+  "ultimo": {
+    "versiculo": 30,
+    "trecho": "ao ver a espada do Anjo do Senhor."
+  },
+  "recorte_sha256": "ca31d64c7f45534c77e0a45a1a11f645db3cdb57ccd3b1cfcfb16f43ff37b55e",
+  "observacao": "A página 151 abre o capítulo XXI e sua primeira nota. O capítulo XXII começa na página 158."
+}

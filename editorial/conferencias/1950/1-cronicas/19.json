@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-03.pdf",
+      "paginas": [
+        466,
+        469
+      ],
+      "sha256": "e8b28f13986a0c425aa355720df0da8d6d3322db6a5e70f3a943f1b3cf27b911"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Acontecendo pois o ter falecido Naas rei dos amonitas"
+  },
+  "ultimo": {
+    "versiculo": 19,
+    "trecho": "dar socorro aos amonitas,"
+  },
+  "recorte_sha256": "fb0d06ac2f5f67a9aa245833a4151462016b477db0956a11e3a4004e1de18f19",
+  "observacao": "A página 466 contém o fim do capítulo 18. A página 469 contém o início do capítulo 20. O rodapé da página 469 pertence a 20:1.",
+  "ocr_sha256": "a49f5ad891aaed03c0a8b7d3d72e403b02d2aca15affb008fc4c1d16f87ceb46"
+}

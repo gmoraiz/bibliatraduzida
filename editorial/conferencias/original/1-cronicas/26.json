@@ -1,0 +1,22 @@
+{
+  "fontes": [
+    {
+      "volume": "at-07.pdf",
+      "paginas": [
+        180,
+        186
+      ],
+      "sha256": "0be02c1dd6d1ead3650bf816a5b0802595e00dbcfe429bd8c062e6d60455a928"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "As distribuições porém dos Porteiros forão assim:"
+  },
+  "ultimo": {
+    "versiculo": 32,
+    "trecho": "para o serviço que respeitava a Deos, e ao Rei."
+  },
+  "recorte_sha256": "d789196d3f5a716293a016f93377765e2e62998bc89145a13a0e798e652a1382",
+  "observacao": "A nota (h) de 26:31 fica abaixo do fim do capítulo, na página 186. O capítulo XXVII abre na página 187."
+}

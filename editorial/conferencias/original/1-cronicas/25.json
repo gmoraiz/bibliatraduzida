@@ -1,0 +1,22 @@
+{
+  "fontes": [
+    {
+      "volume": "at-07.pdf",
+      "paginas": [
+        174,
+        179
+      ],
+      "sha256": "0be02c1dd6d1ead3650bf816a5b0802595e00dbcfe429bd8c062e6d60455a928"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "David pois, e os principaes Officiaes do exercito"
+  },
+  "ultimo": {
+    "versiculo": 31,
+    "trecho": "a seus filhos e irmãos, que erão doze."
+  },
+  "recorte_sha256": "824d14a800d153446a70a48e8db9d6660376c952b2246b09add9325470c9cb2f",
+  "observacao": "A página 174 começa com o fim do capítulo XXIV e sua nota (e). O capítulo XXVI abre na página 180."
+}

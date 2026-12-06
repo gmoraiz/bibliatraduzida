@@ -1,0 +1,136 @@
+{
+  "num": 25,
+  "sumario": "Regula Davi a ordem dos cantores e dos instrumentistas.",
+  "versiculos": [
+    {
+      "n": 1,
+      "texto": "Davi pois, e os principais oficiais do exército escolheram para o ministério os filhos de Asaf, e de Heman, e de Iditun: Para tocarem cítaras, e saltérios, e tímbales, servindo segundo o seu número o emprêgo que lhes fôra destinado."
+    },
+    {
+      "n": 2,
+      "texto": "Dos filhos de Asaf: Zacur, e José, e Natania, e Asarela, filhos de Asaf: Debaixo da direção de Asaf que cantava ao lado do rei."
+    },
+    {
+      "n": 3,
+      "texto": "Quanto a Iditun: Os filhos de Iditun, Godolias, Sori, Jeseias, e Hasabias, e Matatias, seis, debaixo da direção de seu pai Iditun, que cantava ao som da cítara presidindo aos que cantavam e louvavam o Senhor."
+    },
+    {
+      "n": 4,
+      "texto": "Quanto a Heman: Os filhos de Heman, Bociau, Mataniau, Oziel, Subuel e Jerimot, Hananias, Hanani, Eliata, Gedelti, e Romemtiezer, e Jesbacassa, Meloti, Otir, Maaziot:"
+    },
+    {
+      "n": 5,
+      "texto": "Todos êstes eram filhos de Heman, vidente do rei nos louvores de Deus, para exaltar o seu poder: Deu Deus a Heman catorze filhos e três filhas."
+    },
+    {
+      "n": 6,
+      "texto": "Todos estavam repartidos debaixo do magistério de seu pai, para cantarem no Templo do Senhor, ao som de tímbales e de saltérios e de cítaras, para os ministérios da casa do Senhor conforme a ordem do rei: A saber, os filhos de Asaf, e de Iditun, e de Heman."
+    },
+    {
+      "n": 7,
+      "texto": "E o número dêstes com seus irmãos, todos mestres, que ensinavam os cânticos do Senhor, era de duzentos e oitenta e oito."
+    },
+    {
+      "n": 8,
+      "texto": "E êles deitaram sortes pelas suas classes, igualmente tanto maior como menor, e assim o douto, como o indouto. <sup data-nota=\"fn25_1\">(1)</sup>"
+    },
+    {
+      "n": 9,
+      "texto": "E saiu a primeira sorte a José, que era da casa de Asaf. A segunda a Godolias, assim para êle como para seus filhos, e irmãos, que eram doze."
+    },
+    {
+      "n": 10,
+      "texto": "A terceira a Zacur, a seus filhos e irmãos, que eram doze."
+    },
+    {
+      "n": 11,
+      "texto": "A quarta a Isari, a seus filhos e irmãos, que eram doze."
+    },
+    {
+      "n": 12,
+      "texto": "A quinta a Natanias, a seus filhos e irmãos, que eram doze."
+    },
+    {
+      "n": 13,
+      "texto": "A sexta a Bociau, a seus filhos e irmãos, que eram doze."
+    },
+    {
+      "n": 14,
+      "texto": "A sétima a Isreela, a seus filhos e irmãos, que eram doze."
+    },
+    {
+      "n": 15,
+      "texto": "A oitava a Jesaia, a seus filhos e irmãos, que eram doze."
+    },
+    {
+      "n": 16,
+      "texto": "A nona a Matania, a seus filhos e irmãos que eram doze."
+    },
+    {
+      "n": 17,
+      "texto": "A décima a Semeias, a seus filhos e irmãos, que eram doze."
+    },
+    {
+      "n": 18,
+      "texto": "A undécima a Azareel, a seus filhos e irmãos, que eram doze."
+    },
+    {
+      "n": 19,
+      "texto": "A duodécima a Hasabia, a seus filhos e irmãos, que eram doze."
+    },
+    {
+      "n": 20,
+      "texto": "A décima terceira a Subael, a seus filhos e irmãos que eram doze."
+    },
+    {
+      "n": 21,
+      "texto": "A décima quarta a Matatias, a seus filhos e irmãos, que eram doze."
+    },
+    {
+      "n": 22,
+      "texto": "A décima quinta a Jerimot, a seus filhos e irmãos, que eram doze."
+    },
+    {
+      "n": 23,
+      "texto": "A décima sexta a Hananias, a seus filhos e irmãos, que eram doze."
+    },
+    {
+      "n": 24,
+      "texto": "A décima sétima a Jesbacassa, a seus filhos e irmãos, que eram doze."
+    },
+    {
+      "n": 25,
+      "texto": "A décima oitava a Hanani, a seus filhos e irmãos, que eram doze."
+    },
+    {
+      "n": 26,
+      "texto": "A décima nona a Meloti, a seus filhos e irmãos, que eram doze."
+    },
+    {
+      "n": 27,
+      "texto": "A vigésima a Eliata, a seus filhos e irmãos, que eram doze,"
+    },
+    {
+      "n": 28,
+      "texto": "A vigésima primeira a Otir, a seus filhos e irmãos, que eram doze."
+    },
+    {
+      "n": 29,
+      "texto": "A vigésima segunda a Gedelti, a seus filhos e irmãos, que eram doze."
+    },
+    {
+      "n": 30,
+      "texto": "A vigésima terceira a Maaziot, a seus filhos e irmãos, que eram doze."
+    },
+    {
+      "n": 31,
+      "texto": "A vigésima quarta a Romemtiezer, e seus filhos e irmãos, que eram doze."
+    }
+  ],
+  "notas": {
+    "fn25_1": {
+      "rotulo": "(1) O DOUTO COMO O INDOUTO",
+      "texto": "No original hebraico está. — Mestres ou discípulos — Calmet entende que êstes discípulos ou indoutos estavam ao cuidado dos mestres que os tomaram para os ensinar, sem que êstes aprendizes entrassem no número dos duzentos e oitenta e oito músicos."
+    }
+  }
+}

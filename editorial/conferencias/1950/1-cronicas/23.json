@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-03.pdf",
+      "paginas": [
+        477,
+        480
+      ],
+      "sha256": "e8b28f13986a0c425aa355720df0da8d6d3322db6a5e70f3a943f1b3cf27b911"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Achando-se pois Davi velho, e cheio de dias,"
+  },
+  "ultimo": {
+    "versiculo": 32,
+    "trecho": "para ministrarem na casa do Senhor."
+  },
+  "recorte_sha256": "ada5484ebb6f5a2efaf00058dbf6e88e23596d4266e8a5702a9b2f2e7256fbe6",
+  "observacao": "O versículo 32 continua pelas primeiras linhas da página 480, antes do capítulo 24. A nota da página 478 termina na 479.",
+  "ocr_sha256": "ad6b620907b92752f1d4a3e7e49ca6009f3c000aabbb3b696a6effd393c91703"
+}

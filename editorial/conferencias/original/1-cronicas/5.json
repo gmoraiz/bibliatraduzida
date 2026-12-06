@@ -1,0 +1,22 @@
+{
+  "fontes": [
+    {
+      "volume": "at-07.pdf",
+      "paginas": [
+        57,
+        62
+      ],
+      "sha256": "0be02c1dd6d1ead3650bf816a5b0802595e00dbcfe429bd8c062e6d60455a928"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "E os filhos de Ruben primogenito d’Israel,"
+  },
+  "ultimo": {
+    "versiculo": 26,
+    "trecho": "até ao dia d’hoje."
+  },
+  "recorte_sha256": "60d45c21803e19de2b3c3ab43c1a6ff64a431abe6276e8d8ba766c9a7b1d57e9",
+  "observacao": "Páginas impressas 31–36. O capítulo começa depois de 4:43 e de sua nota na página 57. As três notas de 5:26 terminam na página 62. O capítulo VI começa na página 63."
+}

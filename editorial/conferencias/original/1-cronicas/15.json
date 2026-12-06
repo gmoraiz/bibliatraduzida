@@ -1,0 +1,22 @@
+{
+  "fontes": [
+    {
+      "volume": "at-07.pdf",
+      "paginas": [
+        120,
+        126
+      ],
+      "sha256": "0be02c1dd6d1ead3650bf816a5b0802595e00dbcfe429bd8c062e6d60455a928"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Edificou tambem casa para si na Cidade de David"
+  },
+  "ultimo": {
+    "versiculo": 29,
+    "trecho": "e ella o desprezou lá no seu coração."
+  },
+  "recorte_sha256": "12fe4a91933fbe2918004a93235a79361e78beb111a304e7bdb308263ec01bd8",
+  "observacao": "Páginas impressas 94–100. A página 120 contém o fim do capítulo XIV. O rodapé (a) de 15:1 atravessa as páginas 120–121. Na 126 terminam 15:28 e 15:29 antes do capítulo XVI."
+}

@@ -1,0 +1,22 @@
+{
+  "fontes": [
+    {
+      "volume": "at-07.pdf",
+      "paginas": [
+        200,
+        209
+      ],
+      "sha256": "0be02c1dd6d1ead3650bf816a5b0802595e00dbcfe429bd8c062e6d60455a928"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "E disse o Rei David a toda a Congregação:"
+  },
+  "ultimo": {
+    "versiculo": 30,
+    "trecho": "como em todos os Reinos da terra."
+  },
+  "recorte_sha256": "c25cc0a049112b94fa514925a710ff711fc48b2e8dedb32ba82598e666f61d5f",
+  "observacao": "A página 209 termina em 29:30, com o fecho do primeiro livro e a nota (o) de 29:29. A página 210 está em branco e a 211 abre o Livro II."
+}

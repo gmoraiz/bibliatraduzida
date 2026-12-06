@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-03.pdf",
+      "paginas": [
+        485,
+        487
+      ],
+      "sha256": "e8b28f13986a0c425aa355720df0da8d6d3322db6a5e70f3a943f1b3cf27b911"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "As distribuições porém dos porteiros foram assim:"
+  },
+  "ultimo": {
+    "versiculo": 32,
+    "trecho": "para o serviço que respeitava a Deus, e ao rei."
+  },
+  "recorte_sha256": "e9b797a6b3b9170871157d8d5e4b14ede39a8dd47d37b54ee04fc733bbd19ebf",
+  "observacao": "O capítulo 25 termina na página 484 e o capítulo 27 começa na página 488.",
+  "ocr_sha256": "1e19bd1bea2f689e2c60f42f76c569ccea191de96ee76853b47113222e66d5ef"
+}

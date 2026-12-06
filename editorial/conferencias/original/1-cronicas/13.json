@@ -1,0 +1,22 @@
+{
+  "fontes": [
+    {
+      "volume": "at-07.pdf",
+      "paginas": [
+        114,
+        117
+      ],
+      "sha256": "0be02c1dd6d1ead3650bf816a5b0802595e00dbcfe429bd8c062e6d60455a928"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "David porém teve conselho com os Tribunos"
+  },
+  "ultimo": {
+    "versiculo": 14,
+    "trecho": "e tudo o que lhe pertencia."
+  },
+  "recorte_sha256": "9b0504b4988911885b4e4c1b15aab45e27d5bd159b101f3039fb014bcf9ecce8",
+  "observacao": "Páginas impressas 88–91. A página 114 contém o fim de 12:40 com seu rodapé. Na 117, a continuação da nota sobre a Divisão de Oza termina antes do capítulo XIV."
+}

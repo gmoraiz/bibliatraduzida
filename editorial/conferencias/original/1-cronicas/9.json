@@ -1,0 +1,22 @@
+{
+  "fontes": [
+    {
+      "volume": "at-07.pdf",
+      "paginas": [
+        88,
+        96
+      ],
+      "sha256": "0be02c1dd6d1ead3650bf816a5b0802595e00dbcfe429bd8c062e6d60455a928"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "(a) Foi pois todo o Israel contado:"
+  },
+  "ultimo": {
+    "versiculo": 44,
+    "trecho": "estes são os filhos d’Asel."
+  },
+  "recorte_sha256": "76801ea33be739d2dcf436662d31cf0b2fbaf7a28aa47da7a3b0bfe476e93f8a",
+  "observacao": "Páginas impressas 62–70. O capítulo começa depois de 8:40 na página 88. O versículo 44 começa na página 95 e termina na página 96, antes do capítulo X."
+}

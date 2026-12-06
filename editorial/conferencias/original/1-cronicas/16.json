@@ -1,0 +1,22 @@
+{
+  "fontes": [
+    {
+      "volume": "at-07.pdf",
+      "paginas": [
+        126,
+        133
+      ],
+      "sha256": "0be02c1dd6d1ead3650bf816a5b0802595e00dbcfe429bd8c062e6d60455a928"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Levárão pois a Arca de Deos"
+  },
+  "ultimo": {
+    "versiculo": 43,
+    "trecho": "para abençoar a sua familia."
+  },
+  "recorte_sha256": "aedf90963c86e433b41782745aa47dbc11f0a9f46bfa6873b8534ec054ab6bfb",
+  "observacao": "Páginas impressas 100–107. A página 126 também contém o fim do capítulo XV. Na 133, a nota (f) de 16:43 termina antes do capítulo XVII."
+}

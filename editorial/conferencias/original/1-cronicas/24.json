@@ -1,0 +1,22 @@
+{
+  "fontes": [
+    {
+      "volume": "at-07.pdf",
+      "paginas": [
+        170,
+        174
+      ],
+      "sha256": "0be02c1dd6d1ead3650bf816a5b0802595e00dbcfe429bd8c062e6d60455a928"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "E os filhos d’Arão forão repartidos nestas classes:"
+  },
+  "ultimo": {
+    "versiculo": 31,
+    "trecho": "a todos a sorte distribuia igualmente."
+  },
+  "recorte_sha256": "ab833e3aba1e1d096e55baeb82a4a74dbe1383eefc5bd7480a078e96628f2291",
+  "observacao": "A nota (e) de 24:29 segue o último versículo e antecede o título do capítulo XXV, na página 174."
+}

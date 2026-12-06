@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-03.pdf",
+      "paginas": [
+        480,
+        482
+      ],
+      "sha256": "e8b28f13986a0c425aa355720df0da8d6d3322db6a5e70f3a943f1b3cf27b911"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "E os filhos de Aarão foram repartidos nestas classes:"
+  },
+  "ultimo": {
+    "versiculo": 31,
+    "trecho": "A todos a sorte distribuiu igualmente."
+  },
+  "recorte_sha256": "655cc4d69e3d7b9601ad2a19cf3eaed438995e192809436feef2e25256c609b8",
+  "observacao": "Na página 480 termina o versículo 23:32. O capítulo 25 começa na página 482.",
+  "ocr_sha256": "8338bc7aa77d22df2c496fde33e25614d4b318f1518d5080ae6115112e01830b"
+}

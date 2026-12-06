@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-03.pdf",
+      "paginas": [
+        455,
+        458
+      ],
+      "sha256": "e8b28f13986a0c425aa355720df0da8d6d3322db6a5e70f3a943f1b3cf27b911"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Edificou também casa para si na cidade de Davi"
+  },
+  "ultimo": {
+    "versiculo": 29,
+    "trecho": "e ela o desprezou lá no seu coração."
+  },
+  "recorte_sha256": "33a02368020776d71ac3c1a5676f7887d89003f2d2b781f2f72d6368dd67d7b3",
+  "observacao": "A página 455 contém o fim do capítulo 14. A página 458 contém o início do capítulo 16. Os dois rodapés da página 455 pertencem ao capítulo 14.",
+  "ocr_sha256": "494d4c096d007b078bf184c854523d61cd9ddcfc5a8f0fc743a6172f8b91bf73"
+}

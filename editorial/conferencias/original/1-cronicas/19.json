@@ -1,0 +1,22 @@
+{
+  "fontes": [
+    {
+      "volume": "at-07.pdf",
+      "paginas": [
+        142,
+        147
+      ],
+      "sha256": "0be02c1dd6d1ead3650bf816a5b0802595e00dbcfe429bd8c062e6d60455a928"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Acontecendo pois o ter falecido Naas Rei dos Ammonitas"
+  },
+  "ultimo": {
+    "versiculo": 19,
+    "trecho": "dar soccorro aos Ammonitas."
+  },
+  "recorte_sha256": "b2b6602e48a8363771755f2ddf40c46249304f7841761f19ce72358126677b8e",
+  "observacao": "Páginas impressas 116–121. A página 142 contém o final do capítulo XVIII com seus rodapés. 19:19 começa na 146 e termina na 147 antes do capítulo XX. O rodapé (a) que continua na 148 pertence a 20:1."
+}

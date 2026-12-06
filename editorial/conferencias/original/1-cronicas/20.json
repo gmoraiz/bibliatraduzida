@@ -1,0 +1,22 @@
+{
+  "fontes": [
+    {
+      "volume": "at-07.pdf",
+      "paginas": [
+        147,
+        150
+      ],
+      "sha256": "0be02c1dd6d1ead3650bf816a5b0802595e00dbcfe429bd8c062e6d60455a928"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Succedeo pois que tendo decorrido hum anno,"
+  },
+  "ultimo": {
+    "versiculo": 7,
+    "trecho": "pela mão de David, e da sua gente."
+  },
+  "recorte_sha256": "225b5413607ed5b2ad31c19561037676ee8b3f572a848aaf8b198544a46a7a24",
+  "observacao": "A página 147 também contém o fim do capítulo XIX. A nota (d) de 20:5 continua na página 150, antes da nota (e) de 20:6."
+}

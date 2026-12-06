@@ -1,0 +1,22 @@
+{
+  "fontes": [
+    {
+      "volume": "at-07.pdf",
+      "paginas": [
+        49,
+        57
+      ],
+      "sha256": "0be02c1dd6d1ead3650bf816a5b0802595e00dbcfe429bd8c062e6d60455a928"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Filhos de Juda forão:"
+  },
+  "ultimo": {
+    "versiculo": 43,
+    "trecho": "e habitárão alli em seu lugar até o dia d’hoje."
+  },
+  "recorte_sha256": "6bd1a16cefa0d47e49851cfae3c92799e7bfb880e387dc2cb9888407c6b5bed2",
+  "observacao": "Páginas impressas 23–31. A página 49 contém também o fim de 3:24 e da nota (l). Na página 57 terminam 4:43 e sua nota (l), antes do capítulo V."
+}

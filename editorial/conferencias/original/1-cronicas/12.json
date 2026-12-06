@@ -1,0 +1,22 @@
+{
+  "fontes": [
+    {
+      "volume": "at-07.pdf",
+      "paginas": [
+        107,
+        114
+      ],
+      "sha256": "0be02c1dd6d1ead3650bf816a5b0802595e00dbcfe429bd8c062e6d60455a928"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Estes tambem vierão achar-se com David"
+  },
+  "ultimo": {
+    "versiculo": 40,
+    "trecho": "porque havia regozijo em Israel."
+  },
+  "recorte_sha256": "a8d54adbec18ac51aa615ef121c47f1d230284e4904718dbdd5a3b14b7fe9e39",
+  "observacao": "Páginas impressas 81–88. A página 107 é compartilhada com o capítulo XI. Na 114, a nota (b) de 12:40 termina antes do capítulo XIII."
+}

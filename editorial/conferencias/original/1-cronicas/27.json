@@ -1,0 +1,22 @@
+{
+  "fontes": [
+    {
+      "volume": "at-07.pdf",
+      "paginas": [
+        187,
+        194
+      ],
+      "sha256": "0be02c1dd6d1ead3650bf816a5b0802595e00dbcfe429bd8c062e6d60455a928"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "(a) E os filhos d’Israel segundo o seu número,"
+  },
+  "ultimo": {
+    "versiculo": 34,
+    "trecho": "o Generalissimo do exercito do Rei."
+  },
+  "recorte_sha256": "4c616c7fd04b1d5a0c3cc218a0c9c7d26c08fc953cb92062bbab8f964d6fd260",
+  "observacao": "O primeiro versículo começa pela chamada (a). A página 194 traz 27:34 e a nota (k), antes do título do capítulo XXVIII."
+}

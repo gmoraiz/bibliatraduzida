@@ -1,0 +1,22 @@
+{
+  "fontes": [
+    {
+      "volume": "at-07.pdf",
+      "paginas": [
+        27,
+        33
+      ],
+      "sha256": "0be02c1dd6d1ead3650bf816a5b0802595e00dbcfe429bd8c062e6d60455a928"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Adão, Seth, Enos."
+  },
+  "ultimo": {
+    "versiculo": 54,
+    "trecho": "Estes forão os Governadores d’Edom."
+  },
+  "recorte_sha256": "7304bfe376f0d7cd3529a329568efe11bf806348c5ef52c99513d229839ed0ae",
+  "observacao": "Depois do prefácio, a página 27 abre o Livro I. O capítulo II começa na página seguinte ao recorte."
+}

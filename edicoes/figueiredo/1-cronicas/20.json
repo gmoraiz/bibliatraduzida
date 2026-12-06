@@ -1,0 +1,44 @@
+{
+  "num": 20,
+  "sumario": "Tomada de Raba. Rigores executados contra os amonitas. Vitórias alcançadas dos filisteus.",
+  "versiculos": [
+    {
+      "n": 1,
+      "texto": "Sucedeu pois que tendo decorrido um ano, naquele tempo, em que os reis costumavam ir para a guerra, ajuntou Joab o exército, e a flor das tropas, e assolou o país dos amonitas, e passou adiante e pôs sítio a Raba: Davi porém ficou em Jerusalém, enquanto Joab bateu Raba, e a destruiu. <sup data-nota=\"fn20_1\">(1)</sup>"
+    },
+    {
+      "n": 2,
+      "texto": "E Davi tirou a coroa de cima da cabeça de Melcom, e achou nela o pêso de um talento de ouro, e pedras preciosíssimas, e de que fêz para si um diadema: Levou também muitos despojos da cidade:"
+    },
+    {
+      "n": 3,
+      "texto": "Mandou também sair o povo, que havia nela, e fêz passar por cima dêles trilhos e grades, e carros ferrados, até que ficassem despedaçados e esmigalhados: O mesmo fêz em tôdas as cidades dos amonitas: E voltou para Jerusalém com todo o seu povo."
+    },
+    {
+      "n": 4,
+      "texto": "Depois disto fêz guerra em Gazer contra os filisteus: Onde Sobocai de Husat matou a Safai da raça de Rafaim, e os humilhou."
+    },
+    {
+      "n": 5,
+      "texto": "Fêz-se ainda outra guerra contra os filisteus, onde Adeodato filho do Bosque de Belém matou a um irmão de Golias de Get, de cuja lança a haste era como um órgão dos tecelões. <sup data-nota=\"fn20_2\">(2)</sup>"
+    },
+    {
+      "n": 6,
+      "texto": "E ainda houve outra guerra em Get, onde se achou um homem por extremo alto, que tinha seis dedos em pés e mãos, isto é, vinte e quatro por todos: O qual em si era também da raça de Rafa."
+    },
+    {
+      "n": 7,
+      "texto": "Êste ultrajava insolentemente os israelitas: E Jonatan, filho de Samaa, irmão de Davi, o matou. Êstes são os filhos de Rafaim de Get, que foram mortos pela mão de Davi e da sua gente."
+    }
+  ],
+  "notas": {
+    "fn20_1": {
+      "rotulo": "(1) ENQUANTO JOAB BATEU RABA",
+      "texto": "Carrières parafraseou desta sorte êste texto: “Quanto a Davi êle ficou em Jerusalém enquanto Joab bateu Raba, mas avisado de que tinham aberto brecha, veio tomá-la e mandou-a destruir”. A razão desta interpretação, comumente aceita, é conciliar esta passagem com o 2 Rs 12, 26 e seg., de onde consta que na tomada e destruição de Raba estava presente Davi, o que neste lugar se não encontra."
+    },
+    "fn20_2": {
+      "rotulo": "(2) ADEODATO FILHO DO BOSQUE DE BELÉM",
+      "texto": "A Vulgata traduziu por apelativos os nomes próprios que estavam no original."
+    }
+  }
+}

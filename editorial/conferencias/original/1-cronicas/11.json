@@ -1,0 +1,22 @@
+{
+  "fontes": [
+    {
+      "volume": "at-07.pdf",
+      "paginas": [
+        99,
+        107
+      ],
+      "sha256": "0be02c1dd6d1ead3650bf816a5b0802595e00dbcfe429bd8c062e6d60455a928"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Congregou-se pois todo o Israel com David"
+  },
+  "ultimo": {
+    "versiculo": 46,
+    "trecho": "e Jasiel de Masobia."
+  },
+  "recorte_sha256": "f9d44e3323441c12d41a878e9aff710c1efa50b55ac8ed33379a2a0116bb59d1",
+  "observacao": "Páginas impressas 73–81. 11:46 começa na página 106 e termina no alto da 107, antes do capítulo XII."
+}

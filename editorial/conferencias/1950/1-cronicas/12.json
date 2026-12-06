@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-03.pdf",
+      "paginas": [
+        448,
+        452
+      ],
+      "sha256": "e8b28f13986a0c425aa355720df0da8d6d3322db6a5e70f3a943f1b3cf27b911"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Êstes também vieram achar-se com Davi"
+  },
+  "ultimo": {
+    "versiculo": 40,
+    "trecho": "Porque havia regozijo em Israel."
+  },
+  "recorte_sha256": "7c7e8514e5fb2b114673ce1e4914b6b6aba68793edb604dae655b8ab88fc3861",
+  "observacao": "A página 448 contém o fim do capítulo 11. A página 452 contém o início do capítulo 13. O rodapé (1) da página 452 pertence a 13:1.",
+  "ocr_sha256": "8eb4aef227a8e666439cbb0337b0ab51db50075fdd5829fd78f4bdcb46973d3c"
+}

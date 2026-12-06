@@ -1,0 +1,22 @@
+{
+  "fontes": [
+    {
+      "volume": "at-07.pdf",
+      "paginas": [
+        164,
+        169
+      ],
+      "sha256": "0be02c1dd6d1ead3650bf816a5b0802595e00dbcfe429bd8c062e6d60455a928"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Achando-se pois David velho e cheio de dias,"
+  },
+  "ultimo": {
+    "versiculo": 32,
+    "trecho": "para ministrarem na casa do Senhor."
+  },
+  "recorte_sha256": "d0867bc0f85f6e6f676059cf53cb63b3ca842cfcd79f3ed152c34ea72b17c12f",
+  "observacao": "A página 164 começa com 22:19. A página 169 termina em 23:32 e traz apenas o reclamo para o título do capítulo XXIV."
+}

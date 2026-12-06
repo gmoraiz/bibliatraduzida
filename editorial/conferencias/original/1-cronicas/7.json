@@ -1,0 +1,22 @@
+{
+  "fontes": [
+    {
+      "volume": "at-07.pdf",
+      "paginas": [
+        75,
+        82
+      ],
+      "sha256": "0be02c1dd6d1ead3650bf816a5b0802595e00dbcfe429bd8c062e6d60455a928"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "E os filhos de Issacar forão quatro:"
+  },
+  "ultimo": {
+    "versiculo": 40,
+    "trecho": "montava vinte e seis mil."
+  },
+  "recorte_sha256": "97be69c508109cea87aa34d4927c06684c6b5e4872a7f559725dacf628fafc51",
+  "observacao": "Páginas impressas 49–56. A página 75 contém também 6:80–81 e o rodapé (q). O capítulo VIII começa na página 83."
+}
