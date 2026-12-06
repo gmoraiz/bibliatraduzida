@@ -1,16 +1,27 @@
-# Separar 11 capítulos de Hebreus na edição original
+# Conferir os recortes de Hebreus na edição original
 
-- Estado: backlog
+- Estado: concluido
 - Prioridade: normal
 - Edição: original
 - Livro: hebreus
-- Capítulos: 1-6, 8-10, 12-13
+- Capítulos: 1-13
 - Depende de: 1950-hebreus-livro-ocr
 
-Os capítulos 7 e 11 já têm PDFs individuais. Localizar a epístola depois de Filêmon e conferir as transições com esses dois capítulos. A fonte é o [tomo V do Novo Testamento](../../material/biblia-figueiredo-original/nt-05.pdf).
+Os 13 recortes e a prefação foram reabertos e comparados com o tomo V do Novo Testamento. Foram preparados os 11 PDFs de capítulo que faltavam. O recorte preexistente do capítulo 7 corresponde integralmente ao volume. O antigo PDF do capítulo 11 trazia as pp. físicas 297–310. O novo inclui o título e 11:1 na p. 295 e termina na p. 307, que completa 11:40 e abre o capítulo 12. [Volume de origem](../../material/biblia-figueiredo-original/nt-05.pdf) · [Fichas dos capítulos](../conferencias/original/hebreus/)
 
-Cada capítulo pode ser recortado assim que a conferência de 1950 comprovar seu PDF e seu OCR integral. Antes de começar, executar `python scripts/conferencia.py ocr 1950 hebreus N`, substituindo `N` pelo capítulo.
-
-Entregar os 11 PDFs em `edicoes/figueiredo-original/hebreus/<n>.pdf`. Reabrir cada um e comparar com o volume, desde a página de abertura até a última palavra do versículo final, incluindo as páginas intermediárias e as compartilhadas. Registrar na ficha de cada capítulo as páginas físicas, a evidência das duas extremidades e as páginas suplementares das notas que continuarem adiante. [Modelo de ficha](../conferencias/README.md)
-
-Os PDFs conferidos serão usados na [tarefa de OCR de Hebreus](original-hebreus-livro-ocr.md).
+| Recorte | Páginas físicas do PDF | Páginas impressas |
+| --- | --- | --- |
+| [Prefação](../../edicoes/figueiredo-original/hebreus/introducao.pdf) | 220–225 | 198–203 |
+| [1](../../edicoes/figueiredo-original/hebreus/1.pdf) | 226–233 | 204–211 |
+| [2](../../edicoes/figueiredo-original/hebreus/2.pdf) | 233–239 | 211–217 |
+| [3](../../edicoes/figueiredo-original/hebreus/3.pdf) | 239–243 | 217–221 |
+| [4](../../edicoes/figueiredo-original/hebreus/4.pdf) | 244–253 | 222–231 |
+| [5](../../edicoes/figueiredo-original/hebreus/5.pdf) | 253–258 | 231–236 |
+| [6](../../edicoes/figueiredo-original/hebreus/6.pdf) | 258–264 | 236–242 |
+| [7](../../edicoes/figueiredo-original/hebreus/7.pdf) | 265–271 | 243–249 |
+| [8](../../edicoes/figueiredo-original/hebreus/8.pdf) | 272–275 | 250–253 |
+| [9](../../edicoes/figueiredo-original/hebreus/9.pdf) | 276–285 | 254–263 |
+| [10](../../edicoes/figueiredo-original/hebreus/10.pdf) | 286–295 | 264–273 |
+| [11](../../edicoes/figueiredo-original/hebreus/11.pdf) | 295–307 | 273–285 |
+| [12](../../edicoes/figueiredo-original/hebreus/12.pdf) | 307–313 | 285–291 |
+| [13](../../edicoes/figueiredo-original/hebreus/13.pdf) | 314–320 | 292–298 |

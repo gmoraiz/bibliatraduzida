@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-12.pdf",
+      "paginas": [
+        222,
+        225
+      ],
+      "sha256": "c65ff1f969fba3477f9f1ce07cacb7ab5c6ea9f572775fd01166b5539422db45"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Temamos logo não suceda"
+  },
+  "ultimo": {
+    "versiculo": 16,
+    "trecho": "em tempo oportuno."
+  },
+  "recorte_sha256": "eabd16928843764c7aff6bf1b9292fd9ae398c05a2b815b2e9bb542dceccc1eb",
+  "observacao": "A nota (2) de 4:13 continua no rodapé da p. 225, onde já começa o capítulo 5.",
+  "ocr_sha256": "da8b83efbbebe1bdaf7e51b55928dd30fc08e8c8c8a012a93224aa7fc63d91fc"
+}

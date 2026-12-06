@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-12.pdf",
+      "paginas": [
+        217,
+        220
+      ],
+      "sha256": "c65ff1f969fba3477f9f1ce07cacb7ab5c6ea9f572775fd01166b5539422db45"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Portanto é-nos necessário guardar"
+  },
+  "ultimo": {
+    "versiculo": 18,
+    "trecho": "que são tentados."
+  },
+  "recorte_sha256": "1aed27a3302ee7d4d2b9820d0a27531a26ab5c7067ef31cce9a7a67693a6d7b9",
+  "observacao": "A abertura compartilha a p. 217 com 1:14 e o fim compartilha a p. 220 com 3:1.",
+  "ocr_sha256": "c81f612a47adc0d47b4b1d3b962e082bdd85685ed9238f144976947d9b10cef0"
+}

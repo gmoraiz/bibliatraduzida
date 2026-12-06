@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-12.pdf",
+      "paginas": [
+        231,
+        235
+      ],
+      "sha256": "c65ff1f969fba3477f9f1ce07cacb7ab5c6ea9f572775fd01166b5539422db45"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Porque êste Melquisedec"
+  },
+  "ultimo": {
+    "versiculo": 28,
+    "trecho": "ao Filho perfeito eternamente."
+  },
+  "recorte_sha256": "41505715f112b708757ffba7104a90d8e29811415e237d8a3c65a8ed4275787b",
+  "observacao": "As pp. 231 e 235 são compartilhadas com os capítulos 6 e 8.",
+  "ocr_sha256": "351f8053eb764a960e7f366dee1ea338c5c67ce678da7e54efd3a396b437b3bf"
+}

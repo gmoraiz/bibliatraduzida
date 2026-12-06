@@ -23,6 +23,8 @@ Em Efésios, as duas edições portuguesas têm introdução, seis recortes e 15
 
 Os 155 versículos latinos de Efésios coincidem com o Wikisource, consideradas as marcações editoriais e o espaçamento. Na Douay-Rheims, o único desvio está depois de “Amen.” em 6:24, onde o JSON inclui dois rótulos de navegação. [Vulgata, revisão 147238](https://la.wikisource.org/w/index.php?title=Vulgata_Clementina/Pauli_Epistola_ad_Ephesios&oldid=147238) · [Pendência de 6:24 em inglês](pendencias/douay-rheims-efesios-6-24-navegacao.md)
 
+Em Hebreus, as duas edições portuguesas têm introdução, 13 capítulos e 303 versículos conferidos. Na original, o capítulo 11 recuperou o título e os versículos iniciais. Em 1950, a continuação do rodapé de 11:39 nas pp. 254–255 está vinculada ao capítulo 11. Os cartões reúnem as fotografias de oito passagens com letras danificadas nas duas edições. [Edição de 1950](pendencias/1950-hebreus-livro-ocr.md) · [PDFs da original](pendencias/original-hebreus-livro-recortes.md) · [Revisão da original](pendencias/original-hebreus-livro-ocr.md) · [Divergência no inglês em 13:25](pendencias/douay-rheims-hebreus-13-25-navegacao.md)
+
 ## Recortes pendentes
 
 Os 12 volumes de 1950 e os 23 tomos da original estão disponíveis localmente. A tabela identifica os capítulos que precisam de um novo PDF. Cada cartão pede a conferência dos limites e das páginas no exemplar antes de aceitar o recorte.
@@ -33,7 +35,6 @@ Os 12 volumes de 1950 e os 23 tomos da original estão disponíveis localmente. 
 | Original | 2 Reis | [1–3, 5–25](pendencias/original-2-reis-livro-recortes.md) | 24 |
 | Original | 1 Crônicas | [1–29](pendencias/original-1-cronicas-livro-recortes.md) | 29 |
 | Original | 2 Crônicas | [1–36](pendencias/original-2-cronicas-livro-recortes.md) | 36 |
-| Original | Hebreus | [1–6, 8–10, 12–13](pendencias/original-hebreus-livro-recortes.md) | 11 |
 
 ## OCR pendente nos PDFs existentes
 
@@ -107,7 +108,7 @@ Na original, a liberação é por capítulo. Com o recorte e o OCR integral de 1
 | 2 Timóteo | [1–4](pendencias/ocr-2-timoteo-duas-edicoes.md) | [1–4](pendencias/ocr-2-timoteo-duas-edicoes.md) |
 | Tito | [1–3](pendencias/ocr-tito-duas-edicoes.md) | [1–3](pendencias/ocr-tito-duas-edicoes.md) |
 | Filêmon | [1](pendencias/ocr-filemon-duas-edicoes.md) | [1](pendencias/ocr-filemon-duas-edicoes.md) |
-| Hebreus | [1–13](pendencias/1950-hebreus-livro-ocr.md) | [7, 11](pendencias/original-hebreus-livro-ocr.md) |
+| Hebreus | [Concluído](pendencias/1950-hebreus-livro-ocr.md) | [Concluído](pendencias/original-hebreus-livro-ocr.md) |
 | Tiago | [1–5](pendencias/ocr-tiago-duas-edicoes.md) | [1–5](pendencias/ocr-tiago-duas-edicoes.md) |
 | 1 Pedro | [1–5](pendencias/ocr-1-pedro-duas-edicoes.md) | [1–5](pendencias/ocr-1-pedro-duas-edicoes.md) |
 | 2 Pedro | [1–3](pendencias/ocr-2-pedro-duas-edicoes.md) | [1–3](pendencias/ocr-2-pedro-duas-edicoes.md) |

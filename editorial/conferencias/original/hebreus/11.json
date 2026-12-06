@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "nt-05.pdf",
+      "paginas": [
+        295,
+        307
+      ],
+      "sha256": "79a6eba02b4935cc796aaa1b900e73980d33c643ddfadc129f6d92f54fa53b9b"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "He pois a fé"
+  },
+  "ultimo": {
+    "versiculo": 40,
+    "trecho": "sem nós, não fossem consummados."
+  },
+  "recorte_sha256": "b531b8eaf606f2b4afa64fcaf5d8a3954a583f0721c8730deb5f2c3864bb20cc",
+  "observacao": "O PDF anterior iniciava na p. 297. O título e 11:1 encontram-se na p. 295. O v. 40 começa na p. 306 e termina na p. 307, antes de XII. Na p. física 300, 11:21 (g), a fotografia documenta a restituição conjectural «Ve[r]são». Na p. física 305, 11:38 (u), a fotografia documenta a restituição conjectural «Pere[i]ra».",
+  "ocr_sha256": "3bb31da9a69bc3f25f160da0d7ace42c613acb122258badd78d8aa8f18348c6e"
+}

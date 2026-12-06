@@ -1,13 +1,11 @@
 # Transcrever Hebreus na edição de 1950
 
-- Estado: backlog
+- Estado: concluido
 - Prioridade: normal
 - Edição: 1950
 - Livro: hebreus
 - Capítulos: 1-13
 
-Os capítulos 1–13 têm PDF de 1950 e aguardam transcrição. [PDFs de 1950](../../edicoes/figueiredo/hebreus/)
+A introdução ocupa as pp. 205–213 do volume XII. A p. 214 está em branco. Nas pp. 215–261 foram cotejados os 13 sumários, os 303 versículos e os 55 rodapés, com segunda leitura e ficha para cada capítulo. O PDF do capítulo 13 termina agora na p. 261, com 13:25 e os rodapés finais. [Introdução e capítulos](../../edicoes/figueiredo/hebreus/) · [Fichas](../conferencias/1950/hebreus/)
 
-Conferir cada recorte no volume de 1950, incluindo as páginas compartilhadas e a continuação das notas. Registrar a ficha antes de transcrever e cotejar o sumário, os versículos e os rodapés. Fonte em [volume-12.pdf](../../material/biblia-figueiredo-1950/volume-12.pdf).
-
-Concluir após a segunda leitura, a validação com `python scripts/conferir_ocr.py 1950 hebreus` e o registro do OCR integral dos capítulos 1–13 nas fichas. A ficha de cada capítulo libera o trabalho correspondente na original. [rotina editorial](../../AGENTS.md) · [ficha de conferência](../conferencias/README.md)
+A nota (15) de 11:39 prossegue nas pp. 254–255, já no capítulo 12. O texto completo está associado a 11:39, inclusive a conclusão assinada por Pereira. A citação latina na nota (3) de 9:11 tem uma letra apagada. A proposta «Taberna[c]ula» acompanha a fotografia da linha e aguarda confirmação em outro exemplar. [Ficha do capítulo 11](../conferencias/1950/hebreus/11.json) · [Dúvida de 9:11](1950-hebreus-9-nota-3.md)

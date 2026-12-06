@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-12.pdf",
+      "paginas": [
+        225,
+        228
+      ],
+      "sha256": "c65ff1f969fba3477f9f1ce07cacb7ab5c6ea9f572775fd01166b5539422db45"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Porque todo o Pontífice"
+  },
+  "ultimo": {
+    "versiculo": 14,
+    "trecho": "discernir o bem e o mal."
+  },
+  "recorte_sha256": "0a54528ba0a85eceb3d6664b4da051f32b2b38e6bdc6f994960b0c76f222b232",
+  "observacao": "A nota (1) continua na p. 226. A p. 228 contém também a abertura do capítulo 6.",
+  "ocr_sha256": "611a7c638d8c9a2da571316b883dabb45434067778e70683f44b9c602bcd2250"
+}

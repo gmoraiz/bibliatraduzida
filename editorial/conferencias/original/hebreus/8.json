@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "nt-05.pdf",
+      "paginas": [
+        272,
+        275
+      ],
+      "sha256": "79a6eba02b4935cc796aaa1b900e73980d33c643ddfadc129f6d92f54fa53b9b"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Tudo o que nós porém"
+  },
+  "ultimo": {
+    "versiculo": 13,
+    "trecho": "perto está de perecer."
+  },
+  "recorte_sha256": "7b8664296034033590b034b17441caf77907cfe223bb94bf7d67fed4397add70",
+  "observacao": "O v. 13 termina na p. 275.",
+  "ocr_sha256": "3d92c3fd5dec96d8fb51d3745c2c7224308530f88b3fad2c3e4518675570f369"
+}

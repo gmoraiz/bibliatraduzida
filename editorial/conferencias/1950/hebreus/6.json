@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-12.pdf",
+      "paginas": [
+        228,
+        231
+      ],
+      "sha256": "c65ff1f969fba3477f9f1ce07cacb7ab5c6ea9f572775fd01166b5539422db45"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Pelo que deixando os rudimentos"
+  },
+  "ultimo": {
+    "versiculo": 20,
+    "trecho": "segundo a ordem de Melquisedec."
+  },
+  "recorte_sha256": "e36d48b786348c06206a37293072f1d72ac7eedb4378cdb2b1807c803b4e3932",
+  "observacao": "A nota (2) de 6:2 continua na p. 229. A p. 231 também abre o capítulo 7.",
+  "ocr_sha256": "8119d60e448fa9a4ca73ab27af38918c6d140d84a28e61d18f4016e3e925062d"
+}

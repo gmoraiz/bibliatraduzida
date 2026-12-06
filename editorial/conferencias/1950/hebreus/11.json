@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-12.pdf",
+      "paginas": [
+        247,
+        253
+      ],
+      "sha256": "c65ff1f969fba3477f9f1ce07cacb7ab5c6ea9f572775fd01166b5539422db45"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "E' pois a fé"
+  },
+  "ultimo": {
+    "versiculo": 40,
+    "trecho": "sem nós, não fossem consumados."
+  },
+  "recorte_sha256": "25ebe2d9de7d0a703c7b6eb799d13703bfa51a06f896aeab16c5761a4e9744f9",
+  "observacao": "A nota (15) de 11:39 continua além do recorte, nas pp. físicas 254–255 do volume XII, até «na Carta a Evádio. — Pereira».",
+  "ocr_sha256": "3758a5ee82db8230e4c93445b2e37340440c5bcbf5aca1e93f0fad597e59690f"
+}

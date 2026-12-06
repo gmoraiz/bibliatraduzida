@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-12.pdf",
+      "paginas": [
+        242,
+        247
+      ],
+      "sha256": "c65ff1f969fba3477f9f1ce07cacb7ab5c6ea9f572775fd01166b5539422db45"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Porque a Lei, tendo a sombra"
+  },
+  "ultimo": {
+    "versiculo": 39,
+    "trecho": "senão da fé para lucro da alma."
+  },
+  "recorte_sha256": "d8677158083173244ae12057b719927b1f292f86efd0e2f8a7a304f9a4937c0a",
+  "observacao": "A nota (2) de 10:5 termina na p. 244. Na p. 247 lê-se o fim do capítulo 10 antes de 11:1.",
+  "ocr_sha256": "5f0e67be49e2ad647d1ffd8bcb56d88d21909c8975fda475373e0fc8834086bd"
+}

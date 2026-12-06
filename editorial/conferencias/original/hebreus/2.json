@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "nt-05.pdf",
+      "paginas": [
+        233,
+        239
+      ],
+      "sha256": "79a6eba02b4935cc796aaa1b900e73980d33c643ddfadc129f6d92f54fa53b9b"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Por tanto he-nos necessario"
+  },
+  "ultimo": {
+    "versiculo": 18,
+    "trecho": "que são tentados."
+  },
+  "recorte_sha256": "5942f20584f55166d7f85b8234ded4c8a03d68ca3514eaae42234d252327af4d",
+  "observacao": "As pp. 233 e 239 são compartilhadas com I e III.",
+  "ocr_sha256": "5ede903aa90b57f6001dd30cdbf011b9b389b495c4ca3b8089df320093b45e6c"
+}

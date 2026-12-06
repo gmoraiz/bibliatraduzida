@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-12.pdf",
+      "paginas": [
+        237,
+        242
+      ],
+      "sha256": "c65ff1f969fba3477f9f1ce07cacb7ab5c6ea9f572775fd01166b5539422db45"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "O primeiro na verdade"
+  },
+  "ultimo": {
+    "versiculo": 28,
+    "trecho": "aos que o esperam para salvação."
+  },
+  "recorte_sha256": "f30b05139534934b766d40858986c66bef17597b6b8a6775197bfcfe4442efa0",
+  "observacao": "A nota (2) de 9:5 tem um segundo comentário na p. 239. A nota (5) continua na p. 241. A p. 242 contém a nota (6) e o começo do capítulo 10. Na p. 239, nota (3), a fotografia documenta o intervalo em «Taberna[c]ula». A letra entre colchetes é conjectural.",
+  "ocr_sha256": "5bbcc4cd72d80c82ccdd50bda84d00e5a3bcc776b5d38f816582e5d43bb74103"
+}

@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "nt-05.pdf",
+      "paginas": [
+        307,
+        313
+      ],
+      "sha256": "79a6eba02b4935cc796aaa1b900e73980d33c643ddfadc129f6d92f54fa53b9b"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "E por isso tendo tambem"
+  },
+  "ultimo": {
+    "versiculo": 29,
+    "trecho": "he hum fogo consumidor."
+  },
+  "recorte_sha256": "75b199361bfa25e18bae6a5a54a4c12279354047cc0b1ea7bae175363cd727ce",
+  "observacao": "A p. 307 completa 11:40 e abre o capítulo XII.",
+  "ocr_sha256": "dfa247119efc8a1c3d87883bf23e55715333badeae023c1b7830a90b3fa95cd6"
+}

@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-12.pdf",
+      "paginas": [
+        254,
+        258
+      ],
+      "sha256": "c65ff1f969fba3477f9f1ce07cacb7ab5c6ea9f572775fd01166b5539422db45"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "E por isso, tendo também"
+  },
+  "ultimo": {
+    "versiculo": 29,
+    "trecho": "é um fogo consumidor."
+  },
+  "recorte_sha256": "976802c4f8dc596b3f6d648b8d0d398ff8f6123d0528d0d259d88f5838bff5a8",
+  "observacao": "Os rodapés nas pp. 254–255 pertencem a 11:39. A p. 258 também abre o capítulo 13.",
+  "ocr_sha256": "f3befdfbccbd098055a4b629b07f51ec6960d1e2c5435e1eddca84a9b208a55b"
+}

@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "nt-05.pdf",
+      "paginas": [
+        239,
+        243
+      ],
+      "sha256": "79a6eba02b4935cc796aaa1b900e73980d33c643ddfadc129f6d92f54fa53b9b"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Pelo que, santos irmãos"
+  },
+  "ultimo": {
+    "versiculo": 19,
+    "trecho": "por causa da sua incredulidade."
+  },
+  "recorte_sha256": "08686900140712ba49dac08e9a506055f0d1b5769c60480facf3b59a94d2c2cd",
+  "observacao": "O fim de II precede o título de III na p. 239.",
+  "ocr_sha256": "c2d3069f512dc2ae48cbb23d51d544ac88624063064325be6a902b34845e6eb2"
+}

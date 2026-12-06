@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-12.pdf",
+      "paginas": [
+        215,
+        217
+      ],
+      "sha256": "c65ff1f969fba3477f9f1ce07cacb7ab5c6ea9f572775fd01166b5539422db45"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Deus tendo falado muitas vêzes"
+  },
+  "ultimo": {
+    "versiculo": 14,
+    "trecho": "a herança da salvação?"
+  },
+  "recorte_sha256": "dc085ba3bf49aaeee1b1ca3b5c1779080c1e3c508412278435cfd9fdf9e06a61",
+  "observacao": "A nota (1) continua na p. 216. A p. 217 também abre o capítulo 2.",
+  "ocr_sha256": "95e8053f134fb55a38fb1fa9245c3b593237d13aafc61ea2e0d1d41280602f2e"
+}

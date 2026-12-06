@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "nt-05.pdf",
+      "paginas": [
+        265,
+        271
+      ],
+      "sha256": "79a6eba02b4935cc796aaa1b900e73980d33c643ddfadc129f6d92f54fa53b9b"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Porque este Melquisedech"
+  },
+  "ultimo": {
+    "versiculo": 28,
+    "trecho": "ao Filho perfeito eternamente."
+  },
+  "recorte_sha256": "decf2738bb66dc93bab98f4888266eae8ab9550e91988b76edfd55fdc78d8ee3",
+  "observacao": "As sete páginas do PDF preexistente correspondem ao tomo V. Na p. física 266, 7:3 (b), a fotografia documenta a restituição conjectural «qu[a]ndo». Na p. física 266, 7:3 (b), a fotografia documenta a restituição conjectural «qu[e]r».",
+  "ocr_sha256": "003c6c2f45a652637354a0c3234942d7fe78794784f77adff3267cce8ec7ca51"
+}

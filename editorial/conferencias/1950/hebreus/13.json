@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-12.pdf",
+      "paginas": [
+        258,
+        261
+      ],
+      "sha256": "c65ff1f969fba3477f9f1ce07cacb7ab5c6ea9f572775fd01166b5539422db45"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Permaneça entre vós"
+  },
+  "ultimo": {
+    "versiculo": 25,
+    "trecho": "com todos vós. Amém."
+  },
+  "recorte_sha256": "6c07e12d7cf9f307cce0d4ff096daec7fb97f3cf4e7de1caa9caa712b6395f89",
+  "observacao": "A p. 258 contém 12:27–29 antes da abertura. A p. 261 encerra a epístola com 13:25 e as notas (4) e (5). A p. 262 está em branco.",
+  "ocr_sha256": "bef1119abb3d4277b4caa4e3956073b422f5864937cce260477129048d500258"
+}

@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "nt-05.pdf",
+      "paginas": [
+        253,
+        258
+      ],
+      "sha256": "79a6eba02b4935cc796aaa1b900e73980d33c643ddfadc129f6d92f54fa53b9b"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Porque (a) todo o Pontifice"
+  },
+  "ultimo": {
+    "versiculo": 14,
+    "trecho": "discernir o bem e o mal."
+  },
+  "recorte_sha256": "0770ecc26cf04fc983f108c61b4548022d2a993491c6500c11dc80028cf09d36",
+  "observacao": "As pp. 253 e 258 também pertencem aos capítulos IV e VI.",
+  "ocr_sha256": "33863c985bfcc8a32ce771cfd2bbe4499c20a14bf838684b987a6c9f6af64ba3"
+}

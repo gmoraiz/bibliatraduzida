@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "nt-05.pdf",
+      "paginas": [
+        314,
+        320
+      ],
+      "sha256": "79a6eba02b4935cc796aaa1b900e73980d33c643ddfadc129f6d92f54fa53b9b"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Permaneça entre vós"
+  },
+  "ultimo": {
+    "versiculo": 25,
+    "trecho": "todos vós. Amen."
+  },
+  "recorte_sha256": "9333eef3b0e2e3cb5e1e2131649a0b5cfe06b68706de2cb0bfd5b870a9de8a37",
+  "observacao": "A p. 320 encerra a epístola. A página seguinte está em branco. Na p. física 318, 13:20 (c), a fotografia documenta a restituição conjectural «æ[t]erni».",
+  "ocr_sha256": "1885a725408aff259416835e621db4507cbb687595ba43e4624fa799379b8a07"
+}

@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "nt-05.pdf",
+      "paginas": [
+        226,
+        233
+      ],
+      "sha256": "79a6eba02b4935cc796aaa1b900e73980d33c643ddfadc129f6d92f54fa53b9b"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Deos tendo fallado muitas"
+  },
+  "ultimo": {
+    "versiculo": 14,
+    "trecho": "a herança da salvação?"
+  },
+  "recorte_sha256": "94703fd3286bd47fce38896b81a533fad95d561e83fda039af784b5dd577a62f",
+  "observacao": "Os vv. 13–14 precedem a abertura do capítulo II na p. 233.",
+  "ocr_sha256": "9092074d3f478feabfef58873cf0bd4aee0f20d9ae45b729b4626006cc799a2a"
+}

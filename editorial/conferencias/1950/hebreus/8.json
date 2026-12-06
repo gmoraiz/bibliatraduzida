@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-12.pdf",
+      "paginas": [
+        235,
+        237
+      ],
+      "sha256": "c65ff1f969fba3477f9f1ce07cacb7ab5c6ea9f572775fd01166b5539422db45"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Tudo o que nós porém"
+  },
+  "ultimo": {
+    "versiculo": 13,
+    "trecho": "perto está de perecer."
+  },
+  "recorte_sha256": "0a2dc08943f939d8e4d00e5875fb8392308cfe46f6dbf3e8a463c326c256b927",
+  "observacao": "A p. 235 segue 7:28 e a p. 237 também contém 9:1–4.",
+  "ocr_sha256": "4ed5abdbf9f706136cc5a3c972957d6ac1bec88f7b84a7400ae66177ac587d25"
+}

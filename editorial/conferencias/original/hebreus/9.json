@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "nt-05.pdf",
+      "paginas": [
+        276,
+        285
+      ],
+      "sha256": "79a6eba02b4935cc796aaa1b900e73980d33c643ddfadc129f6d92f54fa53b9b"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "O primeiro na verdade"
+  },
+  "ultimo": {
+    "versiculo": 28,
+    "trecho": "para salvação."
+  },
+  "recorte_sha256": "ccc2fee4d3191a75f09c23a2c814ab9c8b8734ed1e957771c05f8bf47e510f89",
+  "observacao": "O v. 28 e o último rodapé encontram-se na p. 285.",
+  "ocr_sha256": "145571563275686f4b34e95809e50290ba3d2458b4e1b013b6862fa1c97e95c3"
+}

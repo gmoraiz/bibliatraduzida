@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "nt-05.pdf",
+      "paginas": [
+        286,
+        295
+      ],
+      "sha256": "79a6eba02b4935cc796aaa1b900e73980d33c643ddfadc129f6d92f54fa53b9b"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Porque a Lei tendo a sombra"
+  },
+  "ultimo": {
+    "versiculo": 39,
+    "trecho": "senão da fé para lucro da alma."
+  },
+  "recorte_sha256": "a9f9a7d68beb01282989afcc473c773239eaeeab7ee8bf738b57d02d448c5ebe",
+  "observacao": "A p. 295 contém também a abertura de XI.",
+  "ocr_sha256": "add43318f6c4bd66c586ad5e633739882313f210cce45d3ed187cf5ec7935c86"
+}
