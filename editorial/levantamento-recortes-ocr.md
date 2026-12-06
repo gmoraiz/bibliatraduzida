@@ -19,6 +19,10 @@ Os 51 capítulos de Eclesiástico em inglês e em latim foram comparados com os 
 
 Em Esdras, os dez capítulos de cada edição portuguesa têm PDF e transcrição conferidos. Na original, foram feitos os nove recortes que faltavam e corrigido o limite final do capítulo 4. [OCR de 1950](pendencias/1950-esdras-livro-ocr.md) · [Recortes da original](pendencias/original-esdras-livro-recortes.md) · [OCR da original](pendencias/original-esdras-livro-ocr.md)
 
+Em Efésios, as duas edições portuguesas têm introdução, seis recortes e 155 versículos conferidos. Em 1950, foram recompostos os finais dos capítulos 1 e 4. Na original, foram preparados cinco recortes e recomposto o capítulo 4. Cinco rodapés da original trazem fotografias de letras danificadas. [1950](pendencias/1950-efesios-livro-ocr.md) · [Recortes da original](pendencias/original-efesios-livro-recortes.md) · [OCR da original](pendencias/original-efesios-livro-ocr.md)
+
+Os 155 versículos latinos de Efésios coincidem com o Wikisource, consideradas as marcações editoriais e o espaçamento. Na Douay-Rheims, o único desvio está depois de “Amen.” em 6:24, onde o JSON inclui dois rótulos de navegação. [Vulgata, revisão 147238](https://la.wikisource.org/w/index.php?title=Vulgata_Clementina/Pauli_Epistola_ad_Ephesios&oldid=147238) · [Pendência de 6:24 em inglês](pendencias/douay-rheims-efesios-6-24-navegacao.md)
+
 ## Recortes pendentes
 
 Os 12 volumes de 1950 e os 23 tomos da original estão disponíveis localmente. A tabela identifica os capítulos que precisam de um novo PDF. Cada cartão pede a conferência dos limites e das páginas no exemplar antes de aceitar o recorte.
@@ -29,7 +33,6 @@ Os 12 volumes de 1950 e os 23 tomos da original estão disponíveis localmente. 
 | Original | 2 Reis | [1–3, 5–25](pendencias/original-2-reis-livro-recortes.md) | 24 |
 | Original | 1 Crônicas | [1–29](pendencias/original-1-cronicas-livro-recortes.md) | 29 |
 | Original | 2 Crônicas | [1–36](pendencias/original-2-cronicas-livro-recortes.md) | 36 |
-| Original | Efésios | [1–3, 5–6](pendencias/original-efesios-livro-recortes.md) | 5 |
 | Original | Hebreus | [1–6, 8–10, 12–13](pendencias/original-hebreus-livro-recortes.md) | 11 |
 
 ## OCR pendente nos PDFs existentes
@@ -95,7 +98,7 @@ Na original, a liberação é por capítulo. Com o recorte e o OCR integral de 1
 | 1 Coríntios | — | [1–16](pendencias/original-1-corintios-livro-ocr.md) |
 | 2 Coríntios | — | [1–13](pendencias/original-2-corintios-livro-ocr.md) |
 | Gálatas | — | [1–6](pendencias/original-galatas-livro-ocr.md) |
-| Efésios | [1–6](pendencias/1950-efesios-livro-ocr.md) | [4](pendencias/original-efesios-livro-ocr.md) |
+| Efésios | [Concluído](pendencias/1950-efesios-livro-ocr.md) | [Concluído com restituições em cinco rodapés](pendencias/original-efesios-livro-ocr.md) |
 | Filipenses | [1–4](pendencias/ocr-filipenses-duas-edicoes.md) | [1–4](pendencias/ocr-filipenses-duas-edicoes.md) |
 | Colossenses | [1–4](pendencias/ocr-colossenses-duas-edicoes.md) | [1–4](pendencias/ocr-colossenses-duas-edicoes.md) |
 | 1 Tessalonicenses | [1–5](pendencias/ocr-1-tessalonicenses-duas-edicoes.md) | [1–5](pendencias/ocr-1-tessalonicenses-duas-edicoes.md) |

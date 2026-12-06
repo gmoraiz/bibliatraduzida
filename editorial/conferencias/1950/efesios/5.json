@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-12.pdf",
+      "paginas": [
+        84,
+        87
+      ],
+      "sha256": "c65ff1f969fba3477f9f1ce07cacb7ab5c6ea9f572775fd01166b5539422db45"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Sêde pois imitadores de Deus"
+  },
+  "ultimo": {
+    "versiculo": 33,
+    "trecho": "E a mulher reverencie a seu marido."
+  },
+  "recorte_sha256": "6742735bc18813c35168cb8a35b9c93188def7e5aec8c9648c9dae3c1d22f55d",
+  "observacao": "A p. 84 começa com 4:29–32. A nota (3) de 5:14 continua na p. 86. A nota (6) termina na p. 87.",
+  "ocr_sha256": "95728c8d338c31861aeda20b3f277ab9a71401f46a59f30c949d8c03e1f55dbc"
+}

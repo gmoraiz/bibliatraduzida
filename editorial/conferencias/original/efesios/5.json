@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "nt-04.pdf",
+      "paginas": [
+        312,
+        322
+      ],
+      "sha256": "5bafd42f94407ebccea498ea1758a3ec9f1fedfd91ba356475e3511d57734a5d"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Sede pois imitadores de Deos"
+  },
+  "ultimo": {
+    "versiculo": 33,
+    "trecho": "e a mulher reverencêe a seu marido."
+  },
+  "recorte_sha256": "50be321cc81c8fb5dedfa2954ee7f3b899e563e39c8168a6107725a99eb435e2",
+  "observacao": "A p. 312 é compartilhada com o cap. IV. O v. 33 continua na p. 322, antes do início do VI.",
+  "ocr_sha256": "ed02a6338991f4d688a38779c7ba32303f51e6dc9bfcd2e2229908f815dbbf18"
+}

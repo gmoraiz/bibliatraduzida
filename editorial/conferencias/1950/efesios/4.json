@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-12.pdf",
+      "paginas": [
+        80,
+        84
+      ],
+      "sha256": "c65ff1f969fba3477f9f1ce07cacb7ab5c6ea9f572775fd01166b5539422db45"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "E assim vos rogo eu"
+  },
+  "ultimo": {
+    "versiculo": 32,
+    "trecho": "como também Deus por Cristo vos perdoou."
+  },
+  "recorte_sha256": "35fe22c4fa17b943605547c5ecbdcca326a9e587608a900a11dbf8690f492a7a",
+  "observacao": "A p. 80 começa com 3:18–21. A p. 84 contém 4:29–32 antes de 5:1.",
+  "ocr_sha256": "35ced3d75dcfa765b7ad503604da67ac434b436e9b0d13160c06e241871f6fdc"
+}

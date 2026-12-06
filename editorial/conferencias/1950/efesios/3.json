@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-12.pdf",
+      "paginas": [
+        77,
+        80
+      ],
+      "sha256": "c65ff1f969fba3477f9f1ce07cacb7ab5c6ea9f572775fd01166b5539422db45"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Por esta causa eu, Paulo"
+  },
+  "ultimo": {
+    "versiculo": 21,
+    "trecho": "do século dos séculos: Amém."
+  },
+  "recorte_sha256": "18efbb40274bbe907fd3e22f79b4402c93115015fbf8dde6c704c03222b955ab",
+  "observacao": "A nota (3) continua da p. 77 para a 78, e a (5) da 78 para a 79. A p. 80 contém 3:18–21, a nota (7) e a abertura do cap. 4.",
+  "ocr_sha256": "8fd7cc29cfc2dfc3a79eeeacccaef98605f029c54bd253ad8aebd9fd5acb1a8c"
+}

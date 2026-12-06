@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "nt-04.pdf",
+      "paginas": [
+        298,
+        304
+      ],
+      "sha256": "5bafd42f94407ebccea498ea1758a3ec9f1fedfd91ba356475e3511d57734a5d"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "(a) Por esta causa eu Paulo"
+  },
+  "ultimo": {
+    "versiculo": 21,
+    "trecho": "do seculo dos seculos. Amen."
+  },
+  "recorte_sha256": "f19a4d80abb4134aed0889648f2393b560b437dc283fff61607991aa30f22bfa",
+  "observacao": "A nota superior na p. 298 encerra o capítulo II. A p. 304 contém o fim do III, o sumário do IV e 4:1. Em 3:5 (c), as pp. 299–300 trazem Gentio[s] e inneg[a]vel. Em 3:18 (g), a p. 303 traz Apo[s]tolo. As letras entre colchetes são conjecturais. As fotografias podem ser abertas no rodapé.",
+  "ocr_sha256": "25f34a279e193d86502b08ca08280ea6cf6cdcb4312748b8d057fddb16e2d791"
+}

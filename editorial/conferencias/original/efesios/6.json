@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "nt-04.pdf",
+      "paginas": [
+        322,
+        329
+      ],
+      "sha256": "5bafd42f94407ebccea498ea1758a3ec9f1fedfd91ba356475e3511d57734a5d"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Filhos, obedecei a vossos pais"
+  },
+  "ultimo": {
+    "versiculo": 24,
+    "trecho": "com toda a pureza. Amen."
+  },
+  "recorte_sha256": "649fd4bdb85a75b5abcbcaf13896c9ee518d2a4aa8a14126745d3507c266538b",
+  "observacao": "A p. 322 contém o fim de 5:33. A p. 329 traz 6:22–24 e a fórmula de encerramento. Em 6:12 (d), a citação latina na p. 325 traz colluc[t]atio. As letras entre colchetes são conjecturais. As fotografias podem ser abertas no rodapé.",
+  "ocr_sha256": "7b09e11f4dbc4c8336fde1d2d3463b0696f9a96e07e159d956f3d61f7878ee50"
+}

@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-12.pdf",
+      "paginas": [
+        71,
+        74
+      ],
+      "sha256": "c65ff1f969fba3477f9f1ce07cacb7ab5c6ea9f572775fd01166b5539422db45"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Paulo, Apóstolo de Jesus Cristo"
+  },
+  "ultimo": {
+    "versiculo": 23,
+    "trecho": "que cumpre tudo em tôdas as coisas."
+  },
+  "recorte_sha256": "7f3403f41c89a635eb71a42ea018a11bfaeb2d4cbb1500c3652900cd53d3613b",
+  "observacao": "A introdução ocupa as pp. 69–70. A p. 74 contém 1:22–23 antes de 2:1.",
+  "ocr_sha256": "79223b8ccb2652669ca33090052558e7c99b9811cc09ffb96cdafee2fd7ceed8"
+}

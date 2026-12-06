@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "nt-04.pdf",
+      "paginas": [
+        291,
+        297
+      ],
+      "sha256": "5bafd42f94407ebccea498ea1758a3ec9f1fedfd91ba356475e3511d57734a5d"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "(a) Elle he quem vos deo a vida"
+  },
+  "ultimo": {
+    "versiculo": 22,
+    "trecho": "pelo Espirito Santo."
+  },
+  "recorte_sha256": "1b8be721f4cf81a331787429e73e97ecf46d381496e45899b60eb214a13d5061",
+  "observacao": "A nota (h) de 2:22 continua na p. física 298 (impressa 270), abaixo do texto de 3:1, até “Versão Ethiopica. Pereira.”",
+  "ocr_sha256": "7b11301051eeca517da21680a3efc35300bd64e8375c01e552190bf1cdc52cb8"
+}

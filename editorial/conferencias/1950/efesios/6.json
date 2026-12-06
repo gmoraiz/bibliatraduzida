@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-12.pdf",
+      "paginas": [
+        88,
+        90
+      ],
+      "sha256": "c65ff1f969fba3477f9f1ce07cacb7ab5c6ea9f572775fd01166b5539422db45"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Filhos, obedecei a vossos pais"
+  },
+  "ultimo": {
+    "versiculo": 24,
+    "trecho": "com tôda a pureza. Amém."
+  },
+  "recorte_sha256": "ecdc90ca33fa4cc6c1598bfa06c6df18c85b52b0c2d946f25e08a6243b820fdb",
+  "observacao": "O v. 24 encerra o livro na p. 90. A p. 91 abre a introdução a Filipenses.",
+  "ocr_sha256": "ae555ff9b51a516881d3bebd47349e32f2ae1f0e51865a400a0c2daf95549f16"
+}

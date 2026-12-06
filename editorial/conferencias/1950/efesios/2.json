@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-12.pdf",
+      "paginas": [
+        74,
+        76
+      ],
+      "sha256": "c65ff1f969fba3477f9f1ce07cacb7ab5c6ea9f572775fd01166b5539422db45"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "E êle é quem vos deu a vida"
+  },
+  "ultimo": {
+    "versiculo": 22,
+    "trecho": "para morada de Deus pelo Espírito Santo. (3)"
+  },
+  "recorte_sha256": "de0e5fb4b62b14a6b85f6a9dbe9d39eaed8b38e83bf1356ea8d285649953bc8b",
+  "observacao": "A p. 74 começa com 1:22–23. A nota (3) de 2:22 termina na p. 76.",
+  "ocr_sha256": "6472b19224db6035dde98938d60ee08ad31e2d5948cd666d53242e868941d7d4"
+}
