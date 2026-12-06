@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "nt-01.pdf",
+      "paginas": [
+        152,
+        158
+      ],
+      "sha256": "5c578cbe8b8c47c952c808700d5ffb78a6f792df3dbc018046ac81884f0ac658"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Naquelle tempo (a) Herodes Tetrarca"
+  },
+  "ultimo": {
+    "versiculo": 36,
+    "trecho": "E todos os que o tocárão, ficárão sãos."
+  },
+  "recorte_sha256": "485536daddedd9600daabc1ef0047aec505395c9ef13ad392be9e41de0f89ed6",
+  "observacao": "Tomo I, pp. 128–134. A primeira página contém, antes das notas de Mt 14, o fim da nota (h) de Mt 13. Duas leituras do sumário, dos 36 versículos e de nove notas, com continuidade do rodapé (b) entre as pp. 128–129 e de (i) entre 132–133.",
+  "ocr_sha256": "b51b873e8946b5e3c5712817dbb81bdf170309c69bde6cd230fdec2e68ef6bc1"
+}

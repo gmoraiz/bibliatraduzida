@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "nt-01.pdf",
+      "paginas": [
+        203,
+        211
+      ],
+      "sha256": "5c578cbe8b8c47c952c808700d5ffb78a6f792df3dbc018046ac81884f0ac658"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "O Reino dos Ceos he semelhante a hum homem pai de familia"
+  },
+  "ultimo": {
+    "versiculo": 34,
+    "trecho": "e o forão seguindo."
+  },
+  "recorte_sha256": "3767fdeb1a565ac97106bb500ede927d62bd9cdbd3536b4346ea51c68bee64d2",
+  "observacao": "Tomo I, pp. 179–187. A p. 179 inclui o fim de Mt 19 e a p. 187 inclui o início de Mt 21. Duas leituras dos 34 versículos, do sumário e de dez rodapés. As notas (a), (b) e (h) estendem-se pelas pp. 179–180, 180–181 e 184–185, respectivamente.",
+  "ocr_sha256": "240c0412e24071bbc8c4d1b7a1d0d4ec8b2ea5847d8c82e69aaadb182d4846b4"
+}

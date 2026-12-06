@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-10.pdf",
+      "paginas": [
+        306,
+        314
+      ],
+      "sha256": "1a7e0919496db69575ac4dafd167334d4051368837a4d2e5a91670cf20bccda6"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "E no ano décimo quinto do império"
+  },
+  "ultimo": {
+    "versiculo": 38,
+    "trecho": "que foi criado por Deus."
+  },
+  "recorte_sha256": "a683459e6f20d3efe4985095cec924694ab211d357d2e33b1d7324b7879cf469",
+  "observacao": "A página 306 contém também o fim de Lc 2. A página 314 contém também o início de Lc 4.",
+  "ocr_sha256": "dc57865d3548355170dd3e2a01577a10d05dc5f8133f2ddd47e8ff00deca4e4a"
+}

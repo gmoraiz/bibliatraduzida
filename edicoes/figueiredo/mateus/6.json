@@ -1,20 +1,20 @@
 {
   "num": 6,
-  "sumario": "Como havemos de dar a esmola, e como havemos de orar. Do bom espírito do jejum. Que não devemos ajuntar tesouros, senão no Céu. Que o nosso ôlho deve ser simples. Que não podemos servir a dois senhores. Que não devemos inquietar-nos pelo que havemos de comer, ou vestir, ou pelo que há-de ser de nós.",
+  "sumario": "COMO HAVEMOS DE DAR A ESMOLA, E COMO HAVEMOS DE ORAR. DO BOM ESPÍRITO DO JEJUM. QUE NÃO DEVEMOS AJUNTAR TESOUROS, SENÃO NO CÉU. QUE O NOSSO ÔLHO DEVE SER SIMPLES. QUE NÃO PODEMOS SERVIR A DOIS SENHORES. QUE NÃO DEVEMOS INQUIETAR-NOS PELO QUE HAVEMOS DE COMER, OU VESTIR, OU PELO QUE HÁ-DE SER DE NÓS.",
   "versiculos": [
-    { "n": 1,  "texto": "Guardai-vos, não façais as vossas boas obras diante dos homens, com o fim de serdes vistos por êles: Doutra sorte não tereis a recompensa da mão de vosso Pai, que está nos Céus.", "nota": "fn6_1" },
+    { "n": 1,  "texto": "Guardai-vos, não façais as vossas boas obras diante dos homens, com o fim de serdes vistos por êles: Doutra sorte não tereis a recompensa da mão de vosso Pai, que está nos Céus. <sup data-nota=\"fn6_1\">(1)</sup>" },
     { "n": 2,  "texto": "Quando pois dás a esmola, não faças tocar a trombeta diante de ti, como praticam os hipócritas nas Sinagogas, e nas ruas, para serem honrados dos homens: Em verdade vos digo, que êles já receberam a sua recompensa." },
     { "n": 3,  "texto": "Mas quando dás a esmola, não saiba a tua esquerda o que faz a tua direita:" },
     { "n": 4,  "texto": "Para que a tua esmola fique escondida, e teu Pai, que vê o que tu fazes em secreto, ta pagará." },
     { "n": 5,  "texto": "E quando orais, não haveis de ser como os hipócritas, que gostam de orar em pé nas Sinagogas, e nos cantos das ruas, para serem vistos dos homens: Em verdade vos digo, que êles já receberam a sua recompensa." },
-    { "n": 6,  "texto": "Mas tu quando orares, entra no teu aposento, e, fechada a porta, ora a teu Pai em secreto: E teu Pai, que vê o que se passa em secreto, te dará a paga.", "nota": "fn6_2" },
+    { "n": 6,  "texto": "Mas tu quando orares, entra no teu aposento, e, fechada a porta, ora a teu Pai em secreto: E teu Pai, que vê o que se passa em secreto, te dará a paga. <sup data-nota=\"fn6_2\">(2)</sup>" },
     { "n": 7,  "texto": "E quando orais não faleis muito, como os gentios: Pois cuidam que pelo seu muito falar serão ouvidos." },
-    { "n": 8,  "texto": "Não queirais portanto parecer-vos com êles: Porque vosso Pai sabe o que vos é necessário, primeiro que vós lh'o peçais." },
-    { "n": 9,  "texto": "Assim pois é que vós haveis de orar: <span class='prophetic'>Padre nosso que estais nos Céus: Santificado seja o vosso nome.</span>" },
-    { "n": 10, "texto": "<span class='prophetic'>Venha a nós o vosso reino. Seja feita a vossa vontade, assim na terra, como no céu.</span>" },
-    { "n": 11, "texto": "<span class='prophetic'>O pão nosso, necessário à nossa subsistência, nos dai hoje.</span>", "nota": "fn6_3" },
-    { "n": 12, "texto": "<span class='prophetic'>E perdoai as nossas dívidas, assim como nós também perdoamos aos nossos devedores.</span>" },
-    { "n": 13, "texto": "<span class='prophetic'>E não nos deixeis cair em tentação. Mas livrai-nos do mal, amém.</span>" },
+    { "n": 8,  "texto": "Não queirais portanto parecer-vos com êles: Porque vosso Pai sabe o que vos é necessário, primeiro que vós lh’o peçais." },
+    { "n": 9,  "texto": "Assim pois é que vós haveis de orar: <em>Padre nosso que estais nos Céus: Santificado seja o vosso nome.</em>" },
+    { "n": 10, "texto": "<em>Venha a nós o vosso reino. Seja feita a vossa vontade, assim na terra, como no céu.</em>" },
+    { "n": 11, "texto": "<em>O pão nosso, necessário à nossa subsistência, nos dai hoje.</em> <sup data-nota=\"fn6_3\">(3)</sup>" },
+    { "n": 12, "texto": "<em>E perdoai as nossas dívidas, assim como nós também perdoamos aos nossos devedores.</em>" },
+    { "n": 13, "texto": "<em>E não nos deixeis cair em tentação. Mas livrai-nos do mal, amém.</em>" },
     { "n": 14, "texto": "Porque se vós perdoardes aos homens as ofensas que tendes dêles: Também vosso Pai celestial, vos perdoará os vossos pecados." },
     { "n": 15, "texto": "Mas se não perdoardes aos homens: Tampouco vosso Pai vos perdoará os vossos pecados." },
     { "n": 16, "texto": "E quando jejuais, não vos ponhais tristes como os hipócritas: Porque êles desfiguram os seus rostos, para fazer ver aos homens, que jejuam. Na verdade vos digo, que já receberam a sua recompensa." },
@@ -23,7 +23,7 @@
     { "n": 19, "texto": "Não queirais entesourar para vós tesouros na terra: Onde a ferrugem, e a traça os consome: E onde os ladrões os desenterram, e roubam." },
     { "n": 20, "texto": "Mas entesourai para vós tesouros no Céu: Onde não os consome a ferrugem, nem a traça, e onde os ladrões não os desenterram, nem roubam." },
     { "n": 21, "texto": "Porque onde está o teu tesouro, aí está também o teu coração." },
-    { "n": 22, "texto": "O teu ôlho é a luz do teu corpo. Se o teu ôlho fôr simples: Todo o teu corpo será luminoso.", "nota": "fn6_4" },
+    { "n": 22, "texto": "O teu ôlho é a luz do teu corpo. Se o teu ôlho fôr simples: Todo o teu corpo será luminoso. <sup data-nota=\"fn6_4\">(4)</sup>" },
     { "n": 23, "texto": "Mas se o teu ôlho for mau: Todo o teu corpo estará em trevas. Se pois a luz, que em ti há, são trevas: Quão grandes não serão essas mesmas trevas?" },
     { "n": 24, "texto": "Ninguém pode servir a dois senhores: Porque ou há de aborrecer um, e amar outro: Ou há de acomodar-se a êste, e desprezar aquêle. Não podeis servir a Deus, e às riquezas." },
     { "n": 25, "texto": "Portanto vos digo, não andeis cuidadosos da vossa vida, que comereis, nem para o vosso corpo, que vestireis. Não é mais a alma que a comida? E o corpo mais que o vestido?" },
@@ -39,19 +39,19 @@
   ],
   "notas": {
     "fn6_1": {
-      "rotulo": "Guardai-vos",
-      "texto": "GUARDAI-VOS — Condena-se aqui a hipocrisia e a vaidade na prática das obras meritórias."
+      "rotulo": "(1)",
+      "texto": "GUARDAI-VOS. — Condena-se aqui a hipocrisia e a vaidade na prática das obras meritórias."
     },
     "fn6_2": {
-      "rotulo": "no teu aposento",
+      "rotulo": "(2)",
       "texto": "ENTRA NO TEU APOSENTO — Jesus Cristo não proíbe as ações públicas, que se fazem nas assembléias dos fiéis, pois que Êle mesmo diz que estará no meio de dois ou três que se reunam para orar em seu nome, mas quer que nas orações particulares e, de simples devoção cada um se retire para rezar com mais recolhimento e evitar qualquer ostentação. Também não condena as longas súplicas, pois orou de dia e de noite; protesta ùnicamente contra o abuso que cometiam os judeus imitando os pagãos, que julgavam tornar os deuses propícios falando muito durante a oração."
     },
     "fn6_3": {
-      "rotulo": "necessário à nossa subsistência",
-      "texto": "NECESSÁRIO À NOSSA SUBSISTÊNCIA — Seguimos a tradução de Glaire: Donnez-nous aujourd'hui le pain nécessaire à notre subsistance, 19-2."
+      "rotulo": "(3)",
+      "texto": "NECESSÁRIO À NOSSA SUBSISTÊNCIA — Seguimos a tradução de Glaire <strong>Donnez-nous aujourd’hui le pain necessaire à notre subsistance</strong>, 19-2."
     },
     "fn6_4": {
-      "rotulo": "o teu ôlho",
+      "rotulo": "(4)",
       "texto": "O TEU ÔLHO — Pelo ôlho entende Santo Agostinho, com êle Santo Izidoro, a intenção com que obramos; pelo corpo as obras que fazemos. E chama-se ôlho simples o que é de todo puro e limpo."
     }
   }

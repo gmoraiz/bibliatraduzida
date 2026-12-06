@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "nt-02.pdf",
+      "paginas": [
+        197,
+        204
+      ],
+      "sha256": "f95d451eaff14c75178e72b031626ea5304bf88ca6e1a90b9b3faaf54ac8a118"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "E Disse Jesus a seus Discipulos"
+  },
+  "ultimo": {
+    "versiculo": 37,
+    "trecho": "ajuntar-se-hão alli tambem as aguias."
+  },
+  "recorte_sha256": "60fbbe35cf74a2e84e5ca5e933c17f4d8bf208006fd594c10bc83bc2017c7b70",
+  "observacao": "Tomo II do Novo Testamento, páginas físicas 197–204 (impressas 183–190). A primeira página contém também o final de Lucas 16.",
+  "ocr_sha256": "7acdab37487c219b54f49b2ad2a5c710a462986f85c256772343177ad3bb8da1"
+}

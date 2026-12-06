@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-10.pdf",
+      "paginas": [
+        343,
+        350
+      ],
+      "sha256": "1a7e0919496db69575ac4dafd167334d4051368837a4d2e5a91670cf20bccda6"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Tendo porém Jesus convocado os doze Apóstolos"
+  },
+  "ultimo": {
+    "versiculo": 62,
+    "trecho": "é apto para o Reino de Deus."
+  },
+  "recorte_sha256": "dba08a0a109a818ec80c5b1875f3cdbda5fd7855d73a4296cd9bfe1dcf93c555",
+  "observacao": "A página 343 contém também o fim de Lc 8. A página 350 contém também o início de Lc 10. A nota (6) de Lc 9:59 termina no rodapé da página suplementar 351 do volume X.",
+  "ocr_sha256": "c1f325913969bc6622340085cedbc08391f63d673b6301757ace6468e50aec8c"
+}

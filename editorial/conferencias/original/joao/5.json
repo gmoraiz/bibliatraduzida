@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "nt-02.pdf",
+      "paginas": [
+        320,
+        332
+      ],
+      "sha256": "f95d451eaff14c75178e72b031626ea5304bf88ca6e1a90b9b3faaf54ac8a118"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Depois disto (a) era"
+  },
+  "ultimo": {
+    "versiculo": 47,
+    "trecho": "ás minhas palavras?"
+  },
+  "recorte_sha256": "fe5f062b828ba6fb8d59757366006f8506121adc7388609edaa74b036978c655",
+  "observacao": "Tomo II, folhas impressas 306–318. A primeira página também contém o final de João 4. A última página também contém o começo de João 6. As leituras conjecturais e as fotografias estão registradas no cartão original-joao-5-falhas-de-tinta.",
+  "ocr_sha256": "af4e3f931dda8f2f6e5bde2d51766253f795b2cba241a7b8dd9ae11924fd5f42"
+}

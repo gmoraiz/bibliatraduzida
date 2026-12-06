@@ -1,0 +1,22 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-10.pdf",
+      "paginas": [
+        331,
+        336
+      ],
+      "sha256": "1a7e0919496db69575ac4dafd167334d4051368837a4d2e5a91670cf20bccda6"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "E depois que Jesus acabou de fazer soar"
+  },
+  "ultimo": {
+    "versiculo": 50,
+    "trecho": "Vai-te em paz. (5)"
+  },
+  "recorte_sha256": "8adf87b89780da62a2b342ef186a81fccc9b76ebadbe483873d8782409f86058",
+  "ocr_sha256": "c3af439ceaf7fd9991b8a3803368e9eaeba5cd632a7609d5bb89caea26d391d7"
+}

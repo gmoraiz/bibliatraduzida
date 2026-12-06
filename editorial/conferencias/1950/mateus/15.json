@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-10.pdf",
+      "paginas": [
+        98,
+        103
+      ],
+      "sha256": "1a7e0919496db69575ac4dafd167334d4051368837a4d2e5a91670cf20bccda6"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Então chegaram a êle uns escribas"
+  },
+  "ultimo": {
+    "versiculo": 39,
+    "trecho": "e passou os limites de Magedan. (14)"
+  },
+  "recorte_sha256": "5e5f3a91fa28bfc029902c0d471914b780fcd4c7cf0965ad9aeafd6e39b0dfd1",
+  "observacao": "A p. 98 contém também o fim de Mt 14. Páginas comparadas integralmente e em sequência com o volume X. Duas leituras dos 39 versículos, do sumário e das catorze notas, incluindo a forma impressa “dias proihidos” na nota (6).",
+  "ocr_sha256": "f9b06e24eadc9e14eef7499d1a660dd494ddce19266aa594ebe1e1f64d4a5752"
+}

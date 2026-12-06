@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "nt-01.pdf",
+      "paginas": [
+        52,
+        57
+      ],
+      "sha256": "5c578cbe8b8c47c952c808700d5ffb78a6f792df3dbc018046ac81884f0ac658"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Então foi levado Jesus pelo Espirito"
+  },
+  "ultimo": {
+    "versiculo": 25,
+    "trecho": "e de Judéa, e dalém do Jordão."
+  },
+  "recorte_sha256": "12349b00baffddf47e2be0f007c0737a47ba0e0e11cb15fe88a970f581b87dc4",
+  "observacao": "Tomo I, pp. impressas 28–33. A nota (d) de Mt 4:24 continua na p. impressa 34, física 58, no recorte de Mt 5, p. 2. Duas leituras do sumário, dos 25 versículos, das três referências marginais e das quatro notas, incluindo a continuação da última na p. 34. A mancha na margem da p. 29 acima de Mt 4:4 corresponde à transparência da referência a Deuter. VI. 13. no verso da folha.",
+  "ocr_sha256": "993bb187b76be4c2dc2f1a250d90cce2395e36895c0305258fb31214c4dcc6bd"
+}

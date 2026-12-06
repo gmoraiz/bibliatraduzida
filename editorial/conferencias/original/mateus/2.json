@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "nt-01.pdf",
+      "paginas": [
+        40,
+        46
+      ],
+      "sha256": "5c578cbe8b8c47c952c808700d5ffb78a6f792df3dbc018046ac81884f0ac658"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Tendo pois nascido Jesus (a) em Belém"
+  },
+  "ultimo": {
+    "versiculo": 23,
+    "trecho": "Que será chamado (f) Nazareno."
+  },
+  "recorte_sha256": "771dd97bdfb136995ce94d2218c85c430ae1332ebb337be5f89411327342132c",
+  "observacao": "Tomo I, pp. impressas 16–22. A nota (b) continua na p. 17, (d) na p. 18 e (e) na p. 21. A nota (f) segue a abertura de Mt 3 na p. 22. Duas leituras do sumário, dos 23 versículos, seis notas (a) a (f) e três paralelos à margem. A nota (e) sobre Raquel continua na p. impressa 21.",
+  "ocr_sha256": "d7a6f08af93332b33db136cdaa1b060b358e56b838ffd135de5288bed95c13df"
+}

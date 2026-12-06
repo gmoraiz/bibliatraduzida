@@ -1,77 +1,318 @@
 {
   "num": 8,
-  "sumario": "O caso da mulher adúltera. Prediz o Senhor aos judeus a sua impenitência final. Quais são os seus verdadeiros discípulos. Os judeus não são filhos de Deus, nem de Abraão, mas do diabo. Dobram êles as blasfêmias contra Jesus. Abraão desejou vê-lo. Êle era antes de Abraão. Querem-no apedrejar os judeus.",
+  "sumario": "O CASO DA MULHER ADÚLTERA. PREDIZ O SENHOR AOS JUDEUS A SUA IMPENITÊNCIA FINAL. QUAIS SÃO OS SEUS VERDADEIROS DISCÍPULOS. OS JUDEUS NÃO SÃO FILHOS DE DEUS, NEM DE ABRAÃO, MAS DO DIABO. DOBRAM ÊLES AS BLASFÊMIAS CONTRA JESUS. ABRAÃO DESEJOU VÊ-LO E NÃO O VIU. ÊLE ERA ANTES DE ABRAÃO. QUEREM-NO APEDREJAR OS JUDEUS.",
   "versiculos": [
-    { "n": 1, "texto": "E Jesus foi para o monte das Oliveiras." },
-    { "n": 2, "texto": "E ao romper da manhã tornou para o templo, e todo o povo veio ter com êle, e assentado os ensinava." },
-    { "n": 3, "texto": "Então lhe trouxeram os escribas e os fariseus uma mulher que fôra apanhada em adultério, e a puseram no meio," },
-    { "n": 4, "texto": "E lhe disseram: Mestre, esta mulher foi agora mesmo apanhada em adultério." },
-    { "n": 5, "texto": "E Moisés na lei mandou-nos apedrejar a estas tais. Que dizes tu logo?", "nota": "fn8_1" },
-    { "n": 6, "texto": "Diziam pois isto os judeus tentando-o, para o poderem acusar. Porém Jesus abaixando-se, pôs-se a escrever com o dedo na terra.", "nota": "fn8_2" },
-    { "n": 7, "texto": "E como êles perseveravam em fazer-lhe perguntas, ergueu-se Jesus e disse-lhes: O que de vós outros está sem pecado, seja o primeiro que a apedreje." },
-    { "n": 8, "texto": "E tornando a abaixar-se, escrevia na terra." },
-    { "n": 9, "texto": "Mas êles ouvindo-o, foram saindo um a um, sendo os mais velhos os primeiros: E ficou só Jesus, e a mulher que estava no meio em pé." },
-    { "n": 10, "texto": "Então ergueu-se Jesus, e disse-lhe: Mulher, onde estão os que te acusavam? Ninguém te condenou?" },
-    { "n": 11, "texto": "Respondeu ela: Ninguém, Senhor: Então disse Jesus: Nem eu tão pouco te condenarei: Vai e não peques mais.", "nota": "fn8_3" },
-    { "n": 12, "texto": "E outra vez lhes falou Jesus, dizendo: Eu sou a luz do mundo: O que me segue, não anda em trevas, mas terá o lume da vida.", "nota": "fn8_4" },
-    { "n": 13, "texto": "E os fariseus lhe disseram: Tu és o que dás testemunho de ti mesmo: Assim o teu testemunho não é verdadeiro." },
-    { "n": 14, "texto": "Respondeu Jesus, e disse-lhe: Ainda que eu mesmo sou o que dou testemunho de mim, o meu testemunho é verdadeiro: Porque sei donde vim e para onde vou: Mas vós não sabeis donde eu venho, nem para onde vou." },
-    { "n": 15, "texto": "Vós julgais segundo a carne: Eu a ninguém julgo:" },
-    { "n": 16, "texto": "E se eu julgo a alguém, o meu juízo é verdadeiro, porque eu não sou só: Mas eu e o Pai, que me enviou." },
-    { "n": 17, "texto": "E na vossa mesma lei está escrito que o testemunho de duas pessoas é verdadeiro." },
-    { "n": 18, "texto": "Ora, eu sou o que dou testemunho de mim mesmo: E meu Pai, que me enviou, também dá testemunho de mim." },
-    { "n": 19, "texto": "Perguntaram-lhe êles então: Onde está teu Pai? Respondeu-lhes Jesus: Vós não me conheceis a mim, nem a meu Pai: Se me conhecêsseis a mim, certamente conheceríeis também a meu Pai.", "nota": "fn8_5" },
-    { "n": 20, "texto": "Estas palavras disse Jesus, ensinando no templo no lugar do gazofilácio: E ninguém o prendeu, porque não era ainda chegada a sua hora." },
-    { "n": 21, "texto": "E em outra ocasião lhes disse Jesus: Eu retiro-me, e vós me buscareis e morrereis no vosso pecado. Para onde eu vou não podeis vós vir.", "nota": "fn8_6" },
-    { "n": 22, "texto": "Diziam pois os judeus: Será que êle se mate a si mesmo, pois diz: Para onde eu vou, não podeis vós vir?" },
-    { "n": 23, "texto": "Mas Jesus lhes respondia: Vós sois cá de baixo, e eu sou lá de cima. Vós sois dêste mundo, e eu não sou dêste mundo." },
-    { "n": 24, "texto": "Por isso eu vos disse, que morrereis nos vossos pecados: Porque se não crerdes em quem eu sou, morrereis no vosso pecado." },
-    { "n": 25, "texto": "Perguntaram-lhe pois êles: Quem és tu? Respondeu-lhes Jesus: Eu sou o princípio, o mesmo que vos falo." },
-    { "n": 26, "texto": "Muitas coisas são as que tenho que vos dizer, e de que vos condenar: Mas o que me enviou é verdadeiro: E eu o que digo no mundo é o que dêle aprendi." },
-    { "n": 27, "texto": "E não conheceram os judeus que êle dizia que Deus era seu Pai." },
-    { "n": 28, "texto": "Disse-lhes pois Jesus: Quando vós tiverdes levantado o Filho do homem, então conhecereis quem eu sou, e que nada faço de mim mesmo, mas que como o Pai me ensinou, assim falo:" },
-    { "n": 29, "texto": "E o que me enviou, está comigo, e não me deixou só: Porque eu sempre faço o que é do seu agrado." },
-    { "n": 30, "texto": "Ao tempo que Jesus dizia estas palavras, creram muitos nêle." },
-    { "n": 31, "texto": "Pelo que dizia Jesus aos judeus que nêle creram: Se vós permanecerdes na minha palavra, sereis verdadeiramente meus discípulos:" },
-    { "n": 32, "texto": "E conhecereis a verdade, e a verdade vos livrará." },
-    { "n": 33, "texto": "Responderam-lhe êles: Nós somos descendentes de Abraão, e em nenhum tempo fomos escravos de alguém; como dizes tu: Que viremos a ser livres?" },
-    { "n": 34, "texto": "Respondeu-lhes Jesus: Em verdade, em verdade vos digo: Que todo o que comete pecado, é escravo do pecado:", "nota": "fn8_7" },
-    { "n": 35, "texto": "Ora, o escravo não fica para sempre na casa, mas o Filho fica nela para sempre:" },
-    { "n": 36, "texto": "Assim que se o Filho vos livrar, sereis verdadeiramente livres." },
-    { "n": 37, "texto": "Eu bem sei que sois filhos de Abraão, mas vós quereis me dar a morte, porque a minha palavra não cabe em vós." },
-    { "n": 38, "texto": "Eu falo o que vi em meu Pai: E vós fazeis o que vistes em vosso pai." },
-    { "n": 39, "texto": "Responderam êles, e disseram-lhe: Nosso pai é Abraão. Disse-lhes Jesus: Se sois filhos de Abraão, fazei obras de Abraão.", "nota": "fn8_8" },
-    { "n": 40, "texto": "Mas vós atualmente procurais tirar-me a vida, a mim que sou um homem que vos falei a verdade, que ouvi de Deus: Isto é o que Abraão nunca fez." },
-    { "n": 41, "texto": "Vós fazeis as obras de vosso pai. E êles lhe disseram: Nós não somos nascidos da impureza; um pai temos que é Deus." },
-    { "n": 42, "texto": "Respondeu-lhes pois Jesus: Se Deus fosse vosso pai, vós certamente me amaríeis: Porque eu saí de Deus, e vim, porque não vim de mim mesmo, mas êle foi quem me enviou." },
-    { "n": 43, "texto": "Por que não conheceis vós a minha fala? É porque não podeis ouvir a minha palavra." },
-    { "n": 44, "texto": "Vós sois filhos do diabo, e quereis cumprir os desejos de vosso pai; êle era homicida desde o princípio, e não permaneceu na verdade, porque a verdade não está nêle: Quando êle diz a mentira, fala do que lhe é próprio, porque é mentiroso, e pai da mentira.", "nota": "fn8_9" },
-    { "n": 45, "texto": "Mas ainda que eu vos digo a verdade, vós não me credes." },
-    { "n": 46, "texto": "Qual de vós me argüirá de pecado? Se eu vos digo a verdade, por que não me credes?" },
-    { "n": 47, "texto": "O que é de Deus, ouve as palavras de Deus. Por isso vós não as ouvis, porque não sois de Deus." },
-    { "n": 48, "texto": "Responderam então os judeus, e disseram-lhe: Não dizemos nós bem, que tu és um samaritano, e que tens demônio?" },
-    { "n": 49, "texto": "Respondeu-lhes Jesus: Eu não tenho demônio, mas dou honra a meu Pai, e vós a mim desonrastes-me." },
-    { "n": 50, "texto": "E eu não busco a minha glória: Outro é o que a buscará, e que fará justiça." },
-    { "n": 51, "texto": "Em verdade, em verdade vos digo: Que se alguém guardar a minha palavra, não verá a morte eternamente." },
-    { "n": 52, "texto": "Disseram-lhe pois os judeus: Agora é que conhecemos que estás possesso do demônio. Abraão morreu, e os profetas morreram, e tu dizes: Se alguém guardar a minha palavra, não provará a morte eternamente." },
-    { "n": 53, "texto": "Acaso és tu maior do que o nosso pai Abraão que morreu? E do que os profetas, que também morreram? Quem te fazes tu ser?" },
-    { "n": 54, "texto": "Respondeu Jesus: Se eu glorifico a mim mesmo, não é nada a minha glória: Meu Pai é que me glorifica, aquele que vós dizeis que é vosso Deus." },
-    { "n": 55, "texto": "E entretanto vós não o tendes conhecido: Mas eu conheço-o: E se disser que o não conheço, serei como vós mentiroso. Mas eu conheço-o, e guardo a sua palavra." },
-    { "n": 56, "texto": "Vosso pai Abraão desejou ansiosamente ver o meu dia: Viu-o, e ficou cheio de gôzo.", "nota": "fn8_10" },
-    { "n": 57, "texto": "Disseram-lhe por isso os judeus: Tu ainda não tens cinquenta anos, e viste a Abraão?" },
-    { "n": 58, "texto": "Respondeu-lhes Jesus: Em verdade, em verdade vos digo, que antes que Abraão fosse feito, sou eu." },
-    { "n": 59, "texto": "Então pegaram os judeus em pedras para lhe atirarem: Mas Jesus encobriu-se, e saiu do Templo." }
+    {
+      "n": 1,
+      "texto": "Entretanto foi Jesus para o monte das Oliveiras."
+    },
+    {
+      "n": 2,
+      "texto": "E ao romper da manhã tornou para o templo, e todo o povo veio ter com êle, e assentado os ensinava."
+    },
+    {
+      "n": 3,
+      "texto": "Então lhe trouxeram os escribas e os fariseus uma mulher que fôra apanhada em adultério e a puseram no meio."
+    },
+    {
+      "n": 4,
+      "texto": "E lhe disseram: Mestre, esta mulher foi agora mesmo apanhada em adultério."
+    },
+    {
+      "n": 5,
+      "texto": "E Moisés na lei mandou-nos apedrejar a estas tais. Que dizes tu logo?"
+    },
+    {
+      "n": 6,
+      "texto": "Diziam pois isto os judeus tentando-o, para o poderem acusar. Porém Jesus abaixando-se, pôs-se a escrever com o dedo na terra. <sup data-nota=\"fn8_1\">(1)</sup>"
+    },
+    {
+      "n": 7,
+      "texto": "E como êles perseveravam em fazer-lhe perguntas, ergueu-se Jesus e disse-lhes: O que de vós outros está sem pecado, seja o primeiro que a apedreje. <sup data-nota=\"fn8_2\">(2)</sup>"
+    },
+    {
+      "n": 8,
+      "texto": "E tornando a abaixar-se, escrevia na terra."
+    },
+    {
+      "n": 9,
+      "texto": "Mas êles ouvindo-o, foram saindo um a um, sendo os mais velhos os primeiros: E ficou só Jesus, e a mulher, que estava no meio em pé."
+    },
+    {
+      "n": 10,
+      "texto": "Então ergueu-se Jesus, e disse-lhe: Mulher, onde estão os que te acusavam? Ninguém te condenou?"
+    },
+    {
+      "n": 11,
+      "texto": "Respondeu ela: Ninguém, Senhor: Então disse Jesus: Nem eu tão pouco te condenarei: Vai e não peques mais."
+    },
+    {
+      "n": 12,
+      "texto": "E outra vez lhes falou Jesus, dizendo: Eu sou a luz do mundo: O que me segue não anda em trevas, mas terá o lume da vida."
+    },
+    {
+      "n": 13,
+      "texto": "E os fariseus lhe disseram: Tu és o que dás testemunho de ti mesmo: Assim o teu testemunho não é verdadeiro."
+    },
+    {
+      "n": 14,
+      "texto": "Respondeu Jesus, e disse-lhe: Ainda que eu mesmo sou o que dou testemunho de mim, o meu testemunho é verdadeiro: Porque sei donde vim e para onde vou: Mas vós não sabeis donde eu venho, nem para onde vou."
+    },
+    {
+      "n": 15,
+      "texto": "Vós julgais segundo a carne: Eu a ninguém julgo: <sup data-nota=\"fn8_3\">(3)</sup>"
+    },
+    {
+      "n": 16,
+      "texto": "E se eu julgo a alguém, o meu juizo é verdadeiro, porque eu não sou só: Mas eu e o Pai, que me enviou."
+    },
+    {
+      "n": 17,
+      "texto": "E na vossa mesma lei está escrito que o testemunho de duas pessoas é verdadeiro."
+    },
+    {
+      "n": 18,
+      "texto": "Ora, eu sou o que dou testemunho de mim mesmo: E meu Pai, que me enviou, também dá testemunho de mim."
+    },
+    {
+      "n": 19,
+      "texto": "Perguntaram-lhe êles então: Onde está teu Pai? Respondeu-lhes Jesus: Vós não me conheceis a mim, nem a meu Pai: Se me conhecêsseis a mim, certamente conheceríeis também a meu Pai."
+    },
+    {
+      "n": 20,
+      "texto": "Estas palavras disse Jesus, ensinando no templo no lugar do gazofilácio: E ninguém o prendeu, porque não era ainda chegada a sua hora."
+    },
+    {
+      "n": 21,
+      "texto": "E em outra ocasião lhes disse Jesus: Eu retiro-me, e vós me buscareis e morrereis no vosso pecado. Para onde eu vou não podeis vós vir."
+    },
+    {
+      "n": 22,
+      "texto": "Diziam pois os judeus: Será que êle se mate a si mesmo, pois diz: Para onde eu vou, não podeis vós vir?"
+    },
+    {
+      "n": 23,
+      "texto": "Mas Jesus lhes respondia: Vós sois cá de baixo, e eu sou lá de cima. Vós sois dêste mundo, e eu não sou dêste mundo."
+    },
+    {
+      "n": 24,
+      "texto": "Por isso eu vos disse, que morreríeis nos vossos pecados: Porque se não crerdes em quem eu sou, morrereis no vosso pecado."
+    },
+    {
+      "n": 25,
+      "texto": "Perguntaram-lhe pois êles: Quem és tu? Respondeu-lhes Jesus: Eu sou o princípio, o mesmo que vos falo. <sup data-nota=\"fn8_4\">(4)</sup>"
+    },
+    {
+      "n": 26,
+      "texto": "Muitas coisas são as que tenho que vos dizer, e de que vos condenar: Mas o que me enviou é verdadeiro: E eu o que digo no mundo é o que dêle aprendi."
+    },
+    {
+      "n": 27,
+      "texto": "E não conheceram os judeus que êle dizi[a] <sup data-nota=\"ed8_27\">[ed.]</sup> que Deus era seu Pai."
+    },
+    {
+      "n": 28,
+      "texto": "Disse-lhes pois Jesus: Quando vós tiverd[e]s <sup data-nota=\"ed8_28\">[ed.]</sup> levantado o Filho do homem, então conhecereis quem eu sou, e que nada faço de mim mesmo, mas que como o Pai me ensinou, assim falo: <sup data-nota=\"fn8_5\">(5)</sup>"
+    },
+    {
+      "n": 29,
+      "texto": "E o que me enviou, está comigo, e não me deixou só: Porque eu sempre faço o que é do seu agrado."
+    },
+    {
+      "n": 30,
+      "texto": "Ao tempo que Jesus dizia estas palavras, creram muitos nele."
+    },
+    {
+      "n": 31,
+      "texto": "Pelo que dizia Jesus aos judeus que nele creram: Se vós permanecerdes na minha palavra, sereis verdadeiramente meus discípulos:"
+    },
+    {
+      "n": 32,
+      "texto": "E conhecereis a verdade, e a verdade vos livrará."
+    },
+    {
+      "n": 33,
+      "texto": "Responderam-lhe êles: Nós somos descendentes de Abraão, e em nenhum tempo fomos escravos de alguém; como dizes tu: Que viremos a ser livres? <sup data-nota=\"fn8_6\">(6)</sup>"
+    },
+    {
+      "n": 34,
+      "texto": "Respondeu-lhes Jesus: Em verdade, em verdade vos digo: Que todo o que comete pecado, é escravo do pecado:"
+    },
+    {
+      "n": 35,
+      "texto": "Ora, o escravo não fica para sempre na casa, mas o Filho fica nela para sempre:"
+    },
+    {
+      "n": 36,
+      "texto": "Assim que se o Filho vos livrar, sereis verdadeiramente livres."
+    },
+    {
+      "n": 37,
+      "texto": "Eu bem sei que sois filhos de Abraão, mas vós quereis me dar a morte, porque a minha palavra não cabe em vós."
+    },
+    {
+      "n": 38,
+      "texto": "Eu falo o que vi em meu Pai: E vós fazeis o que vistes em vosso pai. <sup data-nota=\"fn8_7\">(7)</sup>"
+    },
+    {
+      "n": 39,
+      "texto": "Responderam êles, e disseram-lhe: Nosso pai é Abraão. Disse-lhes Jesus: Se sois filhos de Abraão, fazei obras de Abraão."
+    },
+    {
+      "n": 40,
+      "texto": "Mas vós atualmente procurais tirar-me a vida, a mim que sou um homem que vos falei a verdade, que ouvi de Deus: Isto é o que Abraão nunca fez."
+    },
+    {
+      "n": 41,
+      "texto": "Vós fazeis as obras de vosso pai. E êles lhe disseram: Nós não somos nascidos da impureza; um pai temos que é Deus. <sup data-nota=\"fn8_8\">(8)</sup>"
+    },
+    {
+      "n": 42,
+      "texto": "Respondeu-lhes pois Jesus: Se Deus fosse vosso pai, vós certamente me amaríeis: Porque eu saí de Deus, e vim, porque não vim de mim mesmo, mas êle foi quem me enviou."
+    },
+    {
+      "n": 43,
+      "texto": "Por que não conheceis vós a minha fala? E’ porque não podeis ouvir a minha palavra."
+    },
+    {
+      "n": 44,
+      "texto": "Vós sois filhos do diabo, e quereis cumprir os desejos de vosso pai; êle era homicida desde o princípio, e não permaneceu na verdade, porque a verdade não está nele: Quando êle diz a mentira, fala do que lhe é próprio, porque é mentiroso, e pai da mentira."
+    },
+    {
+      "n": 45,
+      "texto": "Mas ainda que eu vos digo a verdade, vós não me credes."
+    },
+    {
+      "n": 46,
+      "texto": "Qual de vós me arguirá de pecado? Se eu vos digo a verdade, por que não me credes?"
+    },
+    {
+      "n": 47,
+      "texto": "O que é de Deus, ouve as palavras de Deus. Por isso vós não as ouvis, porque não sois de Deus."
+    },
+    {
+      "n": 48,
+      "texto": "Responderam então os judeus, e disseram-lhe: Não dizemos nós bem, que tu és um samaritano, e que tens demônio?"
+    },
+    {
+      "n": 49,
+      "texto": "Respondeu-lhes Jesus: Eu não tenho demônio, mas dou honra a meu Pai, e vós a mim desonrastes-me."
+    },
+    {
+      "n": 50,
+      "texto": "E eu não busco a minha glória: Outro é o que a buscará, e que fará justiça."
+    },
+    {
+      "n": 51,
+      "texto": "Em verdade, em verdade vos digo: Que se alguém guardar a minha palavra, não verá a morte eternamente."
+    },
+    {
+      "n": 52,
+      "texto": "Disseram-lhe pois os judeus: Agora é que conhecemos que estás possesso do demônio. Abraão morreu, e os profetas morreram, e tu dizes: Se alguém guardar a minha palavra, não provará a morte eternamente."
+    },
+    {
+      "n": 53,
+      "texto": "Acaso és tu maior do que o nosso pai Abraão que morreu? E do que os profetas, que também morreram? Quem te fazes tu ser?"
+    },
+    {
+      "n": 54,
+      "texto": "Respondeu Jesus: Se eu glorifico a mim mesmo, não é nada a minha glória: Meu Pai é que me glorifica, aquele que vós dizeis que é vosso Deus."
+    },
+    {
+      "n": 55,
+      "texto": "E entretanto vós não o tendes conhecido: Mas eu conheço-o: E se disser que o não conheço, serei como vós mentiroso. Mas eu conheço-o, e guardo a sua palavra."
+    },
+    {
+      "n": 56,
+      "texto": "Vosso pai Abraão desejou ansiosamente ver o meu dia: Viu-o, e ficou cheio de gôzo. <sup data-nota=\"fn8_9\">(9)</sup>"
+    },
+    {
+      "n": 57,
+      "texto": "Disseram-lhe por isso os judeus: Tu ainda não tens cinquenta anos, e viste a Abraão?"
+    },
+    {
+      "n": 58,
+      "texto": "Respondeu-lhes Jesus: Em verdade, em verdade vos digo, que antes que Abraão fosse feito, sou eu. <sup data-nota=\"fn8_10\">(10)</sup>"
+    },
+    {
+      "n": 59,
+      "texto": "Então pegaram os judeus em pedras para lhe atirarem: Mas Jesus encobriu-se, e saiu do Templo."
+    }
   ],
   "notas": {
-    "fn8_1": { "rotulo": "Moisés na lei mandou-nos apedrejar", "texto": "Cfr. <em>Lv</em> 20, 10; <em>Dt</em> 22, 22. Os fariseus queriam colher Jesus em contradição: se mandasse soltar a mulher, acusavam-no de desprezar a Lei; se mandasse apedrejá-la, davam-no às autoridades romanas, que tinham tirado aos judeus o direito de vida e morte." },
-    "fn8_2": { "rotulo": "Escrevia com o dedo na terra", "texto": "Não se sabe o que escrevia. Alguns Padres entendem que escrevia os pecados dos acusadores." },
-    "fn8_3": { "rotulo": "Nem eu tão pouco te condenarei", "texto": "Jesus não veio para julgar mas para salvar; não excusa o pecado, mas perdoa-o com a condição de não pecar mais." },
-    "fn8_4": { "rotulo": "Eu sou a luz do mundo", "texto": "Jesus é a luz espiritual que ilumina os homens; os que o seguem não caminham nas trevas da ignorância e do pecado." },
-    "fn8_5": { "rotulo": "Onde está teu Pai", "texto": "Os judeus perguntam ironicamente onde está o Pai de Jesus, uma vez que êle alegava o testemunho do Pai. Jesus responde que não o conhecem, nem a Ele nem ao Pai." },
-    "fn8_6": { "rotulo": "Morrereis no vosso pecado", "texto": "O pecado capital dos judeus era a incredulidade, que os impedia de ir a Jesus e de ser salvos por Êle." },
-    "fn8_7": { "rotulo": "Todo o que comete pecado, é escravo do pecado", "texto": "A verdadeira escravidão é a do pecado; o pecador, ainda que livre exteriormente, é escravo no interior." },
-    "fn8_8": { "rotulo": "Fazei obras de Abraão", "texto": "Abraão creu em Deus e obedeceu-lhe com fé viva; os judeus, em vez de imitar esta fé, procuram matar Jesus, o que é obra do diabo." },
-    "fn8_9": { "rotulo": "Pai da mentira", "texto": "O diabo mentiu desde o princípio, induzindo os primeiros pais ao pecado, e é o pai de tôda a mentira." },
-    "fn8_10": { "rotulo": "Ficou cheio de gôzo", "texto": "Abraão viu o dia de Cristo pela fé e pela profecia, e alegrou-se; segundo alguns intérpretes, viu-o também nas figuras do sacerdócio de Melquisedec e no sacrifício de Isaac." }
+    "fn8_1": {
+      "rotulo": "(1) TENTANDO-O, PARA",
+      "texto": "Foi esta uma pergunta cheia de malícia, porque se a condenava à morte, tomavam daí pretexto, para o desacreditarem para com o povo, cuja afeição, e crédito havia adquirido pela sua suavidade e mansidão. Além de que o houveram acusado perante o governador, de que usurpava um poder, que não pertencia senão ao soberano. Se a absolvia, o haviam de acusar de prevaricador, e inimigo da lei. Se respondesse, que a êle lhe não tocava julgar delitos, nem impor penas capitais, que acudissem ao governador, o houveram do mesmo modo desacreditado perante as gentes, fazendo-lhes crer que era um inimigo da nação e fautor da tirania, atropelando os privilégios e a liberdade que Deus havia concedido ao seu povo escolhido."
+    },
+    "fn8_2": {
+      "rotulo": "(2) O QUE DE VÓS OUTROS",
+      "texto": "Isto alude ao costume que tinham os judeus, pois os que testemunhavam, eram os primeiros que atiravam com pedras contra os culpados. Jesus Cristo não quer dizer com isto, que para que um juiz possa castigar legitimamente os delitos de outros, lhe é necessário que esteja livre de pecado. Pretende sòmente obrigar aos malignos acusadores desta mulher, a deixarem-na livre, à vista dos remordimentos da sua própria consciência, e temendo que o Senhor publicasse os delitos ocultos, que êles tinham ainda da mesma classe. Desta maneira a tirou livre das suas mãos, e sem lhes deixar o menor pretexto para o poderem acusar."
+    },
+    "fn8_3": {
+      "rotulo": "(3) EU A NINGUÉM JULGO",
+      "texto": "Entende-se, segundo a carne, ou segundo a aparência. — <strong>Sacy.</strong>"
+    },
+    "fn8_4": {
+      "rotulo": "(4) EU SOU O PRINCÍPIO",
+      "texto": "Sou o Autor, e Criador de tôdas as coisas. Esta lição é própria dos Padres e códices latinos: E ainda dêstes não convêm todos nela, como mostra Sabatier e Calmet. O texto grego parece discrepar notàvelmente da Vulgata. Porque nele se lê em acusativo o nome e na forma neutra o relativo, <strong>arquen o ti</strong>: quando na Vulgata se lê em nominativo o nome e na forma masculina o relativo, <strong>principium qui</strong>. De sorte que, segundo os inteligentes da língua, faz o texto grego êste sentido: Eu sou o que desde o princípio vos digo ser. Ou como vertem Le Gros e de Mons: Eu sou desde o princípio, e isso é o que vos digo."
+    },
+    "fn8_5": {
+      "rotulo": "(5) TIVERDES LEVANTADO",
+      "texto": "O maior de todos os delitos que cometereis na minha pessoa, levantando-me, e fazendo-me morrer em uma Cruz, vos obrigará por último, a que reconheçais que sou o que tantas vêzes vo-lo tenho dito. Isto se verificou nos prodígios que se viram na sua morte, na sua Ressurreição gloriosa, quando enviou o Espírito Santo, na pregação, constância, e milagre dos Apóstolos, e ùltimamente na ruína de Jerusalém, e na dispersão e total extermínio dos judeus."
+    },
+    "fn8_6": {
+      "rotulo": "(6) QUE VIREMOS A SER LIVRES?",
+      "texto": "Ainda que o Senhor podia replicar-lhes, pondo-lhes presente a escravidão em que haviam estado no Egito, em Babilônia, e ainda mesmo então debaixo do jugo do império dos romanos, se contentou com lhes propor outro gênero de escravidão, em que êles não cuidavam, e da qual pretendia libertá-los."
+    },
+    "fn8_7": {
+      "rotulo": "(7) EM VOSSO PAI",
+      "texto": "Quem fosse êste pai o declara no verso 44: Vosso pai é o da mentira, e por isso vos inspira que me tireis a vida, opondo-vos, e resistindo perversa e obstinadamente à verdade que vos anuncio."
+    },
+    "fn8_8": {
+      "rotulo": "(8) NÓS NÃO SOMOS",
+      "texto": "Nós não somos filhos bastardos, porque na terra o nosso pai é Abraão, e no Céu Deus. Tomando-se porém aqui \"impureza\", por idolatria, segundo a frase da Escritura, será então o sentido: nós não somos idólatras, nem seguidores dos seus vícios, mas reconhecemos um pai, e veneramos um Deus, que nos escolheu para seu povo, e nos chama seus filhos. — <strong>Menóchio.</strong>"
+    },
+    "fn8_9": {
+      "rotulo": "(9) VER O MEU DIA",
+      "texto": "O tempo em que eu havia de assistir entre os homens feito homem. <strong>Santo Irineu, Santo Hilário, S. Bernardo.</strong> <strong>VIU-O</strong> — Quando em espírito conheceu o dia em que se haviam de cumprir tôdas as promessas, que se lhe haviam feito sôbre o Messias. — <strong>Sacy.</strong>"
+    },
+    "fn8_10": {
+      "rotulo": "(10) QUE ABRAÃO FOSSE FEITO",
+      "texto": "Este texto é outra prova claríssima da Divindade de Jesus Cristo contra os Socinianos. E como Santo Agostinho, no Tratado 43, sôbre S. João, daquele <strong>fieret</strong> da Vulgata atribuido a Abraão, e do <strong>ego sum</strong> entendido de Jesus Cristo, mostra contra os Arianos, ser Abraão uma coisa feita, <strong>facturam humanam</strong>; e ser Jesus Cristo uma coisa que é, <strong>qui est</strong>, sem ser feita: Por isso me cingi religiosamente aos têrmos da Vulgata, traduzindo aquele <strong>antequam fieret</strong>, não antes que fosse nascido, como traduziam Amelote, Simon, e Mesengui; nem antes que viesse ao mundo, como Sacy e os de Mons; mas antes que fosse feito, como o grande Bossuet mostrou que se devia traduzir, e como o Cardeal de Noailles, arcebispo de Paris, mandou que se corrigisse na versão de Trevoux de 1702, que é a do referido Simon. Advirta-se também que o grego com a Vulgata, emprega para Abraão o verbo ser feito, é para Jesus Cristo — <strong>ser, existir.</strong>"
+    },
+    "ed8_27": {
+      "rotulo": "Nota editorial",
+      "texto": "Sobreviveram «dizi» e parte da curva final. O espaço e os traços antes de «que Deus era seu Pai» sustentam a leitura «dizia».",
+      "correcoes": [
+        {
+          "sugestao": "a",
+          "imagem": "/edicoes/figueiredo/joao/8-versiculo-27.png",
+          "descricao": "Linha de João 8:27 com a falha de impressão e a linha seguinte.",
+          "local": "Edição de 1950, volume XI, p. 71, João 8:27.",
+          "explicacao": "Sobreviveram «dizi» e parte da curva final. O espaço e os traços antes de «que Deus era seu Pai» sustentam a leitura «dizia».",
+          "fonte": {
+            "titulo": "Evangelho de S. João, volume XI, p. 71."
+          },
+          "pdf": "/edicoes/figueiredo/joao/8.pdf#page=5"
+        }
+      ]
+    },
+    "ed8_28": {
+      "rotulo": "Nota editorial",
+      "texto": "Sobreviveram «tiverd», o início da letra seguinte e o «s» final. A nota (5) da mesma página cita a passagem por extenso, «TIVERDES LEVANTADO».",
+      "correcoes": [
+        {
+          "sugestao": "e",
+          "imagem": "/edicoes/figueiredo/joao/8-versiculo-28.png",
+          "descricao": "Linha de João 8:28 com a falha de impressão e a linha seguinte.",
+          "local": "Edição de 1950, volume XI, p. 71, João 8:28.",
+          "explicacao": "Sobreviveram «tiverd», o início da letra seguinte e o «s» final. A nota (5) da mesma página cita a passagem por extenso, «TIVERDES LEVANTADO».",
+          "fonte": {
+            "titulo": "Evangelho de S. João, volume XI, p. 71."
+          },
+          "pdf": "/edicoes/figueiredo/joao/8.pdf#page=5"
+        }
+      ]
+    }
   }
 }

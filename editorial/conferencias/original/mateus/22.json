@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "nt-01.pdf",
+      "paginas": [
+        224,
+        234
+      ],
+      "sha256": "5c578cbe8b8c47c952c808700d5ffb78a6f792df3dbc018046ac81884f0ac658"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "E Respondendo Jesus"
+  },
+  "ultimo": {
+    "versiculo": 46,
+    "trecho": "ousou fazer-lhe perguntas,"
+  },
+  "recorte_sha256": "bd657fa2a849caa8517c5c80f9afb31cc07f6590f8f57a18fabdec5399138809",
+  "observacao": "Tomo I do Novo Testamento, pp. impressas 200–210. O rodapé (n) termina sob a abertura de XXIII.",
+  "ocr_sha256": "06c17e6c9b2775f805e94bb1c798815cf0081d573abb65582d078cad82661d89"
+}

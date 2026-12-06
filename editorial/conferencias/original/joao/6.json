@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "nt-02.pdf",
+      "paginas": [
+        332,
+        346
+      ],
+      "sha256": "f95d451eaff14c75178e72b031626ea5304bf88ca6e1a90b9b3faaf54ac8a118"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Depois disto passou Jesus"
+  },
+  "ultimo": {
+    "versiculo": 72,
+    "trecho": "que era hum dos doze."
+  },
+  "recorte_sha256": "b7073a44c7e8fc4cd1575694c1eaf90a1cf33526aad46cbcf274e7e1e7023a58",
+  "observacao": "Tomo II, folhas impressas 318–332. A primeira página também contém o final de João 5. A última página também contém o começo de João 7.",
+  "ocr_sha256": "3bc8f95ec787b8afc795139078832da5e0b324285f4450a9dfda9cb6a8142cb7"
+}

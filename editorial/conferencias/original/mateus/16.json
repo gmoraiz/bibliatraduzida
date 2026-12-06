@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "nt-01.pdf",
+      "paginas": [
+        169,
+        177
+      ],
+      "sha256": "5c578cbe8b8c47c952c808700d5ffb78a6f792df3dbc018046ac81884f0ac658"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Então se chegárão a Jesus os Fariseos"
+  },
+  "ultimo": {
+    "versiculo": 28,
+    "trecho": "na gloria do seu Reino."
+  },
+  "recorte_sha256": "928c491d230a6e4cb0e975b54aebf53d3c740f214cddc71de87c2b91b5ae6d20",
+  "observacao": "Tomo I, pp. 145–153. O último rodapé, (m), termina na p. 153. Duas leituras do sumário, dos 28 versículos e de doze rodapés. Em 16:23 preservou-se “Tir te”, também impresso no paralelo de Mc 8:33. A nota aditícia a 16:18 acha-se nas pp. 300–302 (físicas 324–326), no apêndice ao fim de Mateus 28.",
+  "ocr_sha256": "afc5317f751122a1cc1f0eefa58bb862e6772d3e9a8cd12755544195a07809b2"
+}

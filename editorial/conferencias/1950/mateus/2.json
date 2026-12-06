@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-10.pdf",
+      "paginas": [
+        27,
+        32
+      ],
+      "sha256": "1a7e0919496db69575ac4dafd167334d4051368837a4d2e5a91670cf20bccda6"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Tendo pois nascido Jesus em Belém de Judá"
+  },
+  "ultimo": {
+    "versiculo": 23,
+    "trecho": "Que será chamado Nazareno. (7)"
+  },
+  "recorte_sha256": "e266bb9e4603543a087b9975f509f7b6981ad538eac8b1a0bcb919eb80c8e270",
+  "observacao": "A p. 27 contém também o fim de Mt 1. Páginas comparadas integralmente e em sequência com o volume X. Duas leituras integrais das pp. 27–32. A nota (1) continua na p. 28 e a nota (2) na p. 29. Na p. 27, adotou-se 3m 9[0] para a largura da gruta, com fotografia e justificativa na nota (1) e no cartão editorial/pendencias/1950-mateus-2-nota-1-largura.md. Na p. 28 a margem alcança também as notas (1) e (2). As terminações conjecturais foram sinalizadas com colchetes e fotografadas. O registro de “adversários” explicita a repetição aparente da letra v na divisão das linhas.",
+  "ocr_sha256": "5055aa04f59af50480035bf17e0c6370aa19ca10f7c9380fe256203f4df61848"
+}

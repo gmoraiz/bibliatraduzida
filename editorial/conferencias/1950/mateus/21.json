@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-10.pdf",
+      "paginas": [
+        128,
+        135
+      ],
+      "sha256": "1a7e0919496db69575ac4dafd167334d4051368837a4d2e5a91670cf20bccda6"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Como êles pois se avizinharam a Jerusalém"
+  },
+  "ultimo": {
+    "versiculo": 46,
+    "trecho": "na estimação de um profeta."
+  },
+  "recorte_sha256": "dd377f7d3e34094de49e30ec33b61f751106f17521c09d44f352f2b86269b7f2",
+  "observacao": "A p. 128 contém também o fim de Mt 20. A p. 135 contém também o início de Mt 22. Páginas comparadas integralmente e em sequência com o volume X.",
+  "ocr_sha256": "1d6eeb0a91998774da9235ee93ddc5f1c0b678b4a65c2fb1b11ecac514025fad"
+}

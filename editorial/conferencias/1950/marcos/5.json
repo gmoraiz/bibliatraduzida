@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-10.pdf",
+      "paginas": [
+        214,
+        219
+      ],
+      "sha256": "1a7e0919496db69575ac4dafd167334d4051368837a4d2e5a91670cf20bccda6"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "E passaram à outra banda do mar"
+  },
+  "ultimo": {
+    "versiculo": 43,
+    "trecho": "E disse que dessem de comer à menina. (6)"
+  },
+  "recorte_sha256": "ba3fbf7aab0b4213f5e945e7cf2dab27f35f92b151233bf166323d4730be313d",
+  "observacao": "A página 214 também traz o final de Mc 4. A página 219 também traz o início de Mc 6.",
+  "ocr_sha256": "174523ca1def8d38c07510736d111689327b475af1712744f12f97336a4c3313"
+}

@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-10.pdf",
+      "paginas": [
+        85,
+        93
+      ],
+      "sha256": "1a7e0919496db69575ac4dafd167334d4051368837a4d2e5a91670cf20bccda6"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Naquele dia saindo Jesus de casa"
+  },
+  "ultimo": {
+    "versiculo": 58,
+    "trecho": "por causa da incredulidade de seus naturais."
+  },
+  "recorte_sha256": "fe6e0d4d75ad99eb4a4cec1cc675b075b4d737063741a254a309823ce8c919cc",
+  "observacao": "A p. 85 contém também o fim de Mt 12. A p. 93 contém também o início de Mt 14. Páginas comparadas integralmente e em sequência com o volume X. Duas leituras do sumário, 58 versículos e sete notas, incluindo as três séries de parábolas da nota (1) na p. 86 e a nota (2) na p. 87. A grafia Lolium temulentun corresponde à nota (4) na p. 89.",
+  "ocr_sha256": "e018916791cbf53cb72f976a5a6d0bf6ec67350f4ad182cf9cf77b4ed04b37fc"
+}

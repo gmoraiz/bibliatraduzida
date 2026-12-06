@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-10.pdf",
+      "paginas": [
+        376,
+        380
+      ],
+      "sha256": "1a7e0919496db69575ac4dafd167334d4051368837a4d2e5a91670cf20bccda6"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "E aconteceu. que entrando Jesus"
+  },
+  "ultimo": {
+    "versiculo": 35,
+    "trecho": "O que tem ouvidos de ouvir, ouça. (6)"
+  },
+  "recorte_sha256": "a60bbe5fb5a914b630b98b04c476128ac54a617480d57bf021721b608868f773",
+  "observacao": "A página 376 contém também o fim de Lc 13.",
+  "ocr_sha256": "66a1d2ec1a21c3c0124e48215370be6aea45d0013b90e8193c2b19bade7e0dcd"
+}

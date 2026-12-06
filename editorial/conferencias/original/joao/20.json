@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "nt-02.pdf",
+      "paginas": [
+        471,
+        478
+      ],
+      "sha256": "f95d451eaff14c75178e72b031626ea5304bf88ca6e1a90b9b3faaf54ac8a118"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "No primeiro dia porém da semana"
+  },
+  "ultimo": {
+    "versiculo": 31,
+    "trecho": "tenhais a vida em seu Nome."
+  },
+  "recorte_sha256": "a5cebf623462edd9a028fc0d71a58277cfef79e61005ebad2b26a01fe266769d",
+  "observacao": "Tomo II, folhas impressas 457–464. A última página também contém o começo de João 21.",
+  "ocr_sha256": "07eb627692defd6c6754ac113cd91f0203b4f5a44838c141d2dd2684acabb090"
+}

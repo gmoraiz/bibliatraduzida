@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "nt-02.pdf",
+      "paginas": [
+        346,
+        355
+      ],
+      "sha256": "f95d451eaff14c75178e72b031626ea5304bf88ca6e1a90b9b3faaf54ac8a118"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "E Depois disto andava Jesus"
+  },
+  "ultimo": {
+    "versiculo": 53,
+    "trecho": "cada hum para sua casa."
+  },
+  "recorte_sha256": "da03e7b3fba7008dc6d620c1fe65e0b2485caabc43a434b130f95593e71764c4",
+  "observacao": "Tomo II, folhas impressas 332–341. A primeira página também contém o final de João 6.",
+  "ocr_sha256": "70d9d6027cc5052bb0fa8a74d66be25fc9f202318516b77fcfeabf8dff27a5ec"
+}

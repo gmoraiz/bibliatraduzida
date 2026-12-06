@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-10.pdf",
+      "paginas": [
+        67,
+        73
+      ],
+      "sha256": "1a7e0919496db69575ac4dafd167334d4051368837a4d2e5a91670cf20bccda6"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Então, convocados os seus doze discípulos"
+  },
+  "ultimo": {
+    "versiculo": 42,
+    "trecho": "que não perderá a sua recompensa."
+  },
+  "recorte_sha256": "e5b37487a8db0466cc5a349fca7f2a00a1fd13cb50631f4eeac67b5a95cdbd0f",
+  "observacao": "A p. 67 contém também o fim de Mt 9. A p. 73 contém também o início de Mt 11. Páginas comparadas integralmente e em sequência com o volume X. Duas leituras das pp. 67–73, inclusive da nota (1), repartida entre as pp. 67 e 68. Conferidas as treze chamadas e preservadas as formas Iago e achama do exemplar.",
+  "ocr_sha256": "40a30d07ea64887bca8328dcd77b13ed43f88b64f2482aa957738dbb7dfd87b8"
+}

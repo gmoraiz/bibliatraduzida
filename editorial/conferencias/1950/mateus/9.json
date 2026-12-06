@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-10.pdf",
+      "paginas": [
+        62,
+        67
+      ],
+      "sha256": "1a7e0919496db69575ac4dafd167334d4051368837a4d2e5a91670cf20bccda6"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Entrando em uma barca, passou à outra banda"
+  },
+  "ultimo": {
+    "versiculo": 38,
+    "trecho": "que envie obreiros à sua seara."
+  },
+  "recorte_sha256": "b11fe0a8b36a80787a467ac242d45d59d14b2352f3caaf92119e86c0c3934589",
+  "observacao": "A p. 62 contém também o fim de Mt 8. A p. 67 contém também o início de Mt 10. Páginas comparadas integralmente e em sequência com o volume X. Duas leituras das pp. 62–67. A nota (10) atravessa as pp. 65–66. Nos vv. 15–19 e nas notas (5)–(7), a fotografia da p. 64 comprova o corte da margem e as letras entre colchetes são conjecturais. Ver editorial/pendencias/1950-mateus-9-margem-p64.md.",
+  "ocr_sha256": "1476dd0d1d763f57875b9ed32545faffd5c95e2d9d347eed9a12dc3d1237627e"
+}

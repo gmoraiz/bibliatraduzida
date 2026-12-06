@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-10.pdf",
+      "paginas": [
+        36,
+        39
+      ],
+      "sha256": "1a7e0919496db69575ac4dafd167334d4051368837a4d2e5a91670cf20bccda6"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Então foi levado Jesus pelo espírito"
+  },
+  "ultimo": {
+    "versiculo": 25,
+    "trecho": "e de além do Jordão. (7)"
+  },
+  "recorte_sha256": "2cfd28b8f17e96c5a281f9be66f5daf2abb637781871384e0c27cab6ddf57706",
+  "observacao": "A p. 36 contém também o fim de Mt 3. Páginas comparadas integralmente e em sequência com o volume X. Cotejados em duas leituras o sumário, os 25 versículos e as sete notas. A nota (1) segue a conclusão da nota (7) de Mt 3 na p. 36.",
+  "ocr_sha256": "818db67c8154167e2a3f8736e3b67f0c971ecd60785007a8671240ff24baaacc"
+}

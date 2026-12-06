@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "nt-01.pdf",
+      "paginas": [
+        440,
+        453
+      ],
+      "sha256": "5c578cbe8b8c47c952c808700d5ffb78a6f792df3dbc018046ac81884f0ac658"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Faltavão pois dous dias"
+  },
+  "ultimo": {
+    "versiculo": 72,
+    "trecho": "E começou a chorar."
+  },
+  "recorte_sha256": "c0578c7ae711039fde2638bc23a7bd7ecc76810186e5b62c0d334c7350cc808c",
+  "observacao": "Tomo I do Novo Testamento, páginas impressas 414–427. Abre página nova junto à conclusão do último rodapé de XIII. XV abre a página seguinte ao último versículo.",
+  "ocr_sha256": "cba291b2938b49c6adc3a6265f270da4555f69705d095f7207710e0a26d55414"
+}

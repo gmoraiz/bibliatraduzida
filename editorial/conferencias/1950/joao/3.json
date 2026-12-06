@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-11.pdf",
+      "paginas": [
+        34,
+        38
+      ],
+      "sha256": "e5df3481d8f4a65acb5ae136b424fdef0505395d7c046b94c5009c7094331bba"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "E havia um homem de entre os fariseus"
+  },
+  "ultimo": {
+    "versiculo": 36,
+    "trecho": "permanece a ira de Deus."
+  },
+  "recorte_sha256": "6d64397d1c4f91a8339d4b2c9e61966b07621d9270dbd9828a73bab51a31c815",
+  "observacao": "A página 38 contém também o início de João 4.",
+  "ocr_sha256": "cc1c6dd54272d312cc077dad822826f461b1e72dbe9796f1eb733860d2cc275e"
+}

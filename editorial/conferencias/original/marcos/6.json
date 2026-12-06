@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "nt-01.pdf",
+      "paginas": [
+        370,
+        381
+      ],
+      "sha256": "5c578cbe8b8c47c952c808700d5ffb78a6f792df3dbc018046ac81884f0ac658"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "E tendo Jesus sahido"
+  },
+  "ultimo": {
+    "versiculo": 56,
+    "trecho": "ficavão sãos."
+  },
+  "recorte_sha256": "31e958eaee5f9a99a4273b7fa6b907211d27e0258a08c689458a8ccbbb654657",
+  "observacao": "Tomo I do Novo Testamento, páginas impressas 346–357. Começa na página final de V e termina antes de VII.",
+  "ocr_sha256": "efa33c7a08bed999e4770becc3c4082a0a4e55856dbf783af8426599500ab94b"
+}

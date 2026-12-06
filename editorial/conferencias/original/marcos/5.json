@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "nt-01.pdf",
+      "paginas": [
+        362,
+        370
+      ],
+      "sha256": "5c578cbe8b8c47c952c808700d5ffb78a6f792df3dbc018046ac81884f0ac658"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "E passárão á outra banda"
+  },
+  "ultimo": {
+    "versiculo": 43,
+    "trecho": "de comer á menina."
+  },
+  "recorte_sha256": "89e2605e14c102799a2ddcc9c62d009610e90a96b28745a710121c3ffb286118",
+  "observacao": "Tomo I do Novo Testamento, páginas impressas 338–346. O primeiro versículo abre uma página nova. A página física 370 traz o último versículo e sua nota (g), além do início de VI.",
+  "ocr_sha256": "0a7d767029bd498595ce05d6f569a42cb78dfeb8ae4dbfbbc54678945e1a9b3c"
+}

@@ -1,12 +1,12 @@
 {
   "num": 4,
-  "sumario": "Vai Jesus para o deserto, onde depois de jejuar quarenta dias, é tentado pelo demônio. Chama os quatro pescadores, Pedro, André, Tiago e João. Anuncia o Evangelho na Galiléia. Cura muitos doentes. Anda acompanhado de muito povo.",
+  "sumario": "VAI JESUS PARA O DESERTO, ONDE DEPOIS DE JEJUAR QUARENTA DIAS, É TENTADO PELO DEMÔNIO. CHAMA OS QUATRO PESCADORES, PEDRO, ANDRÉ, TIAGO E JOÃO. ANUNCIA O EVANGELHO NA GALILÉIA. CURA MUITOS DOENTES. ANDA ACOMPANHADO DE MUITO POVO.",
   "versiculos": [
-    { "n": 1,  "texto": "Então foi levado Jesus pelo espírito ao deserto, para ser tentado pelo diabo.", "nota": "fn4_1" },
+    { "n": 1,  "texto": "Então foi levado Jesus pelo espírito ao deserto, para ser tentado pelo diabo. <sup data-nota=\"fn4_1\">(1)</sup>" },
     { "n": 2,  "texto": "E tendo jejuado quarenta dias, e quarenta noites, depois teve fome." },
     { "n": 3,  "texto": "E chegando-se a êle o tentador, lhe disse: Se és filho de Deus, dize que estas pedras se convertam em pães." },
     { "n": 4,  "texto": "Jesus respondendo lhe disse: Escrito está: Não só de pão vive o homem, mas de tôda a palavra que sai da bôca de Deus." },
-    { "n": 5,  "texto": "Então tomando-o o diabo o levou à cidade santa, e o pôs sôbre o pináculo do templo.", "nota": "fn4_2" },
+    { "n": 5,  "texto": "Então tomando-o o diabo o levou à cidade santa, e o pôs sôbre o pináculo do templo. <sup data-nota=\"fn4_2\">(2)</sup>" },
     { "n": 6,  "texto": "E lhe disse: Se és filho de Deus, lança-te daqui abaixo. Porque escrito está: Que mandou aos seus anjos que cuidem de ti, e êles te tomarão nas palmas, para que não suceda tropeçares em pedra com o teu pé." },
     { "n": 7,  "texto": "Jesus lhe disse: Também está escrito: Não tentarás ao Senhor teu Deus." },
     { "n": 8,  "texto": "De novo o subiu o diabo a um monte muito alto: E lhe mostrou todos os reinos do mundo, e a glória dêles." },
@@ -14,48 +14,48 @@
     { "n": 10, "texto": "Então lhe disse Jesus: Vai-te, satanás: Porque escrito está: Ao Senhor teu Deus adorarás, e a êle só servirás." },
     { "n": 11, "texto": "Então o deixou o diabo: e eis-que chegaram os anjos, e o serviram." },
     { "n": 12, "texto": "E quando ouviu Jesus que João fôra prêso, retirou-se para a Galiléia." },
-    { "n": 13, "texto": "E, deixada a cidade de Nazaré, veio habitar em Cafarnaum, cidade marítima nos confins de Zabulon, e Neftalim:", "nota": "fn4_3" },
+    { "n": 13, "texto": "E, deixada a cidade de Nazaré, veio habitar em Cafarnaum, cidade marítima nos confins de Zabulon, e Neftalim: <sup data-nota=\"fn4_3\">(3)</sup>" },
     { "n": 14, "texto": "Para se cumprir o que tinha dito o profeta Isaías:" },
-    { "n": 15, "texto": "<span class='prophetic'>A terra de Zabulon, e a terra de Neftalim, a estrada que vai dar no mar além do Jordão, a Galiléia dos gentios.</span>" },
-    { "n": 16, "texto": "<span class='prophetic'>Povo, que estava de assento nas trevas, viu uma grande luz: E aos que estavam de assento na região da sombra da morte, a êstes apareceu a luz.</span>" },
+    { "n": 15, "texto": "A terra de Zabulon, e a terra de Neftalim, a estrada que vai dar no mar além do Jordão, a Galiléia dos gentios." },
+    { "n": 16, "texto": "Povo, que estava de assento nas trevas, viu uma grande luz: E aos que estavam de assento na região da sombra da morte, a êstes apareceu a luz." },
     { "n": 17, "texto": "Desde então começou Jesus a pregar, e a dizer: Fazei penitência; porque está próximo o reino dos céus." },
-    { "n": 18, "texto": "E caminhando Jesus ao longo do mar da Galiléia, viu dois irmãos, Simão, que se chama Pedro; e seu irmão André, que lançavam a rêde ao mar (porque eram pescadores).", "nota": "fn4_4" },
-    { "n": 19, "texto": "E disse-lhes: Vinde após mim, e farei que vós sejais pescadores de homens." },
+    { "n": 18, "texto": "E caminhando Jesus ao longo do mar da Galiléia, viu dois irmãos, Simão, que se chama Pedro; e seu irmão André, que lançavam a rêde ao mar (porque eram pescadores). <sup data-nota=\"fn4_4\">(4)</sup>" },
+    { "n": 19, "texto": "E disse-lhes: Vinde após mim, e farei que vos sejais pescadores de homens." },
     { "n": 20, "texto": "E êles sem mais detença, deixadas as rêdes, o seguiram." },
     { "n": 21, "texto": "E passando dali, viu outros dois irmãos, Tiago, filho de Zebedeu, e João seu irmão, em uma barca com seu pai Zebedeu, que consertavam as suas rêdes: E os chamou." },
     { "n": 22, "texto": "E êles no mesmo ponto, deixando as rêdes, e o pai, foram em seu seguimento." },
-    { "n": 23, "texto": "E Jesus rodeava tôda a Galiléia, ensinando nas suas Sinagogas, e pregando o Evangelho do reino: E curando tôda a casta de doenças, e tôda a casta de enfermidades no povo.", "nota": "fn4_5" },
-    { "n": 24, "texto": "E correu a sua fama por tôda a Síria e lhe trouxeram todos os que se achavam enfermos, possuídos de vários achaques, e dores, e os possessos, e os lunáticos, e os paralíticos, e os curou.", "nota": "fn4_6" },
-    { "n": 25, "texto": "E uma grande multidão de povo o foi seguindo de Galiléia, e de Decápole, e de Jerusalém, e da Judéia, e de além do Jordão.", "nota": "fn4_7" }
+    { "n": 23, "texto": "E Jesus rodeava tôda a Galiléia, ensinando nas suas Sinagogas, e pregando o Evangelho do reino: E curando tôda a casta de doenças, e tôda a casta de enfermidades no povo. <sup data-nota=\"fn4_5\">(5)</sup>" },
+    { "n": 24, "texto": "E correu a sua fama por tôda a Síria e lhe trouxeram todos os que se achavam enfermos, possuídos de vários achaques, e dores, e os possessos, e os lunáticos, e os paralíticos, e os curou. <sup data-nota=\"fn4_6\">(6)</sup>" },
+    { "n": 25, "texto": "E uma grande multidão de povo o foi seguindo de Galiléia, e de Decápole, e de Jerusalém, e da Judéia, e de além do Jordão. <sup data-nota=\"fn4_7\">(7)</sup>" }
   ],
   "notas": {
     "fn4_1": {
-      "rotulo": "ao deserto",
-      "texto": "AO DESERTO — Êste deserto é o chamado da Quarentena, por causa dos quarenta dias que Jesus Cristo aí passou. Passa a oeste de Jericó; é muito acidentado, e as suas montanhas são as mais belas da Palestina meridional: são de calcáreo branco formando amplas cavernas; foi nestas que naturalmente se refugiaram os espiões que Josué mandou a Jericó (Jos 2, 22). Na era cristã habitaram estas paragens piedosos anacoretas. Pergunta-se: por que se retirou Jesus para o deserto? — 1.° Para obedecer a Deus, Levado pelo espírito, diz o texto. 2.° Para iniciar a expiação dos pecados dos homens. 3.° Para deixar ao homem uma lição de penitência, e de resignação no meio das tentações. 4.° Para se preparar para o seu ministério, pelo afastamento do mundo, recolhimento, oração e mortificação."
+      "rotulo": "(1)",
+      "texto": "AO DESERTO — Êste deserto é o chamado da Quarentena, por causa dos quarenta dias que Jesus Cristo aí passou. Passa a oeste de Jericó; é muito acidentado, e as suas montanhas são as mais belas da Palestina meridional: são de calcáreo branco formando amplas cavernas; foi nestas que naturalmente se refugiaram os espiões que Josué mandou a Jericó (<strong>Jos</strong> 2, 22.) Na era cristã habitaram estas paragens piedosos anacoretas. Pergunta-se: por que se retirou Jesus para o deserto? — 1.º Para obedecer a Deus — <strong>Levado pelo espírito</strong>, diz o texto. 2.º Para iniciar a expiação dos pecados dos homens. 3.º Para deixar ao homem uma lição de penitência, e de resignação no meio das tentações. 4.º Para se preparar para o seu ministério, pelo afastamento do mundo, recolhimento, oração e mortificação."
     },
     "fn4_2": {
-      "rotulo": "pináculo do templo",
+      "rotulo": "(2)",
       "texto": "PINÁCULO DO TEMPLO — O sentido é incerto, segundo Vigouroux nas notas à Bíblia de Glaire. Uns querem que seja a fachada do templo, outros o conjunto das construções do templo; outros o pórtico de Salomão ou a porta Real, que ficam sôbre um precipício como adverte Josefo."
     },
     "fn4_3": {
-      "rotulo": "Cafarnaum",
-      "texto": "CAFARNAUM — Não é fácil indicar precisamente onde fica Cafarnaum. A maldição caiu de tal sorte sôbre a cidade anatematizada que não é fácil discriminar entre as ruínas o local onde se ergueu. Segundo uns, Cafarnaum ficava em Khan-Miniéh; segundo outros, em Tell Hum."
+      "rotulo": "(3)",
+      "texto": "CAFARNAUM — Não é fácil indicar precisamente onde fica Cafarnaum. A maldição caiu de tal sorte sôbre a cidade anatematizada que não é fácil discriminar entre as ruínas o local onde se ergueu. Segundo uns, Cafarnaum ficava em Rhan-Miniéh; segundo outros, em Tell Hum."
     },
     "fn4_4": {
-      "rotulo": "do mar da Galiléia",
-      "texto": "DO MAR DA GALILÉIA — Era um lago, ao qual, como a muitos outros, os hebreus chamavam mar, e que teve os seguintes nomes: lago Cennereth, Genesareth ou de Genesar. Chamavam-lhe mar da Galiléia, porque banhava esta região. No tempo de Herodes tomou o nome de Tiberíades, quando êle fundou uma povoação em honra de Tibério. Lamartine descreve com a sua bela pena os encantos do Mar da Galiléia, tão belo, cujas margens eram tão formosas."
+      "rotulo": "(4)",
+      "texto": "DO MAR DA GALILÉIA — Era um lago, ao qual, como a muitos outros, os hebreus chamavam mar, e que teve os seguintes nomes: lago <strong>Cennereth, Genesareth</strong> ou de <strong>Genesar</strong>. Chamavam-lhe mar da Galiléia, porque banhava esta região. No tempo de Herodes tomou o nome de Tiberíades, quando êle fundou uma povoação em honra de Tibério. Lamartine descreve com a sua bela pena os encantos do Mar da Galiléia, tão belo, cujas margens eram tão formosas."
     },
     "fn4_5": {
-      "rotulo": "o Evangelho do reino",
+      "rotulo": "(5)",
       "texto": "O EVANGELHO DO REINO — Evangelho é uma palavra grega, que significa bom anúncio, ou alegre nova. O evangelho do reino, porém, é o que prometia o reino dos Céus aos homens que seguissem a Jesus Cristo, o reino de Deus."
     },
     "fn4_6": {
-      "rotulo": "tôda a Síria",
-      "texto": "TODA A SÍRIA — No Novo Testamento a Síria designa a região limitada a este pelo Eufrates e pela Arábia, ao sul pela Palestina, a oeste pelo Mediterrâneo e Fenícia, ao norte pela Cordilheira do Amnus."
+      "rotulo": "(6)",
+      "texto": "TÔDA A SÍRIA — No Novo Testamento a Síria designa a região limitada a este pelo Eufrates e pela Arábia, ao sul pela Palestina, a oeste pelo Mediterrâneo e Fenícia, ao norte pela Cordilheira do Amnus."
     },
     "fn4_7": {
-      "rotulo": "Decápole",
-      "texto": "DECÁPOLE — Era a confederação de muitas cidades unidas para a defesa mútua. Ainda que a palavra Decápole, etimologicamente, designe dez cidades, o número das cidades confederadas era variável. A maior parte ficava situada a este no Jordão. A capital, Sitópolis, a antiga Betsan, a oeste do rio, é a chave da Palestina; depois destas, as mais importantes são Cesaréia, Asor, Cedes, Sefet, Corozain, Cafarnaum, Betsaida, Jetapata e Tiberíades."
+      "rotulo": "(7)",
+      "texto": "DECÁPOLE — Era a confederação de muitas cidades unidas para a defesa mútua. Ainda que a palavra <strong>Decápole</strong>, etimològicamente, designe dez cidades, o número das cidades confederadas era variável. A maior parte ficava situada a este no Jordão. A capital, Sitópolis, a antiga Betsan, a oeste do rio, é a chave da Palestina; depois destas, as mais importantes são Cesaréia, Asor, Cedes, Sefet, Corozain, Cafarnaum, Betsaida, Jetapata e Tiberiades."
     }
   }
 }

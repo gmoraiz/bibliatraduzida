@@ -33,7 +33,7 @@ def verificar_correcoes(nota, chave, arquivo, blocos):
         return
     pasta = arquivo.parent
     prefixo = f"/edicoes/{pasta.parent.name}/{pasta.name}/"
-    passagens = [nota["texto"]]
+    passagens = [nota["rotulo"], nota["texto"]]
     for bloco in blocos:
         if not isinstance(bloco, dict):
             continue

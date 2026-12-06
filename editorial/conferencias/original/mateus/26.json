@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "nt-01.pdf",
+      "paginas": [
+        268,
+        296
+      ],
+      "sha256": "5c578cbe8b8c47c952c808700d5ffb78a6f792df3dbc018046ac81884f0ac658"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "E Aconteceo isto"
+  },
+  "ultimo": {
+    "versiculo": 75,
+    "trecho": "chorou amargamente."
+  },
+  "recorte_sha256": "c57b70c1939645e705153622895e891dd57d04016cca0425a7d042270546886a",
+  "observacao": "Tomo I do Novo Testamento, pp. impressas 244–272. O último rodapé (aaa), sob o final do v. 75, termina na p. 272. Restituições nas notas (f), p. 247, e (kk), pp. 262–263. Fotografias e fundamentos acompanham cada nota.",
+  "ocr_sha256": "f2841c1331d78bdb2a5c22571422c504fc7c244435e23bd64fed88a508682f90"
+}

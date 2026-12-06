@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-10.pdf",
+      "paginas": [
+        324,
+        330
+      ],
+      "sha256": "1a7e0919496db69575ac4dafd167334d4051368837a4d2e5a91670cf20bccda6"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "E aconteceu um dia de sábado"
+  },
+  "ultimo": {
+    "versiculo": 49,
+    "trecho": "E foi grande a ruina daquela casa."
+  },
+  "recorte_sha256": "aebe468c1e50b4d3e0b09f34d4ca7f129c3a5e7ccf96abc7a36d388f575a7098",
+  "observacao": "A página 324 contém também o fim de Lc 5.",
+  "ocr_sha256": "b7957d97e0dbafb44205275d83b301c52a6a566063ad045ddfcd2fbaa93ad2ea"
+}

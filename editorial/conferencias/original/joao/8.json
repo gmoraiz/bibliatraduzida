@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "nt-02.pdf",
+      "paginas": [
+        356,
+        370
+      ],
+      "sha256": "f95d451eaff14c75178e72b031626ea5304bf88ca6e1a90b9b3faaf54ac8a118"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Entretanto foi Jesus para o"
+  },
+  "ultimo": {
+    "versiculo": 59,
+    "trecho": "e sahio do Templo."
+  },
+  "recorte_sha256": "008abe56de409a1c3e4dbf786c44a88437a3e629eadadf7be9039787004b1534",
+  "observacao": "Tomo II, folhas impressas 342–356. As leituras conjecturais e as fotografias estão registradas no cartão original-joao-8-falhas-de-tinta.",
+  "ocr_sha256": "e7bab1fdc6c5ea51ef0bf010f7b3843456cbe2de3c68552bc8d2ebd5a8d101c3"
+}

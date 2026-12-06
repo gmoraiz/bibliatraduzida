@@ -1,6 +1,6 @@
 {
   "num": 17,
-  "sumario": "Ora Jesus ao Pai por si e pelos seus. Não ora pelo mundo. Êle guardou todos os que o Pai lhe deu. Deseja que os seus sejam santificados na verdade. Que sejam todos uma mesma coisa por amor. Que estejam com êle na sua glória, e que reine nêles o amor com que seu Pai o ama.",
+  "sumario": "Ora Jesus ao Pai por si e pelos seus. Não ora pelo mundo. Êle guardou todos os que o Pai lhe deu. Deseja que os seus sejam santificados na verdade. Que sejam todos uma mesma coisa por amor. Que estejam com êle na sua glória, e que reine neles o amor com que seu Pai o ama.",
   "versiculos": [
     { "n": 1, "texto": "Assim falou Jesus: Levantando os olhos ao Céu, disse: Pai, é chegada a hora, glorifica a teu Filho, para que teu Filho te glorifique a ti." },
     { "n": 2, "texto": "Assim como tu lhe deste poder sôbre todos os homens, a fim de que êle dê a vida eterna a todos aqueles que tu lhe deste." },
@@ -9,11 +9,11 @@
     { "n": 5, "texto": "Tu pois agora, Pai, glorifica-me a mim em ti mesmo, com aquela glória que eu tive em ti, antes que houvesse mundo." },
     { "n": 6, "texto": "Eu manifestei o teu nome aos homens que tu me deste do mundo: Êles eram teus, e tu mos deste: E êles guardaram a tua palavra." },
     { "n": 7, "texto": "Agora conheceram êles que tôdas as coisas que tu me deste, vêm de ti:" },
-    { "n": 8, "texto": "Porque eu lhes dei as palavras que tu me deste: E êles as receberam, e verdadeiramente conheceram que eu saí de ti, e creram que tu me enviaste." },
-    { "n": 9, "texto": "Por êles é que eu rogo: Eu não rogo pelo mundo, mas por aqueles que tu me deste: Porque são teus:", "nota": "fn17_1" },
-    { "n": 10, "texto": "E tôdas as minhas coisas são tuas, e tôdas as tuas coisas são minhas: E nêles sou eu glorificado." },
-    { "n": 11, "texto": "E eu não estou jamais no mundo, mas êles estão no mundo, e eu vou para ti. Padre Santo, guarda em teu Nome aqueles que me deste: Para que êles sejam um, assim como também nós.", "nota": "fn17_2" },
-    { "n": 12, "texto": "Quando eu estava com êles, eu os guardava em teu Nome. Eu conservei os que tu me deste: E nenhum dêles se perdeu, mas sòmente o que era filho de perdição para se cumprir a Escritura.", "nota": "fn17_3" },
+    { "n": 8, "texto": "Porque eu lhes dei as palavras que tu me deste: E êles as receberam, e verdadeiramente conheceram que eu saí de ti, e creram que tu me enviaste:" },
+    { "n": 9, "texto": "Por êles é que eu rogo: Eu não rogo pelo mundo, mas por aqueles que tu me deste: Porque são teus: <sup data-nota=\"fn17_1\">(1)</sup>" },
+    { "n": 10, "texto": "E tôdas as minhas coisas são tuas, e tôdas as tuas coisas são minhas: E neles sou eu glorificado." },
+    { "n": 11, "texto": "E eu não estou jamais no mundo, mas êles estão no mundo, e eu vou para ti. Padre Santo, guarda em teu Nome aqueles que me deste: Para que êles sejam um, assim como também nós. <sup data-nota=\"fn17_2\">(2)</sup>" },
+    { "n": 12, "texto": "Quando eu estava com êles, eu os guardava em teu Nome. Eu conservei os que tu me deste: E nenhum dêles se perdeu, mas sòmente o que era filho de perdição para se cumprir a Escritura. <sup data-nota=\"fn17_3\">(3)</sup>" },
     { "n": 13, "texto": "Mas agora vou eu para ti, e digo estas coisas, estando ainda no mundo, para que êles tenham em si mesmos a plenitude do meu gôzo." },
     { "n": 14, "texto": "Eu dei-lhes a tua palavra, e o mundo os aborreceu, porque êles não são do mundo, como também eu não sou do mundo." },
     { "n": 15, "texto": "Eu não peço que os tires do mundo, mas sim que os guardes do mal." },
@@ -21,18 +21,18 @@
     { "n": 17, "texto": "Santifica-os na verdade. A tua palavra é a verdade." },
     { "n": 18, "texto": "Assim como tu me enviaste ao mundo, também eu os enviei ao mundo." },
     { "n": 19, "texto": "E eu me santifico a mim mesmo por êles: Para que também êles sejam santificados na verdade." },
-    { "n": 20, "texto": "E eu não rogo sòmente por êles, mas rogo também por aqueles que hão de crer em mim por meio da sua palavra:", "nota": "fn17_4" },
+    { "n": 20, "texto": "E eu não rogo sòmente por êles, mas rogo também por aqueles que hão de crer em mim por meio da sua palavra: <sup data-nota=\"fn17_4\">(4)</sup>" },
     { "n": 21, "texto": "Para que êles sejam todos um, como tu, Pai, o és em mim, e eu em ti, para que também êles sejam um em nós, e creia o mundo que tu me enviaste." },
     { "n": 22, "texto": "E eu lhes dei a glória que tu me havias dado: Para que êles sejam um, como também nós somos um." },
-    { "n": 23, "texto": "Eu estou nêles, e tu estás em mim, para que êles sejam consumados na unidade, e para que o mundo conheça que tu me enviaste e que tu os amaste, como amaste também a mim." },
+    { "n": 23, "texto": "Eu estou neles, e tu estás em mim, para que êles sejam consumados na unidade, e para que o mundo conheça que tu me enviaste e que tu os amaste, como amaste também a mim." },
     { "n": 24, "texto": "Pai, a minha vontade é que onde eu estou, estejam também comigo aqueles que tu me deste, para verem a minha glória, que tu me deste: Porque me amaste antes da criação do mundo." },
-    { "n": 25, "texto": "Pai justo, o mundo não te conheceu: Mas eu conheci-te, e êstes conheceram que tu me enviaste." },
-    { "n": 26, "texto": "E eu lhes fiz conhecer o teu nome, e lho farei ainda conhecer: A fim de que o mesmo amor, com que tu me amaste, esteja nêles, e eu nêles." }
+    { "n": 25, "texto": "Pai justo, o mundo não te conheceu: Mas eu conheci-te, e estes conheceram que tu me enviaste." },
+    { "n": 26, "texto": "E eu lhes fiz conhecer o teu nome, e lho farei ainda conhecer: A fim de que o mesmo amor, com que tu me amaste, esteja neles, e eu neles." }
   ],
   "notas": {
-    "fn17_1": { "rotulo": "Eu não rogo pelo mundo", "texto": "Como se trata da oração especial, em que Jesus Cristo rogou eficazmente pela salvação dos escolhidos, por isso desta sua oração declara o Senhor excluído o \"Mundo\", que são os incrédulos, e os que vivem segundo a concupiscência, e os que por isso são réprobos. — Santo Agostinho no Tratado 107 sobre S. João." },
-    "fn17_2": { "rotulo": "Sejam um", "texto": "Para que êles sejam por união e caridade, o que nós somos por natureza." },
-    "fn17_3": { "rotulo": "O que era filho da perdição", "texto": "Hebraismo que significa o que ama ou acha preciosa a perdição. <strong>Para se cumprir a Escritura</strong> — Não se perdeu Judas porque assim o predisse a Escritura: mas por isso a Escritura o predisse, porque Judas se havia de perder, pois que o Espírito Santo, que falava por bôca de Davi, Sl 108, 8, via o enorme delito dêste apóstata. — Santo Tomás." },
-    "fn17_4": { "rotulo": "Que hão de crer em mim", "texto": "Roga o Senhor em qualidade de Pontífice, por todos os seus, que crêem nele, e haviam de crer na série de todos os séculos, até ao fim do mundo. — Pereira." }
+    "fn17_1": { "rotulo": "(1) EU NÃO ROGO PELO MUNDO", "texto": "Como se trata da oração especial, em que Jesus Cristo rogou eficazmente pela salvação dos escolhidos, por isso desta sua oração declara o Senhor excluído o \"Mundo\", que são os incrédulos, e os que vivem segundo a concupiscência, e os que por isso são réprobos. — Santo Agostinho no Tratado 107 sobre S. João." },
+    "fn17_2": { "rotulo": "(2) SEJAM UM", "texto": "Para que êles sejam por união e caridade, o que nós somos por natureza." },
+    "fn17_3": { "rotulo": "(3) O QUE ERA FILHO DA PERDIÇÃO", "texto": "Hebraismo que significa o que ama ou acha preciosa a perdição. <strong>Para se cumprir a Escritura</strong> — Não se perdeu Judas porque assim o predisse a Escritura: mas por isso a Escritura o predisse, porque Judas se havia de perder, pois que o Espírito Santo, que falava por bôca de Davi, Sl 108, 8, via o enorme delito dêste apóstata. — Santo Tomás." },
+    "fn17_4": { "rotulo": "(4) QUE HÃO DE CRER EM MIM", "texto": "Roga o Senhor em qualidade de Pontífice, por todos os seus, que crêem nele, e haviam de crêr na série de todos os séculos, até ao fim do mundo. — Pereira." }
   }
 }

@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "nt-02.pdf",
+      "paginas": [
+        139,
+        152
+      ],
+      "sha256": "f95d451eaff14c75178e72b031626ea5304bf88ca6e1a90b9b3faaf54ac8a118"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "E Aconteceo, que estando orando"
+  },
+  "ultimo": {
+    "versiculo": 54,
+    "trecho": "para o accusarem."
+  },
+  "recorte_sha256": "75eb6df4832b26d780860cc96d04d6bf1562de4d9174a1a566acf2462cc3a98b",
+  "observacao": "Tomo II do Novo Testamento, páginas físicas 139–152 (impressas 121–134). A segunda letra de [sois] em 11:44 perdeu tinta. Registou-se a conjectura baseada na linha, com fotografia e nota editorial.",
+  "ocr_sha256": "b60f8ca1972b366f4bded515b5f7c8f21b6f88d8d51875381671143862752255"
+}

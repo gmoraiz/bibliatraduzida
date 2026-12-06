@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-10.pdf",
+      "paginas": [
+        400,
+        406
+      ],
+      "sha256": "1a7e0919496db69575ac4dafd167334d4051368837a4d2e5a91670cf20bccda6"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "E tendo entrado em Jericó"
+  },
+  "ultimo": {
+    "versiculo": 48,
+    "trecho": "Porque todo o povo estava suspenso quando o ouvia."
+  },
+  "recorte_sha256": "b5f47e3d5c2947deaded1b8eafc4e506eafed7704b6cf185279a49fe71a71afc",
+  "observacao": "A página 400 contém também o fim de Lc 18. A página 406 contém também o início de Lc 20.",
+  "ocr_sha256": "d3ef4bff7f79fb43ebed20d17f4fef984c6646b392cb36c4e43dccdb936cf126"
+}

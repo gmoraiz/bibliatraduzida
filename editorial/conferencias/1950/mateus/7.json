@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-10.pdf",
+      "paginas": [
+        54,
+        57
+      ],
+      "sha256": "1a7e0919496db69575ac4dafd167334d4051368837a4d2e5a91670cf20bccda6"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Não queirais julgar, para que não sejais julgados."
+  },
+  "ultimo": {
+    "versiculo": 29,
+    "trecho": "como os escribas dêles, e os fariseus."
+  },
+  "recorte_sha256": "6ef936f264d045e0b4539555f76d92e20751f9e569813e6439a1edb8cfe0c99d",
+  "observacao": "A p. 57 contém também o início de Mt 8. Páginas comparadas integralmente e em sequência com o volume X. Sumário, 29 versículos e notas (1)–(4) cotejados em duas leituras. A nota (2) de Mt 7:6 aparece na p. 55, após a continuação do versículo. O rodapé da p. 57 pertence a Mt 8:2.",
+  "ocr_sha256": "f22316a7cc7cebf0004b52955c9d2d9fa3fde02764c51f1548b1c856b3d8cb68"
+}

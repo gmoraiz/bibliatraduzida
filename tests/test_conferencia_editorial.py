@@ -131,6 +131,10 @@ class ConferenciaEditorialTest(unittest.TestCase):
         self.registrar_ocr()
         with self.assertRaisesRegex(ValueError, "entre colchetes"):
             self.exigir()
+        self.capitulo["notas"]["n"]["rotulo"] = "(1) Uma [palavra]."
+        self.gravar(self.json, self.capitulo)
+        self.registrar_ocr()
+        self.exigir()
 
     def test_chamadas_no_texto_exigem_sinal_e_destino_proprios(self):
         verso = self.capitulo["versiculos"][0]

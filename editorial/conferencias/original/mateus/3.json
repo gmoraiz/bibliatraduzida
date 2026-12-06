@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "nt-01.pdf",
+      "paginas": [
+        46,
+        52
+      ],
+      "sha256": "5c578cbe8b8c47c952c808700d5ffb78a6f792df3dbc018046ac81884f0ac658"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Naquelles dias pois veio João Baptista"
+  },
+  "ultimo": {
+    "versiculo": 17,
+    "trecho": "no qual tenho posto toda a minha complacencia."
+  },
+  "recorte_sha256": "c5ca69eea8ee85d0ad4df9bcc0c238fc502f85aede528fb1c09b7e20ee040365",
+  "observacao": "Tomo I, pp. impressas 22–28. O começo de Mt 3 e o rodapé final de Mt 2 estão na p. 22. A nota de Mt 3:16 prossegue no pé da p. 28, abaixo do início de Mt 4. Duas leituras do sumário, 17 versículos e seis rodapés. Preservaram-se o paralelo a Isaías e a continuação da nota (f) sob Mt 4:1. A nota (e), p. 25, assinala letra conjectural na preposição antes de “pá”, com foto e justificativa.",
+  "ocr_sha256": "b804a7ae8cc735970c0966d19e81fde72b23dbb036035f22c55cf979ea751397"
+}

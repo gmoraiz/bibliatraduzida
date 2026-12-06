@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-10.pdf",
+      "paginas": [
+        158,
+        172
+      ],
+      "sha256": "1a7e0919496db69575ac4dafd167334d4051368837a4d2e5a91670cf20bccda6"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "E aconteceu isto: Que tendo Jesus acabado"
+  },
+  "ultimo": {
+    "versiculo": 75,
+    "trecho": "para fora, chorou amargamente. (34)"
+  },
+  "recorte_sha256": "947bb4ba1527f242b7138b022a9ce131e7e1c1d1826937840af7bbfaba9b6aec",
+  "observacao": "A p. 158 contém também o fim de Mt 25. Páginas comparadas integralmente e em sequência com o volume X. Cotejados os 75 versículos e os 34 rodapés em duas leituras. Em 26:71 a nota (32) atravessa as pp. 171–172, com a frase «segundo consta de S. Lucas». O rodapé (23) imprime «verso 1» na p. 167.",
+  "ocr_sha256": "85061a32c3b8ddc44f229c4759a94a8c90b52557774bed4ade2401d63078fd54"
+}

@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "nt-02.pdf",
+      "paginas": [
+        371,
+        379
+      ],
+      "sha256": "f95d451eaff14c75178e72b031626ea5304bf88ca6e1a90b9b3faaf54ac8a118"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "E Passando Jesus, vio"
+  },
+  "ultimo": {
+    "versiculo": 41,
+    "trecho": "Fica subsistindo o vosso peccado."
+  },
+  "recorte_sha256": "cd90353fad01db14e4e113cf7916165426e3551fe018914e301e0c82021ad17c",
+  "observacao": "Tomo II, folhas impressas 357–365. A última página também contém o começo de João 10.",
+  "ocr_sha256": "d17e080475c81adf37aabda9e6c402d618133896b4e53df283e6303c829fb2cc"
+}

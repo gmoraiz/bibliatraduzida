@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "nt-02.pdf",
+      "paginas": [
+        390,
+        402
+      ],
+      "sha256": "f95d451eaff14c75178e72b031626ea5304bf88ca6e1a90b9b3faaf54ac8a118"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Estava pois enfermo hum homem"
+  },
+  "ultimo": {
+    "versiculo": 56,
+    "trecho": "o denunciasse para o prenderem."
+  },
+  "recorte_sha256": "f599a2fb1f38d36e34f381a8c3e6d6e6dc155a3abc480bc8aec297a88c7eb9cc",
+  "observacao": "Tomo II, folhas impressas 376–388.",
+  "ocr_sha256": "a7ee0181f3b2d73a8ac2a6d0ebb79cbea3d1cd883db404780ed22d53895792e3"
+}

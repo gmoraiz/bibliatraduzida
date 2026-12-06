@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "nt-01.pdf",
+      "paginas": [
+        331,
+        341
+      ],
+      "sha256": "5c578cbe8b8c47c952c808700d5ffb78a6f792df3dbc018046ac81884f0ac658"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Principio do Evangelho"
+  },
+  "ultimo": {
+    "versiculo": 45,
+    "trecho": "ter com elle."
+  },
+  "recorte_sha256": "0b2d2a15ad36605bc20ed7bb21f7b35480c7283890da109415cc189edaddcc0b",
+  "observacao": "Tomo I do Novo Testamento, páginas impressas 307–317. A página física 341 encerra I e abre II. A nota (a) continua na 332.",
+  "ocr_sha256": "036c3bfd4b4444b76769799d95c675c10528819830089c084a5c985d58713ac9"
+}

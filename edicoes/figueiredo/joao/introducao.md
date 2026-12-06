@@ -1,10 +1,5 @@
-# João — Introdução — Relatório de Revisão
+# Introdução ao Evangelho de S. João
 
-- **Fonte:** .pdfs/figueiredo/joao.pdf (páginas 1-15)
-- **Campo:** index.json → introducao
+O texto publicado no índice transcreve a introdução da edição de 1950, volume XI, páginas impressas 5–19. O [PDF da introdução](introducao.pdf) conserva também a página 20, em branco. O capítulo 1 começa na página 21.
 
-## Pontos de revisão
-
-1. Introdução extraída do OCR e resumida no campo introducao do index.json.
-2. O texto completo da introdução ocupa 15 páginas no PDF original.
-3. O campo introducao contém um resumo dos pontos principais.
+O resumo anterior abrangia partes das páginas 5–9. A transcrição inclui as seções sobre o autor, o caráter do Evangelho, a data e o lugar de composição, o plano, os testemunhos da antiguidade, os argumentos internos e as objeções discutidas pelo editor.

@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "nt-01.pdf",
+      "paginas": [
+        107,
+        116
+      ],
+      "sha256": "5c578cbe8b8c47c952c808700d5ffb78a6f792df3dbc018046ac81884f0ac658"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Então convocados os seus doze Discipulos"
+  },
+  "ultimo": {
+    "versiculo": 42,
+    "trecho": "que não perderá a sua recompensa."
+  },
+  "recorte_sha256": "8b8ee75424017cfcfecc8d7c13513d698ed441a748839c7c4f30e9bef2fe89d9",
+  "observacao": "Tomo I, pp. 83–92. A p. 83 é partilhada com o fim de Mt 9. Duas leituras dos 42 versículos, do sumário e dos 11 rodapés impressos. Em 10:37, p. 91, a leitura tipográfica sob a rasura consta entre colchetes com fotografia da linha, nota editorial e cartão original-mateus-10-37-filho.",
+  "ocr_sha256": "ae7b86bbddeb98cdb71fe7ca80c495b011ffbc868c97f1a12b40ba6b09813d36"
+}

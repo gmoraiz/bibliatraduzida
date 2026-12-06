@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-10.pdf",
+      "paginas": [
+        337,
+        343
+      ],
+      "sha256": "1a7e0919496db69575ac4dafd167334d4051368837a4d2e5a91670cf20bccda6"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "E aconteceu depois, que Jesus caminhava"
+  },
+  "ultimo": {
+    "versiculo": 56,
+    "trecho": "a pessoa alguma o que se tinha passado."
+  },
+  "recorte_sha256": "858b07c0761d06e32519caebf5d8985f051630af5f9729d6b073cff260a2b82a",
+  "observacao": "A página 343 contém também o início de Lc 9.",
+  "ocr_sha256": "021082cb9c7ee81c86819d3e9f2780e3aeef29193923e5364625f2d204054aa2"
+}

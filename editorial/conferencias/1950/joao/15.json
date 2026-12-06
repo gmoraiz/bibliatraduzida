@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-11.pdf",
+      "paginas": [
+        111,
+        115
+      ],
+      "sha256": "e5df3481d8f4a65acb5ae136b424fdef0505395d7c046b94c5009c7094331bba"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Eu sou a videira verdadeira"
+  },
+  "ultimo": {
+    "versiculo": 27,
+    "trecho": "porque estais comigo desde o princípio."
+  },
+  "recorte_sha256": "2c570be8ac486e07c32c96441c8655203b1259dd2200de3512375f1f4c33eafa",
+  "observacao": "A página 111 contém também o final de João 14. A página 115 contém também o início de João 16.",
+  "ocr_sha256": "bde20861270e1c0bd5c9fff7cc655e74773f7163dade56190d39130de75eaf9e"
+}

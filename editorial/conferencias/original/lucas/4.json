@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "nt-02.pdf",
+      "paginas": [
+        64,
+        72
+      ],
+      "sha256": "f95d451eaff14c75178e72b031626ea5304bf88ca6e1a90b9b3faaf54ac8a118"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Cheio pois do Espirito Santo"
+  },
+  "ultimo": {
+    "versiculo": 44,
+    "trecho": "prégando nas Synagogas de Galiléa."
+  },
+  "recorte_sha256": "966ebe33b00fbe964be767a7845ad93f975b2ed6e55f628f04945e08d0b16bdd",
+  "observacao": "Tomo II do Novo Testamento, páginas físicas 64–72 (impressas 46–54).",
+  "ocr_sha256": "94e18921038cf234b8c7332d56fdb15e1ad90f6c53e77b9f8b30236f155c9a19"
+}

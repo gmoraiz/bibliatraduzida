@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-10.pdf",
+      "paginas": [
+        77,
+        85
+      ],
+      "sha256": "1a7e0919496db69575ac4dafd167334d4051368837a4d2e5a91670cf20bccda6"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Naquele tempo, num dia de sábado, saiu Jesus"
+  },
+  "ultimo": {
+    "versiculo": 50,
+    "trecho": "Êsse é meu irmão, e irmã e mãe."
+  },
+  "recorte_sha256": "8bf68ec785e0fcf15285680c509bd8da6fa5c13ab1354ce1f156371565815e76",
+  "observacao": "A p. 85 contém também o início de Mt 13. Páginas comparadas integralmente e em sequência com o volume X. Duas leituras do sumário, dos 50 versículos e dos onze rodapés, inclusive a continuação de (9) nas pp. 83–84 e o final de 12:32 na p. 81.",
+  "ocr_sha256": "7f830b6954239800d825dc919aedca1dd76e3f9c47ddda077d22c0c43a174029"
+}

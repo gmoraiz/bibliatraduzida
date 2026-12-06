@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "nt-01.pdf",
+      "paginas": [
+        234,
+        245
+      ],
+      "sha256": "5c578cbe8b8c47c952c808700d5ffb78a6f792df3dbc018046ac81884f0ac658"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Então fallou Jesus"
+  },
+  "ultimo": {
+    "versiculo": 39,
+    "trecho": "em Nome do Senhor."
+  },
+  "recorte_sha256": "aacf45e2c7df6bf81a1c1d93ad63ef35c5e11f6feeb46cf17dbdfbe945f0f259",
+  "observacao": "Tomo I do Novo Testamento, pp. impressas 210–221. Começa na última página de XXII, e as últimas linhas do comentário sobre 23:37 acabam na p. 221.",
+  "ocr_sha256": "4ffca593d03fd06c00d6e9ad85d0f1606b52746e9a2fd67847c1de6801f5e31b"
+}

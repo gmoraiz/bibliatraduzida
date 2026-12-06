@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "nt-01.pdf",
+      "paginas": [
+        193,
+        203
+      ],
+      "sha256": "5c578cbe8b8c47c952c808700d5ffb78a6f792df3dbc018046ac81884f0ac658"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "E Aconteceo que tendo Jesus acabado estes discursos"
+  },
+  "ultimo": {
+    "versiculo": 30,
+    "trecho": "virão a ser os primeiros."
+  },
+  "recorte_sha256": "503cdbbac328769f3ca080b9de15b112ef83cee26f7118cdfa24c11d9d8479d0",
+  "observacao": "Tomo I, pp. 169–179. O fim do versículo 30 e a continuação do último rodapé aparecem na p. 179, compartilhada com Mt 20. Duas leituras do sumário, dos 30 versículos, da citação marginal e de doze rodapés impressos. Em 19:28, p. 178, publicou-se “Thr[o]nos” com a fotografia e a justificativa fundada no “Throno” que aparece três linhas antes.",
+  "ocr_sha256": "764e3a3036f55e003e8e257c3bf1971f128d9864ea9e5bfdd93dc717988a6062"
+}

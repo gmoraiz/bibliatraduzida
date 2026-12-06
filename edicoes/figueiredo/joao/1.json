@@ -1,69 +1,252 @@
 {
   "num": 1,
-  "sumario": "O Verbo gerado antes de todo o tempo. Êle é Deus e está com Deus. É o Autor de tudo o que foi criado. É a vida, é a luz dos homens todos. Êle se fêz homem. João Batista dá testemunho dêle. E o declara Cordeiro de Deus. André, com outro mais segue a Jesus, e lhe leva seu irmão. Jesus olhando para êste, muda-lhe o nome de Simão no de Pedro. Chama a Filipe, e Filipe lhe leva Natanael.",
+  "sumario": "O VERBO GERADO ANTES DE TODO O TEMPO. ÊLE É DEUS E ESTÁ COM DEUS. É O AUTOR DE TUDO O QUE FOI CRIADO. É A VIDA, É A LUZ DOS HOMENS TODOS. ÊLE SE FEZ HOMEM. JOÃO BATISTA DÁ TESTEMUNHO DÊLE. E O DECLARA CORDEIRO DE DEUS. ANDRÉ, COM OUTRO MAIS SEGUE A JESUS, E LHE LEVA SEU IRMÃO. JESUS OLHANDO PARA ÊSTE, MUDA-LHE O NOME DE SIMÃO NO DE PEDRO. CHAMA A FILIPE, E FILIPE LHE LEVA NATANAEL.",
   "versiculos": [
-    { "n": 1, "texto": "No princípio era o Verbo, e o Verbo estava com Deus, e o Verbo era Deus.", "nota": "fn1_1" },
-    { "n": 2, "texto": "Êle estava no princípio com Deus." },
-    { "n": 3, "texto": "Tôdas as coisas foram feitas por êle: E nada do que foi feito, foi feito sem êle.", "nota": "fn1_2" },
-    { "n": 4, "texto": "Nêle estava a vida, e a vida era a luz dos homens:" },
-    { "n": 5, "texto": "E a luz resplandece nas trevas, mas as trevas não a compreenderam." },
-    { "n": 6, "texto": "Houve um homem enviado por Deus que se chamava João." },
-    { "n": 7, "texto": "Êste veio por testemunha, para dar testemunho da luz, a fim de que todos cressem por meio dêle:" },
-    { "n": 8, "texto": "Êle não era a luz, mas para que desse testemunho da luz." },
-    { "n": 9, "texto": "Era a luz verdadeira, que alumia a todo o homem, que vem a êste mundo:" },
-    { "n": 10, "texto": "Estava no mundo, e o mundo foi feito por êle e o mundo não o conheceu." },
-    { "n": 11, "texto": "Veio para o que era seu, e os seus não o receberam:" },
-    { "n": 12, "texto": "Mas a todos os que o receberam, deu êle poder de se fazerem filhos de Deus aos que crêem no seu nome:", "nota": "fn1_3" },
-    { "n": 13, "texto": "Que não nasceram do sangue, nem da vontade da carne, nem da vontade do varão, mas de Deus." },
-    { "n": 14, "texto": "E o Verbo se fez carne, e habitou entre nós: E nós vimos a sua glória, a sua glória como de Filho unigênito do Pai, cheio de graça e de verdade.", "nota": "fn1_4" },
-    { "n": 15, "texto": "João dá testemunho dêle, e clama, dizendo: Êste era o de quem eu disse: O que há de vir depois de mim, foi preferido a mim: Porque era antes de mim.", "nota": "fn1_5" },
-    { "n": 16, "texto": "E todos nós participamos da sua plenitude; e graça por graça:", "nota": "fn1_6" },
-    { "n": 17, "texto": "Porque a lei foi dada por Moisés, a graça, e a verdade foi trazida por Jesus Cristo.", "nota": "fn1_7" },
-    { "n": 18, "texto": "Ninguém jamais viu a Deus: O Filho unigênito, que está no seio do Pai, êsse é quem o deu a conhecer.", "nota": "fn1_8" },
-    { "n": 19, "texto": "E êste é o testemunho que deu João, quando os judeus lhe enviaram de Jerusalém sacerdotes e levitas a perguntar-lhe: Quem és tu?" },
-    { "n": 20, "texto": "Porque êle confessou, e não negou: E confessou: Eu não sou o Cristo." },
-    { "n": 21, "texto": "E perguntaram-lhe: Pois quem és logo? És tu Elias? E êle respondeu: Não o sou. És tu profeta? E respondeu: Não." },
-    { "n": 22, "texto": "Disseram então êles: Quem és tu logo, para que possamos dar resposta aos que nos enviaram? Que dizes de ti mesmo?" },
-    { "n": 23, "texto": "Disse-lhes êle: Eu sou a voz do que clama no deserto: Endireitai o caminho do Senhor, como o disse o profeta Isaías." },
-    { "n": 24, "texto": "Ora, os que haviam sido enviados, eram de entre os fariseus." },
-    { "n": 25, "texto": "E êles lhe fizeram esta pergunta, e lhe disseram: Por que batizas logo, se tu não és o Cristo, nem Elias, nem profeta?" },
-    { "n": 26, "texto": "João respondeu, dizendo-lhes: Eu batizo em água, mas no meio de vós esteve quem vós não conheceis." },
-    { "n": 27, "texto": "Êsse é o que há de vir depois de mim, que foi preferido a mim, de quem eu não sou digno de desatar a correia dos sapatos." },
-    { "n": 28, "texto": "Estas coisas passaram em Betânia da banda dalém do Jordão, onde João estava batizando:" },
-    { "n": 29, "texto": "No dia seguinte viu João a Jesus, que vinha para êle, e disse: Eis aqui o Cordeiro de Deus, eis aqui o que tira o pecado do mundo.", "nota": "fn1_9" },
-    { "n": 30, "texto": "Êste é o mesmo de quem eu disse: Depois de mim vem um homem, que me foi preferido, porque era antes de mim:" },
-    { "n": 31, "texto": "E eu não o conhecia, mas por isso eu vim batizar em água, para êle ser conhecido em Israel." },
-    { "n": 32, "texto": "E João deu testemunho, dizendo: Vi o Espírito que descia do Céu em forma de pomba, e repousou sôbre êle." },
-    { "n": 33, "texto": "E eu não o conhecia: Mas o que me mandou batizar em água, me disse: Aquêle, sôbre que tu vires descer o Espírito, e repousar sôbre êle, êsse é o que batiza no Espírito Santo." },
-    { "n": 34, "texto": "E eu o vi: E dei testemunho de que êle é o Filho de Deus." },
-    { "n": 35, "texto": "Ao outro dia ainda João lá estava, e dois de seus discípulos." },
-    { "n": 36, "texto": "E vendo a Jesus, que ia passando, disse: Eis ali o Cordeiro de Deus." },
-    { "n": 37, "texto": "Então os dois discípulos, quando isto lhe ouviram dizer, foram logo seguindo a Jesus." },
-    { "n": 38, "texto": "E Jesus olhando para trás, e vendo que iam após êle, disse-lhes: Que buscais vós? Disseram-lhe êles: Rabi, (que quer dizer mestre) onde assistes tu?" },
-    { "n": 39, "texto": "Respondeu-lhes Jesus: Vinde, e vêde. Foram êles, e viram onde assistia, e ficaram lá aquêle dia: Era então quase a hora décima." },
-    { "n": 40, "texto": "E André, irmão de Simão Pedro, era um dos dois que tinham ouvido o que João dissera, e que tinham seguido a Jesus." },
-    { "n": 41, "texto": "Êste encontrou primeiro a seu irmão Simão, e lhe disse: Temos achado ao Messias (que quer dizer o Cristo)." },
-    { "n": 42, "texto": "E levou-o a Jesus. E Jesus depois de olhar para êle, disse: Tu és Simão, filho de Jona: Tu serás chamado Cefas, que quer dizer Pedro." },
-    { "n": 43, "texto": "No dia seguinte quis Jesus ir a Galiléia e achou lá a Filipe. Disse-lhe então: Segue-me." },
-    { "n": 44, "texto": "E era Filipe natural da cidade de Betsaida, donde também o eram André e Pedro." },
-    { "n": 45, "texto": "Encontrou Filipe a Natanael e disse-lhe: Saberás que achamos aquêle de quem falou Moisés na Lei; e de quem escreveram os profetas, a saber, Jesus de Nazaré, filho de José." },
-    { "n": 46, "texto": "E Natanael lhe disse: De Nazaré pode sair coisa que boa seja? Disse-lhe Filipe: Vem, e vê.", "nota": "fn1_10" },
-    { "n": 47, "texto": "Viu Jesus a Natanael, que vinha buscá-lo e disse dêle: Eis aqui um verdadeiro israelita, em quem não há dolo." },
-    { "n": 48, "texto": "Perguntou-lhe Natanael: Donde me conheces tu? Respondeu Jesus, e disse-lhe: Primeiro que Filipe te chamasse, te vi eu, quando estavas debaixo da figueira." },
-    { "n": 49, "texto": "Natanael lhe respondeu, e disse: Mestre, tu és o Filho de Deus, tu és o rei de Israel." },
-    { "n": 50, "texto": "Jesus respondeu, e disse-lhe: Porque eu te disse: Que te vi debaixo da figueira, crês: Maiores coisas que estas verás." },
-    { "n": 51, "texto": "Também lhe disse: Na verdade, na verdade vos digo, que vereis o Céu aberto, e os anjos de Deus subindo e descendo sôbre o Filho do homem." }
+    {
+      "n": 1,
+      "texto": "No princípio era o Verbo, e o Verbo estava com Deus, e o Verbo era Deus. <sup data-nota=\"fn1_1\">(1)</sup>"
+    },
+    {
+      "n": 2,
+      "texto": "Êle estava no princípio com Deus."
+    },
+    {
+      "n": 3,
+      "texto": "Tôdas as coisas foram feitas por êle: E nada do que foi feito, foi feito sem êle. <sup data-nota=\"fn1_2\">(2)</sup>"
+    },
+    {
+      "n": 4,
+      "texto": "Nele estava a vida, e a vida era a luz dos homens:"
+    },
+    {
+      "n": 5,
+      "texto": "E a luz resplandece nas trevas, mas as trevas não a compreenderam."
+    },
+    {
+      "n": 6,
+      "texto": "Houve um homem enviado por Deus que se chamava João."
+    },
+    {
+      "n": 7,
+      "texto": "Êste veio por testemunha, para dar testemunho da luz, a fim de que todos cressem por meio dêle:"
+    },
+    {
+      "n": 8,
+      "texto": "Êle não era a luz, mas para que desse testemunho da luz."
+    },
+    {
+      "n": 9,
+      "texto": "Era a luz verdadeira, que alumia a todo o homem, que vem a êste mundo:"
+    },
+    {
+      "n": 10,
+      "texto": "Estava no mundo, e o mundo foi feito por êle e o mundo não o conheceu."
+    },
+    {
+      "n": 11,
+      "texto": "Veio para o que era seu, e os seus não o receberam:"
+    },
+    {
+      "n": 12,
+      "texto": "Mas a todos os que o receberam, deu êle poder de se fazerem filhos de Deus aos que crêem no seu nome: <sup data-nota=\"fn1_3\">(3)</sup>"
+    },
+    {
+      "n": 13,
+      "texto": "Que não nasceram do sangue, nem da vontade da carne, nem da vontade do varão, mas de Deus."
+    },
+    {
+      "n": 14,
+      "texto": "E o Verbo se fez carne, e habitou entre nós: E nós vimos a sua glória, a sua glória como de Filho unigênito do Pai, cheio de graça e de verdade. <sup data-nota=\"fn1_4\">(4)</sup>"
+    },
+    {
+      "n": 15,
+      "texto": "João dá testemunho dêle, e clama, dizendo: Êste era o de quem eu disse: O que há de vir depois de mim, foi preferido a mim: Porque era antes de mim. <sup data-nota=\"fn1_5\">(5)</sup>"
+    },
+    {
+      "n": 16,
+      "texto": "E todos nós participamos da sua plenitude; e graça por graça: <sup data-nota=\"fn1_6\">(6)</sup>"
+    },
+    {
+      "n": 17,
+      "texto": "Porque a lei foi dada por Moisés, a graça, e a verdade foi trazida por Jesus Cristo. <sup data-nota=\"fn1_7\">(7)</sup>"
+    },
+    {
+      "n": 18,
+      "texto": "Ninguém jamais viu a Deus: O Filho unigênito, que está no seio do Pai, êsse é quem o deu a conhecer. <sup data-nota=\"fn1_8\">(8)</sup>"
+    },
+    {
+      "n": 19,
+      "texto": "E êste é o testemunho que deu João, quando os judeus lhe enviaram de Jerusalém sacerdotes e levitas a perguntar-lhe: Quem és tu?"
+    },
+    {
+      "n": 20,
+      "texto": "Porque êle confessou, e não negou: E confessou: Eu não sou o Cristo."
+    },
+    {
+      "n": 21,
+      "texto": "E perguntaram-lhe: Pois quem és logo? E’s tu Elias? E êle respondeu: Não o sou. E’s tu profeta? E respondeu: Não."
+    },
+    {
+      "n": 22,
+      "texto": "Disseram então êles: Quem és tu logo, para que possamos dar resposta aos que nos enviaram? Que dizes de ti mesmo?"
+    },
+    {
+      "n": 23,
+      "texto": "Disse-lhes êle: Eu sou a voz do que clama no deserto: Endireitai o caminho do Senhor, como o disse o profeta Isaias."
+    },
+    {
+      "n": 24,
+      "texto": "Ora, os que haviam sido enviados, eram de entre os fariseus."
+    },
+    {
+      "n": 25,
+      "texto": "E êles lhe fizeram esta pergunta, e lhe disseram: Por que batizas logo, se tu não és o Cristo, nem Elias, nem profeta?"
+    },
+    {
+      "n": 26,
+      "texto": "João respondeu, dizendo-lhes: Eu batizo em água, mas no meio de vós esteve quem vós não conheceis."
+    },
+    {
+      "n": 27,
+      "texto": "Êsse é o que há de vir depois de mim, que foi preferido a mim, de quem eu não sou digno de desatar a correia dos sapatos."
+    },
+    {
+      "n": 28,
+      "texto": "Estas coisas passaram em Betânia da banda dalém do Jordão, onde João estava batizando."
+    },
+    {
+      "n": 29,
+      "texto": "No dia seguinte viu João a Jesus, que vinha para êle, e disse: Eis aqui o Cordeiro de Deus, eis aqui o que tira o pecado do mundo. <sup data-nota=\"fn1_9\">(9)</sup>"
+    },
+    {
+      "n": 30,
+      "texto": "Êste é o mesmo de quem eu disse: Depois de mim vem um homem, que me foi preferido, porque era antes de mim:"
+    },
+    {
+      "n": 31,
+      "texto": "E eu não o conhecia, mas por isso eu vim batizar em água, para êle ser conhecido em Israel."
+    },
+    {
+      "n": 32,
+      "texto": "E João deu testemunho, dizendo: Vi o Espírito que descia do Céu em forma de pomba, e repousou sôbre êle."
+    },
+    {
+      "n": 33,
+      "texto": "E eu não o conhecia: Mas o que me mandou batizar em água, me disse: Aquele, sôbre que tu vires descer o Espírito, e repousar sôbre êle, esse é o que batiza no Espírito Santo."
+    },
+    {
+      "n": 34,
+      "texto": "E eu o vi: E dei testemunho do que êle é o Filho de Deus."
+    },
+    {
+      "n": 35,
+      "texto": "Ao outro dia ainda João lá estava, e dois de seus discípulos."
+    },
+    {
+      "n": 36,
+      "texto": "E vendo a Jesus, que ia passando, disse: Eis ali o Cordeiro de Deus."
+    },
+    {
+      "n": 37,
+      "texto": "Então os dois discípulos, quando isto lhe ouviram dizer, foram logo seguindo a Jesus."
+    },
+    {
+      "n": 38,
+      "texto": "E Jesus olhando para trás, e vendo que iam após êle, disse-lhes: Que buscais vós? Disseram-lhe êles: Rabi, (que quer dizer mestre) onde assistes tu?"
+    },
+    {
+      "n": 39,
+      "texto": "Respondeu-lhes Jesus: Vinde, e vêde. Foram êles, e viram onde assistia, e ficaram lá aquele dia: Era então quase a hora décima."
+    },
+    {
+      "n": 40,
+      "texto": "E André, irmão de Simão Pedro, era um dos dois que tinham ouvido o que João dissera, e que tinham seguido a Jesus."
+    },
+    {
+      "n": 41,
+      "texto": "Êste encontrou primeiro a seu irmão Simão, e lhe disse: Temos achado ao Messias (que quer dizer o Cristo)."
+    },
+    {
+      "n": 42,
+      "texto": "E levou-o a Jesus. E Jesus depois de olhar para êle, disse: Tu és Simão, filho de Jona: Tu serás chamado Cefas, que quer dizer Pedro."
+    },
+    {
+      "n": 43,
+      "texto": "No dia seguinte quis Jesus ir a Galiléia e achou lá a Filipe. Disse-lhe então: Segue-me."
+    },
+    {
+      "n": 44,
+      "texto": "E era Filipe natural da cidade de Betsaida, donde também o eram André e Pedro."
+    },
+    {
+      "n": 45,
+      "texto": "Encontrou Filipe a Natanael e disse-lhe: Saberás que achamos aquele de quem falou Moisés na Lei, e de quem escreveram os profetas, a saber, Jesus de Nazaré, filho de José."
+    },
+    {
+      "n": 46,
+      "texto": "E Natanael lhe disse: De Nazaré pode sair coisa que boa seja? Disse-lhe Filipe: Vem, e vê. <sup data-nota=\"fn1_10\">(10)</sup>"
+    },
+    {
+      "n": 47,
+      "texto": "Viu Jesus a Natanael, que vinha buscá-lo e disse dêle: Eis aqui um verdadeiro israelita, em quem não há dolo."
+    },
+    {
+      "n": 48,
+      "texto": "Perguntou-lhe Natanael: Donde me conheces tu? Respondeu Jesus, e disse-lhe: Primeiro que Filipe te chamasse, te vi eu, quando estavas debaixo da figueira."
+    },
+    {
+      "n": 49,
+      "texto": "Natanael lhe respondeu, e disse: Mestre, tu és o Filho de Deus, tu és o rei de Israel."
+    },
+    {
+      "n": 50,
+      "texto": "Jesus respondeu, e disse-lhe: Porque eu te disse: Que te vi debaixo da figueira, crês: Maiores coisas que estas verás."
+    },
+    {
+      "n": 51,
+      "texto": "Também lhe disse: Na verdade, na verdade vos digo, que vereis o Céu aberto, e os anjos de Deus subindo e descendo sôbre o Filho do homem."
+    }
   ],
   "notas": {
-    "fn1_1": { "rotulo": "No princípio", "texto": "Lá em tôda a eternidade; nesse princípio sem princípio. — Pereira. O Verbo — Em grego <em>logos</em>. A escolha desta palavra não foi certamente arbitrária. Parece que lhe foi revelada, embora se não possa determinar com segurança o instante em que foi feita essa revelação. Não se confunde o Verbo de S. João com o <em>logos</em> de Platão, que emprega êste têrmo numa acepção totalmente diversa daquela em que é tomado pelo Evangelista. Para o filósofo grego o <em>logos</em> não é uma pessoa, mas uma abstração, a razão de Deus receptáculo de todas as suas obras. Muito mais diverso ainda é o de Fílon, que tanto quanto é possível perceber êste filósofo através das nuvens das suas alegorias, nada tem que ver com o verdadeiro Deus, e por consequência impossível de se identificar com o Messias. Não foi à filosofia pagã que S. João foi buscar êste pensamento tão superiormente expandido neste capítulo. Com Deus — Não como uma palavra (isso quer dizer verbo) exterior, ou adventícia; mas como uma palavra consubstancial daquele com quem estava; pois com Deus não pode estar coisa, que não seja da sua mesma substância. Sendo que o padre Amelote verte <em>en Dieu</em>, o que a Vulgata diz, <em>apud Deum</em>: eu preferi as versões de Mons, de Sacy, de Huré, e de Mesengui, que todas trazem, <em>avec Dieu</em>, pelas gravíssimas razões de autoridade, que se podem ver na \"Defense de la Traduction du Nouveau Testament imprimée a Mons.\" Parte 3, pág. 1 e seguintes. Era Deus — E como êste Verbo, que era Deus, estava com Deus, segue-se que o Verbo era na pessoa distinto daquele com quem estava. E como ambos eram Deus, segue-se que sendo ambos um só na substância, ou natureza, eram distintos nas pessoas. De sorte que êste Evangelho igualmente arruína a heresia dos arianos e a dos sabelianos. E para mostrar a divindade do Verbo encarnado, é que principalmente pegou na pena S. João, como advertem Santo Irineu e S. Jerônimo." },
-    "fn1_2": { "rotulo": "Foi feito sem êle", "texto": "Se nada do que foi feito foi feito sem o Verbo, logo o Verbo não foi feito, logo não é criatura. Santo Agostinho. Em alguns Códices se lia dêste modo: <em>Et sine ipso factum est nihil: quod factum est in ipso, vita erat</em>." },
-    "fn1_3": { "rotulo": "Mas a todos", "texto": "Aos que o reconheceram por seu redentor e Salvador: deu-lhes a prerrogativa e direito de serem filhos de Deus, como irmãos de Jesus Cristo, e por conseguinte herdeiros da eterna felicidade; e isto não por uma geração, ou parentesco carnal, senão por um nascimento todo espiritual, que vem do Espírito de Deus, pelo qual se corrigem as más inclinações, se dissipam as trevas da alma, o coração se purifica, e se incende em vivas chamas de amor Divino: não pela circuncisão, nem pelo sacrifício do cordeiro pascal, senão por virtude do batismo do verdadeiro cordeiro sacrificado na Cruz." },
-    "fn1_4": { "rotulo": "E o Verbo se fez carne", "texto": "Fez-se homem, \"não por conversão da Divindade em Homem, mas por assunção da humanidade em Deus\" como diz o símbolo atribuído a Santo Atanásio. Cheio de graça e de verdade — Estas palavras se devem referir às precedentes: \"E habitou entre nós cheio de graça\", para nos curar dos nossos pecados, e encher-nos dos seus dons. \"Cheio de verdade\": para dissipar as nossas trevas, instruindo-nos na sua Santa Lei, e inspirando-nos as regras puras do seu Evangelho." },
-    "fn1_5": { "rotulo": "Foi preferido", "texto": "Foi gerado <em>ab aeterno</em> por Deus seu Pai. Ainda que eu tenho sido o primeiro que vos tenho pregado, não creiais que sou maior, antes infinitamente inferior ao que vos virá a pregar depois. Porque êste é de tôda a eternidade antes que eu. — S. João Crisóstomo." },
-    "fn1_6": { "rotulo": "E graça por graça", "texto": "A graça da lei nova pela graça da lei velha, segundo parece do verso 17. Ou a graça da glória pela graça da justificação, como entende Santo Agostinho." },
-    "fn1_7": { "rotulo": "A graça e a verdade", "texto": "Moisés, ministro do Antigo Testamento, promulgou solenemente uma Lei, na qual tôdas as cerimônias não eram mais que sombras e figuras, que descobriram ao homem as obrigações que tinha, porém sem lhe dar socorros para as cumprir. Mas Jesus Cristo, mediador do Novo Testamento substituindo a verdade às figuras, nos tem dado um espírito de graça que nos faz amar e cumprir a lei. — Santo Agostinho." },
-    "fn1_8": { "rotulo": "Que está no seio do Pai", "texto": "Que é da mesma natureza e substância. — S. João Crisóstomo, S. Cirilo, e Santo Agostinho." },
-    "fn1_9": { "rotulo": "O que tira o pecado do mundo", "texto": "Nestas palavras fêz alusão ao cordeiro pascal, que devia ser sacrificado segundo a lei de Moisés, e também ao que havia dito o profeta Isaías, 53. Que seria levado à morte como uma ovelha, e que estaria em silêncio e mudo como um cordeiro diante daquele que o está tosquiando. S. João Crisóstomo." },
-    "fn1_10": { "rotulo": "De Nazaré pode sair coisa que boa seja", "texto": "Isto lhe dizia, conforme a idéia geral que se tinha desta cidade, que estava em grande descrédito entre os judeus, e também porque tinha conhecimento da profecia, que falava do Messias, sabia que o que havia de mandar em Israel, havia de sair de Belém; <em>Miq</em> 5, 2." }
+    "fn1_1": {
+      "rotulo": "(1) NO PRINCÍPIO",
+      "texto": "Lá em toda a eternidade; nesse princípio sem princípio. — <strong>Pereira.</strong> <strong>O VERBO</strong> — Em grego <strong>logos</strong>. A escolha desta palavra não foi certamente arbitrária. Parece que lhe foi revelada, embora se não possa determinar com segurança o instante em que foi feita essa revelação. Não se confunde o Verbo de S. João com o <strong>logos</strong> de Platão, que emprega êste têrmo numa acepção totalmente diversa daquela em que é tomado pelo Evangelista. Para o filósofo grego o <strong>logos</strong> não é uma pessoa, mas uma abstração, a razão de Deus receptáculo de todas as suas obras. Muito mais diverso ainda é o de Filon, que tanto quanto é possível perceber êste filósofo através das nuvens das suas alegorias, nada tem que ver com o verdadeiro Deus, e por conseqüência impossivel de se identificar com o Messias. Não foi à filosofia pagã que S. João foi buscar êste pensamento tão superiormente expandido neste capítulo. <strong>COM DEUS</strong> — Não como uma palavra (isso quer dizer verbo) exterior, ou adventícia; mas como uma palavra consubstancial daquele com quem estava: pois com Deus não pode estar coisa, que não seja da sua mesma substância. Sendo que o padre Amelote verte <strong>en Dieu</strong>, o que a Vulgata diz, <strong>apud Deum</strong>: eu preferi as versões de Mons, de Sacy, de Huré, e de Mesengui, que todas trazem, <strong>avec Dieu</strong>, pelas gravíssimas razões de autoridade, que se podem ver na \"Defense de la Traduction du Nouveau Testament imprimée a Mons.\" Parte 3, pág. 1 e seguintes. <strong>ERA DEUS</strong> — E como êste Verbo, que era Deus, estava com Deus, segue-se que o Verbo era na pessoa distinto daquele com quem estava. E como ambos eram Deus, segue-se que sendo ambos um só na substância, ou natureza, eram distintos nas pessoas. De sorte que êste Evangelho igualmente arruina a heresia dos arianos e a dos sabelianos. E para mostrar a divindade do Verbo encarnado, é que principalmente pegou na pena S. João, como advertem Santo Irineu e S. Jerônimo."
+    },
+    "fn1_2": {
+      "rotulo": "(2) FOI FEITO SEM ELE",
+      "texto": "Se nada do que foi feito foi feito sem o Verbo, logo o Verbo não foi feito, logo não é criatura. <strong>Santo Agostinho.</strong> Em alguns Códices se lia dêste modo. Et sine ipso factum est nihil: quod factum est in ipso, vita erat."
+    },
+    "fn1_3": {
+      "rotulo": "(3) MAS A TODOS",
+      "texto": "Aos que o reconheceram por seu redentor e Salvador: deu-lhes a prerrogativa e direito de serem filhos de Deus, como irmãos de Jesus Cristo, e por conseguinte herdeiros da eterna felicidade; e isto não por uma geração, ou parentesco carnal, senão por um nascimento todo espiritual, que vem do Espírito de Deus, pelo qual se corrigem as más inclinações, se dissipam as trevas da alma, o coração se purifica, e se incende em vivas chamas de amor Divino: não pela circuncisão, nem pelo sacrifício do cordeiro pascal, senão por virtude do batismo do verdadeiro cordeiro sacrificado na Cruz."
+    },
+    "fn1_4": {
+      "rotulo": "(4) E O VERBO SE FEZ CARNE",
+      "texto": "Fez-se homem, \"não por conversão da Divindade em Homem, mas por assunção da humanidade em Deus\" como diz o símbolo atribuído a Santo Atanásio. <strong>CHEIO DE GRAÇA E DE VERDADE</strong> — Estas palavras se devem referir às precedentes: \"E habitou entre nós cheio de graça\", para nos curar dos nossos pecados, e encher-nos dos seus dons. \"Cheio de verdade\": para dissipar as nossas trevas, instruindo-nos na sua Santa Lei, e inspirando-nos as regras puras do seu Evangelho."
+    },
+    "fn1_5": {
+      "rotulo": "(5) FOI PREFERIDO",
+      "texto": "Foi gerado \"ab aeterno\" por Deus seu Pai. Ainda que eu tenho sido o primeiro que vos tenho pregado, não creiais que sou maior, antes infinitamente inferior ao que vos virá a pregar depois. Porque êste é de tôda a eternidade antes que eu. — <strong>S. João Crisóstomo.</strong>"
+    },
+    "fn1_6": {
+      "rotulo": "(6) E GRAÇA POR GRAÇA",
+      "texto": "A graça da lei nova pela graça da lei velha, segundo parece do verso 17. Ou a graça da glória pela graça da justificação, como entende Santo Agostinho."
+    },
+    "fn1_7": {
+      "rotulo": "(7) A GRAÇA E A VERDADE",
+      "texto": "Moisés, ministro do Antigo Testamento, promulgou solenemente uma Lei, na qual tôdas as cerimônias não eram mais que sombras e figuras, que descobriram ao homem as obrigações que tinha, porém sem lhe dar socorros para as cumprir. Mas Jesus Cristo, mediador do Novo Testamento substituindo a verdade às figuras, nos tem dado um espírito de graça que nos faz amar e cumprir a lei. — <strong>Santo Agostinho.</strong>"
+    },
+    "fn1_8": {
+      "rotulo": "(8) QUE ESTÁ NO SEIO DO PAI",
+      "texto": "Que é da mesma natureza e substância. — <strong>S. João Crisóstomo, S. Cirilo, e Santo Agostinho.</strong>"
+    },
+    "fn1_9": {
+      "rotulo": "(9) O QUE TIRA O PECADO DO MUNDO",
+      "texto": "Nestas palavras fez alusão ao cordeiro pascal, que devia ser sacrificado segundo a lei de Moisés, e também ao que havia dito o profeta Isaias, 53. Que seria levado à morte como uma ovelha, e que estaria em silêncio e mudo como um cordeiro diante daquele que o está tosquiando. <strong>S. João Crisóstomo.</strong> Um cordeiro, por quem nos seria dada a vitória sôbre o pecado, que é o aguilhão com que a morte nos havia ferido. <strong>1 Cor</strong> 15, 56. 57. Pode ser também alusivo ao sacrifício perene. que de manhã e de tarde se oferecia pelos pecados de todo o povo. Diz pecado no singular, porque veio principalmente a tirar e livrar-nos do pecado original, que é o que no primeiro homem perdeu a todos os seus filhos, e dele têm, e têm tido princípio todos os demais pecados do mundo. — <strong>S. Tomás.</strong>"
+    },
+    "fn1_10": {
+      "rotulo": "(10) DE NAZARÉ",
+      "texto": "Isto lhe dizia, conforme a idéia geral que se tinha desta cidade, que estava em grande descrédito entre os judeus, e também porque tendo conhecimento da profecia, que falava do Messias, sabia que o que havia de mandar em Israel, havia de sair de Belém; <strong>Miq</strong> 5, 2."
+    }
   }
 }

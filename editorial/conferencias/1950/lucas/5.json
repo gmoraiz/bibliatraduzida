@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-10.pdf",
+      "paginas": [
+        320,
+        324
+      ],
+      "sha256": "1a7e0919496db69575ac4dafd167334d4051368837a4d2e5a91670cf20bccda6"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "E aconteceu que atropelando-o a gente"
+  },
+  "ultimo": {
+    "versiculo": 39,
+    "trecho": "porque diz: E’ melhor o velho."
+  },
+  "recorte_sha256": "db7444babbd373d874a3922fd14917e9af201c21f3b1507b575b1671e7ad9b57",
+  "observacao": "A página 324 contém também o início de Lc 6.",
+  "ocr_sha256": "605ef829457e7f2a3cbf35fc18d0f81f07033b3c784bb490d72b8a28e3b6145f"
+}

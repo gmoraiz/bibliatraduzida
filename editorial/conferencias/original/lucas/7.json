@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "nt-02.pdf",
+      "paginas": [
+        92,
+        103
+      ],
+      "sha256": "f95d451eaff14c75178e72b031626ea5304bf88ca6e1a90b9b3faaf54ac8a118"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "E Depois que Jesus acabou"
+  },
+  "ultimo": {
+    "versiculo": 50,
+    "trecho": "vai-te em paz."
+  },
+  "recorte_sha256": "aacec59de7d7e2186b2804bb4be16513100418d115a539f331c9f0693658da34",
+  "observacao": "Tomo II do Novo Testamento, páginas físicas 92–103 (impressas 74–85). Em Lucas 7:32, a fotografia da p. 80 documenta a vogal apagada em [por], leitura conjectural.",
+  "ocr_sha256": "19ef1cdd6249296d7949267118d5041e95ae49469446903f4667e8e5dc22a643"
+}

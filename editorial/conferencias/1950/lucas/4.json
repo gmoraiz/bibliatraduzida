@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-10.pdf",
+      "paginas": [
+        314,
+        319
+      ],
+      "sha256": "1a7e0919496db69575ac4dafd167334d4051368837a4d2e5a91670cf20bccda6"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Cheio pois do Espírito Santo"
+  },
+  "ultimo": {
+    "versiculo": 44,
+    "trecho": "nas Sinagogas de Galiléia."
+  },
+  "recorte_sha256": "d9ae15355a1b8fd5254417f3fe21473de0c546fbfe590a0587fd028548737ff3",
+  "observacao": "A página 314 contém também o fim de Lc 3.",
+  "ocr_sha256": "77db9cc7cf775ca13e9f1a37bfb77a37783db2afdb7f95e85d53d90c88d49154"
+}

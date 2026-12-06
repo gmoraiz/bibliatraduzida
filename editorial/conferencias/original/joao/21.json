@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "nt-02.pdf",
+      "paginas": [
+        478,
+        489
+      ],
+      "sha256": "f95d451eaff14c75178e72b031626ea5304bf88ca6e1a90b9b3faaf54ac8a118"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Depois tornou Jesus a mostrar-se"
+  },
+  "ultimo": {
+    "versiculo": 25,
+    "trecho": "que dellas se houvessem de escrever."
+  },
+  "recorte_sha256": "1921689e58bb92d14b8d228c91754cd8fa7845aa7eab890f5420ffb060308f15",
+  "observacao": "Tomo II, folhas impressas 464–471. A primeira página também contém o final de João 20. Entre as pp. impressas 470 e 471, o volume intercala três folhas de índice e uma página em branco (físicas 485–488). O final de 21:24, o versículo 25 e a fórmula de encerramento encontram-se na p. física 489. As leituras conjecturais e as fotografias estão registradas no cartão original-joao-21-falhas-de-tinta.",
+  "ocr_sha256": "bcaeb65c379f1462a7c2860ef23464c2a5b1da7dce55a1cbad80c31d333590a9"
+}

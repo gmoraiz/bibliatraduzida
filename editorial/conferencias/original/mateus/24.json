@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "nt-01.pdf",
+      "paginas": [
+        246,
+        258
+      ],
+      "sha256": "5c578cbe8b8c47c952c808700d5ffb78a6f792df3dbc018046ac81884f0ac658"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "E Tendo sahido Jesus"
+  },
+  "ultimo": {
+    "versiculo": 51,
+    "trecho": "e ranger de dentes."
+  },
+  "recorte_sha256": "75824b37d607b5c0c33783dae4087765df63ee95408468584e87e751c46afd53",
+  "observacao": "Tomo I do Novo Testamento, pp. impressas 222–234. O rodapé (u) termina na página que traz a abertura de XXV.",
+  "ocr_sha256": "27e2c4acb1feb9aed6d9373c86d4d520f5039f5eabe96b7fceb4e388f18d75f1"
+}

@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "nt-02.pdf",
+      "paginas": [
+        233,
+        241
+      ],
+      "sha256": "f95d451eaff14c75178e72b031626ea5304bf88ca6e1a90b9b3faaf54ac8a118"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "E Estando Jesus olhando"
+  },
+  "ultimo": {
+    "versiculo": 38,
+    "trecho": "para o ouvir no Templo."
+  },
+  "recorte_sha256": "9b8aa8957dc5821e562515ac37145d35e1179b2a77f4e8450de8701dad136870",
+  "observacao": "Tomo II do Novo Testamento, páginas físicas 233–241 (impressas 219–227). A última página contém também o início de Lucas 22. Em 21:24, a leitura conjectural [Igrejas] está documentada com fotografia e nota editorial.",
+  "ocr_sha256": "57e0baa2e709616e5cccf4daea62d83c231936b9abe69b577fb0fa0b859bd1a0"
+}

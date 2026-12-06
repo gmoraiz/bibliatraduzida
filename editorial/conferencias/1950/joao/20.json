@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-11.pdf",
+      "paginas": [
+        135,
+        141
+      ],
+      "sha256": "e5df3481d8f4a65acb5ae136b424fdef0505395d7c046b94c5009c7094331bba"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "No primeiro dia porém da semana"
+  },
+  "ultimo": {
+    "versiculo": 31,
+    "trecho": "tenhais a vida em seu nome."
+  },
+  "recorte_sha256": "cb8efd3976fd19e2e954632860147522ddaf398f99a7309a1585db094cd42677",
+  "observacao": "A página 135 contém também o final de João 19. A página 141 contém também o início de João 21. A nota sobre a confissão, chamada em 20:23, prossegue na página suplementar 142 até «confissão Sacramental».",
+  "ocr_sha256": "f4cbe9285bb994dc9603044314e6312b57abde13e93dc054ffb99ec0483744e4"
+}

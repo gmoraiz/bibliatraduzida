@@ -1,15 +1,13 @@
-# Transcrever João na edição original
+# Transcrição de João na edição original
 
-- Estado: backlog
+- Estado: concluido
 - Prioridade: normal
 - Edição: original
 - Livro: joao
 - Capítulos: 1-21
 
-Os capítulos 1–21 têm PDFs individuais na original e aguardam transcrição. A edição de 1950 já tem os 21 capítulos em JSON. [PDFs da original](../../edicoes/figueiredo-original/joao/) · [Textos de 1950](../../edicoes/figueiredo/joao/) · [Volume da original](../../material/biblia-figueiredo-original/nt-02.pdf)
+A prefação e os 21 capítulos estão transcritos. No tomo II do Novo Testamento, a prefação ocupa as páginas físicas 283–284 (impressas 269–270). O Evangelho vai da física 285 à 489 (impressas 271–471). O PDF do capítulo 21 conserva as três páginas de índice e a página em branco que o volume intercala entre as impressas 470 e 471. O versículo 24 continua na última página, onde se leem também o versículo 25 e o encerramento dos quatro Evangelhos. [Prefação e índice](../../edicoes/figueiredo-original/joao/index.json) · [Tomo II](../../material/biblia-figueiredo-original/nt-02.pdf)
 
-Para cada capítulo, conferir o recorte de 1950 no volume e cotejar integralmente o JSON existente, dos versículos aos rodapés. Registrar a evidência e verificar `python scripts/conferencia.py ocr 1950 joao N`, substituindo `N` pelo capítulo. [Fichas de conferência](../conferencias/README.md)
+As duas leituras abrangeram os 879 versículos, os 21 sumários e os rodapés. A nota (l) de 14:31 continua na página física 430. A edição reúne no número 56 o fim do capítulo 11. Em 19:42, a nota (m) de Amelote aparece por inteiro na página impressa 456. O exemplar de 1950 conserva uma chamada nesse versículo, cujo rodapé continua por localizar. [Fichas da original](../conferencias/original/joao/) · [Fichas de 1950](../conferencias/1950/joao/) · [Chamada de João 19:42 em 1950](1950-joao-19-nota-fn19-15.md)
 
-Com o capítulo de 1950 aceito, conferir no tomo da original as páginas do PDF correspondente e registrar a ficha do recorte. Transcrever o sumário, os versículos e as notas da original, incluindo as continuações em páginas suplementares. Fazer a segunda leitura e validar o JSON antes de registrar o OCR. [Rotina de transcrição e publicação](../../AGENTS.md)
-
-Concluir quando os 21 capítulos constarem no índice da original e cada um passar em `python scripts/conferencia.py ocr original joao N`.
+Cinco cartões documentam as restituições entre colchetes. Cada um identifica o local, mostra a linha do exemplar e explica a leitura adotada. [Sumário de João 3](original-joao-3-falhas-de-tinta.md) · [Notas de João 5:14 e 5:19](original-joao-5-falhas-de-tinta.md) · [Nota de João 8:3](original-joao-8-falhas-de-tinta.md) · [Nota de João 19:11](original-joao-19-falhas-de-tinta.md) · [Notas de João 21:3, 21:9 e 21:22](original-joao-21-falhas-de-tinta.md)

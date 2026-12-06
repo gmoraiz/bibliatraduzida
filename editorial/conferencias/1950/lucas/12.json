@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-10.pdf",
+      "paginas": [
+        364,
+        371
+      ],
+      "sha256": "1a7e0919496db69575ac4dafd167334d4051368837a4d2e5a91670cf20bccda6"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "E como se tivessem ajuntado"
+  },
+  "ultimo": {
+    "versiculo": 59,
+    "trecho": "até o último ceitil."
+  },
+  "recorte_sha256": "3f4b74e1ead847ddd32df488f5e51626f2b79e611072da79f38b9ea743e9c519",
+  "observacao": "A página 371 contém também o início de Lc 13.",
+  "ocr_sha256": "395890570b4a99a7e38c676cdcf9fbcd23915a7573e977e677221d39ace2815a"
+}

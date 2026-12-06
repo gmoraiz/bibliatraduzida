@@ -2,48 +2,82 @@
   "num": 14,
   "sumario": "Consola Jesus os Apóstolos da sua ausência. No céu há muitas mansões, Jesus é o caminho, a verdade, e a vida. Êle está no Pai, e o Pai nêle. Os discípulos farão ainda maiores milagres do que os seus. Êle lhes enviará o Espírito Santo. Promete-lhes a sua paz. Diz-lhes que devem folgar com a sua partida.",
   "versiculos": [
-    { "n": 1, "texto": "Não se turbe o vosso coração. Crêdes em Deus, crêde também em mim.", "nota": "fn14_1" },
-    { "n": 2, "texto": "Na casa de meu Pai há muitas moradas; se assim não fôra, eu vo-lo tivera dito: Pois vou a aparelhar-vos o lugar.", "nota": "fn14_2" },
+    { "n": 1, "texto": "Não se turbe o vosso coração. Crêdes em Deus, crêde também em mim. <sup data-nota=\"fn14_1\">(1)</sup>" },
+    { "n": 2, "texto": "Na casa de meu Pai há muitas moradas; se assim não fôra, eu vo-lo tivera dito: Pois vou a aparelhar-vos o lugar. <sup data-nota=\"fn14_2\">(2)</sup>" },
     { "n": 3, "texto": "E depois que eu fôr, e vos aparelhar o lugar: Virei outra vez, e tomar-vos-ei para mim mesmo, para que onde eu estou estejais vós também." },
     { "n": 4, "texto": "Assim que vós sabeis para onde eu vou, e sabeis o caminho." },
-    { "n": 5, "texto": "Disse-lhe Tomé: Senhor, nós não sabemos para onde tu vais: E como podemos nós saber o caminho?", "nota": "fn14_3" },
-    { "n": 6, "texto": "Respondeu-lhe Jesus: Eu sou o caminho, e a verdade, e a vida: Ninguém vem ao Pai senão por mim.", "nota": "fn14_4" },
-    { "n": 7, "texto": "Se vós me conhecêsseis a mim, também certamente havieis de conhecer a meu Pai: Mas conhece-lo-eis bem cedo, e já o tendes visto." },
+    { "n": 5, "texto": "Disse-lhe Tomé: Senhor, nós não sabemos para onde tu vais: E como podemos nós saber o caminho? <sup data-nota=\"fn14_3\">(3)</sup>" },
+    { "n": 6, "texto": "Respondeu-lhe Jesus: Eu sou o caminho, e a verdade, e a vida: Ninguém vem ao Pai senão por mim. <sup data-nota=\"fn14_4\">(4)</sup>" },
+    { "n": 7, "texto": "Se vós me conhecesseis a mim, também certamente havieis de conhecer a meu Pai: Mas conhece-lo-eis bem cedo, e já o tendes visto." },
     { "n": 8, "texto": "Disse-lhe Filipe: Senhor, mostra-nos o Pai, e isso nos basta." },
-    { "n": 9, "texto": "Respondeu-lhe Jesus: Há tanto tempo que estou convosco, e ainda não me tendes conhecido? Filipe, quem me vê a mim, vê também o Pai. Como dizes tu logo: Mostra-nos o Pai?" },
-    { "n": 10, "texto": "Não credes que eu estou no Pai, e que o Pai está em mim? As palavras que eu vos digo, não as digo de mim mesmo: Mas o Pai, que está em mim, êsse é o que faz as obras.", "nota": "fn14_5" },
+    { "n": 9, "texto": "Respondeu-lhe Jesus: Há tanto tempo que estou convosco, e ainda me não tendes conhecido? Filipe, quem me vê a mim, vê também o Pai. Como dizes tu logo: Mostra-nos o Pai?" },
+    { "n": 10, "texto": "Não credes que eu estou no Pai, e que o Pai está em mim? As palavras que eu vos digo, não as digo de mim mesmo: Mas o Pai, que está em mim, êsse é o que faz as obras. <sup data-nota=\"fn14_5\">(5)</sup>" },
     { "n": 11, "texto": "Não credes que eu estou no Pai, e que o Pai está em mim?" },
     { "n": 12, "texto": "Crede-o ao menos por causa das mesmas obras. Em verdade, em verdade vos digo, que aquele que crê em mim, êsse fará também as obras que eu faço, e fará outras ainda maiores: Porque eu vou para o Pai." },
     { "n": 13, "texto": "E tudo o que pedirdes ao Pai em meu nome, eu vo-lo farei: Para que o Pai seja glorificado no Filho." },
     { "n": 14, "texto": "Se me pedirdes alguma coisa em meu nome, essa vos farei." },
     { "n": 15, "texto": "Se me amais: Guardai os meus mandamentos." },
-    { "n": 16, "texto": "E eu rogarei ao Pai, e êle vos dará outro Paráclito, para que fique eternamente convosco.", "nota": "fn14_6" },
+    { "n": 16, "texto": "E eu rogarei ao Pai, e êle vos dará outro Paráclito, para que fique eternamente convosco. <sup data-nota=\"fn14_6\">(6)</sup>" },
     { "n": 17, "texto": "O espírito de verdade, a quem o mundo não pode receber, porque o não vê, nem o conhece: Mas vós o conhecereis: Porque êle ficará convosco, e estará em vós." },
     { "n": 18, "texto": "Não vos hei de deixar órfãos: E eu hei de vir a vós." },
-    { "n": 19, "texto": "Resta ainda um pouco: Depois já o mundo me não verá. Mas ver-me-eis vós: Porque eu vivo e vós vivereis.", "nota": "fn14_7" },
+    { "n": 19, "texto": "Resta ainda um pouco: Depois já o mundo me não verá. Mas ver-me-eis vós: Porque eu vivo e vós vivereis. <sup data-nota=\"fn14_7\">(7)</sup>" },
     { "n": 20, "texto": "Naquele dia conhecereis vós que eu estou em meu Pai, e vós em mim, e eu em vós." },
     { "n": 21, "texto": "Aquele que tem os meus mandamentos, e que os guarda: Êsse é o que me ama. E aquele que me ama, será amado de meu Pai, e eu o amarei também, e me manifestarei a êle." },
     { "n": 22, "texto": "Disse-lhe Judas, não o Iscariotes: Senhor, donde procede que te hás de manifestar a nós e não ao mundo?" },
     { "n": 23, "texto": "Respondeu-lhe Jesus, e disse-lhe: Se algum me ama, guardará a minha palavra, e meu Pai o amará, e nós viremos a êle, e faremos nele morada." },
-    { "n": 24, "texto": "O que me não ama, não guarda as minhas palavras: E a palavra que vós tendes ouvido não é minha, mas sim do Padre que me enviou." },
+    { "n": 24, "texto": "O que me não ama, não guarda as minhas palavras. E a palavra que vós tendes ouvido não é minha, mas sim do Padre que me enviou." },
     { "n": 25, "texto": "Eu disse-vos estas coisas, permanecendo convosco." },
-    { "n": 26, "texto": "Mas o Consolador, que é o Espírito Santo, a quem o Pai enviará em meu nome, êle vos ensinará tôdas as coisas, e vos fará lembrar de tudo o que vos tenho dito.", "nota": "fn14_8" },
+    { "n": 26, "texto": "Mas o Consolador, que é o Espírito Santo, a quem o Pai enviará em meu nome, êle vos ensinará tôdas as coisas, e vos fará lembrar de tudo o que vos tenho dito. <sup data-nota=\"fn14_8\">(8)</sup>" },
     { "n": 27, "texto": "A paz vos deixo, a minha paz vos dou, e eu não vo-la dou, como a dá o mundo. Não se turbe o vosso coração, nem fique sobressaltado." },
-    { "n": 28, "texto": "Já tendes ouvido que eu vos disse: Eu vou, e venho a vós. Se vós me amásseis, certamente havieis de folgar, de que eu vá para o Pai: Porque o Pai é maior do que eu.", "nota": "fn14_9" },
+    { "n": 28, "texto": "Já tendes ouvido que eu vos disse: Eu vou, e venho a vós. Se vós me amásseis, certamente havíeis de folgar, de que eu vá para o Pai: Porque o Pai é maior do que eu. <sup data-nota=\"fn14_9\">(9)</sup>" },
     { "n": 29, "texto": "E eu vo-lo disse agora, antes que suceda, para que quando suceder o creiais." },
     { "n": 30, "texto": "Já não falarei muito convosco: Porque vem o príncipe dêste mundo, e êle não tem em mim coisa alguma." },
-    { "n": 31, "texto": "Mas para que conheça que amo ao Pai, e que faço como êle me ordenou: Levantai-vos, vamo-nos daqui.", "nota": "fn14_10" }
+    { "n": 31, "texto": "Mas para que conheça que amo ao Pai, e que faço como êle me ordenou: Levantai-vos, vamo-nos daqui. <sup data-nota=\"fn14_10\">(10)</sup>" }
   ],
   "notas": {
-    "fn14_1": { "rotulo": "Não se turbe o vosso coração", "texto": "Os discursos contidos nos capítulos 14-17 são reputados os trechos mais emocionantes, de maior beleza dos Evangelhos. «Ha, diz La Harpe, e do qual cada palavra é um oráculo celeste; nunca o li sem que me comovesse profundamente»." },
-    "fn14_2": { "rotulo": "Se assim não fôra", "texto": "O grego: <em>Si autem ita non esset</em>, e se assim não fôra, não vos houvera dito, etc. Ainda que vos tenho dito, que não podeis vir agora para onde eu vou, não vos aflijais, porque nem por isso vos privo da esperança de terdes lugar comigo no reino de meu Pai: lugar há também para vós, pôsto que naquela casa há muitas moradas que correspondem aos diversos graus de méritos de seus habitadores. E tão longe está de que a minha partida vos possa servir de impedimento para entrardes nela, que pelo contrário me adianto a preparar-vos o assento e lugar, que corresponde a cada um de vós outros. S. Paulo diz, que como o sol tem o seu resplendor, a lua o seu, e as estrelas o seu; e entre as estrelas há umas que brilham mais, e outras menos, o mesmo sucederá na ressurreição dos mortos, na qual uns terão maior glória, e outros menor. E tais são as diferentes moradas da casa do Padre Eterno. — <em>S. Jerônimo.</em>" },
-    "fn14_3": { "rotulo": "Nós não sabemos", "texto": "Santo Agostinho explica. Êles sabiam, mas imperfeitamente. Êles sabiam, mas não sabiam o que sabiam." },
-    "fn14_4": { "rotulo": "Eu sou o caminho, e a verdade, e a vida", "texto": "Deus e homem, Jesus Cristo é simultâneamente medianeiro e fim. Possui tudo o que nos falta a glória e a graça, mas o seu recurso é conceder-nos todos êsses bens, e assim é o caminho por que nos oferece os meios pelos quais chegaremos à felicidade eterna, quer pela sua doutrina e pelos seus exemplos, quer enriquecendo-nos com os auxílios de sua santíssima graça. É a verdade, porque como Verbo encarnado êle é a própria verdade, a verdade absoluta, a luz, a Fé. Só êle conhece o Pai, só êle nos revela a verdade que conduz a Deus. E é a vida, vida essencial e infinita como Deus, porque como homem-Deus possui em sua humanidade a plenitude da vida divina, e o fim por que se fez homem foi associar-nos a sua vida, tornando-nos participantes da glória do Céu, para a qual nos convida, não como servos, mas como amigos. <em>Jam non dicam vos servos, sed amicos.</em> Em Jesus há tudo, fora de Jesus nada ha. <em>In ipso enim vivimus, et movemur et sumus.</em> Quem possui essa vida escapa a todos os perigos, às trevas e à morte. Jesus é o caminho por onde devem seguir as almas sedentas de justiça, é a verdade que deve deslumbrar tôdas as inteligências, é a vida que devem viver tôdas as sociedades, para que a terra reine a paz e o amor." },
-    "fn14_5": { "rotulo": "As obras", "texto": "Que me vêdes praticar e que admirais. E' meu Pai que fala e que opera em mim, o que é corolário da identidade adiante estabelecida. <em>Ego et pater unum sumus.</em>" },
-    "fn14_6": { "rotulo": "Paráclito", "texto": "Quer dizer advogado, como explica a 1.ª Epist. de S. João 2, 1. Outros traduzem consolador." },
-    "fn14_7": { "rotulo": "Porque eu vivo", "texto": "Isto é, porque eu estarei vivo, e vós a todos os mistérios que tenho de obrar sobrevivereis." },
-    "fn14_8": { "rotulo": "Vos tenho dito", "texto": "Aqui põem quase tôdas as versões o verbo no preterito <em>dixi</em>, o que a Vulgata põe no futuro <em>dixero</em>, isto é, disser. — <em>Pereira.</em>" },
-    "fn14_9": { "rotulo": "É maior do que eu", "texto": "A inteligência mais clara deste lugar e expedita, é a que dá Santo Agostinho no Tratado 88 sôbre João, entendendo esta superioridade do Pai a respeito do Filho, não enquanto Deus, mas sim enquanto homem. Jesus enquanto Deus é igual ao Pai: Glaire, La Sainte Bible, explica assim: <em>Jesus Christ, en tant que homme, est inférieur á son pere, mais il lui est égal autant que Dieu.</em>" },
-    "fn14_10": { "rotulo": "Levantai-vos", "texto": "É provável que levantando-se da mesa, e permanecendo em pé com os seus discípulos, continuou antes de sair de casa, para ir ao Horto de Getsêmane tudo o que aqui se lê até ao fim do Capítulo 17. Temos de considerar ao Senhor, como um terno amigo, que devendo separar-se de seus amigos, e vendo-os tristes, e cheios de amargura, não acaba de resolver-se a deixá-los, e vai insensìvelmente prolongando a conversação, até ao ponto mesmo de os abraçar, para separar-se deles, porque o ministério a que necessàriamente deve atender, o obriga a isso mesmo. Veja-se Mt 26, 36." }
+    "fn14_1": { "rotulo": "(1) NÃO SE TURBE O VOSSO CORAÇÃO", "texto": "Os discursos contidos nos capítulos 14-17 e são reputados os trechos mais emocionantes, de maior beleza dos Evangelhos. \"Ha, diz La Harpe, um sermão da Ceia que me parece resumir toda a nossa religião. e do qual cada palavra é um oráculo celeste; nunca o li sem que me comovesse profundamente\"." },
+    "fn14_2": { "rotulo": "(2) SE ASSIM NÃO FÔRA", "texto": "O grego: <em>Si autem ita non esset</em>, e se assim não fôra, não vos houvera dito, etc. Ainda que vos tenho dito, que não podeis vir agora para onde eu vou, não vos aflijais, porque nem por isso vos privo da esperança de terdes lugar comigo no reino de meu Pai: lugar há também para vós, pôsto que naquela casa há muitas moradas que correspondem aos diversos graus de méritos de seus habitadores. E tão longe está de que a minha partida vos possa servir de impedimento para entrardes nela, que pelo contrário me adianto a preparar-vos o assento e lugar, que corresponde a cada um de vós outros. S. Paulo diz, que como o sol tem o seu resplendor, a lua o seu, e as estrêlas o seu; e entre as estrêlas há umas que brilham mais, e outras menos, o mesmo sucederá na ressurreição dos mortos, na qual uns terão maior glória, e outros menor. E tais são as diferentes moradas da casa do Padre Eterno. — <em>S. Jerônimo.</em>" },
+    "fn14_3": { "rotulo": "(3) NÓS NÃO SABEMOS", "texto": "Santo Agostinho explica. Êles sabiam, mas imperfeitamente. Êles sabiam, mas não sabiam o que sabiam." },
+    "fn14_4": { "rotulo": "(4) EU SOU O CAMINHO", "texto": "Deus e homem, Jesus Cristo é simultâneamente medianeiro e fim. Possui tudo o que nos falta a glória e a graça, mas o seu recurso é conceder-nos todos êsses bens, e assim é o caminho por que nos oferece os meios pelos quais chegaremos à felicidade eterna, quer pela sua doutrina e pelos seus exemplos, quer enriquecendo-nos com os auxílios de sua santíssima graça. É a verdade, porque como Verbo encarnado êle é a própria verdade, a verdade absoluta, a luz, a Fé. Só êle conhece o Pai, só êle nos revela a verdade que conduz a Deus. E é a vida, vida essencial e infinita como Deus, porque como homem-Deus possui em sua humanidade a plenitude da vida divina, e o fim por que se fez homem foi associar-nos a sua vida, tornando-nos participantes da glória do Céu, para a qual nos convida, não como servos, mas como amigos. <em>Jam non dicam vos servos, sed amicos.</em> Em Jesus ha tudo, fora de Jesus nada ha. <em>In ipso enim vivimus, et movemur et sumus.</em> Quem possui essa vida escapa a todos os perigos, às trevas e à morte. Jesus é o caminho por onde devem seguir as almas sedentas de justiça, é a verdade que deve deslumbrar tôdas as inteligências, é a vida que devem viver tôdas as sociedades, para que na terra reine a paz e o amor." },
+    "fn14_5": { "rotulo": "(5) AS OBRAS", "texto": "Que me vêdes praticar e que admirais. E' meu Pai que fala e que opera em mim, o que é corolário da identidade adiante estabelecida. <em>Ego et pater unum sumus.</em>" },
+    "fn14_6": { "rotulo": "(6) PARÁCLITO", "texto": "Quer dizer advogado, como explica a 1.ª Epist. de S. João 2, 1. Outros traduzem consolador." },
+    "fn14_7": { "rotulo": "(7) PORQUE EU VIVO", "texto": "Isto é, porque eu estarei vivo, e vós a todos os mistérios que tenho de obrar sobrevivereis." },
+    "fn14_8": { "rotulo": "(8) VOS TENHO DITO", "texto": "Aqui põem quase tôdas as versões o verbo no preterito <em>dixi</em>, o que a Vulgata põe no futuro <em>dixero</em>, isto é, disser. — <em>Pereira.</em>" },
+    "fn14_9": { "rotulo": "(9) É MAIOR DO QUE EU", "texto": "A inteligência mais clara deste lugar e expedita, é a que dá Santo Agostinho no Tratado 88 sôbre João, entendendo esta superioridade do Pai a respeito do Filho, não enquanto Deus, mas sim enquanto homem. Jesus enquanto Deus é igual ao Pai: Glaire, La Sainte Bible, explica assim: <em>Jesus Christ, en tant que homme, est inférieur á son pere, mais il lui est égal autant que Dieu.</em>" },
+    "fn14_10": { "rotulo": "(10) LEVANTAI-VOS", "texto": "É provável que levantando-se da mesa, e permanecendo em pé com os seus discípulos, continuou [antes de sair de casa, para ir ao Horto de Getsêmane tudo o que] aqui se lê até o fim do [Capítulo 17]. Temos de considerar ao Senhor, como um terno amigo, que devendo separar-se de seus amigos, e vendo-os tristes, e cheios de amargura, não acaba de resolver-se a deixá-los, e vai [insensìvelmente] prolongando a conversação, até ao ponto mesmo de os abraçar, para separar-se deles, porque o ministério a que necessàriamente deve atender, o obriga a isso mesmo. Veja-se Mt 26, 36.", "correcoes": [
+      {
+        "sugestao": "antes de sair de casa, para ir ao Horto de Getsêmane tudo o que",
+        "imagem": "/edicoes/figueiredo/joao/14-nota-10.png",
+        "descricao": "Ampliação do rodapé inteiro. Faixas horizontais interrompem o alto de letras e acentos em três linhas.",
+        "local": "Edição de 1950, volume XI, p. 111, nota (10) de Jo 14:31.",
+        "explicacao": "A faixa clara suprimiu a parte superior dos tipos. A leitura entre colchetes acompanha os traços inferiores e a transcrição anterior do acervo. Os acentos também são conjecturais.",
+        "fonte": {
+          "titulo": "Volume XI de 1950, p. 111, e transcrição anterior de João 14 do projeto."
+        },
+        "pdf": "/edicoes/figueiredo/joao/14.pdf#page=6"
+      },
+      {
+        "sugestao": "Capítulo 17",
+        "imagem": "/edicoes/figueiredo/joao/14-nota-10.png",
+        "descricao": "Ampliação do rodapé inteiro. Faixas horizontais interrompem o alto de letras e acentos em três linhas.",
+        "local": "Edição de 1950, volume XI, p. 111, nota (10) de Jo 14:31.",
+        "explicacao": "A faixa clara suprimiu a parte superior dos tipos. A leitura entre colchetes acompanha os traços inferiores e a transcrição anterior do acervo. Os acentos também são conjecturais.",
+        "fonte": {
+          "titulo": "Volume XI de 1950, p. 111, e transcrição anterior de João 14 do projeto."
+        },
+        "pdf": "/edicoes/figueiredo/joao/14.pdf#page=6"
+      },
+      {
+        "sugestao": "insensìvelmente",
+        "imagem": "/edicoes/figueiredo/joao/14-nota-10.png",
+        "descricao": "Ampliação do rodapé inteiro. Faixas horizontais interrompem o alto de letras e acentos em três linhas.",
+        "local": "Edição de 1950, volume XI, p. 111, nota (10) de Jo 14:31.",
+        "explicacao": "A faixa clara suprimiu a parte superior dos tipos. A leitura entre colchetes acompanha os traços inferiores e a transcrição anterior do acervo. Os acentos também são conjecturais.",
+        "fonte": {
+          "titulo": "Volume XI de 1950, p. 111, e transcrição anterior de João 14 do projeto."
+        },
+        "pdf": "/edicoes/figueiredo/joao/14.pdf#page=6"
+      }
+    ] }
   }
 }

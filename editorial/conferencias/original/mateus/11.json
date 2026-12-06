@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "nt-01.pdf",
+      "paginas": [
+        117,
+        125
+      ],
+      "sha256": "5c578cbe8b8c47c952c808700d5ffb78a6f792df3dbc018046ac81884f0ac658"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "E aconteceo, que quando Jesus acabou"
+  },
+  "ultimo": {
+    "versiculo": 30,
+    "trecho": "pezo leve."
+  },
+  "recorte_sha256": "ed43192f8108d389e9a5842e0bf50ac39befdb924a5ad44aa6d94ab3325dd730",
+  "observacao": "Tomo I, pp. 93–101. O fim da nota (h) de Mt 11:30 está na p. 102, física 126, primeira página do recorte de Mt 12. Duas leituras do sumário, dos 30 versículos, da referência marginal e dos oito rodapés. A nota (f) atravessa as pp. 98–100; a nota (h) continua na p. 102, primeira do recorte de Mt 12.",
+  "ocr_sha256": "10e6f2e2bfede55b0addcb3efc2f8f31169a5c3c680a28fc75e8d004f5b5173c"
+}

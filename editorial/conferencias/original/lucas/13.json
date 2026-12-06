@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "nt-02.pdf",
+      "paginas": [
+        165,
+        174
+      ],
+      "sha256": "f95d451eaff14c75178e72b031626ea5304bf88ca6e1a90b9b3faaf54ac8a118"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "ORa neste mesmo tempo"
+  },
+  "ultimo": {
+    "versiculo": 35,
+    "trecho": "que vem em Nome do Senhor."
+  },
+  "recorte_sha256": "8887d61f17eef9663584a1b4e466fa4b54bfdbb17398d1a100d87fc7fb6f3d14",
+  "observacao": "Tomo II do Novo Testamento, páginas físicas 165–174 (impressas 151–160). A primeira página contém também o final de Lucas 12. A última página contém também o início de Lucas 14. Em 13:26, a leitura conjectural [somos] está documentada com fotografia e nota editorial. Em 13:27, a leitura conjectural [iniquité] está documentada com fotografia e nota editorial. Na página impressa 159 o último versículo recebe novamente o número 33. O campo numeroImpresso conserva a indicação em 13:35.",
+  "ocr_sha256": "da974a1e4ca7708125aec8e7c9f0f89b28bedfb828554a6177f154a97477297c"
+}

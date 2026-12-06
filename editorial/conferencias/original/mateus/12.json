@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "nt-01.pdf",
+      "paginas": [
+        126,
+        140
+      ],
+      "sha256": "5c578cbe8b8c47c952c808700d5ffb78a6f792df3dbc018046ac81884f0ac658"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Naquelle tempo, n’hum dia de sabbado"
+  },
+  "ultimo": {
+    "versiculo": 50,
+    "trecho": "esse he meu irmão, e irmã, e mãi."
+  },
+  "recorte_sha256": "86ddc73a42970f87daf8fdab5063c86539ac4e51d3f683202286fc6e7c99ef36",
+  "observacao": "Tomo I, pp. 102–116. A primeira página conclui a nota (h) de Mt 11. A última contém o princípio de Mt 13 e o final da última nota de Mt 12. Duas leituras do sumário, dos 50 versículos, das citações marginais e de quinze rodapés. As pp. 102 e 116 são compartilhadas com os capítulos adjacentes.",
+  "ocr_sha256": "ba05fc15511dd6334af9e3d2e93e438de726b7d7d81fb1b0a6a94e3735bd8de0"
+}

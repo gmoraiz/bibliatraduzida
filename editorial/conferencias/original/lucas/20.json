@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "nt-02.pdf",
+      "paginas": [
+        225,
+        232
+      ],
+      "sha256": "f95d451eaff14c75178e72b031626ea5304bf88ca6e1a90b9b3faaf54ac8a118"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "E Aconteceo hum daquelles dias"
+  },
+  "ultimo": {
+    "versiculo": 47,
+    "trecho": "receberão maior condemnação."
+  },
+  "recorte_sha256": "2e3fbb6f068f1ea566010a90125249faadf6f6c7a70bb74a04db06ca36be5493",
+  "observacao": "Tomo II do Novo Testamento, páginas físicas 225–232 (impressas 211–218).",
+  "ocr_sha256": "74a2ccde19c867c2024fe235628aec6342177afadfa3eb395dfee2950bcd05a0"
+}

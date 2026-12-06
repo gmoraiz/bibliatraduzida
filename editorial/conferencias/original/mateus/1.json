@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "nt-01.pdf",
+      "paginas": [
+        31,
+        39
+      ],
+      "sha256": "5c578cbe8b8c47c952c808700d5ffb78a6f792df3dbc018046ac81884f0ac658"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "(a) LIVRO da geração de Jesu Christo"
+  },
+  "ultimo": {
+    "versiculo": 25,
+    "trecho": "e lhe poz por nome Jesus."
+  },
+  "recorte_sha256": "6b2908aa5647380fb72cdab12b73ccb2bb46aac700f939fa02995e32a1e55b88",
+  "observacao": "Tomo I do Novo Testamento, pp. impressas 7–15. A nota (b) começa na p. 7 e prossegue na 8. A prefação do livro ocupa as pp. impressas 1–6, físicas 25–30. A prefação e os 25 versículos foram lidos duas vezes. Conferiram-se as doze chamadas (a) a (i) e (k) a (m), seus rodapés e as continuações. A nota (c) na p. impressa 8 tem duas letras danificadas, assinaladas, fotografadas e explicadas. A nota (d) na p. 9 fundamenta as leituras propostas.",
+  "ocr_sha256": "519bbbee9092bf78a5fc6cae65a391f279f48178ca717637b53d9e7415296746"
+}

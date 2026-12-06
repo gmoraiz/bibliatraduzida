@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-11.pdf",
+      "paginas": [
+        38,
+        45
+      ],
+      "sha256": "e5df3481d8f4a65acb5ae136b424fdef0505395d7c046b94c5009c7094331bba"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "E quando Jesus entendeu"
+  },
+  "ultimo": {
+    "versiculo": 54,
+    "trecho": "tendo vindo de Judéia para Galiléia."
+  },
+  "recorte_sha256": "30454186ae825127e8b935081502228a102067e179e1d5568bdb27db94c271c4",
+  "observacao": "A página 38 contém também o final de João 3. A página 45 contém também o início de João 5.",
+  "ocr_sha256": "988d05a10df853ba8b512dd24747519bc6c8d3c2f1617a7f15b72de02417d501"
+}

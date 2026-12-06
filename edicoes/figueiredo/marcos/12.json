@@ -1,26 +1,26 @@
 {
   "num": 12,
-  "sumario": "A parábola dos lavradores a quem se arrendou uma vinha. Tentam os fariseus a Jesus sôbre a obrigação de pagar o tributo a César, e tentam-no os saduceus sôbre a Ressurreição. Qual é o primeiro mandamento. Davi chama seu Senhor ao Messias. Cautela contra os doutores da Lei. Louva Jesus a esmola duma pobre viúva.",
+  "sumario": "A PARÁBOLA DOS LAVRADORES A QUEM SE ARRENDOU UMA VINHA. TENTAM OS FARISEUS A JESUS SÔBRE A OBRIGAÇÃO DE PAGAR O TRIBUTO A CÉSAR, E TENTAM-NO OS SADUCEUS SÔBRE A RESSURREIÇÃO. QUAL É O PRIMEIRO MANDAMENTO. DAVI CHAMA SEU SENHOR AO MESSIAS. CAUTELA CONTRA OS DOUTORES DA LEI. LOUVA JESUS A ESMOLA DUMA POBRE VIUVA.",
   "versiculos": [
-    { "n": 1, "texto": "Começou depois Jesus a falar-lhes por parábolas: Um homem plantou uma vinha e cercou-a com uma sebe, e cavando fez um lagar, e edificou uma tôrre, e arrendou-a a uns lavradores; depois ausentou-se para longe.", "nota": "fn12_1" },
-    { "n": 2, "texto": "E chegado o tempo enviou aos lavradores um servo, que fôsse receber dos mesmos lavradores o que lhe deviam do fruto da sua vinha." },
+    { "n": 1, "texto": "Começou depois Jesus a falar-lhes por parábolas: Um homem plantou uma vinha e cercou-a com uma sebe, e cavando fez um lagar, e edificou uma tôrre, e arrendou-a a uns lavradores; depois ausentou-se para longe. <sup data-nota=\"fn12_1\">(1)</sup>" },
+    { "n": 2, "texto": "E chegado o tempo enviou aos lavradores um servo, que fosse receber dos mesmos lavradores o que lhe deviam do fruto da sua vinha." },
     { "n": 3, "texto": "Êles apanhando-o às mãos o feriram e o remeteram com as mãos vazias." },
     { "n": 4, "texto": "E enviou-lhes de novo outro servo: E também a êste o feriram na cabeça, e o carregaram de afrontas." },
     { "n": 5, "texto": "E de novo enviou outro, e o mataram: E outros muitos: Dos quais feriram a uns, e mataram a outros." },
     { "n": 6, "texto": "Mas como tivesse ainda um filho, a quem êle muito amava: Também lho enviou por último, dizendo: Terão respeito a meu filho." },
     { "n": 7, "texto": "Porém os lavradores disseram uns para os outros: Êste é o herdeiro: Vinde, mate-mo-lo: E será nossa a herança." },
-    { "n": 8, "texto": "E pegando nêle mataram-no: E lançaram-no fora da vinha." },
+    { "n": 8, "texto": "E pegando nele mataram-no: E lançaram-no fora da vinha." },
     { "n": 9, "texto": "Que fará pois o Senhor da vinha? Virá, e acabará de todo com êstes lavradores: E dará a sua vinha a outros." },
     { "n": 10, "texto": "Vós nunca lestes êste lugar da Escritura: A pedra, que fôra rejeitada pelos que edificavam; essa veio a ser a principal da esquina:" },
     { "n": 11, "texto": "Pelo Senhor é que foi feito isto, e é coisa maravilhosa nos nossos olhos?" },
     { "n": 12, "texto": "E buscavam meios para o prenderem: Mas temeram o povo: Porque entenderam que contra êles havia dito esta parábola. E deixando-o se retiraram." },
     { "n": 13, "texto": "E lhe enviaram alguns dos fariseus, e dos herodianos, para que o apanhassem no que falasse." },
-    { "n": 14, "texto": "Êles vindo lhe dizem: Mestre, sabemos que és homem verdadeiro, e que não atendes a respeitos humanos: Porque não olhas os homens pela aparência, mas ensinas o caminho de Deus segundo a verdade: É-nos permitido dar o tributo a César, ou não lho devemos dar?", "nota": "fn12_2" },
+    { "n": 14, "texto": "Êles vindo lhe dizem: Mestre, sabemos que és homem verdadeiro, e que não atendes a respeitos humanos: Porque não olhas os homens pela aparência, mas ensinas o caminho de Deus segundo a verdade: E’-nos permitido dar o tributo a César, ou não lho devemos dar? <sup data-nota=\"fn12_2\">(2)</sup>" },
     { "n": 15, "texto": "Jesus, conhecendo a sua hipocrisia, respondeu-lhes: Por que me tentais? Dai-me cá um dinheiro para o ver." },
-    { "n": 16, "texto": "E êles lho trouxeram. Então lhes perguntou Jesus: De quem é esta imagem e inscrição? Responderam-lhe êles: De César." },
+    { "n": 16, "texto": "E êles lho trouxeram. Então lhes perguntou Jesus: De quem é esta imagem e inscrição? Responderam-lhe êles: De Cesar." },
     { "n": 17, "texto": "E, respondendo, Jesus lhes disse: Pois dai a César o que é de César: E a Deus o que é de Deus. E desta resposta ficaram admirados." },
     { "n": 18, "texto": "E vieram a êle os saduceus, que negam a Ressurreição: E lhe perguntavam, dizendo:" },
-    { "n": 19, "texto": "Mestre, Moisés nos deixou escrito que, se morrer o irmão de algum, e deixar mulher, e não tiver filhos, que tome seu irmão a mulher dêle, e que dê sucessão a seu irmão." },
+    { "n": 19, "texto": "Mestre, Moisés nos deixou escrito que, se morrer o irmão de algum, e deixar mulher, e não tiver filhos, que tome seu irmão a mulher dele, e que dê sucessão a seu irmão." },
     { "n": 20, "texto": "Eram pois sete irmãos: E o maior tomou mulher, e morreu sem deixar sucessão." },
     { "n": 21, "texto": "E o segundo a tomou, e morreu: E nem êste deixou filhos. E da mesma sorte o terceiro." },
     { "n": 22, "texto": "E assim mesmo a tomaram os sete: E não deixaram filhos. E sendo já a última de todos, morreu também a mulher." },
@@ -33,39 +33,39 @@
     { "n": 29, "texto": "E Jesus lhe respondeu: Que de todos o primeiro mandamento era êste: Ouve, Israel, o Senhor teu Deus é só o que é Deus:" },
     { "n": 30, "texto": "E amarás o Senhor teu Deus de todo o teu coração, e de tôda a tua alma, e de todo o teu entendimento, e de tôdas as tuas fôrças. Êste é o primeiro mandamento." },
     { "n": 31, "texto": "E o segundo semelhante ao primeiro é: Amarás ao teu próximo como a ti mesmo. Nenhum outro mandamento há que seja maior do que êstes." },
-    { "n": 32, "texto": "Disse-lhe então o escriba: Mestre, na verdade disseste bem, que Deus é um só e que não há outro fora dêle." },
-    { "n": 33, "texto": "E que o amá-lo cada um de todo o seu coração, e de todo o seu entendimento, e de tôda a sua alma, e de tôdas as suas fôrças: E o amar ao próximo como a si mesmo, é uma coisa que excede todos os holocaustos, e sacrifícios." },
-    { "n": 34, "texto": "E vendo Jesus que o escriba tinha respondido sàbiamente, lhe disse: Não estás longe do reino de Deus. E desde então ninguém mais se atreveu a fazer-lhe perguntas.", "nota": "fn12_3" },
+    { "n": 32, "texto": "Disse-lhe então o escriba: Mestre, na verdade disseste bem, que Deus é um só e que não ha outro fora êle." },
+    { "n": 33, "texto": "E que o amá-lo cada um de todo o seu coração. e de todo o seu entendimento, e de tôda a sua alma, e de tôdas as suas forças: E o amar ao próximo como a si mesmo, é uma coisa que excede todos os holocaustos, e sacrifícios." },
+    { "n": 34, "texto": "E vendo Jesus que o escriba tinha respondido sàbiamente, lhe disse: Não estás longe do reino de Deus. E desde então ninguém mais se atreveu a fazer-lhe perguntas. <sup data-nota=\"fn12_3\">(3)</sup>" },
     { "n": 35, "texto": "E falando Jesus dizia ensinando no Templo: Como dizem os escribas que o Cristo é Filho de Davi?" },
     { "n": 36, "texto": "Porque o mesmo Davi por bôca do Espírito Santo diz: Disse o Senhor ao meu Senhor, senta-te à minha direita, até que eu ponha os teus inimigos por estrado de teus pés." },
     { "n": 37, "texto": "Pois se o mesmo Davi lhe chama Senhor, como é êle logo seu Filho? E uma grande multidão de povo o ouvia com gôsto." },
     { "n": 38, "texto": "E êle lhes dizia segundo o seu modo de ensinar: Guardai-vos dos escribas, que gostam de andar com roupas largas, e de que os cumprimentem nas praças," },
     { "n": 39, "texto": "e de ocupar nas sinagogas as primeiras cadeiras, e nos banquetes os primeiros lugares." },
-    { "n": 40, "texto": "Que devoram as casas das viúvas debaixo do pretexto de longas orações: Êstes serão julgados com maior rigor." },
-    { "n": 41, "texto": "E estando Jesus assentado defronte donde era o gazofilácio, observava êle de que modo deitava o povo ali o dinheiro, e muitos que eram ricos deitavam com mão larga.", "nota": "fn12_4" },
-    { "n": 42, "texto": "E tendo chegado uma pobre viúva, lançou duas pequenas moedas, que importavam um real.", "nota": "fn12_5" },
-    { "n": 43, "texto": "E convocando a seus discípulos, lhes disse: Na verdade vos digo, que mais deitou esta pobre viúva, que todos os outros que lançaram no gazofilácio." },
+    { "n": 40, "texto": "Que devoram as casas das viuvas debaixo do pretexto de longas orações: Êstes serão julgados com maior rigor." },
+    { "n": 41, "texto": "E estando Jesus assentado defronte donde era o gazofilácio, observava êle de que modo deitava o povo ali o dinheiro, e muitos que eram ricos deitavam com mão larga. <sup data-nota=\"fn12_4\">(4)</sup>" },
+    { "n": 42, "texto": "E tendo chegado uma pobre viuva, lançou duas pequenas moedas, que importavam um real. <sup data-nota=\"fn12_5\">(5)</sup>" },
+    { "n": 43, "texto": "E convocando a seus discípulos, lhes disse: Na verdade vos digo, que mais deitou esta pobre viuva, que todos os outros que lançaram no gazofilácio." },
     { "n": 44, "texto": "Porque todos os outros deitaram do que tinham na sua abundância: Porém esta deitou da sua mesma indigência tudo o que tinha, e tudo o que lhe restava para seu sustento." }
   ],
   "notas": {
     "fn12_1": {
-      "rotulo": "Um homem",
+      "rotulo": "(1) UM HOMEM",
       "texto": "Já em Mt 21, 33, explicamos o sentido desta parábola. — Pereira."
     },
     "fn12_2": {
-      "rotulo": "César",
+      "rotulo": "(2) CESAR",
       "texto": "Ou o imperador, que era Tibério."
     },
     "fn12_3": {
-      "rotulo": "Não estás longe",
+      "rotulo": "(3) NÃO ESTÁS LONGE",
       "texto": "Porque conhecendo consistirem na observância dos dois preceitos, do amor de Deus e do próximo, os deveres mais essenciais do homem, só lhe faltava, para se salvar, crer em Jesus Cristo. — Sacy e Calmet."
     },
     "fn12_4": {
-      "rotulo": "O gazofilácio",
+      "rotulo": "(4) O GAZOFILÁCIO",
       "texto": "Assim chamavam o mealheiro ou arca em que se deitavam as ofertas no Templo. Eram treze e chamavam-lhes trombetas, por causa da sua forma."
     },
     "fn12_5": {
-      "rotulo": "Um real",
+      "rotulo": "(5) UM REAL",
       "texto": "À letra, um quadrante. Era pois o quadrante a quarta parte do asse, e assim significava o valor de uma moeda de cobre, que por pesar três onças, se chamava teruntius, que vem a ser um real."
     }
   }

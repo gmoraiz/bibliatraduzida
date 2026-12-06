@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "nt-01.pdf",
+      "paginas": [
+        159,
+        168
+      ],
+      "sha256": "5c578cbe8b8c47c952c808700d5ffb78a6f792df3dbc018046ac81884f0ac658"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Então chegárão a elle huns Escribas"
+  },
+  "ultimo": {
+    "versiculo": 39,
+    "trecho": "de Magedan."
+  },
+  "recorte_sha256": "bf5e33b385ba53bdcaafcc974ffe6e7aac72172d60600cebec80b4c80648d202",
+  "observacao": "Tomo I, pp. 135–144. O último rodapé, (m), termina na p. 144. Duas leituras dos 39 versículos, do sumário, das margens e das doze notas. Em 15:5, nota (a), p. 136, uma falha de tinta em e[s]tas foi registrada com fotografia e conjectura editorial; preservadas as leituras impressas de 15:28 e 15:31.",
+  "ocr_sha256": "a7f2b71573de35ae6293ff1245c1b6dc2145b4236c3a67f142421543bccdea61"
+}

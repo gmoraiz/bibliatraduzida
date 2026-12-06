@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-10.pdf",
+      "paginas": [
+        230,
+        234
+      ],
+      "sha256": "1a7e0919496db69575ac4dafd167334d4051368837a4d2e5a91670cf20bccda6"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Naqueles dias, como o povo houvesse concorrido"
+  },
+  "ultimo": {
+    "versiculo": 39,
+    "trecho": "o reino de Deus no seu poder."
+  },
+  "recorte_sha256": "cb812597c300f61dd2796ce4b2cdf350e211a9ac757cf2e7a64391838aaeeaae",
+  "observacao": "A página 230 também traz o final de Mc 7.",
+  "ocr_sha256": "85a8f7486f2dc9bddaa8a01fa5b84656887b3a5e8cca90c682e0e8e2468530cb"
+}

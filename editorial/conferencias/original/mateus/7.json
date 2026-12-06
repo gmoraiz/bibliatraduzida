@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "nt-01.pdf",
+      "paginas": [
+        81,
+        87
+      ],
+      "sha256": "5c578cbe8b8c47c952c808700d5ffb78a6f792df3dbc018046ac81884f0ac658"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Não queirais julgar, para que não sejais julgados."
+  },
+  "ultimo": {
+    "versiculo": 29,
+    "trecho": "e não como os Escribas delles, e os Fariseos."
+  },
+  "recorte_sha256": "1ff1807bef0c70d4514a312e4a0061031deb1846d35ed8abe6fc4ed257416542",
+  "observacao": "Tomo I, pp. impressas 57–63. A p. 57 ainda contém o fim da nota (l) de Mt 6, antes da nota (a) de Mt 7. Duas leituras do sumário, dos 29 versículos e dos seis rodapés. A nota (a), aberta na p. 57 após a nota de Mt 6:34, termina na p. 58.",
+  "ocr_sha256": "ab3db07580a1398671526119403c088df95bf9d2bea88f61efb6e55a7bf237d0"
+}

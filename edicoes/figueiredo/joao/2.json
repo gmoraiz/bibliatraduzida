@@ -1,42 +1,144 @@
 {
   "num": 2,
-  "sumario": "Assiste Jesus com sua Mãe a umas bodas em Caná de Galiléia. Converte a água em vinho. Vai a Jerusalém celebrar a Páscoa. Lança fora do Templo os negociantes. Perguntam-lhe os judeus com que autoridade o fazia. Crêem muitos nêle.",
+  "sumario": "ASSISTE JESUS COM SUA MÃE A UMAS BODAS EM CANÁ DE GALILÉIA. CONVERTE A ÁGUA EM VINHO. VAI A JERUSALÉM CELEBRAR A PÁSCOA. LANÇA FORA DO TEMPLO OS NEGOCIANTES. PERGUNTAM-LHES OS JUDEUS, COM QUE AUTORIDADE O FAZIA. CRÊEM MUITOS NELE, E ÊLE NÃO CRÊ EM MUITOS.",
   "versiculos": [
-    { "n": 1, "texto": "E dali a três dias se celebraram umas bodas em Caná de Galiléia: E achava-se lá a mãe de Jesus.", "nota": "fn2_1" },
-    { "n": 2, "texto": "E foi também convidado Jesus com seus discípulos para o noivado." },
-    { "n": 3, "texto": "E faltando o vinho, a mãe de Jesus lhe disse: Êles não têm vinho.", "nota": "fn2_2" },
-    { "n": 4, "texto": "E Jesus lhe respondeu: Mulher, que importa isso a mim e a vós? ainda não é chegada a minha hora.", "nota": "fn2_3" },
-    { "n": 5, "texto": "Disse a mãe de Jesus aos que serviam: Fazei tudo o que êle vos disser." },
-    { "n": 6, "texto": "Ora, estavam ali postas seis talhas de pedra, para servirem às purificações de que usavam os judeus, que cada uma levava dois ou três almudes." },
-    { "n": 7, "texto": "Disse-lhes Jesus: Enchei de água essas talhas. E encheram-nas até acima." },
-    { "n": 8, "texto": "Então lhes disse Jesus: Tirai agora e levai ao Arquitriclino. E êles lha levaram.", "nota": "fn2_4" },
-    { "n": 9, "texto": "E o que governava a mesa, tanto que provou a água, que se fizera vinho, como não sabia donde lhe viera, ainda que o sabiam os serventes, porque eram os que tinham tirado a água: Chamou ao noivo o tal Arquitriclino," },
-    { "n": 10, "texto": "e disse-lhe: Todo o homem põe primeiro o bom vinho: E quando já os convidados têm bebido bem, então lhe apresenta o inferior: Tu ao contrário tiveste o bom vinho guardado até agora." },
-    { "n": 11, "texto": "Por êsse milagre deu Jesus princípio aos seus em Caná de Galiléia: E assim fez que se conhecesse a sua glória, e seus discípulos creram nele." },
-    { "n": 12, "texto": "Depois disto vieram para Cafarnaum, êle e sua mãe, e seus irmãos, e seus discípulos: Mas não se demoraram ali muitos dias.", "nota": "fn2_5" },
-    { "n": 13, "texto": "Porque como estava a chegar a Páscoa dos judeus, foi logo Jesus para Jerusalém." },
-    { "n": 14, "texto": "E achou no Templo a muitos vendendo bois, e ovelhas, e pombas, e os cambiadores lá sentados.", "nota": "fn2_6" },
-    { "n": 15, "texto": "E tendo feito de cordas um como azorrague, os lançou fora a todos do Templo, também as ovelhas, e os bois, e arrojou por terra o dinheiro dos cambiadores, e derribou as mesas." },
-    { "n": 16, "texto": "E para os que vendiam as pombas, disse: Tirai daqui isto, e não façais da casa de meu Pai casa de negociação." },
-    { "n": 17, "texto": "Então se lembraram seus discípulos, do que está escrito: O zêlo da tua casa me comeu." },
-    { "n": 18, "texto": "Perguntaram-lhe pois os judeus, e disseram-lhe: Que milagre nos fazes tu, para mostrares que tens autoridade para fazeres estas coisas?" },
-    { "n": 19, "texto": "Respondeu-lhes Jesus, e disse: Desfazei êste Templo, e eu o levantarei em três dias.", "nota": "fn2_7" },
-    { "n": 20, "texto": "Replicaram logo os judeus: Em se edificar êste Templo gastaram-se quarenta e seis anos, e tu hás de levantá-lo em três dias?", "nota": "fn2_8" },
-    { "n": 21, "texto": "Mas êle falava do Templo de seu corpo." },
-    { "n": 22, "texto": "Assim que depois que êle ressurgiu dos mortos, se lembraram seus discípulos do que êle dissera, e creram na Escritura, e nas palavras que Jesus tinha dito:" },
-    { "n": 23, "texto": "E estando em Jerusalém pela festa solene da Páscoa, muitos, vendo os milagres que êle fazia, creram no seu nome." },
-    { "n": 24, "texto": "Mas o mesmo Jesus não se fiava dêles, porque os conhecia a todos.", "nota": "fn2_9" },
-    { "n": 25, "texto": "E porque não necessitava de que lhe dessem testemunho de homem algum: Pois êle bem sabia por si mesmo o que havia no homem." }
+    {
+      "n": 1,
+      "texto": "E dali a três dias se celebraram umas bodas em Caná de Galiléia: E achava-se lá a mãe de Jesus. <sup data-nota=\"fn2_1\">(1)</sup>"
+    },
+    {
+      "n": 2,
+      "texto": "E foi também convidado Jesus com seus discípulos para o noivado."
+    },
+    {
+      "n": 3,
+      "texto": "E faltando o vinho, a mãe de Jesus lhe disse: Êles não têm vinho. <sup data-nota=\"fn2_2\">(2)</sup>"
+    },
+    {
+      "n": 4,
+      "texto": "E Jesus lhe respondeu: Mulher, que importa isso a mim e a vós? ainda não é chegada a minha hora. <sup data-nota=\"fn2_3\">(3)</sup>"
+    },
+    {
+      "n": 5,
+      "texto": "Disse a mãe de Jesus aos que serviam: Fazei tudo o que êle vos disser."
+    },
+    {
+      "n": 6,
+      "texto": "Ora, estavam ali postas seis talhas de pedra, para servirem às purificações de que usavam os judeus, que cada uma levava dois ou três almudes."
+    },
+    {
+      "n": 7,
+      "texto": "Disse-lhes Jesus: Enchei de água essas talhas. E encheram-nas até acima."
+    },
+    {
+      "n": 8,
+      "texto": "Então lhes disse Jesus: Tirai agora e levai ao Arquitriclino. E êles lha levaram. <sup data-nota=\"fn2_4\">(4)</sup>"
+    },
+    {
+      "n": 9,
+      "texto": "E o que governava a mesa, tanto que provou a água, que se fizera vinho, como não sabia donde lhe viera, ainda que o sabiam os serventes, porque eram os que tinham tirado a água: Chamou ao noivo o tal Arquitriclino,"
+    },
+    {
+      "n": 10,
+      "texto": "e disse-lhe: Todo o homem põe primeiro o bom vinho: E quando já os convidados têm bebido bem, então lhe apresenta o inferior: Tu ao contrário tiveste o bom vinho guardado até agora."
+    },
+    {
+      "n": 11,
+      "texto": "Por êsse milagre deu Jesus princípio aos seus em Caná de Galiléia: E assim fez que se conhecesse a sua glória, e seus discípulos creram nele."
+    },
+    {
+      "n": 12,
+      "texto": "Depois disto vieram para Cafarnaum, êle e sua mãe, e seus irmãos, e seus discípulos: Mas não se demoraram ali muitos dias. <sup data-nota=\"fn2_5\">(5)</sup>"
+    },
+    {
+      "n": 13,
+      "texto": "Porque como estava a chegar a Páscoa dos judeus, foi logo Jesus para Jerusalém."
+    },
+    {
+      "n": 14,
+      "texto": "E achou no Templo a muitos vendendo bois, e ovelhas, e pombas, e os cambiadores lá sentados. <sup data-nota=\"fn2_6\">(6)</sup>"
+    },
+    {
+      "n": 15,
+      "texto": "E tendo feito de cordas um como azorrague, os lançou fora a todos do Templo, também as ovelhas, e os bois, e arrojou por terra o dinheiro dos cambiadores, e derribou as mesas."
+    },
+    {
+      "n": 16,
+      "texto": "E para os que vendiam as pombas, disse: Tirai daqui isto, e não façais da casa de meu Pai casa de negociação."
+    },
+    {
+      "n": 17,
+      "texto": "Então se lembraram seus discípulos, do que está escrito: O zêlo da tua casa me comeu."
+    },
+    {
+      "n": 18,
+      "texto": "Perguntaram-lhe pois os judeus, e disseram-lhe: Que milagre nos fazes tu, para mostrares que tens autoridade para fazeres estas coisas?"
+    },
+    {
+      "n": 19,
+      "texto": "Respondeu-lhes Jesus, e disse: Desfazei êste Templo, e eu o levantarei em três dias. <sup data-nota=\"fn2_7\">(7)</sup>"
+    },
+    {
+      "n": 20,
+      "texto": "Replicaram logo os judeus: Em se edificar êste Templo gastaram-se quarenta e seis anos, e tu hás de levantá-lo em três dias? <sup data-nota=\"fn2_8\">(8)</sup>"
+    },
+    {
+      "n": 21,
+      "texto": "Mas êle falava do Templo de seu corpo."
+    },
+    {
+      "n": 22,
+      "texto": "Assim que depois que êle ressurgiu dos mòrtos, se lembraram seus discípulos do que êle dissera, e creram na Escritura, e nas palavras que Jesus tinha dito:"
+    },
+    {
+      "n": 23,
+      "texto": "E estando em Jerusalém pela festa solene da Páscoa, muitos, vendo os milagres que êle fazia, creram no seu nome."
+    },
+    {
+      "n": 24,
+      "texto": "Mas o mesmo Jesus não se fiava dêles, porque os conhecia a todos. <sup data-nota=\"fn2_9\">(9)</sup>"
+    },
+    {
+      "n": 25,
+      "texto": "E porque não necessitava de que lhe dessem testemunho de homem algum: Pois êle bem sabia por si mesmo o que havia no homem."
+    }
   ],
   "notas": {
-    "fn2_1": { "rotulo": "Caná de Galiléia", "texto": "É célebre não só pelo milagre da transformação da água em vinho, como pelo outro milagre narrado por êste mesmo Evangelista no cap. 4, 46-54. Foi também aqui que nasceu Natanael, Jo 21, 2. Hoje Caná é conhecida pelo nome de Kafr-Kenna, no caminho de Nazaré para Tiberiades. Mostram-se duas ânforas de calcáreo, grosseiramente trabalhadas, onde se fêz a transformação milagrosa. Não têm nenhuma escultura. Uma delas tem 1m,20 por 0m,80, a segunda 0m,90 por 0m,75. Cada uma das ânforas continha, segundo o Evangelista, duas ou três metretas, devendo ser portanto a capacidade delas de 78 a 117 litros, visto que cada metreta correspondia a 39 litros; por esta capacidade regulam também as ânforas existentes, às quais já se refere Antonino Martir." },
-    "fn2_2": { "rotulo": "E faltando o vinho", "texto": "Talvez porque os que concorreram, foram mais do que esperavam os pobres noivos, ou porque seriam passados muitos dias de bodas, que entre os judeus costumavam durar sete." },
-    "fn2_3": { "rotulo": "Mulher", "texto": "O termo grego <em>gunai</em> empregado no original, que a Vulgata traduziu <em>Mulier</em>, Mulher, tem, na língua originária, uma significação sobremaneira respeitosa. Êsquilo serve-se dele para invocar uma rainha, e os outros poetas trágicos gregos usaram êste têrmo frequentes vezes designando rainhas, princesas, ou mulheres de singular prestígio. O próprio termo latino <em>mulier</em> é igualmente uma fórmula de respeito; assim saúda Augusto a Cleópatra. Dion Cassius, <em>Historia</em>, 51, 52, e não é êste o único exemplo que se poderia alegar. Mas como traduzir o têrmo mulher? A primeira palavra que imediatamente ocorre é <em>mulher</em>, mas êste têrmo, pelo nosso <em>usus loquendi</em>, não se emprega quando se fala duma certa e determinada mulher, à qual costumam os povos latinos chamar Senhora. Isto constituiu uma dificuldade para os tradutores e comentadores bíblicos. É certo que na linguagem polida o vocativo de Mulher é Senhora, mas também é certo que no decorrer dos tempos vários usos diferentes se têm notado, ainda nas relações familiares. Os exegetas modernos, e que com mais autoridade tratam da vida de Jesus, traduzem à letra a palavra mulher por mulher, como Didon, Fossard, Lesetre, Frette, Le Camus, etc., contentando-se alguns com advertir a diferença do grego <em>gunai</em> e o têrmo francês <em>femme</em>, diferença que é comum à nossa palavra Mulher. Outros, como Sepp, Dehaut, etc., renunciam a traduzir a mulher, passando assim por cima da dificuldade. Lasserre acrescenta a interjeição oh! como que para suavizar a aparente aspereza do têrmo, e em nota diz que se subentende oh! mulher amada e venerada; outros ainda traduzem por mãe. Não me parece contudo indispensável recorrer a estas sutilezas, porquanto a palavra mulher, tanto no <em>usus loquendi</em> hebraico como no grego, indica uma forma de tratamento respeitosa e de veneração, que não tem nada de áspero ou de menos amável. Sem excluir a ternura filial, dá-ao mesmo tempo ao Divino Mestre a independência necessária à sua divina Missão. De resto esta expressão repetiu-a Jesus no Calvário, e empregou-a quando se dirigia à Madalena depois da ressurreição. Que importa isso a mim e a vós? — De várias formas se tem traduzido esta passagem. Uns vertem o <em>quid mihi et tibi</em> por esta fórmula: — o que há entre vós e eu. É a versão de Bossuet seguida por Dehaut, Pauvert, Luiz Veuillot, Coleridge, Meschler e dela se aproximam Didon e Pressensé. Esta tradução, pelo que tem de vago, presta-se a interpretações diversas. Outros subentendem na frase latina o verbo <em>refert</em>, e este é o sentido adotado por Dupanloup, Fava, Bougand, Le Camus, Bovier-Lapierre e muitos outros. Esta versão é incontestàvelmente preferível, pois é a que melhor se conforma com o texto grego. Há porém muitos outros lugares onde esta expressão aparece, o que faz supor a não poucos intérpretes que se trata duma locução proverbial, que a Vulgata traduziu à letra. Cfr. <em>Jz</em> 11, 12; <em>2 Rs</em> 16, 10; <em>2 Rs</em> 19, 22; <em>3 Rs</em> 17, 18; <em>4 Rs</em> 3, 13, etc." },
-    "fn2_4": { "rotulo": "Arquitriclino", "texto": "Era êste o que governava o banquete, por nome <em>Rex</em>, ou <em>princeps convivii</em>, o mestre sala." },
-    "fn2_5": { "rotulo": "E seus irmãos", "texto": "Os hebreus chamavam irmãos a todos os parentes. Veja-se <em>Mt</em> 12, 46." },
-    "fn2_6": { "rotulo": "E os cambiadores", "texto": "Que por dinheiro grosso de ouro e prata davam trocos miúdos, aos que de tôdas as partes os vinham buscar, para com êles fazerem suas ofertas no Templo, ou de devoção, ou de obrigação. Por isso o texto grego no verso 15, onde a Vulgata diz, <em>nummulariorum aes</em>, usa do têrmo <em>kerma</em>, derivado do verbo <em>keireion</em>, cuja significação é cortar em partes miúdas — Calmet." },
-    "fn2_7": { "rotulo": "Desfazei êste Templo", "texto": "O imperativo <em>solvite</em>, desfazei, destruí, derribai, está pôsto pelo futuro <em>solvetis</em>, destruireis. Os judeus entenderam que falava do Templo material que havia em Jerusalém: porém o Senhor lhes deu a entender, que destruiriam, fazendo-o morrer, o templo místico do seu corpo, e que ressuscitaria ao terceiro dia." },
-    "fn2_8": { "rotulo": "Quarenta e seis anos", "texto": "O primeiro Templo foi fabricado por Salomão no espaço de sete anos. O segundo, que é do que falam os judeus, foi construído por Zorobabel, em quarenta e seis anos, não contínuos, senão contados desde que se deu princípio à sua fábrica, até que se concluiu. Outros entendem isto da reparação que empreendeu Herodes, e todavia continuava: pois contando desde o ano dezenove do reino de Herodes, até ao décimo quinto do de Tibério, em que Jesus Cristo principiou a pregar, se acham efetivamente quarenta e seis anos, particularidade que confirma o testemunho do Evangelista." },
-    "fn2_9": { "rotulo": "Porque os conhecia a todos", "texto": "Não se fiava deles, nem lhes confiava, como a verdadeiros discípulos seus, os segredos e mistérios do seu reino, porque conhecia quão débil era a sua fé, fundada sòmente sôbre o haverem visto os seus milagres, e que para o futuro o abandonariam, levantando-se e voltando-se contra êle." }
+    "fn2_1": {
+      "rotulo": "(1) CANÁ DE GALILÉIA",
+      "texto": "É célebre não só pelo milagre da transformação da água em vinho, como pelo outro milagre narrado por êste mesmo Evangelista no cap. 4, 46-54. Foi também aqui que nasceu Natanael, Jo 21, 2. Hoje Caná é conhecida pelo nome de Kafr-Kenna, no caminho de Nazaré para Tiberíades. Mostram-se duas ânforas de calcáreo, grosseiramente trabalhadas, onde se fez a transformação milagrosa. Não têm nenhuma escultura. Uma delas tem 1m,20 por 0m,80, a segunda 0m,90 por 0m,75. Cada uma das ânforas continha, segundo o Evangelista, duas ou três metretas, devendo ser portanto a capacidade delas de 78 a 117 litros, visto que cada metreta correspondia a 39 litros; por esta capacidade regulam também as ânforas existentes, às quais já se refere Antonino Martir."
+    },
+    "fn2_2": {
+      "rotulo": "(2) E FALTANDO O VINHO",
+      "texto": "Talvez porque os que concorreram, foram mais do que esperavam os pobres noivos, ou porque seriam passados muitos dias de bodas, que entre os judeus costumavam durar sete."
+    },
+    "fn2_3": {
+      "rotulo": "(3) MULHER",
+      "texto": "O termo grego <strong>gunai</strong> empregado no original, que a Vulgata traduziu <strong>Mulier</strong>, Mulher, tem, na língua originária, uma significação sobremaneira respeitosa. Êsquilo serve-se dele para invocar uma rainha, e os outros poetas trágicos gregos usaram êste têrmo frequentes vezes designando rainhas, princesas, ou mulheres de singular prestígio. O próprio termo latino <strong>mulier</strong> é igualmente uma fórmula de respeito; assim saúda Augusto a Cleópatra. Dion Cassius, <strong>Historia</strong>, 51, 52, e não é êste o único exemplo que se poderia alegar. Mas como traduzir o têrmo mulher? A primeira palavra que imediatamente ocorre é <strong>mulher</strong>, mas êste têrmo, pelo nosso <strong>usus loquendi</strong>, não se emprega quando se fala duma certa e determinada mulher, à qual costumam os povos latinos chamar Senhora. Isto constituiu uma dificuldade para os tradutores e comentadores bíblicos. É certo que na linguagem polida o vocativo de Mulher é Senhora, mas também é certo que no decorrer dos tempos vários usos diferentes se têm notado, ainda nas relações familiares. Os exegetas modernos, e que com mais autoridade tratam da vida de Jesus, traduzem à letra a palavra mulher por mulher, como Didon, Fossard, Lesetre, Frette, Le Camus, etc., contentando-se alguns com advertir a diferença do grego <strong>gunai</strong> e o têrmo francês <strong>femme</strong>, diferença que é comum à nossa palavra Mulher. Outros, como Sepp, Dehaut, etc., renunciam a traduzir a mulher, passando assim por cima da dificuldade. Lasserre acrescenta a interjeição oh! como que para suavizar a aparente aspereza do têrmo, e em nota diz que se subentende oh! mulher, amada e venerada; outros ainda traduzem por mãe. Não me parece contudo indispensável recorrer a estas sutilezas, porquanto a palavra mulher, tanto no <strong>usus loquendi</strong> hebraico como no grego, indica uma forma de tratamento respeitosa e de veneração, que não tem nada de áspero ou de menos amável. Sem excluir a ternura filial, dá ao mesmo tempo ao Divino Mestre a independência necessária à sua divina Missão. De resto esta expressão repetiu-a Jesus no Calvário, e empregou-a quando se dirigia à Madalena depois da ressurreição. <strong>QUE IMPORTA ISSO A MIM E A VÓS?</strong> — De várias formas se tem traduzido esta passagem. Uns vertem o <strong>quid mihi et tibi</strong> por esta fórmula: — o que há entre vós e eu. É a versão de Bossuet seguida por Dehaut, Pauvert, Luiz Veuillot, Coleridge, Meschler e dela se aproximam Didon e Pressensé. Esta tradução, pelo que tem de vago, presta-se a interpretações diversas, como: o que há que nos una, ou a inversa: o que há que nos separe. Outros subentendem na frase latina o verbo <strong>refert</strong>, e este é o sentido adotado por Dupanloup, Fava, Bougand, Le Camus, Bovier-Lapierre e muitos outros e em especial Frette, que apresenta a seguinte interpretação: <strong>Ils n’ont plus de vin? Qu’est-ce que cela peut faire à vous et à moi en ce qui nous concerne personellement? Nous sommes l’un et l’autre de pauvres gens habitués a nous passer de vin; la privation ne sera pas grande pour nous. Ah! si l’heure etait venu de léguer aux hommes un sacrement d’éternel amour, en changeant le vin en mon sang, si vous même, afin de vous consoler de ma perte, en vous nourrissant de ma substance, aviez besoin que le vin fut changé en mon sang; il nous importera beaucoup à tous deux que le vin ne manquât pas. Mais mon heure n’est pas encore venue.</strong> <strong>N. S. J.</strong> Cristo, t. 1 p. 307. Esta versão é incontestàvelmente preferível, pois é a que melhor se conforma com o texto grego, e lembra aquela outra frase que Jesus dirigiu a sua mãe: <strong>In his quae Patris mei sunt oportet me esse.</strong> Há porém muitos outros lugares onde esta expressão aparece, o que faz supôr a não poucos intérpretes que se trata duma locução proverbial, que a Vulgata traduziu à letra. Cfr. <strong>Jz</strong> 11, 12; <strong>Quid mihi et tibi, est, 2 Rs</strong> 16, 10; <strong>Quid mihi et vobis est, 2 Rs</strong> 19, 22, <strong>3 Rs</strong> 17, 18, <strong>Quid mihi et tibi est 4 Rs</strong> 3, 13, <strong>Quie mihi et tibi est</strong> etc. Sendo assim nada de extraordinário aparece que possa surpreender ainda o mais meticuloso, e põe em relêvo simultâneamente a Divindade de Jesus; a liberdade da sua ação divina, e a enlevante aquiescência ao pedido de sua Mãe. Assim vemos o Deus, como que obedecendo às súplicas de Maria, operando às instâncias suas o primeiro milagre, embora não se tivesse iniciado ainda o famoso ciclo da sua vida pública, durante o qual os homens viram as obras estupendas só atribuíveis à causalidade divina. É sobremaneira tocante esta passagem do milagre de Caná pela sua simplicidade e pela sua beleza."
+    },
+    "fn2_4": {
+      "rotulo": "(4) ARQUITRICLINO",
+      "texto": "Era êste o que governava o banquete, por nome <strong>Rex</strong>, ou <strong>princeps convivii</strong>, o mestre sala."
+    },
+    "fn2_5": {
+      "rotulo": "(5) E SEUS IRMÃOS",
+      "texto": "Os hebreus chamavam irmãos a todos os parentes. Veja-se <strong>Mt</strong> 12, 46."
+    },
+    "fn2_6": {
+      "rotulo": "(6) E OS CAMBIADORES",
+      "texto": "Que por dinheiro grosso de ouro e prata davam trocos miudos, aos que de tôdas as partes os vinham buscar, para com êles fazerem suas ofertas no Templo, ou de devoção, ou de obrigação. Por isso o texto grego no verso 15, onde a Vulgata diz, <strong>nummulariorum aes</strong>, usa do têrmo <strong>kerma</strong>, derivado do verbo <strong>keireion</strong>, cuja significação é cortar em partes miúdas — Calmet."
+    },
+    "fn2_7": {
+      "rotulo": "(7) DESFAZEI ÊSTE TEMPLO",
+      "texto": "O imperativo <strong>solvite</strong>, desfazei, destruí, derribai, está pôsto pelo futuro <strong>solvetis</strong>, destruireis. Os judeus entenderam que falava do Templo material que havia em Jerusalém: porém o Senhor lhes deu a entender, que destruiriam, fazendo-o morrer, o templo místico do seu corpo, e que ressuscitaria ao terceiro dia."
+    },
+    "fn2_8": {
+      "rotulo": "(8) QUARENTA E SEIS ANOS",
+      "texto": "O primeiro Templo foi fabricado por Salomão no espaço de sete anos. O segundo, que é do que falam os judeus, foi construido por Zorobabel, em quarenta e seis anos, não contínuos, senão contados desde que se deu princípio à sua fábrica, até que se concluiu. Outros entendem isto da reparação que empreendeu Herodes, e todavia continuava: pois contando desde o ano dezenove do reino de Herodes, até ao décimo quinto do de Tibério, em que Jesus Cristo principiou a pregar, se acham efetivamente quarenta e seis anos, particularidade que confirma o testemunho do Evangelista."
+    },
+    "fn2_9": {
+      "rotulo": "(9) PORQUE OS CONHECIA A TODOS",
+      "texto": "Não se fiava deles. nem lhes confiava, como a verdadeiros discípulos seus, os segredos e mistérios do seu reino, porque conhecia quão débil era a sua fé, fundada sòmente sôbre o haverem visto os seus milagres, e que para o futuro o abandonariam, levantando-se e voltando-se contra êle."
+    }
   }
 }

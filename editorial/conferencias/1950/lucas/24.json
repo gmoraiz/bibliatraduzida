@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-10.pdf",
+      "paginas": [
+        432,
+        440
+      ],
+      "sha256": "1a7e0919496db69575ac4dafd167334d4051368837a4d2e5a91670cf20bccda6"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Mas no primeiro dia da semana"
+  },
+  "ultimo": {
+    "versiculo": 53,
+    "trecho": "louvando e bendizendo a Deus. Amém."
+  },
+  "recorte_sha256": "3bc5de9477fb3174397fe8f42c87a25b702d3737303c351a70a1255a68c6debf",
+  "observacao": "A página 432 contém também o fim de Lc 23.",
+  "ocr_sha256": "bdf7e83283b0eeb1727ce11939dc1ce3ab2ec26951d410836b556313931c3191"
+}

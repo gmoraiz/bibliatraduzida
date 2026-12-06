@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-10.pdf",
+      "paginas": [
+        33,
+        36
+      ],
+      "sha256": "1a7e0919496db69575ac4dafd167334d4051368837a4d2e5a91670cf20bccda6"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Naqueles dias pois veio João Batista"
+  },
+  "ultimo": {
+    "versiculo": 17,
+    "trecho": "tenho pôsto toda a minha complacência."
+  },
+  "recorte_sha256": "ed5415c029441b545fb06f1a12365870143b30005f5624d40581f8a141ad4e65",
+  "observacao": "A p. 36 contém também o início de Mt 4. Páginas comparadas integralmente e em sequência com o volume X. Duas leituras do sumário, 17 versículos e sete notas. A nota (3) começa na p. 33 e termina na 34. A nota (7) começa na p. 35 e termina na 36 antes do rodapé de Mt 4:1.",
+  "ocr_sha256": "8c98262bd6126d029fbb71026b5b3333818172b909cec2121e0063369892b2e5"
+}

@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "nt-02.pdf",
+      "paginas": [
+        53,
+        63
+      ],
+      "sha256": "f95d451eaff14c75178e72b031626ea5304bf88ca6e1a90b9b3faaf54ac8a118"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "E No anno decimo quinto"
+  },
+  "ultimo": {
+    "versiculo": 38,
+    "trecho": "que foi creado por Deos."
+  },
+  "recorte_sha256": "56a543c594f1e630dc526ff2979a1f6d4577d8463e505746376956e19d2d1bd0",
+  "observacao": "Tomo II do Novo Testamento, páginas físicas 53–63 (impressas 35–45).",
+  "ocr_sha256": "b4cdd97a44dfa7e7d4a06d94063dee92d614517a28116268c35f78bf4ea5d251"
+}

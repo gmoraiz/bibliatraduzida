@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-10.pdf",
+      "paginas": [
+        114,
+        118
+      ],
+      "sha256": "1a7e0919496db69575ac4dafd167334d4051368837a4d2e5a91670cf20bccda6"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Naquela hora chegaram-se a Jesus os discípulos"
+  },
+  "ultimo": {
+    "versiculo": 35,
+    "trecho": "de vossos corações, cada um a seu irmão."
+  },
+  "recorte_sha256": "02d93a13f83237a70786e2b4c2c0d10e51aee8e12dcd10f0d9e42b3f0952c978",
+  "observacao": "A p. 114 contém também o fim de Mt 17. A p. 118 contém também o início de Mt 19. Páginas comparadas integralmente e em sequência com o volume X. Duas leituras dos 35 versículos, sumário e cinco notas, inclusive a nota (5) abaixo do início de Mt 19.",
+  "ocr_sha256": "7e537f0967a0b968a8a07a9683a166d4b6426a481f4347cd6cf96ad9e1520b06"
+}

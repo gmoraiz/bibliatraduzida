@@ -1,62 +1,220 @@
 {
   "num": 10,
-  "sumario": "A parábola do bom pastor. Jesus é a porta. Dá a vida pelas ovelhas. Fará dos judeus e dos gentios um só rebanho. Vai ao Templo no dia da Dedicação. Perguntam-lhe os judeus se é êle o Messias. Os seus milagres o publicam, mas só as suas ovelhas o ouvem. Querem-no apedrejar, por se fazer Filho de Deus. Êle se defende com as obras que tem feito.",
+  "sumario": "A PARÁBOLA DO BOM PASTOR. JESUS É A PORTA. DÁ A VIDA PELAS OVELHAS. FARÁ DOS JUDEUS, E DOS GENTIOS UM SÓ REBANHO. VAI AO TEMPLO NO DIA DA DEDICAÇÃO. PERGUNTAM-LHE OS JUDEUS SE É ÊLE O MESSIAS. OS SEUS MILAGRES O PUBLICAM, MAS SÓ AS SUAS OVELHAS O OUVEM. QUEREM-NO APEDREJAR, POR SE FAZER FILHO DE DEUS. ÊLE SE DEFENDE COM AS OBRAS QUE TEM FEITO.",
   "versiculos": [
-    { "n": 1, "texto": "Em verdade, em verdade vos digo: Que o que não entra pela porta no aprisco das ovelhas, mas sobe por outra parte: Êsse é ladrão e roubador.", "nota": "fn10_1" },
-    { "n": 2, "texto": "O que porém entra pela porta, êsse é pastor das ovelhas." },
-    { "n": 3, "texto": "A êste abre o porteiro, e as ovelhas ouvem a sua voz, e às ovelhas próprias chama pelo seu nome, e as tira para fora." },
-    { "n": 4, "texto": "E depois que tirou para fora as próprias ovelhas, vai adiante delas: E as ovelhas o seguem, porque conhecem a sua voz." },
-    { "n": 5, "texto": "E não seguem o estranho, antes fogem dêle: Porque não conhecem a voz dos estranhos." },
-    { "n": 6, "texto": "E Jesus lhes disse esta parábola. Mas êles não entenderam que era o que lhes dizia.", "nota": "fn10_2" },
-    { "n": 7, "texto": "Tornou pois Jesus a dizer-lhes: Em verdade, em verdade vos digo, que eu sou a porta das ovelhas." },
-    { "n": 8, "texto": "Todos quantos têm vindo são ladrões e roubadores, e as ovelhas não lhes deram ouvidos.", "nota": "fn10_3" },
-    { "n": 9, "texto": "Eu sou a porta. Se alguém entrar por mim, será salvo: E êle entrará, e sairá, e achará pastagens." },
-    { "n": 10, "texto": "O ladrão não vem senão a furtar, e a matar, e a perder. Mas eu vim para elas terem vida, e para a terem em maior abundância." },
-    { "n": 11, "texto": "Eu sou o bom pastor. O bom pastor dá a própria vida pelas suas ovelhas." },
-    { "n": 12, "texto": "Mas o mercenário, e o que não é pastor, de quem não são próprias as ovelhas, vê vir o lôbo, e abandona as ovelhas e foge: E o lôbo as arrebata, e dispersa o rebanho:" },
-    { "n": 13, "texto": "E o mercenário foge, porque é mercenário, e não tem cuidado das ovelhas." },
-    { "n": 14, "texto": "Eu sou o bom pastor: E conheço as minhas ovelhas, e as minhas ovelhas me conhecem a mim." },
-    { "n": 15, "texto": "Assim como o Pai me conhece, e eu conheço ao Pai: E dou a minha vida pelas ovelhas." },
-    { "n": 16, "texto": "Tenho ainda outras ovelhas que não são dêste aprisco: Importa-me trazer também essas, e ouvirão a minha voz, e haverá um só rebanho, e um só pastor.", "nota": "fn10_4" },
-    { "n": 17, "texto": "Por isso meu Pai me ama, porque eu ponho a minha vida, para a retomar depois." },
-    { "n": 18, "texto": "Ninguém a tira de mim, mas eu próprio a ponho: Tenho poder para a pôr, e tenho poder para a retomar: Este mandado recebi de meu Pai." },
-    { "n": 19, "texto": "Tornou a haver dissensão entre os judeus por causa destas palavras." },
-    { "n": 20, "texto": "E muitos dêles diziam: Êle tem demônio, e está fora de si: Que o ouvis?" },
-    { "n": 21, "texto": "Diziam outros: Estas palavras não são de quem está possesso do demônio; acaso pode o demônio abrir os olhos aos cegos?" },
-    { "n": 22, "texto": "Ora, em Jerusalém celebrava-se a festa da Dedicação: E era inverno.", "nota": "fn10_5" },
-    { "n": 23, "texto": "E Jesus andava passeando no Templo, no alpendre de Salomão." },
-    { "n": 24, "texto": "Rodearam-no pois os judeus, e disseram-lhe: Até quando nos terás tu perplexos? se tu és o Cristo, dize-no-lo claramente." },
-    { "n": 25, "texto": "Respondeu-lhes Jesus: Eu digo-vo-lo, e vós não me credes: As obras, que eu faço em nome de Meu Pai, elas dão testemunho de mim." },
-    { "n": 26, "texto": "Porém vós não credes, porque não sois das minhas ovelhas.", "nota": "fn10_10" },
-    { "n": 27, "texto": "As minhas ovelhas ouvem a minha voz, e eu conheço-as, e elas me seguem." },
-    { "n": 28, "texto": "E eu lhes dou a vida eterna, e elas nunca jamais hão de perecer, e ninguém as há de arrebatar da minha mão.", "nota": "fn10_6" },
-    { "n": 29, "texto": "O que meu Pai me deu, é maior do que tôdas as coisas, e ninguém as pode arrebatar da mão de meu Pai." },
-    { "n": 30, "texto": "Eu e o Pai somos uma mesma coisa.", "nota": "fn10_7" },
-    { "n": 31, "texto": "Então pegaram os judeus em pedras para lhe atirarem." },
-    { "n": 32, "texto": "Disse-lhes Jesus: Eu tenho-vos mostrado muitas obras boas, que fiz em virtude de meu Pai: Por qual destas obras me quereis vós apedrejar?" },
-    { "n": 33, "texto": "Responderam-lhe os judeus: Não é por causa de alguma boa obra, que nós te apedrejamos, mas sim porque dizes blasfêmias, e porque sendo tu homem, te fazes Deus a ti mesmo." },
-    { "n": 34, "texto": "Replicou-lhes Jesus: Não é assim que está escrito na vossa Lei: Eu disse, vós sois deuses?", "nota": "fn10_8" },
-    { "n": 35, "texto": "Se ela chama deuses àqueles a quem a palavra de Deus foi dirigida, e a Escritura não pode falhar,", "nota": "fn10_9" },
-    { "n": 36, "texto": "a mim, a quem o Pai santificou, e enviou ao mundo, porque dizeis vós: Tu blasfemas, por eu ter dito que sou Filho de Deus?", "nota": "fn10_11" },
-    { "n": 37, "texto": "Se eu não faço as obras de meu Pai, não me creiais." },
-    { "n": 38, "texto": "Porém se eu as faço: E quando não queirais crer em mim, crede as minhas obras, para que conheçais, e creiais que o Pai está em mim, e eu no Pai.", "nota": "fn10_12" },
-    { "n": 39, "texto": "Então procuravam os judeus prendê-lo: Mas êle se escapou das suas mãos." },
-    { "n": 40, "texto": "E retirou-se outra vez para a banda dalém do Jordão, para o lugar em que João batizava no princípio: E deixou-se lá ficar:" },
-    { "n": 41, "texto": "E vieram a êle muitos, e diziam: Por certo que João não fez milagre algum." },
-    { "n": 42, "texto": "E tôdas as coisas, que João disse dêste, eram verdadeiras. E muitos creram nêle." }
+    {
+      "n": 1,
+      "texto": "Em verdade, em verdade vos digo: Que o que não entra pela porta no aprisco das ovelhas, mas sobe por outra parte: Êsse é ladrão e roubador. <sup data-nota=\"fn10_1\">(1)</sup>"
+    },
+    {
+      "n": 2,
+      "texto": "O que porém entra pela porta, êsse é pastor das ovelhas."
+    },
+    {
+      "n": 3,
+      "texto": "A êste abre o porteiro, e as ovelhas ouvem a sua voz, e às ovelhas próprias chama pelo seu nome, e as tira para fora."
+    },
+    {
+      "n": 4,
+      "texto": "E depois que tirou para fora as próprias ovelhas, vai adiante delas: E as ovelhas o seguem, porque não conhecem a sua voz."
+    },
+    {
+      "n": 5,
+      "texto": "E não seguem o estranho, antes fogem dêle: Porque não conhecem a voz dos estranhos."
+    },
+    {
+      "n": 6,
+      "texto": "E Jesus lhes disse esta parábola. Mas êles não entenderam que era o que lhes dizia."
+    },
+    {
+      "n": 7,
+      "texto": "Tornou pois Jesus a dizer-lhes: Em verdade, em verdade vos digo, que eu sou a porta das ovelhas."
+    },
+    {
+      "n": 8,
+      "texto": "Todos quantos têm vindo são ladrões e roubadores, e as ovelhas não lhes deram ouvidos. <sup data-nota=\"fn10_2\">(2)</sup>"
+    },
+    {
+      "n": 9,
+      "texto": "Eu sou a porta. Se alguém entrar por mim, será salvo: E êle entrará, e sairá, e achará pastagens."
+    },
+    {
+      "n": 10,
+      "texto": "O ladrão não vem senão a furtar, e a matar, e a perder. Mas eu vim para elas terem vida, e para a terem em maior abundância."
+    },
+    {
+      "n": 11,
+      "texto": "Eu sou o bom pastor. O bom pastor dá a própria vida pelas suas ovelhas."
+    },
+    {
+      "n": 12,
+      "texto": "Porém o mercenário, e o que não é pastor, de quem não são próprias as ovelhas, vê vir o lobo, e deixa as ovelhas, e foge: E o lobo arrebata e faz desgarrar as ovelhas:"
+    },
+    {
+      "n": 13,
+      "texto": "E o mercenário foge, porque é mercenário, e porque lhe não tocam as ovelhas."
+    },
+    {
+      "n": 14,
+      "texto": "Eu sou o bom pastor: E eu conheço as minhas ovelhas, e as que são minhas me conhecem a mim. <sup data-nota=\"fn10_3\">(3)</sup>"
+    },
+    {
+      "n": 15,
+      "texto": "Assim como meu Pai me conhece, também eu conheço a meu Pai: E ponho a minha vida pelas minhas ovelhas."
+    },
+    {
+      "n": 16,
+      "texto": "Tenho também outras ovelhas, que não são dêste aprisco: E importa que eu as traga, e elas ouvirão a minha voz, e haverá um aprisco e um pastor."
+    },
+    {
+      "n": 17,
+      "texto": "Por isso meu Pai me ama: Porque eu ponho a minha vida, para outra vez a assumir."
+    },
+    {
+      "n": 18,
+      "texto": "Ninguém a tira de mim, mas eu de mim mesmo a ponho, e tenho poder de a pôr, e tenho poder de a reassumir. Êste mandamento recebi de meu Pai."
+    },
+    {
+      "n": 19,
+      "texto": "Originou-se por causa dêstes discursos uma nova dissensão entre os judeus."
+    },
+    {
+      "n": 20,
+      "texto": "Porque muitos dêles diziam: Êle está possesso do demônio, e perdeu o juizo; por que o estais vós ouvindo?"
+    },
+    {
+      "n": 21,
+      "texto": "Diziam outros: Estas palavras não são de quem está possesso do demônio; acaso pode o demônio abrir os olhos aos cegos?"
+    },
+    {
+      "n": 22,
+      "texto": "Ora, em Jerusalém celebrava-se a festa da Dedicação: E era inverno. <sup data-nota=\"fn10_4\">(4)</sup>"
+    },
+    {
+      "n": 23,
+      "texto": "E Jesus andava passeando no Templo, no alpendre de Salomão."
+    },
+    {
+      "n": 24,
+      "texto": "Rodearam-no pois os judeus, e disseram-lhe: Até quando nos terás tu perplexos? se tu és o Cristo, dize-no-lo claramente."
+    },
+    {
+      "n": 25,
+      "texto": "Respondeu-lhes Jesus: Eu digo-vo-lo, e vós não me credes: As obras, que eu faço em nome de Meu Pai, elas dão testemunho de mim."
+    },
+    {
+      "n": 26,
+      "texto": "Porém vós não credes, porque não sois das minhas ovelhas. <sup data-nota=\"fn10_5\">(5)</sup>"
+    },
+    {
+      "n": 27,
+      "texto": "As minhas ovelhas ouvem a minha voz, e eu conheço-as, e elas me seguem."
+    },
+    {
+      "n": 28,
+      "texto": "E eu lhes dou a vida eterna, e elas nunca jamais hão de perecer, e ninguém as há de arrebatar da minha mão. <sup data-nota=\"fn10_6\">(6)</sup>"
+    },
+    {
+      "n": 29,
+      "texto": "O que meu Pai me deu, é maior do que tôdas as coisas, e ninguém as pode arrebatar da mão de meu Pai."
+    },
+    {
+      "n": 30,
+      "texto": "Eu e o Pai somos uma mesma coisa. <sup data-nota=\"fn10_7\">(7)</sup>"
+    },
+    {
+      "n": 31,
+      "texto": "Então pegaram os judeus em pedras para lhe atirarem."
+    },
+    {
+      "n": 32,
+      "texto": "Disse-lhes Jesus: Eu tenho-vos mostrado muitas obras boas, que fiz em virtude de meu Pai: Por qual destas obras me quereis vós apedrejar?"
+    },
+    {
+      "n": 33,
+      "texto": "Responderam-lhe os judeus: Não é por causa de alguma boa obra, que nós te apedrejamos, mas sim porque dizes blasfêmias, e porque sendo tu homem, te fazes Deus a ti mesmo."
+    },
+    {
+      "n": 34,
+      "texto": "Replicou-lhes Jesus: Não é assim que está escrito na vossa Lei: Eu disse, vós sois deuses? <sup data-nota=\"fn10_8\">(8)</sup>"
+    },
+    {
+      "n": 35,
+      "texto": "Se ela chama deuses àqueles a quem a palavra de Deus foi dirigida, e a Escritura não pode falhar, <sup data-nota=\"fn10_9\">(9)</sup>"
+    },
+    {
+      "n": 36,
+      "texto": "a mim, a quem o Pai santificou, e enviou ao mundo, porque dizeis vós: Tu blasfemas, por eu ter dito que sou Filho de Deus? <sup data-nota=\"fn10_10\">(10)</sup>"
+    },
+    {
+      "n": 37,
+      "texto": "Se eu não faço as obras de meu Pai, não me creiais."
+    },
+    {
+      "n": 38,
+      "texto": "Porém se eu as faço: E quando não queirais crer em mim, crede as minhas obras, para que conheçais, e creiais que o Pai está em mim, e eu no Pai. <sup data-nota=\"fn10_11\">(11)</sup>"
+    },
+    {
+      "n": 39,
+      "texto": "Então procuravam os judeus prendê-lo: Mas êle se escapou das suas mãos."
+    },
+    {
+      "n": 40,
+      "texto": "E retirou-se outra vez para a banda dalém do Jordão, para o lugar em que João batizava no princípio: E deixou-se lá ficar:"
+    },
+    {
+      "n": 41,
+      "texto": "E vieram a êle muitos, e diziam: Por certo que João não fez milagre algum."
+    },
+    {
+      "n": 42,
+      "texto": "E tôdas as coisas, que João disse dêste, eram verdadeiras. E muitos creram nele."
+    }
   ],
   "notas": {
-    "fn10_1": { "rotulo": "Êsse é ladrão e roubador", "texto": "Fur é o que furta às escondidas, latro o que faz descobertamente, sem rebuço, e com violência. <em>Ez</em> 34, 23 chama ao Messias único e verdadeiro pastor, com que demonstrando o Senhor, que êle é aquêle pastor, demonstra ao mesmo tempo que êle é o Messias. — Pereira." },
-    "fn10_2": { "rotulo": "Não entenderam que era o que lhes dizia", "texto": "A parábola do pastor e das ovelhas não foi compreendida pelos fariseus, que não se reconheceram como ladrões e mercenários." },
-    "fn10_3": { "rotulo": "Todos quantos têm vindo", "texto": "Na qualidade de pastores que têm vindo de si mesmo, sem estar por Jesus Cristo, sem missão legítima. — Amelote." },
-    "fn10_4": { "rotulo": "Outras ovelhas que não são dêste aprisco", "texto": "As outras ovelhas são os gentios, que seriam chamados à fé e se uniriam ao povo de Israel para formar a Igreja universal." },
-    "fn10_5": { "rotulo": "E era inverno", "texto": "O que parece notou o Evangelista para mostrar antecipadamente a causa por que o Senhor passeava no alpendre de Salomão e não no átrio descoberto. — Calmet. A festa da dedicação remontava ao ano 164, em que Judas Macabeu, tendo libertado Jerusalém, destruíra a estátua de Júpiter, colocada no santuário, e purificou o templo das profanações anteriormente cometidas. Durou oito dias esta solenidade, e celebrava-se no inverno, como S. João notou para os que não conheciam a vida dos judeus." },
-    "fn10_6": { "rotulo": "E elas nunca jamais hão de perecer", "texto": "Porque suposto o decreto da sua predestinação para a vida eterna, é impossível que se perca alguma destas ovelhas. Santo Agostinho no livro da Correção e da Graça, cap 9, e S. Fulgêncio no livro da Fé a Pedro, cap. 75." },
-    "fn10_7": { "rotulo": "Somos uma mesma coisa", "texto": "Na essência ou na natureza o texto capital contra os arianos, donde principalmente tiraram os Santos Padres do primeiro Concílio de Nicéia o adjetivo Ο ou ousios, que quer dizer: consubstancial, ou da mesma substância." },
-    "fn10_8": { "rotulo": "Não é assim que está escrito", "texto": "<em>Sl</em> 81, 6. Por Lei entendiam frequentemente não só o Pentateuco, senão tudo o que compreendia o Antigo Testamento, que o olhavam como regra das suas ações. Nestas palavras falava Deus com os que havia estabelecido por juízes do seu povo, exortando-os a desempenhar o seu ministério, sem perder de vista a justiça, e sem acepção de pessoa. Chamava-lhes deuses e filhos do Altíssimo, pela sua elevada dignidade, que os fazia semelhantes àquele que, sendo Deus soberano, lhes comunicava uma parte do seu poder." },
-    "fn10_9": { "rotulo": "Se ela chama deuses", "texto": "Santo Agostinho <em>Si ergo vos deos facit sermo Dei, quomodo non erit Deus Verbum Dei?</em> Logo, se a palavra de Deus vos faz deuses, como não será Deus o Verbo de Deus? — Duhamel." },
-    "fn10_10": { "rotulo": "Porque não sois das minhas ovelhas", "texto": "Daqui se segue, diz Santo Agostinho sôbre este lugar, que os judeus eram réprobos, e que só os escolhidos são ovelhas de Cristo." },
-    "fn10_11": { "rotulo": "Tu blasfemas", "texto": "Se aqueles juízes, que só receberam de Deus uma pequena posição do seu poder, são chamados deuses, como dizeis que blasfemo quando me chamo filho de Deus, eu, a quem meu Pai comunicou a sua santidade essencial, e a quem gerou de toda a eternidade como a seu filho? — Santo Agostinho." },
-    "fn10_12": { "rotulo": "Crede as minhas obras", "texto": "E já que não me credes a mim sôbre a minha palavra, crede as minhas obras, pois estas vos dirão que são obras de meu Pai, descobrindo-se nelas os efeitos da sua bondade e poder divino; elas vos convencerão de que o Pai está em mim, e eu no Pai, e que meu Pai e eu somos uma mesma coisa, como já vo-lo tenho declarado. — S. Tomás." }
+    "fn10_1": {
+      "rotulo": "(1) NO APRISCO",
+      "texto": "O aprisco é a Igreja; as ovelhas são os fieis, e particularmente os escolhidos: a porta é Jesus Cristo. O porteiro o mesmo Deus, que recebe a todos os que entram por Jesus Cristo; isto é, em seu nome, por sua ordem e pelo movimento do seu espírito. O verdadeiro pastor é o que entra por Jesus Cristo, que é o pastor dos pastores: o estranho e o ladrão, é o que não tem vocação legítima para conduzir as ovelhas.<br><br><strong>ÊSSE É LADRÃO</strong> — <strong>Fur</strong> é o que furta às escondidas, <strong>latro</strong> o que faz descobertamente, sem rebuço, e com violência. <strong>Ez</strong> 34, 23 chama ao Messias único e verdadeiro pastor, com que demonstrando o Senhor, que êle é aquele pastor, demonstra ao mesmo tempo que êle é o Messias. — <strong>Pereira.</strong>"
+    },
+    "fn10_2": {
+      "rotulo": "(2) TODOS QUANTOS TÊM VINDO",
+      "texto": "Na qualidade de pastôres que têm vindo de si mesmo, sem estar por Jesus Cristo, sem missão legítima. — <strong>Amelote.</strong>"
+    },
+    "fn10_3": {
+      "rotulo": "(3) E AS QUE SÃO MINHAS ME CONHECEM A MIM",
+      "texto": "Conheço as minhas ovelhas na minha presciência e eleição eterna, e elas me conhecem por seu redentor, por seu salvador. S. João Crisóstomo e S. Paulo ad <strong>Rom</strong> 8, 29."
+    },
+    "fn10_4": {
+      "rotulo": "(4) E ERA INVERNO",
+      "texto": "O que parece notou o Evangelista para mostrar antecipadamente a causa por que o Senhor passeava no alpendre de Salomão e não no atrio descoberto. — <strong>Calmet.</strong><br>A festa da dedicação remontava ao ano 164, em que Judas Macabeu, tendo libertado Jerusalém, destruíra a estátua de Júpiter, colocada no santuário, e purificou o templo das profanações anteriormente cometidas. Durou oito dias esta solenidade, e celebrava-se no inverno, como S. João notou para os que não conheciam a vida dos judeus."
+    },
+    "fn10_5": {
+      "rotulo": "(5) PORQUE NÃO SOIS DAS MINHAS OVELHAS",
+      "texto": "Daqui se segue, diz Santo Agostinho sôbre este lugar, que os judeus eram réprobos, e que só os escolhidos são ovelhas de Cristo."
+    },
+    "fn10_6": {
+      "rotulo": "(6) E ELAS NUNCA JAMAIS",
+      "texto": "Porque supôsto o decreto da sua predestinação para a vida eterna, é impossivel que se perca alguma destas ovelhas. Santo Agostinho no livro da Correção e da Graça, cap 9, e S. Fulgêncio no livro da Fé a Pedro, cap. 75."
+    },
+    "fn10_7": {
+      "rotulo": "(7) SOMOS UMA MESMA COISA",
+      "texto": "Na essência ou na natureza o texto capital contra os arianos, donde principalmente tiraram os Santos Padres do primeiro Concílio de Nicéia o adjetivo <strong>O</strong> ou <strong>ousios</strong>, que quer dizer: consubstancial, ou da mesma substância."
+    },
+    "fn10_8": {
+      "rotulo": "(8) NÃO É ASSIM QUE ESTÁ ESCRITO",
+      "texto": "<strong>Sl</strong> 81, 6. Por Lei entendiam frequentemente não só o Pentatêuco, senão tudo o que compreendia o Antigo Testamento, que o olhavam como regra das suas ações. Nestas palavras falava Deus com os que havia estabelecido por juizes do seu povo, exortando-os a desempenhar o seu ministério, sem perder de vista a justiça, e sem acepção de pessoa. Chamava-lhes deuses e filhos do Altíssimo, pela sua elevada dignidade, que os fazia semelhantes àquele que, sendo Deus soberano, lhes comunicava uma parte do seu poder."
+    },
+    "fn10_9": {
+      "rotulo": "(9) SE ELA CHAMA DEUSES",
+      "texto": "Santo Agostinho <strong>Si ergo vos deos facit sermo Dei, quomodo non erit Deus Verbum Dei?</strong> Logo, se a palavra de Deus vos faz deuses, como não será Deus o Verbo de Deus? — <strong>Duhamel.</strong>"
+    },
+    "fn10_10": {
+      "rotulo": "(10) TU BLASFEMAS",
+      "texto": "Se aqueles juizes, que só receberam de Deus uma pequena posição do seu poder, são chamados deuses, como dizeis que blasfemo quando me chamo filho de Deus, eu, a quem meu Pai comunicou a sua santidade essencial, e a quem gerou de toda a eternidade como a seu filho? — <strong>Santo Agostinho.</strong>"
+    },
+    "fn10_11": {
+      "rotulo": "(11) CREDE AS MINHAS OBRAS",
+      "texto": "E já que não me credes a mim sôbre a minha palavra, crede as minhas obras, pois estas vos dirão que são obras de meu Pai, descobrindo-se nelas os efeitos da sua bondade e poder divino; elas vos convencerão de que o Pai está em mim, e eu no Pai, e que meu Pai e eu somos uma mesma coisa, como já vo-lo tenho declarado. — <strong>S. Tomás.</strong>"
+    }
   }
 }

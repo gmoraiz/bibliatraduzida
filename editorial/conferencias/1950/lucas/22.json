@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-10.pdf",
+      "paginas": [
+        416,
+        425
+      ],
+      "sha256": "1a7e0919496db69575ac4dafd167334d4051368837a4d2e5a91670cf20bccda6"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Estava pois chegada a festa dos pães asmos"
+  },
+  "ultimo": {
+    "versiculo": 71,
+    "trecho": "nós mesmos o ouvimos da sua bôca."
+  },
+  "recorte_sha256": "0f08ea6b4b2690f6d2f62b6007dac6d9a550fe592337f7b199fc29d213d6edfe",
+  "observacao": "A página 416 contém também o fim de Lc 21. Na p. 416, o sumário tem linhas transpostas depois de “ORA JESUS PELA FÉ DE PEDRO,”. Conservou-se a sequência tipográfica visível. Em 22:18, a p. 419 imprime “fruto da vida”.",
+  "ocr_sha256": "50ce6852287a52af3a2fb55767e3f648fa7003c26bfbc6e45a512a276960c00d"
+}

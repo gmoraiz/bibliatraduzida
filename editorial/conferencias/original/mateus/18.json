@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "nt-01.pdf",
+      "paginas": [
+        185,
+        192
+      ],
+      "sha256": "5c578cbe8b8c47c952c808700d5ffb78a6f792df3dbc018046ac81884f0ac658"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Naquella hora chegárão-se a Jesus"
+  },
+  "ultimo": {
+    "versiculo": 35,
+    "trecho": "cada hum a seu irmão."
+  },
+  "recorte_sha256": "0b27b43eff1dd60cd5a5edd095609a64f690cca2d86a4469b36904306a1e1578",
+  "observacao": "Tomo I, pp. 161–168. O último rodapé, (h), termina na p. 168. Duas leituras dos 35 versículos, do sumário e de oito rodapés, incluindo os três que passam à página seguinte. As notas aditícias a 18:15 e 18:17 acham-se nas pp. 300–302 (físicas 324–326), no apêndice ao fim de Mateus 28.",
+  "ocr_sha256": "68ba38932a6c19bd22e64e1ddaf08ba1715466a85c2726f0a7df5f3876be283f"
+}

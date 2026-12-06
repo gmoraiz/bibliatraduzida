@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "nt-01.pdf",
+      "paginas": [
+        347,
+        354
+      ],
+      "sha256": "5c578cbe8b8c47c952c808700d5ffb78a6f792df3dbc018046ac81884f0ac658"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Entrou Jesus outra occasião"
+  },
+  "ultimo": {
+    "versiculo": 35,
+    "trecho": "e minha Mãi."
+  },
+  "recorte_sha256": "a5ce800a1afc9132f99d73ece4600d581dc87a05d5265ecebc0d2168e51f2dfd",
+  "observacao": "Tomo I do Novo Testamento, páginas impressas 323–330. O início compartilha a página com II. A página física 354 contém os versículos finais de III, o começo de IV e a conclusão do rodapé de III. A fotografia do rodapé documenta a letra restituída entre colchetes. Consulte o cartão de leitura do capítulo.",
+  "ocr_sha256": "c577874de11e98d2898d487183796eb62314115baf512ee94a8e1a1f9c7c728f"
+}

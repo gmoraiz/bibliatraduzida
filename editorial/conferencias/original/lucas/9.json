@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "nt-02.pdf",
+      "paginas": [
+        115,
+        128
+      ],
+      "sha256": "f95d451eaff14c75178e72b031626ea5304bf88ca6e1a90b9b3faaf54ac8a118"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "TEndo porém Jesus convocado"
+  },
+  "ultimo": {
+    "versiculo": 62,
+    "trecho": "he apto para o Reino de Deos."
+  },
+  "recorte_sha256": "cfb6eb34bf6b2a76d853dc4930f6f0d6e7b43cc0aef0f6829445d0c69c125229",
+  "observacao": "Tomo II do Novo Testamento, páginas físicas 115–128 (impressas 97–110). A primeira página contém também o final de Lucas 8. No rodapé (e) de 9:52 a palavra [Samaritanos] foi reconstituída pela ocorrência no próprio versículo. Fotografia e nota editorial acompanham a passagem.",
+  "ocr_sha256": "41e937040a22fb41675ae5ed76d6d329f9e313e13356317d222fa7b325b4d86a"
+}

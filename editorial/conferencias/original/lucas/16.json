@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "nt-02.pdf",
+      "paginas": [
+        189,
+        197
+      ],
+      "sha256": "f95d451eaff14c75178e72b031626ea5304bf88ca6e1a90b9b3faaf54ac8a118"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "E Dizia tambem Jesus a seus Discipulos"
+  },
+  "ultimo": {
+    "versiculo": 31,
+    "trecho": "algum dos mortos."
+  },
+  "recorte_sha256": "1f057c5282bb36f3f9d66aa285d3a862a7374f4b617748bb5d65f0a961ca1c9c",
+  "observacao": "Tomo II do Novo Testamento, páginas físicas 189–197 (impressas 175–183). A última página contém também o início de Lucas 17.",
+  "ocr_sha256": "21e6a8efe0941c00fa318f6881d451821169e249bb44016496a67f372549581d"
+}

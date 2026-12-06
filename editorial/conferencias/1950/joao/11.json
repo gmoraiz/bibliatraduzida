@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-11.pdf",
+      "paginas": [
+        87,
+        95
+      ],
+      "sha256": "e5df3481d8f4a65acb5ae136b424fdef0505395d7c046b94c5009c7094331bba"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Estava pois enfêrmo um homem"
+  },
+  "ultimo": {
+    "versiculo": 56,
+    "trecho": "o denunciasse para o prenderem."
+  },
+  "recorte_sha256": "2b1e86bc37749d50e01146ca3bbcfb0e8ceffd8418f7fb55ec86042a7a9868cd",
+  "observacao": "A página 87 contém também o final de João 10. A página 95 contém também o início de João 12. O versículo 56 começa na página 94 e termina nas duas primeiras linhas da página 95.",
+  "ocr_sha256": "04e0f325ceed42f6a7f7f94f120324bc5e8d545fe1cec3975d440e1669786b70"
+}

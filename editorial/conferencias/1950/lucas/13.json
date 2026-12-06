@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-10.pdf",
+      "paginas": [
+        371,
+        376
+      ],
+      "sha256": "1a7e0919496db69575ac4dafd167334d4051368837a4d2e5a91670cf20bccda6"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Ora neste mesmo tempo estavam ali"
+  },
+  "ultimo": {
+    "versiculo": 35,
+    "trecho": "Bendito o que vem em nome do Senhor."
+  },
+  "recorte_sha256": "8fc04166b9d418cfe59137d410d8897a3afe68c728015818c116cf7bf45f3ecd",
+  "observacao": "A página 371 contém também o fim de Lc 12. A página 376 contém também o início de Lc 14.",
+  "ocr_sha256": "2340a1deffb6881895919433c7f8cbcb4f059ee50d2ab731d3eab0d93ef76a84"
+}

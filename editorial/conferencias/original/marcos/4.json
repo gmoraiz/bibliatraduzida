@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "nt-01.pdf",
+      "paginas": [
+        354,
+        361
+      ],
+      "sha256": "5c578cbe8b8c47c952c808700d5ffb78a6f792df3dbc018046ac81884f0ac658"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "E de novo se poz"
+  },
+  "ultimo": {
+    "versiculo": 40,
+    "trecho": "e o mar lhe obedecem?"
+  },
+  "recorte_sha256": "59f4e18ff30562f9f3d2aeb335991bfbfb976d046b6476b93cb6732cda1996ba",
+  "observacao": "Tomo I do Novo Testamento, páginas impressas 330–337. O início compartilha a página com III. A nota (d) termina na página física 361. A fotografia do rodapé (c), p. impressa 334, documenta as letras restituídas entre colchetes nas duas referências.",
+  "ocr_sha256": "af8456ce139ad3a26cf79956e236d9d1b12b0dbf47fd5859c04201d0cc61327b"
+}

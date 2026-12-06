@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "nt-02.pdf",
+      "paginas": [
+        379,
+        389
+      ],
+      "sha256": "f95d451eaff14c75178e72b031626ea5304bf88ca6e1a90b9b3faaf54ac8a118"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Em verdade, em verdade vos digo"
+  },
+  "ultimo": {
+    "versiculo": 42,
+    "trecho": "E muitos crêrão nelle."
+  },
+  "recorte_sha256": "0261b68acdea785cf96a67e86f913c78a8f48109d90a74d750516aa488de7de8",
+  "observacao": "Tomo II, folhas impressas 365–375. A primeira página também contém o final de João 9.",
+  "ocr_sha256": "9af7097d1f14304abada6eac776a43521c52220737b4bd19579bb6391723a0a9"
+}

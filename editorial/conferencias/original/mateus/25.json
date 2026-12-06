@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "nt-01.pdf",
+      "paginas": [
+        258,
+        267
+      ],
+      "sha256": "5c578cbe8b8c47c952c808700d5ffb78a6f792df3dbc018046ac81884f0ac658"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Então será semelhante"
+  },
+  "ultimo": {
+    "versiculo": 46,
+    "trecho": "para a vida eterna."
+  },
+  "recorte_sha256": "89abb90f53c46057c5a6ba36b10477e577fcc6b77fc222c28feae64c5f14c927",
+  "observacao": "Tomo I do Novo Testamento, pp. impressas 234–243. Compartilha a primeira página com XXIV. A última página traz o final do v. 46. As duas chamadas (h), 25:15 e 25:31, abrem rodapés distintos nas pp. impressas 238 e 241. Em 25:13 (g), a citação traz «esmo Espmirito» no fim da p. 237.",
+  "ocr_sha256": "c83f8ba48024e58f5d191a39ed3ed95a3e1eef3eb01faa491ef7dcc4254967b8"
+}

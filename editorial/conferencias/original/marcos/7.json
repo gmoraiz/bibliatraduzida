@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "nt-01.pdf",
+      "paginas": [
+        382,
+        389
+      ],
+      "sha256": "5c578cbe8b8c47c952c808700d5ffb78a6f792df3dbc018046ac81884f0ac658"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "E vierão ter com Jesus"
+  },
+  "ultimo": {
+    "versiculo": 37,
+    "trecho": "que fallassem os mudos."
+  },
+  "recorte_sha256": "cde99d1cfad12c7d399905a23e4c329f39df84a834bca5f17340342d511b5001",
+  "observacao": "Tomo I do Novo Testamento, páginas impressas 358–365. Abre página nova. A página física 389 também traz o início de VIII.",
+  "ocr_sha256": "e423b891c969389f06dd1038f65a6d0ea031d38dfd5c46ba4abd52ecf35010b0"
+}

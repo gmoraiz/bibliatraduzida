@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-10.pdf",
+      "paginas": [
+        50,
+        53
+      ],
+      "sha256": "1a7e0919496db69575ac4dafd167334d4051368837a4d2e5a91670cf20bccda6"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Guardai-vos"
+  },
+  "ultimo": {
+    "versiculo": 34,
+    "trecho": "Ao dia basta a sua própria aflição."
+  },
+  "recorte_sha256": "c076286a7bac154895af21330e7caf97787e56a9967f9ba4da9e29dc2bb07f7f",
+  "observacao": "A p. 50 contém também o fim de Mt 5. Páginas comparadas integralmente e em sequência com o volume X. Cotejo em duas leituras do sumário, dos 34 versículos e dos quatro rodapés. O itálico da oração e as quatro chamadas foram conferidos nas pp. 50–52.",
+  "ocr_sha256": "80cb066ea10bb214e79079b9ac36743380b4c4004d4b0319ee221bb9c44811a6"
+}

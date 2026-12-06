@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "nt-01.pdf",
+      "paginas": [
+        211,
+        223
+      ],
+      "sha256": "5c578cbe8b8c47c952c808700d5ffb78a6f792df3dbc018046ac81884f0ac658"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Como elles pois se avizinhárão a Jerusalem"
+  },
+  "ultimo": {
+    "versiculo": 46,
+    "trecho": "porque este o tinha na estimação de hum Profeta."
+  },
+  "recorte_sha256": "64d4be4177e09031c156c80f310ba57e96a42f65a6443643a7a8ecc89c2ec0a8",
+  "observacao": "Tomo I, pp. 187–199. A nota ao v. 42 termina na p. 199. O capítulo seguinte começa na p. 200. Duas leituras dos 46 versículos, do sumário e das chamadas e rodapés. A nota (b), p. 188, remete a IV Regum IX. 13. Conservaram-se “passanda” em 21:17 e “marárão” em 21:35. Em 21:38 adotou-se “herdei[r]o”; a nota editorial preserva a fotografia da p. 197 e a razão da restituição.",
+  "ocr_sha256": "5e6501a473081bbc802f28482965e068f6d253aa2d37ab7238cd5dc5700397a9"
+}

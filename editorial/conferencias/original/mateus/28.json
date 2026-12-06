@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "nt-01.pdf",
+      "paginas": [
+        318,
+        324
+      ],
+      "sha256": "5c578cbe8b8c47c952c808700d5ffb78a6f792df3dbc018046ac81884f0ac658"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Mas na tarde do Sabbado"
+  },
+  "ultimo": {
+    "versiculo": 20,
+    "trecho": "até á consummação do seculo."
+  },
+  "recorte_sha256": "4522144af74b6c75e6522eb1762f4e008d14d308b79330a5b1b824911df92638",
+  "observacao": "Tomo I do Novo Testamento, pp. impressas 294–300. A nota (l) termina na p. 300. Em seguida começa o apêndice de notas a Mt 16:18, 18:15 e 18:17, que continua nas pp. impressas 301–302 (físicas 325–326). O apêndice está disponível em apendice.pdf.",
+  "ocr_sha256": "a39bfaf85462802c9973a119e18a70cddc8e80dbdc2f3a96dafc9fbe1967c1d2"
+}

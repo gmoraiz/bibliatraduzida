@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "nt-01.pdf",
+      "paginas": [
+        140,
+        151
+      ],
+      "sha256": "5c578cbe8b8c47c952c808700d5ffb78a6f792df3dbc018046ac81884f0ac658"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Naquelle dia sahindo Jesus de casa"
+  },
+  "ultimo": {
+    "versiculo": 58,
+    "trecho": "por causa da incredulidade de seus naturaes."
+  },
+  "recorte_sha256": "20cd763e86fb8691d1b7ea58136b5a8798dd2f2c1bcf75f5080b54c867c49f60",
+  "observacao": "Tomo I, pp. 116–127. O rodapé (h) de Mt 13:56 ultrapassa o fim do texto, até a p. 128 (física 152, primeira do recorte de Mt 14). Duas leituras dos 58 versículos, sumário, citação marginal e oito rodapés, incluindo a continuação da nota (h) na p. 128.",
+  "ocr_sha256": "64cfc2ee47b45ba9fe501d76a9e8b66105358c879339b71c2a6d3440e0024535"
+}

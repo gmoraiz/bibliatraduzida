@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-11.pdf",
+      "paginas": [
+        106,
+        111
+      ],
+      "sha256": "e5df3481d8f4a65acb5ae136b424fdef0505395d7c046b94c5009c7094331bba"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Não se turbe o vosso coração."
+  },
+  "ultimo": {
+    "versiculo": 31,
+    "trecho": "Levantai-vos, vamo-nos daqui. (10)"
+  },
+  "recorte_sha256": "f0cadb03ce42372b23c2b6260f19fc0e3014cb1e02f8c39bba84bbb0387d7201",
+  "observacao": "A página 106 contém também o final de João 13. A página 111 contém também o início de João 15. As faixas apagadas na nota (10), p. 111, afetam três trechos. Foram conservadas entre colchetes as conjecturas fundamentadas na fotografia e na transcrição anterior. Ver o cartão 1950-joao-14-nota-fn14-10.",
+  "ocr_sha256": "1998a922b54a199134311c3a5115d1f7d7926fbd2ad1f6091332f7e39679ab0a"
+}

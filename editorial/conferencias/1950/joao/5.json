@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-11.pdf",
+      "paginas": [
+        45,
+        51
+      ],
+      "sha256": "e5df3481d8f4a65acb5ae136b424fdef0505395d7c046b94c5009c7094331bba"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Depois disto era dia duma festa"
+  },
+  "ultimo": {
+    "versiculo": 47,
+    "trecho": "como dareis crédito às minhas palavras?"
+  },
+  "recorte_sha256": "cbbe6d179568066627862c7ecd089cfae62664ddeb9cb0cd387c10326386cf8a",
+  "observacao": "A página 45 contém também o final de João 4. A página 51 contém também o início de João 6. A nota (9), de 5:46, termina no rodapé da página suplementar 52, incluindo o subtítulo «Porque êle escreveu de mim».",
+  "ocr_sha256": "507e3efdcd657a6cd815c37acca129c7d9b83e1b86230318e02bf7bb3381d9b9"
+}

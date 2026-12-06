@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "nt-02.pdf",
+      "paginas": [
+        241,
+        258
+      ],
+      "sha256": "f95d451eaff14c75178e72b031626ea5304bf88ca6e1a90b9b3faaf54ac8a118"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "EStava pois chegada a festa"
+  },
+  "ultimo": {
+    "versiculo": 71,
+    "trecho": "o ouvimos da sua boca."
+  },
+  "recorte_sha256": "259d3ea9ed1818db8ddc939fcb19634e675cf4380020cb8997321c0cfad8471a",
+  "observacao": "Tomo II do Novo Testamento, páginas físicas 241–258 (impressas 227–244). A primeira página contém também o final de Lucas 21. A última página contém também o início de Lucas 23. Em 22:3 e 22:22 conservaram-se as formas impressas “tinda” e “daque”.",
+  "ocr_sha256": "4128e82e565e8043ddf3e743676e030ed10543398d7b1e7f03e989bae841a870"
+}

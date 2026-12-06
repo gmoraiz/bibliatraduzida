@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "nt-01.pdf",
+      "paginas": [
+        178,
+        184
+      ],
+      "sha256": "5c578cbe8b8c47c952c808700d5ffb78a6f792df3dbc018046ac81884f0ac658"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "(a) E Seis dias depois toma Jesus"
+  },
+  "ultimo": {
+    "versiculo": 26,
+    "trecho": "por mim, e por ti."
+  },
+  "recorte_sha256": "e94ca62bc8919106d76ee095750d1c40fb20a449ca70132a817f871b509b792c",
+  "observacao": "Tomo I, pp. 154–160. A numeração impressa termina em 26. A nota (i) sobre o Stater sai abaixo do v. 26. Duas leituras do sumário, dos 26 versículos e de nove notas, com a nota (d) continuada na p. 157 e a (g) na p. 160. Em 17:21 lê-se “Hemem”.",
+  "ocr_sha256": "52eb2fcc3e23276125926ee17984f2879ab50e53e5911c23574acb48c19a7f95"
+}

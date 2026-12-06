@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-11.pdf",
+      "paginas": [
+        51,
+        61
+      ],
+      "sha256": "e5df3481d8f4a65acb5ae136b424fdef0505395d7c046b94c5009c7094331bba"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Depois disto passou Jesus"
+  },
+  "ultimo": {
+    "versiculo": 72,
+    "trecho": "sendo que era um dos doze."
+  },
+  "recorte_sha256": "1f1528369926ad606c3460eeb819ec95df94d061a357ea2d4c83a15db741cbe6",
+  "observacao": "A página 51 contém também o final de João 5. A página 61 contém também o início de João 7.",
+  "ocr_sha256": "89232451847d1b2a8b2feef9986f1a266d07890616c86ccc82b2f4aa9d8d723c"
+}

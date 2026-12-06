@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "nt-02.pdf",
+      "paginas": [
+        414,
+        422
+      ],
+      "sha256": "f95d451eaff14c75178e72b031626ea5304bf88ca6e1a90b9b3faaf54ac8a118"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Antes do dia da festa"
+  },
+  "ultimo": {
+    "versiculo": 38,
+    "trecho": "sem que tu me negues tres vezes."
+  },
+  "recorte_sha256": "a743030dd4cd2c4b885a5a396f92d84f8118cbe3e36b7b7d1e3fb5cf67826198",
+  "observacao": "Tomo II, folhas impressas 400–408. A primeira página também contém o final de João 12. A última página também contém o começo de João 14.",
+  "ocr_sha256": "edb8dc60ce6152d799ca1d44a6a915282175cfaa9904db4472b917c17891eae2"
+}

@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "nt-01.pdf",
+      "paginas": [
+        72,
+        80
+      ],
+      "sha256": "5c578cbe8b8c47c952c808700d5ffb78a6f792df3dbc018046ac81884f0ac658"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Guardai-vos não façais as vossas boas obras"
+  },
+  "ultimo": {
+    "versiculo": 34,
+    "trecho": "ao dia basta a sua propria afflição."
+  },
+  "recorte_sha256": "008832b96b8dc80b50c5c712d4295a031f9712c6f2159db31c0dd371823f6e95",
+  "observacao": "Tomo I, pp. impressas 48–56. O rodapé (l) a Mt 6:34 termina na p. 57 (física 81, primeira página de Mt 7). Duas leituras do sumário, dos 34 versículos e dos 11 rodapés (a)–(l), incluindo o final da nota sobre o dia de amanhã na p. 57.",
+  "ocr_sha256": "957657c5e7945df009b0d448173f959f8925f23ad572af127a34a610a3e2a2d4"
+}

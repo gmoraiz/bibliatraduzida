@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-10.pdf",
+      "paginas": [
+        57,
+        62
+      ],
+      "sha256": "1a7e0919496db69575ac4dafd167334d4051368837a4d2e5a91670cf20bccda6"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "E depois que Jesus desceu do monte"
+  },
+  "ultimo": {
+    "versiculo": 34,
+    "trecho": "que se retirasse do seu têrmo."
+  },
+  "recorte_sha256": "dbf3cd5aeb38dbf4d1109b94ada12c2efa93e90de88f6507678d8bcec73cebde",
+  "observacao": "A p. 57 contém também o fim de Mt 7. A p. 62 contém também o início de Mt 9. Páginas comparadas integralmente e em sequência com o volume X. Sumário de abertura, 34 versículos e sete notas cotejados em duas leituras das pp. 57–62, com atenção à separação de 8:32 entre as pp. 61 e 62.",
+  "ocr_sha256": "842c677a2d99837cf77287ce107d60235d29bc97f98f9b1a126a1396c99d38d1"
+}

@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "nt-02.pdf",
+      "paginas": [
+        304,
+        310
+      ],
+      "sha256": "f95d451eaff14c75178e72b031626ea5304bf88ca6e1a90b9b3faaf54ac8a118"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "E havia hum homem"
+  },
+  "ultimo": {
+    "versiculo": 36,
+    "trecho": "permanece a ira de Deos."
+  },
+  "recorte_sha256": "a345242fce22a542d03d8cc20e855b92bae91a300c844ff232bd9d0e5bf08f98",
+  "observacao": "Tomo II, folhas impressas 290–296. A última página também contém o começo de João 4. As leituras conjecturais e as fotografias estão registradas no cartão original-joao-3-falhas-de-tinta.",
+  "ocr_sha256": "c7fd2d670b3a3e6a3d1560437524a0d12a7409a86d632c291bc8d64254cff3f6"
+}

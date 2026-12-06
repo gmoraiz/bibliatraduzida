@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "nt-01.pdf",
+      "paginas": [
+        341,
+        347
+      ],
+      "sha256": "5c578cbe8b8c47c952c808700d5ffb78a6f792df3dbc018046ac81884f0ac658"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Entrou Jesus outra vez"
+  },
+  "ultimo": {
+    "versiculo": 28,
+    "trecho": "tambem do Sabbado."
+  },
+  "recorte_sha256": "c5d270633ffd66d32efe2e45548f64f0280b1f0221a38c5d29d8fc4df284f494",
+  "observacao": "Tomo I do Novo Testamento, páginas impressas 317–323. Começa na página final de I e termina na que também abre III. A última nota (h) está na página física 347. A fotografia do rodapé documenta a letra restituída entre colchetes. Consulte o cartão de leitura do capítulo.",
+  "ocr_sha256": "a1d74c67312c8e1a254abd84559ca81e0d78df47890a0f1b58cdf5e83d3138c6"
+}

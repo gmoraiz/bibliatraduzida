@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-11.pdf",
+      "paginas": [
+        28,
+        33
+      ],
+      "sha256": "e5df3481d8f4a65acb5ae136b424fdef0505395d7c046b94c5009c7094331bba"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "E dali a três dias"
+  },
+  "ultimo": {
+    "versiculo": 25,
+    "trecho": "o que havia no homem."
+  },
+  "recorte_sha256": "37a4df7a500f42987da4d320a7ddcc3a222df4e045b5b90ee52582c1219889cb",
+  "observacao": "A página 28 contém também o final de João 1.",
+  "ocr_sha256": "d21264ecc41fc128b08f8878dceedff3ca35e458e7b495d5c616df411a0dd5d5"
+}

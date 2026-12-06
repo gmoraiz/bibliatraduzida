@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "nt-01.pdf",
+      "paginas": [
+        396,
+        406
+      ],
+      "sha256": "5c578cbe8b8c47c952c808700d5ffb78a6f792df3dbc018046ac81884f0ac658"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "E seis dias depois"
+  },
+  "ultimo": {
+    "versiculo": 49,
+    "trecho": "guardai paz entre vós."
+  },
+  "recorte_sha256": "ff3235a7d783874181ae3445d5edeb9d86d89f924a1f4bf1de06b6b67a9f647d",
+  "observacao": "Tomo I do Novo Testamento, páginas impressas 370–380. Começa na página final de VIII e termina antes de X. O último rodapé (f) termina na página física 406. No lugar da p. 374, a página física 400 traz impressa a numeração 334. A sequência dos vv. 17–18 confirma a ordem.",
+  "ocr_sha256": "dc4343ca5dce3deab57faa3660d3339832ae37579b75b23b2000ce9deda627b8"
+}

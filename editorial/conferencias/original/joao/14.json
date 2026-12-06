@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "nt-02.pdf",
+      "paginas": [
+        422,
+        429
+      ],
+      "sha256": "f95d451eaff14c75178e72b031626ea5304bf88ca6e1a90b9b3faaf54ac8a118"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Não se turbe o vosso coração."
+  },
+  "ultimo": {
+    "versiculo": 31,
+    "trecho": "Levantai-vos, vamo-nos daqui"
+  },
+  "recorte_sha256": "123360cbf51d555e8e2320cecd942696d548478059dab0fae3e06cbd5b347270",
+  "observacao": "Tomo II, folhas impressas 408–415. A primeira página também contém o final de João 13. A nota (l) de 14:31 prossegue no rodapé da página física 430, impressa 416, até «Veja-se S. Mattheus XXVI. 36. Pereira.»",
+  "ocr_sha256": "943d9ba78c23462e8db9402e22ca0f8b23756835678fb767149e818cfb1dc09e"
+}

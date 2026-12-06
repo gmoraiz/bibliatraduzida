@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "nt-01.pdf",
+      "paginas": [
+        417,
+        423
+      ],
+      "sha256": "5c578cbe8b8c47c952c808700d5ffb78a6f792df3dbc018046ac81884f0ac658"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "E quando elles se hião"
+  },
+  "ultimo": {
+    "versiculo": 33,
+    "trecho": "faço estas cousas."
+  },
+  "recorte_sha256": "de3a160278d078a7f7d0efd97878536348a335483942be4f964ca998ae0a38c1",
+  "observacao": "Tomo I do Novo Testamento, páginas impressas 391–397. Começa na página final de X e termina antes do início de XII.",
+  "ocr_sha256": "b22f4e7d54c69d9f4c53cd062202c76b4427e02443569e37f30a4537ce11a1e8"
+}

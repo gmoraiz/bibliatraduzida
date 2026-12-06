@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "nt-01.pdf",
+      "paginas": [
+        297,
+        317
+      ],
+      "sha256": "5c578cbe8b8c47c952c808700d5ffb78a6f792df3dbc018046ac81884f0ac658"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "E Chegada que foi a manhã"
+  },
+  "ultimo": {
+    "versiculo": 66,
+    "trecho": "e pondo-lhe guardas."
+  },
+  "recorte_sha256": "ded7916371e2048e3770378270b7f2f866de87e6d776495cf3e6518ee737a73e",
+  "observacao": "Tomo I do Novo Testamento, pp. impressas 273–293. A nota (bb) de 27:65 termina na p. 293 após o v. 66. Letras apagadas nas notas (i), p. 279, e (l), p. 281, com restituição e fotografia em cada nota.",
+  "ocr_sha256": "f03864b3b1a0b3249df4cc7c8c15b13c5280af333194316c65560413933a2aae"
+}

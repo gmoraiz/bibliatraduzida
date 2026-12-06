@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-10.pdf",
+      "paginas": [
+        40,
+        50
+      ],
+      "sha256": "1a7e0919496db69575ac4dafd167334d4051368837a4d2e5a91670cf20bccda6"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "E vendo Jesus a grande multidão do povo"
+  },
+  "ultimo": {
+    "versiculo": 48,
+    "trecho": "Pai celestial é perfeito."
+  },
+  "recorte_sha256": "4c166bf44717f97fea2f7d3f26b606d1d3859eaea9755f60949eeeadcd9a7137",
+  "observacao": "A p. 50 contém também o início de Mt 6. Páginas comparadas integralmente e em sequência com o volume X. Duas leituras do sumário, dos 48 versículos e das quinze notas nas pp. 40–50. Foram restituídos na nota (1) os parágrafos de Bisping, conferida a passagem à p. 41 e desfeita na nota (2) a repetição que faltava ao impresso.",
+  "ocr_sha256": "66bd114647a3325e62906e749317657d72167a727199a6680dcc9e4fa860b5da"
+}

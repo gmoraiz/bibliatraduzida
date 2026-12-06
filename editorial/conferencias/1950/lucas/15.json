@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-10.pdf",
+      "paginas": [
+        381,
+        385
+      ],
+      "sha256": "1a7e0919496db69575ac4dafd167334d4051368837a4d2e5a91670cf20bccda6"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Chegavam-se pois a Jesus os publicanos"
+  },
+  "ultimo": {
+    "versiculo": 32,
+    "trecho": "Tinha-se perdido, e achou-se. (6)"
+  },
+  "recorte_sha256": "521046d90b6b84a680dc44d0fbcf6be7c18e3a0090c564a01f0fe190dc3f8095",
+  "observacao": "A página 385 contém também o início de Lc 16.",
+  "ocr_sha256": "1f5177113b7353038fed8c28ef25d223002581c0e16646c94d9a885de9d9f295"
+}

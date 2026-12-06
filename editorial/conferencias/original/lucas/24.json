@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "nt-02.pdf",
+      "paginas": [
+        269,
+        281
+      ],
+      "sha256": "f95d451eaff14c75178e72b031626ea5304bf88ca6e1a90b9b3faaf54ac8a118"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "(a) MAs no primeiro dia"
+  },
+  "ultimo": {
+    "versiculo": 53,
+    "trecho": "bemdizendo a Deos. Amen."
+  },
+  "recorte_sha256": "386c89da11977d49f82b6e14ca3b5a2fcd8d98d579162f2d2f952c7abe57e5f1",
+  "observacao": "Tomo II do Novo Testamento, páginas físicas 269–281 (impressas 255–267). A primeira página contém também o final de Lucas 23. O recorte anterior incluía a p. física 282, em branco. O texto e os rodapés terminam na página física 281; a seguinte prefação começa na 283.",
+  "ocr_sha256": "31cf335b986a208eab849766efa66406bafe6c010d4c414c57d72504449f9af0"
+}

@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-10.pdf",
+      "paginas": [
+        257,
+        261
+      ],
+      "sha256": "1a7e0919496db69575ac4dafd167334d4051368837a4d2e5a91670cf20bccda6"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "E ao sair Jesus do Templo"
+  },
+  "ultimo": {
+    "versiculo": 37,
+    "trecho": "isto digo a todos: Vigiai. (5)"
+  },
+  "recorte_sha256": "5a1222778dd8eafc29b1b23a1bee9d1c2442e8a063f6a99a278f722921a51086",
+  "observacao": "A página 257 também traz o final de Mc 12. A página 261 também traz o início de Mc 14.",
+  "ocr_sha256": "12c44b274688b9fb919b18d08f99917508735c50d1b99fb00c25b340d38764c7"
+}

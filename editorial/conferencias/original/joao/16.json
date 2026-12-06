@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "nt-02.pdf",
+      "paginas": [
+        437,
+        444
+      ],
+      "sha256": "f95d451eaff14c75178e72b031626ea5304bf88ca6e1a90b9b3faaf54ac8a118"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Eu disse-vos estas cousas"
+  },
+  "ultimo": {
+    "versiculo": 33,
+    "trecho": "eu venci o Mundo."
+  },
+  "recorte_sha256": "cbb44deb3680eaff68c7ca40e38f97c193f77cd3b7d9cbd7141ca4c76f38a281",
+  "observacao": "Tomo II, folhas impressas 423–430. A primeira página também contém o final de João 15. A última página também contém o começo de João 17.",
+  "ocr_sha256": "28ad20c97ec60e473e1e69a45d8c0baac52c877285cf23c8f0c817e0091fbb55"
+}

@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "nt-02.pdf",
+      "paginas": [
+        23,
+        39
+      ],
+      "sha256": "f95d451eaff14c75178e72b031626ea5304bf88ca6e1a90b9b3faaf54ac8a118"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Pois que forão na verdade"
+  },
+  "ultimo": {
+    "versiculo": 80,
+    "trecho": "em que se manifestou a Israel."
+  },
+  "recorte_sha256": "bd76c44d8ef3646515aaceab53bd11ef289fca4d757f6a94805966e4b39e2d92",
+  "observacao": "Tomo II do Novo Testamento, páginas físicas 23–39 (impressas 5–21). Os rodapés (r) e (s) nas pp. impressas 18–19 têm letras apagadas. [corno] e [potestades] são conjecturas apoiadas nas próprias notas e acompanhadas de fotografia.",
+  "ocr_sha256": "3906f119bd44fb43657ba11bac52a70d3c5f8837c6773ab490bac8df1f6d949b"
+}

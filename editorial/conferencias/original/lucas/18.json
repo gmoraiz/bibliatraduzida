@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "nt-02.pdf",
+      "paginas": [
+        205,
+        213
+      ],
+      "sha256": "f95d451eaff14c75178e72b031626ea5304bf88ca6e1a90b9b3faaf54ac8a118"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "E Propoz-lhes tambem Jesus"
+  },
+  "ultimo": {
+    "versiculo": 43,
+    "trecho": "deo louvor a Deos."
+  },
+  "recorte_sha256": "e1246b01c4061a54d0f4242267fd2f5681f0af3c574b97ed4e02b55b81d5b253",
+  "observacao": "Tomo II do Novo Testamento, páginas físicas 205–213 (impressas 191–199).",
+  "ocr_sha256": "394a410b208e87617b20717bd3cec58079e39f526bbb2b1637743984a79fc94f"
+}

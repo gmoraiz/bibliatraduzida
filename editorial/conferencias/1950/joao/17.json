@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-11.pdf",
+      "paginas": [
+        119,
+        122
+      ],
+      "sha256": "e5df3481d8f4a65acb5ae136b424fdef0505395d7c046b94c5009c7094331bba"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Assim falou Jesus"
+  },
+  "ultimo": {
+    "versiculo": 26,
+    "trecho": "esteja neles, e eu neles."
+  },
+  "recorte_sha256": "671211d85318949071388e019e40dc01e835c6438907a3fd7e847467a3208a64",
+  "observacao": "A página 122 contém também o início de João 18.",
+  "ocr_sha256": "17b983793280950354d47f4dd6b3c523bd9c8c1a25e31d1ea8166c1807fc632d"
+}

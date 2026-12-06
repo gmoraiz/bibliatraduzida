@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "nt-01.pdf",
+      "paginas": [
+        389,
+        396
+      ],
+      "sha256": "5c578cbe8b8c47c952c808700d5ffb78a6f792df3dbc018046ac81884f0ac658"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Naquelles dias"
+  },
+  "ultimo": {
+    "versiculo": 39,
+    "trecho": "no seu poder."
+  },
+  "recorte_sha256": "c3c32a34adba1973532553786ee0a6626cc6082b7686055b8e403b5b6df0dbca",
+  "observacao": "Tomo I do Novo Testamento, páginas impressas 365–370. A página inicial compartilha-se com VII e a final com IX. O tomo repete os números impressos 367 e 368 em quatro páginas seguidas, físicas 391–394, com texto distinto e contínuo. No v. 33 conserva-se «Tir te», sem o «a», conforme o corpo na p. impressa 369; compare-se o paralelo em Mt 16:23, p. impressa 151 do mesmo tomo.",
+  "ocr_sha256": "5475d09b4fbed3f09a5dc82be6264fc6288bce4ec9243123f07e722143f5c9ef"
+}

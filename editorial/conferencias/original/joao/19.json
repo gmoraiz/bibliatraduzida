@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "nt-02.pdf",
+      "paginas": [
+        460,
+        470
+      ],
+      "sha256": "f95d451eaff14c75178e72b031626ea5304bf88ca6e1a90b9b3faaf54ac8a118"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Pilatos pois tomou então a Jesus"
+  },
+  "ultimo": {
+    "versiculo": 42,
+    "trecho": "depositárão nelle a Jesus."
+  },
+  "recorte_sha256": "83f90f946e55cabc3d9d06a3dbd6db5a209a08c7effeb243da09a43ba0391d70",
+  "observacao": "Tomo II, folhas impressas 446–456. A primeira página também contém o final de João 18. As leituras conjecturais e as fotografias estão registradas no cartão original-joao-19-falhas-de-tinta.",
+  "ocr_sha256": "9f75e87954af866b371d63fa797890b4eb5f196312fc3ba695df985cd8d3e01d"
+}

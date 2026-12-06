@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-10.pdf",
+      "paginas": [
+        411,
+        416
+      ],
+      "sha256": "1a7e0919496db69575ac4dafd167334d4051368837a4d2e5a91670cf20bccda6"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "E estando Jesus olhando"
+  },
+  "ultimo": {
+    "versiculo": 38,
+    "trecho": "para o ouvir no templo."
+  },
+  "recorte_sha256": "6eaf64ba17c64fe16112c1b5a4dbb4889860a8cd2352adecc1f562118ad71e0c",
+  "observacao": "A página 411 contém também o fim de Lc 20. A página 416 contém também o início de Lc 22.",
+  "ocr_sha256": "168740445e3de1b73143293df9c6a0a5824d4529f9ab466ae87eef237ab372ec"
+}

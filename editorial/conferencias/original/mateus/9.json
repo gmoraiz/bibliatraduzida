@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "nt-01.pdf",
+      "paginas": [
+        99,
+        107
+      ],
+      "sha256": "5c578cbe8b8c47c952c808700d5ffb78a6f792df3dbc018046ac81884f0ac658"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "E entrando em huma barca, passou á outra banda"
+  },
+  "ultimo": {
+    "versiculo": 38,
+    "trecho": "que envie obreiros á sua seara."
+  },
+  "recorte_sha256": "9a77ce10c53ef86ff642dcc3e044c778c722031dfad1f7eb3525fd19a87a2005",
+  "observacao": "Tomo I, pp. 75–83. A nota (k) de Mt 9:38 permanece na p. 83, abaixo do início do cap. X. Duas leituras do sumário, dos 38 versículos, da anotação marginal de Oseas e dos dez rodapés. O de Mt 9:18 se prolonga pela p. 80; o de Mt 9:38 foi lido abaixo da abertura de Mt 10 na p. 83.",
+  "ocr_sha256": "1c4cb9df022a8a0ed791f30fafbc2d0aea010636fb64f6b54ef29fe6afb20ecd"
+}

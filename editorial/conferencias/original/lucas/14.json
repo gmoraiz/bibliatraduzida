@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "nt-02.pdf",
+      "paginas": [
+        174,
+        181
+      ],
+      "sha256": "f95d451eaff14c75178e72b031626ea5304bf88ca6e1a90b9b3faaf54ac8a118"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "E Aconteceo, que entrando Jesus"
+  },
+  "ultimo": {
+    "versiculo": 35,
+    "trecho": "ouvidos de ouvir, ouça."
+  },
+  "recorte_sha256": "b4215636129db691230b253f7e218f580ba13879dace173bdadd60e4529dd943",
+  "observacao": "Tomo II do Novo Testamento, páginas físicas 174–181 (impressas 160–167). A primeira página contém também o final de Lucas 13.",
+  "ocr_sha256": "4414154e88c7530883d3ce624815e3a2e059c26202e23d7d3ce1b5ea8b232a8c"
+}

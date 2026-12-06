@@ -1,0 +1,410 @@
+{
+  "num": 27,
+  "sumario": "Judas torna a entregar aos Sacerdotes o dinheiro, que elles lhe tinhão dado, e vai enforcar-se. Jesus accusado na presença de Pilatos não responde palavra. Sonho da mulher de Pilatos a respeito da innocencia de Jesus. O povo lhe prefere Barrabás. Pilatos depois de lavar as mãos, o manda açoutar, e o entrega aos Judeos para ser crucificado. Os soldados o carregão de opprobrios. Caminha para o Monte Calvario, levando a Cruz aos hombros. Alli lhe dão a beber vinho misturado com fel. He crucificado entre dous ladrões. Dividem os soldados entre si os seus vestidos. He blasfemado. Trévas em toda a terra. Clama Jesus em alta voz, Eli. Dão-lhe a beber vinagre. Torna a dar outro brado, e espira. Prodigios que succedêrão na sua morte. José de Arimathea pede o seu Corpo, e o enterra. Põem-se guardas ao sepulcro.",
+  "versiculos": [
+    {
+      "n": 1,
+      "texto": "E Chegada que foi a manhã, todos os Principes dos Sacerdotes, e os Anciãos do Povo entrárão em conselho contra Jesus, para o entregarem á morte."
+    },
+    {
+      "n": 2,
+      "texto": "E prezo o levárão, e entregárão ao Governador <sup data-nota=\"fn27_a\"><em>(a)</em></sup> Poncio Pilatos."
+    },
+    {
+      "n": 3,
+      "texto": "<sup data-nota=\"fn27_b\"><em>(b)</em></sup> Então Judas, que havia sido o traidor, vendo que fora condemnado Jesus; tocado de arrependimento, tornou a levar as trinta moedas de prata aos Principes dos Sacerdotes, e aos Anciãos,"
+    },
+    {
+      "n": 4,
+      "texto": "dizendo: Pequei, entregando o sangue innocente. Mas elles lhe respondêrão: A nós que se nos dá? víras tu lá o que fazias."
+    },
+    {
+      "n": 5,
+      "texto": "E depois de lançar as moedas no Templo, retirou-se: e foi-se pendurar de hum laço."
+    },
+    {
+      "n": 6,
+      "texto": "Mas os Principes dos Sacerdotes tomando o dinheiro, disserão: Não he licito deitallo <sup data-nota=\"fn27_c\"><em>(c)</em></sup> na arca das esmolas: porque he preço de sangue."
+    },
+    {
+      "n": 7,
+      "texto": "Tendo pois deliberado em Conselho sobre a materia, comprárão com elle <sup data-nota=\"fn27_d\"><em>(d)</em></sup> o campo de hum oleiro, <sup data-nota=\"fn27_e\"><em>(e)</em></sup> para servir de cemiterio aos forasteiros."
+    },
+    {
+      "n": 8,
+      "texto": "Por esta razão se ficou chamando aquelle campo até o dia de hoje, <sup data-nota=\"fn27_f\"><em>(f)</em></sup> Haceldama, isto he, Campo de sangue."
+    },
+    {
+      "n": 9,
+      "texto": "Então se cumprio o que foi annunciado pelo Profeta Jeremias <sup data-nota=\"fn27_g\"><em>(g)</em></sup> que diz: E tomárão as trinta moedas de prata, preço do que foi apreçado, a quem pozerão em preço com os filhos de Israel:",
+      "margem": "Zacar. XI. 12."
+    },
+    {
+      "n": 10,
+      "texto": "e dérão-nas pelo campo de hum oleiro; assim como me ordenou o Senhor."
+    },
+    {
+      "n": 11,
+      "texto": "Foi apresentado pois Jesus ao Governador, e o Governador lhe fez esta pergunta, dizendo: Tu és o Rei dos Judeos? Respondeo-lhe Jesus: Tu o dizes."
+    },
+    {
+      "n": 12,
+      "texto": "E sendo accusado pelos Principes dos Sacerdotes, e pelos Anciãos, não respondeo cousa alguma."
+    },
+    {
+      "n": 13,
+      "texto": "Então lhe disse Pilatos: Tu não ouves de quantos crimes te fazem cargo?"
+    },
+    {
+      "n": 14,
+      "texto": "E não lhe respondeo a palavra alguma, de modo que se admirou o Governador em grande maneira."
+    },
+    {
+      "n": 15,
+      "texto": "Ora o Governador tinha por costume <sup data-nota=\"fn27_h\"><em>(h)</em></sup> no dia da festa soltar aquelle prezo, que os do Povo quizessem:"
+    },
+    {
+      "n": 16,
+      "texto": "e naquella occasião tinha elle hum prezo afamado, que se chamava Barrabás."
+    },
+    {
+      "n": 17,
+      "texto": "Estando pois elles todos juntos, disse-lhes Pilatos: Qual quereis vós que eu vos solte? Barrabás, ou Jesus, <sup data-nota=\"fn27_i\"><em>(i)</em></sup> que se chama o Christo?"
+    },
+    {
+      "n": 18,
+      "texto": "Porque sabía, que por inveja he que lho havião entregado."
+    },
+    {
+      "n": 19,
+      "texto": "Entretanto estando elle assentado no seu Tribunal, <sup data-nota=\"fn27_k\"><em>(k)</em></sup> mandou-lhe dizer sua mulher: Não te embaraçes com a causa desse justo: porque hoje em sonhos foi muito o que padeci por seu respeito."
+    },
+    {
+      "n": 20,
+      "texto": "Mas os Principes dos Sacerdotes, e os Anciãos persuadírão aos do Povo, que pedissem a Barrabás, e que fizessem morrer a Jesus."
+    },
+    {
+      "n": 21,
+      "texto": "E fazendo o Governador esta pergunta, lhes disse: Qual dos dous quereis vós que eu vos solte? E respondêrão elles: Barrabás."
+    },
+    {
+      "n": 22,
+      "texto": "Disse-lhes Pilatos: Pois que hei de fazer de Jesus, que se chama o Christo?"
+    },
+    {
+      "n": 23,
+      "texto": "Respondêrão todos: Seja crucificado. O Governador lhes disse: Pois que mal tem elle feito? E elles levantárão mais o grito, dizendo: Seja crucificado."
+    },
+    {
+      "n": 24,
+      "texto": "Então Pilatos vendo que nada aproveitava, mas que cada vez era maior o tumulto: mandando vir agua, lavou as mãos á vista do Povo, dizendo: Eu sou innocente do sangue deste justo: <sup data-nota=\"fn27_l\"><em>(l)</em></sup> vós lá vos avinde."
+    },
+    {
+      "n": 25,
+      "texto": "E respondendo todo o Povo, disse: O seu sangue caia sobre nós, <sup data-nota=\"fn27_m\"><em>(m)</em></sup> e sobre nossos filhos."
+    },
+    {
+      "n": 26,
+      "texto": "Então lhes soltou a Barrabás: <sup data-nota=\"fn27_n\"><em>(n)</em></sup> e depois de fazer açoutar a Jesus, entregou-lho para ser crucificado."
+    },
+    {
+      "n": 27,
+      "texto": "Então os soldados do Governador tomando a Jesus para o levarem <sup data-nota=\"fn27_o\"><em>(o)</em></sup> ao Pretorio, fizerão formar á roda delle toda a Cohorte:"
+    },
+    {
+      "n": 28,
+      "texto": "e despindo-o, lhe vestírão hum manto carmezim,"
+    },
+    {
+      "n": 29,
+      "texto": "e tecendo huma corôa de espinhos, lha pozerão sobre a cabeça, e na sua mão direita huma cana. E ajoelhando diante delle, o escarnecião, dizendo: Deos te salve, Rei dos Judeos."
+    },
+    {
+      "n": 30,
+      "texto": "E cuspindo nelle, tomárão huma cana, e lhe davão com ella na cabeça."
+    },
+    {
+      "n": 31,
+      "texto": "E depois que o escarnecêrão, despírão-no do manto, e vestírão-lhe os seus habitos, e assim o levárão para o crucificarem."
+    },
+    {
+      "n": 32,
+      "texto": "E ao sahir da Cidade achárão hum homem de Cyrene, por nome Simão: a este constrangêrão a que levasse a Cruz delle padecente."
+    },
+    {
+      "n": 33,
+      "texto": "E vierão a hum lugar, que se chama Golgotha, que he o <sup data-nota=\"fn27_p\"><em>(p)</em></sup> lugar do Calvario."
+    },
+    {
+      "n": 34,
+      "texto": "E lhe dérão a beber vinho misturado com fel. E tendo-o provado não no quiz beber."
+    },
+    {
+      "n": 35,
+      "texto": "E depois que o crucificárão, repartírão as suas vestiduras, lançando sortes: porque se cumprisse o que tinha sido annunciado pelo Profeta, que diz: Repartírão entre si as minhas vestiduras, e sobre a minha tunica lançárão sortes."
+    },
+    {
+      "n": 36,
+      "texto": "E assentados o guardavão."
+    },
+    {
+      "n": 37,
+      "texto": "Pozerão-lhe tambem sobre a cabeça esta inscripção que declarava a causa da sua morte: ESTE HE JESUS REI DOS JUDEOS."
+    },
+    {
+      "n": 38,
+      "texto": "Ao mesmo tempo forão crucificados com elle dous ladrões: hum da parte direita, e outro da parte esquerda."
+    },
+    {
+      "n": 39,
+      "texto": "E os que hião passando blasfemavão delle, movendo as suas cabeças,"
+    },
+    {
+      "n": 40,
+      "texto": "e dizendo: Ah, tu o que destroes o Templo de Deos, e o reedificas em tres dias: salva-te a ti mesmo: se és Filho de Deos, desce da Cruz."
+    },
+    {
+      "n": 41,
+      "texto": "Da mesma sorte insultando-o tambem os Principes dos Sacerdotes com os Escribas, e Anciãos, dizião:"
+    },
+    {
+      "n": 42,
+      "texto": "Elle salvou a outros, a si mesmo não se póde salvar: se he Rei de Israel, desça agora da Cruz, e creremos nelle:"
+    },
+    {
+      "n": 43,
+      "texto": "confiou em Deos: livre-o lá agora, se he seu amigo: porque elle disse: Eu pois sou Filho de Deos,"
+    },
+    {
+      "n": 44,
+      "texto": "E os mesmos improperios lhe dizião tambem os ladrões, que havião sido crucificados com elle."
+    },
+    {
+      "n": 45,
+      "texto": "<sup data-nota=\"fn27_q\"><em>(q)</em></sup> Mas des da hora sexta, até á hora nona se diffundírão trévas sobre toda a terra."
+    },
+    {
+      "n": 46,
+      "texto": "E perto da hora nona deo Jesus hum grande brado, dizendo: Eli, Eli, lamma sabachthani? isto he: Deos meu, Deos meu, porque me desamparaste?"
+    },
+    {
+      "n": 47,
+      "texto": "Alguns porém dos que alli estavão, e que ouvírão isto, dizião: <sup data-nota=\"fn27_r\"><em>(r)</em></sup> Este chama por Elias."
+    },
+    {
+      "n": 48,
+      "texto": "E logo correndo hum delles, tendo tomado huma esponja, a ensopou em vinagre, e a poz sobre huma cana, e lha dava a beber."
+    },
+    {
+      "n": 49,
+      "texto": "Porém os mais dizião: Deixa, vejamos se vem Elias a livrallo."
+    },
+    {
+      "n": 50,
+      "texto": "E Jesus tornando a dar outro grande brado, rendeo o espirito."
+    },
+    {
+      "n": 51,
+      "texto": "<sup data-nota=\"fn27_s\"><em>(s)</em></sup> E eis-que se rasgou o véo do Templo em duas partes d'alto abaixo: e tremeo a terra, e partírão-se as pedras,"
+    },
+    {
+      "n": 52,
+      "texto": "e abrírão-se as sepulturas: e muitos córpos de Santos, que erão mortos, resurgírão."
+    },
+    {
+      "n": 53,
+      "texto": "E sahindo das sepulturas depois da Resurreição de Jesus, vierão á Cidade Santa, <sup data-nota=\"fn27_t\"><em>(t)</em></sup> e apparecêrão a muitos."
+    },
+    {
+      "n": 54,
+      "texto": "Mas o Centurião, e os que com elle estavão de guarda a Jesus, tendo presenciado o terremoto, e os successos que acontecião, tiverão grande medo, e dizião: Na verdade este Homem era Filho de Deos,"
+    },
+    {
+      "n": 55,
+      "texto": "Achavão-se tambem alli vendo de longe muitas mulheres, que des de Galiléa tinhão seguido a Jesus, <sup data-nota=\"fn27_u\"><em>(u)</em></sup> subministrando-lhe o necessario:"
+    },
+    {
+      "n": 56,
+      "texto": "entre as quaes estavão Maria Magdalena, e Maria mãi de Tiago, e de José, e a mãi dos filhos de Zebedeo."
+    },
+    {
+      "n": 57,
+      "texto": "<sup data-nota=\"fn27_x\"><em>(x)</em></sup> E quando foi lá pela tarde, veio hum homem rico de Arimathéa, por nome José, que tambem era Discipulo de Jesus:"
+    },
+    {
+      "n": 58,
+      "texto": "este chegou a Pilatos, e lhe pedio o corpo de Jesus, Pilatos mandou então que se lhe désse o corpo."
+    },
+    {
+      "n": 59,
+      "texto": "Tomando pois o corpo, <sup data-nota=\"fn27_y\"><em>(y)</em></sup> amortalhou-o José num asseado lançol:"
+    },
+    {
+      "n": 60,
+      "texto": "E depositou-o no seu sepulchro, <sup data-nota=\"fn27_z\"><em>(z)</em></sup> que ainda não tinha servido, o qual elle tinha aberto numa rocha. E tapou a boca do sepulchro com huma grande pedra que para alli revolveo, e retirou-se."
+    },
+    {
+      "n": 61,
+      "texto": "E Maria Magdalena, e outra Maria estavão alli sentadas defronte do sepulchro."
+    },
+    {
+      "n": 62,
+      "texto": "E no outro dia, que he o seguinte <sup data-nota=\"fn27_aa\"><em>(aa)</em></sup> ao Parasceve, os Principes dos Sacerdotes, e os Fariseos acudírão juntos a casa de Pilatos,"
+    },
+    {
+      "n": 63,
+      "texto": "dizendo: Senhor, lembrámo-nos, de que aquelle embusteiro vivendo ainda disse: Eu hei de resurgir depois de tres dias."
+    },
+    {
+      "n": 64,
+      "texto": "Dá logo ordem, que se guarde o sepulchro até o dia terceiro: por não succeder que venhão seus Discipulos, e o furtem, e digão á plebe: Resurgio dos mortos: e desta sorte virá o ultimo embuste a ser peior, do que o primeiro."
+    },
+    {
+      "n": 65,
+      "texto": "Pilatos lhes respondeo: Vós ahi tendes guardas, ide, <sup data-nota=\"fn27_bb\"><em>(bb)</em></sup> guardai-o como entendeis."
+    },
+    {
+      "n": 66,
+      "texto": "Elles porém retirando-se, trabalhárão por ficar seguro o sepulchro, sellando a campa, e pondo-lhe guardas."
+    }
+  ],
+  "notas": {
+    "fn27_a": {
+      "rotulo": "<em>(a) Poncio Pilatos.</em>",
+      "texto": "Este não era mais do que hum Procurador de Judéa. Assim chamavão os Romanos aos que estavão encarregados de cobrar as rendas do Imperio. <em>Dião Cassio</em> Liv. LIII. <em>Tacito Annal.</em> Liv. XV. Os que erão enviados a Provincias grandes governadas por hum Presidente, só tinhão a superintendencia das rendas: porém quando as Provincias erão pequenas, exercião tambem a authoridade de Governadores, e desta classe era Pilatos. Os Romanos tinhão tirado aos Judeos o poder de condemnar a algum réo a pena capital: e por esta razão, ainda que Caifas declarou a Jesu Christo réo de morte, não deo contra elle a sentença, mas remetteo-o ao Governador da Provincia. Pereira."
+    },
+    "fn27_b": {
+      "rotulo": "<em>(b) Então Judas, &c.</em>",
+      "texto": "Judas, vendo que o furor dos Judeos, depois de o haverem declarado réo de morte, não descançaria, senão vendo-o crucificado, abrio os olhos para conhecer, e condemnar o seu delicto. Mas este arrependimento foi esteril, e inutil: e assim accrescentando outro novo e maior peccado de desesperação, se enforcou. Não consta, se a infeliz morte deste miseravel foi antes, ou depois da morte de Jesu Christo. He opinião seguida de muitos, que o desgraçado Discipulo atou o laço com que se enforcou em huma arvore: e o Poeta Juvenco determina em particular, que foi a figueira: <em>ficus de vertice.</em> S. Leão."
+    },
+    "fn27_c": {
+      "rotulo": "<em>(c) Na arca das esmolas.</em>",
+      "texto": "Ou <em>Cofre.</em> Corbona, ou como lhe chama S. Marcos VII. 11. Corban, he palavra Hebréa, que significa offrenda feita a Deos, ou ao seu Templo, do verbo <em>Karab</em>, ou <em>Kerib</em>, apresentar, offerecer: e quer dizer <em>thesouro sagrado.</em> S. Jeronymo."
+    },
+    "fn27_d": {
+      "rotulo": "<em>(d) O campo de hum oleiro.</em>",
+      "texto": "Onde se fazião panellas, e vasilhas de barro. Pereira,"
+    },
+    "fn27_e": {
+      "rotulo": "<em>(e) Para servir de cemiterio, &c.</em>",
+      "texto": "Dos que não pertencião ao Povo de Deos, dos quaes os Judeos querião estar separados ainda depois de mortos. Pereira."
+    },
+    "fn27_f": {
+      "rotulo": "<em>(f) Haceldama:</em>",
+      "texto": "A voz <em>haceldama</em> he Syriaca, do Hebreo <em>dan</em>, ou para melhor dizer do Chaldeo <em>dama, sangue.</em> Foi tão assinalado este campo, que des daquelle tempo não foi conhecido por outro nome; permittindo-o Deos assim, para que fosse huma prova, e hum monumento eterno da injustiça dos Judeos. Pereira."
+    },
+    "fn27_g": {
+      "rotulo": "<em>(g) Que diz.</em>",
+      "texto": "Parte desta Profecia se acha em Jeremias XXXII. 7. 8. 9. e parte em Zacarias XI. 12. 13. <em>A compra do campo</em> esta em Jaremias; e o <em>preço das trinta moedas</em> se lê em Zacarias; e S. Mattheus accrescenta as ultimas palavras <em>do preço dos filhos d'Israel</em>: David Kimchi na Prefação a Jeremias diz, que Jeremias antigamente occupava o primeiro lugar no Livro dos Profetas; e daqui a menção, que faz S. Mattheus XVI. 14. com preferencia aos outros Profetas, parece ser, porque era o primeiro, cujo nome se lia no dito Livro. E o mesmo deve entender-se aqui, isto he, que cita o Livro dos Profetas nomeando a Jeremias. A este modo disse tambem o Salvador, <em>Luc.</em> XXIV. 44: <em>ha de se cumprir tudo o que ha escrito ácerca de mim na Lei, nos Profetas, e nos Salmos</em>; isto he, nos Livros dos Escritores Sagrados, nos quaes tinha o primeiro lugar o dos Salmos. Santo Agostinho,"
+    },
+    "fn27_h": {
+      "rotulo": "<em>(h) No dia da festa, &c.</em>",
+      "texto": "Da Pascoa. Costume introduzido pelos Judeos, em memoria de haverem sido livres por Deos da escravidão do Egypto, e que conservárão, segundo se vê neste lugar, os Romanos Senhores da Provincia. Pereira."
+    },
+    "fn27_i": {
+      "rotulo": "<em>(i) Que se chama o Christo.</em>",
+      "texto": "Causa verdadeiramente assombro, que costumando pedir os Judeos, nesta Solemnidade da Pascoa, o livramento, e soltura de hum réo, fosse Pilatos o que pedio pelo justo dos justos, e não pôde conseguir a sua liberdade. <em>S. João Chrysostomo.</em> Pilatos, que conhecia a innocencia do Senhor, e que desej[a]va tirallo das mãos dos Judeos, escolheo expressamente a Barrabás para o pôr em comparação do Salvador, não duvidando que o Povo a quem Jesus havia accumulado de beneficios, o preferiria a hum ladrão assassino, e sedicioso. Mas enganou-se; porque o Povo instigado pelos Principes dos Sacerdos, e pelos seus Anciãos, ou Magistrados, pedio a liberdade do facinoroso, e condemnou a ser crucificado ao que era a mesma innocencia. O' quantas vezes fazemos os Christãos o mesmo cambio que fizerão os Judeos? Pereira.",
+      "correcoes": [
+        {
+          "imagem": "/edicoes/figueiredo-original/mateus/27-nota-i.png",
+          "descricao": "Fotografia da linha em que se lê «desej[a]va».",
+          "local": "Tomo I do Novo Testamento, Mateus 27:17, nota (i), página impressa 279 (física 303).",
+          "sugestao": "a",
+          "explicacao": "De «desej» a «va» há espaço para um tipo. A construção «que ... tirallo» e o verbo «desejamos» no rodapé (d) da p. 297 sustentam a restituição da vogal.",
+          "fonte": {
+            "titulo": "Figueiredo, palavras preservadas no rodapé e contexto da passagem."
+          },
+          "pdf": "/edicoes/figueiredo-original/mateus/27.pdf#page=7"
+        }
+      ]
+    },
+    "fn27_k": {
+      "rotulo": "<em>(k) Mandou-lhe dizer sua mulher.</em>",
+      "texto": "O Author da Carta <em>ad Philip.</em> n. 4. attribuida a Santo Ignacio Bispo de Antioquia, e alguns outros Authores crêrão, que foi o demonio o que enviou este sonho á mulher de Pilatos, com o fim de estorvar, quanto lhe era possivel, a morte de Jesu Christo. Porque começando a reconhecer a Divindade do Senhor, e a penetrar os mysterios da sua morte, conhecia muito bem os grandes effeitos, que produziria a favor dos homens. Porém todos os outros Padres tiverão por certo, que foi hum sonho enviado por Deos, para justificar no conceito do Presidente aquelle, que os Judeos querião, que elle mesmo condemnasse. Pereira."
+    },
+    "fn27_l": {
+      "rotulo": "<em>(l) Vós lá vos avinde.</em>",
+      "texto": "Mandava Deos no Deuteronomio, XXI. 6. que quando se encontrasse o corpo de hum homem morto, sem se haver descoberto o matador, lavassem todos as mãos para assim mostrarem a propria innocencia. Pilatos, ou conformando-se com esta pratica dos Judeos, ou porque este costume fosse tambem commum ás outras Nações, entendeo que com esta ceremonia exte[r]ior, podia sem rem[o]rdimento algum condemnar ao que reconhecia, e publicava innocente, só por satisfazer aos Judeos. Mas não he a agua a que purifica o coração: e o delicto que se contrahe por hum consentimento injusto da alma, não se purifica com huma exterior ablução do corpo. S. Leão.",
+      "correcoes": [
+        {
+          "imagem": "/edicoes/figueiredo-original/mateus/27-nota-l.png",
+          "descricao": "Fotografia da linha em que se lê «exte[r]ior».",
+          "local": "Tomo I do Novo Testamento, Mateus 27:24, nota (l), página impressa 281 (física 305).",
+          "sugestao": "r",
+          "explicacao": "A tinta entre «exte» e «ior» deixou um pequeno vestígio inferior. A mesma nota termina com «exterior ablução do corpo».",
+          "fonte": {
+            "titulo": "Figueiredo, palavras preservadas no rodapé e contexto da passagem."
+          },
+          "pdf": "/edicoes/figueiredo-original/mateus/27.pdf#page=9"
+        },
+        {
+          "imagem": "/edicoes/figueiredo-original/mateus/27-nota-l.png",
+          "descricao": "Fotografia da linha em que se lê «rem[o]rdimento».",
+          "local": "Tomo I do Novo Testamento, Mateus 27:24, nota (l), página impressa 281 (física 305).",
+          "sugestao": "o",
+          "explicacao": "Uma letra apagada separa «rem» de «rdimento». A expressão «sem ... algum» e os tipos preservados sustentam «remordimento».",
+          "fonte": {
+            "titulo": "Figueiredo, palavras preservadas no rodapé e contexto da passagem."
+          },
+          "pdf": "/edicoes/figueiredo-original/mateus/27.pdf#page=9"
+        }
+      ]
+    },
+    "fn27_m": {
+      "rotulo": "<em>(m) E sobre nossos filhos, &c.</em>",
+      "texto": "Terrivel imprecação! o seu funesto effeito tem sido, he, e será sempre bem visivel. O estado a que foi reduzida a Nação dos Judeos, chegando a ser o opprobrio de todos os póvos, tem sido o complemento desta maldição, que pronunciárão contra si; e este mesmo complemento deveria abrir-lhes os olhos, para que vissem huma luz, que podia dissipar as trevas de morte, em que voluntaria, e pertinazmente se achão sepultados. Pereira."
+    },
+    "fn27_n": {
+      "rotulo": "<em>(n) E depois de fazer açoutar a Jesus.</em>",
+      "texto": "Os Romanos costumavão fazer açoutar aos que condemnavão a serem crucificados, antes de os encravarem na Cruz. <em>S. Jeronymo.</em> Mas pelo Evangelho de S. João XIX. 12. se vê, que Pilatos tinha feito açoutar a Jesus, com o designio de abrandar os corações de seus inimigos, crendo que movidos de compaixão, e satisfeito o seu furor desistirião de pedir a sua morte. Porém foi accender mais a sede que tinhão de o ver crucificado. E assim como cães danados gritavão cada vez mais, até que vírão cumpridos os seus desejos. S. Mattheus não segue aqui a ordem precisa do tempo na narração de todas estas circumstancias. Santo Agostinho."
+    },
+    "fn27_o": {
+      "rotulo": "<em>(o) Ao Pretorio.</em>",
+      "texto": "O Pretorio era huma grande Sala, em que o Governador dava audiencia, e administrava a justiça. A Cohorte, ou Companhia de soldados Romanos compunha-se de seiscentos e vinte e sinco homens, quando o seu número estava preenchido. Pereira."
+    },
+    "fn27_p": {
+      "rotulo": "<em>(p) Lugar do Calvario.</em>",
+      "texto": "Ou <em>da Caveira.</em> Origenes, Santo Athanasio, Santo Ambrosio, São Basilio, Santo Epifanio, S João Chrysostomo, e outros, apoiados de huma antiga tradição, sentem que se chamou assim, por se haver achado nelle a caveira de Adão, que foi sepultado alli por particular disposição do Senhor: e que o segundo Adão elegeo para sofrer a morte, e resgatar a todo o genero humano, o mesmo lugar, onde repousava o primeiro, que havia sido o principio da morte de todos os homens: e ainda que S. Jeronymo despreza esta tradição, nos deve bastar a authoridade de tantos, e tão graves Padres, para não deixar de a referir. Pereira."
+    },
+    "fn27_q": {
+      "rotulo": "<em>(q) Mas des da hora sexta.</em>",
+      "texto": "Contada do nascer do Sol, segundo o estilo dos Judeos; que vinha a ser des do meio dia até ás tres horas da tarde. Estas trevas não forão effeito de algum eclipse natural; porque este succede no novilunio, ou conjunção do Sol, e da Lua, e então era o plenilunio, ou opposição. Além disto o eclipse natural, ainda que seja total, ou central, não se estende a toda a terra, senão a huma parte della; e estas trévas nos diz o Evangelho, que occupárão toda a terra pelo espaço de tres horas, que foi o tempo que o Senhor esteve na Cruz, até que espirou. Este só prodigio, sendo tão grande por si mesmo, e tendo succedido no tempo em que se vio, devia bastar para converter a todos os Judeos. <em>S João Chrysostomo.</em> Deste espantoso successo se conservava a memoria até nos Arquivos públicos de Roma, como attesta Tertulliano no Apologetico. E delle entendêrão muitos Padres antigos aquelle grande eclipse, que Flegonte Liberto de Adriano diz que succedera no anno 18. de Tiberio, segundo o descreve Eusebio na sua Chronica. A respeito deste eclipse veja-se o que sobrelle discorre Tillemont na Nota 35. sobre Jesu Christo: Huet na <em>Demonstração Evangelica</em>, Propos 3. §. 8. e Calmet na Diss. <em>De Tenebris in obitu Jesu Christi.</em> Pereira."
+    },
+    "fn27_r": {
+      "rotulo": "<em>(r) Este chama por Elias.</em>",
+      "texto": "He provavel, e São Jeronymo o diz expressamente, que estes forão os soldados Romanos, os quaes não entendendo a lingua Hebraica, nem o que significavão as palavras Eli, Eli, se persuadírão que chamava em seu soccorro pelo Profeta Elias. Pereira."
+    },
+    "fn27_s": {
+      "rotulo": "<em>(s) E eis-que se rasgou, &c.</em>",
+      "texto": "Origenes, e São Jeronymo crêrão, que este foi o véo exterior, que cobria aquella parte do Templo aonde só entravão os Sacerdotes; porém outros Padres entendem isto do véo interior, que cobria immediatamente o Santuario. Fosse qualquer dos dous, por isto se representava, que pela morte do Salvador se rasgava o véo da antiga alliança, se nos descobrião todos os mysterios, cumpridas já todas as figuras; e que ficava aberto o caminho para entrar no Santuario da Divindade, pelo conhecimento das maiores verdades, e pela possessão do mesmo Deos. S. Chrysostomo, e Santo Thomás."
+    },
+    "fn27_t": {
+      "rotulo": "<em>(t) E apparecêrão a muitos, &c.</em>",
+      "texto": "Ainda que parece, pela maneira com que falla o Evangelista, que as sepulturas se abrirão no mesmo momento, em que espirou o Salvador; isto não obstante, tambem parece certo, que os mortos não resuscitárão senão depois da Resurreição do Senhor; pois se nota que não forão vistos de muitos até este tempo. Estes mortos tendo sahido das sepulturas, que estavão fóra da Cidade vierão a Jerusalem, e permittio Deos, que fossem vistos de muitas pessoas, para que este milagre tendo muitas testemunhas entre os mesmos Judeos, servisse de prova para a resurreição de Jesu Christo. Alguns crem, que não resuscitárão, senão por algum tempo, e que morrêrão de novo. E Santo Agostinho parece haver encontrado grandes difficuldades em admittir a opinião contraria; porém Santo Hilario, Santo Epifanio, Santo Thomás, e outros Authores antigos, e modernos, não podem inclinar-se a crer, que Jesu Christo haja resuscitado a estes Santos, para os fazer voltar á sepultura; e tem considerado a sua resurreição, como o principio da sua vida immortal, e bemaventurada. Pereira."
+    },
+    "fn27_u": {
+      "rotulo": "<em>(u) Subministrando-lhe o necessario.</em>",
+      "texto": "Veja-se S. Lucas VIII. 3. Pereira."
+    },
+    "fn27_x": {
+      "rotulo": "<em>(x) E quando foi lá pela tarde, &c.</em>",
+      "texto": "Isto he, passada já a hora em que o Senhor espirou. Jesu Christo morreo á hora nona, ou tres horas depois do meio dia, quando começavão as primeiras Vesperas, que duravão até o Sol se pôr, em que davão principio ás segundas, que se continuavão até á noite. Esta distincção se observa em S. Mattheus XIV. 15. onde se falla das primeiras; e depois no vers. 25. que se deve entender das segundas. Arimathéa era hum Povo, que distava de Jerusalem sinco ou seis legoas, para a parte do Norte. Pereira."
+    },
+    "fn27_y": {
+      "rotulo": "<em>(y) Amortalhou-o, &c.</em>",
+      "texto": "Os Judeos lavavão os cadaveres, e quando erão de pessoas ricas, e de qualidade os embalsamavão, não lhes tirando as entranhas, como fazião os Egypcios, e se praticou depois no Occidente; mas ensopando-os em hum licor espesso de mirrha, áloes, e outras drogas aromaticas: depois os envolvião des de a cabeça até aos pés com fachas largas de linho, ensopadas tambem no mesmo licor. E envolvendo-os depois em hum lançol novo, e mui claro, os rescostavão desta sorte nas sepulturas, sobre pequenos leitos. Cobrião-lhes as cabeças, e os rostos, com hum lenço, a que chamavão Sudario. E assim parece que foi sepultado o Senhor. Veja-se Calmet na <em>Dissert.</em> sobre os funeraes, e sepulturas dos Hebreos. Pereira."
+    },
+    "fn27_z": {
+      "rotulo": "<em>(z) Que ainda não tinha servido.</em>",
+      "texto": "Para não dizerem os Judeos, que fora outro o que resurgíra, diz Santo Ambrosio. <em>Duhamel.</em> Aqui deve o Christão advertir com a maior reflexão, quanta he a pureza de coração que se requer para chegar a receber no seu peito o adoravel corpo do Senhor, que não quiz ser depositado depois de morto em lugar onde tivesse habitado a corrupção. Pereira."
+    },
+    "fn27_aa": {
+      "rotulo": "<em>(aa) Ao Parasceve.</em>",
+      "texto": "Este dia de <em>Parasceve</em>, ou <em>Preparação</em> era, segundo S. Lucas XXIII. 54, o que precedia ao Sabbado; isto he, a sesta feira em que morreo Jesu Christo. Chamava-se dia de preparação porque nelle se preparava tudo o que era necessario para o mesmo Sabbado, segundo a Lei do Exodo XVI. 5. ainda que fosse accender lume, ou cozinhar; por quanto este era dia de descanço, e do Senhor, e não se podia trabalhar nelle. E assim foi a manhã do mesmo Sabbado, quando acudírão a Pilatos os Principes dos Sacerdotes, e os Fariseos. Pereira."
+    },
+    "fn27_bb": {
+      "rotulo": "<em>(bb) Guardai-o como entendeis.</em>",
+      "texto": "Tinhão os Judeos huma companhia de soldados para a guarda do Templo: e Deos permittio, segundo a reflexão de S. João Chrysostomo, que Pilatos não quizesse, que fossem os seus soldados os que guardassem o sepulchro: porque neste caso os Judeos, dizião que se havião concertado com os Discipulos do Salvador, e que lhes havião entregado o seu corpo. Elles mesmos tomárão sobre si este cuidado, e não omittírão meio algum para evitar este roubo, que temião dos Discipulos. Mas elles mesmos tapárão as bocas para que não podessem culpar a ninguem; e se pozerão na necessidade inevitauel de reconhecer depois, que aquelle a quem havião tratado de impostor, tinha verdadeiramente resuscitado, como havia dito. Bossuet."
+    }
+  }
+}

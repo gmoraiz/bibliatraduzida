@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "nt-02.pdf",
+      "paginas": [
+        81,
+        91
+      ],
+      "sha256": "f95d451eaff14c75178e72b031626ea5304bf88ca6e1a90b9b3faaf54ac8a118"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "E Aconteceo hum dia de Sabbado"
+  },
+  "ultimo": {
+    "versiculo": 49,
+    "trecho": "e foi grande a ruina daquella casa."
+  },
+  "recorte_sha256": "61da991e1d2e6837462c1c04352d6cd4e6ecf81b93dbafb5f4be022d5b4917c6",
+  "observacao": "Tomo II do Novo Testamento, páginas físicas 81–91 (impressas 63–73). A primeira página contém também o final de Lucas 5.",
+  "ocr_sha256": "4566f62ac1c9120c6eb244745b2f9154ac3534991d8af77ad5cae975d74e6871"
+}

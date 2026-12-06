@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "nt-02.pdf",
+      "paginas": [
+        310,
+        320
+      ],
+      "sha256": "f95d451eaff14c75178e72b031626ea5304bf88ca6e1a90b9b3faaf54ac8a118"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "E quando Jesus entendeo"
+  },
+  "ultimo": {
+    "versiculo": 54,
+    "trecho": "de Judéa para Galiléa."
+  },
+  "recorte_sha256": "448179419089fc6686ab00ae14b6811b2a3fb89e29216c0cdb12e7306788b083",
+  "observacao": "Tomo II, folhas impressas 296–306. A primeira página também contém o final de João 3. A última página também contém o começo de João 5.",
+  "ocr_sha256": "c20b01882a6899bce00d1fa7ef6e2c44090e3c6d74cb16f6fa5d19f61d2722cb"
+}

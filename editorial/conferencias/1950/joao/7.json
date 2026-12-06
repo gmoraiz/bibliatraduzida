@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-11.pdf",
+      "paginas": [
+        61,
+        67
+      ],
+      "sha256": "e5df3481d8f4a65acb5ae136b424fdef0505395d7c046b94c5009c7094331bba"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "E depois disto andava Jesus"
+  },
+  "ultimo": {
+    "versiculo": 53,
+    "trecho": "cada um para sua casa."
+  },
+  "recorte_sha256": "2999f3f197e193a65d8331406c8ec8c56c0563c0503e17c0297679364c998b0d",
+  "observacao": "A página 61 contém também o final de João 6. A página 67 contém também o início de João 8.",
+  "ocr_sha256": "8d9dd603a976753d52c117d8968e81ed3e171f1021172de66ae4e50de5380ca3"
+}

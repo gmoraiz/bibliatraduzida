@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "nt-02.pdf",
+      "paginas": [
+        451,
+        460
+      ],
+      "sha256": "f95d451eaff14c75178e72b031626ea5304bf88ca6e1a90b9b3faaf54ac8a118"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Tendo Jesus dito estas palavras"
+  },
+  "ultimo": {
+    "versiculo": 40,
+    "trecho": "Ora este Barrabás era hum ladrão."
+  },
+  "recorte_sha256": "5b8ae151370eada254f8aff9ea7769709466ef35326587c6c67c8cb46efc4bf9",
+  "observacao": "Tomo II, folhas impressas 437–446. A última página também contém o começo de João 19.",
+  "ocr_sha256": "4a7ed6361962561412b3edb796b8b9e558b49277576f68ff956ac9039f6ce376"
+}

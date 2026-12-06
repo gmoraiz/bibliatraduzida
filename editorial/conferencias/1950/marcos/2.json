@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-10.pdf",
+      "paginas": [
+        203,
+        206
+      ],
+      "sha256": "1a7e0919496db69575ac4dafd167334d4051368837a4d2e5a91670cf20bccda6"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "E entrou Jesus outra vez em Cafarnaum"
+  },
+  "ultimo": {
+    "versiculo": 28,
+    "trecho": "é senhor também do sábado."
+  },
+  "recorte_sha256": "9ac9286fb119bfa907c9f810f9601e48ca2c51c6483be137e85225a955725f0a",
+  "observacao": "A página 203 também traz o final de Mc 1. A página 206 também traz o início de Mc 3. A nota (4) de Mc 2:26 continua na página suplementar 207, até a atribuição a Calmet.",
+  "ocr_sha256": "0e0a2b68861c5292794fdc8b48bb4c051f7dbbce392c88157d2e0986ec300664"
+}

@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "nt-02.pdf",
+      "paginas": [
+        430,
+        437
+      ],
+      "sha256": "f95d451eaff14c75178e72b031626ea5304bf88ca6e1a90b9b3faaf54ac8a118"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Eu sou a videira verdadeira:"
+  },
+  "ultimo": {
+    "versiculo": 27,
+    "trecho": "porque estais comigo des do principio."
+  },
+  "recorte_sha256": "24421c203457bcb6e95815ff0045bbc9717e20df0aa005d85b9fa71499b4501d",
+  "observacao": "Tomo II, folhas impressas 416–423. A última página também contém o começo de João 16. O rodapé inicial completa a nota (l) do capítulo XIV.",
+  "ocr_sha256": "4da3b807e09666294089e03d7e441c9600246b119aa059beff3dbed3491c717f"
+}

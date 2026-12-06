@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "nt-02.pdf",
+      "paginas": [
+        444,
+        450
+      ],
+      "sha256": "f95d451eaff14c75178e72b031626ea5304bf88ca6e1a90b9b3faaf54ac8a118"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Assim fallou Jesus:"
+  },
+  "ultimo": {
+    "versiculo": 26,
+    "trecho": "esteja nelles, e eu nelles."
+  },
+  "recorte_sha256": "546a2b2c636f0d97ef3f109a61929459402dff02a394ef8e82af9bfda5159e2b",
+  "observacao": "Tomo II, folhas impressas 430–436. A primeira página também contém o final de João 16.",
+  "ocr_sha256": "d941bd493d9214bd988dd0ce84984a77644b09547117fc3d58c1b1fa594eabc6"
+}

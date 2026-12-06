@@ -1,8 +1,8 @@
 {
   "num": 4,
-  "sumario": "A parábola do semeador explicada por Jesus Cristo aos Apóstolos. A lâmpada deve-se pôr sôbre o candeeiro. O reino dos Céus comparado a um grão de mostarda. A tormenta acalmada.",
+  "sumario": "A PARÁBOLA DO SEMEADOR EXPLICADA POR JESUS CRISTO AOS APÓSTOLOS. A LÂMPADA DEVE-SE PÔR SÔBRE O CANDEEIRO. O REINO DOS CÉUS COMPARADO A UM GRÃO DE MOSTARDA. A TORMENTA ACALMADA.",
   "versiculos": [
-    { "n": 1, "texto": "E de novo se pôs a ensinar à beira do mar: E se ajuntaram à roda dêle tantas gentes que, entrando em uma barca, se assentou dentro no mar, e toda a gente estava em terra na ribeira:", "nota": "fn4_1" },
+    { "n": 1, "texto": "E de novo se pôs a ensinar à beira do mar: E se ajuntaram à roda dele tantas gentes que, entrando em uma barca, se assentou dentro no mar, e toda a gente estava em terra na ribeira: <sup data-nota=\"fn4_1\">(1)</sup>" },
     { "n": 2, "texto": "E lhes ensinava muitas coisas por parábolas, e lhes dizia segundo o seu modo de pregar:" },
     { "n": 3, "texto": "Ouvi: Eis saiu o semeador a semear." },
     { "n": 4, "texto": "E ao tempo de semear, uma parte caiu junto do caminho, e vieram as aves do Céu, e a comeram." },
@@ -25,10 +25,10 @@
     { "n": 21, "texto": "Dizia-lhes mais: Porventura vem a luzerna para a meterem debaixo do alqueire, ou debaixo da cama? não é assim que a trazem para a porem sôbre o candeeiro?" },
     { "n": 22, "texto": "Porque não há coisa alguma escondida, que não venha a ser manifesta: Nem coisa alguma feita em oculto, que não venha a ser pública." },
     { "n": 23, "texto": "Se algum tem ouvidos de ouvir, oiça." },
-    { "n": 24, "texto": "Também lhes dizia: Atendei ao que ides agora a ouvir. Com a medida com que medirdes aos mais, vos medirão a vós, ainda se vos acrescentará.", "nota": "fn4_2" },
+    { "n": 24, "texto": "Também lhes dizia: Atendei ao que ides agora a ouvir. Com a medida com que medirdes aos mais, vos medirão a vós, e ainda se vos acrescentará. <sup data-nota=\"fn4_2\">(2)</sup>" },
     { "n": 25, "texto": "Porque ao que já tem, dar-se-lhe-á: E ao que não tem, ainda o que tem se lhe tirará." },
     { "n": 26, "texto": "Dizia também: Tal é o reino de Deus, como um homem que lança a semente sôbre a terra." },
-    { "n": 27, "texto": "E que dorme, e se levanta de noite e de dia, e a semente brota, e cresce sem êle saber como." },
+    { "n": 27, "texto": "e que dorme, e se levanta de noite e de dia, e a semente brota, e cresce sem êle saber como." },
     { "n": 28, "texto": "Porque a terra por si mesma produz, primeiramente a erva, depois a espiga, e por último o grão grado na espiga." },
     { "n": 29, "texto": "E quando produzir os frutos, mete logo a foice, porque está chegado o tempo da ceifa." },
     { "n": 30, "texto": "Ainda dizia: A que coisa assemelharemos nós o reino de Deus? ou com que parábola o compararemos?" },
@@ -45,12 +45,12 @@
   ],
   "notas": {
     "fn4_1": {
-      "rotulo": "A beira do mar",
+      "rotulo": "(1) À BEIRA DO MAR",
       "texto": "Da Galiléia."
     },
     "fn4_2": {
-      "rotulo": "E ainda se vos acrescentará",
-      "texto": "O grego: “A vós outros que ouvis, isto é, à proporção do trabalho, e atenção que empregardes em receber, e cultivar a semente da divina palavra, será Deus liberal, e magnífico em derramar sobre vós novas e maiores graças. O homem recolherá à proporção do que houver semeado, S. Paulo aos Gál 6, 8, e na segunda aos Cor 9, 6. O que semeia pouco, colherá pouco. Deus é liberalíssimo, e aos que sabem fazer bom uso do que já têm, lhes dará mais e mais.”"
+      "rotulo": "(2) E AINDA SE VOS ACRESCENTARÁ",
+      "texto": "O grego: “A vós outros que ouvis, isto é, à proporção do trabalho, e atenção que empregardes em receber e cultivar a semente da divina palavra, será Deus liberal, e magnífico em derramar sobre vós novas e maiores graças. O homem recolherá à proporção do que houver semeado, S. Paulo aos Gál 6, 8, e na segunda aos de Cor 9, 6. O que semeia pouco, colherá pouco. Deus é liberalíssimo, e aos que sabem fazer bom uso do que já têm, lhes dará mais e mais."
     }
   }
 }

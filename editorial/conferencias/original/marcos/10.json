@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "nt-01.pdf",
+      "paginas": [
+        407,
+        417
+      ],
+      "sha256": "5c578cbe8b8c47c952c808700d5ffb78a6f792df3dbc018046ac81884f0ac658"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "E sahindo dalli"
+  },
+  "ultimo": {
+    "versiculo": 52,
+    "trecho": "pelo caminho."
+  },
+  "recorte_sha256": "d3ea545eda67ea5895458dd2d6ff22cd20e2555aff07284b53de7654506dc1d9",
+  "observacao": "Tomo I do Novo Testamento, páginas impressas 381–391. Abre página nova e termina na que também abre XI.",
+  "ocr_sha256": "30ced41c912a8b7a245a618e9f0357193462ad9ff8f93dd4334bfbdcf1394f6d"
+}

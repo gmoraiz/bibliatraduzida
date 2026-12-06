@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "nt-01.pdf",
+      "paginas": [
+        88,
+        98
+      ],
+      "sha256": "5c578cbe8b8c47c952c808700d5ffb78a6f792df3dbc018046ac81884f0ac658"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "E depois que Jesus desceo do monte"
+  },
+  "ultimo": {
+    "versiculo": 34,
+    "trecho": "pedírão-lhe que se retirasse do seu termo."
+  },
+  "recorte_sha256": "7a21e68acdde4cc74b507403002fdde03f0beae55282b354e558d1c593f19f48",
+  "observacao": "Tomo I, pp. impressas 64–74. A última página conclui o v. 34 e a nota sobre os porcos. Duas leituras do sumário, dos 34 versículos, da referência marginal de v. 4 e das sete notas: a (f) atravessa as pp. 71–73, e a (g) termina na p. 74.",
+  "ocr_sha256": "f5dc5dc4f372659568eeb286eba454d97cb118bc03255b0a263df8000e374862"
+}

@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "nt-02.pdf",
+      "paginas": [
+        297,
+        303
+      ],
+      "sha256": "f95d451eaff14c75178e72b031626ea5304bf88ca6e1a90b9b3faaf54ac8a118"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "E d’alli a tres dias"
+  },
+  "ultimo": {
+    "versiculo": 25,
+    "trecho": "o que havia no homem."
+  },
+  "recorte_sha256": "5b20fa0c898a235fdd46439236915348920368566e869548f8b6dd8413f4e492",
+  "observacao": "Tomo II, folhas impressas 283–289. A primeira página também contém o final de João 1.",
+  "ocr_sha256": "6b500b08cb1d265e20b898ac08fc7d16c72610e072758f604039525139e1cd09"
+}

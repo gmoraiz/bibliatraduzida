@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-10.pdf",
+      "paginas": [
+        104,
+        110
+      ],
+      "sha256": "1a7e0919496db69575ac4dafd167334d4051368837a4d2e5a91670cf20bccda6"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Então se chegaram a Jesus os fariseus"
+  },
+  "ultimo": {
+    "versiculo": 28,
+    "trecho": "na glória do seu reino. (14)"
+  },
+  "recorte_sha256": "116e25e9125a8cca9311b8121aa639ebc5246f52df661680d4230bf295254d74",
+  "observacao": "A p. 110 contém também o início de Mt 17. Páginas comparadas integralmente e em sequência com o volume X. Duas leituras dos 28 versículos, do sumário e das catorze notas. As notas (5) a (9) foram confrontadas com os destaques e as citações das pp. 106–109.",
+  "ocr_sha256": "7aa6db447649443046693ca457fd257988ae420a3c7a9b96cc81ea89f3569fa3"
+}

@@ -1,108 +1,108 @@
 {
   "num": 2,
-  "sumario": "O edito de Augusto obriga a José e a Maria sua esposa a irem para Belém. Dá à luz a Virgem Mãe o Salvador. Os pastores, avisados por um anjo, vêm adorá-lo. Circuncida-se o menino, e põe-se-lhe o nome de Jesus. Vai sua Mãe apresentá-lo no templo. Simeão recebe a Jesus nos braços e prediz a sua Paixão. Assiste também Ana profetisa. Jesus de doze anos sentado entre os doutores. Torna de Jerusalém para Nazaré com seus pais a quem vive subordinado.",
+  "sumario": "O EDITO DE AUGUSTO OBRIGA A JOSÉ, E A MARIA SUA ESPOSA A IREM PARA BELÉM. DÁ À LUZ A VIRGEM MÃE O SALVADOR. OS PASTORES, AVISADOS POR UM ANJO, VÊM ADORÁ-LO. CIRCUNCIDA-SE O MENINO, E PÕE-SE-LHE O NOME DE JESUS. VAI SUA MÃE APRESENTÁ-LO NO TEMPLO. SIMEÃO RECEBE A JESUS NOS BRAÇOS, E PREDIZ A SUA PAIXÃO. ASSISTE TAMBÉM ANA PROFETISA. JESUS DE DOZE ANOS SENTADO ENTRE OS DOUTORES. TORNA DE JERUSALÉM PARA NAZARÉ COM SEUS PAIS, A QUEM VIVE SUBORDINADO.",
   "versiculos": [
-    { "n": 1, "texto": "E aconteceu naqueles dias que saiu um edito emanado de César Augusto para que fôsse alistado todo o mundo.", "nota": "fn2_1" },
-    { "n": 2, "texto": "Êste primeiro recenseamento foi feito por Cirino, governador da Síria:", "nota": "fn2_2" },
+    { "n": 1, "texto": "E aconteceu naqueles dias que saiu um edito emanado de César Augusto para que fosse alistado todo o mundo. <sup data-nota=\"fn2_1\">(1)</sup>" },
+    { "n": 2, "texto": "Êste primeiro recenseamento foi feito por Cirino, governador da Síria: <sup data-nota=\"fn2_2\">(2)</sup>" },
     { "n": 3, "texto": "E iam todos a alistar-se cada um à sua cidade." },
     { "n": 4, "texto": "E subiu também José de Galiléia, da cidade de Nazaré à Judéia, à cidade de Davi, que se chamava Belém: Porque era da casa e família de Davi," },
     { "n": 5, "texto": "para se alistar com a sua espôsa Maria, que estava pejada." },
     { "n": 6, "texto": "E estando ali aconteceu completarem-se os dias em que havia de dar à luz." },
-    { "n": 7, "texto": "E deu à luz a seu filho primogénito, e o enfaixou e o reclinou em uma mangedoura: Porque não havia lugar para êles na estalagem.", "nota": "fn2_3" },
+    { "n": 7, "texto": "E deu à luz a seu filho primogênito, e o enfaixou e o reclinou em uma mangedoura: Porque não havia lugar para êles na estalagem. <sup data-nota=\"fn2_3\">(3)</sup>" },
     { "n": 8, "texto": "Ora, naquela mesma comarca havia uns pastores que vigiavam e revesavam entre si as vigílias da noite para guardarem o seu rebanho." },
     { "n": 9, "texto": "E eis que se apresentou junto deles um anjo do Senhor, e com uma luz divina os cercou de refulgente luz, e tiveram grande temor." },
     { "n": 10, "texto": "Porém o anjo lhes disse: Não temais: Porque eis aqui vos venho anunciar um grande gôzo, que o será para todo o povo:" },
     { "n": 11, "texto": "E é que hoje vos nasceu na cidade de Davi o Salvador, que é o Cristo Senhor." },
     { "n": 12, "texto": "E êste é o sinal que vo-lo fará conhecer: Achareis um menino envolto em panos, e posto em uma mangedoura." },
     { "n": 13, "texto": "E sùbitamente apareceu com o anjo uma multidão numerosa da milícia celestial, que louvavam a Deus, e diziam:" },
-    { "n": 14, "texto": "<span class='prophetic'>Glória a Deus no mais alto dos Céus, e paz na terra aos homens de boa vontade.</span>" },
+    { "n": 14, "texto": "Glória a Deus no mais alto dos Céus, e paz na terra aos homens de boa vontade." },
     { "n": 15, "texto": "E aconteceu que depois que os anjos se retiraram deles para o Céu: Falaram entre si os pastores, dizendo: Passemos até Belém, e vejamos que é isto que sucedeu, que é o que o Senhor nos mostrou." },
     { "n": 16, "texto": "E foram com grande pressa: E acharam a Maria, e a José, e ao menino posto em uma mangedoura." },
     { "n": 17, "texto": "E vendo isto conheceram a verdade do que se lhes havia dito acerca dêste menino." },
     { "n": 18, "texto": "E todos os que o ouviram se admiraram: E também do que lhes haviam referido os pastores." },
-    { "n": 19, "texto": "Entretanto Maria conservava tôdas estas coisas, conferindo lá no fundo do seu coração umas com outras." },
+    { "n": 19, "texto": "Entretanto Maria conservava todas estas coisas, conferindo lá no fundo do seu coração umas com outras." },
     { "n": 20, "texto": "E os pastores voltaram glorificando, e louvando a Deus, por tudo o que tinham ouvido e visto, que era conforme ao que se lhes tinha dito." },
-    { "n": 21, "texto": "E depois que foram cumpridos os oito dias para ser circuncidado o menino: Foi-lhe pôsto o nome de Jesus, como lhe tinha chamado o anjo, antes que fôsse concebido no ventre de sua mãe.", "nota": "fn2_4" },
-    { "n": 22, "texto": "E depois que foram concluídos os dias da purificação de Maria, segundo a lei de Moisés, o levaram a Jerusalém, para o apresentarem ao Senhor,", "nota": "fn2_5" },
-    { "n": 23, "texto": "segundo o que está escrito na lei do Senhor: <span class='prophetic'>Todo o filho macho, que fôr primogénito, será consagrado ao Senhor:</span>", "nota": "fn2_6" },
+    { "n": 21, "texto": "E depois que foram cumpridos os oito dias para ser circuncidado o menino: Foi-lhe pôsto o nome de Jesus, como lhe tinha chamado o anjo, antes que fôsse concebido no ventre de sua mãe. <sup data-nota=\"fn2_4\">(4)</sup>" },
+    { "n": 22, "texto": "E depois que foram concluídos os dias da purificação de Maria, segundo a lei de Moisés, o levaram a Jerusalém, para o apresentarem ao Senhor, <sup data-nota=\"fn2_5\">(5)</sup>" },
+    { "n": 23, "texto": "segundo o que está escrito na lei do Senhor: Todo o filho macho, que fôr primogênito, será consagrado ao Senhor: <sup data-nota=\"fn2_6\">(6)</sup>" },
     { "n": 24, "texto": "E para oferecerem em sacrifício, conforme ao que está mandado na lei do Senhor: Um par de rôlas ou dois pombinhos." },
-    { "n": 25, "texto": "E havia então em Jerusalém um homem chamado Simeão, e êste homem justo e timorato esperava a consolação de Israel, e o Espírito Santo estava nele.", "nota": "fn2_7" },
+    { "n": 25, "texto": "E havia então em Jerusalém um homem chamado Simeão, e êste homem justo e timorato esperava a consolação de Israel, e o Espírito Santo estava nele. <sup data-nota=\"fn2_7\">(7)</sup>" },
     { "n": 26, "texto": "E havia recebido resposta do Espírito Santo, que êle não veria a morte sem ver primeiro ao Cristo do Senhor." },
     { "n": 27, "texto": "E veio por espírito ao templo. E trazendo os pais ao menino Jesus, para cumprirem com o preceito, segundo o costume da lei por êle:" },
     { "n": 28, "texto": "Então o tomou em seus braços Simeão, e louvou a Deus, e disse:" },
-    { "n": 29, "texto": "<span class='prophetic'>Agora é, Senhor, que tu despedes ao teu servo em paz, segundo a tua palavra:</span>", "nota": "fn2_8" },
-    { "n": 30, "texto": "<span class='prophetic'>Porque já os meus olhos viram o Salvador que tu nos deste.</span>" },
-    { "n": 31, "texto": "<span class='prophetic'>O qual aparelhaste ante a face de todos os povos:</span>" },
-    { "n": 32, "texto": "<span class='prophetic'>Como lume para ser revelado aos gentios, e para glória do teu povo de Israel.</span>" },
-    { "n": 33, "texto": "E seu pai e mãe estavam admirados daquelas coisas que dêle diziam." },
-    { "n": 34, "texto": "E Simeão os abençoou, e disse para Maria sua mãe: Eis aqui está pôsto êste menino para ruína, e para salvação de muitos em Israel: E para ser o alvo a que atire a contradição:", "nota": "fn2_9" },
+    { "n": 29, "texto": "Agora é, Senhor, que tu despedes ao teu servo em paz, segundo a tua palavra: <sup data-nota=\"fn2_8\">(8)</sup>" },
+    { "n": 30, "texto": "Porque já os meus olhos viram o Salvador que tu nos deste." },
+    { "n": 31, "texto": "O qual aparelhaste ante a face de todos os povos:" },
+    { "n": 32, "texto": "Como lume para ser revelado aos gentios, e para glória do teu povo de Israel." },
+    { "n": 33, "texto": "E seu pai, e mãe estavam admirados daquelas coisas que dele diziam." },
+    { "n": 34, "texto": "E Simeão os abençoou, e disse para Maria sua mãe: Eis aqui está pôsto êste menino para ruína, e para salvação de muitos em Israel: E para ser o alvo, a que atire a contradição: <sup data-nota=\"fn2_9\">(9)</sup>" },
     { "n": 35, "texto": "E será esta uma espada que traspassará a tua mesma alma, a fim de se descobrirem os pensamentos que muitos terão escondidos nos corações." },
-    { "n": 36, "texto": "E havia uma profetisa chamada Ana, filha de Fanuel, da tribo de Aser: Esta havia já chegado a uma idade muito avançada, e tinha vivido sete anos com seu marido, desde a sua virgindade.", "nota": "fn2_10" },
+    { "n": 36, "texto": "E havia uma profetisa chamada Ana, filha de Fanuel, da tribo de Aser: Esta havia já chegado a uma idade muito avançada, e tinha vivido sete anos com seu marido, desde a sua virgindade. <sup data-nota=\"fn2_10\">(10)</sup>" },
     { "n": 37, "texto": "Achava-se esta então viúva, de idade de oitenta e quatro anos: Ela não se apartava do templo, onde servia a Deus de dia, e de noite, em jejuns, e orações." },
-    { "n": 38, "texto": "Ela pois sobrevindo nesta mesma ocasião, dava graças a Deus: E falava dêle a todos os que esperavam a redenção de Israel." },
+    { "n": 38, "texto": "Ela pois sobrevindo nesta mesma ocasião, dava graças a Deus: E falava dele a todos os que esperavam a redenção de Israel." },
     { "n": 39, "texto": "E depois que êles deram fim a tudo, segundo o que mandava a Lei do Senhor, voltaram a Galiléia para a sua cidade de Nazaré." },
     { "n": 40, "texto": "Entretanto o menino crescia, e se fortificava, estando cheio de sabedoria: E a graça de Deus era com êle." },
     { "n": 41, "texto": "E seus pais iam todos os anos a Jerusalém no dia solene da Páscoa." },
     { "n": 42, "texto": "E quando teve doze anos, subindo êles a Jerusalém, segundo o costume do dia da festa," },
     { "n": 43, "texto": "e acabados os dias que ela durava, quando voltaram para casa, ficou o menino Jesus em Jerusalém, sem que seus pais o advertissem." },
-    { "n": 44, "texto": "E crendo que êle viria com os da comitiva, andaram caminho de um dia, e o buscavam entre os parentes e conhecidos.", "nota": "fn2_11" },
+    { "n": 44, "texto": "E crendo que êle viria com os da comitiva, andaram caminho de um dia, e o buscavam entre os parentes e conhecidos. <sup data-nota=\"fn2_11\">(11)</sup>" },
     { "n": 45, "texto": "E como o não achassem, voltaram a Jerusalém em busca dêle." },
-    { "n": 46, "texto": "E aconteceu que três dias depois o acharam no templo, assentado no meio dos doutôres, ouvindo-os, e fazendo-lhes perguntas." },
+    { "n": 46, "texto": "E aconteceu que três dias depois o acharam no templo, assentado no meio dos doutores, ouvindo-os, e fazendo-lhes perguntas." },
     { "n": 47, "texto": "E todos os que o ouviam, estavam pasmados da sua inteligência, e das suas respostas." },
     { "n": 48, "texto": "E quando o viram se admiraram. E sua mãe lhe disse: Filho, por que usaste assim conosco? Sabe que teu pai e eu te andávamos buscando cheios de aflição." },
     { "n": 49, "texto": "E êle lhes respondeu: Para que me buscáveis? não sabíeis que importa ocupar-me nas coisas que são do serviço de meu Pai?" },
     { "n": 50, "texto": "Mas êles não entenderam a palavra que lhes disse." },
     { "n": 51, "texto": "E desceu com êles, e veio a Nazaré, e obedecia-lhes. E sua mãe conservava tôdas estas palavras no seu coração." },
-    { "n": 52, "texto": "E Jesus crescia em sabedoria, e em idade, e em graça diante de Deus e dos homens.", "nota": "fn2_12" }
+    { "n": 52, "texto": "E Jesus crescia em sabedoria, e em idade, e em graça diante de Deus e dos homens: <sup data-nota=\"fn2_12\">(12)</sup>" }
   ],
   "notas": {
     "fn2_1": {
-      "rotulo": "Edito de César Augusto",
-      "texto": "Nenhum texto dos Evangelhos oferece tantas dificuldades como êste e o versículo segundo. Strauss negava a realidade dêste edito promulgado por César Augusto. Reuss vai mais além: \"Está assente que no reinado de Augusto não houve recenseamento geral de todo o império\". Não obstante estas afirmações categóricas da escola racionalista, nós podemos dizer, em face de documentos, que Augusto publicou um edito para recensear todo o império, não só os habitantes da Itália, mas todos os das províncias incorporadas e todos os reinos aliados dos romanos, como a Judéia."
+      "rotulo": "(1)",
+      "texto": "<strong>EDITO DE CÉSAR AUGUSTO</strong> — Nenhum texto dos Evangelhos oferece tantas dificuldades como êste e o versículo segundo. Strauss negava a realidade dêste edito promulgado por César Augusto. \"Nenhum autor antigo, — diz o notável crítico alemão — dos tempos de Augusto faz menção dum recenseamento geral ordenado por êste soberano. Apenas Suetônio, Dion Cássio e o monumento de Ancira dizem que os cidadãos romanos foram registados.\" Strauss, Nouvelle vie de Jesus, trad. Nefftzer e Dobgus, t. 2, p. 22. Reuss vai mais além: \"Está assente que no reinado de Augusto não houve recenseamento geral de todo o império\". \"Histoire Evangelique, 1876, p. 143. A mesma opinião seguiu Mausen, Resgestae August, 125. Não obstante estas afirmações categóricas de tão nomeados corifeus da escola racionalista, nós podemos dizer, em face de documentos, que Augusto publicou um edito para recensear todo o império, não só os habitantes da Itália, mas todos os das províncias incorporadas e todos os reinos aliados dos romanos, como a Judéia. Se o testamento de Augusto, conservado sôbre o monumento de Ancira, descrevera três censos feitos por êste imperador; como afirma Strauss, embora nenhum deles se refira ao da Judéia, ao menos dá-nos já a certeza de que êste genêro de operações estava nas práticas do govêrno romano. Sabe-se pelos testemunhos de Tácito, Suetônio e Dion Cássio que Augusto pretendeu saber o número dos aliados que continham os reinos unidos ao império. (Tácito, Annal 1, 11; Suetônio, August. 101; Dion Cássio, 66, 33. Como podia Augusto chegar a êste conhecimento sem fazer um recenseamento geral, ou ampliar o que mandara fazer? E se organizara recenseamentos parciais, por que havia de excluir a Judéia, cujos dados interessavam tanto ao govêrno de Roma? Mas a Cosmografia de Ethicos Ister declara que Julio César decretou, sendo cônsul, a delimitação do mundo romano, confiando êsse trabalho tão vasto e tão importante a homens superiores, como Teodato, Políclito, etc., e que esta obra levou trinta e dois anos, o que quer dizer que esta vasta operação cadastral teve lugar no tempo de Augusto, que foi chefe único do império desde o ano 30 A. C. até 19 de Agosto do ano 14 da nossa era. São muitos os textos dos historiadores antigos que se referem a êste censo geral. O Breviarium impéria, Cassiodoro Variarum liber 4, cap. 52; Suidas, Lexicon, e tantíssimos outros que viveram quando existiam intatos muitos monumentos da antiguidade romana, aceitam como incontestável êste recenseamento. Mas há mais: em 1527, um cavador descobriu na encosta de S. Sebastião, perto de Lião, duas lâminas de bronze sôbre as quais estava gravada uma inscrição latina. Claudio Belièvre estudando-a, reconheceu um trecho do discurso pronunciado no senado romano, no ano 801, pelo imperador Claudio. Tácito conserva nos Anais 11, 24, uns extratos dêsse discurso, não o apresenta na íntegra. É do teor seguinte:<br><br>ILLI PATRI. MEO DRVSO. GERMANIAM SVBIGENTI. TVTAN QVIETE SVA. SECVRAMQVE. A TERGO PAGEM. PRAES TITERVNT. ET. QVIDEM. CVM. ADCENSVS. NOVO. TVM. OPEREET. IN. AD. SVE TOGALLIS. AD. BELLVM AVOCATVS. ESSET. QVOD OPVS. QVAM AR DVVM. SIT. NOBLS. NVNC CVM. MAXIME QVAM. VLS NIHIL. VLTRA. QVAM VT. PVBLICE. NOTAE SINT FACVLTATES. NOSTRAE EXQVIRATVR. NIMIS MAGNO EXPERIMENTO COGNOSCIMVS.<br><br>Neste monumento confessa-se que a principal preocupação do espírito de Drúsio era o recenseamento, operação nova, para a qual não estavam preparados os gauleses. Temos pois testemunhos de sobra da frequência dos recenseamentos, e vestígios dum recenseamento geral, pois no ano 746 de Roma e sétimo antes de Jesus Cristo, o Império está em plena paz, cerraram-se as portas do templo de Jano, entregando-se Augusto durante êsse período de prosperidade às reformas administrativas. Mede as terras, recenseia os vassalos, impõe o calendário retificado e regulariza a recepção dos impostos. Flavio Joséfo, cujo pretendido silêncio é invocado pelos racionalistas, na Antiguidade, 42, 2-4, censura os fariseus porque \"recusaram o juramento quando a nação judaica foi forçada a prestar fidelidade a César\". O que era êste juramento? Era a fórmula que acompanhava os recenseamentos romanos, e o nome César indica inquestionàvelmente que se tratava de Roma. E assim o confirmam as palavras de S. Lucas."
     },
     "fn2_2": {
-      "rotulo": "Cirino",
-      "texto": "É o outro ponto de que se servem os adversários quando querem atacar a veracidade do Evangelho de S. Lucas. Resolvem a objeção que os racionalistas aduzem do fato de Quirino ter sido procurador da Síria no ano 6 ou 7 da era vulgar, os exegetas, apresentando dois sistemas de interpretação: um gramatical, procurando no texto original a interpretação; o segundo sistema distingue dois recenseamentos, terminado o último no tempo de Cirino."
+      "rotulo": "(2)",
+      "texto": "<strong>CIRINO</strong> — É o outro ponto de que se servem os adversários quando querem atacar a veracidade do Evangelho de S. Lucas, e que tem dado margem a graves discussões, das quais tem resultado o triunfo para o texto sagrado. O notável historiador Mommsen, recentemente falecido, ousa dizer a êste propósito: Lucam in rerum memoria tradenda vera falsis miscuisse — Resgestae divi Augusti, 1883, pag. 176. Stapfer levianamente argúi de êrro S. Lucas, no livro La Palestine au temps de Jésus Christ, Paris, 1875. A série conhecida dos legados da Síria era esta:<br><br>1 Marcus Tullius Cicero (filius oratorio).<br>2 Varro.<br>3 M. Titurs.<br>4 C. Sentius Saturninus — 746.<br>5 P. Quinctilius Varus — 748.<br>6 P. Sulpicius Quirinius — 750.<br>7 Caius Cesar, praepositus Orienti — 753 (?)<br>8 L. Valerius Saturninus — 757.<br>9 P. Sulpicius Quirinius — 759.<br>10 R. Caecilius Metellus Creticus — 763.<br>Resolvem a objeção que os racionalistas aduzem do fato de Quirino ter sido procurador da Síria no ano 6 ou 7 da era vulgar, os exegetas, apresentando dois sistemas de interpretação: um gramatical, procurando no texto original a interpretação, e indo buscar o termo proté do original primitivo, que se pode ler no Códex Sinaiticus de Tischendorf é traduzindo desta sorte: Este primeiro recenseamento terminou antes que Cirino fôsse governador da Síria. O segundo sistema distingue dois recenseamentos, terminado o último no tempo de Cirino. Em vista dos dados históricos admitem os críticos ortodoxos a seguinte explicação, apresentada por Lesêtre: Em 746, Augusto ordena o recenseamento dos cidadãos romanos e dos habitantes das províncias; a ordem é transmitida a Sêncio Saturnino, que a executa; Quintilio Varo continua o trabalho do seu antecessor, e o recenseamento, interrompido por algum tempo na Judéia, por causa das perturbações que se seguiram à morte de Herodes, é concluído por Cirino, que sela os registros respectivos, ligando o seu nome a uma operação que êle apenas concluiu. E assim não há oposição entre a história e a indicação do Evangelista. Em confirmação desta explicação temos três pontos incontestàvelmente certos: 1.º Os trabalhos do recenseamento executavam-se no tempo de Q. Varo, pois que antes da morte de Herodes fizeram com que S. José e Maria Santíssima e os seus compatriotas se pusessem a caminho. 2.º Que êsses trabalhos não se podiam concluir imediatamente, devendo preencher um largo período, terminando no tempo de Cirino, como refere S. Lucas, sendo êste legado quem coordenou os trabalhos dos seus predecessores. 3.º Que Cirino foi por duas vezes legado na Síria e sucedeu a Varo. Cfr. Lexton. Le Cirinus de Saint Luc. Correspondence Catholique, p. 40, julho 1895. S. Lucas, tão combatido, fornece elementos preciosos para a história, que por sua vez se encarrega de vingar as suas asserções. A propósito escreve o dr. Aberle: \"Se nos encontrassemos nos Zonaras, nos Malalas, ou em qualquer outro compilador das histórias bizantinas com a referência análoga à que nos fornece o terceiro Evangelho, nós o julgaríamos como um dado precioso para a história, e uma valiosa indicação das antigas fontes tantas vezes incompletas. Por que é pois S. Lucas tão mal apreciado?\" Ueber den Stathalter Quirinius, na Theologische Quartalschrift, Tubinge 1865, p. 147-148."
     },
     "fn2_3": {
-      "rotulo": "Primogénito",
-      "texto": "Os hebreus davam esta denominação ao primeiro filho.<br><br>ESTALAGEM — Esta palavra não deve ser entendida no sentido moderno e vulgar, mas sim na acepção de abrigo. Na Palestina eram frequentes as grutas naturais, por causa dos acidentes de terreno calcáreo, onde se abrigavam homens e animais."
+      "rotulo": "(3)",
+      "texto": "<strong>PRIMOGÊNITO</strong> — Os hebreus davam esta denominação ao primeiro filho.<br><br>ESTALAGEM — Esta palavra não deve ser entendida no sentido moderno e vulgar, mas sim na acepção de abrigo. Na Palestina eram frequentes as grutas naturais, por causa dos acidentes de terreno calcáreo, onde se abrigavam homens e animais."
     },
     "fn2_4": {
-      "rotulo": "Para ser circuncidado",
-      "texto": "A circuncisão foi naturalmente feita por S. José. No côro da basílica da Natividade, em Belém, ao sul do altar-mor, onde está a gruta em que nasceu Jesus Cristo, está o altar da circuncisão no sítio onde a tradição, mencionada já por S. Epifânio, localiza esta cerimónia."
+      "rotulo": "(4)",
+      "texto": "<strong>PARA SER CIRCUNCIDADO</strong> — A circuncisão foi naturalmente feita por S. José. No côro da basílica da Natividade, em Belém, ao sul do altar-mor, onde está a gruta em que nasceu Jesus Cristo, está o altar da circuncisão no sítio onde a tradição, mencionada já por S. Epifânio, localiza esta cerimônia."
     },
     "fn2_5": {
-      "rotulo": "Segundo a lei de Moisés",
-      "texto": "A mesma razão que obrigou ao Senhor a mostrar-se em traje de pecador, sujeitando-se à lei da circuncisão, obrigou também a Maria a que parecesse impura, ao sujeitar-se à da purificação, abatendo com êste raro exemplo de humildade a soberba dos que, sendo pecadores, impuros e rebeldes, querem ganhar o conceito de bons, limpos e irrepreensíveis. As cerimónias que nesta ocasião se observam, se podem ler no <em>Lev</em> 12, 2. 15."
+      "rotulo": "(5)",
+      "texto": "<strong>SEGUNDO A LEI DE MOISÉS</strong> — A mesma razão que obrigou ao Senhor a mostrar-se em traje de pecador, sujeitando-se à lei da circuncisão, obrigou também a Maria a que parecesse impura, e a sujeitar-se à da purificação, abatendo com êste raro exemplo de humildade a soberba dos que, sendo pecadores, impuros e rebeldes, querem ganhar o conceito de bons, limpos e irrepreensíveis. As cerimônias que nesta ocasião se observam, se podem ler no Lev 12; 2 e no Êx 13, 2. 15."
     },
     "fn2_6": {
-      "rotulo": "Que fôr primogénito",
-      "texto": "Isto quer dizer precisamente a frase hebraica, <em>ada periens vulvam</em>, que S. Lucas alegou do livro do Êxodo."
+      "rotulo": "(6)",
+      "texto": "<strong>QUE FOR PRIMOGÊNITO</strong> — Isto quer dizer precisamente a frase hebraica, \"ada periens vulvam\" que S. Lucas alegou do livro do Êxodo. \"Vatábulo, Jansênio de Band, Arnault, Duhamel.\" Pelo que tôdas as versões francesas, de que uso, traduzem \"ad aperiens vulvam, premier né\" Glaire Ouvrant un sein,"
     },
     "fn2_7": {
-      "rotulo": "Simeão",
-      "texto": "Conjetura-se que era filho do famoso doutor judaico Hilel, e pai de Gamaliel, de quem se fala nos <em>At</em> 22, 3."
+      "rotulo": "(7)",
+      "texto": "<strong>SIMEÃO</strong> — Conjetura-se que era filho do famoso doutor judaico Hilel, e pai de Gamaliel, de quem se fala nos At 22, 3."
     },
     "fn2_8": {
-      "rotulo": "Despedes ao teu servo",
-      "texto": "Como se dissera: Agora não me fica já que ver, nem que esperar neste mundo: agora podeis já desatar ao vosso servo, e romper os laços que o detêm aqui, para que livremente possa ir a gozar da paz e repouso dos justos."
+      "rotulo": "(8)",
+      "texto": "<strong>DESPEDES AO TEU SERVO</strong> — Como se dissera: Agora não me fica já que ver, nem que esperar neste mundo: agora podeis já desatar ao vosso servo, e romper os laços que o detêm aqui, para que livremente possa ir a gozar da paz e repouso dos justos."
     },
     "fn2_9": {
-      "rotulo": "Para ruína",
-      "texto": "S. Pedro na sua primeira carta, cap. II, decifra belamente o sentido desta profecia, quando, falando de Jesus Cristo, diz assim: Para vós, que crêdes, será êle honra, mas para os que não crêem, será pedra de escândalo. — Pereira."
+      "rotulo": "(9)",
+      "texto": "<strong>PARA RUÍNA, etc.</strong> — S. Pedro na sua primeira carta, cap. 11, decifra belamente o sentido desta profecia, quando, falando de Jesus Cristo, diz assim: Para vós, que crêdes, será êle honra, mas para os que não crêem, será pedra de escândalo. — Pereira."
     },
     "fn2_10": {
-      "rotulo": "Desde a sua virgindade",
-      "texto": "Desde que se casou. É frase hebraica, que significa ter sido casada sete anos. — Pereira."
+      "rotulo": "(10)",
+      "texto": "<strong>DESDE A SUA VIRGINDADE</strong> — Desde que se casou. É frase hebraica, que significa ter sido casada sete anos. — Pereira,"
     },
     "fn2_11": {
-      "rotulo": "O buscavam",
-      "texto": "A tradição cristã refere a localidade moderna El-Bireh (o Beeroth bíblico), o lugar em que Maria deu pela falta de seu divino Filho. Em memória do fato construiu-se uma igreja, de que só resta a abside e um muro setentrional."
+      "rotulo": "(11)",
+      "texto": "<strong>O BUSCAVAM</strong> — A tradição cristã refere a localidade moderna El-Bireh (o Beeroth bíblico), o lugar em que Maria deu pela falta de seu divino Filho. Em memória do fato construiu-se uma igreja, de que só resta a abside e um muro setentrional."
     },
     "fn2_12": {
-      "rotulo": "Crescia em sabedoria e em idade",
-      "texto": "Jesus, enquanto homem, tendo as mesmas faculdades e aptidões como nós, e achando-se neste mundo em condições análogas às nossas, via como nós vemos, formava as mesmas idéias e adquiria a mesma ciência, que manifestava gradualmente. Esta ciência era para Jesus a consequência natural da condição em que se encontrava, desde que assumira a natureza humana, dando sinais dela, progredindo, interrogando, admirando-se, etc."
+      "rotulo": "(12)",
+      "texto": "<strong>CRESCIA EM SABEDORIA E EM IDADE</strong> — Jesus, enquanto homem, tendo as mesmas faculdades e aptidões como nós, e achando-se neste mundo em condições análogas às nossas, via como nós vemos, formava as mesmas idéias e adquiria a mesma ciência, que manifestava gradualmente. Esta ciência era para Jesus a consequência natural da condição em que se encontrava, desde que assumira a natureza humana, dando sinais dela, progredindo, interrogando, admirando-se, etc. Isto não impede de reconhecer a ciência sôbre-humana e as luzes superiores do Filho de Deus, inerentes à sua natureza divina. Humana natura in Christo divinae unita fuit in unica Verbi persona."
     }
   }
 }

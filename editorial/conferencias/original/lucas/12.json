@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "nt-02.pdf",
+      "paginas": [
+        153,
+        165
+      ],
+      "sha256": "f95d451eaff14c75178e72b031626ea5304bf88ca6e1a90b9b3faaf54ac8a118"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "E Como se tivessem ajuntado"
+  },
+  "ultimo": {
+    "versiculo": 59,
+    "trecho": "o ultimo ceitil."
+  },
+  "recorte_sha256": "b157b4c1cf26626a66079e40b9295217519f5704a6890783a07576b3d6c933e9",
+  "observacao": "Tomo II do Novo Testamento, páginas físicas 153–165 (impressas 135–151). A última página contém também o início de Lucas 13. A numeração impressa salta de 144 a 149 entre as páginas físicas 162 e 163. O versículo 48 prossegue sem lacuna de «a todo» a «do aquelle», e o rodapé (f), de «Cap.» a «XVII.». A página impressa 139 numera 22 tanto Assim he o que enthesoura quanto E disse a seus Discipulos. Conservou-se o número impresso do primeiro 22 no campo numeroImpresso da referência 12:21.",
+  "ocr_sha256": "6b2e460c40bb29a077103d9712cc713d2c28a3e474451d2279c85f1a888f2ad3"
+}

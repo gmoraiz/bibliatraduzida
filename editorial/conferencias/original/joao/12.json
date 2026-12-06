@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "nt-02.pdf",
+      "paginas": [
+        403,
+        414
+      ],
+      "sha256": "f95d451eaff14c75178e72b031626ea5304bf88ca6e1a90b9b3faaf54ac8a118"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Seis dias pois antes da Pascoa"
+  },
+  "ultimo": {
+    "versiculo": 50,
+    "trecho": "segundo mo disse o Pai."
+  },
+  "recorte_sha256": "7347b9a74919d8c2f54f3e8f77b3615687f9f2e653ca28a78c2dcc29f51fc57c",
+  "observacao": "Tomo II, folhas impressas 389–400. A última página também contém o começo de João 13.",
+  "ocr_sha256": "bf1d94778fab5039fe55577ca643da61162326436c0547d20a0413e95863d72e"
+}

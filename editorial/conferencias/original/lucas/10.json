@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "nt-02.pdf",
+      "paginas": [
+        129,
+        138
+      ],
+      "sha256": "f95d451eaff14c75178e72b031626ea5304bf88ca6e1a90b9b3faaf54ac8a118"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "E Depois disto designou"
+  },
+  "ultimo": {
+    "versiculo": 42,
+    "trecho": "que lhe não será tirada."
+  },
+  "recorte_sha256": "302d3727b6e69bc451bbbc4dfa789fadf9bf5a44e8fd188d362218c716e819c5",
+  "observacao": "Tomo II do Novo Testamento, páginas físicas 129–138 (impressas 111–120). O rodapé (e) a 10:42 continua pelas páginas físicas 139–140, impressas 121–122, até a citação de S. Mateus XXV e a assinatura PEREIRA.",
+  "ocr_sha256": "5127f4c32407ec846de50f0b4fd55a17e25809294ca09abc3fe422870a1d85f9"
+}

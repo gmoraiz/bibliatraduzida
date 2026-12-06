@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-11.pdf",
+      "paginas": [
+        122,
+        127
+      ],
+      "sha256": "e5df3481d8f4a65acb5ae136b424fdef0505395d7c046b94c5009c7094331bba"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Tendo Jesus dito estas palavras"
+  },
+  "ultimo": {
+    "versiculo": 40,
+    "trecho": "era um ladrão."
+  },
+  "recorte_sha256": "ba6b1f40bacd85437a4a50cb475a8b47f20564ded8ccc2d56d3843ab2abebb5f",
+  "observacao": "A página 122 contém também o final de João 17. A página 127 contém também o início de João 19.",
+  "ocr_sha256": "c96e9be3615d88bc7a870903a08993bdb0eca6da69284887a2a3938dc2210319"
+}

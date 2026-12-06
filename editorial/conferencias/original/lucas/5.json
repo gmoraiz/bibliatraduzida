@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "nt-02.pdf",
+      "paginas": [
+        73,
+        81
+      ],
+      "sha256": "f95d451eaff14c75178e72b031626ea5304bf88ca6e1a90b9b3faaf54ac8a118"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "E Aconteceo, que atropellando-o a gente"
+  },
+  "ultimo": {
+    "versiculo": 39,
+    "trecho": "He melhor o velho."
+  },
+  "recorte_sha256": "0cfa289731de36da83be1ff87404e0215542731379834080d91c061a7d7c8494",
+  "observacao": "Tomo II do Novo Testamento, páginas físicas 73–81 (impressas 55–63). A última página contém também o início de Lucas 6.",
+  "ocr_sha256": "4e644ed3587de4157b519275d26a8da644f0b1dbe91531785b0ce8b6aae56e0b"
+}

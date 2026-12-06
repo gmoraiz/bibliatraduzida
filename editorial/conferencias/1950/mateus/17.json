@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-10.pdf",
+      "paginas": [
+        110,
+        114
+      ],
+      "sha256": "1a7e0919496db69575ac4dafd167334d4051368837a4d2e5a91670cf20bccda6"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "E seis dias depois toma Jesus consigo a Pedro"
+  },
+  "ultimo": {
+    "versiculo": 26,
+    "trecho": "Tira-o, e dá-lho por mim e por ti. (5)"
+  },
+  "recorte_sha256": "cb2bca51475dc8dd5a6aca6b93f76b79510965e248a358bdd27402c5a42acfba",
+  "observacao": "A p. 110 contém também o fim de Mt 16. A p. 114 contém também o início de Mt 18. Páginas comparadas integralmente e em sequência com o volume X. Cotejo em duas leituras do sumário, dos 26 versículos e dos cinco rodapés. Na p. 113, nota (3), lê-se «foi causa de que curassem aquele mancebo». A nota (2) atravessa as pp. 111–112.",
+  "ocr_sha256": "9d600ddea0253ca58aa2fc6fbeca59940b2bd235820a7ac8763934e28a60cf1e"
+}

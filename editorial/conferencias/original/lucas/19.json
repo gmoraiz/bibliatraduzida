@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "nt-02.pdf",
+      "paginas": [
+        214,
+        224
+      ],
+      "sha256": "f95d451eaff14c75178e72b031626ea5304bf88ca6e1a90b9b3faaf54ac8a118"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "E Tendo entrado em Jericó"
+  },
+  "ultimo": {
+    "versiculo": 48,
+    "trecho": "suspenso quando o ouvia."
+  },
+  "recorte_sha256": "139c180dac119b06fbb4ef78afa8d360a18d0c5057e662ad57219aa94ee7f2bb",
+  "observacao": "Tomo II do Novo Testamento, páginas físicas 214–224 (impressas 200–210).",
+  "ocr_sha256": "10ac4623bc2937d9295b9cbf0d438c94c02a412fbf64471d5b296c22baafa2fc"
+}

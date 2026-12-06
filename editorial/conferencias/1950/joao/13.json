@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-11.pdf",
+      "paginas": [
+        101,
+        106
+      ],
+      "sha256": "e5df3481d8f4a65acb5ae136b424fdef0505395d7c046b94c5009c7094331bba"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Antes do dia da festa da Páscoa"
+  },
+  "ultimo": {
+    "versiculo": 38,
+    "trecho": "sem que tu me negues três vezes."
+  },
+  "recorte_sha256": "782c73b1c2a4340531d0b345c2c558881f2907c1be1bcda1e8c23a58bcdcc86e",
+  "observacao": "A página 101 contém também o final de João 12. A página 106 contém também o início de João 14.",
+  "ocr_sha256": "f8ff32d303152fc8c0138ca22a95f6489c552740816d3f8dbee7ad51554a9c9a"
+}

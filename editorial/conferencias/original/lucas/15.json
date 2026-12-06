@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "nt-02.pdf",
+      "paginas": [
+        182,
+        188
+      ],
+      "sha256": "f95d451eaff14c75178e72b031626ea5304bf88ca6e1a90b9b3faaf54ac8a118"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "CHegavão-se pois a Jesus"
+  },
+  "ultimo": {
+    "versiculo": 32,
+    "trecho": "tinha-se perdido, e achou-se. (g)"
+  },
+  "recorte_sha256": "c41e2094714385b462ed5d9525021a3e4323aa17a4cf9489839b2123a80167b5",
+  "observacao": "Tomo II do Novo Testamento, páginas físicas 182–188 (impressas 168–174). O rodapé (g) ao último versículo termina na p. física 189, impressa 175.",
+  "ocr_sha256": "4e15ffcc57ccd9b46d497fa89c573d927461f8db1f63972580aa1bb15ffbf3ea"
+}

@@ -1,0 +1,273 @@
+{
+  "num": 13,
+  "sumario": "<em>Jesus sentado em huma barca propõe ao povo varias parabolas, como a do semeador, e a do joio misturado no trigo. Elle as explica particularmente a seus Discipulos. Ensinando em Nazareth, diz que hum Profeta só na sua Patria deixa de ter estimação.</em>",
+  "versiculos": [
+    {
+      "n": 1,
+      "texto": "Naquelle dia sahindo Jesus de casa, sentou-se á borda do mar."
+    },
+    {
+      "n": 2,
+      "texto": "E vierão para elle muitas gentes, de tal sorte que entrando em huma barca se assentou: e toda a gente estava em pé na ribeira,"
+    },
+    {
+      "n": 3,
+      "texto": "e lhes fallou muitas cousas por parábolas, dizendo: Eis-ahi que sahio o que semêa, a semear."
+    },
+    {
+      "n": 4,
+      "texto": "E quando semeava, huma parte da semente cahio junto da estrada, e vierão as aves do Ceo, e comêrão na."
+    },
+    {
+      "n": 5,
+      "texto": "Outra porém cahio em pedregulho, onde não tinha muita terra: e logo nascêo, porque não tinha altura de terra:"
+    },
+    {
+      "n": 6,
+      "texto": "mas sahindo o Sol se queimou: e porque não tinha raiz se seccou."
+    },
+    {
+      "n": 7,
+      "texto": "Outra igualmente cahio sobre os espinhos: e crescêrão os espinhos, e estes a affogárão."
+    },
+    {
+      "n": 8,
+      "texto": "Outra em fim cahio em boa terra: e dava fructo, havendo grãos que rendião a cento por hum, outros a sessenta, outros a trinta."
+    },
+    {
+      "n": 9,
+      "texto": "O que tem ouvidos de ouvir, ouça."
+    },
+    {
+      "n": 10,
+      "texto": "E chegando-se a elle os Discipulos, lhe disserão: Por que razão lhes fallas tu por parábolas?"
+    },
+    {
+      "n": 11,
+      "texto": "Elle respondendo, lhes disse: Porque a vós outros vos he dado saber os mysterios do Reino dos Ceos: mas a elles não lhes he concedido."
+    },
+    {
+      "n": 12,
+      "texto": "Porque <sup data-nota=\"fn13_a\"><em>(a)</em></sup> ao que tem, se lhe dará, e terá em abundancia: mas ao que não tem, até o que tem lhe será tirado."
+    },
+    {
+      "n": 13,
+      "texto": "Por isso he que eu lhes fallo em parabolas: porque elles vendo não vem, e ouvindo não ouvem, nem entendem."
+    },
+    {
+      "n": 14,
+      "texto": "De sorte, que nelles se cumpre a profecia de Isaias, que diz: Vós ouvireis com os ouvidos, e não entendereis: e vereis com os olhos, e não vereis."
+    },
+    {
+      "n": 15,
+      "texto": "Porque o coração deste povo se fez pezado, e os seus ouvidos se fizerão tardos, e elles fechárão os seus olhos: para não succeder que vejão com os olhos, e oução com os ouvidos, e entendão no coração, e se convertão, e eu os sáre."
+    },
+    {
+      "n": 16,
+      "texto": "Mas por vós, ditosos os vossos olhos, pelo que vem, e ditosos os vossos ouvidos, pelo que ouvem."
+    },
+    {
+      "n": 17,
+      "texto": "Porque em verdade vos digo, que muitos Profetas, e justos desejárão ver o que vedes, e não no vírão: e ouvir o que ouvis, e não no ouvírão."
+    },
+    {
+      "n": 18,
+      "texto": "Ouvi pois, vós-outros, a parabola do semeador."
+    },
+    {
+      "n": 19,
+      "texto": "Todo aquelle, que ouve a palavra do Reino, e não na entende, vem o máo, e arrebata o que se semeou no seu coração: <sup data-nota=\"fn13_b\"><em>(b)</em></sup> este he o que recebeo a semente junto da estrada."
+    },
+    {
+      "n": 20,
+      "texto": "Mas o que recebeo a semente no pedregulho, este he, o que ouve a palavra, e logo a recebe com gosto:"
+    },
+    {
+      "n": 21,
+      "texto": "porém elle não tem em si raiz, antes he de pouca duração: e quando lhe sobrevem tribulação, e perseguição por amor da palavra, logo se escandaliza."
+    },
+    {
+      "n": 22,
+      "texto": "E o que recebeo a semente entre espinhos, este he o que ouve a palavra, porém os cuidados deste mundo, e o engano das riquezas suffocão a palavra, e fica infructuosa."
+    },
+    {
+      "n": 23,
+      "texto": "E o que recebeo a semente em boa terra, este he o que ouve a palavra, e a entende, e dá fruto, <sup data-nota=\"fn13_c\"><em>(c)</em></sup> e assim hum dá a cento, e outro a sessenta, e outro a trinta por hum."
+    },
+    {
+      "n": 24,
+      "texto": "Outra parábola lhes propoz, dizendo: o Reino dos Ceos he semelhante a hum homem, que semeou boa semente no seu campo:"
+    },
+    {
+      "n": 25,
+      "texto": "e em quanto dormião os homens, veio o seu inimigo, e semeou depois cizania no meio do trigo, e foi-se."
+    },
+    {
+      "n": 26,
+      "texto": "E tendo crescido a herva, e dado fruto, appareceo tambem então a cizania."
+    },
+    {
+      "n": 27,
+      "texto": "E chegando os servos do Pai de familia, lhe disserão: Senhor, por ventura não semeaste tu boa semente no teu campo? Pois donde lhe veio a cizania?"
+    },
+    {
+      "n": 28,
+      "texto": "E elle lhes disse: O homem inimigo he que fez isto: E os servos lhe tornárão: Queres tu que nós vamos, e a arranquemos?"
+    },
+    {
+      "n": 29,
+      "texto": "E respondeo-lhes: Não: <sup data-nota=\"fn13_d\"><em>(d)</em></sup> para que talvez não succeda, que arrancando a cizania, arranqueis juntamente com ella tambem o trigo."
+    },
+    {
+      "n": 30,
+      "texto": "Deixai crescer huma, e outra cousa até á seifa, e no tempo da seifa, direi aos segadores: Colhei primeiramente a cizania, e atai-a em mólhos para a queimar, mas o trigo recolhei-o no meu celleiro."
+    },
+    {
+      "n": 31,
+      "texto": "Propoz-lhes mais outra parabola, dizendo: O Reino dos Ceos <sup data-nota=\"fn13_e\"><em>(e)</em></sup> he semelhante a hum grão de mostarda, que hum homem tomou, e semeou no seu campo:"
+    },
+    {
+      "n": 32,
+      "texto": "o qual grão he na verdade o mais pequeno de todas as sementes: mas depois de ter crescido, he maior de todas as hortaliças, e se faz arvore, de sorte que as aves do Ceo vem a fazer ninhos nos seus ramos."
+    },
+    {
+      "n": 33,
+      "texto": "Disse-lhes ainda outra parabola: O Reino dos Ceos he semelhante ao fermento, que huma mulher toma, e o esconde em tres medidas de farinha, até que todo elle fica levedado."
+    },
+    {
+      "n": 34,
+      "texto": "Todas estas cousas disse Jesus ao povo em parábolas: <sup data-nota=\"fn13_f\"><em>(f)</em></sup> e não lhes fallava sem parábolas:"
+    },
+    {
+      "n": 35,
+      "texto": "a fim de que se cumprisse o que estava annunciado pelo Profeta, que diz: Abrirei em parábolas a minha boca, farei della sahir com impeto cousas escondidas des da creação do Mundo.",
+      "margem": "Salm. LXXVII. 2."
+    },
+    {
+      "n": 36,
+      "texto": "Então, despedidas as gentes, veio a casa: e chegárão-se a elle os seus Discipulos, dizendo: Explica-nos a parábola da cizania do campo."
+    },
+    {
+      "n": 37,
+      "texto": "Elle lhes respondeo, dizendo: O que semêa a boa semente, he o Filho do Homem."
+    },
+    {
+      "n": 38,
+      "texto": "E o campo he o Mundo. A boa semente porém são os filhos do Reino. E a cizania são os máos filhos."
+    },
+    {
+      "n": 39,
+      "texto": "E o inimigo que a semeou, he o diabo. E o tempo da seifa he o fim do Mundo. E os segadores são os Anjos."
+    },
+    {
+      "n": 40,
+      "texto": "Demaneira que assim como he colhida a cizania, e queimada no fogo: assim acontecerá no fim do Mundo:"
+    },
+    {
+      "n": 41,
+      "texto": "enviará o Filho do Homem os seus Anjos, e tirarão do seu Reino tódos os escandalos, e os que obrão a iniquidade:"
+    },
+    {
+      "n": 42,
+      "texto": "e lançallos-hão na fornalha de fogo. Alli será o chôro, e o ranger com os dentes."
+    },
+    {
+      "n": 43,
+      "texto": "Então resplandecerão os justos, como o Sol, no Reino de seu Pai. O que tem ouvidos de ouvir, ouça."
+    },
+    {
+      "n": 44,
+      "texto": "O Reino dos Ceos he semelhante a hum thesouro escondido no campo: que quando hum homem o acha, o esconde, e pelo gosto que sente de o achar, vai, e vende tudo o que tem, e compra aquelle campo."
+    },
+    {
+      "n": 45,
+      "texto": "Assim mesmo he semelhante o Reino dos Ceos a hum homem negociante, que busca boas perolas."
+    },
+    {
+      "n": 46,
+      "texto": "E tendo achado huma de grande preço, vai vender tudo o que tem, e a compra."
+    },
+    {
+      "n": 47,
+      "texto": "Finalmente o Reino dos Ceos he semelhante a huma rede lançada no mar, que toda a casta de peixes colhe:"
+    },
+    {
+      "n": 48,
+      "texto": "e depois de estar cheia, a tirão os homens para fóra, e sentados na praia escolhem os bons para os vasos, e deitão fóra os máos."
+    },
+    {
+      "n": 49,
+      "texto": "Assim será no fim do Mundo: sahirão os Anjos, e separarão os máos de entre os justos,"
+    },
+    {
+      "n": 50,
+      "texto": "e lançallos-hão na fornalha de fogo: alli será o choro, e o ranger com os dentes."
+    },
+    {
+      "n": 51,
+      "texto": "Tendes vós comprehendido bem tudo isto? Respondêrão elles: Sim."
+    },
+    {
+      "n": 52,
+      "texto": "Elle lhes disse: Por isso todo o Escriba instruido no Reino dos Ceos, he semelhante a hum Pai de familia, que tira do seu thesouro cousas novas, e velhas."
+    },
+    {
+      "n": 53,
+      "texto": "E depois que acabou de dizer estas parabolas, aconteceo partir Jesus dalli."
+    },
+    {
+      "n": 54,
+      "texto": "E vindo para a sua patria, elle os ensinava nas suas Synagogas de modo que se admiravão, e dizião: Donde lhe vem a este huma sabedoria como esta, e taes maravilhas?"
+    },
+    {
+      "n": 55,
+      "texto": "Por ventura não he este <sup data-nota=\"fn13_g\"><em>(g)</em></sup> o Filho do Official? Não se chama sua Mãi Maria, e seus irmãos Tiago, e José, e Simão, e Judas:"
+    },
+    {
+      "n": 56,
+      "texto": "<sup data-nota=\"fn13_h\"><em>(h)</em></sup> e suas irmãs não vivem ellas todas entre nós? Donde vem logo a este todas estas cousas?"
+    },
+    {
+      "n": 57,
+      "texto": "E delle tomavão occasião para se escandalizarem. Mas Jesus lhes disse: Não ha Profeta sem honra senão na sua patria, e na sua casa."
+    },
+    {
+      "n": 58,
+      "texto": "E não fez alli muitos milagres, por causa da incredulidade de seus naturaes."
+    }
+  ],
+  "notas": {
+    "fn13_a": {
+      "rotulo": "(a)",
+      "texto": "<em>Ao que tem.</em> Ao que usa bem da graça; dar-se-ha mais, e mais graça; ao que usa mal da graça, tirar-se-ha até a que tem. S. Hilario, e S. Jeronymo."
+    },
+    "fn13_b": {
+      "rotulo": "(b)",
+      "texto": "<em>Este he o que recebeo, &amp;c.</em> Assim as Versões de Mons, de Saci, de Amelote, de Huré, e as mais, com as antigas Syriaca, e Arabica. Pereira."
+    },
+    "fn13_c": {
+      "rotulo": "(c)",
+      "texto": "<em>E assim hum dá a cento, &amp;c.</em> Os que dão cento por hum, são no sentir de S. Jeronymo, no Livro I. contra Juviniano, os que se conservão virgens; sessenta os que se conservão viuvos; trinta os que vivem no estado conjugal. Duhamel."
+    },
+    "fn13_d": {
+      "rotulo": "(d)",
+      "texto": "<em>Para que talvez não succeda, &amp;c.</em> Daqui tira Santo Agostinho, deverem os Pastores Ecclesiasticos observar muito tento, e proceder com muita circumspecção no uso das excommunhões; de sorte, que não separem logo do corpo dos Fiéis todos os que forem máos. Porque he preciso dar tempo a que se corrijão: he preciso medir a qualidade do crime; se he público, ou occulto; se he ordinario, ou atroz; se haverá escandalo da parte dos bons; se se seguirá perturbação em todo o corpo; se juntamente com os máos irão involvidos os innocentes. Pereira."
+    },
+    "fn13_e": {
+      "rotulo": "(e)",
+      "texto": "<em>He semelhante a hum grão de mostarda.</em> Esta parabola exprime bem o progresso, e efficacia da Doutrina Evangelica, e como de huns humildes principios chegou a Igreja ao estado da maior grandeza, dilatando-se maravilhosamente por todo o Mundo. Amelote."
+    },
+    "fn13_f": {
+      "rotulo": "(f)",
+      "texto": "<em>E não lhes fallava sem parabolas.</em> Quer dizer, que este era o seu estilo ordinario. Duhamel."
+    },
+    "fn13_g": {
+      "rotulo": "(g)",
+      "texto": "<em>O Filho do Official?</em> Não declara o Evangelho, que officio era o de S. José. Muitos Padres antigos, como S. Justino, Santo Ambrosio, e Theodoreto, dizem que era o de <em>Carpinteiro</em>: e esta he a opinião commum, em que está o povo Catholico. Porém outros com Santo Hilario, S. Pedro Chrysologo, e Santo Isidoro de Sevilha, chamão-lhe <em>Ferreiro</em>. As Versões Orientaes ora lhe dão hum officio, ora outro. Tillemont tom. I. nota 2. sobre S. José, pag 504. Pereira."
+    },
+    "fn13_h": {
+      "rotulo": "(h)",
+      "texto": "<em>E suas irmãs, &amp;c.</em> Sant-Iago Menor, e José erão filhos de Maria, que he tida por mulher de Cleofas, e prima de Maria Mãi de Jesus. <em>Simão</em> Cananéo, e <em>Judas</em> Thaddeo. O nome de <em>irmão</em> se toma na Escritura de quatro modos. Primeiramente se diz daquelle que o he por natureza, por haver nascido dos mesmos pais: deste modo Jacob se chama irmão de Esaú. Em segundo lugar se diz <em>irmão</em> o que he do mesmo povo, e Religião; e por este respeito, se nomeão irmãos todos os Hebreos, <em>Deuteron.</em> XV. 12., e os Christãos <em>Roman.</em> IX. 3. I. <em>Corinth.</em> V. 11. Em terceiro lugar se chamão <em>irmãos</em>, os parentes que erão de huma mesma familia: por este modo são chamados <em>irmãos</em>, Abrahão, e Loth <em>Genes.</em> XIII. 8. Em ultimo lugar se dá o nome de irmãos aos que o erão por affecto. Assim o Senhor chamou irmãos aos seus Apostolos. Joan. XX. 17. No terceiro sentido se toma aqui o nome de <em>irmãos</em>, e de <em>irmãs</em>. Pereira."
+    }
+  }
+}

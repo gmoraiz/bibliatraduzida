@@ -1,6 +1,6 @@
 {
   "num": 26,
-  "sumario": "Fazem os sacerdotes conselho para darem a morte a Jesus Cristo. Uma mulher lhe lança sôbre a cabeça o precioso óleo, que trazia numa redoma de alabastro. Negociação de Judas no conselho supremo. Fala Jesus Cristo desta traição estando ceando. Institui o Sacramento da Eucaristia. Prediz a Pedro que êle o negará três vêzes. A sua oração no Horto. A sua prisão. Toma Pedro a espada para o defender. Fogem os discípulos. É acusado Jesus na presença de Caifás por testemunhas falsas. É julgado réu de morte. Os servos lhe fazem todo o gênero de ultrajes. Pedro o nega três vêzes.",
+  "sumario": "FAZEM OS SACERDOTES CONSELHO PARA DAREM A MORTE A JESUS CRISTO. UMA MULHER LHE LANÇA SÔBRE A CABEÇA O PRECIOSO ÓLEO, QUE TRAZIA NUMA REDOMA DE ALABASTRO. NEGOCIAÇÃO DE JUDAS NO CONSELHO SUPREMO. FALA JESUS CRISTO DESTA TRAIÇÃO ESTANDO CEANDO. INSTITUI O SACRAMENTO DA EUCARISTIA. PREDIZ A PEDRO QUE ÊLE O NEGARÁ TRÊS VÊZES. A SUA ORAÇÃO NO HORTO. A SUA PRISÃO. TOMA PEDRO A ESPADA PARA O DEFENDER. FOGEM OS DISCÍPULOS. É ACUSADO JESUS NA PRESENÇA DE CAIFÁS POR TESTEMUNHAS FALSAS. É JULGADO RÉU DE MORTE. OS SERVOS LHE FAZEM TODO O GÊNERO DE ULTRAJES. PEDRO O NEGA TRÊS VÊZES.",
   "versiculos": [
     {
       "n": 1,
@@ -8,13 +8,11 @@
     },
     {
       "n": 2,
-      "texto": "Vós sabeis que daqui a dois dias se há de celebrar a Páscoa, e o Filho do homem será entregue para ser crucificado.",
-      "nota": "fn26_1"
+      "texto": "Vós sabeis que daqui a dois dias se há de celebrar a Páscoa, e o Filho do homem será entregue para ser crucificado. <sup data-nota=\"fn26_1\">(1)</sup>"
     },
     {
       "n": 3,
-      "texto": "Então se ajuntaram os príncipes dos sacerdotes, e os magistrados do povo no átrio do príncipe dos sacerdotes, que se chamava Caifás:",
-      "nota": "fn26_2"
+      "texto": "Então se ajuntaram os príncipes dos sacerdotes, e os magistrados do povo no átrio do príncipe dos sacerdotes, que se chamava Caifás: <sup data-nota=\"fn26_2\">(2)</sup>"
     },
     {
       "n": 4,
@@ -26,13 +24,11 @@
     },
     {
       "n": 6,
-      "texto": "Ora estando Jesus em Betânia, em casa de Simão o Leproso,",
-      "nota": "fn26_3"
+      "texto": "Ora estando Jesus em Betânia, em casa de Simão o Leproso, <sup data-nota=\"fn26_3\">(3)</sup>"
     },
     {
       "n": 7,
-      "texto": "chegou-se a êle uma mulher, que trazia uma redoma de alabastro cheia de precioso bálsamo, e o derramou sôbre a cabeça de Jesus estando recostado à mesa.",
-      "nota": "fn26_4"
+      "texto": "chegou-se a êle uma mulher, que trazia uma redoma de alabastro cheia de precioso bálsamo, e o derramou sôbre a cabeça de Jesus estando recostado à mesa. <sup data-nota=\"fn26_4\">(4)</sup>"
     },
     {
       "n": 8,
@@ -44,7 +40,7 @@
     },
     {
       "n": 10,
-      "texto": "Mas Jesus sabendo isto, disse-lhes: Por que molestais vós esta mulher? que, no que fez, me fez uma boa obra:"
+      "texto": "Mas, Jesus sabendo isto, disse-lhes: Por que molestais vós esta mulher? que, no que fez, me fez uma boa obra:"
     },
     {
       "n": 11,
@@ -60,13 +56,11 @@
     },
     {
       "n": 14,
-      "texto": "Então se foi ter um dos doze, que se chamava Judas Iscariotes, com os príncipes dos sacerdotes:",
-      "nota": "fn26_5"
+      "texto": "Então se foi ter um dos doze, que se chamava Judas Iscariotes, com os príncipes dos sacerdotes: <sup data-nota=\"fn26_5\">(5)</sup>"
     },
     {
       "n": 15,
-      "texto": "E lhes disse: Que me quereis vós dar, e eu vo-lo entregarei? E êles lhe assinaram trinta moedas de prata.",
-      "nota": "fn26_6"
+      "texto": "E lhes disse: Que me quereis vós dar, e eu vo-lo entregarei? E êles lhe assinaram trinta moedas de prata. <sup data-nota=\"fn26_6\">(6)</sup>"
     },
     {
       "n": 16,
@@ -74,13 +68,11 @@
     },
     {
       "n": 17,
-      "texto": "E no primeiro dos dias em que se comiam os pães asmos, vieram ter com Jesus seus discípulos, dizendo: Onde queres tu que te preparemos o que se há de comer na Páscoa?",
-      "nota": "fn26_7"
+      "texto": "E no primeiro dos dias em que se comiam os pães asmos, vieram ter com Jesus seus discípulos, dizendo: Onde queres tu que te preparemos o que se há de comer na Páscoa? <sup data-nota=\"fn26_7\">(7)</sup>"
     },
     {
       "n": 18,
-      "texto": "E disse Jesus: Ide à cidade à casa de um tal, e dizei-lhe: O Mestre diz: O meu tempo está próximo, em tua casa quero celebrar a Páscoa com meus discípulos.",
-      "nota": "fn26_8"
+      "texto": "E disse Jesus: Ide à cidade à casa de um tal, e dizei-lhe: O Mestre diz: O meu tempo está próximo, em tua casa quero celebrar a Páscoa com meus discípulos. <sup data-nota=\"fn26_8\">(8)</sup>"
     },
     {
       "n": 19,
@@ -100,12 +92,11 @@
     },
     {
       "n": 23,
-      "texto": "E êle respondendo, lhes disse: O que mete comigo a mão no prato, esse é o que me há de entregar.",
-      "nota": "fn26_9"
+      "texto": "E êle respondendo, lhes disse: O que mete comigo a mão no prato, esse é o que me há de entregar. <sup data-nota=\"fn26_9\">(9)</sup>"
     },
     {
       "n": 24,
-      "texto": "O Filho do homem vai certamente como está escrito dêle: Mas ai daquele homem, por cuja intervenção há de ser entregue o Filho do homem: e melhor fôra ao tal homem não haver nascido."
+      "texto": "O Filho do homem vai certamente como está escrito dêle: Mas ai daquele homem, por cuja intervenção há de ser entregue o Filho do homem e melhor fôra ao tal homem não haver nascido."
     },
     {
       "n": 25,
@@ -113,28 +104,23 @@
     },
     {
       "n": 26,
-      "texto": "Estando êles, porém, ceando, tomou Jesus o pão e benzeu-o e partiu-o e deu-o aos seus discípulos, e disse: Tomai, e comei, êste é o meu corpo.",
-      "nota": "fn26_10"
+      "texto": "Estando êles, porém, ceando, tomou Jesus o pão e benzeu-o e partiu-o e deu-o à seus discípulos, e disse: Tomai, e comei, <em>êste é o meu corpo</em>. <sup data-nota=\"fn26_10\">(10)</sup>."
     },
     {
       "n": 27,
-      "texto": "E tomando o cálice, deu graças: E deu-lho, dizendo: Bebei dêle todos.",
-      "nota": "fn26_11"
+      "texto": "E tomando o cálice, deu graças: E deu-lho, dizendo: Bebei dêle todos. <sup data-nota=\"fn26_11\">(11)</sup>"
     },
     {
       "n": 28,
-      "texto": "Porque êste é o meu sangue do novo testamento, que será derramado por muitos para remissão de pecados.",
-      "nota": "fn26_12"
+      "texto": "Porque êste <em>é o meu sangue</em> do novo testamento, que será derramado por muitos para remissão de pecados. <sup data-nota=\"fn26_12\">(12)</sup>"
     },
     {
       "n": 29,
-      "texto": "Mas digo-vos: Que desta hora em diante não beberei mais dêste fruto da vide até aquele dia em que o beberei de novo convosco no reino de meu Pai.",
-      "nota": "fn26_13"
+      "texto": "Mas digo-vos: Que desta hora em diante não beberei mais dêste fruto da vide até aquele dia em que o beberei de novo convosco no reino de meu Pai. <sup data-nota=\"fn26_13\">(13)</sup>"
     },
     {
       "n": 30,
-      "texto": "E cantado o hino, saíram para o monte das Oliveiras.",
-      "nota": "fn26_14"
+      "texto": "E cantado o hino, sairam para o monte das Oliveiras. <sup data-nota=\"fn26_14\">(14)</sup>"
     },
     {
       "n": 31,
@@ -150,7 +136,7 @@
     },
     {
       "n": 34,
-      "texto": "Jesus lhe replicou: Em verdade te digo, que nesta mesma noite, antes que o galo cante, me hás de negar três vêzes."
+      "texto": "Jesus lhe replicou: Em verdade te digo, que nesta mesma noite, antes que o galo cante, me hás de negar três vezes."
     },
     {
       "n": 35,
@@ -158,8 +144,7 @@
     },
     {
       "n": 36,
-      "texto": "Então foi Jesus com êles a uma granja, chamada Getsêmane, e disse a seus discípulos: Assentai-vos aqui, enquanto eu vou acolá, e faço oração.",
-      "nota": "fn26_15"
+      "texto": "Então foi Jesus com êles a uma granja, chamada Getsêmane, e disse a seus discípulos: Assentai-vos aqui, enquanto eu vou acolá, e faço oração. <sup data-nota=\"fn26_15\">(15)</sup>"
     },
     {
       "n": 37,
@@ -171,13 +156,11 @@
     },
     {
       "n": 39,
-      "texto": "E adiantando-se uns poucos de passos se prostrou com o rosto em terra, fazendo oração, e dizendo: Pai meu, se é possível, passe de mim êste cálice: Todavia não se faça nisto a minha vontade, mas sim a tua.",
-      "nota": "fn26_16"
+      "texto": "E adiantando-se uns poucos de passos se prostrou com o rosto em terra, fazendo oração, e dizendo: Pai meu, se é possível, passe de mim este cálice: Todavia não se faça nisto a minha vontade, mas sim a tua. <sup data-nota=\"fn26_16\">(16)</sup>"
     },
     {
       "n": 40,
-      "texto": "Depois veio ter com seus discípulos, e os achou dormindo, e disse a Pedro: Visto isso não pudeste uma hora vigiar comigo?",
-      "nota": "fn26_17"
+      "texto": "Depois veio ter com seus discípulos, e os achou dormindo, e disse a Pedro: Visto isso não pudeste uma hora vigiar comigo? <sup data-nota=\"fn26_17\">(17)</sup>"
     },
     {
       "n": 41,
@@ -185,7 +168,7 @@
     },
     {
       "n": 42,
-      "texto": "De novo se retirou segunda vez, e orou, dizendo: Pai meu, se êste cálice não pode passar sem que eu o beba, faça-se a tua vontade."
+      "texto": "De novo se retirou segunda vez, e orou, dizendo: Pai meu, se este cálice não pode passar sem que eu o beba, faça-se a tua vontade."
     },
     {
       "n": 43,
@@ -205,8 +188,7 @@
     },
     {
       "n": 47,
-      "texto": "Estando êle ainda falando, eis que chega Judas, um dos doze, e com êle uma grande multidão de gente com espadas, e varapaus, que eram os ministros enviados pelos príncipes dos sacerdotes, e pelos anciãos do povo.",
-      "nota": "fn26_18"
+      "texto": "Estando êle ainda falando, eis que chega Judas, um dos doze, e com êle uma grande multidão de gente com espadas, e varapaus, que eram os ministros enviados pelos príncipes dos sacerdotes, e pelos anciãos do povo. <sup data-nota=\"fn26_18\">(18)</sup>"
     },
     {
       "n": 48,
@@ -218,18 +200,15 @@
     },
     {
       "n": 50,
-      "texto": "E Jesus lhe disse: Amigo, a que vieste? Ao mesmo tempo se chegaram os outros a êle, e lançaram mão de Jesus, e o prenderam.",
-      "nota": "fn26_19"
+      "texto": "E Jesus lhe disse: Amigo, a que vieste? Ao mesmo tempo se chegaram os outros a êle, e lançaram mão de Jesus, e o prenderam. <sup data-nota=\"fn26_19\">(19)</sup>"
     },
     {
       "n": 51,
-      "texto": "E senão quando um dos que estavam com Jesus, metendo mão à espada que trazia, a desembainhou e ferindo a um servo do sumo pontífice, lhe cortou uma orelha.",
-      "nota": "fn26_20"
+      "texto": "E senão quando um dos que estavam com Jesus, metendo mão à espada que trazia, a desembainhou e ferindo a um servo do sumo pontífice, lhe cortou uma orelha. <sup data-nota=\"fn26_20\">(20)</sup>"
     },
     {
       "n": 52,
-      "texto": "Então lhe disse Jesus: Mete a tua espada no seu lugar: Porque todos os que tomarem espada, morrerão à espada.",
-      "nota": "fn26_21"
+      "texto": "Então lhe disse Jesus: Mete a tua espada no seu lugar: Porque todos os que tomarem espada, morrerão à espada. <sup data-nota=\"fn26_21\">(21)</sup>."
     },
     {
       "n": 53,
@@ -237,8 +216,7 @@
     },
     {
       "n": 54,
-      "texto": "Como se poderão logo cumprir as Escrituras, que declaram que assim deve suceder?",
-      "nota": "fn26_22"
+      "texto": "Como se poderão logo cumprir as Escrituras, que declaram que assim deve suceder? <sup data-nota=\"fn26_22\">(22)</sup>"
     },
     {
       "n": 55,
@@ -246,33 +224,27 @@
     },
     {
       "n": 56,
-      "texto": "Mas tudo isto assim aconteceu, para que se cumprissem as Escrituras dos profetas; Então todos os discípulos o deixaram, e fugiram.",
-      "nota": "fn26_23"
+      "texto": "Mas tudo isto assim aconteceu, para que se cumprissem as Escrituras dos profetas: Então todos os discípulos o deixaram, e fugiram. <sup data-nota=\"fn26_23\">(23)</sup>"
     },
     {
       "n": 57,
-      "texto": "Mas os que tinham preso a Jesus, o levaram à casa de Caifás, príncipe dos sacerdotes, onde se haviam congregado os escribas, e os anciãos.",
-      "nota": "fn26_24"
+      "texto": "Mas os que tinham preso a Jesus, o levaram à casa de Caifás, príncipe dos sacerdotes, onde se haviam congregado os escribas, e os anciãos. <sup data-nota=\"fn26_24\">(24)</sup>"
     },
     {
       "n": 58,
-      "texto": "E Pedro o ia seguindo de longe, até ao pátio do príncipe dos sacerdotes. E tendo entrado para dentro, estava assentado com os oficiais de justiça, para ver em que parava o caso.",
-      "nota": "fn26_25"
+      "texto": "E Pedro o ia seguindo de longe, até ao pátio do príncipe dos sacerdotes. E tendo entrado para dentro, estava assentado com os oficiais de justiça, para ver em que parava o caso. <sup data-nota=\"fn26_25\">(25)</sup>"
     },
     {
       "n": 59,
-      "texto": "Entretanto os príncipes dos sacerdotes, e todo o conselho, andavam buscando quem jurasse algum falso testemunho contra Jesus, a fim de o entregarem à morte:",
-      "nota": "fn26_26"
+      "texto": "Entretanto os príncipes dos sacerdotes, e todo o conselho, andavam buscando quem jurasse algum falso testemunho contra Jesus, a fim de o entregarem à morte: <sup data-nota=\"fn26_26\">(26)</sup>."
     },
     {
       "n": 60,
-      "texto": "Mas não o acharam, sendo assim que foram muitos os que se apresentaram para jurar falso. Mas por último chegaram duas testemunhas falsas.",
-      "nota": "fn26_27"
+      "texto": "Mas não o acharam, sendo assim que foram muitos os que se apresentaram para jurar falso. Mas por último chegaram duas testemunhas falsas. <sup data-nota=\"fn26_27\">(27)</sup>"
     },
     {
       "n": 61,
-      "texto": "E depuseram: Êste disse: Posso destruir o templo de Deus e reedificá-lo em três dias.",
-      "nota": "fn26_28"
+      "texto": "E depuseram: Êste disse: Posso destruir o templo de Deus e reedificá-lo em três dias. <sup data-nota=\"fn26_28\">(28)</sup>"
     },
     {
       "n": 62,
@@ -284,8 +256,7 @@
     },
     {
       "n": 64,
-      "texto": "Respondeu-lhe Jesus: Tu o disseste: Mas eu vos declaro que vereis daqui a pouco o Filho do homem assentado à direita do poder de Deus, e vir sôbre as nuvens do Céu.",
-      "nota": "fn26_29"
+      "texto": "Respondeu-lhe Jesus: Tu o disseste: Mas eu vos declaro que vereis daqui a pouco o Filho do homem assentado à direita do poder de Deus, e vir sôbre as nuvens do Céu. <sup data-nota=\"fn26_29\">(29)</sup>"
     },
     {
       "n": 65,
@@ -293,13 +264,11 @@
     },
     {
       "n": 66,
-      "texto": "Que vos parece? Êles respondendo disseram: É réu de morte.",
-      "nota": "fn26_30"
+      "texto": "Que vos parece? Êles respondendo disseram: E’ réu de morte. <sup data-nota=\"fn26_30\">(30)</sup>"
     },
     {
       "n": 67,
-      "texto": "Então uns lhe cuspiram no rosto, e o feriram a punhadas, e outros lhe deram bofetadas no rosto,",
-      "nota": "fn26_31"
+      "texto": "Então uns lhe cuspiram no rosto, e o feriram a punhadas, e outros lhe deram bofetadas no rosto, <sup data-nota=\"fn26_31\">(31)</sup>"
     },
     {
       "n": 68,
@@ -315,8 +284,7 @@
     },
     {
       "n": 71,
-      "texto": "E saindo êle à porta, viu-o outra criada, e disse para os que ali se achavam: Êste também estava com Jesus Nazareno.",
-      "nota": "fn26_32"
+      "texto": "E saindo êle à porta, viu-o outra criada, e disse para os que ali se achavam: Êste também estava com Jesus Nazareno. <sup data-nota=\"fn26_32\">(32)</sup>"
     },
     {
       "n": 72,
@@ -324,8 +292,7 @@
     },
     {
       "n": 73,
-      "texto": "E daí a pouco chegaram-se uns que ali estavam, e disseram a Pedro: Tu certamente és também dos tais: Porque até a tua linguagem te dá bem a conhecer.",
-      "nota": "fn26_33"
+      "texto": "E daí a pouco chegaram-se uns que ali estavam, e disseram a Pedro: Tu certamente és também dos tais: Porque até a tua linguagem te dá bem a conhecer. <sup data-nota=\"fn26_33\">(33)</sup>"
     },
     {
       "n": 74,
@@ -333,146 +300,145 @@
     },
     {
       "n": 75,
-      "texto": "E Pedro se lembrou da palavra que lhe havia dito Jesus: Antes de cantar o galo, três vêzes me negarás. E tendo saído para fora, chorou amargamente.",
-      "nota": "fn26_34"
+      "texto": "E Pedro se lembrou da palavra que lhe havia dito Jesus: Antes de cantar o galo, três vezes me negarás. E tendo saido para fora, chorou amargamente. <sup data-nota=\"fn26_34\">(34)</sup>"
     }
   ],
   "notas": {
     "fn26_1": {
-      "rotulo": "1",
-      "texto": "PÁSCOA — Era a festa mais solene dos judeus, que se celebrava em memória da libertação da escravidão do Egito, em que se comia o cordeiro pascal, figura de Jesus Cristo. Era a festa mais popular e a que inaugurava o ano religioso."
+      "rotulo": "(1)",
+      "texto": "<strong>PASCOA</strong> — Era a festa mais solene dos judeus, que se celebrava em memória da libertação da escravidão do Egito, em que se comia o cordeiro pascal, figura de Jesus Cristo. Era a festa mais popular e a que inaugurava o ano religioso."
     },
     "fn26_2": {
-      "rotulo": "2",
-      "texto": "OS PRÍNCIPES DOS SACERDOTES — Os chefes das vinte e quatro famílias sacerdotais.<br><br>CAIFÁS — Chamava-se também José. Foi nomeado sumo sacerdote pelo procurador romano Valério Grato, no ano 27 da nossa era, em lugar de Simão, filho de Camit. Exerceu as suas funções enquanto Pilatos esteve na Judéia, sendo deposto no ano 36 pelo procônsul Vitelino, e substituído por Jônatas, filho do pontífice Ananus ou Anás."
+      "rotulo": "(2)",
+      "texto": "<strong>OS PRÍNCIPES DOS SACERDOTES</strong> — Os chefes das vinte e quatro famílias sacerdotais.<br><br><strong>CAIFÁS</strong> — Chamava-se também José. Foi nomeado sumo sacerdote pelo procurador romano Valério Grato, no ano 27 da nossa era, em lugar de Simão, filho de Camit. Exerceu as suas funções enquanto Pilatos esteve na Judéia, sendo deposto no ano 36 pelo procônsul Vitelino, e substituído por Jônatas, filho do pontífice Ananus ou Anás."
     },
     "fn26_3": {
-      "rotulo": "3",
-      "texto": "SIMÃO O LEPROSO — Isto é, que tinha sido leproso."
+      "rotulo": "(3)",
+      "texto": "<strong>SIMÃO O LEPROSO</strong> — Isto é, que tinha sido leproso."
     },
     "fn26_4": {
-      "rotulo": "4",
-      "texto": "UMA MULHER — É um dos pontos mais curiosos da exegese do Novo Testamento. Esta mulher, Maria Madalena, Maria irmã de Marta, e a pecadora de S. Lucas, são uma e a mesma pessoa, ou entidades distintas? Esta questão suscitou as mais sérias controvérsias entre os exegetas e principalmente entre os franceses. Em 1516, Jacques Lefevre d'Etaples pôs a questão nestes têrmos: São três personalidades diferentes, que a Igreja confunde na sua liturgia sob uma única designação, Maria Madalena, fundando-se na autoridade de Origenes, S. João Crisóstomo, etc. Êste livro, como é de supor, levantou grande celeuma, e o célebre bispo de Rochester, João Fischer, refutou-o vitoriosamente, e seu livro De unica Madalena. Igual parecer seguiu o autor espanhol Scocco, e a Universidade de Paris, então a alma mater, emitiu igual opinião. No fim do século décimo sétimo recomeçou a polémica, a propósito da revisão do breviário parisiense. Não cabe nesta nota historiar desenvolvidamente êste importante controvérsia em que entraram os melhores teólogos da época. Hoje, no campo da teologia ortodoxa, a questão perdeu o seu interêsse, pois é assente entre os teólogos que não há distinção a fazer entre a pecadora, de que fala Lc 7, 37, Maria Madalena, Maria, irmã de Marta, e Maria de Betânia. Esta opinião é sòlidamente fundada. Com efeito: 1.º Tal é a opinião dos doutores e mais antigos Padres da Igreja, que com esta orientação dirigiram a liturgia antiga. 2.º Seria possível, se se tratasse de pessoas diferentes, que os Apóstolos não instruíssem sôbre essas os primeiros fiéis? 3.º S. João fala da conversão da pecadora aos pés de Jesus, que enxergara em casa de Simão, e quando se refere a Maria, irmã de Lázaro, diz que é aquela que enxugou os pés do Salvador com seus cabelos. Só se pode pensar por esta descrição na pecadora convertida em casa de Simão. De mais não há razão nenhuma séria em favor da opinião contrária. A mesma pessoa poderia em diferentes ocasiões encontrar-se na Galiléia, em casa de Simão, ter possuído casa em Magdala, e vir para junto de sua irmã na Betânia. No capítulo 20 de S. João, onde se trata de Santa Maria Madalena, vê-se que o Evangelista chama-lhe indiferntemente Maria e Maria Madalena, o que indica que se referiam ambos os nomes à mesma pessoa, a irmã de Marta. Aproximando tôdas as referências que se encontram nos documentos evangélicos, relativos à pecadora, a Maria de Betânia e a Maria Madalena, vê-se que se fundem harmonicamente na unidade dum tipo único. Sempre, nos diversos lugares bíblicos aparece a mesma mulher; alma ardente, sincera, subjugada pelo arrependimento, elevada no amor, cheia de zêlo, de fé e de ternura. É o ideal das convertidas. A tradição acerca da identidade da pecadora, de Maria de Betânia, Maria Madalena, irmã de Marta, é antiga, universal e perpétua entre gregos e latinos. Desde o segundo século, S. Clemente de Alexandria, Teólogo, 3, 8, se professou esta doutrina. Tertuliano De pudicitia, 2, Eusébio de Cesaréia, Canon, Evang. S. Efrem. t. 3, p. 390, edit. Migne, S. Jerônimo e S. Agostinho defendem-na brilhantemente. Daí para diante poderíamos citar S. Gregório, S. Isidoro de Sevilha, o Veneravel Beda, Rabán Maur, Odon de Cluny, S. Pedro Damião, Hugo e S. Vitor, S. Bernardo, S. Boaventura, S. Tomás, o nosso Schetino, S. Vicente de Ferrer, Gerson, etc. Dos modernos o Padre Didon, Kranenbauer, Baouez, Vigouroux, etc."
+      "rotulo": "(4)",
+      "texto": "<strong>UMA MULHER</strong> — É um dos pontos mais curiosos da exegese do Novo Testamento. Esta mulher, Maria Madalena, Maria irmã de Marta, e a pecadora de S. Lucas, são uma e a mesma pessoa, ou entidades distintas? Esta questão suscitou as mais sérias controvérsias entre os exegetas e principalmente entre os franceses. Em 1516, Jacques Lefevre d'Etaples pôs a questão nestes têrmos: São três personalidades diferentes, que a Igreja confunde na sua liturgia sob uma única designação, Maria Madalena, fundando-se na autoridade de Origenes, S. João Crisóstomo, etc. Êste livro, como é de supor, levantou grande celeuma, e o célebre bispo de Rochester, João Fischer, refutou-o vitoriosamente, em seu livro <strong>De única Madalena</strong>. Igual parecer seguiu o autor espanhol Socco, e a Universidade de Paris, então a <strong>alma mater</strong>, emitiu igual opinião. No fim do século décimo sétimo recomeçou a polêmica, a propósito da revisão do breviario parisiense. Não cabe nesta nota historiar desenvolvidamente esta importante controvérsia em que entraram os melhores teólogos da época. Hoje, no campo da teologia ortodoxa, a questão perdeu o seu interêsse, pois é assente entre os teólogos que não há distinção a fazer entre a pecadora de que fala Lc 7, 37, Maria Madalena, Maria, irmã de Marta, e Maria de Betânia. Esta opinião é sòlidamente fundada. Com efeito: 1.º Tal é a opinião dos doutores e mais antigos Padres da Igreja, que com esta orientação dirigiram a liturgia antiga. 2.º Seria possível, se se tratasse de pessoas diferentes, que os Apóstolos não instruíssem sôbre essas os primeiros fieis? 3.º S. João fala da conversão da pecadora aos pés de Jesus, que enxergara em casa de Simão, e quando se refere a Maria, irmã de Lázaro, diz que é aquela que enxugou os pés do Salvador com seus cabelos. Só se pode pensar por esta descrição na pecadora convertida em casa de Simão. De mais não há razão nenhuma séria em favor da opinião contrária. A mesma pessoa poderia em diferentes ocasiões encontrar-se na Galiléia, em casa de Simão, ter possuido casa em Magdala, e vir para junto de sua irmã na Betânia. No capítulo 20 de S. João, onde se trata de Santa Maria Madalena, vê-se que o Evangelista chama-lhe indiferentemente Maria e Maria Madalena, o que indica que se referiam ambos os nomes à mesma pessoa, a irmã de Marta. Aproximando tôdas as referências que se encontram nos documentos evangélicos, relativos à pecadora, a Maria de Betânia e a Maria Madalena, vê-se que se fundem harmônicamente na unidade dum tipo único. Sempre, nos diversos lugares bíblicos, aparece a mesma mulher; alma ardente, sincera, subjugada pelo arrependimento, elevada no amor, cheia de zêlo, de fé e de ternura. É o ideal das convertidas. A tradição acerca da identidade da pecadora, de Maria de Betânia, Maria Madalena, irmã de Marta, é antiga, universal e perpétua entre gregos e latinos. Desde o segundo século, S. Clemente de Alexandria, Peólogo, 3, 8, se professou esta doutrina. Tertuliano <strong>De pudicitia</strong>, 2, Eusébio de Cesaréia, <strong>Canon, Evang.</strong> S. Efrem. t. 3, p. 390, edit. Migne, S. Jerônimo e S. Agostinho defendem-na brilhantemente. Daí para diante poderíamos citar S. Gregório, S. Izidoro de Sevilha, o Venerável Beda, Raban Maur, Odon de Cluny, S. Pedro Damião, Hugo e S. Vitor, S. Bernardo, S. Boaventura, S. Tomás, o nosso Schetinio, S. Vicente de Ferrer, Gerson, etc. Dos modernos o Padre Didon, Knabenbauer, Baouez, Vigouroux, etc."
     },
     "fn26_5": {
-      "rotulo": "5",
-      "texto": "ENTÃO — Isto é, depois de se haverem congregado em casa de Caifás os príncipes dos sacerdotes, os escribas e os anciãos, para deliberarem sôbre os meios que haviam de tomar para prenderem ao Senhor."
+      "rotulo": "(5)",
+      "texto": "<strong>ENTÃO</strong> — Isto é, depois de se haverem congregado em casa de Caifás os príncipes dos sacerdotes, os escribas e os anciãos, para deliberarem sôbre os meios que haviam de tomar para prenderem ao Senhor."
     },
     "fn26_6": {
-      "rotulo": "6",
-      "texto": "LHE ASSINARAM TRINTA MOEDAS DE PRATA — Isto é: quasi oito mil réis da nossa moeda. Era o preço de um escravo."
+      "rotulo": "(6)",
+      "texto": "<strong>LHE ASSINARAM TRINTA MOEDAS DE PRATA</strong> — Isto é: quasi oito mil réis da nossa moeda. Era o preço de um escravo."
     },
     "fn26_7": {
-      "rotulo": "7",
-      "texto": "EM QUE SE COMIAM OS PÃES ASMOS — Que eram sete dias, como lemos no Dt 16, 3, e começavam no dia quinze do mês da Páscoa, como é expresso nas antiguidades de José, livro 3, cap. 10. O qual dia quinze se começava a contar desde a sua véspera."
+      "rotulo": "(7)",
+      "texto": "<strong>EM QUE SE COMIAM OS PÃES ASMOS</strong> — Que eram sete dias, como lemos no Dt 16, 3, e começavam no dia quinze do mês da Páscoa, como é expresso nas antiguidades de José, livro 3, cap. 10. O qual dia quinze se começava a contar desde a sua véspera."
     },
     "fn26_8": {
-      "rotulo": "8",
-      "texto": "A CASA DE UM TAL — É muito provável que Cristo o nomeou, mas o evangelista não julgou necessário exprimi-lo. Cfr. Mc 14, 15."
+      "rotulo": "(8)",
+      "texto": "<strong>A CASA DE UM TAL</strong> — E’ muito provável que Cristo o nomeou, mas o evangelista não julgou necessário exprimi-lo. Cfr. Mc 14, 15."
     },
     "fn26_9": {
-      "rotulo": "9",
-      "texto": "A MÃO NO PRATO — Em grego Trubilion, prato enorme. No Oriente desconhecem-se os pratos pequenos; cada um come da travessa, como nós lhe chamaríamos, servindo-se do auxílio do pão, que substitui a colher. Estas palavras não determinavam explicitamente o traidor, apenas indicavam que um havia de cometer a traição."
+      "rotulo": "(9)",
+      "texto": "<strong>A MÃO NO PRATO</strong> — Em grego <strong>Trubilion</strong> prato enorme. No Oriente desconhecem-se os pratos pequenos; cada um come da travessa, como nós lhe chamaríamos, servindo-se do auxílio do pão, que substitui a colher. Estas palavras não determinavam explicitamente o traidor, apenas indicavam que um havia de cometer a traição."
     },
     "fn26_10": {
-      "rotulo": "10",
-      "texto": "ÊSTE É O MEU CORPO — Cumpre notar bem no sentido destas palavras, Jesus não diz: Isto é a figura do meu corpo; nem aqui, ou com isto, está o meu corpo, mas absolutamente: Êste é o meu corpo, o que implica claramente a transubstanciação."
+      "rotulo": "(10)",
+      "texto": "<strong>ÊSTE É O MEU CORPO</strong> — Cumpre notar bem no sentido destas palavras, Jesus não diz: Isto é a figura do meu corpo; nem aqui, ou com isto, está o meu corpo, mas absolutamente: <strong>Êste é o meu corpo</strong>, o que implica claramente a transubstanciação."
     },
     "fn26_11": {
-      "rotulo": "11",
-      "texto": "BEBEI DÊLE TODOS — Isto foi dito só aos apóstolos, que estavam todos presentes, mas não impôs aos fiéis o cumprimento de igual preceito. Aos apóstolos conferia-lhes o poder de consagrar, oferecer e administrar êste sacramento, pois no mesmo instante acrescentou: Fazei isto em minha memória!"
+      "rotulo": "(11)",
+      "texto": "<strong>BEBEI DÊLE TODOS</strong> — Isto foi dito só aos apóstolos, que estavam todos presentes, mas não impôs aos fieis o cumprimento de igual preceito. Aos apóstolos conferia-lhes o poder de consagrar, oferecer e administrar êste sacramento, pois no mesmo instante acrescentou: Fazei isto em minha memória!"
     },
     "fn26_12": {
-      "rotulo": "12",
-      "texto": "QUE SERÁ DERRAMADO — O texto grego tem no presente, que há derramado; e assim traduziu Amelote, tanto aqui em S. Mateus, como em S. Marcos, e em S. Lucas."
+      "rotulo": "(12)",
+      "texto": "<strong>QUE SERÁ DERRAMADO</strong> — O texto grego tem no presente, que há derramado; e assim traduziu Amelote, tanto aqui em S. Mateus, como em S. Marcos, e em S. Lucas."
     },
     "fn26_13": {
-      "rotulo": "13",
-      "texto": "DÊSTE FRUTO DA VIDE — Como estas palavras parecem denotar o cálice não consagrado, são alguns expositores de parecer que as dissera Cristo, não depois da consagração do seu corpo e sangue, mas antes de tal consagração, o que os teólogos do Pôrto Real na sua Concórdia dos quatro Evangelistas provam com o texto de Lc 22, 17."
+      "rotulo": "(13)",
+      "texto": "<strong>DÊSTE FRUTO DA VIDE</strong> — Como estas palavras parecem denotar o cálice não consagrado, são alguns expositores de parecer que as dissera Cristo, não depois da consagração do seu corpo e sangue, mas antes de tal consagração, o que os teólogos do Porto Real na sua Concórdia dos quatro Evangelistas, provam com o texto de <strong>Lc 22, 17</strong>."
     },
     "fn26_14": {
-      "rotulo": "14",
-      "texto": "CANTADO O HINO — Isto é, segundo uns, depois do canto dos Sl 112, 117, consagrados nos cerimoniais judaicos para a ceia pascal; segundo outros, após um cântico expressamente composto para a ocasião por Jesus Cristo. Como Jesus e os Apóstolos obedeciam às prescrições legais a primeira opinião é a mais provável."
+      "rotulo": "(14)",
+      "texto": "<strong>CANTADO O HINO</strong> — Isto é, segundo uns, depois do canto dos Sl 112, 117, consagrados nos cerimoniais judaicos para a ceia pascal; segundo outros, após um cântico expressamente composto para a ocasião por Jesus Cristo. Como Jesus e os Apóstolos obedeciam às prescrições legais a primeira opinião é a mais provável."
     },
     "fn26_15": {
-      "rotulo": "15",
-      "texto": "GETSÊMANE — Na margem, e quase junto à torrente de Cedron, a este de Jerusalém, está o Getsêmane ou Jardim das Oliveiras. Ainda aí se vê a gruta de suor de sangue. É uma cavidade irregular, profunda e alta, dividida em duas partes que comunicam por uma espécie de pórtico subterrâneo, onde depois se erigiram altares. O horto é rodeado por um pequeno muro de pedra solta, e oito oliveiras plantadas a pequena distância assombreiam-no totalmente. Essas oliveiras são enormes, o que fez dizer a Lamartine: Ces oliviers sont au nombre des plus grands arbres que j'ai jamais rencontres."
+      "rotulo": "(15)",
+      "texto": "<strong>GETSÊMANE</strong> — Na margem, e quase junto à torrente de Cedron, a este de Jerusalém, está o Getsêmane ou Jardim das Oliveiras. Ainda aí se vê a gruta de suor de sangue. E’ uma cavidade irregular, profunda e alta, dividida em duas partes que comunicam por uma espécie de pórtico subterrâneo, onde depois se erigiram altares. O horto é rodeado por um pequeno muro de pedra solta, e oito oliveiras plantadas a pequena distância assombreiam-no totalmente. Essas oliveiras são enormes, o que fez dizer a Lamartine: <strong>Ces oliviers sont au nombre des plus grands arbres que j'ai jamais rencontrés.</strong>"
     },
     "fn26_16": {
-      "rotulo": "16",
-      "texto": "PASSE DE MIM ESTE CÁLICE — O Senhor pedindo que êste cálice passasse dele, se era possível, quis representar o quanto era fraca a natureza humana; e acrescentando: todavia não se faça nisto a minha vontade, mas sim a tua, nos deu exemplo daquela fortaleza com que havemos de seguir a Deus, ainda quando a natureza se oponha, e faça esforços em contrário, S. João Crisóstomo. Parece que o Senhor quis como abandonar-se a si mesmo, dando lugar à maior tristeza e aflição que se conheceu jamais. Considerava por uma parte a traição de Judas, a negação de S. Pedro, o escândalo dos Apóstolos, a reprovação do povo dos judeus, e a funesta ruína de Jerusalém; e por outra, viu que ia a entrar em um mar de penas, e de amarguras, onde estava vendo uma profundidade e extensão quase infinita. Vivamente se lhe representavam todos os pecados de todos os homens, e sobretudo a ingratidão daquele povo, que havia escolhido entre tôdas as nações, e os sacrilégios ainda mais sensíveis de uma infinidade de cristãos, que profanando a santidade da sua profissão, não se aproveitam do preço inestimável do seu sangue. Esta tristeza foi tão profunda, que houvera acabado com a sua vida, se o mesmo Senhor o houvesse permitido. — Santo Hilário, S. João Crisóstomo e S. Jerônimo."
+      "rotulo": "(16)",
+      "texto": "<strong>PASSE DE MIM ESTE CÁLICE</strong> — O Senhor pedindo que este cálice passasse dele, se era possível, quis representar o quanto era fraca a natureza humana; e acrescentando: todavia não se faça nisto a minha vontade, mas sim a tua, nos deu exemplo daquela fortaleza com que havemos de seguir a Deus, ainda quando a natureza se oponha, e faça esforços em contrário, <strong>S. João Crisóstomo.</strong> Parece que o Senhor quis como abandonar-se a si mesmo, dando lugar à maior tristeza e aflição que se conheceu jamais. Considerava por uma parte a traição de Judas, a negação de S. Pedro, o escândalo dos Apóstolos, a reprovação do povo dos judeus, e a funesta ruína de Jerusalém; e por outra, viu que ia a entrar em um mar de penas, e de amarguras, onde estava vendo uma profundidade e extensão quase infinita. Vivamente se lhe representavam todos os pecados de todos os homens, e sobretudo a ingratidão daquele povo, que havia escolhido entre tôdas as nações, e os sacrilégios ainda mais sensíveis de uma infinidade de cristãos, que profanando a santidade da sua profissão, não se aproveitam do preço inestimável do seu sangue. Esta tristeza foi tão profunda, que houvera acabado com a sua vida, se o mesmo Senhor o houvesse permitido. — <strong>Santo Hilário, S. João Crisóstomo e S. Jerônimo.</strong>"
     },
     "fn26_17": {
-      "rotulo": "17",
-      "texto": "UMA HORA — Daqui se vê que a sua oração havia durado uma hora com pouca diferença."
+      "rotulo": "(17)",
+      "texto": "<strong>UMA HORA</strong> — Daqui se vê que a sua oração havia durado uma hora com pouca diferença."
     },
     "fn26_18": {
-      "rotulo": "18",
-      "texto": "E PELOS ANCIÃOS DO POVO — S. Lucas nos diz, 22, 52, que acompanhavam também a esta vil tropa alguns sacerdotes. Judas ia adiante algum tanto apartado do resto da gente, para dar sem dúvida menos que suspeitar a Jesus Cristo e aos seus Apóstolos da sua má vontade, e por esta mesma razão chegou a saudá-lo, e a osculá-lo como amigo, seguindo o costume dos judeus."
+      "rotulo": "(18)",
+      "texto": "<strong>E PELOS ANCIÃOS DO POVO</strong> — S. Lucas nos diz, 22, 52, que acompanhavam também a esta vil tropa alguns sacerdotes. Judas ia adiante algum tanto apartado do resto da gente, para dar sem dúvida menos que suspeitar a Jesus Cristo, e aos seus Apóstolos, da sua má vontade, e por esta mesma razão chegou a saudá-lo, e a osculá-lo como amigo, seguindo o costume dos judeus."
     },
     "fn26_19": {
-      "rotulo": "19",
-      "texto": "AMIGO, A QUE VIESTE? — As palavras cheias de suavidade, amor e doçura, que disse o Senhor a Judas, podê-lo-iam fazer cair em si, a não ser a sua obstinação. Ao mesmo tempo nos ensinam a amar aos nossos inimigos, ainda àqueles mesmos que sabemos que têm vontade de empregar todo o seu furor contra nós outros. — Santo Hilário."
+      "rotulo": "(19)",
+      "texto": "<strong>AMIGO, A QUE VIESTE?</strong> — As palavras cheias de suavidade, amor e doçura, que disse o Senhor a Judas, podê-lo-iam fazer cair em si, a não ser a sua obstinação. Ao mesmo tempo nos ensinam a amar aos nossos inimigos, ainda àqueles mesmos que sabemos que têm vontade de empregar todo o seu furor contra nós outros. — <strong>Santo Hilário.</strong>"
     },
     "fn26_20": {
-      "rotulo": "20",
-      "texto": "E SENÃO QUANDO UM DOS QUE ESTAVAM COM JESUS — Foi S. Pedro, como consta do Evangelho de S. João 18, 10, o que feriu, e o ferido Malco."
+      "rotulo": "(20)",
+      "texto": "<strong>E SENÃO QUANDO UNS DOS QUE ESTAVAM COM JESUS</strong> — Foi S. Pedro, como consta do Evangelho de S. João 18, 10, o que feriu, e o ferido Malco."
     },
     "fn26_21": {
-      "rotulo": "21",
-      "texto": "ENTÃO LHE DISSE JESUS — Êste golpe feriu o coração de Jesus Cristo. Todo o cristão ficou desarmado na pessoa de Pedro quando se trata de padecer e sofrer pela causa de Deus. — Amelote."
+      "rotulo": "(21)",
+      "texto": "<strong>ENTÃO LHE DISSE JESUS</strong> — Este golpe feriu o coração de Jesus Cristo. Todo o cristão ficou desarmado na pessoa de Pedro quando se trata de padecer e sofrer pela causa de Deus. — <strong>Amelote.</strong>"
     },
     "fn26_22": {
-      "rotulo": "22",
-      "texto": "QUE ASSIM DEVE SUCEDER? — Êle se ofereceu em sacrifício, porque quis, e sem abrir a sua bôca. Êle será conduzido como uma ovelha, para ser crucificado. Is 53, 7."
+      "rotulo": "(22)",
+      "texto": "<strong>QUE ASSIM DEVE SUCEDER?</strong> — Êle se ofereceu em sacrifício, porque quis, e sem abrir a sua bôca. Êle será conduzido como uma ovelha, para ser crucificado. Is 53, 7."
     },
     "fn26_23": {
-      "rotulo": "23",
-      "texto": "E FUGIRAM — Nisto veio a parar tôda a valentia dos Apóstolos, que se ofereceram a morrer com o Senhor. Aqui se viu cumprida a profecia de Zac 13, 7, que se acha no verso 31 dêste mesmo capítulo."
+      "rotulo": "(23)",
+      "texto": "<strong>E FUGIRAM</strong> — Nisto veio a parar tôda a valentia dos Apóstolos, que se ofereceram a morrer com o Senhor. Aqui se viu cumprida a profecia de Zac 13, 7, que se acha no verso 1 deste mesmo capítulo."
     },
     "fn26_24": {
-      "rotulo": "24",
-      "texto": "O LEVARAM À CASA DE CAIFÁS — Isto foi pouco antes da meia-noite, porque o galo cantou a primeira vez, quando o Senhor estava já em casa de Caifás. Êste havia comprado a Herodes por uma grande soma de dinheiro o Pontificado daquele ano, S. Jerônimo. Pela narração mais extensa, que se acha em Jo 18, 13, se conhece claramente que levaram a Jesus primeiro à casa de Anás, sogro de Caifás, e daí à casa de Caifás. Santo Tomás diz que ambos se ajuntaram no palácio de Anás."
+      "rotulo": "(24)",
+      "texto": "<strong>O LEVARAM À CASA DE CAIFÁS</strong> — Isto foi pouco antes da meia-noite, porque o galo cantou a primeira vez, quando o Senhor estava já em casa de Caifás. Êste havia comprado a Herodes por uma grande soma de dinheiro o Pontificado daquele ano, S. Jerônimo. Pela narração mais extensa, que se acha em Jo 18, 13, se conhece claramente que levaram a Jesus primeiro à casa de Anás, sogra de Caifás, e daí à casa de Caifás. Santo Tomás diz que ambos se ajuntaram no palácio de Anás."
     },
     "fn26_25": {
-      "rotulo": "25",
-      "texto": "E PEDRO O IA SEGUINDO DE LONGE — S. Pedro fugiu primeiro como os outros; porém caindo um pouco em si, e lembrando-se sem dúvida dos seus protestos, envergonhado voltou passos atrás e começou a seguir Jesus, bem que de longe, como afirmam os Evangelistas; e porque o seu coração, diz S. Jerônimo, se ia apartando de seu mestre, estando já mui perto de o negar. Mas fosse por algum resquício de amor, que ainda ardia no seu coração, ou por curiosidade de ver o fim de tôda esta cena, teve valor para seguir, para entrar no mesmo palácio de Caifás, e ainda para estar ali com muito descanso."
+      "rotulo": "(25)",
+      "texto": "<strong>E PEDRO O IA SEGUINDO DE LONGE</strong> — S. Pedro fugiu primeiro como os outros; porém caindo um pouco em si, e lembrando-se sem dúvida dos seus protestos, envergonhado voltou passos atrás e começou a seguir Jesus, bem que de longe, como afirmam os Evangelistas; e porque o seu coração, diz S. Jerônimo, se ia apartando de seu mestre, estando já mui perto de o negar. Mas fosse por algum resquício de amor, que ainda ardia no seu coração, ou por curiosidade de ver o fim de tôda esta cena, teve valor para seguir, para entrar no mesmo palacio de Caifás, e ainda para estar ali com muito descanso."
     },
     "fn26_26": {
-      "rotulo": "26",
-      "texto": "TODO O CONSELHO — É o sanedrim. O sanedrim, que é muitas vêzes designado nas Escrituras pela perífrase — os príncipes dos sacerdotes, os escribas, os anciãos, era o conselho ou tribunal supremo dos judeus. Compunha-se de setenta e dois membros, presididos pelo sumo sacerdote; os vinte e quatro chefes das famílias sacerdotais representavam o elemento sacerdotal; os escribas, a ciência jurídica; os anciãos o resto de Israel. Os judeus faziam remontar a origem do sanedrim aos tempos de Moisés, mas a constituição que tinha no tempo de Jesus Cristo data do fim do cativeiro. No tempo de Pilatos o sanedrim julgava as causas graves, tinha direito de proferir a sentença de morte, que só podia ser executada depois da confirmação do procurador romano."
+      "rotulo": "(26)",
+      "texto": "<strong>TODO O CONSELHO</strong> — É o sanedrim. O sanedrim, que é muitas vêzes designado nas Escrituras pela perífrase — <strong>os príncipes dos sacerdotes</strong>, os escribas, os anciãos, era o conselho ou tribunal supremo dos judeus. Compunha-se de setenta e dois membros, presididos pelo sumo sacerdote; os vinte e quatro chefes das famílias sacerdotais representavam o elemento sacerdotal; os escribas, a ciência jurídica; os anciãos o resto de Israel. Os judeus faziam remontar a origem do sanedrim aos tempos de Moisés, mas a constituição que tinha no tempo de Jesus Cristo data do fim do cativeiro. No tempo de Pilatos o sanedrim julgava as causas graves, tinha direito de proferir a sentença de morte, que só podia ser executada depois da confirmação do procurador romano."
     },
     "fn26_27": {
-      "rotulo": "27",
-      "texto": "MAS NÃO O ACHARAM — Porque ainda que foram muitos os que vieram com ânimo de jurar falso, não eram suficientes os depoimentos, porque uns aos outros se destruíam, como dá a entender Mc 14, 56. Aqui se verificou aquilo do Sl 63, 7. Scrutati sunt iniquitates: defecerunt scrutantes scrutinio. E também o lugar do Sl 26, 12. Insurrexerunt in me testes iniqui, etc: mentita est iniquitas sibi. — Pereira."
+      "rotulo": "(27)",
+      "texto": "<strong>MAS NÃO O ACHARAM</strong> — Porque ainda que foram muitos os que vieram com ânimo de jurar falso, não eram suficientes os depoimentos, porque uns aos outros se destruíam, como dá a entender Mc 14, 56. Aqui se verificou aquilo do Sl 63, 7. <strong>Scrutati sunt iniquitates: defecerunt scrutantes scrutinio.</strong> E também o lugar do Sl 26, 12. <strong>Insurrexerunt in me testes iniqui, etc: mentita est iniquititas sibi — Pereira.</strong>"
     },
     "fn26_28": {
-      "rotulo": "28",
-      "texto": "E REEDIFICÁ-LO EM TRÊS DIAS — Esta expressão está mais determinada no texto grego, que diz: te per tres dies. Jesus Cristo, falando do seu próprio corpo, ao qual chamava templo, depois de haver dito aos judeus: Destruí êste templo, acrescentou: E eu o restabelecerei; ou segundo a fôrça do texto sagrado, eu o levantarei, ou também, eu o ressuscitarei. Mas os judeus alteraram as palavras, e aplicando-as ao templo material, declararam que havia dito, que em três dias o tornaria a fabricar. Dêste modo, acrescentando e mudando alguma coisa, procuravam dar alguma côr de verdade e de justiça à injusta acusação que formavam contra o Salvador. — S. Jerônimo, S. João Crisóstomo e S. Tomás."
+      "rotulo": "(28)",
+      "texto": "<strong>E REEDIFICÁ-LO EM TRÊS DIAS</strong> — Esta expressão está mais determinada no texto grego, que diz: <strong>te per tres dies.</strong> Jesus Cristo, falando do seu próprio corpo, ao qual chamava templo, depois de haver dito aos judeus: Destruí êste templo, acrescentou: E eu o restabelecerei; ou segundo a fôrça do texto sagrado, eu o levantarei, ou também, eu o ressuscitarei. Mas os judeus alteraram as palavras, e aplicando-as ao tempo material, declararam que haviam dito, que em três dias o tornaria a fabricar. Dêste modo, acrescentando, e mudando alguma coisa, procuravam dar alguma côr de verdade e de justiça à injusta acusação que formavam contra o Salvador. — <strong>S. Jerônimo, S. João Crisóstomo e S. Tomás.</strong>"
     },
     "fn26_29": {
-      "rotulo": "29",
-      "texto": "TU O DISSESTE — Jesus, que na sua vida pública, tão modesto se apresentara sempre, embora sempre se tivesse afirmado Filho de Deus, interpelado agora pelo sumo sacerdote, e convencido que a sua resposta implicaria a sua sentença de morte, não hesitou em quebrar o silêncio, rendendo à verdade um testemunho supremo e solene: Tu o disseste! Esta declaração reune tôda a sua doutrina acêrca da sua própria pessoa e da sua obra, e relembrava aos juizes o que mais os podia impressionar: a participação do Filho do homem do próprio poderio de Deus — a sua verdadeira divindade. O acusado elevava-se até à altura de Deus, e anunciando a sua volta sôbre as nuvens, significava aos seus juizes que êles deveriam comparecer diante de seu tribunal, onde, Êle, revestido de majestade divina, os julgaria."
+      "rotulo": "(29)",
+      "texto": "<strong>TU O DISSESTE</strong> — Jesus, que na sua vida pública, tão modesto se apresentara sempre, embora sempre se tivesse afirmado Filho de Deus, interpelado agora pelo sumo sacerdote, e convencido que a sua resposta implicaria a sua sentença de morte, não hesitou em quebrar o silêncio, rendendo à verdade um testemundo supremo e solene: <strong>Tu o disseste!</strong> Esta declaração reune tôda a sua doutrina acêrca da sua própria pessoa e da sua obra, e relembrava aos juizes o que mais os podia impressionar: a participação do Filho do homem do próprio poderio de Deus — a sua verdadeira divindade. O acusado elevava-se até à altura de Deus, e anunciando a sua volta sôbre as nuvens, significava aos seus juizes que êles deveriam comparecer diante de seu tribunal, onde, Êle, revestido de majestade divina, os julgaria."
     },
     "fn26_30": {
-      "rotulo": "30",
-      "texto": "É RÉU DE MORTE — Não foi longa a deliberação. Em breve estava proferida a sentença. Nem uma voz se ergueu a defender a Jesus. Não se sabe ao certo se José de Arimatéia, que tinha assento no sinédrio, estava então presente; no caso afirmativo o seu silêncio explica-se pela impossibilidade de conseguir resultado favorável. Esta sentença só pode ter como causa o ódio que cegava os juizes. O poder tirânico que perseguia Jesus exigia a sua morte; e sôbre um texto de lei, desarrazoadamente aplicado, que vão firmar a sua sentença. O blasfemador, diz o Lev 24, 16, será exterminado; ora, raciocinaram, atribuir-se a glória incomunicável de Deus é a maior das blasfêmias; Jesus é um blasfemo. Mas Jesus dissera-se o Messias, o Messias é o filho de Deus, o dever do sanedrim era proceder oficialmente ao exame dos títulos messiânicos invocados por Aquele que êles arrastaram ao seu tribunal. O sanedrim não o fez; violou a justiça. O interrogatório terminou ainda noite cerrada. Ouve-se então a palavra final contra Jesus — é digno de morte — Inicia-se então uma cena horrível. Nunca o pior dos criminosos fôra tratado como Jesus no palácio de Caifás."
+      "rotulo": "(30)",
+      "texto": "<strong>É RÉU DE MORTE</strong> — Não foi longa a deliberação. Em breve estava proferida a sentença. Nem uma voz se ergueu a defender a Jesus. Não se sabe ao certo se José de Arimatéia, que tinha assento no sinédrio, estava então presente; no caso afirmativo o seu silêncio explica-se pela impossibilidade de conseguir resultado favorável. Esta sentença só pode ter como causa o ódio que cegava os juizes. O poder tirânico que perseguia Jesus exigia a sua morte; é sôbre um texto de lei, desarrazoadamente aplicado, que vão firmar a sua sentença. O blasfemador, diz o Lev 24, 16, será exterminado; ora, raciocinaram, atribuir-se a glória incomunicável de Deus é a maior das blasfemias, Jesus é um blasfemo. Mas Jesus dissera-se o Messias, o Messias é o filho de Deus, o dever do sanedrim era proceder oficialmente ao exame dos títulos messiânicos invocados por Aquele que êles arrastaram ao seu tribunal. O sanedrim não o fez; violou a justiça. O interrogatório terminou ainda noite cerrada. Ouve-se então a palavra final contra Jesus — é digno de morte — Inicia-se então uma cena horrível. Nunca o pior dos criminosos fôra tratado como Jesus no palácio de Caifás."
     },
     "fn26_31": {
-      "rotulo": "31",
-      "texto": "E OUTROS LHE DERAM BOFETADAS — Então se viu como os sacerdotes cobriram de salivas aquele rosto, que apareceu aos apóstolos tão brilhante como o sol, no dia da sua transfiguração; viu-se como uns vis servos, soldados, descarregavam bofetadas sôbre o sagrado rosto do supremo Senhor dos homens, e dos anjos; viu-se enfim como tudo o que havia maior, e mais respeitável no ministério da religião e no govêrno do estado estava confundido, e de mistura com o povo mais baixo, para conspirarem juntos, e animados do mesmo furor, com os mais horríveis desprezos, contra aquêle de quem só haviam recebido benefícios. E porquanto o Salvador havia declarado, que êle era o Cristo, e por conseguinte aquele profeta por excelência, que o Senhor em outro tempo havia prometido levantar no meio do seu povo, para que escutassem a sua voz, Dt 18, 15-18, o insultaram por êste duplicado motivo, e vendando-lhe os olhos, a cada golpe que lhe davam, lhe diziam: Cristo, adivinha-nos quem é o que te deu."
+      "rotulo": "(31)",
+      "texto": "<strong>E OUTROS LHE DERAM BOFETADAS</strong> — Então se viu como os sacerdotes cobriram de salivas aquele rosto, que apareceu aos apóstolos tão brilhante como o sol, no dia da sua transfiguração; viu-se como uns vis servos, soldados, descarregavam bofetadas sôbre o sagrado rosto do supremo Senhor dos homens, e dos anjos; viu-se enfim como tudo o que havia maior, e mais respeitável no ministério da religião e no govêrno do estado estava confundido, e de mistura com o povo mais baixo, para conspirarem juntos, e animados do mesmo furor, com os mais horríveis desprezos, contra aquele de quem só haviam recebido benefícios. E porquanto o Salvador havia declarado, que êle era o Cristo, e por conseguinte aquele profeta por excelência, que o Senhor em outro tempo havia prometido levantar no meio do seu povo, para que escutassem a sua voz, Dt 18, 15-18, o insultaram por êste duplicado motivo; e vendando-lhe os olhos, a cada golpe que lhe davam, lhe diziam: Cristo, adivinha-nos quem é o que te deu."
     },
     "fn26_32": {
-      "rotulo": "32",
-      "texto": "ÊSTE TAMBÉM ESTAVA COM JESUS — Esta criada foi a que assistia à porta e havia introduzido a Pedro, e vendo-o ao lume, lhe perguntou, como de passagem: Porventura tu também és dos discípulos dêste homem? O que depois confirmou, e disse, como se lê de S. Mateus e S. Marcos: Tu também estavas com Jesus o Galileu. Pedro negou primeiramente, e disse que não o conhecia, e logo saiu do átrio, porém não da casa."
+      "rotulo": "(32)",
+      "texto": "<strong>ESTE TAMBÉM ESTAVA COM JESUS</strong> — Esta criada foi a que assistia à porta e havia introduzido a Pedro, e vendo-o ao lume, lhe perguntou, como de passagem, segundo consta de S. Lucas: Porventura tu também és dos discípulos dêste homem? O que depois confirmou, e disse, como se vê de S. Mateus e S. Marcos: Tu também estavas com Jesus o Galileu. Pedro negou primeiramente, e disse que não o conhecia, e logo saiu do átrio, porém não da casa."
     },
     "fn26_33": {
-      "rotulo": "33",
-      "texto": "CHEGARAM-SE UNS QUE ALI ESTAVAM — Outros dos que ali estavam; e um dêles parente de Malco, conheceram que Pedro era galileu, porque a língua desta província tinha muitas palavras próprias do idioma samaritano e siríaco, as quais eram dissonantes ao ouvido dos jerosolimitanos. Isto mesmo se experimenta em quase tôdas as províncias de um reino, no qual, ainda que tôdas falem um idioma comum, cada uma tem a pronunciação diferente, ou idiotismos particulares."
+      "rotulo": "(33)",
+      "texto": "<strong>CHEGARAM-SE UNS QUE ALI ESTAVAM</strong> — Outros dos que ali estavam; e um dêles parente de Malco, conheceram que Pedro era galileu, porque a língua desta província tinha muitas palavras próprias do idioma samaritano e siríaco, as quais eram dissonantes ao ouvido dos jerosolimitanos. Isto mesmo se experimenta em quase tôdas as províncias de um reino, no qual, ainda que tôdas falem um idioma comum, cada uma tem a pronunciação diferente, ou idiotismos particulares."
     },
     "fn26_34": {
-      "rotulo": "34",
-      "texto": "CHOROU AMARGAMENTE — Lc 22, 61, diz que o Senhor voltou o rosto para olhar para Pedro. Esta vista do Senhor lhe atravessou o coração, e lhe fez conhecer o abismo em que havia caído. Pelo que, tocado de uma particular graça sua, saiu fora, e chorou o seu pecado amargamente. — Santo Agostinho."
+      "rotulo": "(34)",
+      "texto": "<strong>CHOROU AMARGAMENTE</strong> — Lc 22, 61, diz que o Senhor voltou o rosto para olhar para Pedro. Esta vista do Senhor lhe atravessou o coração, e lhe fez conhecer o abismo em que havia caido. Pelo que, tocado de uma particular graça sua, saiu fora, e chorou o seu pecado amargamente. — <strong>Santo Agostinho.</strong>"
     }
   }
 }

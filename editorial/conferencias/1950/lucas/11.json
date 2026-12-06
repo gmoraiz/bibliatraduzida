@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-10.pdf",
+      "paginas": [
+        356,
+        363
+      ],
+      "sha256": "1a7e0919496db69575ac4dafd167334d4051368837a4d2e5a91670cf20bccda6"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "E aconteceu. que estando orando"
+  },
+  "ultimo": {
+    "versiculo": 54,
+    "trecho": "alguma palavra, para o acusarem."
+  },
+  "recorte_sha256": "6cce5f40a5b187d3e7124f929e2dbdfd706a8447eab715769fd15032b7446673",
+  "observacao": "A página 356 contém também o fim de Lc 10.",
+  "ocr_sha256": "5c531e52a39d8d384f63a28439ddbe5484749d3fc425b3061d2e72f4609b5175"
+}

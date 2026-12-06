@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-10.pdf",
+      "paginas": [
+        235,
+        240
+      ],
+      "sha256": "1a7e0919496db69575ac4dafd167334d4051368837a4d2e5a91670cf20bccda6"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "E seis dias depois tomou Jesus consigo"
+  },
+  "ultimo": {
+    "versiculo": 49,
+    "trecho": "e guardai paz entre vós."
+  },
+  "recorte_sha256": "b72a830cc314fdd7fc5413691dea96d32c65dbe0c7431d11ca85c6738094eed8",
+  "observacao": "A página 240 também traz o início de Mc 10.",
+  "ocr_sha256": "c57ec256add75694b0f1dc5287bff62dae4cb32a3205f0a562ec105e2279ad4e"
+}

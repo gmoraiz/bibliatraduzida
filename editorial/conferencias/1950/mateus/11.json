@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-10.pdf",
+      "paginas": [
+        73,
+        76
+      ],
+      "sha256": "1a7e0919496db69575ac4dafd167334d4051368837a4d2e5a91670cf20bccda6"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "E aconteceu que quando Jesus acabou de dar"
+  },
+  "ultimo": {
+    "versiculo": 30,
+    "trecho": "e o meu ônus é leve."
+  },
+  "recorte_sha256": "234d64b9db9e84d091c52e4021655e541a349667d88418d2b13d7cb795bc34bc",
+  "observacao": "A p. 73 contém também o fim de Mt 10. Páginas comparadas integralmente e em sequência com o volume X. Duas leituras do sumário, dos 30 versículos e das três notas. A nota (2), na p. 75, comenta quatro topônimos. A p. 76 contém a nota (3) inteira.",
+  "ocr_sha256": "4f3d766b404aa2d3eda40dbd6b48b98534ab5db707c63bcc23e204c34137b34e"
+}

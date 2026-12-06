@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-10.pdf",
+      "paginas": [
+        206,
+        210
+      ],
+      "sha256": "1a7e0919496db69575ac4dafd167334d4051368837a4d2e5a91670cf20bccda6"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "E entrou Jesus outra ocasião na Sinagoga"
+  },
+  "ultimo": {
+    "versiculo": 35,
+    "trecho": "e minha irmã, e minha mãe."
+  },
+  "recorte_sha256": "c477a340b01a2aee6e877fbebb049bd1ef7b469e5e68cf5b3d9abaa3a9d254a8",
+  "observacao": "A página 206 também traz o final de Mc 2. A página 210 também traz o início de Mc 4. A nota (4) na página 206 e sua continuação na 207 pertencem a Mc 2:26.",
+  "ocr_sha256": "17bff6f44352843fe9673d0885cd2a51632d1fa6904fde7542dfa36c317e79c9"
+}

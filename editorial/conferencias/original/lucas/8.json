@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "nt-02.pdf",
+      "paginas": [
+        104,
+        115
+      ],
+      "sha256": "f95d451eaff14c75178e72b031626ea5304bf88ca6e1a90b9b3faaf54ac8a118"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "E Aconteceo depois, que"
+  },
+  "ultimo": {
+    "versiculo": 56,
+    "trecho": "o que se tinha passado."
+  },
+  "recorte_sha256": "9dc08d6b3b79dbea80ceccea7b47a39c0fe2b003d00ada8a03fc8893c9290921",
+  "observacao": "Tomo II do Novo Testamento, páginas físicas 104–115 (impressas 86–97). A última página contém também o início de Lucas 9.",
+  "ocr_sha256": "1c2ca60aa8fb2dc7dfa4883539fbff2a55627289bec861f72066f048ab176379"
+}

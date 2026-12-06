@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-10.pdf",
+      "paginas": [
+        147,
+        153
+      ],
+      "sha256": "1a7e0919496db69575ac4dafd167334d4051368837a4d2e5a91670cf20bccda6"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "E tendo saido Jesus do Templo"
+  },
+  "ultimo": {
+    "versiculo": 51,
+    "trecho": "Ali haverá chôro, e ranger de dentes."
+  },
+  "recorte_sha256": "bba2079e7412f12b15440d830cc0b9c49b80a0a466f7c406da979aeab984597f",
+  "observacao": "A p. 153 contém também o início de Mt 25. Páginas comparadas integralmente e em sequência com o volume X. O primeiro rodapé da p. 147, atribuído a Pereira, não exibe título nem chamada. Conservado junto ao sumário da página com rótulo editorial.",
+  "ocr_sha256": "4af25c4c9e9f5118048db96a0e6d913be8710cb8b82a728e6f1dccf86d3a1e57"
+}

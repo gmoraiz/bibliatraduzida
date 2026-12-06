@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-11.pdf",
+      "paginas": [
+        115,
+        118
+      ],
+      "sha256": "e5df3481d8f4a65acb5ae136b424fdef0505395d7c046b94c5009c7094331bba"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Eu disse-vos estas coisas"
+  },
+  "ultimo": {
+    "versiculo": 33,
+    "trecho": "Mas tende confiança, eu venci o mundo."
+  },
+  "recorte_sha256": "f975e2ab4cb5f69cb33690c38848ef54e960e6edf7203016ce98b07881bd8566",
+  "observacao": "A página 115 contém também o final de João 15.",
+  "ocr_sha256": "607bd7cf88bf1e114643342af41c7f5fe526dc6a6f3d6c3719836192187ce646"
+}

@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "nt-02.pdf",
+      "paginas": [
+        285,
+        297
+      ],
+      "sha256": "f95d451eaff14c75178e72b031626ea5304bf88ca6e1a90b9b3faaf54ac8a118"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "(a) No principio era"
+  },
+  "ultimo": {
+    "versiculo": 51,
+    "trecho": "descendo sobre o Filho do Homem."
+  },
+  "recorte_sha256": "2ae150fec29127c834c1a8c2fe508aa07d5721df4e82c9a7dce4f5f699457816",
+  "observacao": "Tomo II, folhas impressas 271–283. A última página também contém o começo de João 2.",
+  "ocr_sha256": "74359a0ce7644f9d42a3833647bc8574040758751842d0570eee504d46587c68"
+}

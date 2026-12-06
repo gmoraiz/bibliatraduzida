@@ -1,86 +1,536 @@
 {
   "num": 9,
-  "sumario": "Sara Jesus Cristo um paralítico. Declara o poder que tem de perdoar pecados. Chama a Mateus. Murmuração dos fariseus, por verem comer o Senhor com os pecadores. Cura uma mulher, que padecia um fluxo de sangue, e ressuscita uma menina. Dá vista a dois cegos, e fala a um endemoninhado mudo.",
+  "sumario": "SARA JESUS CRISTO UM PARALÍTICO. DECLARA O PODER QUE TEM DE PERDOAR PECADOS. CHAMA A MATEUS. MURMURAÇÃO DOS FARISEUS, POR VEREM COMER O SENHOR COM OS PECADORES. CURA UMA MULHER, QUE PADECIA UM FLUXO DE SANGUE, E RESSUSCITA UMA MENINA. DÁ VISTA A DOIS CEGOS, E FALA A UM ENDEMONINHADO MUDO.",
   "versiculos": [
-    { "n": 1,  "texto": "Entrando em uma barca, passou à outra banda, e foi à sua cidade.", "nota": "fn9_1" },
-    { "n": 2,  "texto": "E eis-que lhe apresentaram um paralítico, que jazia em um leito. E vendo Jesus a fé dêles, disse ao paralítico: Filho, tem confiança, perdoados te são teus pecados.", "nota": "fn9_2" },
-    { "n": 3,  "texto": "E logo alguns dos escribas disseram dentro de si: Êste blasfema." },
-    { "n": 4,  "texto": "E como visse Jesus os pensamentos dêles, disse: Por que cogitais mal nos vossos corações?" },
-    { "n": 5,  "texto": "Que coisa é mais fácil dizer: Perdoados te são teus pecados, ou dizer: Levanta-te, e anda?" },
-    { "n": 6,  "texto": "Pois para que saibais que o Filho do homem tem poder sôbre a terra de perdoar pecados, disse êle então ao paralítico: Levanta-te, toma o teu leito, e vai para tua casa." },
-    { "n": 7,  "texto": "E êle se levantou, e foi para sua casa." },
-    { "n": 8,  "texto": "E vendo isto as gentes, temeram, e glorificaram a Deus, que deu tal poder aos homens." },
-    { "n": 9,  "texto": "E passando Jesus dali, viu um homem que estava sentado no Telônio, chamado Mateus. E lhe disse: Segue-me. E levantando-se êle, o seguiu.", "nota": "fn9_3" },
-    { "n": 10, "texto": "E aconteceu que estando Jesus sentado à mesa numa casa, eis-que vindo muitos publicanos, e pecadores, se sentaram a comer com êle, e com os seus discípulos.", "nota": "fn9_4" },
-    { "n": 11, "texto": "E vendo isto os fariseus diziam aos seus discípulos: Por que come o vosso mestre com os publicanos, e pecadores?" },
-    { "n": 12, "texto": "Mas ouvindo-os Jesus, disse: Os sãos não têm necessidade de médico, mas sim os enfermos." },
-    { "n": 13, "texto": "Ide pois e aprendei o que quer dizer: Misericórdia quero, e não sacrifício. Porquanto eu não vim a chamar os justos, mas os pecadores." },
-    { "n": 14, "texto": "Então vieram ter com êle os discípulos de João, dizendo: Qual é a razão por que nós, e os fariseus jejuamos com freqüência, e os teus discípulos não jejuam?" },
-    { "n": 15, "texto": "E Jesus lhes disse: Porventura podem estar tristes os filhos do espôso? mas virão dias em que lhes será tirado o espôso: E então êles jejuarão.", "nota": "fn9_5" },
-    { "n": 16, "texto": "E ninguém deita remendo de pano novo em vestido velho: Porque leva quanto alcança do vestido: E se faz maior a ruptura." },
-    { "n": 17, "texto": "Nem deitam vinho novo em odres velhos: De outra maneira rebentam os odres, e se vai o vinho, e se perdem os odres: Mas deitam vinho novo em odres novos: E assim ambas as coisas se conservam.", "nota": "fn9_6" },
-    { "n": 18, "texto": "Dizendo-lhes êle estas coisas, eis-que um príncipe se chegou a êle, e o adorou, dizendo: Senhor, agora acaba de expirar minha filha: Mas vem tu, põe a tua mão sôbre ela, e viverá.", "nota": "fn9_7" },
-    { "n": 19, "texto": "E Jesus levantando-se o foi seguindo com seus discípulos." },
-    { "n": 20, "texto": "E eis-que uma mulher, que havia doze anos padecia um fluxo de sangue, se chegou por detrás dêle, e lhe tocou a ourela do vestido.", "nota": "fn9_8" },
-    { "n": 21, "texto": "Porque ia dizendo dentro de si: Se eu tocar, ainda que seja sòmente o seu vestido, serei curada." },
-    { "n": 22, "texto": "E voltando-se Jesus, e vendo-a, disse: Tem confiança, filha, a tua fé te sarou. E ficou sã a mulher desde aquela hora." },
-    { "n": 23, "texto": "E depois que Jesus chegou à casa daquele príncipe, e viu os tocadores de flautas, e uma multidão de gente, que fazia reboliço, disse:", "nota": "fn9_9" },
-    { "n": 24, "texto": "Retirai-vos: Porque a menina não está morta, mas dorme. E êles o escarneciam.", "nota": "fn9_10" },
-    { "n": 25, "texto": "E tendo saído a gente, entrou Jesus: E a tomou pela mão. E a menina se levantou." },
-    { "n": 26, "texto": "E correu esta fama por tôda aquela terra." },
-    { "n": 27, "texto": "Passando Jesus daquele lugar, o seguiram dois cegos, gritando, e dizendo: Tem misericórdia de nós, filho de Davi." },
-    { "n": 28, "texto": "E chegando à casa vieram a êle os cegos. E Jesus lhes disse: Credes que vos posso fazer isto a vós outros? Disseram êles: Sim, Senhor." },
-    { "n": 29, "texto": "Então lhes tocou os olhos, dizendo: Faça-se-vos segundo a vossa fé." },
-    { "n": 30, "texto": "Imediatamente foram abertos os seus olhos: E Jesus os ameaçou, dizendo: Vêde lá que o não saiba alguém." },
-    { "n": 31, "texto": "Mas êles, saindo dali, divulgaram por tôda aquela terra o seu nome." },
-    { "n": 32, "texto": "Depois que saíram, lhe apresentaram um homem mudo, possuído do demônio." },
-    { "n": 33, "texto": "E depois que foi expelido o demônio, falou o mudo, e se admiraram as gentes, dizendo: Nunca tal se viu em Israel." },
-    { "n": 34, "texto": "Porém os fariseus diziam: Êle em virtude do príncipe dos demônios lança fora os demônios." },
-    { "n": 35, "texto": "Entretanto ia Jesus dando volta por tôdas as cidades, e aldeias, ensinando nas sinagogas dêles, e pregando o evangelho do reino, e curando tôda a doença, e tôda a enfermidade." },
-    { "n": 36, "texto": "E olhando para aquelas gentes, se compadeceu delas: Porque estavam fatigadas, e quebrantadas como ovelhas que não têm pastor." },
-    { "n": 37, "texto": "Então, disse a seus discípulos: A seara verdadeiramente é grande, mas os obreiros poucos." },
-    { "n": 38, "texto": "Rogai pois ao Senhor da seara, que envie obreiros à sua seara." }
+    {
+      "n": 1,
+      "texto": "Entrando em uma barca, passou à outra banda, e foi à sua cidade. <sup data-nota=\"fn9_1\">(1)</sup>"
+    },
+    {
+      "n": 2,
+      "texto": "E eis-que lhe apresentaram um paralítico, que jazia em um leito. E vendo Jesus a fé dêles, disse ao paralítico: Filho, tem confiança, perdoados te são teus pecados. <sup data-nota=\"fn9_2\">(2)</sup>"
+    },
+    {
+      "n": 3,
+      "texto": "E logo alguns dos escribas disseram dentro de si: Êste blasfema."
+    },
+    {
+      "n": 4,
+      "texto": "E como visse Jesus os pensamentos dêles, disse: Por que cogitais mal nos vossos corações?"
+    },
+    {
+      "n": 5,
+      "texto": "Que coisa é mais fácil dizer: Perdoados te são teus pecados, ou dizer: Levanta-te, e anda?"
+    },
+    {
+      "n": 6,
+      "texto": "Pois para que saibais que o Filho do homem tem poder sôbre a terra de perdoar pecados, disse êle então ao paralítico: Levanta-te, toma o teu leito, e vai para tua casa."
+    },
+    {
+      "n": 7,
+      "texto": "E êle se levantou, e foi para sua casa."
+    },
+    {
+      "n": 8,
+      "texto": "E vendo isto as gentes, temeram, e glorificaram a Deus, que deu tal poder aos homens."
+    },
+    {
+      "n": 9,
+      "texto": "E passando Jesus dali, viu um homem que estava sentado no Telônio, chamado Mateus. E lhe disse: Segue-me. E levantando-se êle, o seguiu. <sup data-nota=\"fn9_3\">(3)</sup>"
+    },
+    {
+      "n": 10,
+      "texto": "E aconteceu que estando Jesus sentado à mesa numa casa, eis-que vindo muitos publicanos, e pecadores, se sentaram a comer com êle, e com os seus discípulos. <sup data-nota=\"fn9_4\">(4)</sup>"
+    },
+    {
+      "n": 11,
+      "texto": "E vendo isto os fariseus diziam aos seus discípulos: Por que come o vosso mestre com os publicanos, e pecadores?"
+    },
+    {
+      "n": 12,
+      "texto": "Mas ouvindo-os Jesus, disse: Os sãos não têm necessidade de médico, mas sim os enfermos."
+    },
+    {
+      "n": 13,
+      "texto": "Ide pois e aprendei o que quer dizer: Misericórdia quero, e não sacrifício. Porquanto eu não vim a chamar os justos, mas os pecadores."
+    },
+    {
+      "n": 14,
+      "texto": "Então vieram ter com êle os discípulos de João, dizendo: Qual é a razão por que nós, e os fariseus jejuamos com freqüência, e os teus discípulos não jejuam?"
+    },
+    {
+      "n": 15,
+      "texto": "E Jesus lhes disse: Porventura podem estar tristes os filhos do espôso? mas virão dias em que lhes ser[á]<sup data-nota=\"ed9_15\">[ed.]</sup> tirado o espôso: E então êles jejuarão. <sup data-nota=\"fn9_5\">(5)</sup>"
+    },
+    {
+      "n": 16,
+      "texto": "E ninguém deita remendo de pano novo em vestido velho: Porque leva quanto alcança do vestido: E s[e]<sup data-nota=\"ed9_16\">[ed.]</sup> faz maior a ruptura."
+    },
+    {
+      "n": 17,
+      "texto": "Nem deitam vinho novo em odres velhos: D[e]<sup data-nota=\"ed9_17\">[ed.]</sup> outra maneira rebentam os odres, e se vai o vinho, e s[e] perdem os odres: Mas deitam vinho novo em odres novos: E assim ambas as coisas se conservam. <sup data-nota=\"fn9_6\">(6)</sup>"
+    },
+    {
+      "n": 18,
+      "texto": "Dizendo-lhes êle estas coisas, eis-que um príncipe se chegou a êle, e o adorou, dizendo: Senhor, agor[a]<sup data-nota=\"ed9_18\">[ed.]</sup> acaba de expirar minha filha: Mas vem tu, põe a tu[a] mão sôbre ela, e viverá. <sup data-nota=\"fn9_7\">(7)</sup>"
+    },
+    {
+      "n": 19,
+      "texto": "E Jesus levantando-se o foi seguindo com seu[s]<sup data-nota=\"ed9_19\">[ed.]</sup> discípulos."
+    },
+    {
+      "n": 20,
+      "texto": "E eis-que uma mulher, que havia doze anos padecia um fluxo de sangue, se chegou por detrás dêle, e lhe tocou a ourela do vestido. <sup data-nota=\"fn9_8\">(8)</sup>"
+    },
+    {
+      "n": 21,
+      "texto": "Porque ia dizendo dentro de si: Se eu tocar, ainda que seja sòmente o seu vestido, serei curada."
+    },
+    {
+      "n": 22,
+      "texto": "E voltando-se Jesus, e vendo-a, disse: Tem confiança, filha, a tua fé te sarou. E ficou sã a mulher, desde aquela hora."
+    },
+    {
+      "n": 23,
+      "texto": "E depois que Jesus chegou à casa daquele príncipe, e viu os tocadores de flautas, e uma multidão de gente, que fazia reboliço, disse: <sup data-nota=\"fn9_9\">(9)</sup>"
+    },
+    {
+      "n": 24,
+      "texto": "Retirai-vos: Porque a menina não está morta, mas dorme. E êles o escarneciam. <sup data-nota=\"fn9_10\">(10)</sup>"
+    },
+    {
+      "n": 25,
+      "texto": "E tendo saído a gente, entrou Jesus: E a tomou pela mão. E a menina se levantou."
+    },
+    {
+      "n": 26,
+      "texto": "E correu esta fama por tôda aquela terra."
+    },
+    {
+      "n": 27,
+      "texto": "Passando Jesus daquele lugar, o seguiram dois cegos, gritando, e dizendo: Tem misericórdia de nós, filho de Davi."
+    },
+    {
+      "n": 28,
+      "texto": "E chegando à casa vieram a êle os cegos. E Jesus lhes disse: Credes que vos posso fazer isto a vós outros? Disseram êles: Sim, Senhor."
+    },
+    {
+      "n": 29,
+      "texto": "Então lhes tocou os olhos, dizendo: Faça-se-vos segundo a vossa fé."
+    },
+    {
+      "n": 30,
+      "texto": "Imediatamente foram abertos os seus olhos: E Jesus os ameaçou, dizendo: Vêde lá que o não saiba alguém."
+    },
+    {
+      "n": 31,
+      "texto": "Mas êles, saindo dali, divulgaram por tôda aquela terra o seu nome."
+    },
+    {
+      "n": 32,
+      "texto": "Depois que sairam, lhe apresentaram um homem mudo, possuído do demônio."
+    },
+    {
+      "n": 33,
+      "texto": "E depois que foi expelido o demônio, falou o mudo, e se admiraram as gentes, dizendo: Nunca tal se viu em Israel."
+    },
+    {
+      "n": 34,
+      "texto": "Porém os fariseus diziam: Êle em virtude do príncipe dos demônios lança fora os demônios."
+    },
+    {
+      "n": 35,
+      "texto": "Entretanto ia Jesus dando volta por tôdas as cidades, e aldeias, ensinando nas sinagogas dêles, e pregando o evangelho do reino, e curando tôda a doença, e tôda a enfermidade."
+    },
+    {
+      "n": 36,
+      "texto": "E olhando para aquelas gentes, se compadeceu delas: Porque estavam fatigadas, e quebrantadas como ovelhas que não têm pastor."
+    },
+    {
+      "n": 37,
+      "texto": "Então disse a seus discípulos: A seara verdadeiramente é grande, mas os obreiros poucos."
+    },
+    {
+      "n": 38,
+      "texto": "Rogai pois ao Senhor da seara, que envie obreiros à sua seara."
+    }
   ],
   "notas": {
     "fn9_1": {
-      "rotulo": "à sua cidade",
+      "rotulo": "(1)",
       "texto": "E FOI A SUA CIDADE — A Cafarnaum, onde costumava habitar."
     },
     "fn9_2": {
-      "rotulo": "a fé dêles",
+      "rotulo": "(2)",
       "texto": "A FÉ DÊLES — A do paralítico, e a dos que o traziam."
     },
     "fn9_3": {
-      "rotulo": "no Telônio",
+      "rotulo": "(3)",
       "texto": "QUE ESTAVA SENTADO NO TELÔNIO — Telônio se chamava a mesa, e o lugar onde se cobravam as rendas públicas."
     },
     "fn9_4": {
-      "rotulo": "numa casa",
-      "texto": "NUMA CASA — Isto é, em casa do mesmo S. Mateus, como consta de Mac 2, 15, e de Lc 5, 29."
+      "rotulo": "(4)",
+      "texto": "NUMA CASA — Isto é, em casa do mesmo S. Mateus, como consta de <strong>Mac</strong> 2, 15, e de <strong>Lc</strong> 5, 29."
     },
     "fn9_5": {
-      "rotulo": "os filhos do espôso",
-      "texto": "OS FILHOS DO ESPÔSO — S. Lucas, cap. 5, vers. 34, dá a entender que os fariseus fizeram esta nova tentativa, ou insultaram a Jesus Cristo, por si mesmos. Mas no estilo da Escritura, e ainda no uso comum, costuma atribuir-se uma coisa àquele, por cujo mandado, conselho, ou instigação se faz. Confundidos pois os fariseus com as respostas do Salvador se valeram dos discípulos de João, para de novo o atacarem. E em vez de imitar a profunda humildade de seu Mestre, chegaram êstes a perguntar ao Senhor de um modo tão orgulhoso que merecia uma severa repreensão. Porém o Filho de Deus se contentou com instruí-lo, usando da maior doçura e dizendo-lhes: 'Que os filhos do Espôso não podiam estar tristes, enquanto o Espôso estava na sua companhia'. Isto é um hebraísmo e assim os filhos do Espôso não querem dizer outra coisa mais, que os seus amigos, ou companheiros; havendo alusão ao costume que havia antigamente, de dar aos que se casavam alguns mancebos, que os acompanhassem em todas as cerimônias da sua boda, e estes eram os chamados 'filhos do Espôso'."
+      "rotulo": "(5)",
+      "texto": "OS FILHOS DO ESPÔSO — S. Lucas, cap. 5, vers. 34, d[á] a entender que os fariseus fizeram esta nova tentativa, ou insult[aram] a Jesus Cristo, por si mesmos. Mas no estilo da Escritura, e aind[a] no uso comum, costuma atribuir-se uma coisa àquele, por cuj[o] mandado, conselho, ou instigação se faz. Confundidos pois os fariseus com as respostas do Salvador se valeram dos discípulos d[e] João, para de novo o atacarem. E em vez de imitar a profund[a] humildade de seu Mestre, chegaram êstes a perguntar ao Senho[r] de um modo tão orgulhoso que merecia uma severa repreensã[o.] Porém o Filho de Deus se contentou com instruí-lo, usando d[a] maior doçura e dizendo-lhes: “Que os filhos do Espôso não podia[m] estar tristes, enquanto o Espôso estava na sua companhia”. Ist[o] é um hebraísmo e assim os filhos do Espôso não querem diz[er] outra coisa mais, que os seus amigos, ou companheiros; haven[do] alusão ao costume que havia antigamente, de dar aos que s[e] casavam alguns mancebos, que os acompanhassem em todas as cerimônias da sua boda, e estes eram os chamados “filhos do Espôso[”.]",
+      "correcoes": [
+        {
+          "sugestao": "á",
+          "imagem": "/edicoes/figueiredo/mateus/9-p64-fn9_5.png",
+          "descricao": "Fim de linha cortado na p. 64. A passagem contém “34, d[á]”.",
+          "local": "Edição de 1950, volume X, p. 64, Mt 9:15, nota (5).",
+          "explicacao": "A margem interrompe a linha. Adotou-se “34, d[á]” pela parte legível e pela transcrição anterior do capítulo. Os colchetes indicam a restituição conjectural.",
+          "fonte": {
+            "titulo": "Mateus 9, edição de 1950, p. 64.",
+            "url": "/edicoes/figueiredo/mateus/9.pdf#page=3"
+          },
+          "pdf": "/edicoes/figueiredo/mateus/9.pdf#page=3"
+        },
+        {
+          "sugestao": "aram",
+          "imagem": "/edicoes/figueiredo/mateus/9-p64-fn9_5.png",
+          "descricao": "Fim de linha cortado na p. 64. A passagem contém “ou insult[aram]”.",
+          "local": "Edição de 1950, volume X, p. 64, Mt 9:15, nota (5).",
+          "explicacao": "A margem interrompe a linha. Adotou-se “ou insult[aram]” pela parte legível e pela transcrição anterior do capítulo. Os colchetes indicam a restituição conjectural.",
+          "fonte": {
+            "titulo": "Mateus 9, edição de 1950, p. 64.",
+            "url": "/edicoes/figueiredo/mateus/9.pdf#page=3"
+          },
+          "pdf": "/edicoes/figueiredo/mateus/9.pdf#page=3"
+        },
+        {
+          "sugestao": "a",
+          "imagem": "/edicoes/figueiredo/mateus/9-p64-fn9_5.png",
+          "descricao": "Fim de linha cortado na p. 64. A passagem contém “e aind[a]”.",
+          "local": "Edição de 1950, volume X, p. 64, Mt 9:15, nota (5).",
+          "explicacao": "A margem interrompe a linha. Adotou-se “e aind[a]” pela parte legível e pela transcrição anterior do capítulo. Os colchetes indicam a restituição conjectural.",
+          "fonte": {
+            "titulo": "Mateus 9, edição de 1950, p. 64.",
+            "url": "/edicoes/figueiredo/mateus/9.pdf#page=3"
+          },
+          "pdf": "/edicoes/figueiredo/mateus/9.pdf#page=3"
+        },
+        {
+          "sugestao": "o",
+          "imagem": "/edicoes/figueiredo/mateus/9-p64-fn9_5.png",
+          "descricao": "Fim de linha cortado na p. 64. A passagem contém “por cuj[o]”.",
+          "local": "Edição de 1950, volume X, p. 64, Mt 9:15, nota (5).",
+          "explicacao": "A margem interrompe a linha. Adotou-se “por cuj[o]” pela parte legível e pela transcrição anterior do capítulo. Os colchetes indicam a restituição conjectural.",
+          "fonte": {
+            "titulo": "Mateus 9, edição de 1950, p. 64.",
+            "url": "/edicoes/figueiredo/mateus/9.pdf#page=3"
+          },
+          "pdf": "/edicoes/figueiredo/mateus/9.pdf#page=3"
+        },
+        {
+          "sugestao": "e",
+          "imagem": "/edicoes/figueiredo/mateus/9-p64-fn9_5.png",
+          "descricao": "Fim de linha cortado na p. 64. A passagem contém “discípulos d[e] João”.",
+          "local": "Edição de 1950, volume X, p. 64, Mt 9:15, nota (5).",
+          "explicacao": "A margem interrompe a linha. Adotou-se “discípulos d[e] João” pela parte legível e pela transcrição anterior do capítulo. Os colchetes indicam a restituição conjectural.",
+          "fonte": {
+            "titulo": "Mateus 9, edição de 1950, p. 64.",
+            "url": "/edicoes/figueiredo/mateus/9.pdf#page=3"
+          },
+          "pdf": "/edicoes/figueiredo/mateus/9.pdf#page=3"
+        },
+        {
+          "sugestao": "a",
+          "imagem": "/edicoes/figueiredo/mateus/9-p64-fn9_5.png",
+          "descricao": "Fim de linha cortado na p. 64. A passagem contém “a profund[a] humildade”.",
+          "local": "Edição de 1950, volume X, p. 64, Mt 9:15, nota (5).",
+          "explicacao": "A margem interrompe a linha. Adotou-se “a profund[a] humildade” pela parte legível e pela transcrição anterior do capítulo. Os colchetes indicam a restituição conjectural.",
+          "fonte": {
+            "titulo": "Mateus 9, edição de 1950, p. 64.",
+            "url": "/edicoes/figueiredo/mateus/9.pdf#page=3"
+          },
+          "pdf": "/edicoes/figueiredo/mateus/9.pdf#page=3"
+        },
+        {
+          "sugestao": "r",
+          "imagem": "/edicoes/figueiredo/mateus/9-p64-fn9_5.png",
+          "descricao": "Fim de linha cortado na p. 64. A passagem contém “ao Senho[r]”.",
+          "local": "Edição de 1950, volume X, p. 64, Mt 9:15, nota (5).",
+          "explicacao": "A margem interrompe a linha. Adotou-se “ao Senho[r]” pela parte legível e pela transcrição anterior do capítulo. Os colchetes indicam a restituição conjectural.",
+          "fonte": {
+            "titulo": "Mateus 9, edição de 1950, p. 64.",
+            "url": "/edicoes/figueiredo/mateus/9.pdf#page=3"
+          },
+          "pdf": "/edicoes/figueiredo/mateus/9.pdf#page=3"
+        },
+        {
+          "sugestao": "o.",
+          "imagem": "/edicoes/figueiredo/mateus/9-p64-fn9_5.png",
+          "descricao": "Fim de linha cortado na p. 64. A passagem contém “severa repreensã[o.]”.",
+          "local": "Edição de 1950, volume X, p. 64, Mt 9:15, nota (5).",
+          "explicacao": "A margem interrompe a linha. Adotou-se “severa repreensã[o.]” pela parte legível e pela transcrição anterior do capítulo. Os colchetes indicam a restituição conjectural.",
+          "fonte": {
+            "titulo": "Mateus 9, edição de 1950, p. 64.",
+            "url": "/edicoes/figueiredo/mateus/9.pdf#page=3"
+          },
+          "pdf": "/edicoes/figueiredo/mateus/9.pdf#page=3"
+        },
+        {
+          "sugestao": "a",
+          "imagem": "/edicoes/figueiredo/mateus/9-p64-fn9_5.png",
+          "descricao": "Fim de linha cortado na p. 64. A passagem contém “usando d[a]”.",
+          "local": "Edição de 1950, volume X, p. 64, Mt 9:15, nota (5).",
+          "explicacao": "A margem interrompe a linha. Adotou-se “usando d[a]” pela parte legível e pela transcrição anterior do capítulo. Os colchetes indicam a restituição conjectural.",
+          "fonte": {
+            "titulo": "Mateus 9, edição de 1950, p. 64.",
+            "url": "/edicoes/figueiredo/mateus/9.pdf#page=3"
+          },
+          "pdf": "/edicoes/figueiredo/mateus/9.pdf#page=3"
+        },
+        {
+          "sugestao": "m",
+          "imagem": "/edicoes/figueiredo/mateus/9-p64-fn9_5.png",
+          "descricao": "Fim de linha cortado na p. 64. A passagem contém “não podia[m]”.",
+          "local": "Edição de 1950, volume X, p. 64, Mt 9:15, nota (5).",
+          "explicacao": "A margem interrompe a linha. Adotou-se “não podia[m]” pela parte legível e pela transcrição anterior do capítulo. Os colchetes indicam a restituição conjectural.",
+          "fonte": {
+            "titulo": "Mateus 9, edição de 1950, p. 64.",
+            "url": "/edicoes/figueiredo/mateus/9.pdf#page=3"
+          },
+          "pdf": "/edicoes/figueiredo/mateus/9.pdf#page=3"
+        },
+        {
+          "sugestao": "o",
+          "imagem": "/edicoes/figueiredo/mateus/9-p64-fn9_5.png",
+          "descricao": "Fim de linha cortado na p. 64. A passagem contém “Ist[o] é um”.",
+          "local": "Edição de 1950, volume X, p. 64, Mt 9:15, nota (5).",
+          "explicacao": "A margem interrompe a linha. Adotou-se “Ist[o] é um” pela parte legível e pela transcrição anterior do capítulo. Os colchetes indicam a restituição conjectural.",
+          "fonte": {
+            "titulo": "Mateus 9, edição de 1950, p. 64.",
+            "url": "/edicoes/figueiredo/mateus/9.pdf#page=3"
+          },
+          "pdf": "/edicoes/figueiredo/mateus/9.pdf#page=3"
+        },
+        {
+          "sugestao": "er",
+          "imagem": "/edicoes/figueiredo/mateus/9-p64-fn9_5.png",
+          "descricao": "Fim de linha cortado na p. 64. A passagem contém “querem diz[er]”.",
+          "local": "Edição de 1950, volume X, p. 64, Mt 9:15, nota (5).",
+          "explicacao": "A margem interrompe a linha. Adotou-se “querem diz[er]” pela parte legível e pela transcrição anterior do capítulo. Os colchetes indicam a restituição conjectural.",
+          "fonte": {
+            "titulo": "Mateus 9, edição de 1950, p. 64.",
+            "url": "/edicoes/figueiredo/mateus/9.pdf#page=3"
+          },
+          "pdf": "/edicoes/figueiredo/mateus/9.pdf#page=3"
+        },
+        {
+          "sugestao": "do",
+          "imagem": "/edicoes/figueiredo/mateus/9-p64-fn9_5.png",
+          "descricao": "Fim de linha cortado na p. 64. A passagem contém “haven[do] alusão”.",
+          "local": "Edição de 1950, volume X, p. 64, Mt 9:15, nota (5).",
+          "explicacao": "A margem interrompe a linha. Adotou-se “haven[do] alusão” pela parte legível e pela transcrição anterior do capítulo. Os colchetes indicam a restituição conjectural.",
+          "fonte": {
+            "titulo": "Mateus 9, edição de 1950, p. 64.",
+            "url": "/edicoes/figueiredo/mateus/9.pdf#page=3"
+          },
+          "pdf": "/edicoes/figueiredo/mateus/9.pdf#page=3"
+        },
+        {
+          "sugestao": "e",
+          "imagem": "/edicoes/figueiredo/mateus/9-p64-fn9_5.png",
+          "descricao": "Fim de linha cortado na p. 64. A passagem contém “que s[e] casavam”.",
+          "local": "Edição de 1950, volume X, p. 64, Mt 9:15, nota (5).",
+          "explicacao": "A margem interrompe a linha. Adotou-se “que s[e] casavam” pela parte legível e pela transcrição anterior do capítulo. Os colchetes indicam a restituição conjectural.",
+          "fonte": {
+            "titulo": "Mateus 9, edição de 1950, p. 64.",
+            "url": "/edicoes/figueiredo/mateus/9.pdf#page=3"
+          },
+          "pdf": "/edicoes/figueiredo/mateus/9.pdf#page=3"
+        },
+        {
+          "sugestao": "”.",
+          "imagem": "/edicoes/figueiredo/mateus/9-p64-fn9_5.png",
+          "descricao": "Fim de linha cortado na p. 64. A passagem contém ““filhos do Espôso[”.]”.",
+          "local": "Edição de 1950, volume X, p. 64, Mt 9:15, nota (5).",
+          "explicacao": "A margem interrompe a linha. Adotou-se ““filhos do Espôso[”.]” pela parte legível e pela transcrição anterior do capítulo. Os colchetes indicam a restituição conjectural.",
+          "fonte": {
+            "titulo": "Mateus 9, edição de 1950, p. 64.",
+            "url": "/edicoes/figueiredo/mateus/9.pdf#page=3"
+          },
+          "pdf": "/edicoes/figueiredo/mateus/9.pdf#page=3"
+        }
+      ]
     },
     "fn9_6": {
-      "rotulo": "odres velhos",
-      "texto": "ODRES — Os orientais serviam-se vulgarmente de odres de pele de cabra e de camelo para conservar o vinho."
+      "rotulo": "(6)",
+      "texto": "ODRES — Os orientais serviam-se vulgarmente de odr[es] de pele de cabra e de camelo para conservar o vinho.",
+      "correcoes": [
+        {
+          "sugestao": "es",
+          "imagem": "/edicoes/figueiredo/mateus/9-p64-fn9_6.png",
+          "descricao": "Fim de linha cortado na p. 64. A passagem contém “de odr[es]”.",
+          "local": "Edição de 1950, volume X, p. 64, Mt 9:17, nota (6).",
+          "explicacao": "A margem interrompe a linha. Adotou-se “de odr[es]” pela parte legível e pela transcrição anterior do capítulo. Os colchetes indicam a restituição conjectural.",
+          "fonte": {
+            "titulo": "Mateus 9, edição de 1950, p. 64.",
+            "url": "/edicoes/figueiredo/mateus/9.pdf#page=3"
+          },
+          "pdf": "/edicoes/figueiredo/mateus/9.pdf#page=3"
+        }
+      ]
     },
     "fn9_7": {
-      "rotulo": "um príncipe",
-      "texto": "UM PRÍNCIPE — Da Sinagoga, por nome Jairo. Luc 8, 41. Chama-se pois príncipe da Sinagoga, porque presidia à Sinagoga."
+      "rotulo": "(7)",
+      "texto": "UM PRÍNCIPE — Da Sinagoga, por nome Jairo. <strong>Luc</strong> 8, 4[1.] Chama-se pois príncipe da Sinagoga, porque presidia à Sinagog[a.]",
+      "correcoes": [
+        {
+          "sugestao": "1.",
+          "imagem": "/edicoes/figueiredo/mateus/9-p64-fn9_7.png",
+          "descricao": "Fim de linha cortado na p. 64. A passagem contém “8, 4[1.]”.",
+          "local": "Edição de 1950, volume X, p. 64, Mt 9:18, nota (7).",
+          "explicacao": "A margem interrompe a linha. Adotou-se “8, 4[1.]” pela parte legível e pela transcrição anterior do capítulo. Os colchetes indicam a restituição conjectural.",
+          "fonte": {
+            "titulo": "Mateus 9, edição de 1950, p. 64.",
+            "url": "/edicoes/figueiredo/mateus/9.pdf#page=3"
+          },
+          "pdf": "/edicoes/figueiredo/mateus/9.pdf#page=3"
+        },
+        {
+          "sugestao": "a.",
+          "imagem": "/edicoes/figueiredo/mateus/9-p64-fn9_7.png",
+          "descricao": "Fim de linha cortado na p. 64. A passagem contém “à Sinagog[a.]”.",
+          "local": "Edição de 1950, volume X, p. 64, Mt 9:18, nota (7).",
+          "explicacao": "A margem interrompe a linha. Adotou-se “à Sinagog[a.]” pela parte legível e pela transcrição anterior do capítulo. Os colchetes indicam a restituição conjectural.",
+          "fonte": {
+            "titulo": "Mateus 9, edição de 1950, p. 64.",
+            "url": "/edicoes/figueiredo/mateus/9.pdf#page=3"
+          },
+          "pdf": "/edicoes/figueiredo/mateus/9.pdf#page=3"
+        }
+      ]
     },
     "fn9_8": {
-      "rotulo": "uma mulher",
-      "texto": "EIS-QUE UMA MULHER — Eusébio de Cesaréia, na sua história, diz que esta mulher era de Panéias, cidade da Fenícia, chamada por fim Cesaréia Filipe. Diz que no seu tempo existiam diante da porta de sua casa duas estátuas de bronze, representando uma a mulher numa atitude suplicante, e a outra Jesus Cristo estendendo a sua destra. Acrescenta o célebre historiador, que junto desta última estátua crescia uma esquisita erva de singulares propriedades medicinais. Diz terminantemente que viu isto tudo. Hist. Eccl. 7, 14, 18. Tillemont, Mémoires, 7, 1. Fleury, Hist. Eccl. 15-20. Sozômeno confirma a narração de Eusébio. A arqueologia cristã fornece dados valiosos sôbre êste fato, que está representado pelas mais antigas pinturas das catacumbas. No cemitério de S. Pretextato vê-se a doente que se curava tocando a fímbria do manto do Salvador. Está de joelhos, e Jesus de pé, acompanhado de dois discípulos. Cfr. Garucci, Storia dell'arte cristiana, t. 2, pl. 38, n.° 2, text. p. 45. Martigny, Dict."
+      "rotulo": "(8)",
+      "texto": "EIS-QUE UMA MULHER — Eusébio de Cesaréia, na sua história, diz que esta mulher era de Panéias, cidade da Fenícia, chamada por fim Cesaréia Filipe. Diz que no seu tempo existiam diante da porta de sua casa duas estátuas de bronze, representando uma a mulher numa atitude suplicante, e a outra Jesus Cristo estendendo a sua destra. Acrescenta o célebre historiador, que junto desta última estátua crescia uma esquisita erva de singulares propriedades medicinais. Diz terminantemente que viu isto tudo. <strong>Hist. Eccl.</strong> 7, 14, 18. Tillemont, <strong>Mémoires</strong>, 7, 1. Fleury, <strong>Hist. Eccl.</strong> 15-20. Sozômeno confirma a narração de Eusébio. A arqueologia cristã fornece dados valiosos sôbre êste fato, que está representado pelas mais antigas pinturas das catacumbas. No cemitério de S. Pretextato vê-se a doente que se curava tocando a fímbria do manto do Salvador. Está de joelhos, e Jesus de pé, acompanhado de dois discípulos. Cfr. Garucci, <strong>Storia dell’arte cristiana</strong>, t. 2, pl. 38, n.º 2, text. p. 45. Martigny, <strong>Dict.</strong>"
     },
     "fn9_9": {
-      "rotulo": "tocadores de flautas",
-      "texto": "TOCADORES DE FLAUTAS — Acompanhavam com as carpideiras os funerais. Cfr. Jer 9, 17."
+      "rotulo": "(9)",
+      "texto": "TOCADORES DE FLAUTAS — Acompanhavam com as carpideiras os funerais. Cfr. <strong>Jer</strong> 9, 17."
     },
     "fn9_10": {
-      "rotulo": "mas dorme",
-      "texto": "MAS DORME — Jesus Cristo diz que a filha de Jairo dorme, no mesmo sentido em que mais tarde disse a Lázaro: Vai revocá-lo à vida, com a mesma facilidade com que desperta o que esteja dormindo. Desta expressão a simplicidade e a confiança do Evangelista. Se pretendessem enganar, acautelar-se-iam de empregar tais expressões, atribuindo-as ao Salvador. De resto S. Lucas acrescenta Et reversus est spiritus ejus, e o próprio S. Mateus no versículo seguinte: Correu esta fama por tôda aquela terra, o que denota a singularidade do acontecimento. O acordar um dorminte é fato tão vulgar e tão banal que não era apregoado por tôda a terra."
+      "rotulo": "(10)",
+      "texto": "MAS DORME — Jesus Cristo diz que a filha de Jairo dorme, no mesmo sentido em que mais tarde disse a Lázaro: Vai revocá-lo à vida, com a mesma facilidade com que desperta o que esteja dormindo. Desta expressão a simplicidade e a confiança do Evangelista. Se pretendessem enganar, acautelar-se-iam de empregar tais expressões, atribuindo-as ao Salvador. De resto S. Lucas acrescenta <strong>Et reversus est spiritus ejus</strong>, e o próprio S. Mateus no versículo seguinte: <strong>Correu esta fama por tôda aquela terra</strong>, o que denota a singularidade do acontecimento. O acordar um dormente é fato tão vulgar e tão banal que não era apregoado por tôda a terra."
+    },
+    "ed9_15": {
+      "rotulo": "Nota editorial",
+      "texto": "A digitalização corta a margem direita. Os colchetes assinalam as letras restituídas.",
+      "correcoes": [
+        {
+          "sugestao": "á",
+          "imagem": "/edicoes/figueiredo/mateus/9-p64-ed9_15.png",
+          "descricao": "Fim de linha cortado na p. 64. A passagem contém “ser[á] tirado”.",
+          "local": "Edição de 1950, volume X, p. 64, Mt 9:15.",
+          "explicacao": "A margem interrompe a linha. Adotou-se “ser[á] tirado” pela parte legível e pela transcrição anterior do capítulo. Os colchetes indicam a restituição conjectural.",
+          "fonte": {
+            "titulo": "Mateus 9, edição de 1950, p. 64.",
+            "url": "/edicoes/figueiredo/mateus/9.pdf#page=3"
+          },
+          "pdf": "/edicoes/figueiredo/mateus/9.pdf#page=3"
+        }
+      ]
+    },
+    "ed9_16": {
+      "rotulo": "Nota editorial",
+      "texto": "A digitalização corta a margem direita. Os colchetes assinalam as letras restituídas.",
+      "correcoes": [
+        {
+          "sugestao": "e",
+          "imagem": "/edicoes/figueiredo/mateus/9-p64-ed9_16.png",
+          "descricao": "Fim de linha cortado na p. 64. A passagem contém “E s[e] faz”.",
+          "local": "Edição de 1950, volume X, p. 64, Mt 9:16.",
+          "explicacao": "A margem interrompe a linha. Adotou-se “E s[e] faz” pela parte legível e pela transcrição anterior do capítulo. Os colchetes indicam a restituição conjectural.",
+          "fonte": {
+            "titulo": "Mateus 9, edição de 1950, p. 64.",
+            "url": "/edicoes/figueiredo/mateus/9.pdf#page=3"
+          },
+          "pdf": "/edicoes/figueiredo/mateus/9.pdf#page=3"
+        }
+      ]
+    },
+    "ed9_17": {
+      "rotulo": "Nota editorial",
+      "texto": "A digitalização corta a margem direita. Os colchetes assinalam as letras restituídas.",
+      "correcoes": [
+        {
+          "sugestao": "e",
+          "imagem": "/edicoes/figueiredo/mateus/9-p64-ed9_17.png",
+          "descricao": "Fim de linha cortado na p. 64. A passagem contém “D[e] outra”.",
+          "local": "Edição de 1950, volume X, p. 64, Mt 9:17.",
+          "explicacao": "A margem interrompe a linha. Adotou-se “D[e] outra” pela parte legível e pela transcrição anterior do capítulo. Os colchetes indicam a restituição conjectural.",
+          "fonte": {
+            "titulo": "Mateus 9, edição de 1950, p. 64.",
+            "url": "/edicoes/figueiredo/mateus/9.pdf#page=3"
+          },
+          "pdf": "/edicoes/figueiredo/mateus/9.pdf#page=3"
+        },
+        {
+          "sugestao": "e",
+          "imagem": "/edicoes/figueiredo/mateus/9-p64-ed9_17.png",
+          "descricao": "Fim de linha cortado na p. 64. A passagem contém “e s[e] perdem”.",
+          "local": "Edição de 1950, volume X, p. 64, Mt 9:17.",
+          "explicacao": "A margem interrompe a linha. Adotou-se “e s[e] perdem” pela parte legível e pela transcrição anterior do capítulo. Os colchetes indicam a restituição conjectural.",
+          "fonte": {
+            "titulo": "Mateus 9, edição de 1950, p. 64.",
+            "url": "/edicoes/figueiredo/mateus/9.pdf#page=3"
+          },
+          "pdf": "/edicoes/figueiredo/mateus/9.pdf#page=3"
+        }
+      ]
+    },
+    "ed9_18": {
+      "rotulo": "Nota editorial",
+      "texto": "A digitalização corta a margem direita. Os colchetes assinalam as letras restituídas.",
+      "correcoes": [
+        {
+          "sugestao": "a",
+          "imagem": "/edicoes/figueiredo/mateus/9-p64-ed9_18.png",
+          "descricao": "Fim de linha cortado na p. 64. A passagem contém “agor[a] acaba”.",
+          "local": "Edição de 1950, volume X, p. 64, Mt 9:18.",
+          "explicacao": "A margem interrompe a linha. Adotou-se “agor[a] acaba” pela parte legível e pela transcrição anterior do capítulo. Os colchetes indicam a restituição conjectural.",
+          "fonte": {
+            "titulo": "Mateus 9, edição de 1950, p. 64.",
+            "url": "/edicoes/figueiredo/mateus/9.pdf#page=3"
+          },
+          "pdf": "/edicoes/figueiredo/mateus/9.pdf#page=3"
+        },
+        {
+          "sugestao": "a",
+          "imagem": "/edicoes/figueiredo/mateus/9-p64-ed9_18.png",
+          "descricao": "Fim de linha cortado na p. 64. A passagem contém “a tu[a] mão”.",
+          "local": "Edição de 1950, volume X, p. 64, Mt 9:18.",
+          "explicacao": "A margem interrompe a linha. Adotou-se “a tu[a] mão” pela parte legível e pela transcrição anterior do capítulo. Os colchetes indicam a restituição conjectural.",
+          "fonte": {
+            "titulo": "Mateus 9, edição de 1950, p. 64.",
+            "url": "/edicoes/figueiredo/mateus/9.pdf#page=3"
+          },
+          "pdf": "/edicoes/figueiredo/mateus/9.pdf#page=3"
+        }
+      ]
+    },
+    "ed9_19": {
+      "rotulo": "Nota editorial",
+      "texto": "A digitalização corta a margem direita. Os colchetes assinalam as letras restituídas.",
+      "correcoes": [
+        {
+          "sugestao": "s",
+          "imagem": "/edicoes/figueiredo/mateus/9-p64-ed9_19.png",
+          "descricao": "Fim de linha cortado na p. 64. A passagem contém “com seu[s] discípulos”.",
+          "local": "Edição de 1950, volume X, p. 64, Mt 9:19.",
+          "explicacao": "A margem interrompe a linha. Adotou-se “com seu[s] discípulos” pela parte legível e pela transcrição anterior do capítulo. Os colchetes indicam a restituição conjectural.",
+          "fonte": {
+            "titulo": "Mateus 9, edição de 1950, p. 64.",
+            "url": "/edicoes/figueiredo/mateus/9.pdf#page=3"
+          },
+          "pdf": "/edicoes/figueiredo/mateus/9.pdf#page=3"
+        }
+      ]
     }
   }
 }

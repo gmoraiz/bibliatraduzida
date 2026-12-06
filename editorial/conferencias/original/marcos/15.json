@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "nt-01.pdf",
+      "paginas": [
+        454,
+        462
+      ],
+      "sha256": "5c578cbe8b8c47c952c808700d5ffb78a6f792df3dbc018046ac81884f0ac658"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "E logo pela manhã"
+  },
+  "ultimo": {
+    "versiculo": 47,
+    "trecho": "onde elle se depositava."
+  },
+  "recorte_sha256": "a6c0358a08b873cdebb867d0e32d1d53819ec3aa5f22d74684b3231c1f684229",
+  "observacao": "Tomo I do Novo Testamento, páginas impressas 428–436. O primeiro e o último versículos ocupam páginas distintas das de XIV e XVI.",
+  "ocr_sha256": "bcd675af383d8d8e3c3e2fa045850cb08ddfc8aa187726037e40f6ab3c8688fb"
+}

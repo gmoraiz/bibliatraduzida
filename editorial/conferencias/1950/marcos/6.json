@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-10.pdf",
+      "paginas": [
+        219,
+        225
+      ],
+      "sha256": "1a7e0919496db69575ac4dafd167334d4051368837a4d2e5a91670cf20bccda6"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Tendo Jesus saido dali foi para a sua pátria"
+  },
+  "ultimo": {
+    "versiculo": 56,
+    "trecho": "todos os que o tocavam ficavam sãos."
+  },
+  "recorte_sha256": "1495fc9417dfd7835bc74f4e16a7016b4da2c7e93f3646fa6266e3adb2925c41",
+  "observacao": "A página 219 também traz o final de Mc 5. Na p. 223, a fotografia da nota (7) documenta o algarismo de impressão carregada. Publicou-se [6] como leitura conjectural, apoiada pela identificação «Concilio VI.» na nota (h) da edição original, tomo I, página física 376. Ver o cartão 1950-marcos-6-nota-fn6-7.",
+  "ocr_sha256": "361105de8f7aa565c4e6349bf73c65e60d69b30fd4f28f9dc4f4153a3ea2e666"
+}

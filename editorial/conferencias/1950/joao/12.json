@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-11.pdf",
+      "paginas": [
+        95,
+        101
+      ],
+      "sha256": "e5df3481d8f4a65acb5ae136b424fdef0505395d7c046b94c5009c7094331bba"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Seis dias pois antes da Páscoa"
+  },
+  "ultimo": {
+    "versiculo": 50,
+    "trecho": "segundo mo disse o Pai."
+  },
+  "recorte_sha256": "a83692622e459b924786056d8ab100707762b00439a0a02888c822e09a26697b",
+  "observacao": "A página 95 contém também o final de João 11. A página 101 contém também o início de João 13.",
+  "ocr_sha256": "49223d2bcad51f90f1d7c90e69bf46f4931ad9da5f955295bdc2a0d210551a42"
+}

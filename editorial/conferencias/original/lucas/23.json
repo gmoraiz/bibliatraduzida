@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "nt-02.pdf",
+      "paginas": [
+        258,
+        269
+      ],
+      "sha256": "f95d451eaff14c75178e72b031626ea5304bf88ca6e1a90b9b3faaf54ac8a118"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "E Levantando-se toda a multidão"
+  },
+  "ultimo": {
+    "versiculo": 56,
+    "trecho": "segundo a Lei."
+  },
+  "recorte_sha256": "cb48a27a18a2e2b06490fbf9a8b8d3ce4c82bdd3a547aa576e59752aac345aec",
+  "observacao": "Tomo II do Novo Testamento, páginas físicas 258–269 (impressas 244–255). A primeira página contém também o final de Lucas 22. A última página contém também o início de Lucas 24. Em 23:27, a leitura conjectural [proprio] está documentada com fotografia e nota editorial.",
+  "ocr_sha256": "84cd047d83014c0978c9edbd9f6eb1d20c7902d35704db318b18c5650624fa0a"
+}

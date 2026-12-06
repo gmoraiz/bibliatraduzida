@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-10.pdf",
+      "paginas": [
+        240,
+        247
+      ],
+      "sha256": "1a7e0919496db69575ac4dafd167334d4051368837a4d2e5a91670cf20bccda6"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "E saindo dali, foi Jesus para os confins"
+  },
+  "ultimo": {
+    "versiculo": 52,
+    "trecho": "e o foi seguindo pelo caminho."
+  },
+  "recorte_sha256": "c3f23086069a8761422930a32a789d8f6dad27ec8dff185fbbee4c04b7e98fd9",
+  "observacao": "A página 240 também traz o final de Mc 9.",
+  "ocr_sha256": "7227732e96b296fbbd4239788c4c4703604b7de3bb3f20f241c82e2f0c89d78f"
+}

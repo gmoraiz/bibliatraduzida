@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "nt-02.pdf",
+      "paginas": [
+        40,
+        52
+      ],
+      "sha256": "f95d451eaff14c75178e72b031626ea5304bf88ca6e1a90b9b3faaf54ac8a118"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "E aconteceo naquelles dias"
+  },
+  "ultimo": {
+    "versiculo": 52,
+    "trecho": "em graça diante de Deos, e dos homens."
+  },
+  "recorte_sha256": "9d49ee516e0e55148e5cde8c2a8a82df282a989d34c0d35b2214ad765366043f",
+  "observacao": "Tomo II do Novo Testamento, páginas físicas 40–52 (impressas 22–34).",
+  "ocr_sha256": "57436dfb03b0d51b078c89fbd423098bd210bd6e7ad6670fdc1a2c6aaf33f17d"
+}

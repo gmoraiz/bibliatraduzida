@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-10.pdf",
+      "paginas": [
+        226,
+        230
+      ],
+      "sha256": "1a7e0919496db69575ac4dafd167334d4051368837a4d2e5a91670cf20bccda6"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "E vieram ter com Jesus os fariseus"
+  },
+  "ultimo": {
+    "versiculo": 37,
+    "trecho": "mas que falassem os mudos."
+  },
+  "recorte_sha256": "77ea903c0682d826414955adf1aa3c068260d4bd41166f91b52486d7051f8b93",
+  "observacao": "A página 230 também traz o início de Mc 8.",
+  "ocr_sha256": "37fc2e0829aa64308b28fd3d2ad636a0cda0d8798b7cc14e0ec0a4bcf87f5a84"
+}

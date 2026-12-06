@@ -1,16 +1,9 @@
----
+## Conferência da introdução de Mateus de 1950
 
-## Revisão — Evangelho de S. Mateus Introdução | 12/04/2026
+O recorte corresponde às páginas 15–20 do volume X. A introdução inicia na página 15 e termina no rodapé da página 19. A página 20 não contém texto. Duas leituras compararam o texto publicado com as páginas do volume e com o recorte ampliado.
 
-### Estatísticas
+- Na página 16, a frase latina é «Hebræus Hebræis hebraice scripsit.» Seguem os nomes de Papias, Panteno, Orígenes, Eusébio e Cirilo de Jerusalém.
+- A página 18 traz «filho de Davi», «1, 3. Jesus.» e a subdivisão da segunda parte em «a) Pregação na Galiléia» e «b) Ministério público de Jesus».
+- Na página 19, a nota final identifica a «versão de Glaire, 1902» e termina com «do S. C. do Index».
 
-| Parágrafos |
-|------------|
-| 13         |
-
-### Pontos para revisão manual
-
-- [ ] **§ Língua** — Frase latina "Hebraeos Hebraice scripsit" estava severamente corrompida no OCR (`li cbrre11s H cbr<t!□S hebraicc scripsit`); reconstruída com base na tradição patrística. Verificar no PDF original.
-- [ ] **§ NOTA final** — Referência à edição de Glaire (`e.190d2Q` no OCR) é ilegível; possivelmente indica o ano 1902 ou outro dado editorial. Verificar no PDF original.
-- [ ] **§ Primeira Parte** — OCR mostra "1, 3. Jesus" (pode ser "cc. 1-3"); corrigido para "cc. 1-3". Verificar no PDF original.
-- [ ] **§ Segunda Parte** — "Pr~gaþÒo" → "Pregação" e ", . Ministério" → "Ministério": correções de OCR aplicadas. Verificar leitura original.
+[Fac-símile da introdução](introducao.pdf)
