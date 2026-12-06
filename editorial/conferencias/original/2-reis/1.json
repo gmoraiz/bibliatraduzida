@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-06.pdf",
+      "paginas": [
+        223,
+        229
+      ],
+      "sha256": "57a1a9d4dbd2af6d377c1dd2f6d95f700e4c8256cb69775213a13c89d36873d0"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Depois da morte"
+  },
+  "ultimo": {
+    "versiculo": 18,
+    "trecho": "no Livro dos Annaes dos Reis d’Israel."
+  },
+  "recorte_sha256": "e869cb692137a7be5340953068563c9df184837218ffaf02d5272b10e550a19a",
+  "observacao": "A página 223 abre Reis, Livro quarto, chamado em hebraico Segundo Livro dos Melaquins. A página 229 encerra o v. 18 e o rodapé (h) de 1:17. O capítulo II começa na página 230.",
+  "ocr_sha256": "7ead8237e2ab672cc0ac422b0bfdeef04bab919e777bab87c945834f3b5ef502"
+}

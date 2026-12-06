@@ -1,0 +1,22 @@
+{
+  "fontes": [
+    {
+      "volume": "at-06.pdf",
+      "paginas": [
+        295,
+        304
+      ],
+      "sha256": "57a1a9d4dbd2af6d377c1dd2f6d95f700e4c8256cb69775213a13c89d36873d0"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "He de saber, que"
+  },
+  "ultimo": {
+    "versiculo": 36,
+    "trecho": "forão vinte e oito annos."
+  },
+  "recorte_sha256": "ea1e07c9c412e9b7c74a8b63be166c35511d0f874a33b0b22b1c650826496b11",
+  "observacao": "A página 295 contém o fim do capítulo 9. A página 304 traz o v. 36 e inicia o capítulo 11."
+}

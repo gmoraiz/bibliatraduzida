@@ -1,0 +1,22 @@
+{
+  "fontes": [
+    {
+      "volume": "at-06.pdf",
+      "paginas": [
+        394,
+        403
+      ],
+      "sha256": "57a1a9d4dbd2af6d377c1dd2f6d95f700e4c8256cb69775213a13c89d36873d0"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Elles pois vierão contar ao Rei"
+  },
+  "ultimo": {
+    "versiculo": 37,
+    "trecho": "que seus pais."
+  },
+  "recorte_sha256": "0e98173e03106185c5341693fbd9c240a7916ee6aaeefb1ea584bbdc3e01e4e9",
+  "observacao": "A p. 383 traz a data marginal de 23:36 e o fim do rodapé (g)."
+}

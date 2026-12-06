@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-06.pdf",
+      "paginas": [
+        230,
+        238
+      ],
+      "sha256": "57a1a9d4dbd2af6d377c1dd2f6d95f700e4c8256cb69775213a13c89d36873d0"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Quando o Senhor quiz"
+  },
+  "ultimo": {
+    "versiculo": 25,
+    "trecho": "donde voltou para Samaria."
+  },
+  "recorte_sha256": "042d8d3300d245bb6f96c9e9be36f97a6f754a5333dabb0076e82feacf82ce3b",
+  "observacao": "Na página 237 estão os quatro rodapés de 2:23–24. A página 238 traz o fim de 2:24, todo o v. 25 e a abertura do capítulo III.",
+  "ocr_sha256": "5a6f9e760f99df14337f63c959ae8e899a7cc474c19d66cc89de56df7f50306e"
+}

@@ -1,0 +1,22 @@
+{
+  "fontes": [
+    {
+      "volume": "at-06.pdf",
+      "paginas": [
+        330,
+        338
+      ],
+      "sha256": "57a1a9d4dbd2af6d377c1dd2f6d95f700e4c8256cb69775213a13c89d36873d0"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "No anno vinte e sete de Jeroboão"
+  },
+  "ultimo": {
+    "versiculo": 38,
+    "trecho": "reinou seu filho Accáz."
+  },
+  "recorte_sha256": "11a978d9b0ff6cf9f41937da3c673c78d088f233ec04ef59ead611bda3ace4d2",
+  "observacao": "A abertura tem título, data marginal e a chamada (a) de 15:1. O v. 38 termina na página impressa 318."
+}

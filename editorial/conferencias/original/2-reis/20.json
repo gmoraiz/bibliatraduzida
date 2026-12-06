@@ -1,0 +1,22 @@
+{
+  "fontes": [
+    {
+      "volume": "at-06.pdf",
+      "paginas": [
+        376,
+        383
+      ],
+      "sha256": "57a1a9d4dbd2af6d377c1dd2f6d95f700e4c8256cb69775213a13c89d36873d0"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Neste tempo adoeceo Ezequias"
+  },
+  "ultimo": {
+    "versiculo": 21,
+    "trecho": "reinou seu filho Manásses."
+  },
+  "recorte_sha256": "98972c68c6179493aec0063552e2b55ba0409c2088480e01284fa2196924ef06",
+  "observacao": "A última página contém o versículo 21 e o início do capítulo 21."
+}

@@ -1,0 +1,22 @@
+{
+  "fontes": [
+    {
+      "volume": "at-06.pdf",
+      "paginas": [
+        383,
+        389
+      ],
+      "sha256": "57a1a9d4dbd2af6d377c1dd2f6d95f700e4c8256cb69775213a13c89d36873d0"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Manásses tinha doze annos"
+  },
+  "ultimo": {
+    "versiculo": 26,
+    "trecho": "seu filho Josias."
+  },
+  "recorte_sha256": "73229320b24340ab18bd22c21c413646e5027423ef9e69803535e0817d5d722c",
+  "observacao": "A página impressa 369 também abre o capítulo 22."
+}

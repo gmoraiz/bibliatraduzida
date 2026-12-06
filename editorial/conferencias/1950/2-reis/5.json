@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-03.pdf",
+      "paginas": [
+        326,
+        330
+      ],
+      "sha256": "e8b28f13986a0c425aa355720df0da8d6d3322db6a5e70f3a943f1b3cf27b911"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Naaman, general do exército do rei da Síria"
+  },
+  "ultimo": {
+    "versiculo": 27,
+    "trecho": "da sua presença leproso como a neve."
+  },
+  "recorte_sha256": "8751fa9aebddc5ddfae7e4a9e5cf6979d4c555281b4603f2f41046b2d39e779e",
+  "observacao": "A página 326 contém também o fim do capítulo 4. O capítulo 6 começa na página 330.",
+  "ocr_sha256": "8d764b41727fdf5e62b1fc7641f1f596afca7296e8b9c95e47d4b428ace736e0"
+}

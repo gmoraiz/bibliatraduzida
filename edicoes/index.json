@@ -86,6 +86,7 @@
     "livros": [
       "edicoes/figueiredo-original/1-samuel/index.json",
       "edicoes/figueiredo-original/2-samuel/index.json",
+      "edicoes/figueiredo-original/2-reis/index.json",
       "edicoes/figueiredo-original/1-cronicas/index.json",
       "edicoes/figueiredo-original/2-cronicas/index.json",
       "edicoes/figueiredo-original/esdras/index.json",

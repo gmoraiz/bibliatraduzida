@@ -1,0 +1,22 @@
+{
+  "fontes": [
+    {
+      "volume": "at-06.pdf",
+      "paginas": [
+        404,
+        408
+      ],
+      "sha256": "57a1a9d4dbd2af6d377c1dd2f6d95f700e4c8256cb69775213a13c89d36873d0"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Em tempo de Joaquim,"
+  },
+  "ultimo": {
+    "versiculo": 20,
+    "trecho": "contra o Rei de Babylonia."
+  },
+  "recorte_sha256": "60692faab1a9b394c94edd5cc4ed20d61bd82ccd64f161d32cc281f0edc2700d",
+  "observacao": "A chamada (a) fica entre os termos de 24:1. O fim de 24:20 e do rodapé (e) está na p. 388."
+}

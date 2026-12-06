@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-03.pdf",
+      "paginas": [
+        388,
+        390
+      ],
+      "sha256": "e8b28f13986a0c425aa355720df0da8d6d3322db6a5e70f3a943f1b3cf27b911"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Manassés tinha doze anos"
+  },
+  "ultimo": {
+    "versiculo": 26,
+    "trecho": "em seu lugar reinou seu filho Josias."
+  },
+  "recorte_sha256": "4940eb65e583ae4e9cd02e255f56742c240820bcf2dea0566b98e03d16245b3c",
+  "observacao": "A página 388 contém também o fim do capítulo 20. O capítulo 22 começa na página 391.",
+  "ocr_sha256": "1a82df7fe4e1b0859241787acb7307124e3a12ac935d7f883fa15798e64d8b77"
+}

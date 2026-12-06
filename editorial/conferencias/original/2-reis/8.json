@@ -1,0 +1,22 @@
+{
+  "fontes": [
+    {
+      "volume": "at-06.pdf",
+      "paginas": [
+        279,
+        287
+      ],
+      "sha256": "57a1a9d4dbd2af6d377c1dd2f6d95f700e4c8256cb69775213a13c89d36873d0"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Ora Eliseo fallou áquella mulher"
+  },
+  "ultimo": {
+    "versiculo": 29,
+    "trecho": "porque estava lá doente."
+  },
+  "recorte_sha256": "ff75cd1ecfdf9c7efc74fbf65a6742e291b437dc212898cc1c29dd43a9ed5277",
+  "observacao": "As páginas 279 e 287 são compartilhadas com os capítulos 7 e 9, respectivamente."
+}

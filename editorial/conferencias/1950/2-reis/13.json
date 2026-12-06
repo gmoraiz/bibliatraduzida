@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-03.pdf",
+      "paginas": [
+        355,
+        358
+      ],
+      "sha256": "e8b28f13986a0c425aa355720df0da8d6d3322db6a5e70f3a943f1b3cf27b911"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "No ano vinte e três de Joás"
+  },
+  "ultimo": {
+    "versiculo": 25,
+    "trecho": "e restituiu a Israel as cidades. (6)"
+  },
+  "recorte_sha256": "81b600e1b6300126fa75cd25b7f2490a7ce86e870ff56f9ebe7782ac612af1a3",
+  "observacao": "A página 355 contém também o fim do capítulo 12. O capítulo 14 começa na página 358.",
+  "ocr_sha256": "0e47d03987ad3643b5a2569e0ba359a8e13a4905a63112e42b4e0733ace323b7"
+}

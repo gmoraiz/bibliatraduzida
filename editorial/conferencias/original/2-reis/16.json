@@ -1,0 +1,22 @@
+{
+  "fontes": [
+    {
+      "volume": "at-06.pdf",
+      "paginas": [
+        339,
+        344
+      ],
+      "sha256": "57a1a9d4dbd2af6d377c1dd2f6d95f700e4c8256cb69775213a13c89d36873d0"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "No anno decimo setimo de Facée"
+  },
+  "ultimo": {
+    "versiculo": 20,
+    "trecho": "reinou seu filho Ezequias."
+  },
+  "recorte_sha256": "bce796562dc83ce04452be801ca644453d8004e22007ff5d5d17bf3676301a10",
+  "observacao": "Há uma data à margem de 16:1. A página física 344 conserva o fim do v. 20 e os rodapés de 16:18."
+}

@@ -1,0 +1,22 @@
+{
+  "fontes": [
+    {
+      "volume": "at-06.pdf",
+      "paginas": [
+        287,
+        295
+      ],
+      "sha256": "57a1a9d4dbd2af6d377c1dd2f6d95f700e4c8256cb69775213a13c89d36873d0"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "E chamou o Profeta Eliseo"
+  },
+  "ultimo": {
+    "versiculo": 37,
+    "trecho": "Esta he aquella Jezabel?"
+  },
+  "recorte_sha256": "678a051579752b1f7cd09a87f0aa5f65db99eda5a2732d3b001eab495af37b83",
+  "observacao": "As páginas 287 e 295 são compartilhadas com os capítulos 8 e 10. A nota (a) da página 295 pertence a 10:1."
+}

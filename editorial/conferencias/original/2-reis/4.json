@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-06.pdf",
+      "paginas": [
+        244,
+        254
+      ],
+      "sha256": "57a1a9d4dbd2af6d377c1dd2f6d95f700e4c8256cb69775213a13c89d36873d0"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Então huma mulher, que o era"
+  },
+  "ultimo": {
+    "versiculo": 44,
+    "trecho": "conforme a palavra do Senhor."
+  },
+  "recorte_sha256": "f258d7e5b9043c2a047413dbe6fe73dbf8ab6f91eea3c9244fd04f888adee64a",
+  "observacao": "A página 244 é compartilhada com 3:27. A página 254 traz o fim de 4:41 e os vv. 42–44. O capítulo V abre na página 255. O PDF legado trazia o capítulo IV do Livro segundo dos Reis (2 Samuel).",
+  "ocr_sha256": "9ce60b1965378f230d07906a61529fe1adeb6af9673f785c0e280eb0f19d8f50"
+}

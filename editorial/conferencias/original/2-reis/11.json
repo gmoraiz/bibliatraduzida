@@ -1,0 +1,22 @@
+{
+  "fontes": [
+    {
+      "volume": "at-06.pdf",
+      "paginas": [
+        304,
+        309
+      ],
+      "sha256": "57a1a9d4dbd2af6d377c1dd2f6d95f700e4c8256cb69775213a13c89d36873d0"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Mas Athalia mãi"
+  },
+  "ultimo": {
+    "versiculo": 21,
+    "trecho": "quando começou a reinar."
+  },
+  "recorte_sha256": "a38b89bfa1add813fb4af5d82eba8e53fb8fd88bd6c13ba62ff2b4b77b1b1234",
+  "observacao": "A abertura compartilha a página 304 com o capítulo 10. A página 309 traz o v. 21 e a nota (e), ligada a 11:19."
+}

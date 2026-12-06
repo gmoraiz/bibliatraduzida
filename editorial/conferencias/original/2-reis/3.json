@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-06.pdf",
+      "paginas": [
+        238,
+        244
+      ],
+      "sha256": "57a1a9d4dbd2af6d377c1dd2f6d95f700e4c8256cb69775213a13c89d36873d0"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "No decimo anno de Josafat"
+  },
+  "ultimo": {
+    "versiculo": 27,
+    "trecho": "voltárão para o seu paiz."
+  },
+  "recorte_sha256": "2dc58ce96cf035b3c633b6d176a5787abe75213fcac183dd69d61d53154d4ec6",
+  "observacao": "Na página 238 termina o capítulo II. Na página 244 terminam o v. 27 e o capítulo III, antes do sumário do capítulo IV.",
+  "ocr_sha256": "f91cff875b543a31176e1406ce75d23c6e1cb1041fae206ab26a74d98bb8a949"
+}

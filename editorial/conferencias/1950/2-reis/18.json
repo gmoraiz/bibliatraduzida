@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-03.pdf",
+      "paginas": [
+        375,
+        379
+      ],
+      "sha256": "e8b28f13986a0c425aa355720df0da8d6d3322db6a5e70f3a943f1b3cf27b911"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "No ano terceiro de Oséias"
+  },
+  "ultimo": {
+    "versiculo": 37,
+    "trecho": "referiram as palavras de Rabsaces. (8)"
+  },
+  "recorte_sha256": "2b4d79742f81a70bffe85b5b37faa909892da63edd353c60cb58c4ca615fd52c",
+  "observacao": "O capítulo 19 começa na página 380.",
+  "ocr_sha256": "388c221f3f0f4be252feafa31f5b074e202410700e39ff652735d0226424a587"
+}

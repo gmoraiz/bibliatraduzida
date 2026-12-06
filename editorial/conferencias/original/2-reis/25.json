@@ -1,0 +1,22 @@
+{
+  "fontes": [
+    {
+      "volume": "at-06.pdf",
+      "paginas": [
+        409,
+        417
+      ],
+      "sha256": "57a1a9d4dbd2af6d377c1dd2f6d95f700e4c8256cb69775213a13c89d36873d0"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "O nono anno do Reinado de Sedecias,"
+  },
+  "ultimo": {
+    "versiculo": 30,
+    "trecho": "o Rei em quanto viveo."
+  },
+  "recorte_sha256": "9f3e87441a3ccffcd851c022b67c4132c616fed2f67440f10a479a49ecc5b58a",
+  "observacao": "Na p. 397 terminam o v. 30, o livro e o comentário do rodapé da página precedente."
+}

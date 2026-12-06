@@ -1,0 +1,22 @@
+{
+  "fontes": [
+    {
+      "volume": "at-06.pdf",
+      "paginas": [
+        357,
+        365
+      ],
+      "sha256": "57a1a9d4dbd2af6d377c1dd2f6d95f700e4c8256cb69775213a13c89d36873d0"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "No anno terceiro"
+  },
+  "ultimo": {
+    "versiculo": 37,
+    "trecho": "lhe referirão as palavras de Rábsaces."
+  },
+  "recorte_sha256": "71f62c75b8c1b290336ba38c340161d085f45880ad744ab08883aed01ddf6866",
+  "observacao": "A página 357 é compartilhada com o capítulo 17. A nota (h) de 18:37 está no pé da última página."
+}

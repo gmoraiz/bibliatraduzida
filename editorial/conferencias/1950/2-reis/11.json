@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-03.pdf",
+      "paginas": [
+        350,
+        352
+      ],
+      "sha256": "e8b28f13986a0c425aa355720df0da8d6d3322db6a5e70f3a943f1b3cf27b911"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Mas Atália, mãe de Ocozias"
+  },
+  "ultimo": {
+    "versiculo": 21,
+    "trecho": "quando começou a reinar."
+  },
+  "recorte_sha256": "812ae96e1be89e2daaa9f8822df4aa9057eed66ede90ef6b5e5da0b532cb7730",
+  "observacao": "A página 350 contém também o fim do capítulo 10. O capítulo 12 começa na página 353.",
+  "ocr_sha256": "0e7a16ff116b263f7d7639fb78f6138233f76d3b95c21192337686b4f21c12be"
+}

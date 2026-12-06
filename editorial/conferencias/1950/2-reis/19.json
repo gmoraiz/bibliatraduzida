@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-03.pdf",
+      "paginas": [
+        380,
+        384
+      ],
+      "sha256": "e8b28f13986a0c425aa355720df0da8d6d3322db6a5e70f3a943f1b3cf27b911"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "O que tendo ouvido o rei Ezequias"
+  },
+  "ultimo": {
+    "versiculo": 37,
+    "trecho": "reinou seu filho Asaradon. (6)"
+  },
+  "recorte_sha256": "ce74f0cc2197cd73cb93a6a2e719b4fffba78d45aaa5927ec41574d2fc9b1f2c",
+  "observacao": "O capítulo 20 começa na página 385. A nota (6) de 19:37 continua na página suplementar 385 do volume III, até a referência a Inscription de Nabonide.",
+  "ocr_sha256": "ba98f5d22fcf9b1df8f10af0981b7040392b24164680b437fff122b80c9808ce"
+}

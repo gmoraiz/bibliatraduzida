@@ -1,0 +1,22 @@
+{
+  "fontes": [
+    {
+      "volume": "at-06.pdf",
+      "paginas": [
+        366,
+        375
+      ],
+      "sha256": "57a1a9d4dbd2af6d377c1dd2f6d95f700e4c8256cb69775213a13c89d36873d0"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "O que tendo ouvido o Rei Ezequias"
+  },
+  "ultimo": {
+    "versiculo": 37,
+    "trecho": "seu filho Asarhadon."
+  },
+  "recorte_sha256": "904feb1087459a212ea6dc2c090992bf453ec6967c1505cdd9afb5d6b5f754f7",
+  "observacao": "A página final contém o versículo 37 e o encerramento dos rodapés do capítulo."
+}

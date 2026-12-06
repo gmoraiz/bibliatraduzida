@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-03.pdf",
+      "paginas": [
+        362,
+        366
+      ],
+      "sha256": "e8b28f13986a0c425aa355720df0da8d6d3322db6a5e70f3a943f1b3cf27b911"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "No ano vinte e sete de Jeroboão"
+  },
+  "ultimo": {
+    "versiculo": 38,
+    "trecho": "reinou seu filho Acaz."
+  },
+  "recorte_sha256": "f89d97d09ecc2e1de6f6f35eabc8876c6557342bd6b35ae57ae4d71048a81d8f",
+  "observacao": "O capítulo 16 começa na página 366.",
+  "ocr_sha256": "38b8d74feef4a017cff4f5981f50fe643540e0ac2f923bce26384ebd75396547"
+}

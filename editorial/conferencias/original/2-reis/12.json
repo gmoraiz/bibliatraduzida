@@ -1,0 +1,22 @@
+{
+  "fontes": [
+    {
+      "volume": "at-06.pdf",
+      "paginas": [
+        310,
+        315
+      ],
+      "sha256": "57a1a9d4dbd2af6d377c1dd2f6d95f700e4c8256cb69775213a13c89d36873d0"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "No anno setimo de Jehu"
+  },
+  "ultimo": {
+    "versiculo": 21,
+    "trecho": "reinou Amasias seu filho."
+  },
+  "recorte_sha256": "b63c0db45b7d0a15262dd1483b7964791bb8ce9bec4acbd9f11bb17e6c945ae2",
+  "observacao": "O capítulo abre na página 310. Ao fim do v. 21 a página 315 conserva a continuação da nota anterior e as notas (f) e (g)."
+}

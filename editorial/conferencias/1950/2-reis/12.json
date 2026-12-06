@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-03.pdf",
+      "paginas": [
+        353,
+        355
+      ],
+      "sha256": "e8b28f13986a0c425aa355720df0da8d6d3322db6a5e70f3a943f1b3cf27b911"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "No ano sétimo de Jeú reinou Joás"
+  },
+  "ultimo": {
+    "versiculo": 21,
+    "trecho": "reinou Amasias seu filho."
+  },
+  "recorte_sha256": "8d215c55284323711c3ee3b09da5b5acce4214a8c06f2912ef979226ebaabaf6",
+  "observacao": "O capítulo 13 começa na página 355.",
+  "ocr_sha256": "f1fd3ee4fb60beef4c15793b5f93e5a34e677fb93e083f919a6ec28bd54b249a"
+}

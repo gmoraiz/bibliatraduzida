@@ -1,0 +1,22 @@
+{
+  "fontes": [
+    {
+      "volume": "at-06.pdf",
+      "paginas": [
+        389,
+        393
+      ],
+      "sha256": "57a1a9d4dbd2af6d377c1dd2f6d95f700e4c8256cb69775213a13c89d36873d0"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Josias tinha oito annos"
+  },
+  "ultimo": {
+    "versiculo": 20,
+    "trecho": "sobre este lugar."
+  },
+  "recorte_sha256": "b1389aaaec992d8aebc442cc1d065099f231d1764d4ca8b4d95abe73caae7a68",
+  "observacao": "A p. 369 traz a data marginal do início do reinado de Josias. O reclame da p. 373 remete ao próximo capítulo."
+}

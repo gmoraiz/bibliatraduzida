@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-03.pdf",
+      "paginas": [
+        394,
+        399
+      ],
+      "sha256": "e8b28f13986a0c425aa355720df0da8d6d3322db6a5e70f3a943f1b3cf27b911"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Êles pois referiram ao rei"
+  },
+  "ultimo": {
+    "versiculo": 37,
+    "trecho": "tudo o que fizeram seus pais."
+  },
+  "recorte_sha256": "6548a39fab7094a1924cf6bc184b95dde03d921913e6f81a48e65a9e25c0bac3",
+  "observacao": "O capítulo 24 começa na página 399. O rodapé da página 394 encerra a nota (7) de 22:20.",
+  "ocr_sha256": "3857117a87720aeea32e59398dc767debf957d480fd7767fb2325ce9147eb0c6"
+}

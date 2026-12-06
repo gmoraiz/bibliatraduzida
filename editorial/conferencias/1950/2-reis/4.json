@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-03.pdf",
+      "paginas": [
+        321,
+        326
+      ],
+      "sha256": "e8b28f13986a0c425aa355720df0da8d6d3322db6a5e70f3a943f1b3cf27b911"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Mas uma mulher que o era de um dos profetas"
+  },
+  "ultimo": {
+    "versiculo": 44,
+    "trecho": "conforme a palavra do Senhor."
+  },
+  "recorte_sha256": "c32e9de533b61bfb008834c6401d9cf0b45740fa0622b88f8c3555d71ade6207",
+  "observacao": "A página 321 contém também o fim do capítulo 3. O capítulo 5 começa na página 326.",
+  "ocr_sha256": "3b8f88b3b41997fc4faf2758ac9ca1b24d4fb0353d4cd08d122ab134b82ed2ff"
+}

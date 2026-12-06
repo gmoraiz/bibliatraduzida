@@ -1,14 +1,14 @@
 # Transcrever 2 Reis na edição original
 
-- Estado: backlog
+- Estado: em-andamento
 - Prioridade: normal
 - Depende de: 1950-2-reis-livro-ocr
 - Edição: original
 - Livro: 2-reis
 - Capítulos: 1-25
 
-O capítulo 4 já tem PDF e pode seguir para OCR assim que a base de 1950 e o recorte da original forem aceitos. Os capítulos 1–3, 5–25 aguardam os PDFs do [cartão de recortes](original-2-reis-livro-recortes.md). [PDFs da original](../../edicoes/figueiredo-original/2-reis/)
+Os capítulos 1–4 têm transcrição integral cotejada em duas leituras no tomo VI, páginas físicas 223–254. Os quatro sumários, 114 versículos e 35 rodapés estão registrados nas fichas. As chamadas por letra conservam a posição no texto. As datas marginais de 1:1, 3:9 e 4:17 foram registradas nos respectivos versículos. O capítulo 4 foi conferido depois da substituição do antigo PDF de 2 Samuel. [Textos e fac-símiles](../../edicoes/figueiredo-original/2-reis/) · [Fichas](../conferencias/original/2-reis/) · [Tomo VI](../../material/biblia-figueiredo-original/at-06.pdf)
 
-Para cada capítulo N, verificar `python scripts/conferencia.py ocr 1950 2-reis N` e a ficha do recorte da original. Transcrever a grafia, o sumário, os versículos e as notas da própria edição, lendo também as páginas suplementares indicadas. Fonte em [at-06.pdf](../../material/biblia-figueiredo-original/at-06.pdf).
+Os capítulos 5–13 e 15–25 têm recortes aceitos e podem seguir para a primeira transcrição. A revisão desses capítulos cobriu o fac-símile, os limites e a ordem das páginas. O capítulo 14 ainda depende da conferência do fim de 1950 e do recorte da original. [Recortes](original-2-reis-livro-recortes.md) · [Pendência do capítulo 14](1950-2-reis-14-final.md)
 
-Concluir com os JSONs dos capítulos 1–25 em `edicoes/figueiredo-original/2-reis/`, duas leituras registradas por capítulo e validação com `python scripts/conferir_ocr.py original 2-reis`. Ao publicar o primeiro capítulo, cadastrar o livro no índice da edição. [rotina editorial](../../AGENTS.md) · [ficha de conferência](../conferencias/README.md)
+Para transcrever cada capítulo restante, validar a base de 1950 e o recorte da original antes das duas leituras do impresso. [Rotina editorial](../../AGENTS.md)

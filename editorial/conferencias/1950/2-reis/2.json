@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-03.pdf",
+      "paginas": [
+        311,
+        315
+      ],
+      "sha256": "e8b28f13986a0c425aa355720df0da8d6d3322db6a5e70f3a943f1b3cf27b911"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Aconteceu pois que quando o Senhor"
+  },
+  "ultimo": {
+    "versiculo": 25,
+    "trecho": "lá voltou para Samaria."
+  },
+  "recorte_sha256": "864b2fc0260717b8939d2bb398afc01e9dd160947b60470115620e3af80caa43",
+  "observacao": "A página 311 contém também o fim do capítulo 1. O capítulo 3 começa na página 315.",
+  "ocr_sha256": "8a771c9d23e40344ff44096be88d4e4989991d19a6c54e02d85cd7e8f68ff7c6"
+}
