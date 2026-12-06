@@ -1,21 +1,45 @@
+function correctionButton({ marker, id }) {
+  const label = escapeHtmlAttr(marker);
+  return `<button type="button" class="fn-correction" aria-label="Ver trecho danificado ${label}" aria-expanded="false" aria-controls="${id}">${label}</button>`;
+}
+
+function linkCorrections(html, remaining) {
+  if (!remaining.length) return html;
+  // Preserve note calls and HTML tags. Only bracketed text can identify a correction.
+  return html.replace(/<sup data-nota="[\w-]+">[\s\S]*?<\/sup>|<[^>]+>|\[[^\[\]<>]+\]/g, token => {
+    const index = remaining.findIndex(ref => ref.marker === token);
+    if (index < 0) return token;
+    return correctionButton(remaining.splice(index, 1)[0]);
+  });
+}
+
 function renderCorrection(correction, id) {
   const { sugestao, imagem, pdf, local, descricao, explicacao, fonte } = correction;
   const imageUrl = escapeHtmlAttr(imagem);
   const sourceTitle = escapeHtmlAttr(fonte?.titulo);
   const source = /^https?:\/\//i.test(fonte?.url) ? `<a href="${escapeHtmlAttr(fonte.url)}" target="_blank" rel="noopener noreferrer">${sourceTitle}</a>` : sourceTitle;
-  const page = pdf ? ` <a href="${escapeHtmlAttr(pdf)}" target="_blank" rel="noopener">Ver página no PDF</a> ·` : '';
-  const suggestion = sugestao ? ` · Sugestão editorial <b>[${escapeHtmlAttr(sugestao)}]</b>` : '';
-  return `<span class="fn-editorial"><strong>Trecho danificado</strong>${suggestion}
-    <span class="fn-evidence"><button type="button" class="fn-scan-toggle" aria-expanded="false" aria-controls="${id}">Ver linha ampliada</button>
-    <span class="fn-scan" id="${id}" hidden><span class="fn-scan-scroll" tabindex="0" role="region" aria-label="Linha do exemplar ampliada"><img src="${imageUrl}" alt="${escapeHtmlAttr(descricao)}" loading="lazy"></span>
-    <span>${escapeHtmlAttr(local)}${page} <a href="${imageUrl}" target="_blank" rel="noopener">Abrir imagem em tamanho integral</a></span></span></span>
-    <span class="fn-explanation">${escapeHtmlAttr(explicacao)} ${source}</span></span>`;
+  const page = pdf ? `<a href="${escapeHtmlAttr(pdf)}" target="_blank" rel="noopener">Ver página no PDF</a> · ` : '';
+  const title = sugestao ? `Sugestão editorial [${escapeHtmlAttr(sugestao)}]` : 'Trecho apagado';
+  return `<span class="fn-editorial" id="${id}" role="region" aria-labelledby="${id}_titulo" hidden>
+    <span class="fn-editorial-heading"><strong id="${id}_titulo">${title}</strong><button type="button" class="fn-editorial-close" aria-label="Fechar imagem do trecho danificado">✕</button></span>
+    <span class="fn-evidence"><img src="${imageUrl}" alt="${escapeHtmlAttr(descricao)}" loading="lazy">
+    <span>${escapeHtmlAttr(local)}</span><span>${escapeHtmlAttr(explicacao)} ${source}</span>
+    <span>${page}<a href="${imageUrl}" target="_blank" rel="noopener">Abrir imagem em tamanho integral</a></span></span></span>`;
 }
 
-export function renderFootnote(note, label, popupId, inline = false) {
+export function renderFootnote(note, label, popupId, inline = false, passageRefs = []) {
   const id = escapeHtmlAttr(popupId);
-  const corrections = (note.correcoes || []).map((item, index) => renderCorrection(item, `${id}_linha_${index + 1}`)).join('');
-  return `<sup class="fnref${inline ? ' fn-inline' : ''}"><button type="button" class="fn-toggle" aria-expanded="false" aria-controls="${id}">${label}</button><span class="fn-popup" id="${id}"><button type="button" class="fn-close" aria-label="Fechar nota">✕</button>${corrections}<span class="fn-label">${note.rotulo}</span> — <span>${note.texto}</span></span></sup>`;
+  const refs = (note.correcoes || []).map((item, index) => ({
+    item, id: `${id}_linha_${index + 1}`, marker: `[${item.sugestao || 'trecho apagado'}]`,
+  }));
+  passageRefs.push(...refs);
+  const remaining = [...refs];
+  const heading = linkCorrections(note.rotulo, remaining);
+  const body = linkCorrections(note.texto, remaining);
+  // When the bracket is in the verse, also offer its photograph from the editorial note.
+  const otherLinks = remaining.map(ref => ' ' + correctionButton(ref)).join('');
+  const panels = refs.map(ref => renderCorrection(ref.item, ref.id)).join('');
+  return `<sup class="fnref${inline ? ' fn-inline' : ''}"><button type="button" class="fn-toggle" aria-expanded="false" aria-controls="${id}">${label}</button><span class="fn-popup" id="${id}"><button type="button" class="fn-close" aria-label="Fechar nota">✕</button><span class="fn-body"><span class="fn-label">${heading}</span> — <span>${body}${otherLinks}</span></span>${panels}</span></sup>`;
 }
 
 function endnoteKeys(item) {
@@ -35,16 +59,21 @@ export function renderVerseHtml(item, notes, numbered, prefix, comparison = fals
   const popupBase = `popup_${prefix}_${verseId}_`;
   let index = 0;
   const inlineKeys = new Set();
-  const text = (item.texto || '').replace(/<sup data-nota="([\w-]+)">([\s\S]*?)<\/sup>/g, (_, key, label) => {
+  const passageRefs = [];
+  const source = item.texto || '';
+  const calls = /<sup data-nota="([\w-]+)">([\s\S]*?)<\/sup>/g;
+  const inlineNotes = Array.from(source.matchAll(calls), ([, key, label]) => {
     if (!notes[key]) return label;
     inlineKeys.add(key);
-    return renderFootnote(notes[key], label, popupBase + ++index, true);
+    return renderFootnote(notes[key], label, popupBase + ++index, true, passageRefs);
   });
   const endnotes = endnoteKeys(item)
     .filter(key => notes[key] && !inlineKeys.has(key))
-    .map(key => renderFootnote(notes[key], `[${numbered.indexOf(key) + 1}]`, popupBase + ++index))
+    .map(key => renderFootnote(notes[key], `[${numbered.indexOf(key) + 1}]`, popupBase + ++index, false, passageRefs))
     .join('');
-  const margin = item.margem ? `<small class="verse-margin">À margem — ${item.margem}</small>` : '';
+  let callIndex = 0;
+  const text = linkCorrections(source, passageRefs).replace(calls, () => inlineNotes[callIndex++]);
+  const margin = item.margem ? `<small class="verse-margin">À margem — ${linkCorrections(item.margem, passageRefs)}</small>` : '';
   const number = item.n === 0 ? '' : (item.numeroImpresso ?? item.n);
   return `<span class="vnum"><a href="#${verseId}" name="${name}" onclick="onVerseNumberClick(event,${item.n});return false;">${escapeHtmlAttr(number)}</a></span>${text}${endnotes}${margin}`;
 }
@@ -62,12 +91,38 @@ export function renderChapterHtml(chapter, prefix = 'main') {
 }
 
 export function dismissFootnote(restoreFocus = false) {
+  closeCorrection();
   const popup = document.querySelector('.fn-popup.active');
   if (!popup) return;
   popup.classList.remove('active');
   const trigger = popup.previousElementSibling;
   trigger.setAttribute('aria-expanded', 'false');
   if (restoreFocus) trigger.focus();
+}
+
+let activeCorrection;
+
+function setCorrectionExpanded(panel, expanded) {
+  panel.hidden = !expanded;
+  for (const button of document.querySelectorAll(`.fn-correction[aria-controls="${CSS.escape(panel.id)}"]`)) {
+    button.setAttribute('aria-expanded', String(expanded));
+  }
+}
+
+function closeCorrection(restoreFocus = false) {
+  if (!activeCorrection) return;
+  const { panel, button } = activeCorrection;
+  setCorrectionExpanded(panel, false);
+  if (restoreFocus) button.focus();
+  activeCorrection = null;
+}
+
+function openFootnote(popup) {
+  dismissFootnote();
+  popup.previousElementSibling.setAttribute('aria-expanded', 'true');
+  popup.classList.add('active');
+  popup.querySelector('.fn-body').scrollTop = 0;
+  positionFootnote(popup);
 }
 
 function positionFootnote(popup) {
@@ -79,24 +134,31 @@ function positionFootnote(popup) {
 
 export function bindFootnotes() {
   document.addEventListener('click', event => {
-    const scan = event.target.closest('.fn-scan-toggle');
-    if (scan) {
-      const panel = document.getElementById(scan.getAttribute('aria-controls'));
-      panel.hidden = !panel.hidden;
-      scan.setAttribute('aria-expanded', String(!panel.hidden));
-      scan.textContent = panel.hidden ? 'Ver linha ampliada' : 'Recolher linha ampliada';
+    const button = event.target.closest('.fn-correction');
+    if (button) {
+      const panel = document.getElementById(button.getAttribute('aria-controls'));
+      const open = panel.hidden;
+      closeCorrection();
+      if (open) {
+        const popup = panel.closest('.fn-popup');
+        if (!popup.classList.contains('active')) openFootnote(popup);
+        setCorrectionExpanded(panel, true);
+        activeCorrection = { panel, button };
+        panel.querySelector('.fn-evidence').scrollTop = 0;
+        if (popup.contains(button)) button.scrollIntoView({ block: 'nearest' });
+        panel.querySelector('.fn-editorial-close').focus();
+        panel.scrollIntoView({ block: 'nearest' });
+      }
+      return;
+    }
+    if (event.target.closest('.fn-editorial-close')) {
+      closeCorrection(true);
       return;
     }
     const trigger = event.target.closest('.fn-toggle');
     if (trigger) {
-      const open = trigger.getAttribute('aria-expanded') === 'false';
-      dismissFootnote();
-      if (open) {
-        const popup = document.getElementById(trigger.getAttribute('aria-controls'));
-        trigger.setAttribute('aria-expanded', 'true');
-        popup.classList.add('active');
-        positionFootnote(popup);
-      }
+      if (trigger.getAttribute('aria-expanded') === 'true') dismissFootnote();
+      else openFootnote(document.getElementById(trigger.getAttribute('aria-controls')));
     } else if (event.target.closest('.fn-close')) {
       dismissFootnote(true);
     } else if (!event.target.closest('.fn-popup')) {
@@ -104,8 +166,11 @@ export function bindFootnotes() {
     }
   });
   document.addEventListener('keydown', event => {
-    if (event.key === 'Escape') dismissFootnote(true);
-  });
+    if (event.key !== 'Escape' || !document.querySelector('.fn-popup.active')) return;
+    event.stopPropagation();
+    if (activeCorrection) closeCorrection(true);
+    else dismissFootnote(true);
+  }, true);
   window.addEventListener('resize', () => {
     const popup = document.querySelector('.fn-popup.active');
     if (popup) positionFootnote(popup);
@@ -129,5 +194,8 @@ export function renderChapterSummary(chapter, prefix) {
   const summaryHtml = escapeHtmlAttr(chapter.sumario)
     .replace(/&lt;(\/?(?:em|strong|i|b))&gt;/g, '<$1>');
   const note = chapter.notas?.[chapter.sumarioNota];
-  return note ? summaryHtml + renderFootnote(note, '(*)', `popup_${prefix}_sumarioNota`) : summaryHtml;
+  if (!note) return summaryHtml;
+  const refs = [];
+  const footnote = renderFootnote(note, '(*)', `popup_${prefix}_sumarioNota`, false, refs);
+  return linkCorrections(summaryHtml, refs) + footnote;
 }

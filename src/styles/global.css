@@ -645,60 +645,82 @@ sup.fn-inline {
   z-index: 100;
   background: #fffff0;
   border: 1px solid #888;
-  padding: 10px 14px;
   font-size: 15px;
   line-height: 1.6;
   width: 420px;
   max-width: 90vw;
   max-height: 65vh;
-  overflow-y: auto;
+  overflow: hidden;
   box-shadow: 2px 3px 8px rgba(0,0,0,0.18);
   left: var(--note-left, 0);
   top: 1.4em;
   color: #111;
   text-align: left;
+  cursor: auto;
 }
 
-.fn-popup.active { display: block; }
+.fn-popup.active { display: flex; flex-direction: column; }
+body:has(.fn-popup.active) .theme-fab { z-index: 90; }
+.fn-body {
+  display: block;
+  padding: 10px 34px 10px 14px;
+  overflow-y: auto;
+  overscroll-behavior: contain;
+}
 .fn-popup .fn-label { font-weight: bold; font-style: italic; }
-.fn-popup .fn-close {
-  position: absolute;
-  top: 5px;
-  right: 8px;
+.fn-close, .fn-editorial-close {
   cursor: pointer;
   font-size: 14px;
-  color: #555;
+  color: inherit;
   line-height: 1;
   background: none;
   border: none;
-  padding: 2px 4px;
+  min-width: 28px;
+  min-height: 28px;
 }
-.fn-popup .fn-close:hover { color: #000; }
-.fn-editorial {
-  display: block;
-  margin: 0 0 .75em;
-  padding: .35em 1em .7em .7em;
-  border-inline-start: 3px solid currentColor;
-  border-block-end: 1px dotted currentColor;
+.fn-close {
+  position: absolute;
+  top: 4px;
+  right: 4px;
 }
-.fn-evidence, .fn-explanation { display: block; margin-top: .4em; }
-.fn-scan-toggle {
-  color: inherit;
-  background: transparent;
-  border: 1px solid currentColor;
-  border-radius: .25em;
-  padding: .25em .65em;
+.fn-correction {
+  display: inline;
+  border: 0;
+  padding: 0;
+  background: none;
+  color: #a12828;
   font: inherit;
+  text-decoration: underline;
+  text-underline-offset: .12em;
   cursor: pointer;
 }
-.fn-editorial a { color: inherit; text-decoration: underline; }
-.fn-scan-scroll {
-  display: block;
-  margin: .45em 0 .25em;
-  overflow-x: auto;
-  background: white;
+body.dark-mode .fn-correction { color: #ffa09a; }
+.fn-editorial:not([hidden]) {
+  display: flex;
+  flex-direction: column;
+  flex: none;
+  height: min(34vh, 22rem);
+  border-top: 1px solid #a89782;
 }
-.fn-scan-scroll img { display: block; width: auto; max-width: none; height: auto; }
+.fn-editorial-heading {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: .6em;
+  padding: 4px 4px 4px 14px;
+}
+.fn-evidence {
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  padding: 0 14px 10px;
+}
+.fn-evidence img {
+  display: block;
+  max-width: 100%;
+  height: auto;
+}
+.fn-evidence > span { display: block; margin-top: .4em; }
+.fn-evidence a { color: inherit; text-decoration: underline; }
 
 
 /* ── Bio boxes ── */
@@ -1141,9 +1163,9 @@ body.pdf-modal-open {
     width: auto;
     max-width: calc(100vw - 20px);
     max-height: 45vh;
-    overflow-y: auto;
     z-index: 300;
   }
+  .fn-editorial:not([hidden]) { max-height: 26vh; }
 
   /* No fallback mobile, o PDF não deve ficar preso à caixa do conteúdo textual */
   #chapter-pdf-toolbar,
