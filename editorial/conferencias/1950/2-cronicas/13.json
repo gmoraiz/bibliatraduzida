@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-04.pdf",
+      "paginas": [
+        40,
+        43
+      ],
+      "sha256": "fad53e8049c9eedc2303199892c89996149946e6054e68efa096b4c8ce62bd94"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "No ano décimo oitavo do rei Jeroboão,"
+  },
+  "ultimo": {
+    "versiculo": 22,
+    "trecho": "no livro do profeta Ado."
+  },
+  "recorte_sha256": "07de8158be223205994317f59a445d12c08a799d9b015761842e03a92e1e1e16",
+  "observacao": "A p. 40 encerra 12:16 e a nota de 12:5. A p. 43 contém 13:21–22 e a abertura de 14. Duas leituras do sumário, dos versículos e dos rodapés nas imagens do volume IV.",
+  "ocr_sha256": "9895d8a8ca71e37223742a62be2bc80d2bd052d6a1995d513a0d2c8939b10e4a"
+}

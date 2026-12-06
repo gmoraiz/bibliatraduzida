@@ -1,0 +1,22 @@
+{
+  "fontes": [
+    {
+      "volume": "at-07.pdf",
+      "paginas": [
+        271,
+        276
+      ],
+      "sha256": "0be02c1dd6d1ead3650bf816a5b0802595e00dbcfe429bd8c062e6d60455a928"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "No anno decimo oitavo do Rei Jeroboão"
+  },
+  "ultimo": {
+    "versiculo": 22,
+    "trecho": "no Livro do Profeta Addo."
+  },
+  "recorte_sha256": "9d6fa179e265f8f468784a7027ec4ac9965e3d35a496f77ed522a94d0e4f3e4e",
+  "observacao": "A p. 271 também traz 12:15–16 e a nota (b) de 12:16. O v. 22 termina na p. 276, antes do reclamo do próximo capítulo."
+}

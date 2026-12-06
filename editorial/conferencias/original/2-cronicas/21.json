@@ -1,0 +1,22 @@
+{
+  "fontes": [
+    {
+      "volume": "at-07.pdf",
+      "paginas": [
+        315,
+        320
+      ],
+      "sha256": "0be02c1dd6d1ead3650bf816a5b0802595e00dbcfe429bd8c062e6d60455a928"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "E Adormeceo Josafat com seus pais,"
+  },
+  "ultimo": {
+    "versiculo": 20,
+    "trecho": "mas não em o sepulchro dos Reis."
+  },
+  "recorte_sha256": "31dfeeb2f7ab03943568f9388e42f61f240ab4cc64e5fc2ba5e6d75dfbbbdb68",
+  "observacao": "O título abre a p. 315. Os vv. 19–20 e as notas (g) e (h) terminam na p. 320."
+}

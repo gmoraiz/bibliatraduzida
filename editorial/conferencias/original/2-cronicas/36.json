@@ -1,0 +1,22 @@
+{
+  "fontes": [
+    {
+      "volume": "at-07.pdf",
+      "paginas": [
+        411,
+        418
+      ],
+      "sha256": "0be02c1dd6d1ead3650bf816a5b0802595e00dbcfe429bd8c062e6d60455a928"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Pegou logo o Povo da terra"
+  },
+  "ultimo": {
+    "versiculo": 23,
+    "trecho": "Deos seja com elle, e va-se."
+  },
+  "recorte_sha256": "6f22de5df04c0f4cc7bc0cb011e28a52b2c677bd2de546eef44338b5354e7fa3",
+  "observacao": "A página física 411 é compartilhada com XXXV. Na 412, as primeiras linhas de rodapé concluem a nota (i) de 35:27. Na 418, após 36:23, lê-se o encerramento dos dois livros dos Paralipomenos; a página seguinte está em branco."
+}

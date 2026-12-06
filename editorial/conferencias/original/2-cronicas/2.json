@@ -1,0 +1,22 @@
+{
+  "fontes": [
+    {
+      "volume": "at-07.pdf",
+      "paginas": [
+        215,
+        220
+      ],
+      "sha256": "0be02c1dd6d1ead3650bf816a5b0802595e00dbcfe429bd8c062e6d60455a928"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Resolveo pois Salamão fundar a casa"
+  },
+  "ultimo": {
+    "versiculo": 18,
+    "trecho": "inspectores das obras do Povo."
+  },
+  "recorte_sha256": "3e4193974413c20d0012cd637575dd09eb34f772afb0fd2294df5a2e6a81644c",
+  "observacao": "O título e 2:1 estão abaixo do final do primeiro capítulo na página 215. A página 220 termina com 2:18. O capítulo III abre na página seguinte."
+}

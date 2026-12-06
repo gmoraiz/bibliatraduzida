@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-04.pdf",
+      "paginas": [
+        29,
+        33
+      ],
+      "sha256": "fad53e8049c9eedc2303199892c89996149946e6054e68efa096b4c8ce62bd94"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "A rainha de Sabá, tendo também ouvido a fama"
+  },
+  "ultimo": {
+    "versiculo": 31,
+    "trecho": "reinou Roboão seu filho em seu lugar."
+  },
+  "recorte_sha256": "ca511d665164ed9fefa8dc676942d7c11e223b2fe902dca14d66f0908c2de57e",
+  "observacao": "A primeira página traz ainda a continuação da nota sobre Ofir de 8:18. A página 33 contém também a abertura de 10 e a nota de 10:1.",
+  "ocr_sha256": "dbefcf419c81cd7d9551dceb4e812b95c11ee7e7e996834d402b44338d9b0fcf"
+}

@@ -1,0 +1,22 @@
+{
+  "fontes": [
+    {
+      "volume": "at-07.pdf",
+      "paginas": [
+        338,
+        344
+      ],
+      "sha256": "0be02c1dd6d1ead3650bf816a5b0802595e00dbcfe429bd8c062e6d60455a928"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Amasias tinha vinte e sinco annos"
+  },
+  "ultimo": {
+    "versiculo": 28,
+    "trecho": "na Cidade de David."
+  },
+  "recorte_sha256": "aee70a541be1332b46e6ecbbaaff691a72f403a5f7c04f0bcf3a9ca1abb511fa",
+  "observacao": "Abrange as páginas impressas 312–318. A página física 344 contém também a abertura de XXVI e sua primeira nota."
+}

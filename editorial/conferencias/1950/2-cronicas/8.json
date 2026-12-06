@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-04.pdf",
+      "paginas": [
+        26,
+        28
+      ],
+      "sha256": "fad53e8049c9eedc2303199892c89996149946e6054e68efa096b4c8ce62bd94"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Passados pois vinte anos depois que Salomão"
+  },
+  "ultimo": {
+    "versiculo": 18,
+    "trecho": "talentos de ouro. (2)"
+  },
+  "recorte_sha256": "53af7ed6d99560796abd190d712dfda47fe13fa19a472671950971e67c6b7f71",
+  "observacao": "A página 26 traz também o fim de 7. O versículo 18 termina na página 28. A nota (2), OFIR, continua na página suplementar 29 do volume IV até “La Bible et les découvertes modernes.”, antes da nota de 9:1.",
+  "ocr_sha256": "c4327af59350ca3f67a1a2acd717ec5a9c95aa2a23003cc5b1f42d4914f65959"
+}

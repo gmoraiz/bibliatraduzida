@@ -1,0 +1,22 @@
+{
+  "fontes": [
+    {
+      "volume": "at-07.pdf",
+      "paginas": [
+        259,
+        263
+      ],
+      "sha256": "0be02c1dd6d1ead3650bf816a5b0802595e00dbcfe429bd8c062e6d60455a928"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Partio pois Roboão para Siquem"
+  },
+  "ultimo": {
+    "versiculo": 19,
+    "trecho": "David até ao dia d’hoje."
+  },
+  "recorte_sha256": "3fb987c10fd73bd8374225c47c515b669d3c731040143e71257c34c93581cfa6",
+  "observacao": "A página inicial traz o fim de IX e a nota (f) de 9:29. A página final contém 10:19 e o início de XI."
+}

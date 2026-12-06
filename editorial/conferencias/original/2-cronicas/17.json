@@ -1,0 +1,22 @@
+{
+  "fontes": [
+    {
+      "volume": "at-07.pdf",
+      "paginas": [
+        290,
+        294
+      ],
+      "sha256": "0be02c1dd6d1ead3650bf816a5b0802595e00dbcfe429bd8c062e6d60455a928"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Em seu lugar pois reinou seu filho Josafat,"
+  },
+  "ultimo": {
+    "versiculo": 19,
+    "trecho": "por todo o Juda."
+  },
+  "recorte_sha256": "594d607cd010e174ac748a922c83363ee9db9942f9029d916e4a1a1167913cf3",
+  "observacao": "O título abre a p. 290. O v. 19 e sua nota (f), assinada por Calmet, terminam na p. 294."
+}

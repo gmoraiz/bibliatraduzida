@@ -1,0 +1,22 @@
+{
+  "fontes": [
+    {
+      "volume": "at-07.pdf",
+      "paginas": [
+        243,
+        248
+      ],
+      "sha256": "0be02c1dd6d1ead3650bf816a5b0802595e00dbcfe429bd8c062e6d60455a928"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Tendo pois Salamão acabado a sua oração"
+  },
+  "ultimo": {
+    "versiculo": 22,
+    "trecho": "sobre elles todos estes males."
+  },
+  "recorte_sha256": "1473018940e7c766efdfe9edbe8c2987b35cb28b7857061ee47d7ad4257105cd",
+  "observacao": "VII ocupa as páginas impressas 217–222. As notas de 7:8 e 7:10 continuam nas páginas físicas 245 e 246."
+}

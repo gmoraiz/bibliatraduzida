@@ -1,0 +1,22 @@
+{
+  "fontes": [
+    {
+      "volume": "at-07.pdf",
+      "paginas": [
+        230,
+        233
+      ],
+      "sha256": "0be02c1dd6d1ead3650bf816a5b0802595e00dbcfe429bd8c062e6d60455a928"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Recolheo pois Salamão tudo o que David"
+  },
+  "ultimo": {
+    "versiculo": 14,
+    "trecho": "tinha enchido a casa de Deos."
+  },
+  "recorte_sha256": "421150d98f121b8d758f1d3e9a96a418ad83bf5d357a92d6d1c01863ff6c1ee9",
+  "observacao": "A página 230 abre o capítulo e traz uma data marginal junto a 5:2. Na página 233, 5:14 antecede o título do capítulo VI, ao qual pertence o rodapé (a)."
+}

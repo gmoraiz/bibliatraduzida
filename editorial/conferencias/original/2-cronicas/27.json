@@ -1,0 +1,22 @@
+{
+  "fontes": [
+    {
+      "volume": "at-07.pdf",
+      "paginas": [
+        351,
+        353
+      ],
+      "sha256": "0be02c1dd6d1ead3650bf816a5b0802595e00dbcfe429bd8c062e6d60455a928"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Joathão era de vinte e sinco annos"
+  },
+  "ultimo": {
+    "versiculo": 9,
+    "trecho": "reinou seu filho Accáz."
+  },
+  "recorte_sha256": "600a3ed39ae7337acdca9256ddb889aca134bf1aa5349d45e146dd7e6f12a324",
+  "observacao": "A primeira página contém o final de XXVI e a sua nota (i). A página seguinte ao recorte abre XXVIII."
+}

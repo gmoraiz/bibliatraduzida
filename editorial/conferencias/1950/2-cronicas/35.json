@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-04.pdf",
+      "paginas": [
+        110,
+        113
+      ],
+      "sha256": "fad53e8049c9eedc2303199892c89996149946e6054e68efa096b4c8ce62bd94"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Depois celebrou Josias em Jerusalém"
+  },
+  "ultimo": {
+    "versiculo": 27,
+    "trecho": "dos reis de Judá e de Israel."
+  },
+  "recorte_sha256": "a146db4e18792a95cde6d0655edb7516172e3c3d08f3e02aa916b54b45f9af80",
+  "observacao": "O capítulo 35 abre no alto da página 110. A página 113 contém o último versículo e a abertura do capítulo 36.",
+  "ocr_sha256": "553262b058ba8eeaf57a596e1f4b2e57897d34b768c58944cdf09c1280ddc694"
+}

@@ -1,0 +1,22 @@
+{
+  "fontes": [
+    {
+      "volume": "at-07.pdf",
+      "paginas": [
+        233,
+        242
+      ],
+      "sha256": "0be02c1dd6d1ead3650bf816a5b0802595e00dbcfe429bd8c062e6d60455a928"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Então disse Salamão:"
+  },
+  "ultimo": {
+    "versiculo": 42,
+    "trecho": "que usaste com teu servo David."
+  },
+  "recorte_sha256": "94fff695987d9a531eed980005fa9d860de6133584e05691d8d288e97cd3c67b",
+  "observacao": "O capítulo começa depois de 5:14 na página 233. A página 242 inclui 6:41–42 e a nota final (c), que termina com Pereira. A abertura do capítulo VII está na página 243."
+}

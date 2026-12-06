@@ -1,0 +1,22 @@
+{
+  "fontes": [
+    {
+      "volume": "at-07.pdf",
+      "paginas": [
+        221,
+        225
+      ],
+      "sha256": "0be02c1dd6d1ead3650bf816a5b0802595e00dbcfe429bd8c062e6d60455a928"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Começou pois Salamão a edificar o Templo"
+  },
+  "ultimo": {
+    "versiculo": 17,
+    "trecho": "chamou-a Booz."
+  },
+  "recorte_sha256": "3c42fbbe8e671830f0f02ed41798a43ef63c98b3282ab04191ea7ede9b7f7755",
+  "observacao": "O título, 3:1 e a data à margem de 3:2 estão na página 221. O capítulo IV começa abaixo de 3:17 na página 225."
+}

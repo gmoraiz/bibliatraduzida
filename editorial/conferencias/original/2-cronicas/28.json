@@ -1,0 +1,22 @@
+{
+  "fontes": [
+    {
+      "volume": "at-07.pdf",
+      "paginas": [
+        354,
+        360
+      ],
+      "sha256": "0be02c1dd6d1ead3650bf816a5b0802595e00dbcfe429bd8c062e6d60455a928"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Accáz tinha vinte annos"
+  },
+  "ultimo": {
+    "versiculo": 27,
+    "trecho": "reinou seu filho Ezequias."
+  },
+  "recorte_sha256": "259125a40a2c65e4536fb7d2b05add9fc012074c7e27cdec26cdec0f45949150",
+  "observacao": "A página física 354 abre XXVIII. A 360 contém o fim de 28:27 antes da abertura de XXIX."
+}

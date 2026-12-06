@@ -1,0 +1,22 @@
+{
+  "fontes": [
+    {
+      "volume": "at-07.pdf",
+      "paginas": [
+        368,
+        376
+      ],
+      "sha256": "0be02c1dd6d1ead3650bf816a5b0802595e00dbcfe429bd8c062e6d60455a928"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "(a) Enviou tambem Ezequias"
+  },
+  "ultimo": {
+    "versiculo": 27,
+    "trecho": "até á santa morada do Ceo."
+  },
+  "recorte_sha256": "0cc3258286514f3febdae9b8f92f313fe89c1c14155b7444040299c205816be8",
+  "observacao": "A nota (a) do v. 1 começa na página física 368 e prossegue na seguinte. Na 376 terminam o v. 27 e a sua nota, antes do título de XXXI."
+}

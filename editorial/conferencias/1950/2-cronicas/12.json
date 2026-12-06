@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-04.pdf",
+      "paginas": [
+        37,
+        40
+      ],
+      "sha256": "fad53e8049c9eedc2303199892c89996149946e6054e68efa096b4c8ce62bd94"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Firmado pois e fortalecido o reino de Roboão"
+  },
+  "ultimo": {
+    "versiculo": 16,
+    "trecho": "E em seu lugar reinou seu filho Abia."
+  },
+  "recorte_sha256": "60f8db0c635d55a482d2e0a946f25e44deb043729844b80a8f7020125b8d0e43",
+  "observacao": "A primeira página é compartilhada com 11 e a última com 13. A longa nota (1) SESAC começa na página 38 e termina na página 40 antes da nota de 13:1.",
+  "ocr_sha256": "7d285f67d97561e629bda50f8f80c79fdbd8d0296ea31ad83e5045e7ec22d7b0"
+}

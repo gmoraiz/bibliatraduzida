@@ -1,0 +1,22 @@
+{
+  "fontes": [
+    {
+      "volume": "at-07.pdf",
+      "paginas": [
+        295,
+        302
+      ],
+      "sha256": "0be02c1dd6d1ead3650bf816a5b0802595e00dbcfe429bd8c062e6d60455a928"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Foi Josafat pois muito rico,"
+  },
+  "ultimo": {
+    "versiculo": 34,
+    "trecho": "e morreo ao pôr do Sol."
+  },
+  "recorte_sha256": "8a29810b37ba34c5bf79adc11afc8c7c03c2c7709151f9629ab668cb7f1fe5c5",
+  "observacao": "O título abre a p. 295. O v. 34 e os rodapés (f) e (g) vêm antes do início de XIX na p. 302."
+}

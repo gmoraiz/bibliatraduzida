@@ -1,0 +1,22 @@
+{
+  "fontes": [
+    {
+      "volume": "at-07.pdf",
+      "paginas": [
+        391,
+        396
+      ],
+      "sha256": "0be02c1dd6d1ead3650bf816a5b0802595e00dbcfe429bd8c062e6d60455a928"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Manásses tinha doze annos"
+  },
+  "ultimo": {
+    "versiculo": 25,
+    "trecho": "seu filho em lugar delle."
+  },
+  "recorte_sha256": "4cce47cb2cedb88ed89b104c259f47f5f5902c000d61088ad82cb12d8275d353",
+  "observacao": "A primeira página é compartilhada com XXXII. O v. 25 começa na página física 395 e termina na 396, antes da abertura de XXXIV."
+}

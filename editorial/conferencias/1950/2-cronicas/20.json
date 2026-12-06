@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-04.pdf",
+      "paginas": [
+        57,
+        61
+      ],
+      "sha256": "fad53e8049c9eedc2303199892c89996149946e6054e68efa096b4c8ce62bd94"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Depois disto se ajuntaram os filhos de Moab,"
+  },
+  "ultimo": {
+    "versiculo": 37,
+    "trecho": "e não puderam ir a Tarsis."
+  },
+  "recorte_sha256": "9c1863acec8b1220cff989e2af6cdfbd5cad100e4a13b6751fad0b58bf096fef",
+  "observacao": "O título abre a p. 57. A última página termina com a nota (5) de 20:34. Duas leituras do sumário, dos versículos e dos rodapés nas imagens do volume IV.",
+  "ocr_sha256": "f0dcf4b69ffb74ee804d6fbcd7254424639913e1eeba15bba7b10e8f6d56d716"
+}

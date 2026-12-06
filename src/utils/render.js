@@ -45,8 +45,8 @@ export function renderVerseHtml(item, notes, numbered, prefix, comparison = fals
     .map(key => renderFootnote(notes[key], `[${numbered.indexOf(key) + 1}]`, popupBase + ++index))
     .join('');
   const margin = item.margem ? `<small class="verse-margin">À margem — ${item.margem}</small>` : '';
-  const number = item.n === 0 ? '' : item.n;
-  return `<span class="vnum"><a href="#${verseId}" name="${name}" onclick="onVerseNumberClick(event,${item.n});return false;">${number}</a></span>${text}${endnotes}${margin}`;
+  const number = item.n === 0 ? '' : (item.numeroImpresso ?? item.n);
+  return `<span class="vnum"><a href="#${verseId}" name="${name}" onclick="onVerseNumberClick(event,${item.n});return false;">${escapeHtmlAttr(number)}</a></span>${text}${endnotes}${margin}`;
 }
 
 export function renderChapterHtml(chapter, prefix = 'main') {

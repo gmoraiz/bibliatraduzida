@@ -1,0 +1,22 @@
+{
+  "fontes": [
+    {
+      "volume": "at-07.pdf",
+      "paginas": [
+        225,
+        229
+      ],
+      "sha256": "0be02c1dd6d1ead3650bf816a5b0802595e00dbcfe429bd8c062e6d60455a928"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Fez tambem Salamão hum Altar de bronze"
+  },
+  "ultimo": {
+    "versiculo": 22,
+    "trecho": "que Salamão fez na casa do Senhor."
+  },
+  "recorte_sha256": "61a5502a3a20baf828e9dec2166185fb8d3f6a70a33097946759171d1f7a6273",
+  "observacao": "A página 225 inclui o fim de 3 e o início de 4. A página 229 termina com 4:22 e o reclamo do próximo capítulo."
+}

@@ -1,0 +1,22 @@
+{
+  "fontes": [
+    {
+      "volume": "at-07.pdf",
+      "paginas": [
+        277,
+        280
+      ],
+      "sha256": "0be02c1dd6d1ead3650bf816a5b0802595e00dbcfe429bd8c062e6d60455a928"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "E Adormeceo Abia com seus pais,"
+  },
+  "ultimo": {
+    "versiculo": 15,
+    "trecho": "e voltárão para Jerusalem."
+  },
+  "recorte_sha256": "d9bd605a72f9e5ccedf82857fc02f63420376a1a0eff11d6f08ad2d24ee5f12d",
+  "observacao": "XIV abre a p. 277. Na p. 280, depois de 14:15, começam o sumário e os primeiros versículos de XV."
+}

@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-04.pdf",
+      "paginas": [
+        55,
+        56
+      ],
+      "sha256": "fad53e8049c9eedc2303199892c89996149946e6054e68efa096b4c8ce62bd94"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "E Josafat rei de Judá voltou em paz"
+  },
+  "ultimo": {
+    "versiculo": 11,
+    "trecho": "será convosco aumentando-vos os bens."
+  },
+  "recorte_sha256": "de749ae093e88cc9c9166ffcf5def730f1b8b2cfc0c3d4cf78463d8bed167e26",
+  "observacao": "A p. 55 contém também o fim de 18. A nota (2) de 19:8 está completa na p. 56. Duas leituras do sumário, dos versículos e dos rodapés nas imagens do volume IV.",
+  "ocr_sha256": "e5edd05ce319e72400494c1cc0311f80c984775d3705d747c86d448de2ee8377"
+}

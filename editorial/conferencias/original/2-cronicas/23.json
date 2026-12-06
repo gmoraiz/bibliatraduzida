@@ -1,0 +1,22 @@
+{
+  "fontes": [
+    {
+      "volume": "at-07.pdf",
+      "paginas": [
+        325,
+        331
+      ],
+      "sha256": "0be02c1dd6d1ead3650bf816a5b0802595e00dbcfe429bd8c062e6d60455a928"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "No setimo anno cheio Jojada de intrepidez,"
+  },
+  "ultimo": {
+    "versiculo": 21,
+    "trecho": "e Athalia foi morta á espada."
+  },
+  "recorte_sha256": "45f09ba0c89559441ba138c14887451fab61a7895a8bbfef6a0866e4480b3e87",
+  "observacao": "O título abre a p. 325. O v. 20 e sua nota (e) passam da p. 330 à 331, onde 23:21 precede a abertura de XXIV."
+}

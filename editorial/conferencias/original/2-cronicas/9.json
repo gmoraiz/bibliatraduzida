@@ -1,0 +1,22 @@
+{
+  "fontes": [
+    {
+      "volume": "at-07.pdf",
+      "paginas": [
+        253,
+        259
+      ],
+      "sha256": "0be02c1dd6d1ead3650bf816a5b0802595e00dbcfe429bd8c062e6d60455a928"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "A Rainha de Sabá, tendo tambem ouvido a fama"
+  },
+  "ultimo": {
+    "versiculo": 31,
+    "trecho": "reinou Roboão seu filho em seu lugar."
+  },
+  "recorte_sha256": "e339aebc7808b4f6e9a91e8b70bffdce04ff41f589b5474d0935ee9e88c75864",
+  "observacao": "A página física 259 inclui 9:31, o rodapé (f) de 9:29 e o início de X."
+}

@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-04.pdf",
+      "paginas": [
+        47,
+        49
+      ],
+      "sha256": "fad53e8049c9eedc2303199892c89996149946e6054e68efa096b4c8ce62bd94"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "No ano trigésimo sexto do seu reinado,"
+  },
+  "ultimo": {
+    "versiculo": 14,
+    "trecho": "com extraordinária pompa."
+  },
+  "recorte_sha256": "282868ca44907a742086223b6a3fe9f7259aba93076e69fa24c4c0dfb491e85d",
+  "observacao": "A p. 47 contém também 15:19. A nota (4) de 16:12 está sob os versículos da abertura de 17 na p. 49. Duas leituras do sumário, dos versículos e dos rodapés nas imagens do volume IV.",
+  "ocr_sha256": "f7aa7eedfe254441fe63f8978bc8420c5985ba26962b484af64a114b33539179"
+}

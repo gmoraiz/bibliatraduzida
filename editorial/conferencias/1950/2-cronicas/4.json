@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-04.pdf",
+      "paginas": [
+        13,
+        16
+      ],
+      "sha256": "fad53e8049c9eedc2303199892c89996149946e6054e68efa096b4c8ce62bd94"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Fêz também Salomão um altar de bronze"
+  },
+  "ultimo": {
+    "versiculo": 22,
+    "trecho": "que Salomão fêz na casa do Senhor."
+  },
+  "recorte_sha256": "ba77594bc5b346e6317eb5e450bb597382579676f888118b6c5877b6a4a4d722",
+  "observacao": "A página 13 é compartilhada com 3 e a 16 com 5. O fim de 4:19 passa das páginas 15 a 16. A nota na página 16 pertence a 5:3.",
+  "ocr_sha256": "97fbdca9f1e48ea2eab33126d0e89ae3511b62e523417fed790dc17eeba43085"
+}

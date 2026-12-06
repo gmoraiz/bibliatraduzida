@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-04.pdf",
+      "paginas": [
+        43,
+        44
+      ],
+      "sha256": "fad53e8049c9eedc2303199892c89996149946e6054e68efa096b4c8ce62bd94"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "E adormeceu Abia com seus pais,"
+  },
+  "ultimo": {
+    "versiculo": 15,
+    "trecho": "E voltaram para Jerusalém."
+  },
+  "recorte_sha256": "814072c1351931abbedc7899007c3a6408c019d7266b30bdff9d6f482ad0e530",
+  "observacao": "A p. 43 começa no fim de 13, e 14:8 continua na p. 44. A nota (2) termina na p. 44. Duas leituras do sumário, dos versículos e dos rodapés nas imagens do volume IV.",
+  "ocr_sha256": "4ee625a04cc7159ceb4d8fec0299f2042c4159f50fa41a7cfe771a983d03975c"
+}

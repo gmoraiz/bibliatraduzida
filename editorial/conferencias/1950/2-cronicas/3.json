@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-04.pdf",
+      "paginas": [
+        10,
+        13
+      ],
+      "sha256": "fad53e8049c9eedc2303199892c89996149946e6054e68efa096b4c8ce62bd94"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Começou pois Salomão a edificar o templo"
+  },
+  "ultimo": {
+    "versiculo": 17,
+    "trecho": "E a que estava à esquerda, chamou-a Booz."
+  },
+  "recorte_sha256": "0c8094a737e37248aba05eb072377ca99c463966b50ae8d47b3c39ca9ce40218",
+  "observacao": "A página 10 contém o fim de 2 e a página 13 também traz o início de 4. Nesta última, (5) acompanha 3:14 e (1) pertence a 4:2.",
+  "ocr_sha256": "5792d3273850c4977301efd1f18ef4f42d2d64f8f78a6303f5023b6682e3ebf8"
+}

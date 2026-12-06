@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-04.pdf",
+      "paginas": [
+        73,
+        77
+      ],
+      "sha256": "fad53e8049c9eedc2303199892c89996149946e6054e68efa096b4c8ce62bd94"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Amasias tinha vinte e cinco anos"
+  },
+  "ultimo": {
+    "versiculo": 28,
+    "trecho": "na cidade de Davi. (8)"
+  },
+  "recorte_sha256": "c508d8b64c6174505d36c216e5d1311a74d14a385dd2f94e7ae7be0ff4a95dfd",
+  "observacao": "A página 73 traz o fim do capítulo 24 e a abertura do 25. A página 77 contém o último versículo e a abertura do capítulo 26.",
+  "ocr_sha256": "ced5fb3319be73360d76b6714210c9558e5cd6a44dcc3669d90a973a142612d3"
+}

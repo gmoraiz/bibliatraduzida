@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-04.pdf",
+      "paginas": [
+        64,
+        66
+      ],
+      "sha256": "fad53e8049c9eedc2303199892c89996149946e6054e68efa096b4c8ce62bd94"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Os habitantes porém de Jerusalém constituíram"
+  },
+  "ultimo": {
+    "versiculo": 12,
+    "trecho": "em que reinou Atália sôbre a terra."
+  },
+  "recorte_sha256": "76d4e62206298195cce23cbce434db71aac44b0d10f874bd8e2ac15fe446840e",
+  "observacao": "A p. 64 contém o fim de 21. A p. 66 traz a abertura de 23. As chamadas (1) e (3) de 22:2 e 22:11 correspondem a rodapés ambos rotulados (2), nas pp. 65 e 66. Duas leituras do sumário, dos versículos e dos rodapés nas imagens do volume IV.",
+  "ocr_sha256": "d833e3295b23cac963d4f31078b5b9c643f98e9bb913c214697027ee6fc0ec55"
+}

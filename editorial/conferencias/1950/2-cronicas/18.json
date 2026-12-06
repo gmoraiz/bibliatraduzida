@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-04.pdf",
+      "paginas": [
+        51,
+        55
+      ],
+      "sha256": "fad53e8049c9eedc2303199892c89996149946e6054e68efa096b4c8ce62bd94"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Foi Josafat pois muito rico e muito ilustre,"
+  },
+  "ultimo": {
+    "versiculo": 34,
+    "trecho": "e morreu ao pôr do sol."
+  },
+  "recorte_sha256": "f997450f22c8f83fa022052390c425846d9915b03e02154f241efd27413ce3ba",
+  "observacao": "A p. 51 encerra 17 e inicia 18. Na p. 55, o fim de 18:33 e o v. 34 precedem o início de 19. Na p. 53 o impresso numera 13, 15, 15, 16. Duas leituras do sumário, dos versículos e dos rodapés nas imagens do volume IV.",
+  "ocr_sha256": "92eb200c2e7089e1396d1738c36a94586efe55ce7ecaf57abc8a028b3dfdb4c9"
+}

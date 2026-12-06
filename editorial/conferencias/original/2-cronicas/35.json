@@ -1,0 +1,22 @@
+{
+  "fontes": [
+    {
+      "volume": "at-07.pdf",
+      "paginas": [
+        404,
+        411
+      ],
+      "sha256": "0be02c1dd6d1ead3650bf816a5b0802595e00dbcfe429bd8c062e6d60455a928"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Depois celebrou Josias em Jerusalem"
+  },
+  "ultimo": {
+    "versiculo": 27,
+    "trecho": "no Livro dos Reis de Juda e d’Israel."
+  },
+  "recorte_sha256": "e541604cdea740e6da095f2594299b5b03da10061af05777af6850bb1a69c172",
+  "observacao": "XXXV abre no alto da página física 404. A 411 termina o v. 27 e abre XXXVI. A nota (i) de 35:27 continua na página suplementar 412 (impressa 386) do tomo VII, até a assinatura Pereira, antes das notas de 36:3."
+}

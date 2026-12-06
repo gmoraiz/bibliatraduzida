@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-04.pdf",
+      "paginas": [
+        62,
+        64
+      ],
+      "sha256": "fad53e8049c9eedc2303199892c89996149946e6054e68efa096b4c8ce62bd94"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "E adormeceu Josafat com seus pais,"
+  },
+  "ultimo": {
+    "versiculo": 20,
+    "trecho": "Mas não em o sepulcro dos reis. (3)"
+  },
+  "recorte_sha256": "f7cc584de728603ba24b7109f96aaf6d8d98015288c71d28ff3dfa49ace22d37",
+  "observacao": "O título abre a p. 62. A p. 64 traz 21:20 e sua nota (3), bem como a abertura de 22. Duas leituras do sumário, dos versículos e dos rodapés nas imagens do volume IV.",
+  "ocr_sha256": "d448b552db4ded88d70ec9cec4e5ea8af684b43b126e702116ba60540ca35d27"
+}

@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-04.pdf",
+      "paginas": [
+        23,
+        26
+      ],
+      "sha256": "fad53e8049c9eedc2303199892c89996149946e6054e68efa096b4c8ce62bd94"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Tendo pois Salomão acabado a sua oração"
+  },
+  "ultimo": {
+    "versiculo": 22,
+    "trecho": "sôbre êles todos êstes males."
+  },
+  "recorte_sha256": "e417359097808b90a158c799891c87e062e2d59adf77427bde304c278bea547b",
+  "observacao": "A página 23 traz o fim de 6 e a 26 o início de 8. O rodapé da página 26 pertence a 8:5.",
+  "ocr_sha256": "fa2e9a6a8cc0a280eee1ecbcff98db379389b19e5d8e3baef341a1b79d6515cf"
+}

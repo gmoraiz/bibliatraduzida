@@ -1,0 +1,22 @@
+{
+  "fontes": [
+    {
+      "volume": "at-07.pdf",
+      "paginas": [
+        263,
+        267
+      ],
+      "sha256": "0be02c1dd6d1ead3650bf816a5b0802595e00dbcfe429bd8c062e6d60455a928"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Roboão veio por tanto para Jerusalem"
+  },
+  "ultimo": {
+    "versiculo": 23,
+    "trecho": "e pedio para elles muitas mulheres."
+  },
+  "recorte_sha256": "01a5fc80e05fac4a59dd60e86f1335ebbb267fc446346cafbc3376e5db451274",
+  "observacao": "A página 263 é compartilhada com X. A nota (b) de 11:22 continua na página 267, seguida da nota (c) de 11:23."
+}

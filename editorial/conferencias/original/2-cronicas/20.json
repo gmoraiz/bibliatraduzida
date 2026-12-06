@@ -1,0 +1,22 @@
+{
+  "fontes": [
+    {
+      "volume": "at-07.pdf",
+      "paginas": [
+        305,
+        314
+      ],
+      "sha256": "0be02c1dd6d1ead3650bf816a5b0802595e00dbcfe429bd8c062e6d60455a928"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "(a) Depois disto se ajuntárão os filhos de Moab,"
+  },
+  "ultimo": {
+    "versiculo": 37,
+    "trecho": "e não podérão ir a Tharsis."
+  },
+  "recorte_sha256": "497781aabc43472ee287a80943a8d4b265742ae0e57a3b39dfd2ef03c3949ade",
+  "observacao": "A abertura está abaixo do fim de 19:11. O v. 37 e o rodapé (i), que corresponde a 20:34, estão na p. 314."
+}

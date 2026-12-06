@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-04.pdf",
+      "paginas": [
+        66,
+        69
+      ],
+      "sha256": "fad53e8049c9eedc2303199892c89996149946e6054e68efa096b4c8ce62bd94"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "No sétimo ano, cheio Jojada de intrepidez,"
+  },
+  "ultimo": {
+    "versiculo": 21,
+    "trecho": "E Atália foi morta à espada."
+  },
+  "recorte_sha256": "086fe77291e7fe160b570b570e282527f4f74eb625d0a6d04ad81b08e1542c49",
+  "observacao": "As pp. 66 e 69 contêm as transições de 22 para 23 e de 23 para 24. A nota (3) de 23:16 começa na p. 68 e termina na p. 69. Duas leituras do sumário, dos versículos e dos rodapés nas imagens do volume IV.",
+  "ocr_sha256": "498b62a57597c8ef87bd25ea99a3a909d1bc0b9accbc223361da41c26db2ea74"
+}

@@ -1,0 +1,22 @@
+{
+  "fontes": [
+    {
+      "volume": "at-07.pdf",
+      "paginas": [
+        360,
+        368
+      ],
+      "sha256": "0be02c1dd6d1ead3650bf816a5b0802595e00dbcfe429bd8c062e6d60455a928"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Ezequias pois começou a reinar"
+  },
+  "ultimo": {
+    "versiculo": 36,
+    "trecho": "que isto se fizesse d’improviso."
+  },
+  "recorte_sha256": "5bcbd9e2d83fd4cc2b1af73ec1b1e551ace9388ff2ee132674a24dd76830b878",
+  "observacao": "As extremidades são compartilhadas com XXVIII e XXX. A nota sobre os Prelados termina antes da abertura de XXX."
+}

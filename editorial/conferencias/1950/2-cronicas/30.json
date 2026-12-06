@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-04.pdf",
+      "paginas": [
+        89,
+        93
+      ],
+      "sha256": "fad53e8049c9eedc2303199892c89996149946e6054e68efa096b4c8ce62bd94"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Enviou também Ezequias"
+  },
+  "ultimo": {
+    "versiculo": 27,
+    "trecho": "à santa morada do céu."
+  },
+  "recorte_sha256": "d9fe5cfed9580571689bc4f58dd4682a57cbb7c258df0afc20228eac776c4bbc",
+  "observacao": "A página 89 traz o fim do capítulo 29 e a abertura do 30. A página 93 contém o último versículo e a abertura do capítulo 31. A nota iniciada na página 93 pertence a 31:2.",
+  "ocr_sha256": "c3733aa7ca1f13ba1c08bdbd839a1c4850697c390d43f1d158ad1d8b1e4e9e96"
+}

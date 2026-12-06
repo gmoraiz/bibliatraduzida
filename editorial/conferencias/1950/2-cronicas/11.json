@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-04.pdf",
+      "paginas": [
+        35,
+        37
+      ],
+      "sha256": "fad53e8049c9eedc2303199892c89996149946e6054e68efa096b4c8ce62bd94"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Roboão veio portanto para Jerusalém"
+  },
+  "ultimo": {
+    "versiculo": 23,
+    "trecho": "e pediu para êles muitas mulheres."
+  },
+  "recorte_sha256": "81df2707fc9eadea5818d92deee4434bf294adcda804eeec0005f353a05995ba",
+  "observacao": "A primeira página é compartilhada com 10 e a última com 12. A nota (1) ABIA na página 37 acompanha 11:22.",
+  "ocr_sha256": "97b9ef1439d14076071331ab840b723298bd7ee16e354e4ce5defb0a9ba74067"
+}

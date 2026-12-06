@@ -1,0 +1,22 @@
+{
+  "fontes": [
+    {
+      "volume": "at-07.pdf",
+      "paginas": [
+        344,
+        351
+      ],
+      "sha256": "0be02c1dd6d1ead3650bf816a5b0802595e00dbcfe429bd8c062e6d60455a928"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Todo o Povo de Juda"
+  },
+  "ultimo": {
+    "versiculo": 23,
+    "trecho": "reinou seu filho Joathão."
+  },
+  "recorte_sha256": "cf83b9cbac49ddd6d7e0916e773b2620b690b897c7483db8a394d0e0b87b586d",
+  "observacao": "A primeira e a última página são compartilhadas com XXV e XXVII. A nota (i) de XXVI termina antes da abertura de XXVII na página física 351."
+}

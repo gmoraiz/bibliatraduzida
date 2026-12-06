@@ -1,0 +1,22 @@
+{
+  "fontes": [
+    {
+      "volume": "at-07.pdf",
+      "paginas": [
+        249,
+        252
+      ],
+      "sha256": "0be02c1dd6d1ead3650bf816a5b0802595e00dbcfe429bd8c062e6d60455a928"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Passados pois vinte annos depois que Salamão"
+  },
+  "ultimo": {
+    "versiculo": 18,
+    "trecho": "quatrocentos e sincoenta talentos d’ouro."
+  },
+  "recorte_sha256": "721abde3692e7153943cccff4f8df2c8a3bb4d017cffcb2332f5ded546d8750a",
+  "observacao": "VIII ocupa as páginas impressas 223–226. A nota (a) de 8:6 termina na página física 250 e as notas (b) e (c) encerram-se na 252."
+}

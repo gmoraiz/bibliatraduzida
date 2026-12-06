@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-04.pdf",
+      "paginas": [
+        16,
+        18
+      ],
+      "sha256": "fad53e8049c9eedc2303199892c89996149946e6054e68efa096b4c8ce62bd94"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Recolheu pois Salomão tudo o que Davi"
+  },
+  "ultimo": {
+    "versiculo": 14,
+    "trecho": "tinha enchido a casa de Deus."
+  },
+  "recorte_sha256": "b879333e7a121db45377ebfd20f989988e27fd86e3d544757c0289ef556a4189",
+  "observacao": "A página 16 traz o fim de 4 e a 18 a abertura de 6. O rodapé da 18 pertence a 6:1.",
+  "ocr_sha256": "50062a262562ce257fd39fe179373e5d16d22098013cfbbb255c53065ebaeccb"
+}

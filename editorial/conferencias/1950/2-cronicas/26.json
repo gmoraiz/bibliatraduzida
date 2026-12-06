@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-04.pdf",
+      "paginas": [
+        77,
+        80
+      ],
+      "sha256": "fad53e8049c9eedc2303199892c89996149946e6054e68efa096b4c8ce62bd94"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Todo o povo de Judá constituiu"
+  },
+  "ultimo": {
+    "versiculo": 23,
+    "trecho": "reinou seu filho Joatão."
+  },
+  "recorte_sha256": "e89df56a9a3927c04ff8da356780d9c75003a75734fcefb6a77f79e81fb8f65a",
+  "observacao": "A página 77 traz o fim do capítulo 25 e a abertura do 26. A página 80 contém o último versículo e a abertura do capítulo 27.",
+  "ocr_sha256": "cb8bc1a0ed08399ed73e45752bb928334427032c66189a53890cbf932a40fce0"
+}

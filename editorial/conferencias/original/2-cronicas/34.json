@@ -1,0 +1,22 @@
+{
+  "fontes": [
+    {
+      "volume": "at-07.pdf",
+      "paginas": [
+        396,
+        403
+      ],
+      "sha256": "0be02c1dd6d1ead3650bf816a5b0802595e00dbcfe429bd8c062e6d60455a928"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Josias tinha oito annos"
+  },
+  "ultimo": {
+    "versiculo": 33,
+    "trecho": "do Senhor Deos de seus pais."
+  },
+  "recorte_sha256": "480d6a2d6f06d99934ec3abf63ed2e8c5d7747a7a6d759055f15ba47dcbf1a31",
+  "observacao": "A página física 396 é compartilhada com XXXIII. A 403 termina 34:33 e a 404 abre XXXV."
+}

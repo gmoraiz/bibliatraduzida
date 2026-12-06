@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-04.pdf",
+      "paginas": [
+        113,
+        116
+      ],
+      "sha256": "fad53e8049c9eedc2303199892c89996149946e6054e68efa096b4c8ce62bd94"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Pegou logo o povo da terra"
+  },
+  "ultimo": {
+    "versiculo": 23,
+    "trecho": "seja com êle e vá-se."
+  },
+  "recorte_sha256": "73292c95f53901356b65a4d29388a853c8fb29d58111ae40be9fa4fc02369d52",
+  "observacao": "A página 113 traz o fim do capítulo 35 e a abertura do 36. O v. 23 termina na página 116. A página 117 abre a introdução aos livros de Esdras.",
+  "ocr_sha256": "5fccbf7afb839137d53a9b87829573d8db5a1cab08e7a16e6672692d4f00aa88"
+}

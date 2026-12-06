@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-04.pdf",
+      "paginas": [
+        96,
+        101
+      ],
+      "sha256": "fad53e8049c9eedc2303199892c89996149946e6054e68efa096b4c8ce62bd94"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Depois de executadas estas coisas"
+  },
+  "ultimo": {
+    "versiculo": 33,
+    "trecho": "reinou seu filho Manassés. (3)"
+  },
+  "recorte_sha256": "c84c19e4bb8c11448752eda3ef2a5515878f0c6bc15dbb17a915d60fade3137b",
+  "observacao": "A página 96 traz o fim do capítulo 31 e a abertura do 32. A página 101 contém o último versículo e a abertura do capítulo 33.",
+  "ocr_sha256": "86676be62296286f69cc91ddf8109882cd18eac25242cf2ee7fd57b2629b0dfb"
+}

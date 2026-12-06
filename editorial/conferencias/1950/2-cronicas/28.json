@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-04.pdf",
+      "paginas": [
+        81,
+        85
+      ],
+      "sha256": "fad53e8049c9eedc2303199892c89996149946e6054e68efa096b4c8ce62bd94"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Acaz tinha vinte anos"
+  },
+  "ultimo": {
+    "versiculo": 27,
+    "trecho": "reinou seu filho Ezequias."
+  },
+  "recorte_sha256": "00ac36506cd4e2aa22e722f68c0189deb26b7bd696acff2a2517f5b5074e9bb3",
+  "observacao": "A página 81 traz o fim do capítulo 27 e a abertura do 28. A página 85 contém o último versículo e a abertura do capítulo 29.",
+  "ocr_sha256": "459088e026c6086da911de47b3f4a93a14b89645ffccdc5789e455dfa46defda"
+}

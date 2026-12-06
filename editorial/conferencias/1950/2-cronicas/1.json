@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-04.pdf",
+      "paginas": [
+        5,
+        7
+      ],
+      "sha256": "fad53e8049c9eedc2303199892c89996149946e6054e68efa096b4c8ce62bd94"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Foi pois confirmado Salomão filho de Davi"
+  },
+  "ultimo": {
+    "versiculo": 17,
+    "trecho": "e dos reis da Síria."
+  },
+  "recorte_sha256": "37895f95bc37f41cd350fde17c954f1156c2b0beb8a51ab86764801724f94aab",
+  "observacao": "A abertura do livro ocupa a página 5. As duas notas prosseguem nas páginas 6 e 7. O capítulo 2 começa na página 8.",
+  "ocr_sha256": "3bfba455c169adf9843008d47fcbebdce364e2be6cff44e0f1ea300e7081ba56"
+}

@@ -1,0 +1,22 @@
+{
+  "fontes": [
+    {
+      "volume": "at-07.pdf",
+      "paginas": [
+        302,
+        305
+      ],
+      "sha256": "0be02c1dd6d1ead3650bf816a5b0802595e00dbcfe429bd8c062e6d60455a928"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "E Josafat Rei de Juda voltou em paz"
+  },
+  "ultimo": {
+    "versiculo": 11,
+    "trecho": "augmentando-vos os bens."
+  },
+  "recorte_sha256": "459df3f3239433b4a01e5a30b55437cc1c05d2b6f9f17f8e4841b976cc08e811",
+  "observacao": "A abertura de XIX está abaixo dos rodapés de 18:34. O último versículo continua na p. 305, antes da abertura de XX."
+}

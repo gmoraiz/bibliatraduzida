@@ -1,0 +1,22 @@
+{
+  "fontes": [
+    {
+      "volume": "at-07.pdf",
+      "paginas": [
+        211,
+        215
+      ],
+      "sha256": "0be02c1dd6d1ead3650bf816a5b0802595e00dbcfe429bd8c062e6d60455a928"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Foi pois confirmado Salamão filho de David"
+  },
+  "ultimo": {
+    "versiculo": 17,
+    "trecho": "dos Hetheos, e dos Reis da Syria."
+  },
+  "recorte_sha256": "04de27df4fb0d8cadaa012793f69d6f346a390acd2e10915e555feb7e2485559",
+  "observacao": "O primeiro livro termina na página 209. Seguem uma página em branco e a abertura de “PARALIPOMENOS LIVRO II.” na página 211, numerada 185. A página 215 fecha 1:17 e a nota (e) antes de abrir o capítulo II."
+}

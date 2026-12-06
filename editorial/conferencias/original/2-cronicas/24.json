@@ -1,0 +1,22 @@
+{
+  "fontes": [
+    {
+      "volume": "at-07.pdf",
+      "paginas": [
+        331,
+        337
+      ],
+      "sha256": "0be02c1dd6d1ead3650bf816a5b0802595e00dbcfe429bd8c062e6d60455a928"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Joás era de sete annos quando começou a reinar:"
+  },
+  "ultimo": {
+    "versiculo": 27,
+    "trecho": "e reinou em seu lugar seu filho Amasias."
+  },
+  "recorte_sha256": "41cd8703855fb9465e49fcde24a27731f04e651e069386f6405ba40e64c4479a",
+  "observacao": "Começa abaixo da continuação da nota (e) de 23:20. O v. 27 e o fim da nota (d) de 24:25 estão na p. 337; a p. 338 abre XXV."
+}

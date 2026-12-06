@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-04.pdf",
+      "paginas": [
+        105,
+        109
+      ],
+      "sha256": "fad53e8049c9eedc2303199892c89996149946e6054e68efa096b4c8ce62bd94"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Josias tinha oito anos"
+  },
+  "ultimo": {
+    "versiculo": 33,
+    "trecho": "do Senhor Deus de seus pais."
+  },
+  "recorte_sha256": "54c0ed1d81976e41aab2d4be2f372e7d1f3f09ee70553a10bbb3ab65dcf5a042",
+  "observacao": "A página 105 traz o fim do capítulo 33 e a abertura do 34. O último versículo termina no fim da página 109.",
+  "ocr_sha256": "541413b0c3e8409a4a056d1d7916bf79bf5bc37966cdfd0bfc2c91831d5a7870"
+}

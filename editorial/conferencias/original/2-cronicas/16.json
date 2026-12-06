@@ -1,0 +1,22 @@
+{
+  "fontes": [
+    {
+      "volume": "at-07.pdf",
+      "paginas": [
+        285,
+        289
+      ],
+      "sha256": "0be02c1dd6d1ead3650bf816a5b0802595e00dbcfe429bd8c062e6d60455a928"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "(a) No anno trigesimo sexto"
+  },
+  "ultimo": {
+    "versiculo": 14,
+    "trecho": "com extraordinaria pompa."
+  },
+  "recorte_sha256": "97c03caf05c12f5b6005f2a26cae463a32feef0f6836d58d2e51b919f870f61e",
+  "observacao": "Começa sob a conclusão da nota de 15:19. A p. 289 traz os vv. 13–14 e a nota (e) completa."
+}

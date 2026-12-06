@@ -85,6 +85,7 @@
     "idioma": "pt",
     "livros": [
       "edicoes/figueiredo-original/1-samuel/index.json",
+      "edicoes/figueiredo-original/2-cronicas/index.json",
       "edicoes/figueiredo-original/apocalipse/index.json"
     ]
   },

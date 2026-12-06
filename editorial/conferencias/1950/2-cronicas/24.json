@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-04.pdf",
+      "paginas": [
+        69,
+        73
+      ],
+      "sha256": "fad53e8049c9eedc2303199892c89996149946e6054e68efa096b4c8ce62bd94"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Joás era de sete anos quando começou a reinar:"
+  },
+  "ultimo": {
+    "versiculo": 27,
+    "trecho": "E reinou em seu lugar seu filho Amasias."
+  },
+  "recorte_sha256": "07f76c3caf69265ae389eccba554c10414f5f61496ad6fba4de5714460a17947",
+  "observacao": "A p. 69 contém o fim de 23, inclusive os seus rodapés. A p. 73 encerra 24 e traz a abertura de 25. Duas leituras do sumário, dos versículos e dos rodapés nas imagens do volume IV.",
+  "ocr_sha256": "25076a36afe90b38f44487818afda965b70255391b8c8318b08eaa2c5ce9269e"
+}

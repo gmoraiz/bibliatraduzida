@@ -1,0 +1,22 @@
+{
+  "fontes": [
+    {
+      "volume": "at-07.pdf",
+      "paginas": [
+        280,
+        285
+      ],
+      "sha256": "0be02c1dd6d1ead3650bf816a5b0802595e00dbcfe429bd8c062e6d60455a928"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Azarias filho d’Oded"
+  },
+  "ultimo": {
+    "versiculo": 19,
+    "trecho": "anno trigesimo quinto do Reinado d’Asa."
+  },
+  "recorte_sha256": "b0214ca547472168ddbf3660c489a1fbf1c3ce0c3a6209b2d18b5a86d5405e46",
+  "observacao": "Começa depois de 14:15. O v. 19 e a sua nota (h) atravessam as pp. 284–285. Ambos terminam antes da abertura de XVI."
+}

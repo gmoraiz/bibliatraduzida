@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-04.pdf",
+      "paginas": [
+        8,
+        10
+      ],
+      "sha256": "fad53e8049c9eedc2303199892c89996149946e6054e68efa096b4c8ce62bd94"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Resolveu pois Salomão fundar a casa"
+  },
+  "ultimo": {
+    "versiculo": 18,
+    "trecho": "inspetores das obras do povo."
+  },
+  "recorte_sha256": "98e56bbbb0aef73ac95bd5526ee43a90ac6c8181a0d36c389ba80f43eb640d1d",
+  "observacao": "O capítulo 3 começa na página 10. A nota dessa página pertence ao capítulo 3.",
+  "ocr_sha256": "cfa92f9f774c7fb4cd345c198eb261550c5042f967ba616539a7163d24116a89"
+}

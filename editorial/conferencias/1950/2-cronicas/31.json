@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-04.pdf",
+      "paginas": [
+        93,
+        96
+      ],
+      "sha256": "fad53e8049c9eedc2303199892c89996149946e6054e68efa096b4c8ce62bd94"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Feitas estas coisas segundo o rito"
+  },
+  "ultimo": {
+    "versiculo": 21,
+    "trecho": "e foi bem sucedido."
+  },
+  "recorte_sha256": "28564969d4c9e126da1a1cee54a794ad2a443b9867800f74269bde1ef8073c2f",
+  "observacao": "A página 93 traz o fim do capítulo 30 e a abertura do 31. A página 96 contém o último versículo e a abertura do capítulo 32. A nota de 31:2 continua na página 94 e a de 31:16 na página 96.",
+  "ocr_sha256": "97e28a7e45f5db896eed9c7fe2ace6d46ff7b4acd54d8771aeaef2551e471cbd"
+}

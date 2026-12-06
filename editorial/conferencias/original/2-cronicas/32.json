@@ -1,0 +1,22 @@
+{
+  "fontes": [
+    {
+      "volume": "at-07.pdf",
+      "paginas": [
+        383,
+        391
+      ],
+      "sha256": "0be02c1dd6d1ead3650bf816a5b0802595e00dbcfe429bd8c062e6d60455a928"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Depois de executadas estas cousas"
+  },
+  "ultimo": {
+    "versiculo": 33,
+    "trecho": "reinou seu filho Manásses."
+  },
+  "recorte_sha256": "971d44156f23863f0637ace55ab50e2c9dc9be47794efdd8cdbd03278b29beec",
+  "observacao": "A página física 383 abre XXXII após 31:21. O v. 33 atravessa as páginas 390 e 391, que também traz a abertura de XXXIII."
+}

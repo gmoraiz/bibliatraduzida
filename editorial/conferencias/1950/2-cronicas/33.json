@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-04.pdf",
+      "paginas": [
+        101,
+        105
+      ],
+      "sha256": "fad53e8049c9eedc2303199892c89996149946e6054e68efa096b4c8ce62bd94"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Manassés tinha doze anos"
+  },
+  "ultimo": {
+    "versiculo": 25,
+    "trecho": "seu filho em lugar dêle."
+  },
+  "recorte_sha256": "8561d9ed82fb00f05f80df6c6a78aaf79c69e251a2c77e7b0d1fbdfc03508ae9",
+  "observacao": "A página 101 traz o fim do capítulo 32 e a abertura do 33. A página 105 contém o último versículo e a abertura do capítulo 34.",
+  "ocr_sha256": "4dc4aaa9fa495174892d97851a77a53dc6bf8976cde9c5317945804ececb70ad"
+}

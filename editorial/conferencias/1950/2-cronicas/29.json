@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-04.pdf",
+      "paginas": [
+        85,
+        89
+      ],
+      "sha256": "fad53e8049c9eedc2303199892c89996149946e6054e68efa096b4c8ce62bd94"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Ezequias pois começou a reinar"
+  },
+  "ultimo": {
+    "versiculo": 36,
+    "trecho": "se fizesse de improviso. (5)"
+  },
+  "recorte_sha256": "ece81ef90537ff850f4c496305d87a5ba40d20534416258088d1244e6e478f37",
+  "observacao": "A página 85 traz o fim do capítulo 28 e a abertura do 29. A página 89 contém o último versículo e a abertura do capítulo 30.",
+  "ocr_sha256": "d559ee5dc2f14dc2469a181a07430f25b9fde30a96cf59588c88dd084f5bd949"
+}

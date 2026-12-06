@@ -1,0 +1,22 @@
+{
+  "fontes": [
+    {
+      "volume": "at-07.pdf",
+      "paginas": [
+        321,
+        324
+      ],
+      "sha256": "0be02c1dd6d1ead3650bf816a5b0802595e00dbcfe429bd8c062e6d60455a928"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Os habitantes porém de Jerusalem"
+  },
+  "ultimo": {
+    "versiculo": 12,
+    "trecho": "em que reinou Athalia sobre a terra."
+  },
+  "recorte_sha256": "16f30d0a27bb6d46b7e627a547fda5d6a7b6f53a047058a3cf50050a7ba6df69",
+  "observacao": "O título e os primeiros versículos estão na p. 321. A p. 324 traz 22:12 e o rodapé (d) de 22:11."
+}

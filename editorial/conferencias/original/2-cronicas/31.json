@@ -1,0 +1,22 @@
+{
+  "fontes": [
+    {
+      "volume": "at-07.pdf",
+      "paginas": [
+        376,
+        383
+      ],
+      "sha256": "0be02c1dd6d1ead3650bf816a5b0802595e00dbcfe429bd8c062e6d60455a928"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Feitas estas cousas segundo o rito"
+  },
+  "ultimo": {
+    "versiculo": 21,
+    "trecho": "elle o fez e foi bem succedido."
+  },
+  "recorte_sha256": "ea510859fe780685bda82d1be4f704030ec15ea3bfdf6fba4761455ff16e2812",
+  "observacao": "A página física 376 contém o fim de XXX e a abertura de XXXI. A 383 termina 31:21 e abre XXXII."
+}

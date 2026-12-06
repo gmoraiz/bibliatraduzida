@@ -1,0 +1,22 @@
+{
+  "fontes": [
+    {
+      "volume": "at-07.pdf",
+      "paginas": [
+        268,
+        271
+      ],
+      "sha256": "0be02c1dd6d1ead3650bf816a5b0802595e00dbcfe429bd8c062e6d60455a928"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Firmado pois, e fortalecido o Reino de Roboão"
+  },
+  "ultimo": {
+    "versiculo": 16,
+    "trecho": "seu filho Abia."
+  },
+  "recorte_sha256": "dbb3d1f825d409970f9a5cc7049706f1ee380ac6c08a51f18ffd2fa98eb0df55",
+  "observacao": "A página física 271 contém a chamada e o rodapé (b) de 12:16 antes do título de XIII. A nota (a) que se prolonga na página 272 pertence a 13:2."
+}

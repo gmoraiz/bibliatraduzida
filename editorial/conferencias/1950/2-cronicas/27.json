@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-04.pdf",
+      "paginas": [
+        80,
+        81
+      ],
+      "sha256": "fad53e8049c9eedc2303199892c89996149946e6054e68efa096b4c8ce62bd94"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Joatão era de vinte e cinco anos"
+  },
+  "ultimo": {
+    "versiculo": 9,
+    "trecho": "reinou seu filho Acaz."
+  },
+  "recorte_sha256": "9ee853df5da0f013e8f653f4df3bcb4e9ae1a960165eced7c5a879dc69a0ce6c",
+  "observacao": "A página 80 traz o fim do capítulo 26 e a abertura do 27. A página 81 contém o último versículo e a abertura do capítulo 28.",
+  "ocr_sha256": "0c934be0502392f9949fa532b4d874586f7201225da3dc4a4c42ba447c254e89"
+}
