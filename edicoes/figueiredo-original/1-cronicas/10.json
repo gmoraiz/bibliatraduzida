@@ -1,0 +1,73 @@
+{
+  "num": 10,
+  "sumario": "<em>Morte de Saul, e de seus filhos.</em>",
+  "versiculos": [
+    {
+      "n": 1,
+      "texto": "Mas os Filistheos pelejavão contra Israel, e os Israelitas fugírão dos Palesthinos, e hum grande número delles cahírão mortos no monte de Gelboé."
+    },
+    {
+      "n": 2,
+      "texto": "E apropinquando-se os Filistheos, indo no alcance de Saul, e seus filhos, matárão Jonathas, e Abinadab, e Melquisua filhos de Saul.",
+      "margem": "Anno do M. 2949. ant. de J. C. 1055."
+    },
+    {
+      "n": 3,
+      "texto": "E o combate se fez mais rijo contra Saul, e os frécheiros o reconhecêrão, e o traspassárão com as settas."
+    },
+    {
+      "n": 4,
+      "texto": "E disse Saul ao seu Escudeiro: Desembainha a tua espada, e mata-me: não succeda virem estes incircuncidados, e zombem de mim. Mas o seu Escudeiro possuido de temor não quiz tal fazer: Saul pois pegou na sua espada, e se lançou sobre ella."
+    },
+    {
+      "n": 5,
+      "texto": "O que tendo visto o seu Escudeiro, que Saul certamente estava morto, elle mesmo se lançou tambem sobre a sua propria espada, e morreo."
+    },
+    {
+      "n": 6,
+      "texto": "Morreo pois Saul, e tres filhos seus, e toda a sua casa pereceo juntamente."
+    },
+    {
+      "n": 7,
+      "texto": "E tendo visto este successo os Israelitas, que habitavão nos campos, fugírão: e mortos Saul, e seus filhos, desamparárão as suas Cidades, e se espalhárão cada hum para seu cabo: e vierão os Filistheos, e se estabelecêrão nellas."
+    },
+    {
+      "n": 8,
+      "texto": "Ao outro dia pois tirando os Filistheos os despojos dos mortos, achárão a Saul, e a seus filhos estendidos no monte de Gelboé."
+    },
+    {
+      "n": 9,
+      "texto": "E tendo-o tambem despojado a elle, e tendo-lhe cortado a cabeça, e depois de lhe despirem as armas, o mandárão para a sua terra, para ser visto por todas as partes, e para que fosse exposto nos Templos dos seus idolos, e aos olhos dos Póvos:"
+    },
+    {
+      "n": 10,
+      "texto": "e consagrárão as suas armas <sup data-nota=\"fn10_1\"><em>(a)</em></sup> no templo do seu deos, e pregárão a cabeça no templo de Dagon."
+    },
+    {
+      "n": 11,
+      "texto": "Como os habitantes de Jabes de Galaad ouvissem isto, a saber tudo o que os Filistheos havião feito a Saul,"
+    },
+    {
+      "n": 12,
+      "texto": "juntárão-se os mais fortes delles, partírão, e tirárão os cadaveres de Saul, e os trouxerão a Jabes, <sup data-nota=\"fn10_2\"><em>(b)</em></sup> e enterrárão os seus ossos debaixo do carvalho, que havia em Jabes, e jejuárão sete dias."
+    },
+    {
+      "n": 13,
+      "texto": "Morreo pois Saul por causa das suas iniquidades, porque tinha prevaricado o mandamento que o Senhor lhe tinha posto, e o não tinha observado: mas até tambem consultára huma Pythonissa,"
+    },
+    {
+      "n": 14,
+      "texto": "e não puzera a sua esperança no Senhor: pelo que o matou, e transferio o seu Reino para David filho d’Isai."
+    }
+  ],
+  "notas": {
+    "fn10_1": {
+      "rotulo": "<em>(a) No templo do seu deos.</em>",
+      "texto": "Do seu deos Astaroth, como nomea a Escritura, I. Reg. XXXI. 10. O qual Astaroth tem para si Calmet, que era o mesmo que o deos Dagon. Pereira."
+    },
+    "fn10_2": {
+      "rotulo": "<em>(b) E enterrárão os seus ossos, &amp;c.</em>",
+      "texto": "Não faz aqui menção a Escritura, senão do enterro dos ossos, porque os córpos os tinhão elles antes queimado, como se diz. I. Reg. XXXI. 12. Pereira."
+    }
+  }
+}

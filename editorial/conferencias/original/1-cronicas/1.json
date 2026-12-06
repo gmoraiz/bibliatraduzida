@@ -18,5 +18,6 @@
     "trecho": "Estes forão os Governadores d’Edom."
   },
   "recorte_sha256": "7304bfe376f0d7cd3529a329568efe11bf806348c5ef52c99513d229839ed0ae",
-  "observacao": "Depois do prefácio, a página 27 abre o Livro I. O capítulo II começa na página seguinte ao recorte."
+  "observacao": "A página física 27 (impressa 1) traz o título “PARALIPOMENOS EM HEBREO DIBRE HAIAMIM.”, seguido de “LIVRO I.” e “CAPITULO I.”. O capítulo II começa na página seguinte ao recorte.",
+  "ocr_sha256": "ae4a3320c7d535b9adb52b6c74bb63470c26a7dd519692adb23cf7ee8a094aca"
 }
