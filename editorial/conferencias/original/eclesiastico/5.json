@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-12.pdf",
+      "paginas": [
+        196,
+        200
+      ],
+      "sha256": "3c0a36bfa26ec6f74b68f79d67a88ec8b521c69d3f36b163af7a85b61d00b518"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Não te fies nas riquezas iniquas"
+  },
+  "ultimo": {
+    "versiculo": 18,
+    "trecho": "justiça aos pequenos, e aos grandes."
+  },
+  "recorte_sha256": "409a8ed949a8377a4c11345923583517ec9e82ba415d0254a64fd15199c7de4a",
+  "observacao": "Tomo XII, páginas impressas 174–178. A p. 174 compartilha IV e V. Na p. 178 estão V, 18, o começo de VI e o rodapé (f) de V, 18 completo. Em duas leituras foram cotejados o sumário, todos os versículos, as chamadas e os rodapés com as páginas do exemplar.",
+  "ocr_sha256": "c5fc2fda7c72d820941ff12469cded6dc6f04d81bcee250f3dac583be618d443"
+}

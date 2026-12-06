@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-12.pdf",
+      "paginas": [
+        417,
+        424
+      ],
+      "sha256": "3c0a36bfa26ec6f74b68f79d67a88ec8b521c69d3f36b163af7a85b61d00b518"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "(a) Puzerão-te por Director dos outros?"
+  },
+  "ultimo": {
+    "versiculo": 28,
+    "trecho": "e o que nelle confia, não será damnificado."
+  },
+  "recorte_sha256": "aa98fff9f8b209cba5500a2218ae2fc72820493212359141a237c336754df28a",
+  "observacao": "Páginas impressas 395–402 do tomo XII. O versículo 27 e sua nota (u) continuam na página física 424, que contém também o final de 32,28 e o início de XXXIII. Em duas leituras foram cotejados o sumário, todos os versículos, as chamadas e os rodapés com as páginas do exemplar.",
+  "ocr_sha256": "01e4f6e2938da6f41a3c6d2ed13f389f11c10b449a9b318efe7d03d8c16889fb"
+}

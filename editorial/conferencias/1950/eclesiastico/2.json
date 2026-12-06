@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-06.pdf",
+      "paginas": [
+        195,
+        197
+      ],
+      "sha256": "addd7af5bd175a522cceb9108079c389b561a0ae4d7f024a30174e1556179486"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Meu filho, quando entrares no serviço de Deus,"
+  },
+  "ultimo": {
+    "versiculo": 23,
+    "trecho": "com êle está a sua misericórdia. (6)"
+  },
+  "recorte_sha256": "65f426c16aa6b6e8e3b7819b2c6212acd67d43b0ad5589d642d938056aedbb40",
+  "observacao": "A abertura divide a página 195 com 1,40. O versículo 13 atravessa as páginas 196–197. A nota (6) termina na página 197. O título do capítulo 3 abre a página 198. Em duas leituras foram cotejados o sumário, todos os versículos, as chamadas e os rodapés com as páginas do exemplar.",
+  "ocr_sha256": "92dfe483e03e4489536819780077a3d3979610ddad7c2a28782784630019a039"
+}

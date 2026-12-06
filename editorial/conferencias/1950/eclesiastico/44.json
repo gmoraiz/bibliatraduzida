@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-06.pdf",
+      "paginas": [
+        348,
+        350
+      ],
+      "sha256": "addd7af5bd175a522cceb9108079c389b561a0ae4d7f024a30174e1556179486"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Louvemos aos varões gloriosos, e aos nossos pais"
+  },
+  "ultimo": {
+    "versiculo": 27,
+    "trecho": "diante dos olhos de tôda a carne."
+  },
+  "recorte_sha256": "4e7bc0524dc4664985a93f2a13188d050041608170b5dfa1bc738dd64336c752",
+  "observacao": "A página 348 também encerra o capítulo 43. O capítulo 45 abre na página seguinte, 351. Em duas leituras foram cotejados o sumário, todos os versículos, as chamadas e os rodapés com as páginas do exemplar.",
+  "ocr_sha256": "7ffc383bdf9becf9241f9afb6c88afba8fd9c768777a22f9c3e95fdecec7516b"
+}

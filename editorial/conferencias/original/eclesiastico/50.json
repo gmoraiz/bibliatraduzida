@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-12.pdf",
+      "paginas": [
+        562,
+        569
+      ],
+      "sha256": "3c0a36bfa26ec6f74b68f79d67a88ec8b521c69d3f36b163af7a85b61d00b518"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "(a) Simão filho"
+  },
+  "ultimo": {
+    "versiculo": 31,
+    "trecho": "a luz de Deos (u) he o seu rasto."
+  },
+  "recorte_sha256": "43973fe7ca82d26a82dd985d2b6b52dcc7d88aff5df406f7cab97f8bd48e1c92",
+  "observacao": "Todas as oito páginas físicas correspondem às pp. impressas 542–549 do tomo XII. As notas finais (t) e (u) terminam no próprio recorte. Em duas leituras foram cotejados o sumário, todos os versículos, as chamadas e os rodapés com as páginas do exemplar.",
+  "ocr_sha256": "50c25247a2c1e9071e8cdcd1fbe24a04482af521fbf863b7de557227c9a5ed47"
+}

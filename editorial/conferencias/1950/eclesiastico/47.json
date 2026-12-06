@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-06.pdf",
+      "paginas": [
+        358,
+        360
+      ],
+      "sha256": "addd7af5bd175a522cceb9108079c389b561a0ae4d7f024a30174e1556179486"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Depois disto se levantou o profeta Natan"
+  },
+  "ultimo": {
+    "versiculo": 31,
+    "trecho": "os livrou de todos os pecados.(*)"
+  },
+  "recorte_sha256": "855fd0d66962a54fef518c0eae1a2fc255d22fab6d3d130ea2a408c2ab01e0a1",
+  "observacao": "O capítulo 48 abre na mesma página 360. O fim do versículo 31 traz a chamada (*) junto à pontuação. Na página 360 a nota com asterisco pertence ao capítulo 47, e a nota (1) ao capítulo 48. Em duas leituras foram cotejados o sumário, todos os versículos, as chamadas e os rodapés com as páginas do exemplar.",
+  "ocr_sha256": "de1a04dbdaaa4f91176da2452326d8a05e4aaecb5011ed1319ac3a057a3c74ce"
+}

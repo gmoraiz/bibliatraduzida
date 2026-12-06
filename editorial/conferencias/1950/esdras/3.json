@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-04.pdf",
+      "paginas": [
+        129,
+        131
+      ],
+      "sha256": "fad53e8049c9eedc2303199892c89996149946e6054e68efa096b4c8ce62bd94"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Tinha pois chegado o sétimo mês"
+  },
+  "ultimo": {
+    "versiculo": 13,
+    "trecho": "e o sonido retinia ao longe."
+  },
+  "recorte_sha256": "9bb07a696ea81aa2e2d987d2695758f6f184d45408786dbad872a20957e844cf",
+  "observacao": "Páginas 129 e 131 compartilhadas com os capítulos 2 e 4, respectivamente.",
+  "ocr_sha256": "3d1fb7af4eff9ae1f54cf4410b2b89f40ccb4862e885fad0c7c519704ba9a516"
+}

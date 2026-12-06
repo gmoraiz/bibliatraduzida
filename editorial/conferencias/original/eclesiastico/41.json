@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-12.pdf",
+      "paginas": [
+        492,
+        499
+      ],
+      "sha256": "3c0a36bfa26ec6f74b68f79d67a88ec8b521c69d3f36b163af7a85b61d00b518"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Oh morte, quão amargosa he a tua memoria"
+  },
+  "ultimo": {
+    "versiculo": 28,
+    "trecho": "não na lances em rosto."
+  },
+  "recorte_sha256": "5321b844ff35d93b9e93901a1e584e24ec9a98cdcfe1f392d0b86dfa7f494512",
+  "observacao": "Páginas impressas 472–479. A 492 também encerra XL. O recorte anterior parava na primeira linha de 41,26 na página 498. A 499 completa 41,26–28 e abre XLII com sua própria nota (a). Em duas leituras foram cotejados o sumário, todos os versículos, as chamadas e os rodapés com as páginas do exemplar.",
+  "ocr_sha256": "b77c8d463f481b9d6b639b6b840affa8d789456ff605f735a87ed9899b1c7000"
+}

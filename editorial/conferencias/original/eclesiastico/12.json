@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-12.pdf",
+      "paginas": [
+        254,
+        260
+      ],
+      "sha256": "3c0a36bfa26ec6f74b68f79d67a88ec8b521c69d3f36b163af7a85b61d00b518"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Se fizeres bem, sabe a quem o fazes,"
+  },
+  "ultimo": {
+    "versiculo": 19,
+    "trecho": "muito entre dentes, mudará de semblante."
+  },
+  "recorte_sha256": "1b316ad3aa0314d0e0dadd87d580356c36efdbab77cc6fd307e71f253e0255b7",
+  "observacao": "Tomo XII, páginas impressas 232–238. As notas de XII terminam na página 237. A página 238 termina o versículo 19 e inicia XIII. Em duas leituras foram cotejados o sumário, todos os versículos, as chamadas e os rodapés com as páginas do exemplar.",
+  "ocr_sha256": "94bdd3369d2858165c4adb2652949bb4f77339fdeca515d599b73c55437002f4"
+}

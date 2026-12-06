@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-06.pdf",
+      "paginas": [
+        233,
+        236
+      ],
+      "sha256": "addd7af5bd175a522cceb9108079c389b561a0ae4d7f024a30174e1556179486"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "O que tocar o pêz, ficará contaminado dêle"
+  },
+  "ultimo": {
+    "versiculo": 32,
+    "trecho": "e um bom semblante. (2)"
+  },
+  "recorte_sha256": "672a2dce1701e6507f521d5c03f7bfde6b1c7b9e810786ea78d8d879a381e134",
+  "observacao": "A página 233 também encerra o capítulo 12. O capítulo 14 abre na mesma página 236. Em duas leituras foram cotejados o sumário, todos os versículos, as chamadas e os rodapés com as páginas do exemplar.",
+  "ocr_sha256": "651f782b5914716e4afc27247173a4721f448a365720a835faaaf64f53ef0b1c"
+}

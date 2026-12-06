@@ -1,0 +1,73 @@
+{
+  "num": 3,
+  "sumario": "<em>Levanta-se o Altar dos Holocaustos. Celebra-se a Festa dos Tabernaculos. Lanção-se os fundamentos do Templo.</em>",
+  "versiculos": [
+    {
+      "n": 1,
+      "texto": "Tinha pois chegado o setimo mez, e os filhos d’Israel estavão nas suas Cidades: ajuntou-se porém o povo todo como hum só homem em Jerusalem.",
+      "margem": "Anno do M. 3469. ant. de J. Chr. 535."
+    },
+    {
+      "n": 2,
+      "texto": "E levantou-se Josué filho de Josedec, e seus irmãos Sacerdotes <sup data-nota=\"fn3_1\"><em>(a)</em></sup> e Zorobabel filho de Salathiel, e seus irmãos, e edificárão o Altar do Deos de Israel, para offerecerem nelle holocaustos, conforme o que está escrito na Lei de Moysés homem de Deos:"
+    },
+    {
+      "n": 3,
+      "texto": "E collocárão o Altar de Deos sobre as suas bases, <sup data-nota=\"fn3_2\"><em>(b)</em></sup> ainda que os povos dos Paizes confinantes procuravão tolhellos, e elles offerecêrão ao Senhor sobre o Altar o holocausto da manhã e da tarde:"
+    },
+    {
+      "n": 4,
+      "texto": "E celebrárão a Festa dos Tabernaculos bem assim como está prescripto, e offerecêrão o holocausto cada dia, segundo a sua ordem, conforme o que estava mandado observar dia por dia."
+    },
+    {
+      "n": 5,
+      "texto": "E depois disto offerecêrão o holocausto perpétuo, tanto nas Calendas, como em todas as solemnidades que estavão consagradas ao Senhor, e em todas aquellas, em que offerecião voluntariamente donativos ao Senhor."
+    },
+    {
+      "n": 6,
+      "texto": "Des do primeiro dia do setimo mez começárão a offerecer o holocausto ao Senhor: mas ainda se não tinhão lançado os fundamentos do Templo de Deos."
+    },
+    {
+      "n": 7,
+      "texto": "Derão pois dinheiro aos canteiros, e pedreiros: e pão, e vinho, e azeite aos Sidonios, e aos Tyrios, para que trouxessem madeiras de cedro do Libano ao mar de Joppe, conforme o que lhes havia ordenado Cyro Rei dos Persas."
+    },
+    {
+      "n": 8,
+      "texto": "E no segundo anno da chegada delles ao Templo de Deos em Jerusalem no segundo mez começárão Zorobabel filho de Salathiel, e Josué filho de Josedec, e os outros seus irmãos Sacerdotes, e Levitas, e todos os que tinhão vindo do cativeiro para Jerusalem, e constituírão Levitas de idade de vinte annos, e dahi para cima, para apressarem a obra do Senhor."
+    },
+    {
+      "n": 9,
+      "texto": "E apresentou-se Josué e seus filhos, e seus irmãos, Cedmihel e seus filhos, e os filhos de Juda, como hum só homem, para darem pressa aos que trabalhavão no Templo de Deos: assim tambem os filhos d’Henadad, e seus filhos, e seus irmãos que erão Levitas."
+    },
+    {
+      "n": 10,
+      "texto": "Lançados pois os alicerses do Templo do Senhor pelos pedreiros, apresentarão-se os Sacerdotes revestidos dos seus ornamentos com as trombetas: e os Levitas filhos d’Asaf com timbales, para louvarem a Deos com os Salmos de David Rei d’Israel."
+    },
+    {
+      "n": 11,
+      "texto": "E cantavão Hymnos, e publicavão a gloria do Senhor: Porque elle he bom, e a sua misericordia foi sempre sobre Israel. Todo o Povo tambem levantava grandes clamores louvando o Senhor, por se terem lançado os fundamentos do Templo do Senhor:"
+    },
+    {
+      "n": 12,
+      "texto": "e muitos dos Sacerdotes e dos Levitas, e os Chefes das familias, e os Anciãos, que tinhão visto o primeiro Templo, quando á sua vista se tinhão lançado os fundamentos deste Templo, <sup data-nota=\"fn3_3\"><em>(c)</em></sup> choravão dando grandes vozes: e muitos levantavão a voz, gritando de contentamento."
+    },
+    {
+      "n": 13,
+      "texto": "Ninguem podia discernir os gritos dos que se regozijavão, nem a voz do choro do Povo: porque o Povo gritava confusamente com grande clamor, e o sonido retinia ao longe."
+    }
+  ],
+  "notas": {
+    "fn3_1": {
+      "rotulo": "<em>(a) E Zorobabel filho de Salathiel, &c.</em>",
+      "texto": "Filho de Salathiel chama tambem S. Mattheus a Zorobabel, Matth. I. 12. Mas como o Author do primeiro Livro dos Paralipomenos III. 19. diz que Zorobabel nasceo de Fadaia, suspeita Calmet, que ou Salathiel se chamou tambem Fadaia; ou que sendo Fadaia o verdadeiro pai de Zorobabel, se chamou com tudo Salathiel seu pai, pelo titulo da educação que lhe dera, não sendo na realidade senão seu tio. Pereira."
+    },
+    "fn3_2": {
+      "rotulo": "<em>(b) Ainda que os póvos dos Paizes confinantes, &c.</em>",
+      "texto": "Os póvos vizinhos, como os Samaritanos, e outros, que não podião soffrer que os Judeos tornassem a reflorecer. Pereira."
+    },
+    "fn3_3": {
+      "rotulo": "<em>(c) Choravão dando grandes vozes, &c.</em>",
+      "texto": "Por verem quanto o segundo era inferior ao primeiro. Pereira."
+    }
+  }
+}

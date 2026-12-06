@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-06.pdf",
+      "paginas": [
+        371,
+        375
+      ],
+      "sha256": "addd7af5bd175a522cceb9108079c389b561a0ae4d7f024a30174e1556179486"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Oração de Jesus, filho de Sirac"
+  },
+  "ultimo": {
+    "versiculo": 38,
+    "trecho": "êle vos dará o vosso galardão a seu tempo."
+  },
+  "recorte_sha256": "4f0948d660a640c8f3a7bc4fb502d7c43f460157fb1d87e90c1b44d851d7c09a",
+  "observacao": "A página 371 também encerra o capítulo 50. Na página 375, o traço de fecho segue o versículo 38. Em duas leituras foram cotejados o sumário, todos os versículos, as chamadas e os rodapés com as páginas do exemplar.",
+  "ocr_sha256": "7746a94dd3fb56fa25093cd33af2333fd0d8561af8ae26c1efafbda311aa5f45"
+}

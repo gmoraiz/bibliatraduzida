@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-04.pdf",
+      "paginas": [
+        123,
+        129
+      ],
+      "sha256": "fad53e8049c9eedc2303199892c89996149946e6054e68efa096b4c8ce62bd94"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Êstes são pois os filhos da província"
+  },
+  "ultimo": {
+    "versiculo": 70,
+    "trecho": "ficou nas suas cidades."
+  },
+  "recorte_sha256": "b7b0d0bd7d0cadc799f49182f47b27444a82c6574bc97603518c24b9f2cd8818",
+  "observacao": "A p. 123 é compartilhada com o capítulo 1. A nota (1) do v. 2 continua pelas pp. 124–125. A p. 129 abre também o capítulo 3.",
+  "ocr_sha256": "e181e7a0f839a5f112eff4c00b7f0c9ee489276e65f828ab7568443a3f0ff34c"
+}

@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-08.pdf",
+      "paginas": [
+        93,
+        100
+      ],
+      "sha256": "9bf5b1be66890eb068dbf6d261a5609df7e686fd576c24f21adfd04be059f558"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Estes são pois os Chefes das familias"
+  },
+  "ultimo": {
+    "versiculo": 36,
+    "trecho": "o Povo e a casa de Deos."
+  },
+  "recorte_sha256": "d2ca027495171841d8bb4dde4fb3c5fb255bea1a432aabf02178de54f89334e6",
+  "observacao": "O título abre a p. 93. O v. 36 termina na p. 100.",
+  "ocr_sha256": "6ac632d74a8ec911c5349f52c7febb361f4e55d8f915deb231db551d820948ca"
+}

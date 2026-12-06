@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-08.pdf",
+      "paginas": [
+        73,
+        77
+      ],
+      "sha256": "9bf5b1be66890eb068dbf6d261a5609df7e686fd576c24f21adfd04be059f558"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "E Profetárão o Profeta Aggeo,"
+  },
+  "ultimo": {
+    "versiculo": 17,
+    "trecho": "saber sua Real vontade."
+  },
+  "recorte_sha256": "c50d762d0e0a4843ac8776d56c66bc9612a9de971e928775495eacfa902c32e7",
+  "observacao": "A p. 73 contém o fim de IV. O v. 17 e a nota (g) terminam na p. 77.",
+  "ocr_sha256": "7306c8da76128aba2a5c2f3dc10a4e05f1bcfc069da0ec3da5c05544cd8c098b"
+}

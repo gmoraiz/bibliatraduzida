@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-12.pdf",
+      "paginas": [
+        260,
+        266
+      ],
+      "sha256": "3c0a36bfa26ec6f74b68f79d67a88ec8b521c69d3f36b163af7a85b61d00b518"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "O Que tocar o pêz, ficará contaminado delle:"
+  },
+  "ultimo": {
+    "versiculo": 32,
+    "trecho": "rasto de bom coração, e hum bom semblante."
+  },
+  "recorte_sha256": "74ba15df823823c00a375fc16c00423d187b76b74e228b32b868d29957ebbd43",
+  "observacao": "Tomo XII, páginas impressas 238–244. A nota (t) de XIII, 32 começa na impressa 244 e termina na impressa 245, física 267, no rodapé sob o início de XIV. Em duas leituras foram cotejados o sumário, todos os versículos, as chamadas e os rodapés com as páginas do exemplar.",
+  "ocr_sha256": "860775a10bd6d3e8e66a54eb49ee5175175b706503194b9e1b60e1ccd755d66a"
+}

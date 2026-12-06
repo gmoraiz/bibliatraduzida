@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-06.pdf",
+      "paginas": [
+        268,
+        273
+      ],
+      "sha256": "addd7af5bd175a522cceb9108079c389b561a0ae4d7f024a30174e1556179486"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Senhor, que és meu Pai, e Supremo Árbitro"
+  },
+  "ultimo": {
+    "versiculo": 38,
+    "trecho": "há de dar dias sem fim."
+  },
+  "recorte_sha256": "70abe2f24cc9c7144f08929b56630c500b57e6a12fca39eac855126dcc100166",
+  "observacao": "A página 268 também encerra o capítulo 22. O capítulo 24 abre na mesma página 273. Em duas leituras foram cotejados o sumário, todos os versículos, as chamadas e os rodapés com as páginas do exemplar.",
+  "ocr_sha256": "76f681efcaf72b1debc145f9721e8532f604849630bff2f3b17759ca2a960737"
+}

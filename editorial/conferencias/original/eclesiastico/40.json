@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-12.pdf",
+      "paginas": [
+        484,
+        492
+      ],
+      "sha256": "3c0a36bfa26ec6f74b68f79d67a88ec8b521c69d3f36b163af7a85b61d00b518"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Huma (a) inquieta occupação"
+  },
+  "ultimo": {
+    "versiculo": 32,
+    "trecho": "mas em seu ventre arderá o fogo."
+  },
+  "recorte_sha256": "83041e9c92920c4932966927baa6abf596686cf0569f7b7101f8485d1b814a84",
+  "observacao": "Páginas impressas 462–464 e 467–472 do tomo XII. A numeração impressa salta de 464 para 467 entre as páginas físicas 486 e 487, nas quais se lê a palavra oppressões dividida entre as linhas de 40,9. O capítulo começa após XXXIX na página física 484 e termina antes de XLI na 492, onde estão as três notas finais (s), (t) e (u). Em duas leituras foram cotejados o sumário, todos os versículos, as chamadas e os rodapés com as páginas do exemplar.",
+  "ocr_sha256": "4cb2f6d16a92b714b05f33f2b12569d7c19fa31fe432d38eb1745d718eb04926"
+}

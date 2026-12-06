@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-12.pdf",
+      "paginas": [
+        539,
+        547
+      ],
+      "sha256": "3c0a36bfa26ec6f74b68f79d67a88ec8b521c69d3f36b163af7a85b61d00b518"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Depois disto se levantou o Profeta Nathan"
+  },
+  "ultimo": {
+    "versiculo": 31,
+    "trecho": "os livrou de todos os seus peccados."
+  },
+  "recorte_sha256": "fa71628a62676690d4382e18a6f72f2d55ab925e6852012aaa76ccd13b5f4fba",
+  "observacao": "Páginas impressas 519–527. O PDF anterior abrangia apenas 541–546. A 539 encerra XLVI e abre XLVII. Na 547 termina 47,31, com a nota (ff), e começa XLVIII. As notas (a) e (b) dessa página pertencem a XLVIII. Em duas leituras foram cotejados o sumário, todos os versículos, as chamadas e os rodapés com as páginas do exemplar.",
+  "ocr_sha256": "adf11e0cfd12ca00fe4c514d4553833215880245ee268739dee861fcfff44dd6"
+}

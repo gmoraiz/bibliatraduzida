@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-12.pdf",
+      "paginas": [
+        288,
+        296
+      ],
+      "sha256": "3c0a36bfa26ec6f74b68f79d67a88ec8b521c69d3f36b163af7a85b61d00b518"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Deos creou o homem de terra"
+  },
+  "ultimo": {
+    "versiculo": 31,
+    "trecho": "não são mais do que terra, e cinza."
+  },
+  "recorte_sha256": "33ff5b8a0b5a66ca8b1645e2a8ff7245477d4273b042807e736d940b7f085b8d",
+  "observacao": "Tomo XII, páginas impressas 266–274. A página 266 contém o início do capítulo XVII depois de XVI,31; na página 274 terminam XVII,31 e a nota (z), e começa o capítulo XVIII. Em duas leituras foram cotejados o sumário, todos os versículos, as chamadas e os rodapés com as páginas do exemplar.",
+  "ocr_sha256": "b6c2edf75e65a95b67594dbcbcd7d6e97bae8fa0ee2b73a2de99c7e248a0ca84"
+}

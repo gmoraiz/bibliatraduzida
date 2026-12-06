@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-12.pdf",
+      "paginas": [
+        373,
+        379
+      ],
+      "sha256": "3c0a36bfa26ec6f74b68f79d67a88ec8b521c69d3f36b163af7a85b61d00b518"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Bemaventurado o homem, que tem huma boa mulher"
+  },
+  "ultimo": {
+    "versiculo": 28,
+    "trecho": "e o taverneiro não se izentará dos peccados de seus labios."
+  },
+  "recorte_sha256": "c9a8020e19c0d9b9676c1d761f2a28c66b605364beaf5b3b1fc728e597705e32",
+  "observacao": "Tomo XII, páginas impressas 351–357. A página 357 completa o v. 28 e traz seus rodapés (s) e (t) antes dos de XXVII. Em duas leituras foram cotejados o sumário, todos os versículos, as chamadas e os rodapés com as páginas do exemplar.",
+  "ocr_sha256": "7eac6822721ccaa4ab29c7882bcdd1506571b7c7cf74339c38ec55e83e25a96a"
+}

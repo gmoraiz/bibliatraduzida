@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-12.pdf",
+      "paginas": [
+        379,
+        386
+      ],
+      "sha256": "3c0a36bfa26ec6f74b68f79d67a88ec8b521c69d3f36b163af7a85b61d00b518"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "(a) Por causa da pobreza muitos delinquirão"
+  },
+  "ultimo": {
+    "versiculo": 33,
+    "trecho": "e o homem peccador as terá em si mesmo."
+  },
+  "recorte_sha256": "99f1fe8facc709c6506f0d55b24efea362c4fda616e785ecba300c48efa3dc86",
+  "observacao": "Tomo XII, páginas impressas 357–364. A p. 364 reúne XXVII, 29–33 e o início de XXVIII. Em duas leituras foram cotejados o sumário, todos os versículos, as chamadas e os rodapés com as páginas do exemplar.",
+  "ocr_sha256": "3b3463f199a1f25bffd8ca598337e9d58bb9aa5be56ec11b722c13d6dc982cc9"
+}

@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-08.pdf",
+      "paginas": [
+        107,
+        113
+      ],
+      "sha256": "9bf5b1be66890eb068dbf6d261a5609df7e686fd576c24f21adfd04be059f558"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Orando pois assim Esdras"
+  },
+  "ultimo": {
+    "versiculo": 44,
+    "trecho": "que tinhão tido filhos."
+  },
+  "recorte_sha256": "f968d99e248c2f4a189908178e0846e9f0e855caae3d178b77d3b477ef82b649",
+  "observacao": "O título abre a p. 107. A p. 113 encerra o primeiro Livro de Esdras, com o v. 44 e a nota (d). A prefação a Nehemias começa na p. 114.",
+  "ocr_sha256": "5322375216185ce2560f44c5116fb7c2c8ed6888d8befba4bab960381f031035"
+}

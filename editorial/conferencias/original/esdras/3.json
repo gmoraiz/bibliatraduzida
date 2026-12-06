@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-08.pdf",
+      "paginas": [
+        60,
+        64
+      ],
+      "sha256": "9bf5b1be66890eb068dbf6d261a5609df7e686fd576c24f21adfd04be059f558"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Tinha pois chegado o setimo"
+  },
+  "ultimo": {
+    "versiculo": 13,
+    "trecho": "e o sonido retinia ao longe."
+  },
+  "recorte_sha256": "90445ce434dc79f694574e99e922695a641bb120014c2d9e8eb0fd0c3a70a888",
+  "observacao": "As pp. 60 e 64 são compartilhadas com II e IV.",
+  "ocr_sha256": "5253abff554330b356c8d653302f68a86b941e2d7ce73d34a31e35e942a1b707"
+}

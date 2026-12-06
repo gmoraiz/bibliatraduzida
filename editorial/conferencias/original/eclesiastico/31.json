@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-12.pdf",
+      "paginas": [
+        406,
+        416
+      ],
+      "sha256": "3c0a36bfa26ec6f74b68f79d67a88ec8b521c69d3f36b163af7a85b61d00b518"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "A Vigia, que se tem para ajuntar bens"
+  },
+  "ultimo": {
+    "versiculo": 42,
+    "trecho": "e não no apertes desafiando-o com os teus brindes."
+  },
+  "recorte_sha256": "6b10fc235a5cf74e287e9bed8b61e512b5065c1e4521ae2b081ba193f36939be",
+  "observacao": "Tomo XII, páginas impressas 384–394. A 394 contém o último versículo, a continuação de (bb) e os rodapés (cc) e (dd). A seguinte começa XXXII. Em duas leituras foram cotejados o sumário, todos os versículos, as chamadas e os rodapés com as páginas do exemplar.",
+  "ocr_sha256": "966521a3baad2e0bdab5b6c925f9270a7b89e890e7c45cec1735a88562b5e1cb"
+}

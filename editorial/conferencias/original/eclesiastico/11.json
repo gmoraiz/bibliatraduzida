@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-12.pdf",
+      "paginas": [
+        241,
+        253
+      ],
+      "sha256": "3c0a36bfa26ec6f74b68f79d67a88ec8b521c69d3f36b163af7a85b61d00b518"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "A Sabedoria daquelle que he de baixa condição,"
+  },
+  "ultimo": {
+    "versiculo": 36,
+    "trecho": "e te lançará fóra da tua propria morada."
+  },
+  "recorte_sha256": "b23b058fda9e82eff07900f446058be97fe9289c4509fc54ead217ea22aace20",
+  "observacao": "Tomo XII, páginas impressas 219–231. As notas (qq) a (tt) terminam na página impressa 231. Em 11,23, p. 227, a haste entre n e i está incompleta. O texto traz «en[r]iquecer» e uma nota editorial remete à fotografia das duas linhas. A restituição do r é conjectural. Em duas leituras foram cotejados o sumário, todos os versículos, as chamadas e os rodapés com as páginas do exemplar.",
+  "ocr_sha256": "58027e09f7d15df5864c0ee5af435485bfa5652e81a7e0c0badf6314c5e18526"
+}

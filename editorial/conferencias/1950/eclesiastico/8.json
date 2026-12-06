@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-06.pdf",
+      "paginas": [
+        216,
+        218
+      ],
+      "sha256": "addd7af5bd175a522cceb9108079c389b561a0ae4d7f024a30174e1556179486"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Não litigues com o homem poderoso"
+  },
+  "ultimo": {
+    "versiculo": 22,
+    "trecho": "e que ao depois diga mal de ti."
+  },
+  "recorte_sha256": "34d45841126b3716b0c2185cfca5cbc3e6470740b227f79ab1989afb4cf73486",
+  "observacao": "O capítulo 9 abre na mesma página 218. Em duas leituras foram cotejados o sumário, todos os versículos, as chamadas e os rodapés com as páginas do exemplar.",
+  "ocr_sha256": "e85556a81ac87f62ec6da9254db47c3e4256d7b011f352c90ba2f72929dcf2d3"
+}

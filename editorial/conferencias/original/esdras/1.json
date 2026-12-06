@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-08.pdf",
+      "paginas": [
+        41,
+        47
+      ],
+      "sha256": "9bf5b1be66890eb068dbf6d261a5609df7e686fd576c24f21adfd04be059f558"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "(a) No primeiro anno de Cyro"
+  },
+  "ultimo": {
+    "versiculo": 11,
+    "trecho": "de Babylonia para Jerusalem."
+  },
+  "recorte_sha256": "1ee3a3ad559785ae37dd4b09029e6622bd7da9d479c8646356999775cd0a1c44",
+  "observacao": "A p. 47 traz também o início do capítulo II.",
+  "ocr_sha256": "1fc87a56fab44eca229da587dd1abde6eb448e0c35b73a84492943ab44f60d51"
+}

@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-06.pdf",
+      "paginas": [
+        292,
+        295
+      ],
+      "sha256": "addd7af5bd175a522cceb9108079c389b561a0ae4d7f024a30174e1556179486"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Aquêle que usa de misericórdia, empresta a juro"
+  },
+  "ultimo": {
+    "versiculo": 35,
+    "trecho": "em sua casa e os insultos de um credor."
+  },
+  "recorte_sha256": "da88b6b9c9c2f79348b88219d40685d969c8bcdeb4eaec3882a8541ea41a3764",
+  "observacao": "A página 292 também encerra o capítulo 28. O capítulo 30 abre na mesma página 295. Em duas leituras foram cotejados o sumário, todos os versículos, as chamadas e os rodapés com as páginas do exemplar.",
+  "ocr_sha256": "b57147b9607beac83a7e60da3cab38d72aa4d4e57bc10bafd7e1c74adb024a02"
+}

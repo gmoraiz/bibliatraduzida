@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-06.pdf",
+      "paginas": [
+        191,
+        195
+      ],
+      "sha256": "addd7af5bd175a522cceb9108079c389b561a0ae4d7f024a30174e1556179486"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Tôda a sabedoria vem do Senhor Deus"
+  },
+  "ultimo": {
+    "versiculo": 40,
+    "trecho": "está cheio de dolo e de engano."
+  },
+  "recorte_sha256": "7be00bbc9f5b61d6c60e631adad9e433e56d8759006ecccadf1db920b3f5daef",
+  "observacao": "A página 195 abre também o capítulo 2. As notas (2) e (6) continuam, respectivamente, nas páginas 192 e 193. A nota ao pé da página 195 pertence a 2,2. Em duas leituras foram cotejados o sumário, todos os versículos, as chamadas e os rodapés com as páginas do exemplar.",
+  "ocr_sha256": "7bc4275f58d1de4d6455b96b9b1b3fd762f33ee6fa56c677f0c5c35184d4e930"
+}

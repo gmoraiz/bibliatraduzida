@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-06.pdf",
+      "paginas": [
+        211,
+        215
+      ],
+      "sha256": "addd7af5bd175a522cceb9108079c389b561a0ae4d7f024a30174e1556179486"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Não faças mal, e o mal te não apreenderá."
+  },
+  "ultimo": {
+    "versiculo": 40,
+    "trecho": "e nunca jamais pecarás."
+  },
+  "recorte_sha256": "1c2a21de4f2f3fe7f34612219ba85d583c1a06636bc64b2ebe4eeb530b7955cc",
+  "observacao": "A página 211 também encerra o capítulo 6. O capítulo 8 abre na página seguinte, 216. Em duas leituras foram cotejados o sumário, todos os versículos, as chamadas e os rodapés com as páginas do exemplar.",
+  "ocr_sha256": "a107a2e1dcca12304047bd5d9b097d4ae1c5c3601d767b7050da1fa14a9a0f59"
+}

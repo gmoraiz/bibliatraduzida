@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-06.pdf",
+      "paginas": [
+        247,
+        250
+      ],
+      "sha256": "addd7af5bd175a522cceb9108079c389b561a0ae4d7f024a30174e1556179486"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Deus criou o homem de terra,"
+  },
+  "ultimo": {
+    "versiculo": 31,
+    "trecho": "não são mais do que terra e cinza."
+  },
+  "recorte_sha256": "dbc6e42dcfa2c17140718f3b19bb4a710ab17916878c140c0761b905c656d0ba",
+  "observacao": "O capítulo 18 abre na mesma página 250. Em duas leituras foram cotejados o sumário, todos os versículos, as chamadas e os rodapés com as páginas do exemplar.",
+  "ocr_sha256": "26e6a9cf9bfee61ae85a3db4103d718449e5959457fa21ec9e2b2b6019d7d780"
+}

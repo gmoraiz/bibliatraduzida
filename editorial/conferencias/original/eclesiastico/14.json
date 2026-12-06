@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-12.pdf",
+      "paginas": [
+        267,
+        275
+      ],
+      "sha256": "3c0a36bfa26ec6f74b68f79d67a88ec8b521c69d3f36b163af7a85b61d00b518"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Bemaventurado o homem, que não cahio pelas palavras"
+  },
+  "ultimo": {
+    "versiculo": 27,
+    "trecho": "do calor, e repousará na sua gloria."
+  },
+  "recorte_sha256": "2178e56f645f95299b53ea1b31cc82f2451a5999a1fc491405419f0231b0657f",
+  "observacao": "Tomo XII, páginas impressas 245–253. A nota (y) termina na 252. XIV termina e XV começa na impressa 253. Em duas leituras foram cotejados o sumário, todos os versículos, as chamadas e os rodapés com as páginas do exemplar.",
+  "ocr_sha256": "a889ab14ec3f32c607ff5cb3a651eabf95d834f148c2a7400025c94fdb7659dd"
+}

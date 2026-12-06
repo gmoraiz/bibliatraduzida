@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-12.pdf",
+      "paginas": [
+        463,
+        474
+      ],
+      "sha256": "3c0a36bfa26ec6f74b68f79d67a88ec8b521c69d3f36b163af7a85b61d00b518"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "(a) Honra ao Medico"
+  },
+  "ultimo": {
+    "versiculo": 39,
+    "trecho": "e fazendo estudo na Lei do Altissimo."
+  },
+  "recorte_sha256": "0f8bac0aa790f1e9ceb309ae35af175bac4c704f737531f9befe27ec053a80ce",
+  "observacao": "Páginas impressas 441–452 do tomo XII. O início segue o final de XXXVII na página 463. A página física 474 encerra o versículo 39 e a nota (hh). O capítulo XXXIX abre na página seguinte. Em duas leituras foram cotejados o sumário, todos os versículos, as chamadas e os rodapés com as páginas do exemplar.",
+  "ocr_sha256": "a1d5549b67a62c27a91931756aa1938a9112db56335342dd398b6db394054912"
+}

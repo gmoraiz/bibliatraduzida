@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-08.pdf",
+      "paginas": [
+        47,
+        60
+      ],
+      "sha256": "9bf5b1be66890eb068dbf6d261a5609df7e686fd576c24f21adfd04be059f558"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "(a) Estes são pois os filhos"
+  },
+  "ultimo": {
+    "versiculo": 70,
+    "trecho": "ficou nas suas Cidades."
+  },
+  "recorte_sha256": "f8b01e4b94d2b90e58704da507a82fa4c13fa4c56e53e04441fbba823a8ee15e",
+  "observacao": "As pp. 47 e 60 são compartilhadas com I e III. A nota do v. 69 termina na p. 60.",
+  "ocr_sha256": "c4c5bb2d541ecb8f9a283d3bbb4f1094192a05b1ad1d2920e11d334268388768"
+}

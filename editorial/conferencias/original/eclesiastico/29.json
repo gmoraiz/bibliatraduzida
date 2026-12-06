@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-12.pdf",
+      "paginas": [
+        392,
+        399
+      ],
+      "sha256": "3c0a36bfa26ec6f74b68f79d67a88ec8b521c69d3f36b163af7a85b61d00b518"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Aquelle, que faz misericordia"
+  },
+  "ultimo": {
+    "versiculo": 35,
+    "trecho": "(u) e os insultos d’hum crédor."
+  },
+  "recorte_sha256": "3d603192127b473258354433a234a8f670dd84e75f9fb6f38d9264030f53763a",
+  "observacao": "Tomo XII, páginas impressas 370–377. O v. 35 e a nota (u) terminam na 377; a p. 378 começa o cap. XXX. Na p. 373, 16, 17 e 18 precedem conjuntamente o texto. Em duas leituras foram cotejados o sumário, todos os versículos, as chamadas e os rodapés com as páginas do exemplar.",
+  "ocr_sha256": "90859fde682486af0a31b9800289a2a2cb71227f1d9e6acba15cfc35276826dc"
+}

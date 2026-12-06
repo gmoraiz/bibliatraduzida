@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-12.pdf",
+      "paginas": [
+        447,
+        454
+      ],
+      "sha256": "3c0a36bfa26ec6f74b68f79d67a88ec8b521c69d3f36b163af7a85b61d00b518"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Tem piedade de nós, Deos"
+  },
+  "ultimo": {
+    "versiculo": 28,
+    "trecho": "de Cidade em Cidade?"
+  },
+  "recorte_sha256": "70c1641ebb2c56cb1c7ee71e77971ddec5ee514191f22203b6fa22d8d441eb06",
+  "observacao": "Páginas impressas 425–432 do tomo XII. A primeira página contém o fim de XXXV. A última encerra o versículo 28, a continuação da nota (u) e as notas (x) e (y), e abre o capítulo XXXVII. Em duas leituras foram cotejados o sumário, todos os versículos, as chamadas e os rodapés com as páginas do exemplar.",
+  "ocr_sha256": "5f94bf70d34992a7692d6365aa9ca18ed2079854c2d8c04e29830f5e9d6f1410"
+}

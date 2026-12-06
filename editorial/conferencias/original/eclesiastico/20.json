@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-12.pdf",
+      "paginas": [
+        313,
+        322
+      ],
+      "sha256": "3c0a36bfa26ec6f74b68f79d67a88ec8b521c69d3f36b163af7a85b61d00b518"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "(a) Quanto melhor he arguir a hum homem"
+  },
+  "ultimo": {
+    "versiculo": 33,
+    "trecho": "que esconde a sua sabedoria."
+  },
+  "recorte_sha256": "9c36ca0b6934d4bfc711e86558db26faec015150b31028ec237dd06638bcdd18",
+  "observacao": "Tomo XII, páginas impressas 291–300. A página inicial contém XIX,28 e a chamada (a) de XX,1. A final contém o fim de XX,32, a nota (y), o versículo 33 e o começo de XXI. Em duas leituras foram cotejados o sumário, todos os versículos, as chamadas e os rodapés com as páginas do exemplar.",
+  "ocr_sha256": "d45fee5c941efd40568127748e46f487414e7c92aa561934c7a25b3688b49021"
+}

@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-12.pdf",
+      "paginas": [
+        209,
+        219
+      ],
+      "sha256": "3c0a36bfa26ec6f74b68f79d67a88ec8b521c69d3f36b163af7a85b61d00b518"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "(a) Não faças mal, e o mal te não apprehenderá."
+  },
+  "ultimo": {
+    "versiculo": 40,
+    "trecho": "e nunca já mais peccarás."
+  },
+  "recorte_sha256": "cc13cf6440fdf9989442434547a1d35d847d8eccf7cfad925f16a803e60b711c",
+  "observacao": "Tomo XII, páginas impressas 187–197. O título de VII inicia folha própria. A p. 197 traz VII, 40 por inteiro acima do título de VIII. As notas (y) e (z) de VII acabam na p. 196. Em duas leituras foram cotejados o sumário, todos os versículos, as chamadas e os rodapés com as páginas do exemplar.",
+  "ocr_sha256": "2b72575e7fb26f6fa3e9a404a7b3b89392ad507759f3ade9347b1ffe9c35ed23"
+}

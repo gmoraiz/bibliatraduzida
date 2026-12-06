@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-12.pdf",
+      "paginas": [
+        275,
+        280
+      ],
+      "sha256": "3c0a36bfa26ec6f74b68f79d67a88ec8b521c69d3f36b163af7a85b61d00b518"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "O Que teme a Deos, fará boas obras:"
+  },
+  "ultimo": {
+    "versiculo": 22,
+    "trecho": "huma multidão de filhos infiéis, e inuteis."
+  },
+  "recorte_sha256": "57c1dedf484e764d11a1a50de5481fb54e85f70d6365a9f92d3c6174821913a8",
+  "observacao": "Tomo XII, páginas impressas 253–258. Na impressa 258 termina o versículo 22, vem o início de XVI e termina o rodapé (m) de XV. Em duas leituras foram cotejados o sumário, todos os versículos, as chamadas e os rodapés com as páginas do exemplar.",
+  "ocr_sha256": "61b8ac69e468e8a229e936ead46a7f4b737f06a1df11b38f59e65fbc6499a72b"
+}

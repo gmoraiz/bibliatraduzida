@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-06.pdf",
+      "paginas": [
+        207,
+        211
+      ],
+      "sha256": "addd7af5bd175a522cceb9108079c389b561a0ae4d7f024a30174e1556179486"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Não te faças de amigo inimigo do teu próximo"
+  },
+  "ultimo": {
+    "versiculo": 37,
+    "trecho": "te será dado o desejo da sabedoria. (8)"
+  },
+  "recorte_sha256": "e85d2bdcc2793514c52f2106c21bc0b7ddf850388476130460bc400236529ad0",
+  "observacao": "A página 207 também encerra o capítulo 5. O capítulo 7 abre na mesma página 211. Em duas leituras foram cotejados o sumário, todos os versículos, as chamadas e os rodapés com as páginas do exemplar.",
+  "ocr_sha256": "60bfb4fd181c4edcb63b48d6a9a4087a975db06def18ee876c32585318bf4f5f"
+}

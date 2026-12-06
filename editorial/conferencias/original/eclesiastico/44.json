@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-12.pdf",
+      "paginas": [
+        517,
+        523
+      ],
+      "sha256": "3c0a36bfa26ec6f74b68f79d67a88ec8b521c69d3f36b163af7a85b61d00b518"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Louvemos aos varões gloriosos"
+  },
+  "ultimo": {
+    "versiculo": 27,
+    "trecho": "diante dos olhos de toda a carne."
+  },
+  "recorte_sha256": "2785f43a45299b62d135d10a07d9d92c4fd2da14cbfa5945a3a3f1fab1aaf0ec",
+  "observacao": "Páginas impressas 497–503. A abertura compartilha página com o fim de XLIII. A nota (z) termina na página 503 ao pé do último versículo. XLV começa na página 504. Em duas leituras foram cotejados o sumário, todos os versículos, as chamadas e os rodapés com as páginas do exemplar.",
+  "ocr_sha256": "c9debbb1c4c24afd6ecd6660948175695c196cd20d02c13c72b42bb28a429f39"
+}

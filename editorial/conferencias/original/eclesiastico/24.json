@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-12.pdf",
+      "paginas": [
+        349,
+        366
+      ],
+      "sha256": "3c0a36bfa26ec6f74b68f79d67a88ec8b521c69d3f36b163af7a85b61d00b518"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "(a) A Sabedoria louvará"
+  },
+  "ultimo": {
+    "versiculo": 47,
+    "trecho": "mas para todos os que buscão a verdade."
+  },
+  "recorte_sha256": "ba7fdb811b0a4d94f1829a8c611271f6593857f01305e0868611bd69c0603b52",
+  "observacao": "Tomo XII, páginas impressas 327–344. A primeira abre XXIV após XXIII,38. A última traz o versículo 47 e a nota (ggg) do capítulo XXIV, e abre XXV. Em duas leituras foram cotejados o sumário, todos os versículos, as chamadas e os rodapés com as páginas do exemplar.",
+  "ocr_sha256": "b5c5102dd124a8da4e8031eb8696702b7387b1917f7934205e2f197a98d8e32c"
+}

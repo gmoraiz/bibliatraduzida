@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-06.pdf",
+      "paginas": [
+        236,
+        240
+      ],
+      "sha256": "addd7af5bd175a522cceb9108079c389b561a0ae4d7f024a30174e1556179486"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Bem-aventurado o homem que não caiu pelas palavras"
+  },
+  "ultimo": {
+    "versiculo": 27,
+    "trecho": "e repousará na sua glória."
+  },
+  "recorte_sha256": "7999dccec0e42b0179991cd060c50221463fbe873a085ab79b79c941e3204ebd",
+  "observacao": "A página 236 também encerra o capítulo 13. O capítulo 15 abre na mesma página 240. Em duas leituras foram cotejados o sumário, todos os versículos, as chamadas e os rodapés com as páginas do exemplar.",
+  "ocr_sha256": "12de5e3f940540a89b223fed26a13b418db4cd1efe08b5d9a101e40afaf7fc14"
+}

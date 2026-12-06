@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-06.pdf",
+      "paginas": [
+        316,
+        319
+      ],
+      "sha256": "addd7af5bd175a522cceb9108079c389b561a0ae4d7f024a30174e1556179486"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Tem piedade de nós, Deus de tôdas as coisas,"
+  },
+  "ultimo": {
+    "versiculo": 28,
+    "trecho": "andando a monte vagueia de cidade em cidade?"
+  },
+  "recorte_sha256": "e89fca93e582432b215c7d450b99d5a793ed586d0b1e9b722ec70376495bee5c",
+  "observacao": "A página 316 também encerra o capítulo 35. O capítulo 37 abre na mesma página 319. Em duas leituras foram cotejados o sumário, todos os versículos, as chamadas e os rodapés com as páginas do exemplar.",
+  "ocr_sha256": "5d9f132e2385b7be2900884c0a4c7734d96d7f11a927685b706a5bffa8c2b0bc"
+}

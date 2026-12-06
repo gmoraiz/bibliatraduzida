@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-12.pdf",
+      "paginas": [
+        305,
+        313
+      ],
+      "sha256": "3c0a36bfa26ec6f74b68f79d67a88ec8b521c69d3f36b163af7a85b61d00b518"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "O Operario dado ao vinho"
+  },
+  "ultimo": {
+    "versiculo": 28,
+    "trecho": "e este he prudente."
+  },
+  "recorte_sha256": "2e075fb469947dc0518729946ad6ba4d39077830a724e144107c3e6ed88956b0",
+  "observacao": "Tomo XII, páginas impressas 283–291. A primeira página completa XVIII,33 antes do início de XIX. A última completa XIX,28 e as notas (u) e (x), e abre o capítulo XX. Em duas leituras foram cotejados o sumário, todos os versículos, as chamadas e os rodapés com as páginas do exemplar.",
+  "ocr_sha256": "a74c72719a8d5ef5a6eceff54edc7135d801749417e4d195cab2f645dec09fe0"
+}

@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-06.pdf",
+      "paginas": [
+        198,
+        201
+      ],
+      "sha256": "addd7af5bd175a522cceb9108079c389b561a0ae4d7f024a30174e1556179486"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Os filhos da Sabedoria são uma congregação de justos"
+  },
+  "ultimo": {
+    "versiculo": 34,
+    "trecho": "no tempo da sua queda achará arrimo."
+  },
+  "recorte_sha256": "228cf9cbbeff4e79f5d0ee3558bc3b8f37e6b3177d4c0ddb543357001cde81a3",
+  "observacao": "O capítulo 4 abre na mesma página 201. Em duas leituras foram cotejados o sumário, todos os versículos, as chamadas e os rodapés com as páginas do exemplar.",
+  "ocr_sha256": "ee858c7da163cfb3a1b47d5df14af858d6934c0619335c67bce4964a81ad3fdf"
+}

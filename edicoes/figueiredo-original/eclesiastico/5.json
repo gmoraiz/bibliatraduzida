@@ -1,0 +1,104 @@
+{
+  "num": 5,
+  "sumario": "<em>Não se confiar nas suas riquezas. Não abusar da bondade de Deos. Abraçar constantemente a justiça. Ser circumspecto nas suas palavras.</em>",
+  "versiculos": [
+    {
+      "n": 1,
+      "texto": "Não te fies nas riquezas iniquas, e não digas: Eu tenho bastante de que viver: porque de nada te aproveitará isto no dia da vingança, e da escuridade."
+    },
+    {
+      "n": 2,
+      "texto": "<sup data-nota=\"fn5_a\"><em>(a)</em></sup> Não te deixes ir na tua fortaleza apôs os máos desejos do teu coração:"
+    },
+    {
+      "n": 3,
+      "texto": "e não digas: <sup data-nota=\"fn5_b\"><em>(b)</em></sup> Que poder não tem sido o meu? ou quem poderá sujeitar-me a dar-lhe conta das minhas acções? porque Deos <sup data-nota=\"fn5_c\"><em>(c)</em></sup> certamente se vingará dellas."
+    },
+    {
+      "n": 4,
+      "texto": "Não digas: Eu pequei, e que mal me veio d’ahi? Porque o Altissimo, ainda que soffrido, he justiceiro."
+    },
+    {
+      "n": 5,
+      "texto": "<sup data-nota=\"fn5_d\"><em>(d)</em></sup> Não estejas sem temor da offensa, que te foi remittida, e não ajuntes peccados sobre peccados."
+    },
+    {
+      "n": 6,
+      "texto": "E não digas: A misericordia do Senhor he grande, elle se compadecerá da multidão de meus peccados."
+    },
+    {
+      "n": 7,
+      "texto": "Porque a misericordia e a ira estão na sua Essencia muito perto huma da outra, e elle olha para os peccadores na sua ira."
+    },
+    {
+      "n": 8,
+      "texto": "Não tardes em te converter ao Senhor, e não o diffiras de dia em dia:"
+    },
+    {
+      "n": 9,
+      "texto": "porque virá d’improviso a sua ira, e no tempo da vingança te perderá."
+    },
+    {
+      "n": 10,
+      "texto": "Não te embaraces pelas riquezas injustas: porque ellas te não aproveitarão no dia da escuridade, e da vingança."
+    },
+    {
+      "n": 11,
+      "texto": "Não te voltes a todo o vento, e não andes por todos os caminhos: <sup data-nota=\"fn5_e\"><em>(e)</em></sup> porque assim he que todo o peccador se dá a conhecer pela duplicidade da sua lingua."
+    },
+    {
+      "n": 12,
+      "texto": "Sê firme no caminho do Senhor, e na verdade dos teus sentimentos, e na tua sciencia, e a palavra da paz, e da justiça te acompanhe sempre."
+    },
+    {
+      "n": 13,
+      "texto": "Sê manso para ouvir a palavra de modo que a entendas: e profiras com sabedoria huma resposta verdadeira."
+    },
+    {
+      "n": 14,
+      "texto": "Se tens intelligencia, responde ao teu proximo: se a não tens, põe a tua mão sobre a tua boca, para que te não succeda seres apanhado numa palavra indiscreta, e cahires em confusão."
+    },
+    {
+      "n": 15,
+      "texto": "A honra, e a gloria acompanhão os discursos do homem sensato, mas a lingua do imprudente he a sua ruina."
+    },
+    {
+      "n": 16,
+      "texto": "Foge de passares por hum mexeriqueiro, e não te venha a tua lingua a ser hum laço, e hum motivo de confusão."
+    },
+    {
+      "n": 17,
+      "texto": "Porque sobre o ladrão está a confusão e o arrependimento, mas sobre o que falla por lingua dobre cahe huma nota pessima de infamia: e o mexeriqueiro adquire odio, e inimizade, e affronta."
+    },
+    {
+      "n": 18,
+      "texto": "<sup data-nota=\"fn5_f\"><em>(f)</em></sup> Faze igualmente justiça aos pequenos, e aos grandes."
+    }
+  ],
+  "notas": {
+    "fn5_a": {
+      "rotulo": "<em>(a) Não te deixes ir, &c.</em>",
+      "texto": "Não queiras que te seja permittido tanto, quanto pódes. Menoquio."
+    },
+    "fn5_b": {
+      "rotulo": "<em>(b) Que poder não tem sido o meu?</em>",
+      "texto": "Isto he, de effeituar, e conseguir o que pretendi, e desejei. Menoquio."
+    },
+    "fn5_c": {
+      "rotulo": "<em>(c) Certamente se vingará.</em>",
+      "texto": "Esta he a força do Hebraismo <em>vingando vingará</em>. Pereira."
+    },
+    "fn5_d": {
+      "rotulo": "<em>(d) Não estejas, &c.</em>",
+      "texto": "Até do peccado perdoado se não deve estar sem medo; porque ninguem sabe se he digno de amor ou de odio, nem ainda que esteja perdoada a culpa, fica por isso remittida a pena temporal, que o peccador tem de satisfazer á divina Justiça. Póde tambem este lugar ter ainda outro sentido, e he, que, supposto o peccado esteja de todo apagado quanto a culpa, e satisfeito quanto á pena, he certo que no tocante ao número e á somma, com que já entrou na conta com os de mais, em razão de peccado basta para encher a medida delles; e esta circumstancia tão temerosa, e de summo perigo he a que deve fazer andar o homem receoso até daquelle mesmo que entende lhe está perdoado. Pereira."
+    },
+    "fn5_e": {
+      "rotulo": "<em>(e) Porque assim he que todo o peccador, &c.</em>",
+      "texto": "De tal sorte se accommoda o peccador a tudo, que segundo a variedade das pessoas humas vezes affirma, outras nega, humas vezes louva, outras vitupera. Menoquio."
+    },
+    "fn5_f": {
+      "rotulo": "<em>(f) Faze igualmente justiça, &c</em>",
+      "texto": "Isto he, faze a todos justiça, lançando as palavras e acções de cada hum á boa parte, e attendendo sempre pela sua fama: ou se es Magistrado, e Superior conserva para com todos em equilibrio a balança da Justiça. O Grego diz: <em>Nem no muito nem no pouco sejas ignorante</em>, isto he, commettas alguma falta, erres, e obres com imprudencia. Pereira."
+    }
+  }
+}

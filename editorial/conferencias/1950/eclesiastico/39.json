@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-06.pdf",
+      "paginas": [
+        328,
+        332
+      ],
+      "sha256": "addd7af5bd175a522cceb9108079c389b561a0ae4d7f024a30174e1556179486"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "O sábio investigará a sabedoria de todos os antigos"
+  },
+  "ultimo": {
+    "versiculo": 41,
+    "trecho": "e bendizei o Nome do Senhor."
+  },
+  "recorte_sha256": "1a5540be738d897d2e6b211723adb71256e1d2787d8959164cf4efcd3e801fcb",
+  "observacao": "A página 328 também encerra o capítulo 38. O capítulo 40 abre na página seguinte, 333. Na página 329, o primeiro parágrafo do rodapé ainda pertence a 38,39. Em duas leituras foram cotejados o sumário, todos os versículos, as chamadas e os rodapés com as páginas do exemplar.",
+  "ocr_sha256": "c4cd894f05b4770b190eff57f62366b24d84a49087bf93d897bdb2d22845a57e"
+}

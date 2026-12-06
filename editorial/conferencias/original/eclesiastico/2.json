@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-12.pdf",
+      "paginas": [
+        178,
+        182
+      ],
+      "sha256": "3c0a36bfa26ec6f74b68f79d67a88ec8b521c69d3f36b163af7a85b61d00b518"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Filho, quando entrares no serviço de Deos,"
+  },
+  "ultimo": {
+    "versiculo": 23,
+    "trecho": "com elle está a sua misericordia."
+  },
+  "recorte_sha256": "55eedd3b273dadd4515b313e13899a0616456ef6a6ab3c465db8ee0ed2d99b1d",
+  "observacao": "Páginas impressas 156–160. O versículo 3 e a nota (b) passam de 178 para 179. Na página física 182, a nota (f) encerra o capítulo II e a nota (a) já pertence a III,1. Em duas leituras foram cotejados o sumário, todos os versículos, as chamadas e os rodapés com as páginas do exemplar.",
+  "ocr_sha256": "e176b2ab16273b00c87840647af39cb6ba9502b9238acb66ae6a76945ff57811"
+}

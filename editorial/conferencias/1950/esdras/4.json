@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-04.pdf",
+      "paginas": [
+        131,
+        134
+      ],
+      "sha256": "fad53e8049c9eedc2303199892c89996149946e6054e68efa096b4c8ce62bd94"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Os inimigos porém de Judá"
+  },
+  "ultimo": {
+    "versiculo": 24,
+    "trecho": "de Dario, rei dos persas."
+  },
+  "recorte_sha256": "ba6a7fbd047f2d15292670913161a045693a72ccfe68b069d5688df64831c62f",
+  "observacao": "Páginas 131 e 134 compartilhadas com os capítulos 3 e 5, respectivamente.",
+  "ocr_sha256": "6acba629fdcc15e872261c8677b9447e21330b6cadbcbdbdef3bec508cc7459b"
+}

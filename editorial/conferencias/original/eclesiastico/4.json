@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-12.pdf",
+      "paginas": [
+        189,
+        196
+      ],
+      "sha256": "3c0a36bfa26ec6f74b68f79d67a88ec8b521c69d3f36b163af7a85b61d00b518"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Filho, (a) não defraudes a esmola do pobre"
+  },
+  "ultimo": {
+    "versiculo": 36,
+    "trecho": "receber, e fechada para dar."
+  },
+  "recorte_sha256": "1f8394900ef8779745e5540b2d086ea8fb1c791b5c9af4df17168895e6741014",
+  "observacao": "Tomo XII, páginas impressas 167–174. O título de IV segue o fim de III na primeira. O v. 36 termina acima do capítulo V. A última nota de IV, (o), termina na p. 173. Em duas leituras foram cotejados o sumário, todos os versículos, as chamadas e os rodapés com as páginas do exemplar.",
+  "ocr_sha256": "1fb2ab64c80b4ab8c1415606f0688cb0771dfd5988a674c9935835a67d4c4d20"
+}

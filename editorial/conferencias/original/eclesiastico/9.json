@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-12.pdf",
+      "paginas": [
+        224,
+        229
+      ],
+      "sha256": "3c0a36bfa26ec6f74b68f79d67a88ec8b521c69d3f36b163af7a85b61d00b518"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "(a) Não sejas cioso da mulher do teu seio"
+  },
+  "ultimo": {
+    "versiculo": 25,
+    "trecho": "nas suas palavras será aborrecido."
+  },
+  "recorte_sha256": "db82f97aaf0bae8821b24e13ed91958c548ed1bcfc2cce6835427ef3402c6101",
+  "observacao": "Tomo XII, páginas impressas 202–207. A p. 202 abre IX e contém a continuação do último rodapé de VIII. IX, 25 termina antes do título de X na p. 207; a continuação da nota (n) de IX, 23 acaba no primeiro rodapé dessa página. Em duas leituras foram cotejados o sumário, todos os versículos, as chamadas e os rodapés com as páginas do exemplar.",
+  "ocr_sha256": "8d57130ff43c1c241840f97b2032a7736d73d01740acc0ff1a2365f7155d9d55"
+}

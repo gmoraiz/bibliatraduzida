@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-06.pdf",
+      "paginas": [
+        254,
+        257
+      ],
+      "sha256": "addd7af5bd175a522cceb9108079c389b561a0ae4d7f024a30174e1556179486"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "O operário dado ao vinho não enriquecerá"
+  },
+  "ultimo": {
+    "versiculo": 28,
+    "trecho": "há quem se cala, e êste é prudente."
+  },
+  "recorte_sha256": "a4fc145a5e94a1fefa22b5097e0f1b87e875a2ad49f85c923fb1a70265512614",
+  "observacao": "A página 254 também encerra o capítulo 18. O capítulo 20 abre na mesma página 257. Em duas leituras foram cotejados o sumário, todos os versículos, as chamadas e os rodapés com as páginas do exemplar.",
+  "ocr_sha256": "c4c24b5f1f93aeaadb4e63d8d30b10fa44e7e8ff55fbd95f2084b667187765f9"
+}

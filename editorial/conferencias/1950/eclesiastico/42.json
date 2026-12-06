@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-06.pdf",
+      "paginas": [
+        340,
+        344
+      ],
+      "sha256": "addd7af5bd175a522cceb9108079c389b561a0ae4d7f024a30174e1556179486"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Não repitas a conversação que ouvires"
+  },
+  "ultimo": {
+    "versiculo": 26,
+    "trecho": "E quem se fartará vendo a sua glória?"
+  },
+  "recorte_sha256": "04acc2c6bbda27c9b328348484fba8c4d582dbd979ac850675fbb9aafdb72ce5",
+  "observacao": "O capítulo 43 abre na mesma página 344. Em duas leituras foram cotejados o sumário, todos os versículos, as chamadas e os rodapés com as páginas do exemplar.",
+  "ocr_sha256": "c95ddf26e5970731de3f9364d0487c0ef56965fbad0136c77093a1879a8685a5"
+}

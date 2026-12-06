@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-12.pdf",
+      "paginas": [
+        556,
+        561
+      ],
+      "sha256": "3c0a36bfa26ec6f74b68f79d67a88ec8b521c69d3f36b163af7a85b61d00b518"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "A Memoria (a) de Josias he como a fragrante composição"
+  },
+  "ultimo": {
+    "versiculo": 19,
+    "trecho": "a singularidade da sua origem (y) Adão."
+  },
+  "recorte_sha256": "cd434df5120ff83c3c2cad81ba0a24aabbeba7d8014a865015474935e241b3ed",
+  "observacao": "Tomo XII, pp. impressas 536–541. As seis páginas coincidem em sequência com o volume. A primeira é compartilhada com o fim do capítulo 48. As quatro notas finais terminam na p. 541. Em duas leituras foram cotejados o sumário, todos os versículos, as chamadas e os rodapés com as páginas do exemplar.",
+  "ocr_sha256": "15ee952abb1c9066557c12f8e7280cfea873d805cef41c755ef4aef1427747ba"
+}

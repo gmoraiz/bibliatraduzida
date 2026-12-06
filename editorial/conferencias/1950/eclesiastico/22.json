@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-06.pdf",
+      "paginas": [
+        264,
+        268
+      ],
+      "sha256": "addd7af5bd175a522cceb9108079c389b561a0ae4d7f024a30174e1556179486"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Com pedra enlodada foi apedrejado o preguiçoso,"
+  },
+  "ultimo": {
+    "versiculo": 33,
+    "trecho": "para que a minha língua me não perca?"
+  },
+  "recorte_sha256": "09cb5df4edfd14b267bd4a7a754a93c5e8c565878ba1dad936f1008f5a1fce09",
+  "observacao": "A página 264 também encerra o capítulo 21. O capítulo 23 abre na mesma página 268. Em duas leituras foram cotejados o sumário, todos os versículos, as chamadas e os rodapés com as páginas do exemplar.",
+  "ocr_sha256": "a02d7419c2836f726a038df08f0547715483e5a0e284349609c990fb8c66d23e"
+}

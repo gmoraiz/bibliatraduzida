@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-12.pdf",
+      "paginas": [
+        434,
+        441
+      ],
+      "sha256": "3c0a36bfa26ec6f74b68f79d67a88ec8b521c69d3f36b163af7a85b61d00b518"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "O Homem insensato sustenta-se"
+  },
+  "ultimo": {
+    "versiculo": 31,
+    "trecho": "quem attenderá á sua oração?"
+  },
+  "recorte_sha256": "afeaa42b4d7ae64ed5c4547e2d363ecea20e0b9385e8e17b0432a8baf1e2d075",
+  "observacao": "Páginas impressas 412–419 do tomo XII. A nota (p) do versículo 30 continua no rodapé da página física 441, que também contém o fim do capítulo. O capítulo XXXV começa na página seguinte. Em duas leituras foram cotejados o sumário, todos os versículos, as chamadas e os rodapés com as páginas do exemplar.",
+  "ocr_sha256": "b10a53c6bd93264117d036f6675fb4936d0ff1e744fcecc68e6a57b5a04e2532"
+}

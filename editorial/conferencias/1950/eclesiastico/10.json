@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-06.pdf",
+      "paginas": [
+        221,
+        225
+      ],
+      "sha256": "addd7af5bd175a522cceb9108079c389b561a0ae4d7f024a30174e1556179486"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "O juiz sábio fará justiça ao seu povo"
+  },
+  "ultimo": {
+    "versiculo": 34,
+    "trecho": "nas riquezas, tema a pobreza."
+  },
+  "recorte_sha256": "634ad78e426b539adebc0015706b20c92c14949bc46ea04acc09cdf26eee46c8",
+  "observacao": "O capítulo 11 abre na mesma página 225. Em duas leituras foram cotejados o sumário, todos os versículos, as chamadas e os rodapés com as páginas do exemplar.",
+  "ocr_sha256": "36b3af66643fb7f0b4292e179c4162bbfea28ef394eafe528c5184454ce872a3"
+}

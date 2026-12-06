@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-06.pdf",
+      "paginas": [
+        218,
+        220
+      ],
+      "sha256": "addd7af5bd175a522cceb9108079c389b561a0ae4d7f024a30174e1556179486"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Não sejas cioso da mulher do teu seio"
+  },
+  "ultimo": {
+    "versiculo": 25,
+    "trecho": "nas suas palavras será aborrecido."
+  },
+  "recorte_sha256": "e5a8973ad1f4753762549c48b3570cdd1e27f638213795e4c4f6bb92c0cfa5e6",
+  "observacao": "A página 218 também encerra o capítulo 8. O capítulo 10 abre na página seguinte, 221. Em duas leituras foram cotejados o sumário, todos os versículos, as chamadas e os rodapés com as páginas do exemplar.",
+  "ocr_sha256": "c1c03998461ea84e7db2b1553dba102c834ba10a02d21f884fa5255e9b4d9d45"
+}

@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-12.pdf",
+      "paginas": [
+        547,
+        556
+      ],
+      "sha256": "3c0a36bfa26ec6f74b68f79d67a88ec8b521c69d3f36b163af7a85b61d00b518"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Tambem se levantou o Profeta Elias, como hum fogo"
+  },
+  "ultimo": {
+    "versiculo": 28,
+    "trecho": "e as escondidas antes que ellas acontecessem."
+  },
+  "recorte_sha256": "a5464abf64a984be540ccb4774cfc75c0f96f837005ee4e50606784488ca8463",
+  "observacao": "Tomo XII, pp. impressas 527–536. Conferidas as dez páginas em sequência. A primeira divide-se com o capítulo 47 e a última com o 49. Os rodapés (gg), (hh) e (ii) terminam na p. 535. Em duas leituras foram cotejados o sumário, todos os versículos, as chamadas e os rodapés com as páginas do exemplar.",
+  "ocr_sha256": "db607a30ad5b563b45a0dac9de65b17b8fa17246d171ea1b0cbf115baf165ec8"
+}

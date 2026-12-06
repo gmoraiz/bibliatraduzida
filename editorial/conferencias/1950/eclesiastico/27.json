@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-06.pdf",
+      "paginas": [
+        287,
+        289
+      ],
+      "sha256": "addd7af5bd175a522cceb9108079c389b561a0ae4d7f024a30174e1556179486"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Por causa da pobreza muitos delinqüiram"
+  },
+  "ultimo": {
+    "versiculo": 33,
+    "trecho": "o homem pecador as terá em si mesmo."
+  },
+  "recorte_sha256": "4755b9408123c3b379a6d10f11dd62817a976714f1afeded6046984ada1df467",
+  "observacao": "A página 287 também encerra o capítulo 26. O capítulo 28 abre na página seguinte, 290. Em duas leituras foram cotejados o sumário, todos os versículos, as chamadas e os rodapés com as páginas do exemplar.",
+  "ocr_sha256": "7881c6db26446ce93612e54e87e284a62fa4009abdb509455efffde704b3c024"
+}

@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-12.pdf",
+      "paginas": [
+        424,
+        433
+      ],
+      "sha256": "3c0a36bfa26ec6f74b68f79d67a88ec8b521c69d3f36b163af7a85b61d00b518"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "A'Quelle que teme ao Senhor"
+  },
+  "ultimo": {
+    "versiculo": 33,
+    "trecho": "nem porque caminho o has de buscar."
+  },
+  "recorte_sha256": "fe93d818ec8f5afc0b6211df3c2f4c3cdc35f591b77f852df6cd00b7d2954047",
+  "observacao": "Páginas impressas 402–411 do tomo XII. A abertura é compartilhada com o capítulo XXXII. A página 433 encerra o versículo 33 e as notas (aa), (bb) e (cc). Em duas leituras foram cotejados o sumário, todos os versículos, as chamadas e os rodapés com as páginas do exemplar.",
+  "ocr_sha256": "6fed731cf4fac2076cba70c7e8f3d9bceab183c6719c502e7ba0e145908ae3fc"
+}

@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-08.pdf",
+      "paginas": [
+        64,
+        73
+      ],
+      "sha256": "9bf5b1be66890eb068dbf6d261a5609df7e686fd576c24f21adfd04be059f558"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "(a) Os inimigos porém de Juda"
+  },
+  "ultimo": {
+    "versiculo": 24,
+    "trecho": "de Dario Rei dos Persas."
+  },
+  "recorte_sha256": "392ec7accce683e45618caef24d44bf19dc86ed843cef2de4e929bd83facd710",
+  "observacao": "A p. 64 contém o fim do capítulo III. O v. 24 termina na p. 73, onde começa o capítulo V. A p. 74 do tomo, presente no recorte anterior, pertence ao capítulo V.",
+  "ocr_sha256": "c9129682fead5984758a4da1c85882869cd44ed72e5e7f2c303490339d9d32a3"
+}

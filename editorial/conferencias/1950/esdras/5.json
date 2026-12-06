@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-04.pdf",
+      "paginas": [
+        134,
+        137
+      ],
+      "sha256": "fad53e8049c9eedc2303199892c89996149946e6054e68efa096b4c8ce62bd94"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "E profetaram o profeta Ageu"
+  },
+  "ultimo": {
+    "versiculo": 17,
+    "trecho": "saber sua real vontade. (6)"
+  },
+  "recorte_sha256": "ef3cdff7d2b80a8b718b1af1b5097f771e3f4ebf4fd42a49d8f25fe919633e30",
+  "observacao": "Páginas 134 e 137 compartilhadas com os capítulos 4 e 6, respectivamente.",
+  "ocr_sha256": "f1388ac5d1c13a8e40cb0d54ceacb6f61dc47a947875351ccf7dec1c54bedde4"
+}

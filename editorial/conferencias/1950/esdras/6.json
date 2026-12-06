@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-04.pdf",
+      "paginas": [
+        137,
+        140
+      ],
+      "sha256": "fad53e8049c9eedc2303199892c89996149946e6054e68efa096b4c8ce62bd94"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Então o rei Dario mandou:"
+  },
+  "ultimo": {
+    "versiculo": 22,
+    "trecho": "da casa do Senhor Deus de Israel. (6)"
+  },
+  "recorte_sha256": "997a28d4418b1dfd29edf77a86a095c66975adebc3b123eb302360cf6fa395d3",
+  "observacao": "Páginas 137 e 140 compartilhadas com os capítulos 5 e 7, respectivamente.",
+  "ocr_sha256": "1b8b41c6add4930003793b041b98c9c3111d826df3899154c2320b16c0feef5c"
+}

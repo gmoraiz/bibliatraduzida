@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-06.pdf",
+      "paginas": [
+        240,
+        243
+      ],
+      "sha256": "addd7af5bd175a522cceb9108079c389b561a0ae4d7f024a30174e1556179486"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "O que teme a Deus fará boas obras"
+  },
+  "ultimo": {
+    "versiculo": 22,
+    "trecho": "uma multidão de filhos infiéis e inúteis."
+  },
+  "recorte_sha256": "402dd6a9fa55501b28cae79060112b15c7cf23b713e56ea3c76f03656d2f8842",
+  "observacao": "A página 240 também encerra o capítulo 14. O capítulo 16 abre na mesma página 243. Em duas leituras foram cotejados o sumário, todos os versículos, as chamadas e os rodapés com as páginas do exemplar.",
+  "ocr_sha256": "78dd42b0b3e5549f2e205c10f95beb7d389d9e08a6475e50fe8416ea9e09c538"
+}

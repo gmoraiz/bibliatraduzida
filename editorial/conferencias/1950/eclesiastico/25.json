@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-06.pdf",
+      "paginas": [
+        281,
+        284
+      ],
+      "sha256": "addd7af5bd175a522cceb9108079c389b561a0ae4d7f024a30174e1556179486"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "De três coisas se dá por bem pago o meu espírito,"
+  },
+  "ultimo": {
+    "versiculo": 36,
+    "trecho": "a fim de que não abuse sempre de ti."
+  },
+  "recorte_sha256": "5cd76d05af234df153a149e8f529a4e5043714b3c4316676f36cb54439682560",
+  "observacao": "A página 281 também encerra o capítulo 24. O capítulo 26 abre na mesma página 284. Em duas leituras foram cotejados o sumário, todos os versículos, as chamadas e os rodapés com as páginas do exemplar.",
+  "ocr_sha256": "7562f59293cc4291a77a8b023a924adb94495b784b0037a58aaef68fb6c386ba"
+}

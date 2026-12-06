@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-04.pdf",
+      "paginas": [
+        121,
+        123
+      ],
+      "sha256": "fad53e8049c9eedc2303199892c89996149946e6054e68efa096b4c8ce62bd94"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "No primeiro ano de Ciro"
+  },
+  "ultimo": {
+    "versiculo": 11,
+    "trecho": "de Babilônia para Jerusalém. (4)"
+  },
+  "recorte_sha256": "6ced3c152bfb7f53234d6eba6a7dc87fddabca937c4bd6b5e13b342e7d325f23",
+  "observacao": "A introdução ocupa as pp. 117–120. Na p. 123, o v. 11 e a nota (4) antecedem ou acompanham o início do capítulo 2.",
+  "ocr_sha256": "724c9498500cb26bb2644c01df6938c6822cdc46e649641679e49aba1a109c9f"
+}

@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-12.pdf",
+      "paginas": [
+        508,
+        517
+      ],
+      "sha256": "3c0a36bfa26ec6f74b68f79d67a88ec8b521c69d3f36b163af7a85b61d00b518"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "(a) O Alto Frmamento"
+  },
+  "ultimo": {
+    "versiculo": 37,
+    "trecho": "e deo sabedoria aos que piamente vivem."
+  },
+  "recorte_sha256": "36b6dfc53c02a797423b8d062a2e79cdc97cfe05b7a7df98633d649ae3e52cac",
+  "observacao": "Páginas impressas 488–497. A página 488 contém o título, o sumário e as primeiras notas do capítulo. A primeira linha traz «Frmamento», sem o i, enquanto a nota (a) traz «Firmamento». Na página 497 terminam o versículo 37 e a nota (dd), e começa o capítulo XLIV. Em duas leituras foram cotejados o sumário, todos os versículos, as chamadas e os rodapés com as páginas do exemplar.",
+  "ocr_sha256": "edf7f0ee87c4192940d2aef3cc19b981193cba91e0dc9365567cdd9967a47df5"
+}

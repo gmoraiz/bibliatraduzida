@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-06.pdf",
+      "paginas": [
+        319,
+        322
+      ],
+      "sha256": "addd7af5bd175a522cceb9108079c389b561a0ae4d7f024a30174e1556179486"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Todo o amigo dirá"
+  },
+  "ultimo": {
+    "versiculo": 34,
+    "trecho": "Porém o que é abstinente acrescentará a vida."
+  },
+  "recorte_sha256": "5c2fd47cf910e2063e9a89d6f22da01ff2ef51a9b3527756f64646fc19df036c",
+  "observacao": "A página 319 também encerra o capítulo 36. O capítulo 38 abre na página seguinte, 323. Em duas leituras foram cotejados o sumário, todos os versículos, as chamadas e os rodapés com as páginas do exemplar.",
+  "ocr_sha256": "d0562ba565bdc2122f498bf9243e677c400774b71328ccb93f1b3c38ee4f7f89"
+}

@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-12.pdf",
+      "paginas": [
+        338,
+        349
+      ],
+      "sha256": "3c0a36bfa26ec6f74b68f79d67a88ec8b521c69d3f36b163af7a85b61d00b518"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Senhor, que és meu Pai, e Supremo Arbitro da minha vida"
+  },
+  "ultimo": {
+    "versiculo": 38,
+    "trecho": "porque elle he o que ha de dar dias sem fim."
+  },
+  "recorte_sha256": "45909f3b5f442ae4c6f14df84c1e3e52c3d86772670a81952de07bb7a51f4772",
+  "observacao": "Tomo XII, páginas impressas 316–327. O capítulo inicia-se depois de XXII,33. A página final completa XXIII,38, a nota (ff), e inicia XXIV. Em duas leituras foram cotejados o sumário, todos os versículos, as chamadas e os rodapés com as páginas do exemplar.",
+  "ocr_sha256": "626d3b8cc8ec1bbb409863fa6d56840980ced31dc8a8b3a6bb0523feef2d44bc"
+}

@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-12.pdf",
+      "paginas": [
+        400,
+        406
+      ],
+      "sha256": "3c0a36bfa26ec6f74b68f79d67a88ec8b521c69d3f36b163af7a85b61d00b518"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Aquelle, que ama a seu filho"
+  },
+  "ultimo": {
+    "versiculo": 27,
+    "trecho": "porque as suas iguarias se lhe preparão com diligencia."
+  },
+  "recorte_sha256": "65dd9618d119d469bf3b1e0509a4bc5b7357910bc8d877d4d5da1bf90b370f88",
+  "observacao": "Tomo XII, páginas impressas 378–384. O v. 27 termina na p. 384; a nota (o) está ao pé da mesma página, abaixo dos primeiros versículos de XXXI. Em duas leituras foram cotejados o sumário, todos os versículos, as chamadas e os rodapés com as páginas do exemplar.",
+  "ocr_sha256": "019c14f66f357c5c486a8447124218d8b342495cc53f349a4b25aff19cc49df9"
+}

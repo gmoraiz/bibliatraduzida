@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-08.pdf",
+      "paginas": [
+        101,
+        106
+      ],
+      "sha256": "9bf5b1be66890eb068dbf6d261a5609df7e686fd576c24f21adfd04be059f558"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "E Depois de succedidas estas cousas"
+  },
+  "ultimo": {
+    "versiculo": 15,
+    "trecho": "estar em tua presença."
+  },
+  "recorte_sha256": "04aafc9ad1b389e73774942fb4f2d620c37cc6ed493d01522e4d8a3223ae5044",
+  "observacao": "O título abre a p. 101. O v. 15 e a nota (g) terminam na p. 106.",
+  "ocr_sha256": "f15870041dd70323041ef1a5d53dd2c464ef1b409324d1999f7b944b64a1bc49"
+}

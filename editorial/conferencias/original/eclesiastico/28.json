@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-12.pdf",
+      "paginas": [
+        386,
+        392
+      ],
+      "sha256": "3c0a36bfa26ec6f74b68f79d67a88ec8b521c69d3f36b163af7a85b61d00b518"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Aquelle, que quer vingar-se"
+  },
+  "ultimo": {
+    "versiculo": 30,
+    "trecho": "e venha a tua quéda a ser incuravel, e mortal."
+  },
+  "recorte_sha256": "0a0155e10b94dae443aaac55f1fb38b13ea0d03909285af662a32979ea43a413",
+  "observacao": "Tomo XII, páginas impressas 364–370. Na p. 370, o v. 30 termina antes do título XXIX; o rodapé (a) pertence a XXIX, 1. Em duas leituras foram cotejados o sumário, todos os versículos, as chamadas e os rodapés com as páginas do exemplar.",
+  "ocr_sha256": "3a848b59f65c18492c7d0eb5c042a11707d71767c72ff56d8120e997ee2734b9"
+}

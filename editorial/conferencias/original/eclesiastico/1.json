@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-12.pdf",
+      "paginas": [
+        167,
+        177
+      ],
+      "sha256": "3c0a36bfa26ec6f74b68f79d67a88ec8b521c69d3f36b163af7a85b61d00b518"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "(a) Toda a sabedoria vem do"
+  },
+  "ultimo": {
+    "versiculo": 40,
+    "trecho": "está cheio de dolo e de engano."
+  },
+  "recorte_sha256": "370ef93dd33838d08a96def2b2a971941a15575a1efc30b4e34e10c5ff124c2c",
+  "observacao": "Páginas impressas 145–155. A página anterior encerra o prólogo. A nota (ee) continua na página 177, que contém também o fim de 1,40 e da nota (gg). O capítulo II abre na página 178. Em duas leituras foram cotejados o sumário, todos os versículos, as chamadas e os rodapés com as páginas do exemplar.",
+  "ocr_sha256": "b24bdd3b1cb2007cf96e016f5aa68ecf74810112e1a95ef6f654e64b965272fc"
+}

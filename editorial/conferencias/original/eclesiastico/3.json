@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-12.pdf",
+      "paginas": [
+        182,
+        189
+      ],
+      "sha256": "3c0a36bfa26ec6f74b68f79d67a88ec8b521c69d3f36b163af7a85b61d00b518"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "(a) Os filhos da sabedoria são huma Congregação de justos"
+  },
+  "ultimo": {
+    "versiculo": 34,
+    "trecho": "e no tempo da sua queda achará arrimo."
+  },
+  "recorte_sha256": "1271407f8ed70f76870043561bd1cd6165b94b2895f54b5c8605a5ae90af346a",
+  "observacao": "Tomo XII, páginas impressas 160–167. A primeira página contém o fim de II e o início de III. O v. 34 termina acima do título de IV na página 167. Os últimos rodapés de III, (h) e (i), terminam na página 166. Em duas leituras foram cotejados o sumário, todos os versículos, as chamadas e os rodapés com as páginas do exemplar.",
+  "ocr_sha256": "a8c56951fb8e1f4ff7746442349b000202574127e147a49e5d1119a2ed76dcbf"
+}

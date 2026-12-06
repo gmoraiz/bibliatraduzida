@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-12.pdf",
+      "paginas": [
+        532,
+        539
+      ],
+      "sha256": "3c0a36bfa26ec6f74b68f79d67a88ec8b521c69d3f36b163af7a85b61d00b518"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "(a) Jesus de Nave forte na guerra"
+  },
+  "ultimo": {
+    "versiculo": 23,
+    "trecho": "estava para se descarregar sobre a impiedade da Nação."
+  },
+  "recorte_sha256": "86f77b3f95f2a16eb981df7466a936d611708fdbd9810c3f5797d2035f01e6a5",
+  "observacao": "Páginas impressas 512–519. A última página completa o versículo 23 e o rodapé (z) começado na página 518, compartilhando a folha com o capítulo XLVII. Em duas leituras foram cotejados o sumário, todos os versículos, as chamadas e os rodapés com as páginas do exemplar. Na nota (h) lê-se «Promissão» na p. 515.",
+  "ocr_sha256": "0cf0fecba5606606211d58c7cf5c3596fea021db03cfb72b839570cd1308c3a6"
+}

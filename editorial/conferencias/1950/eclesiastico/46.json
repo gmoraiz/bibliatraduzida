@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-06.pdf",
+      "paginas": [
+        355,
+        357
+      ],
+      "sha256": "addd7af5bd175a522cceb9108079c389b561a0ae4d7f024a30174e1556179486"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Jesus de Nave forte na guerra, sucessor de Moisés"
+  },
+  "ultimo": {
+    "versiculo": 23,
+    "trecho": "sôbre a impiedade da nação."
+  },
+  "recorte_sha256": "294c009cd274b7c86d75998dbf8864e108d09189fd28df7c6a74eb084fb9464f",
+  "observacao": "O capítulo 47 abre na página seguinte, 358. O rodapé da página 355 começa com o fim da nota (11) a 45,31. Em duas leituras foram cotejados o sumário, todos os versículos, as chamadas e os rodapés com as páginas do exemplar.",
+  "ocr_sha256": "b3e9768c92c0bbc522c083cfab6161394dccd5d464bde00ea121b88af0e405e3"
+}

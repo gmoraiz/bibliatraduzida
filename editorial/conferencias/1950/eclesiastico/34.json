@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-06.pdf",
+      "paginas": [
+        311,
+        314
+      ],
+      "sha256": "addd7af5bd175a522cceb9108079c389b561a0ae4d7f024a30174e1556179486"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "O homem insensato sustenta-se de vãs esperanças"
+  },
+  "ultimo": {
+    "versiculo": 31,
+    "trecho": "Quem atenderá à sua oração?"
+  },
+  "recorte_sha256": "2e27cb20ce05c868fd341856399b0135d6d888fd0f3525b8dd67a62b4d56208c",
+  "observacao": "A página 311 também encerra o capítulo 33. O capítulo 35 abre na mesma página 314. Em duas leituras foram cotejados o sumário, todos os versículos, as chamadas e os rodapés com as páginas do exemplar.",
+  "ocr_sha256": "4aeef0793c7d14f2a838d6154b4d4118a31a80d7f1c77ebbc034c0a480f69753"
+}

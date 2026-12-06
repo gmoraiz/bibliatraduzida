@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-06.pdf",
+      "paginas": [
+        225,
+        230
+      ],
+      "sha256": "addd7af5bd175a522cceb9108079c389b561a0ae4d7f024a30174e1556179486"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "A sabedoria daquele que é de baixa condição"
+  },
+  "ultimo": {
+    "versiculo": 36,
+    "trecho": "te lançará fora da tua própria morada."
+  },
+  "recorte_sha256": "beb99c6ad40c0c5addfb89df2def29e009b08c0cdf23601e211082af810ad441",
+  "observacao": "A página 225 também encerra o capítulo 10. O capítulo 12 abre na mesma página 230. Em duas leituras foram cotejados o sumário, todos os versículos, as chamadas e os rodapés com as páginas do exemplar.",
+  "ocr_sha256": "8a32770949aad85ce1d122908498edb4898f43e7b3f27d9bfff9e9b830f08265"
+}

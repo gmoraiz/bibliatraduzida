@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-06.pdf",
+      "paginas": [
+        205,
+        207
+      ],
+      "sha256": "addd7af5bd175a522cceb9108079c389b561a0ae4d7f024a30174e1556179486"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Não te fies nas riquezas iníquas,"
+  },
+  "ultimo": {
+    "versiculo": 18,
+    "trecho": "aos pequenos, e aos grandes. (4)"
+  },
+  "recorte_sha256": "5e41e96ff4a856a98d751ce2ff6cbda3e17b01b86e9f9b193f4906fe2fe0e9a1",
+  "observacao": "O capítulo 6 abre na mesma página 207. Em duas leituras foram cotejados o sumário, todos os versículos, as chamadas e os rodapés com as páginas do exemplar.",
+  "ocr_sha256": "c8da080af8eaa2e981c1ed05aeda73aea52ae9310520c8f6150c92740edeee0f"
+}

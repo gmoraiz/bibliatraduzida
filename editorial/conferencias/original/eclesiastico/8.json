@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-12.pdf",
+      "paginas": [
+        219,
+        223
+      ],
+      "sha256": "3c0a36bfa26ec6f74b68f79d67a88ec8b521c69d3f36b163af7a85b61d00b518"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Não litigues com o homem poderoso"
+  },
+  "ultimo": {
+    "versiculo": 22,
+    "trecho": "e que ao depois diga mal de ti."
+  },
+  "recorte_sha256": "cddc984a01b3452cd6183e33c921e08da1168daac85ae4688ebe3b1d660f1391",
+  "observacao": "Tomo XII, páginas impressas 197–201. O v. 22 termina na p. 201. A nota chamada (l) nesse versículo, com o rótulo (i) no rodapé após outro (i), continua na p. física 224, impressa 202, já no início de IX. Termina em «escarnecendo de ti. Pereira.». Em duas leituras foram cotejados o sumário, todos os versículos, as chamadas e os rodapés com as páginas do exemplar.",
+  "ocr_sha256": "d05575ca21db4ec6304b40f5e32f27b137757bc78c21f101dcdca81f34627a88"
+}

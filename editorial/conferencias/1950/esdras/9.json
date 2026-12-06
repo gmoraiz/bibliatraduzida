@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-04.pdf",
+      "paginas": [
+        147,
+        150
+      ],
+      "sha256": "fad53e8049c9eedc2303199892c89996149946e6054e68efa096b4c8ce62bd94"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "E depois de sucedidas estas coisas"
+  },
+  "ultimo": {
+    "versiculo": 15,
+    "trecho": "estar em tua presença."
+  },
+  "recorte_sha256": "cf58807090b3754447d44ca8f25697b8a0eb055fa8f087dc73a89d32f93dd781",
+  "observacao": "Páginas 147 e 150 compartilhadas com os capítulos 8 e 10, respectivamente.",
+  "ocr_sha256": "5c8d0e0a4e158577f1cf5cade1b7eb9a32a388da84647485849f291aed6e5885"
+}

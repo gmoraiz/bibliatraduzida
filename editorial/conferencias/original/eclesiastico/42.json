@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-12.pdf",
+      "paginas": [
+        499,
+        508
+      ],
+      "sha256": "3c0a36bfa26ec6f74b68f79d67a88ec8b521c69d3f36b163af7a85b61d00b518"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Não repitas a conversação que ouvires"
+  },
+  "ultimo": {
+    "versiculo": 26,
+    "trecho": "vendo a sua gloria?"
+  },
+  "recorte_sha256": "d374630ad282433d07339d37d5485b17a2f6a982d003a23b13739eac1ad8c53e",
+  "observacao": "Páginas impressas 479–488 do tomo XII. A abertura segue XLI,28 na página 499. A nota (aa) de 42,26 termina na página 507, e o versículo continua na página 508, compartilhada com XLIII. Em duas leituras foram cotejados o sumário, todos os versículos, as chamadas e os rodapés com as páginas do exemplar.",
+  "ocr_sha256": "02a503ba40c98091c136fc5334691f31d25f7c1dd36ab2ccfc772b15e67cbea3"
+}

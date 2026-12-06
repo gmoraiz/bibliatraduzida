@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-06.pdf",
+      "paginas": [
+        250,
+        254
+      ],
+      "sha256": "addd7af5bd175a522cceb9108079c389b561a0ae4d7f024a30174e1556179486"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Aquêle que vive eternamente, criou tôdas as coisas juntas."
+  },
+  "ultimo": {
+    "versiculo": 33,
+    "trecho": "a ti mesmo o meio de viver."
+  },
+  "recorte_sha256": "97593b69e6a9be650877c4fce78a90f550ca2d65fb2ef54d981dbdc83540d476",
+  "observacao": "A página 250 também encerra o capítulo 17. O capítulo 19 abre na mesma página 254. O início de 18,33 está na página 253 e as últimas palavras na 254. Em duas leituras foram cotejados o sumário, todos os versículos, as chamadas e os rodapés com as páginas do exemplar.",
+  "ocr_sha256": "c5b24cce2f2db0b2389b201e9d0baccca3a33458f370e6e2dca1011792ab7bae"
+}

@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-06.pdf",
+      "paginas": [
+        365,
+        367
+      ],
+      "sha256": "addd7af5bd175a522cceb9108079c389b561a0ae4d7f024a30174e1556179486"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "A memória de Josias é como a fragrante composição"
+  },
+  "ultimo": {
+    "versiculo": 19,
+    "trecho": "com a singularidade da sua origem Adão."
+  },
+  "recorte_sha256": "739e8097ba8ae6ec10f873052d61d9ec7c5ebaa78f440686cb508b587827571f",
+  "observacao": "A página 365 também encerra o capítulo 48. O capítulo 50 abre na mesma página 367. Em duas leituras foram cotejados o sumário, todos os versículos, as chamadas e os rodapés com as páginas do exemplar.",
+  "ocr_sha256": "e62944cb49f53158933d9f6fba1d3b4244245759d71600487b15bb7c087866f8"
+}

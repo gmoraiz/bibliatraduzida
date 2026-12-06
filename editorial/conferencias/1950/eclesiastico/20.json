@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-06.pdf",
+      "paginas": [
+        257,
+        261
+      ],
+      "sha256": "addd7af5bd175a522cceb9108079c389b561a0ae4d7f024a30174e1556179486"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Quanto melhor é argüir a um homem,"
+  },
+  "ultimo": {
+    "versiculo": 33,
+    "trecho": "que escondem a sua sabedoria."
+  },
+  "recorte_sha256": "048041929043c1ef4fe258270b2d53e12ea32c0cb50d2a7019a3a47a43c31e12",
+  "observacao": "A página 257 também encerra o capítulo 19. O capítulo 21 abre na mesma página 261. Em duas leituras foram cotejados o sumário, todos os versículos, as chamadas e os rodapés com as páginas do exemplar.",
+  "ocr_sha256": "f4940f7dd9c9efad027adab3241584092d2507838f3cf6d4b57ec6a3e75a7728"
+}

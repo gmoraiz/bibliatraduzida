@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-12.pdf",
+      "paginas": [
+        366,
+        373
+      ],
+      "sha256": "3c0a36bfa26ec6f74b68f79d67a88ec8b521c69d3f36b163af7a85b61d00b518"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "De tres cousas se dá por bem pago o meu espirito"
+  },
+  "ultimo": {
+    "versiculo": 36,
+    "trecho": "a fim de que não abuse sempre de ti."
+  },
+  "recorte_sha256": "474555eb9c4e5cb2d7f0270ab9c5e2be814b42da560df848e926c029b8f910ef",
+  "observacao": "Tomo XII, páginas impressas 344–351. A inicial sucede XXIV,47; a última contém XXV,36, a nota (m), e o início de XXVI. Em duas leituras foram cotejados o sumário, todos os versículos, as chamadas e os rodapés com as páginas do exemplar.",
+  "ocr_sha256": "2c7c323f1560d77c1bc232924b50696a321bac9e2f96082c91b4b1248b3b3020"
+}

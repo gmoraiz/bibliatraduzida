@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-12.pdf",
+      "paginas": [
+        475,
+        484
+      ],
+      "sha256": "3c0a36bfa26ec6f74b68f79d67a88ec8b521c69d3f36b163af7a85b61d00b518"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "O Sabio investigará a sabedoria"
+  },
+  "ultimo": {
+    "versiculo": 41,
+    "trecho": "e bemdizei o Nome do Senhor."
+  },
+  "recorte_sha256": "05882f723264184880b5e455686ed5d5daa2ea8862414ec341ad84e3d31a4d51",
+  "observacao": "Páginas impressas 453–462 do tomo XII. A última página contém o fim de 39,40, o versículo 41 e a nota (aa), e nela se inicia o capítulo XL. Em duas leituras foram cotejados o sumário, todos os versículos, as chamadas e os rodapés com as páginas do exemplar.",
+  "ocr_sha256": "4e6ff2d41b33fbb78b944a86ff8e9fc2964096d5ee60d114316b5ebb6141bf4c"
+}

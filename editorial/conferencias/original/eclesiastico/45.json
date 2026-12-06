@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-12.pdf",
+      "paginas": [
+        524,
+        532
+      ],
+      "sha256": "3c0a36bfa26ec6f74b68f79d67a88ec8b521c69d3f36b163af7a85b61d00b518"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Moysés foi amado de Deos"
+  },
+  "ultimo": {
+    "versiculo": 31,
+    "trecho": "a gloria delles em sua Nação."
+  },
+  "recorte_sha256": "251b8fd422fa1459efa38188fa01b2cb06ee263ca102b2354d1bf81a8b1a5df0",
+  "observacao": "Páginas impressas 504–512. A página 512 completa o versículo 31 e sua nota (hh), antes da nota (a) do capítulo XLVI que começa na mesma folha. Em duas leituras foram cotejados o sumário, todos os versículos, as chamadas e os rodapés com as páginas do exemplar. A nota (c) de 45,3 traz «grandeogl ria» no fim da p. 504, com a letra «o» e o espaço deslocados na composição.",
+  "ocr_sha256": "415a3fc683b15377d954b218701350edf9e141edce7aca4d34b577b75f3f5c4c"
+}

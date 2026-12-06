@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-06.pdf",
+      "paginas": [
+        230,
+        233
+      ],
+      "sha256": "addd7af5bd175a522cceb9108079c389b561a0ae4d7f024a30174e1556179486"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Se fizeres bem, sabe a quem o fazes"
+  },
+  "ultimo": {
+    "versiculo": 19,
+    "trecho": "falando muito entre dentes, mudará de semblante."
+  },
+  "recorte_sha256": "388499078060d3d785616f3b0b2b3300697d4109623d4882a3687c2dd90d2721",
+  "observacao": "A página 230 também encerra o capítulo 11. O capítulo 13 abre na mesma página 233. Em duas leituras foram cotejados o sumário, todos os versículos, as chamadas e os rodapés com as páginas do exemplar.",
+  "ocr_sha256": "d4c1e1393411755d8165fc0d402556445f66a75b5f6301e4c41cf82143a55412"
+}

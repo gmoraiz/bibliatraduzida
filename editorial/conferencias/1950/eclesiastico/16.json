@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-06.pdf",
+      "paginas": [
+        243,
+        246
+      ],
+      "sha256": "addd7af5bd175a522cceb9108079c389b561a0ae4d7f024a30174e1556179486"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Não te regozijes com os filhos ímpios"
+  },
+  "ultimo": {
+    "versiculo": 31,
+    "trecho": "outra vez será a sua tornada."
+  },
+  "recorte_sha256": "cd85e41db7c88a32c3c8e6884ae58266e733961c7d12cda6c10c1f401ec760be",
+  "observacao": "A página 243 também encerra o capítulo 15. O capítulo 17 abre na página seguinte, 247. Em duas leituras foram cotejados o sumário, todos os versículos, as chamadas e os rodapés com as páginas do exemplar.",
+  "ocr_sha256": "dddaa3b260f0d966348b029cde8966586c1c15434864897702e7117ba7fdcdbe"
+}

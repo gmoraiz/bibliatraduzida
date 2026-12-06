@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-06.pdf",
+      "paginas": [
+        360,
+        365
+      ],
+      "sha256": "addd7af5bd175a522cceb9108079c389b561a0ae4d7f024a30174e1556179486"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Também se levantou o profeta Elias, como um fogo,"
+  },
+  "ultimo": {
+    "versiculo": 28,
+    "trecho": "e as escondidas antes que elas acontecessem."
+  },
+  "recorte_sha256": "2297348cdf87f0a7628eb20b684f65ee63cf7c9e5c2041b730ea62bd7b72e60b",
+  "observacao": "A página 360 também encerra o capítulo 47. O capítulo 49 abre na mesma página 365. Em duas leituras foram cotejados o sumário, todos os versículos, as chamadas e os rodapés com as páginas do exemplar.",
+  "ocr_sha256": "71664833d9a8b9915dcb5bb2fdd2a760bc737c5f98cd04044237cedfb9e83940"
+}

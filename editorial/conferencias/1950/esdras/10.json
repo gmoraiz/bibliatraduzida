@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-04.pdf",
+      "paginas": [
+        150,
+        154
+      ],
+      "sha256": "fad53e8049c9eedc2303199892c89996149946e6054e68efa096b4c8ce62bd94"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Orando pois assim Esdras"
+  },
+  "ultimo": {
+    "versiculo": 44,
+    "trecho": "mulheres que tinham tido filhos."
+  },
+  "recorte_sha256": "a2e500ca73787246d94b71a2763c991b77ad7dabe6adb8eea41d8cdea5146001",
+  "observacao": "A p. 150 contém também o fim do capítulo 9. O v. 44 termina na p. 154. A p. 155 abre o segundo livro de Esdras ou de Neemias.",
+  "ocr_sha256": "f8ade139480113d96c63a01c00f7ceee6a75ed034ccf07a844892c8f0624a09f"
+}

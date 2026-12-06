@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-12.pdf",
+      "paginas": [
+        200,
+        208
+      ],
+      "sha256": "3c0a36bfa26ec6f74b68f79d67a88ec8b521c69d3f36b163af7a85b61d00b518"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Não te faças de amigo inimigo do teu proximo"
+  },
+  "ultimo": {
+    "versiculo": 37,
+    "trecho": "e te será dado o desejo da sabedoria."
+  },
+  "recorte_sha256": "7b0e7cfedf8e3cfcbd79b2c488fc2c744db3d21d2a8a96d089895919344ac15d",
+  "observacao": "Tomo XII, páginas impressas 178–186. VI começa abaixo de V, 18. A última folha contém VI, 37 e sua nota (m), que termina com Pereira. O título de VII está na folha seguinte. Em duas leituras foram cotejados o sumário, todos os versículos, as chamadas e os rodapés com as páginas do exemplar.",
+  "ocr_sha256": "4bdcb809127889cd3ac85dd377b56653f99a99b1f52ddb6776a935cb23c61b8c"
+}

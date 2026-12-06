@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-12.pdf",
+      "paginas": [
+        442,
+        447
+      ],
+      "sha256": "3c0a36bfa26ec6f74b68f79d67a88ec8b521c69d3f36b163af7a85b61d00b518"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Aquelle, que observa a Lei"
+  },
+  "ultimo": {
+    "versiculo": 26,
+    "trecho": "em chuva no tempo da secca."
+  },
+  "recorte_sha256": "b52cf28a7c448b2171c3aa62081baee2b8e49a73560c9594e2d8601c8540d998",
+  "observacao": "Páginas impressas 420–425 do tomo XII. O versículo 26 termina na página física 447, compartilhada com o capítulo XXXVI. A última nota do capítulo é (i), na página física 446. Em duas leituras foram cotejados o sumário, todos os versículos, as chamadas e os rodapés com as páginas do exemplar.",
+  "ocr_sha256": "de4190b64f04f7df3985b03b782bbdd2cafbe44ba2e8c8dd279269175b16739c"
+}

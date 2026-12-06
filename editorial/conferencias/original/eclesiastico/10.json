@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-12.pdf",
+      "paginas": [
+        229,
+        240
+      ],
+      "sha256": "3c0a36bfa26ec6f74b68f79d67a88ec8b521c69d3f36b163af7a85b61d00b518"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "(a) O Juiz sabio fará justiça ao seu Povo"
+  },
+  "ultimo": {
+    "versiculo": 34,
+    "trecho": "(aa) tema a pobreza."
+  },
+  "recorte_sha256": "69a9e75582e33f8d34e9806e86c2469e8c7c120683f5636c42dff97e5202d23e",
+  "observacao": "Tomo XII, páginas impressas 207–218. A primeira página divide IX e X. A última traz X, 34 e o seu rodapé (aa) completo, assinado Menoquio. XI começa em nova página. Em duas leituras foram cotejados o sumário, todos os versículos, as chamadas e os rodapés com as páginas do exemplar.",
+  "ocr_sha256": "b28c465f5dff8763d9efff9bae16170e2e0e706486b81fb2e17bc6248a15655e"
+}

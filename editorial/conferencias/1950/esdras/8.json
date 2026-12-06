@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-04.pdf",
+      "paginas": [
+        143,
+        147
+      ],
+      "sha256": "fad53e8049c9eedc2303199892c89996149946e6054e68efa096b4c8ce62bd94"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Êstes são pois os chefes das famílias"
+  },
+  "ultimo": {
+    "versiculo": 36,
+    "trecho": "o povo e a casa de Deus."
+  },
+  "recorte_sha256": "72d24ecc7720a8670f8c3f480d3b65958773668f34294c65ef24e8f3444a6a5c",
+  "observacao": "Páginas 143 e 147 compartilhadas com os capítulos 7 e 9, respectivamente.",
+  "ocr_sha256": "b46a9f832bcd9f7f803b1b0cecb6227c0769a52d23319b6cdc92235aa07af8ab"
+}

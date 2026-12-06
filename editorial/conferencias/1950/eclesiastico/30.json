@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-06.pdf",
+      "paginas": [
+        295,
+        298
+      ],
+      "sha256": "addd7af5bd175a522cceb9108079c389b561a0ae4d7f024a30174e1556179486"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Aquêle que ama a seu filho, castiga-o"
+  },
+  "ultimo": {
+    "versiculo": 27,
+    "trecho": "as suas iguarias se lhe preparam com diligência. (5)"
+  },
+  "recorte_sha256": "f1307e2fa2d0a2dc2a38dda6e9241e9f5f5c8a25cb0daeef4f179c88930f2144",
+  "observacao": "A página 295 também encerra o capítulo 29. O capítulo 31 abre na mesma página 298. Em duas leituras foram cotejados o sumário, todos os versículos, as chamadas e os rodapés com as páginas do exemplar.",
+  "ocr_sha256": "f02cb30d5e5120c5931ca341750386414853db27760552af2fe0b04d8bb8ef48"
+}

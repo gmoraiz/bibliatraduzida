@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-12.pdf",
+      "paginas": [
+        280,
+        288
+      ],
+      "sha256": "3c0a36bfa26ec6f74b68f79d67a88ec8b521c69d3f36b163af7a85b61d00b518"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Não te regozijes com os filhos ímpios,"
+  },
+  "ultimo": {
+    "versiculo": 31,
+    "trecho": "outra vez será a sua tornada."
+  },
+  "recorte_sha256": "5bc5a6634289e88f93d1349ae8cdafa9b6088cfd68205c55542361df69921c68",
+  "observacao": "Tomo XII, páginas impressas 258–266. A página final contém XVI, 30–31, suas notas (y) e (z), e o começo de XVII. Em duas leituras foram cotejados o sumário, todos os versículos, as chamadas e os rodapés com as páginas do exemplar.",
+  "ocr_sha256": "ad98b16f434677c5adec03bbe0193d193a97d787def33efae1cea7e8f76703e3"
+}

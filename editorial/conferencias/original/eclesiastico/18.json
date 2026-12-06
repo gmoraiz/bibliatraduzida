@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-12.pdf",
+      "paginas": [
+        296,
+        305
+      ],
+      "sha256": "3c0a36bfa26ec6f74b68f79d67a88ec8b521c69d3f36b163af7a85b61d00b518"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Aquelle, que vive eternamente"
+  },
+  "ultimo": {
+    "versiculo": 33,
+    "trecho": "o meio de viver."
+  },
+  "recorte_sha256": "14e33496933ea96e0b05843e03d1bc41815b0bb72d6a23bdda77bcaba50ffbca",
+  "observacao": "Tomo XII, páginas impressas 274–283. A primeira página contém o fim de XVII,31 e sua nota (z). A última completa XVIII,33 e contém o início do capítulo XIX e a nota (a) de XIX,1. Em duas leituras foram cotejados o sumário, todos os versículos, as chamadas e os rodapés com as páginas do exemplar.",
+  "ocr_sha256": "c323f6acbec452b2e8f4219af91fad2fad4a144e60c3fc792792f2f28cf269e5"
+}

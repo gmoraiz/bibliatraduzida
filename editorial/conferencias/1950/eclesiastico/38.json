@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-06.pdf",
+      "paginas": [
+        323,
+        328
+      ],
+      "sha256": "addd7af5bd175a522cceb9108079c389b561a0ae4d7f024a30174e1556179486"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Honra ao médico por causa da necessidade"
+  },
+  "ultimo": {
+    "versiculo": 39,
+    "trecho": "fazendo estudo na lei do Altíssimo. (16)"
+  },
+  "recorte_sha256": "3f4cd38a04df14aebc1776ef7a914ebe82b7cf3b583f9a332cfda4f2a2180237",
+  "observacao": "O capítulo 39 abre na mesma página 328. Ler também a página 329 do volume VI para o fim da nota (16) a 38,39, até a assinatura de Pereira. Em duas leituras foram cotejados o sumário, todos os versículos, as chamadas e os rodapés com as páginas do exemplar.",
+  "ocr_sha256": "625f5db31fd3668ba5ffb97511490015bbefb51f938daffd62c616e3e32b8483"
+}

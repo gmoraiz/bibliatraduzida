@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-08.pdf",
+      "paginas": [
+        78,
+        85
+      ],
+      "sha256": "9bf5b1be66890eb068dbf6d261a5609df7e686fd576c24f21adfd04be059f558"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Então o Rei Dario mandou"
+  },
+  "ultimo": {
+    "versiculo": 22,
+    "trecho": "da casa do Senhor Deos d’Israel."
+  },
+  "recorte_sha256": "b50361addc6608276f63f7de60dcbb78ba3d8199fde5aefde64489566792e2ae",
+  "observacao": "O título abre a p. 78. O v. 22 e as notas finais estão na p. 85.",
+  "ocr_sha256": "8fe3361fa2093bf3bf26a42c8d345c3ac5af8289d29ce613d891ba89701798cf"
+}

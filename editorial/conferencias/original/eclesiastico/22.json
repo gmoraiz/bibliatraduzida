@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-12.pdf",
+      "paginas": [
+        330,
+        338
+      ],
+      "sha256": "3c0a36bfa26ec6f74b68f79d67a88ec8b521c69d3f36b163af7a85b61d00b518"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "(a) Com pedra enlodada foi apedrejado o preguiçoso"
+  },
+  "ultimo": {
+    "versiculo": 33,
+    "trecho": "e para que a minha lingua me não perca?"
+  },
+  "recorte_sha256": "7171e634b1c0dad0813d51376a4e0be38ed66f8631009e640319cec08223c90c",
+  "observacao": "Tomo XII, páginas impressas 308–316. A página 308 inicia XXII; a página 316 conclui XXII,33 e a nota (p) do versículo 32, e inicia XXIII. Em duas leituras foram cotejados o sumário, todos os versículos, as chamadas e os rodapés com as páginas do exemplar.",
+  "ocr_sha256": "f244d88bf34ac70f3352ed64127dc64c7d6591f1ffc9ed437fcfacd77c78a73e"
+}

@@ -1,0 +1,129 @@
+# Levantamento de recortes e OCR por livro
+
+Em 5 de dezembro de 2026, o catálogo e os índices de 1950 previam 1.334 capítulos em 73 livros. Para contar os recortes, foram reunidos os PDFs numerados publicados e as cópias locais em `material/extracoes/`. Para contar o OCR, foram consultados os JSONs de capítulo com versículos em `edicoes/`. Introduções, índices e volumes inteiros ficam fora das contagens. [Catálogo](../src/data/catalog.js) · [Guia dos volumes](../material/README.md)
+
+Os totais gerais correspondem à data do levantamento. As tabelas por livro incorporam as revisões posteriores.
+
+| Edição | PDFs de capítulo presentes | PDFs a recortar | PDFs com OCR a fazer | Capítulos com JSON |
+| --- | ---: | ---: | ---: | ---: |
+| 1950 | 1.334 | 0 | 745 | 589 |
+| Original | 1.147 | 187 | 1.094 | 53 |
+
+Em 1950, os 22 recortes de Apocalipse foram conferidos no volume XII. Foram corrigidos os capítulos 2–13 e acrescentados os capítulos 15–22. [Resultado da revisão](pendencias/1950-apocalipse-livro-recortes.md)
+
+No Apocalipse em inglês e latim, os 405 versículos de cada edição foram cotejados com os 22 capítulos da página correspondente no Wikisource. A revisão da Douay-Rheims corrigiu os 22 links para o título canônico `Revelation` e retirou de 22:21 uma etiqueta de importação e dois rótulos de navegação que apareciam depois de “Amen.”. Na Vulgata, todos os versículos coincidem com a fonte, consideradas as quebras de parágrafo e o espaçamento. [Douay-Rheims, revisão 14693755](https://en.wikisource.org/w/index.php?title=Bible_(Douay-Rheims,_Challoner)/Revelation&oldid=14693755) · [Vulgata, revisão 147261](https://la.wikisource.org/w/index.php?title=Vulgata_Clementina/Apocalypsis&oldid=147261)
+
+Em 6 de dezembro, Eclesiástico ficou completo nas duas edições portuguesas. Cada uma tem 51 capítulos com PDF, transcrição e ficha de conferência, além da introdução com o respectivo fac-símile. Na original, uma letra de 11:23 foi restituída entre colchetes. A fotografia da linha está no rodapé. [OCR de 1950](pendencias/1950-eclesiastico-livro-ocr.md) · [Recortes da original](pendencias/original-eclesiastico-livro-recortes.md) · [OCR da original](pendencias/original-eclesiastico-livro-ocr.md) · [Leitura de 11:23](pendencias/original-eclesiastico-11-23-letra.md)
+
+Os 51 capítulos de Eclesiástico em inglês e em latim foram comparados com os textos do Wikisource. Em 51:38, a edição inglesa terminava com dois rótulos de navegação incorporados ao versículo. Em 19:17, a edição latina omitia a oração “Corripe proximum antequam commineris,”. Ambas as passagens foram corrigidas. [Douay-Rheims, capítulo 51](https://en.wikisource.org/wiki/Bible_(Douay-Rheims,_Challoner)/Ecclesiasticus#Chapter_51) · [Vulgata, capítulo 19](https://la.wikisource.org/wiki/Vulgata_Clementina/Liber_Ecclesiasticus#Caput_19)
+
+Em Esdras, os dez capítulos de cada edição portuguesa têm PDF e transcrição conferidos. Na original, foram feitos os nove recortes que faltavam e corrigido o limite final do capítulo 4. [OCR de 1950](pendencias/1950-esdras-livro-ocr.md) · [Recortes da original](pendencias/original-esdras-livro-recortes.md) · [OCR da original](pendencias/original-esdras-livro-ocr.md)
+
+## Recortes pendentes
+
+Os 12 volumes de 1950 e os 23 tomos da original estão disponíveis localmente. A tabela identifica os capítulos que precisam de um novo PDF. Cada cartão pede a conferência dos limites e das páginas no exemplar antes de aceitar o recorte.
+
+| Edição | Livro | Capítulos a recortar | Quantidade |
+| --- | --- | --- | ---: |
+| Original | 2 Samuel | [1–24](pendencias/original-2-samuel-livro-ocr.md) | 24 |
+| Original | 2 Reis | [1–3, 5–25](pendencias/original-2-reis-livro-recortes.md) | 24 |
+| Original | 1 Crônicas | [1–29](pendencias/original-1-cronicas-livro-recortes.md) | 29 |
+| Original | 2 Crônicas | [1–36](pendencias/original-2-cronicas-livro-recortes.md) | 36 |
+| Original | Efésios | [1–3, 5–6](pendencias/original-efesios-livro-recortes.md) | 5 |
+| Original | Hebreus | [1–6, 8–10, 12–13](pendencias/original-hebreus-livro-recortes.md) | 11 |
+
+## OCR pendente nos PDFs existentes
+
+Cada faixa abre a tarefa que cobre os capítulos indicados. Um traço indica que a edição já tem JSON para todos os PDFs disponíveis daquele livro. A indicação “após o recorte” aparece onde todos os PDFs ainda precisam ser feitos. Os cartões de OCR também abrangem os capítulos cujos PDFs serão entregues depois.
+
+Na original, a liberação é por capítulo. Com o recorte e o OCR integral de 1950 atestados na ficha, o capítulo pode avançar mesmo com os demais em aberto. As dependências do quadro ligam as entregas por livro. [Como consultar as fichas](conferencias/README.md)
+
+| Livro | 1950 · capítulos com PDF e sem JSON | Original · capítulos com PDF e sem JSON |
+| --- | --- | --- |
+| Gênesis | — | [1–50](pendencias/original-genesis-livro-ocr.md) |
+| Êxodo | — | [1–40](pendencias/original-exodo-livro-ocr.md) |
+| Levítico | — | [1–27](pendencias/original-levitico-livro-ocr.md) |
+| Números | — | [1–36](pendencias/original-numeros-livro-ocr.md) |
+| Deuteronômio | — | [1–34](pendencias/original-deuteronomio-livro-ocr.md) |
+| Josué | [1–24](pendencias/ocr-josue-duas-edicoes.md) | [1–24](pendencias/ocr-josue-duas-edicoes.md) |
+| Juízes | [1–21](pendencias/ocr-juizes-duas-edicoes.md) | [1–21](pendencias/ocr-juizes-duas-edicoes.md) |
+| Rute | [1–4](pendencias/ocr-rute-duas-edicoes.md) | [1–4](pendencias/ocr-rute-duas-edicoes.md) |
+| 1 Samuel | [Concluído](pendencias/1950-1-samuel-livro-ocr.md) | [Concluído](pendencias/original-1-samuel-livro-ocr.md) |
+| 2 Samuel | [1–24](pendencias/1950-2-samuel-livro-ocr.md) | [Após o recorte](pendencias/original-2-samuel-livro-ocr.md) |
+| 1 Reis | [1–22](pendencias/ocr-1-reis-duas-edicoes.md) | [1–22](pendencias/ocr-1-reis-duas-edicoes.md) |
+| 2 Reis | [1–25](pendencias/1950-2-reis-livro-ocr.md) | [4](pendencias/original-2-reis-livro-ocr.md) |
+| 1 Crônicas | [1–29](pendencias/1950-1-cronicas-livro-ocr.md) | [Após o recorte](pendencias/original-1-cronicas-livro-ocr.md) |
+| 2 Crônicas | [1–36](pendencias/1950-2-cronicas-livro-ocr.md) | [Após o recorte](pendencias/original-2-cronicas-livro-ocr.md) |
+| Esdras | [Concluído](pendencias/1950-esdras-livro-ocr.md) | [Concluído](pendencias/original-esdras-livro-ocr.md) |
+| Neemias | [1–13](pendencias/ocr-neemias-duas-edicoes.md) | [1–13](pendencias/ocr-neemias-duas-edicoes.md) |
+| Tobias | [1–14](pendencias/ocr-tobias-duas-edicoes.md) | [1–14](pendencias/ocr-tobias-duas-edicoes.md) |
+| Judite | [1–16](pendencias/ocr-judite-duas-edicoes.md) | [1–16](pendencias/ocr-judite-duas-edicoes.md) |
+| Ester | [1–16](pendencias/ocr-ester-duas-edicoes.md) | [1–16](pendencias/ocr-ester-duas-edicoes.md) |
+| 1 Macabeus | [1–16](pendencias/ocr-1-macabeus-duas-edicoes.md) | [1–16](pendencias/ocr-1-macabeus-duas-edicoes.md) |
+| 2 Macabeus | [1–15](pendencias/ocr-2-macabeus-duas-edicoes.md) | [1–15](pendencias/ocr-2-macabeus-duas-edicoes.md) |
+| Jó | [1–42](pendencias/ocr-jo-duas-edicoes.md) | [1–42](pendencias/ocr-jo-duas-edicoes.md) |
+| Salmos | — | [1–150](pendencias/original-salmos-livro-ocr.md) |
+| Provérbios | — | [1–31](pendencias/original-proverbios-livro-ocr.md) |
+| Eclesiastes | [1–12](pendencias/ocr-eclesiastes-duas-edicoes.md) | [1–12](pendencias/ocr-eclesiastes-duas-edicoes.md) |
+| Cântico dos Cânticos | [1–8](pendencias/ocr-cantico-dos-canticos-duas-edicoes.md) | [1–8](pendencias/ocr-cantico-dos-canticos-duas-edicoes.md) |
+| Sabedoria | [1–19](pendencias/ocr-sabedoria-duas-edicoes.md) | [1–19](pendencias/ocr-sabedoria-duas-edicoes.md) |
+| Eclesiástico | [Concluído](pendencias/1950-eclesiastico-livro-ocr.md) | [Concluído com uma letra restituída](pendencias/original-eclesiastico-livro-ocr.md) |
+| Isaías | [1–66](pendencias/ocr-isaias-duas-edicoes.md) | [1–66](pendencias/ocr-isaias-duas-edicoes.md) |
+| Jeremias | [1–52](pendencias/ocr-jeremias-duas-edicoes.md) | [1–52](pendencias/ocr-jeremias-duas-edicoes.md) |
+| Lamentações | [1–5](pendencias/ocr-lamentacoes-duas-edicoes.md) | [1–5](pendencias/ocr-lamentacoes-duas-edicoes.md) |
+| Baruc | [1–6](pendencias/ocr-baruc-duas-edicoes.md) | [1–6](pendencias/ocr-baruc-duas-edicoes.md) |
+| Ezequiel | [1–48](pendencias/ocr-ezequiel-duas-edicoes.md) | [1–48](pendencias/ocr-ezequiel-duas-edicoes.md) |
+| Daniel | [1–14](pendencias/ocr-daniel-duas-edicoes.md) | [1–14](pendencias/ocr-daniel-duas-edicoes.md) |
+| Oseias | [1–14](pendencias/ocr-oseias-duas-edicoes.md) | [1–14](pendencias/ocr-oseias-duas-edicoes.md) |
+| Joel | [1–3](pendencias/ocr-joel-duas-edicoes.md) | [1–3](pendencias/ocr-joel-duas-edicoes.md) |
+| Amós | [1–9](pendencias/ocr-amos-duas-edicoes.md) | [1–9](pendencias/ocr-amos-duas-edicoes.md) |
+| Abdias | [1](pendencias/ocr-abdias-duas-edicoes.md) | [1](pendencias/ocr-abdias-duas-edicoes.md) |
+| Jonas | [1–4](pendencias/ocr-jonas-duas-edicoes.md) | [1–4](pendencias/ocr-jonas-duas-edicoes.md) |
+| Miqueias | [1–7](pendencias/ocr-miqueias-duas-edicoes.md) | [1–7](pendencias/ocr-miqueias-duas-edicoes.md) |
+| Naum | [1–3](pendencias/ocr-naum-duas-edicoes.md) | [1–3](pendencias/ocr-naum-duas-edicoes.md) |
+| Habacuc | [1–3](pendencias/ocr-habacuc-duas-edicoes.md) | [1–3](pendencias/ocr-habacuc-duas-edicoes.md) |
+| Sofonias | [1–3](pendencias/ocr-sofonias-duas-edicoes.md) | [1–3](pendencias/ocr-sofonias-duas-edicoes.md) |
+| Ageu | [1–2](pendencias/ocr-ageu-duas-edicoes.md) | [1–2](pendencias/ocr-ageu-duas-edicoes.md) |
+| Zacarias | [1–14](pendencias/ocr-zacarias-duas-edicoes.md) | [1–14](pendencias/ocr-zacarias-duas-edicoes.md) |
+| Malaquias | [1–4](pendencias/ocr-malaquias-duas-edicoes.md) | [1–4](pendencias/ocr-malaquias-duas-edicoes.md) |
+| Mateus | — | [1–28](pendencias/original-mateus-livro-ocr.md) |
+| Marcos | — | [1–16](pendencias/original-marcos-livro-ocr.md) |
+| Lucas | — | [1–24](pendencias/original-lucas-livro-ocr.md) |
+| João | — | [1–21](pendencias/original-joao-livro-ocr.md) |
+| Atos dos Apóstolos | — | [1–28](pendencias/original-atos-dos-apostolos-livro-ocr.md) |
+| Romanos | — | [1–16](pendencias/original-romanos-livro-ocr.md) |
+| 1 Coríntios | — | [1–16](pendencias/original-1-corintios-livro-ocr.md) |
+| 2 Coríntios | — | [1–13](pendencias/original-2-corintios-livro-ocr.md) |
+| Gálatas | — | [1–6](pendencias/original-galatas-livro-ocr.md) |
+| Efésios | [1–6](pendencias/1950-efesios-livro-ocr.md) | [4](pendencias/original-efesios-livro-ocr.md) |
+| Filipenses | [1–4](pendencias/ocr-filipenses-duas-edicoes.md) | [1–4](pendencias/ocr-filipenses-duas-edicoes.md) |
+| Colossenses | [1–4](pendencias/ocr-colossenses-duas-edicoes.md) | [1–4](pendencias/ocr-colossenses-duas-edicoes.md) |
+| 1 Tessalonicenses | [1–5](pendencias/ocr-1-tessalonicenses-duas-edicoes.md) | [1–5](pendencias/ocr-1-tessalonicenses-duas-edicoes.md) |
+| 2 Tessalonicenses | [1–3](pendencias/ocr-2-tessalonicenses-duas-edicoes.md) | [1–3](pendencias/ocr-2-tessalonicenses-duas-edicoes.md) |
+| 1 Timóteo | [1–6](pendencias/ocr-1-timoteo-duas-edicoes.md) | [1–6](pendencias/ocr-1-timoteo-duas-edicoes.md) |
+| 2 Timóteo | [1–4](pendencias/ocr-2-timoteo-duas-edicoes.md) | [1–4](pendencias/ocr-2-timoteo-duas-edicoes.md) |
+| Tito | [1–3](pendencias/ocr-tito-duas-edicoes.md) | [1–3](pendencias/ocr-tito-duas-edicoes.md) |
+| Filêmon | [1](pendencias/ocr-filemon-duas-edicoes.md) | [1](pendencias/ocr-filemon-duas-edicoes.md) |
+| Hebreus | [1–13](pendencias/1950-hebreus-livro-ocr.md) | [7, 11](pendencias/original-hebreus-livro-ocr.md) |
+| Tiago | [1–5](pendencias/ocr-tiago-duas-edicoes.md) | [1–5](pendencias/ocr-tiago-duas-edicoes.md) |
+| 1 Pedro | [1–5](pendencias/ocr-1-pedro-duas-edicoes.md) | [1–5](pendencias/ocr-1-pedro-duas-edicoes.md) |
+| 2 Pedro | [1–3](pendencias/ocr-2-pedro-duas-edicoes.md) | [1–3](pendencias/ocr-2-pedro-duas-edicoes.md) |
+| 1 João | [1–5](pendencias/ocr-1-joao-duas-edicoes.md) | [1–5](pendencias/ocr-1-joao-duas-edicoes.md) |
+| 2 João | [1](pendencias/ocr-2-joao-duas-edicoes.md) | [1](pendencias/ocr-2-joao-duas-edicoes.md) |
+| 3 João | [1](pendencias/ocr-3-joao-duas-edicoes.md) | [1](pendencias/ocr-3-joao-duas-edicoes.md) |
+| Judas | [1](pendencias/ocr-judas-duas-edicoes.md) | [1](pendencias/ocr-judas-duas-edicoes.md) |
+| Apocalipse | [Concluído com uma leitura conjectural](pendencias/1950-apocalipse-livro-ocr.md) | [Concluído](pendencias/original-apocalipse-livro-ocr.md) |
+
+### Conferência do texto já existente
+
+Em 1 Samuel, as duas edições têm fichas de recorte e OCR para os 31 capítulos. Em outros 16 livros de 1950, 536 capítulos têm JSON e ainda precisam de cotejo integral documentado antes de liberar a original. Essa etapa consta nos cartões da original. Gênesis 2 e 2 Samuel 2 já têm ficha de recorte em 1950. [Fichas de 1 Samuel em 1950](conferencias/1950/1-samuel/) · [Fichas da original](conferencias/original/1-samuel/) · [Gênesis 2](conferencias/1950/genesis/2.json) · [2 Samuel 2](conferencias/1950/2-samuel/2.json)
+
+A pontuação da nota de Gênesis 1:1 aguarda decisão humana. Os vínculos de notas exigem cotejo em 22 capítulos de Números e cinco Salmos. Os cartões identificam os capítulos afetados. [Nota de Gênesis](pendencias/1950-genesis-1-nota-fn1-1.md) · [Notas de Números](pendencias/1950-numeros-livro-vinculos-de-notas.md) · [Notas dos Salmos](pendencias/1950-salmos-livro-vinculos-de-notas.md)
+
+## Vulgata Clementina e Douay-Rheims
+
+Todos os 73 livros têm ao menos parte do texto nas duas referências. Nenhum livro exigiu um único cartão para começar do zero nas quatro edições. As seguintes pendências de referência podem avançar independentemente das edições portuguesas.
+
+- **Vulgata Clementina.** Faltam os dez capítulos de Gênesis 21–30. [Preparar e cotejar Gênesis](pendencias/vulgata-genesis-livro-cotejo.md)
+- **Douay-Rheims.** Faltam os 22 capítulos de Lucas 3–24. [Preparar e cotejar Lucas](pendencias/douay-rheims-lucas-livro-cotejo.md)
+- **Samuel em inglês.** Os arquivos publicados sob 1 e 2 Samuel contêm 1 e 2 Reis. As prévias locais de Samuel têm 31 e 24 capítulos, respectivamente, e já têm cartões de cotejo. [Conferir 1 Samuel](pendencias/douay-rheims-1-samuel-livro-cotejo.md) · [Conferir 2 Samuel](pendencias/douay-rheims-2-samuel-livro-cotejo.md)

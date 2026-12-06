@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-12.pdf",
+      "paginas": [
+        454,
+        463
+      ],
+      "sha256": "3c0a36bfa26ec6f74b68f79d67a88ec8b521c69d3f36b163af7a85b61d00b518"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Todo o amigo dirá"
+  },
+  "ultimo": {
+    "versiculo": 34,
+    "trecho": "abstinente, accrescentará a vida."
+  },
+  "recorte_sha256": "9f66cb21ee4d276152916ed7f1f0e0f2d7db110d93447ba296e071a81c0712cf",
+  "observacao": "Páginas impressas 432–441 do tomo XII. A primeira e a última são compartilhadas com os capítulos XXXVI e XXXVIII. A nota (bb) do versículo 34 termina na página física 462, e o texto prossegue na seguinte. Em duas leituras foram cotejados o sumário, todos os versículos, as chamadas e os rodapés com as páginas do exemplar.",
+  "ocr_sha256": "de4b481d37e77cb23ae94f61f5eec37466ad76f29622b5881137a3ec1bbdfbb3"
+}

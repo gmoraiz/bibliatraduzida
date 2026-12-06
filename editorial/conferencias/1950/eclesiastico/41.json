@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-06.pdf",
+      "paginas": [
+        336,
+        339
+      ],
+      "sha256": "addd7af5bd175a522cceb9108079c389b561a0ae4d7f024a30174e1556179486"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "O’ morte, quão amargosa é a tua memória"
+  },
+  "ultimo": {
+    "versiculo": 28,
+    "trecho": "não na lances em rosto."
+  },
+  "recorte_sha256": "269e98df0bc311de2bc593ccf9064c6d42b9e124b2ec82d5a8c56425021fac1c",
+  "observacao": "A página 336 também encerra o capítulo 40. O capítulo 42 abre na página seguinte, 340. Em duas leituras foram cotejados o sumário, todos os versículos, as chamadas e os rodapés com as páginas do exemplar. Na p. 337, nota (2) de 41,12, o francês traz «inaudites».",
+  "ocr_sha256": "24172d93a4ba72decfbb435691ba29777d832726e2bd590aa6d188a1e1d2819e"
+}

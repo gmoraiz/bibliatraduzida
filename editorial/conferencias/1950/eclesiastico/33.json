@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-06.pdf",
+      "paginas": [
+        307,
+        311
+      ],
+      "sha256": "addd7af5bd175a522cceb9108079c389b561a0ae4d7f024a30174e1556179486"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Àquele que teme ao Senhor não sobrevirão males,"
+  },
+  "ultimo": {
+    "versiculo": 33,
+    "trecho": "nem por que caminho o hás de buscar."
+  },
+  "recorte_sha256": "3284453b710ec3e3bbae643b4ce269773402d15655656071d90f66270ce8a0d1",
+  "observacao": "A página 307 também encerra o capítulo 32. O capítulo 34 abre na mesma página 311. Em duas leituras foram cotejados o sumário, todos os versículos, as chamadas e os rodapés com as páginas do exemplar.",
+  "ocr_sha256": "0f22ac67a39f67f93b0377996cda24467d4c565885f361ae8f889136d6e9ef3d"
+}

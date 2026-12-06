@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-12.pdf",
+      "paginas": [
+        570,
+        576
+      ],
+      "sha256": "3c0a36bfa26ec6f74b68f79d67a88ec8b521c69d3f36b163af7a85b61d00b518"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "(a) Oração de Jesus filho de Sirac"
+  },
+  "ultimo": {
+    "versiculo": 38,
+    "trecho": "elle vos dará o vosso galardão a seu tempo."
+  },
+  "recorte_sha256": "07205fc5cf597e5c68f6224b005dd68d06c0b316ffaf30ef695b3668ee79e292",
+  "observacao": "Tomo XII, pp. impressas 550–556. Todas as sete páginas correspondem ao volume. O fecho do livro e as notas (o) e (p) estão na última página. Em duas leituras foram cotejados o sumário, todos os versículos, as chamadas e os rodapés com as páginas do exemplar.",
+  "ocr_sha256": "586fb53f447f5ffdf1d336597d2bdb8f39a99e51f4b1f1b7c609b9d61493a935"
+}

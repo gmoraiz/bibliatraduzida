@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-04.pdf",
+      "paginas": [
+        140,
+        143
+      ],
+      "sha256": "fad53e8049c9eedc2303199892c89996149946e6054e68efa096b4c8ce62bd94"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "E depois destas coisas no reinado"
+  },
+  "ultimo": {
+    "versiculo": 28,
+    "trecho": "de Israel para virem comigo."
+  },
+  "recorte_sha256": "cce4031388a6762a63f359f348c9ba5265dbee3a973aea7b26ec99c3d9d8494c",
+  "observacao": "Páginas 140 e 143 compartilhadas com os capítulos 6 e 8, respectivamente.",
+  "ocr_sha256": "94283745ae2ef4c55f142b3c66f771d6ed50e463e4ad27b97a82c4822f36da68"
+}

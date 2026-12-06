@@ -2,6 +2,8 @@
 
 Cada arquivo em [pendencias/](pendencias/) é um cartão do projeto. Os cartões registram dúvidas para leitura humana, defeitos de recorte e trabalhos planejados. O histórico acompanha o Git. Na pasta deste projeto, peça ao Codex pelo celular ou pelo PC `Mostrar o quadro`, `O que aguarda revisão humana?` ou `Pegar a próxima tarefa de Samuel`.
 
+Para localizar uma tarefa por livro e edição, consulte o [levantamento de recortes e OCR dos 73 livros](levantamento-recortes-ocr.md). As tabelas indicam os capítulos sem PDF e os PDFs que aguardam transcrição, com acesso direto aos cartões.
+
 ## Consultar e trabalhar
 
 Execute na raiz com Python 3.9 ou superior. O quadro é montado diretamente dos arquivos Markdown.

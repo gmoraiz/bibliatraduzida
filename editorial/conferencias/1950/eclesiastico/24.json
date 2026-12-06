@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-06.pdf",
+      "paginas": [
+        273,
+        281
+      ],
+      "sha256": "addd7af5bd175a522cceb9108079c389b561a0ae4d7f024a30174e1556179486"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "A sabedoria louvará a sua alma,"
+  },
+  "ultimo": {
+    "versiculo": 47,
+    "trecho": "para todos os que buscam a verdade. (24)"
+  },
+  "recorte_sha256": "8c99b4e8bf4caad224a4d2b867309d0334cbc6d2df3d183bd0fbd2c4fc5b4cfe",
+  "observacao": "A página 273 também encerra o capítulo 23. O capítulo 25 abre na mesma página 281. Em duas leituras foram cotejados o sumário, todos os versículos, as chamadas e os rodapés com as páginas do exemplar.",
+  "ocr_sha256": "f31745cc81bfec2f348a9be5972e6d55c831e0b24ac5bc7c264f5cf4f3b039fe"
+}

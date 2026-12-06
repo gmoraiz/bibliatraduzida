@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-06.pdf",
+      "paginas": [
+        367,
+        371
+      ],
+      "sha256": "addd7af5bd175a522cceb9108079c389b561a0ae4d7f024a30174e1556179486"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Simão, filho de Onias, sumo pontífice,"
+  },
+  "ultimo": {
+    "versiculo": 31,
+    "trecho": "Porque a luz de Deus é o seu rasto."
+  },
+  "recorte_sha256": "b6d8be42133d76a2798f5e6d4ac4c7434b672edf9b95ea58a4c54ec3239fea35",
+  "observacao": "A página 367 também encerra o capítulo 49. O capítulo 51 abre na mesma página 371. Em duas leituras foram cotejados o sumário, todos os versículos, as chamadas e os rodapés com as páginas do exemplar.",
+  "ocr_sha256": "67c1ffb495dab995c17c7eda6aa4a369269250f0e1b60512fbe8475a9e8562a2"
+}

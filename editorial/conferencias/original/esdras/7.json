@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-08.pdf",
+      "paginas": [
+        86,
+        92
+      ],
+      "sha256": "9bf5b1be66890eb068dbf6d261a5609df7e686fd576c24f21adfd04be059f558"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "E Depois destas cousas"
+  },
+  "ultimo": {
+    "versiculo": 28,
+    "trecho": "d’Israel para virem comigo."
+  },
+  "recorte_sha256": "4fff993d311baf444663b18761f1f19247e2687fb7da3e1b1f9f1f3a8f8d4219",
+  "observacao": "O título abre a p. 86. O v. 28 e a nota (f) estão na p. 92.",
+  "ocr_sha256": "e04590bb8d9acc457b9f251dbab7f8b84b6b316d9dc6ca71da5c8023c8961b08"
+}

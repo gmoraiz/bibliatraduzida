@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-12.pdf",
+      "paginas": [
+        322,
+        329
+      ],
+      "sha256": "3c0a36bfa26ec6f74b68f79d67a88ec8b521c69d3f36b163af7a85b61d00b518"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Filho, peccaste? não tornes a peccar"
+  },
+  "ultimo": {
+    "versiculo": 31,
+    "trecho": "o homem calado e prudente será honrado."
+  },
+  "recorte_sha256": "67c95dd5e75f7516a7e85897f125ceb9a29fdf786d6650316dab78504f682cde",
+  "observacao": "Tomo XII, páginas impressas 300–307. O início sucede XX,33 na página 300. A página 307 completa XXI,31 e seus rodapés; XXII inicia-se na página seguinte. Em duas leituras foram cotejados o sumário, todos os versículos, as chamadas e os rodapés com as páginas do exemplar.",
+  "ocr_sha256": "8ad47f53599cbb5265f54852b9e98e70d3715ce9830216034c6976f9d736a808"
+}

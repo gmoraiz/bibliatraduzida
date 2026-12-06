@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-06.pdf",
+      "paginas": [
+        314,
+        316
+      ],
+      "sha256": "addd7af5bd175a522cceb9108079c389b561a0ae4d7f024a30174e1556179486"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Aquêle que observa a lei multiplica as oblações."
+  },
+  "ultimo": {
+    "versiculo": 26,
+    "trecho": "chuva no tempo da sêca."
+  },
+  "recorte_sha256": "b35d492194292b59b67349ef324475a811e476d58812de40d1827a8fa95fb143",
+  "observacao": "A página 314 também encerra o capítulo 34. O capítulo 36 abre na mesma página 316. Em duas leituras foram cotejados o sumário, todos os versículos, as chamadas e os rodapés com as páginas do exemplar.",
+  "ocr_sha256": "965d1cd974a50ad5ee1afcee3abb4a5ba3e3663fab7c9902dbefcf440dd01921"
+}
