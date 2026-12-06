@@ -1,0 +1,22 @@
+{
+  "fontes": [
+    {
+      "volume": "at-06.pdf",
+      "paginas": [
+        322,
+        329
+      ],
+      "sha256": "57a1a9d4dbd2af6d377c1dd2f6d95f700e4c8256cb69775213a13c89d36873d0"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "No segundo anno de Joás"
+  },
+  "ultimo": {
+    "versiculo": 29,
+    "trecho": "seu filho Zacarias."
+  },
+  "recorte_sha256": "800dfc1a06d60db4f07d1ca0d9d70c573cca048661a3e107f2d591161f5599db",
+  "observacao": "Páginas impressas 302–309. O v. 29 registra a sucessão de Zacarias. O rodapé termina na mesma página."
+}
