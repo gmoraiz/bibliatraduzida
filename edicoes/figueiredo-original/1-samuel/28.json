@@ -5,7 +5,7 @@
     {
       "n": 1,
       "texto": "Neste tempo ajuntárão os Filistheos as suas tropas, e se preparárão para combater contra Israel. Então disse Aquis a David: Tem por certissimo que tu has de vir comigo á campanha, tu, e a tua gente.",
-      "nota": "fn28_1"
+      "margem": "Anno do M. 2949. ant. de J. C. 1055."
     },
     {
       "n": 2,
@@ -13,8 +13,7 @@
     },
     {
       "n": 3,
-      "texto": "Ora Samuel era falecido, e todo o Israel o tinha chorado, e elle tinha sido enterrado na Cidade de Ramatha sua patria: <em>(a)</em> e Saul tinha lançado fóra do seu Reino os magicos, e adivinhos.",
-      "nota": "fn28_2"
+      "texto": "Ora Samuel era falecido, e todo o Israel o tinha chorado, e elle tinha sido enterrado na Cidade de Ramatha sua patria: <sup data-nota=\"fn28_2\"><em>(a)</em></sup> e Saul tinha lançado fóra do seu Reino os magicos, e adivinhos."
     },
     {
       "n": 4,
@@ -30,8 +29,7 @@
     },
     {
       "n": 7,
-      "texto": "Então disse elle para os seus servos: Buscai-me huma mulher <em>(b)</em> que tenha o espirito de Python, para eu ir ter com ella, e a consultar. E os seus servos lhe disserão: Em Endor ha huma mulher, que tem o espirito de Python.",
-      "nota": "fn28_3"
+      "texto": "Então disse elle para os seus servos: Buscai-me huma mulher <sup data-nota=\"fn28_3\"><em>(b)</em></sup> que tenha o espirito de Python, para eu ir ter com ella, e a consultar. E os seus servos lhe disserão: Em Endor ha huma mulher, que tem o espirito de Python."
     },
     {
       "n": 8,
@@ -51,13 +49,11 @@
     },
     {
       "n": 12,
-      "texto": "<em>(c)</em> E a mulher tendo visto apparecer a Samuel, deo hum grande grito, e disse a Saul: Porque me enganaste tu? pois tu es Saul.",
-      "nota": "fn28_4"
+      "texto": "<sup data-nota=\"fn28_4\"><em>(c)</em></sup> E a mulher tendo visto apparecer a Samuel, deo hum grande grito, e disse a Saul: Porque me enganaste tu? pois tu es Saul."
     },
     {
       "n": 13,
-      "texto": "E o Rei lhe disse: Não temas: que he o que tu viste? Vi, lhe respondeo ella, <em>(d)</em> deoses que sobião da terra.",
-      "nota": "fn28_5"
+      "texto": "E o Rei lhe disse: Não temas: que he o que tu viste? Vi, lhe respondeo ella, <sup data-nota=\"fn28_5\"><em>(d)</em></sup> deoses que sobião da terra."
     },
     {
       "n": 14,
@@ -65,8 +61,7 @@
     },
     {
       "n": 15,
-      "texto": "<em>(e)</em> Então disse Samuel a Saul: Porque me inquietaste fazendo-me vir cá? E Saul lhe respondeo: Eu acho-me no ultimo aperto: os Filistheos me fazem guerra, e Deos se retirou de mim, e não me quiz ouvir nem por Profetas, nem por sonhos: esta he a razão por que te chamei, para que me declarasses o que devo fazer.",
-      "nota": "fn28_6"
+      "texto": "<sup data-nota=\"fn28_6\"><em>(e)</em></sup> Então disse Samuel a Saul: Porque me inquietaste fazendo-me vir cá? E Saul lhe respondeo: Eu acho-me no ultimo aperto: os Filistheos me fazem guerra, e Deos se retirou de mim, e não me quiz ouvir nem por Profetas, nem por sonhos: esta he a razão por que te chamei, para que me declarasses o que devo fazer."
     },
     {
       "n": 16,
@@ -82,8 +77,7 @@
     },
     {
       "n": 19,
-      "texto": "E até o mesmo Israel entregará elle comtigo nas mãos dos Filistheos: e tu, e teus filhos <em>(f)</em> sereis á manhã comigo: e o Senhor entregará tambem nas mãos dos Filistheos o campo d’Israel.",
-      "nota": "fn28_7"
+      "texto": "E até o mesmo Israel entregará elle comtigo nas mãos dos Filistheos: e tu, e teus filhos <sup data-nota=\"fn28_7\"><em>(f)</em></sup> sereis á manhã comigo: e o Senhor entregará tambem nas mãos dos Filistheos o campo d’Israel."
     },
     {
       "n": 20,
@@ -91,8 +85,7 @@
     },
     {
       "n": 21,
-      "texto": "Estando Saul assim turbado, <em>(g)</em> veio aquella mulher a elle, e lhe disse: Ora bem vês que a tua escrava te obedeceo; e que eu expuz a minha vida por ti, e ouvi as palavras que me disseste.",
-      "nota": "fn28_8"
+      "texto": "Estando Saul assim turbado, <sup data-nota=\"fn28_8\"><em>(g)</em></sup> veio aquella mulher a elle, e lhe disse: Ora bem vês que a tua escrava te obedeceo; e que eu expuz a minha vida por ti, e ouvi as palavras que me disseste."
     },
     {
       "n": 22,
@@ -112,10 +105,6 @@
     }
   ],
   "notas": {
-    "fn28_1": {
-      "rotulo": "À margem",
-      "texto": "Anno do M. 2949. ant. de J. C. 1055."
-    },
     "fn28_2": {
       "rotulo": "<em>(a) E Saul tinha lançado fóra do seu Reino, &c.</em>",
       "texto": "Em observancia do que Deos mandava na sua Lei, Lev. XIX. 31. Deut. XVIII. 11. e provavelmente por conselho de Samuel. Pereira."

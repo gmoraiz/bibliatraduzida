@@ -5,7 +5,7 @@
     {
       "n": 1,
       "texto": "Aconteceo naquelles dias, que os Filistheos se reunirão para sahir a campanha: e sahio Israel ao encontro para pelejar com os Filistheos, e acampou-se junto á Pedra do Soccorro. Os Filistheos porém vierão a Afec,",
-      "nota": "fn4_1"
+      "margem": "Anno do M. 2888. antes de J.C. 1116."
     },
     {
       "n": 2,
@@ -73,8 +73,7 @@
     },
     {
       "n": 18,
-      "texto": "Logo que elle nomeou a Arca de Deos, cahio Heli da cadeira para trás ao pé da porta; e quebrando-se a cabeça, <em>(a)</em> espirou. Elle era homem velho, e muito avançado em annos, e tinha julgado a Israel quarenta annos.",
-      "nota": "fn4_2"
+      "texto": "Logo que elle nomeou a Arca de Deos, cahio Heli da cadeira para trás ao pé da porta; e quebrando-se a cabeça, <sup data-nota=\"fn4_2\"><em>(a)</em></sup> espirou. Elle era homem velho, e muito avançado em annos, e tinha julgado a Israel quarenta annos."
     },
     {
       "n": 19,
@@ -86,8 +85,7 @@
     },
     {
       "n": 21,
-      "texto": "Mas poz a seu filho <em>(b)</em> o nome de Iccabod, dizendo: Perdeo Israel a sua gloria; por causa de ter sido cativa a Arca de Deos, e pela morte de seu sogro, e de seu marido.",
-      "nota": "fn4_3"
+      "texto": "Mas poz a seu filho <sup data-nota=\"fn4_3\"><em>(b)</em></sup> o nome de Iccabod, dizendo: Perdeo Israel a sua gloria; por causa de ter sido cativa a Arca de Deos, e pela morte de seu sogro, e de seu marido."
     },
     {
       "n": 22,
@@ -95,10 +93,6 @@
     }
   ],
   "notas": {
-    "fn4_1": {
-      "rotulo": "À margem",
-      "texto": "Anno do M. 2888. antes de J.C. 1116."
-    },
     "fn4_2": {
       "rotulo": "<em>(a) Espirou.</em>",
       "texto": "Perguntão aqui os Expositores, se com a morte temporal incorreria Heli tambem na eterna. Alguns Padres, como Santo Agostinho, S. Gregorio, e o Veneravel Beda, parecem sentir, que Heli se condemnou pela nimia connivencia com que se houve com seus filhos. Outros todavia com Theodoreto piamente presumem, que a hum homem de tanta probidade pessoal, e tão bem quisto do Povo, concederia o Senhor a graça da penitencia para se salvar. E esta he a opinião a que se inclinão com Nicoláo de Lyra, e o Abulense, os PP. Serario, Sanches, Menoquio, e Tirino. Pereira."

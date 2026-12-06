@@ -5,7 +5,7 @@
     {
       "n": 1,
       "texto": "Ora o menino Samuel ministrava ao Senhor junto a Heli: e a palavra do Senhor era naquelles dias preciosa; não havia visão manifesta.",
-      "nota": "fn3_1"
+      "margem": "Anno do M. 2861. antes de J.C. 1143."
     },
     {
       "n": 2,
@@ -81,8 +81,7 @@
     },
     {
       "n": 20,
-      "texto": "E todo o Israel <em>(a)</em> des de Dan até Bersabée, conheceo que Samuel era fiel Profeta do Senhor.",
-      "nota": "fn3_2"
+      "texto": "E todo o Israel <sup data-nota=\"fn3_2\"><em>(a)</em></sup> des de Dan até Bersabée, conheceo que Samuel era fiel Profeta do Senhor."
     },
     {
       "n": 21,
@@ -90,10 +89,6 @@
     }
   ],
   "notas": {
-    "fn3_1": {
-      "rotulo": "À margem",
-      "texto": "Anno do M. 2861. antes de J.C. 1143."
-    },
     "fn3_2": {
       "rotulo": "<em>(a) Desde Dan até Bersabée.</em>",
       "texto": "Duas Cidades que terminavão a Terra Santa, Dan pelo Norte, Bersabée pelo Meiodia. E estes termos veremos outras muitas vezes notados nestes Livros dos Reis. Pereira."

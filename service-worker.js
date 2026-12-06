@@ -1,4 +1,4 @@
-const CACHE_VERSION = 'v6';
+const CACHE_VERSION = 'v7';
 const CACHE_NAME = `biblia-traduzida-${CACHE_VERSION}`;
 
 const APP_SHELL = [
@@ -6,6 +6,9 @@ const APP_SHELL = [
   './index.html',
   './style.css',
   './app.js',
+  './src/utils/comparison.js',
+  './src/utils/render.js',
+  './src/utils/chapter.js',
   './manifest.webmanifest',
   './icons/icon-512.png',
   './icons/icon-192.png',

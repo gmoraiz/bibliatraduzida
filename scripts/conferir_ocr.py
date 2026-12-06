@@ -3,12 +3,14 @@
 import argparse
 import json
 import re
+from html import unescape
 from itertools import groupby
 from pathlib import Path
 
 
 RAIZ = Path(__file__).resolve().parents[1]
 EDICOES = {"1950": "figueiredo", "original": "figueiredo-original"}
+CHAMADA = re.compile(r'<sup data-nota="([\w-]+)">(.*?)</sup>', re.DOTALL | re.ASCII)
 
 
 def faixas(numeros):
@@ -62,6 +64,8 @@ def verificar_versiculos(bloco, referencias):
                 anterior = n
         if tipo != "estrofe" and not texto(item.get("texto")):
             yield f"texto ausente no item {posicao}"
+        if "margem" in item and not texto(item["margem"]):
+            yield f"anotação marginal vazia no item {posicao}"
 
         # Há referências múltiplas em listas e em strings com vírgula no acervo.
         referencias_item = item.get("notas", [])
@@ -76,6 +80,18 @@ def verificar_versiculos(bloco, referencias):
                 referencias_item = referencias_item + nota
             else:
                 yield f"referência de nota inválida no item {posicao}"
+        corpo = item.get("texto")
+        if isinstance(corpo, str):
+            chamadas = CHAMADA.findall(corpo)
+            if 'data-nota=' in CHAMADA.sub('', corpo):
+                yield f"marcação de chamada inválida no item {posicao}"
+            finais = {chave.strip() for chave in referencias_item if texto(chave)}
+            for chave, sinal in chamadas:
+                if not texto(unescape(re.sub(r"<[^>]*>", "", sinal))):
+                    yield f"chamada sem sinal visível no item {posicao}"
+                if chave in finais:
+                    yield f"chamada repetida no fim do item {posicao}: {chave}"
+                referencias.add(chave)
         for chave in referencias_item:
             if texto(chave):
                 referencias.add(chave.strip())

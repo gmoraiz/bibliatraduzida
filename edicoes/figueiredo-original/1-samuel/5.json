@@ -20,13 +20,11 @@
     },
     {
       "n": 5,
-      "texto": "e só o tronco de Dagon tinha ficado no seu lugar. Pela qual razão até o dia d’hoje <em>(a)</em> não pizão os Sacerdotes, nem algum dos que entrão no seu Templo em Azot, o lumiar da porta.",
-      "nota": "fn5_1"
+      "texto": "e só o tronco de Dagon tinha ficado no seu lugar. Pela qual razão até o dia d’hoje <sup data-nota=\"fn5_1\"><em>(a)</em></sup> não pizão os Sacerdotes, nem algum dos que entrão no seu Templo em Azot, o lumiar da porta."
     },
     {
       "n": 6,
-      "texto": "Entretanto a mão do Senhor descarregou pezadamente sobre os d’Azot, e os reduzio á ultima miseria, e ferio tanto os da Cidade, como os do seu termo, com hum mal <em>(b)</em> na parte mais occulta d’entre as nadegas. <em>(c)</em> Sahírão de repente huma infinidade de ratos, que inçárão as Aldêas, e os campos no meio do paiz: e a Cidade se vio consternada pelo grande numero dos que morrião.",
-      "nota": "fn5_2"
+      "texto": "Entretanto a mão do Senhor descarregou pezadamente sobre os d’Azot, e os reduzio á ultima miseria, e ferio tanto os da Cidade, como os do seu termo, com hum mal <sup data-nota=\"fn5_2\"><em>(b)</em></sup> na parte mais occulta d’entre as nadegas. <sup data-nota=\"fn5_2_2\"><em>(c)</em></sup> Sahírão de repente huma infinidade de ratos, que inçárão as Aldêas, e os campos no meio do paiz: e a Cidade se vio consternada pelo grande numero dos que morrião."
     },
     {
       "n": 7,
@@ -60,7 +58,11 @@
     },
     "fn5_2": {
       "rotulo": "<em>(b) Na parte mais occulta, &amp;c.</em>",
-      "texto": "Grocio com o commum dos Rabbinos o entende do mal das hemorroidas. Lyra seguindo a José da dysenteria: outros com Eusebio do cancer su mal venereo. Pereira.<br><em>(c) Sahírão de repente, &amp;c.</em> Daqui até o fim do verso são palavras que se não achão no Hebreo, nem nos Setenta das Polyglottas do Compluto, d’Anvers, e de París, nem nos mais antigos Manuscritos da Biblia de S. Jeronymo. Pelo que Lyra, e Tostado, os Theologos de Lovaina, e Marianna, derão tudo por additicio. Pereira."
+      "texto": "Grocio com o commum dos Rabbinos o entende do mal das hemorroidas. Lyra seguindo a José da dysenteria: outros com Eusebio do cancer su mal venereo. Pereira."
+    },
+    "fn5_2_2": {
+      "rotulo": "<em>(c) Sahírão de repente, &amp;c.</em>",
+      "texto": "Daqui até o fim do verso são palavras que se não achão no Hebreo, nem nos Setenta das Polyglottas do Compluto, d’Anvers, e de París, nem nos mais antigos Manuscritos da Biblia de S. Jeronymo. Pelo que Lyra, e Tostado, os Theologos de Lovaina, e Marianna, derão tudo por additicio. Pereira."
     }
   }
 }

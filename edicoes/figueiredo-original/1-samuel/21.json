@@ -4,8 +4,7 @@
   "versiculos": [
     {
       "n": 1,
-      "texto": "Passado isto, foi David para Nóbe, <em>(a)</em> para o Pontifice Aquimelech. E Aquimelech se espantou da vinda de David, e lhe disse: Que? tu só, e ninguem comtigo?",
-      "nota": "fn21_1"
+      "texto": "Passado isto, foi David para Nóbe, <sup data-nota=\"fn21_1\"><em>(a)</em></sup> para o Pontifice Aquimelech. E Aquimelech se espantou da vinda de David, e lhe disse: Que? tu só, e ninguem comtigo?"
     },
     {
       "n": 2,
@@ -17,13 +16,11 @@
     },
     {
       "n": 4,
-      "texto": "E respondendo o Pontifice a David, disse-lhe: Eu não tenho á mão <em>(b)</em> pães de leigos, mas sómente o pão santo: se todavia os moços estão limpos, principalmente no que toca a mulheres.",
-      "nota": "fn21_2"
+      "texto": "E respondendo o Pontifice a David, disse-lhe: Eu não tenho á mão <sup data-nota=\"fn21_2\"><em>(b)</em></sup> pães de leigos, mas sómente o pão santo: se todavia os moços estão limpos, principalmente no que toca a mulheres."
     },
     {
       "n": 5,
-      "texto": "E David respondeo ao Pontifice, e lhe disse: No tocante a mulheres, certamente desde hontem, e ante-hontem que partimos, não nos temos chegado a ellas, <em>(c)</em> e os vasos dos criados forão santos: he verdade que este caminho não he puro: mas tambem elle será hoje purificado com os vasos.",
-      "nota": "fn21_3"
+      "texto": "E David respondeo ao Pontifice, e lhe disse: No tocante a mulheres, certamente desde hontem, e ante-hontem que partimos, não nos temos chegado a ellas, <sup data-nota=\"fn21_3\"><em>(c)</em></sup> e os vasos dos criados forão santos: he verdade que este caminho não he puro: mas tambem elle será hoje purificado com os vasos."
     },
     {
       "n": 6,
@@ -31,8 +28,7 @@
     },
     {
       "n": 7,
-      "texto": "Achava-se então alli dentro do Tabernaculo do Senhor certo homem dos criados de Saul, chamado Doeg Idomeo, <em>(d)</em> o mais poderoso dos pastores de Saul.",
-      "nota": "fn21_4"
+      "texto": "Achava-se então alli dentro do Tabernaculo do Senhor certo homem dos criados de Saul, chamado Doeg Idomeo, <sup data-nota=\"fn21_4\"><em>(d)</em></sup> o mais poderoso dos pastores de Saul."
     },
     {
       "n": 8,

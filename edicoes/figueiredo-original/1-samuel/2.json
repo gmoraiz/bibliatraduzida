@@ -5,7 +5,7 @@
     {
       "n": 1,
       "texto": "O Meu coração exultou no Senhor, e a minha força foi exaltada no meu Deos. A minha boca se dilatou para responder a meus inimigos; porque eu puz a minha alegria na salvação que vem de ti.",
-      "nota": "fn2_1"
+      "margem": "Anno ant. de Chr. 1167."
     },
     {
       "n": 2,
@@ -37,8 +37,7 @@
     },
     {
       "n": 9,
-      "texto": "<em>(a)</em> Elle guardará os pés dos seus Santos; e os impios ficarão mudos nas suas trévas: porque o homem será forte pela sua robustez.",
-      "nota": "fn2_2"
+      "texto": "<sup data-nota=\"fn2_2\"><em>(a)</em></sup> Elle guardará os pés dos seus Santos; e os impios ficarão mudos nas suas trévas: porque o homem será forte pela sua robustez."
     },
     {
       "n": 10,
@@ -54,8 +53,7 @@
     },
     {
       "n": 13,
-      "texto": "nem as obrigações de Sacerdotes a respeito do Povo. Porque quando algum immolava a victima, <em>(b)</em> vinha o moço do Sacerdote, quando se estava cozendo a carne; e tendo na mão hum garfo de tres pontas,",
-      "nota": "fn2_3"
+      "texto": "nem as obrigações de Sacerdotes a respeito do Povo. Porque quando algum immolava a victima, <sup data-nota=\"fn2_3\"><em>(b)</em></sup> vinha o moço do Sacerdote, quando se estava cozendo a carne; e tendo na mão hum garfo de tres pontas,"
     },
     {
       "n": 14,
@@ -71,8 +69,7 @@
     },
     {
       "n": 17,
-      "texto": "Era pois muito grande o peccado destes moços diante do Senhor: <em>(c)</em> porque retrahião os homens do sacrificio do Senhor.",
-      "nota": "fn2_4"
+      "texto": "Era pois muito grande o peccado destes moços diante do Senhor: <sup data-nota=\"fn2_4\"><em>(c)</em></sup> porque retrahião os homens do sacrificio do Senhor."
     },
     {
       "n": 18,
@@ -128,18 +125,15 @@
     },
     {
       "n": 31,
-      "texto": "Eis-aqui está a chegar o tempo, em que eu cortarei <em>(d)</em> o teu braço; e o braço da casa de teu pai, <em>(e)</em> para que não haja Ancião em tua casa.",
-      "nota": "fn2_5"
+      "texto": "Eis-aqui está a chegar o tempo, em que eu cortarei <sup data-nota=\"fn2_5\"><em>(d)</em></sup> o teu braço; e o braço da casa de teu pai, <sup data-nota=\"fn2_5_2\"><em>(e)</em></sup> para que não haja Ancião em tua casa."
     },
     {
       "n": 32,
-      "texto": "<em>(f)</em> E quando Israel se vir no meio de todas as prosperidades, <em>(g)</em> verás tu o teu emulo no Templo; e não haverá jámais algum Ancião em tua casa.",
-      "nota": "fn2_6"
+      "texto": "<sup data-nota=\"fn2_6\"><em>(f)</em></sup> E quando Israel se vir no meio de todas as prosperidades, <sup data-nota=\"fn2_6_2\"><em>(g)</em></sup> verás tu o teu emulo no Templo; e não haverá jámais algum Ancião em tua casa."
     },
     {
       "n": 33,
-      "texto": "Sem embargo disto, <em>(h)</em> eu não tirarei de todo do meu Altar homem da tua linhagem: mas será para que os teus olhos se escureção, e a tua alma se mirre: e huma grande parte da tua casa morrerá, quando chegarem a ser homens.",
-      "nota": "fn2_7"
+      "texto": "Sem embargo disto, <sup data-nota=\"fn2_7\"><em>(h)</em></sup> eu não tirarei de todo do meu Altar homem da tua linhagem: mas será para que os teus olhos se escureção, e a tua alma se mirre: e huma grande parte da tua casa morrerá, quando chegarem a ser homens."
     },
     {
       "n": 34,
@@ -147,20 +141,14 @@
     },
     {
       "n": 35,
-      "texto": "<em>(i)</em> E eu suscitarei para mim hum Sacerdote fiel, que obrará segundo o meu coração, e segundo a minha alma: e lhe estabelecerei huma casa fiel, e elle andará sempre <em>(k)</em> diante do meu Christo.",
-      "nota": "fn2_8"
+      "texto": "<sup data-nota=\"fn2_8\"><em>(i)</em></sup> E eu suscitarei para mim hum Sacerdote fiel, que obrará segundo o meu coração, e segundo a minha alma: e lhe estabelecerei huma casa fiel, e elle andará sempre <sup data-nota=\"fn2_8_2\"><em>(k)</em></sup> diante do meu Christo."
     },
     {
       "n": 36,
-      "texto": "Então todo o que restar da tua casa, virá para que roguem por elle, <em>(l)</em> e offerecerá hum real de prata, e huma torta de pão, dizendo: Rogo-te que me admittas a alguma porção Sacerdotal, para eu ter hum bocado de pão que coma.",
-      "nota": "fn2_9"
+      "texto": "Então todo o que restar da tua casa, virá para que roguem por elle, <sup data-nota=\"fn2_9\"><em>(l)</em></sup> e offerecerá hum real de prata, e huma torta de pão, dizendo: Rogo-te que me admittas a alguma porção Sacerdotal, para eu ter hum bocado de pão que coma."
     }
   ],
   "notas": {
-    "fn2_1": {
-      "rotulo": "À margem",
-      "texto": "Anno ant. de Chr. 1167."
-    },
     "fn2_2": {
       "rotulo": "<em>(a) Elle guardará os pés dos seus Santos.</em>",
       "texto": "Isto he, conduziillos-ha por onde lhes não succeda mal. O Hebreo tem: <em>Elle guardará os pés dos seus benfeitores</em>: isto he, dos seus compassivos, dos seus misericordiosos. Pereira."
@@ -175,11 +163,19 @@
     },
     "fn2_5": {
       "rotulo": "<em>(d) O teu braço.</em>",
-      "texto": "Quer dizer, o Summo Pontificado, na qual dignidade estava toda a força dos que gozavão delle. Pereira.<br><em>(e) Para que não haja Ancião, &amp;c.</em> Por <em>Ancião</em> entendem aqui os Interpretes com S. Jeronymo o Summo Sacerdote, ou Pontifice. Pereira."
+      "texto": "Quer dizer, o Summo Pontificado, na qual dignidade estava toda a força dos que gozavão delle. Pereira."
+    },
+    "fn2_5_2": {
+      "rotulo": "<em>(e) Para que não haja Ancião, &amp;c.</em>",
+      "texto": "Por <em>Ancião</em> entendem aqui os Interpretes com S. Jeronymo o Summo Sacerdote, ou Pontifice. Pereira."
     },
     "fn2_6": {
       "rotulo": "<em>(f) E quando Israel, &amp;c.</em>",
-      "texto": "Entende-se do tempo de David, e de Salamão, que foi o das maiores prosperidades, que experimentou Israel. Pereira.<br><em>(g) Verás tu, &amp;c.</em> Vel-lo-has na pessoa de teus filhos, e descendentes. Pereira."
+      "texto": "Entende-se do tempo de David, e de Salamão, que foi o das maiores prosperidades, que experimentou Israel. Pereira."
+    },
+    "fn2_6_2": {
+      "rotulo": "<em>(g) Verás tu, &amp;c.</em>",
+      "texto": "Vel-lo-has na pessoa de teus filhos, e descendentes. Pereira."
     },
     "fn2_7": {
       "rotulo": "<em>(h) Eu não tirarei de todo, &amp;c.</em>",
@@ -187,7 +183,11 @@
     },
     "fn2_8": {
       "rotulo": "<em>(i) E eu suscitarei para mim hum Sacerdote fiel, &amp;c.</em>",
-      "texto": "Depois da morte d’Arão conservou-se o Summo Pontificado na sua familia desde Eleazar filho do mesmo Arão até Ozi. Depois d’Ozi passou elle para a familia d’Ithamar, que era o outro filho de Arão, e foi dado a Heli. Conservou-se o Summo Pontificado na familia d’Heli desde seu terceiro filho Aquitob até Abiathar, que foi o ultimo da familia d’Heli. A Abiathar succedeo Sadoc da familia d’Eleazar, que foi Pontifice em tempo de Salomão. A este he que allude a presente profecia. Pereira.<br><em>(k) Diante do meu Christo.</em> Isto he, diante do meu Ungido, debaixo do qual nome em frase ordinaria da Escritura se entende o Rei, e aqui determinadamente Salamão. Pereira."
+      "texto": "Depois da morte d’Arão conservou-se o Summo Pontificado na sua familia desde Eleazar filho do mesmo Arão até Ozi. Depois d’Ozi passou elle para a familia d’Ithamar, que era o outro filho de Arão, e foi dado a Heli. Conservou-se o Summo Pontificado na familia d’Heli desde seu terceiro filho Aquitob até Abiathar, que foi o ultimo da familia d’Heli. A Abiathar succedeo Sadoc da familia d’Eleazar, que foi Pontifice em tempo de Salomão. A este he que allude a presente profecia. Pereira."
+    },
+    "fn2_8_2": {
+      "rotulo": "<em>(k) Diante do meu Christo.</em>",
+      "texto": "Isto he, diante do meu Ungido, debaixo do qual nome em frase ordinaria da Escritura se entende o Rei, e aqui determinadamente Salamão. Pereira."
     },
     "fn2_9": {
       "rotulo": "<em>(l) E offerecerá hum real de prata.</em>",

@@ -5,7 +5,7 @@
     {
       "n": 1,
       "texto": "Sahio pois David dalli, e habitou em Engaddi nuns lugares mui seguros.",
-      "nota": "fn24_1"
+      "margem": "Anno do M. 2946. ant. de Chr. 1058."
     },
     {
       "n": 2,
@@ -25,13 +25,11 @@
     },
     {
       "n": 6,
-      "texto": "E logo depois <em>(a)</em> deo o seu coração huma pancada em David, por ter cortado a orla do manto a Saul.",
-      "nota": "fn24_2"
+      "texto": "E logo depois <sup data-nota=\"fn24_2\"><em>(a)</em></sup> deo o seu coração huma pancada em David, por ter cortado a orla do manto a Saul."
     },
     {
       "n": 7,
-      "texto": "E disse para a sua gente: <em>(b)</em> Deos me guarde de que eu faça huma tal cousa ao que he meu Amo, ao Ungido do Senhor; ou que eu estenda a mão contra elle, pois he o Christo do Senhor.",
-      "nota": "fn24_3"
+      "texto": "E disse para a sua gente: <sup data-nota=\"fn24_3\"><em>(b)</em></sup> Deos me guarde de que eu faça huma tal cousa ao que he meu Amo, ao Ungido do Senhor; ou que eu estenda a mão contra elle, pois he o Christo do Senhor."
     },
     {
       "n": 8,
@@ -99,10 +97,6 @@
     }
   ],
   "notas": {
-    "fn24_1": {
-      "rotulo": "À margem",
-      "texto": "Anno do M. 2946. ant. de Chr. 1058."
-    },
     "fn24_2": {
       "rotulo": "<em>(a) Deo o seu coração huma pancada em David.</em>",
       "texto": "Todos os Interpretes advertem, que nesta oração <em>percussit cor suum David</em>, se deve tomar <em>cor suum</em> em nominativo, e <em>David</em> em accusativo. E que com esta expressão quer significar a Escritura, o que por outros termos se diria hoje, <em>e logo depois remordeo a David a sua consciencia</em>. Pereira."

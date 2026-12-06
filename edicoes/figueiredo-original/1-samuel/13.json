@@ -4,8 +4,8 @@
   "versiculos": [
     {
       "n": 1,
-      "texto": "<em>(a)</em> Era Saul filho d’hum anno, quando começou a reinar: <em>(b)</em> e reinou dous annos sobre Israel.",
-      "nota": "fn13_1"
+      "texto": "<sup data-nota=\"fn13_1\"><em>(a)</em></sup> Era Saul filho d’hum anno, quando começou a reinar: <sup data-nota=\"fn13_1_2\"><em>(b)</em></sup> e reinou dous annos sobre Israel.",
+      "margem": "Anno do M. 2911. antes de J. C. 1093."
     },
     {
       "n": 2,
@@ -17,13 +17,11 @@
     },
     {
       "n": 4,
-      "texto": "Deste modo se espalhou por todo o Israel a voz, de que Saul tinha batido os Filistheos. Então começou Israel a cobrar animo contra elles: e o Povo <em>(c)</em> appellidado a gritos se ajuntou em Galgala seguindo a Saul.",
-      "nota": "fn13_2"
+      "texto": "Deste modo se espalhou por todo o Israel a voz, de que Saul tinha batido os Filistheos. Então começou Israel a cobrar animo contra elles: e o Povo <sup data-nota=\"fn13_2\"><em>(c)</em></sup> appellidado a gritos se ajuntou em Galgala seguindo a Saul."
     },
     {
       "n": 5,
-      "texto": "Ajuntárão-se tambem os Filistheos para combaterem contra Israel, <em>(d)</em> com trinta mil carroças, seis mil cavallos, e huma multidão de gente de pé tão numerosa, como a arêa que ha na praia do mar: e vierão acampar-se a Macmas, ao Oriente de Bethaven.",
-      "nota": "fn13_3"
+      "texto": "Ajuntárão-se tambem os Filistheos para combaterem contra Israel, <sup data-nota=\"fn13_3\"><em>(d)</em></sup> com trinta mil carroças, seis mil cavallos, e huma multidão de gente de pé tão numerosa, como a arêa que ha na praia do mar: e vierão acampar-se a Macmas, ao Oriente de Bethaven."
     },
     {
       "n": 6,
@@ -31,13 +29,11 @@
     },
     {
       "n": 7,
-      "texto": "<em>(e)</em> Os Hebreos porém passárão o Jordão para irem ao paiz de Gad, e de Galaad. E estando ainda Saul em Galgala, se encheo de terror todo o Povo que o seguia.",
-      "nota": "fn13_4"
+      "texto": "<sup data-nota=\"fn13_4\"><em>(e)</em></sup> Os Hebreos porém passárão o Jordão para irem ao paiz de Gad, e de Galaad. E estando ainda Saul em Galgala, se encheo de terror todo o Povo que o seguia."
     },
     {
       "n": 8,
-      "texto": "Esperou Saul <em>(f)</em> sete dias, <em>(g)</em> conforme o aprazado por Samuel. Entretanto Samuel não acabava de chegar a Galgala, e o Povo pouco a pouco hia deixando a Saul.",
-      "nota": "fn13_5"
+      "texto": "Esperou Saul <sup data-nota=\"fn13_5\"><em>(f)</em></sup> sete dias, <sup data-nota=\"fn13_5_2\"><em>(g)</em></sup> conforme o aprazado por Samuel. Entretanto Samuel não acabava de chegar a Galgala, e o Povo pouco a pouco hia deixando a Saul."
     },
     {
       "n": 9,
@@ -57,13 +53,11 @@
     },
     {
       "n": 13,
-      "texto": "E disse Samuel a Saul: <em>(h)</em> Obraste nesciamente, e não guardaste o mandamento, que tinhas recebido do Senhor teu Deos. Se não tiveras feito isto, já desde agora teria o Senhor confirmado para sempre o teu Reino sobre Israel.",
-      "nota": "fn13_6"
+      "texto": "E disse Samuel a Saul: <sup data-nota=\"fn13_6\"><em>(h)</em></sup> Obraste nesciamente, e não guardaste o mandamento, que tinhas recebido do Senhor teu Deos. Se não tiveras feito isto, já desde agora teria o Senhor confirmado para sempre o teu Reino sobre Israel."
     },
     {
       "n": 14,
-      "texto": "Porém o teu Reino não subsistirá para o futuro. <em>(i)</em> O Senhor buscou para si hum homem segundo o seu coração; e o Senhor lhe mandou que fosse o Chefe do seu Povo, visto que tu não observaste o que elle te ordenou.",
-      "nota": "fn13_7"
+      "texto": "Porém o teu Reino não subsistirá para o futuro. <sup data-nota=\"fn13_7\"><em>(i)</em></sup> O Senhor buscou para si hum homem segundo o seu coração; e o Senhor lhe mandou que fosse o Chefe do seu Povo, visto que tu não observaste o que elle te ordenou."
     },
     {
       "n": 15,
@@ -99,14 +93,17 @@
     },
     {
       "n": 23,
-      "texto": "E a guarnição dos Filistheos <em>(k)</em> sahio a postar-se no Passo de Macmas.",
-      "nota": "fn13_8"
+      "texto": "E a guarnição dos Filistheos <sup data-nota=\"fn13_8\"><em>(k)</em></sup> sahio a postar-se no Passo de Macmas."
     }
   ],
   "notas": {
     "fn13_1": {
-      "rotulo": "À margem",
-      "texto": "Anno do M. 2911. antes de J. C. 1093.<br><em>(a) Era Saul filho d’hum anno, &c.</em> Isto he, era como hum menino d’hum anno na simplicidade, na pureza, na innocencia. Assim he que a maior parte dos Modernos explicão este lugar, seguindo dos antigos ao Parafrastes Caldeo, a Theodoreto, a S. Gregorio Magno, e a Procopio de Gaza. Todavia, como esta Interpretação não deixa de ter algum tanto de extraordinaria, e insolita nas Escrituras; querem outros, que o presente Texto se entenda, e explique assim do Hebreo: <em>Era Saul filho d’hum anno no Reino, e reinou outro anno sobre Israel.</em> Assim o interpretão os Rabbinos no Seder-Olam, e com elles Arias Montano, e Gaspar Sanches. Pereira.<br><em>(b) E reinou dous annos sobre Israel.</em> Santo Estevão (Act. XIII. 21.) dá a Saul quarenta annos de Reinado. Como se lhe dão logo aqui só dous? Respondo: Que Saul reinou effectivamente quarenta annos, em quanto por quarenta annos foi reputado, e obedecido como Rei: e esse mesmo reinou só dous, em quanto só dous se conservou na simplicidade, pureza, e innocencia d’hum menino, segundo a intelligencia que assima démos á primeira parte deste Texto. Ou reinou só dous annos, em quanto só dous annos esteve sem ser reprovado por Deos, não fazendo a Escritura caso algum dos que depois se seguirão, como annos de hum Reinado que já não era legitimo diante do Senhor. Outros nos quarenta annos que Santo Estevão deo a Saul, contão tambem os que tinhão precedido do governo de Samuel: e pelos dous do presente lugar, os que Saul reinou só. Pereira."
+      "rotulo": "<em>(a) Era Saul filho d’hum anno, &c.</em>",
+      "texto": "Isto he, era como hum menino d’hum anno na simplicidade, na pureza, na innocencia. Assim he que a maior parte dos Modernos explicão este lugar, seguindo dos antigos ao Parafrastes Caldeo, a Theodoreto, a S. Gregorio Magno, e a Procopio de Gaza. Todavia, como esta Interpretação não deixa de ter algum tanto de extraordinaria, e insolita nas Escrituras; querem outros, que o presente Texto se entenda, e explique assim do Hebreo: <em>Era Saul filho d’hum anno no Reino, e reinou outro anno sobre Israel.</em> Assim o interpretão os Rabbinos no Seder-Olam, e com elles Arias Montano, e Gaspar Sanches. Pereira."
+    },
+    "fn13_1_2": {
+      "rotulo": "<em>(b) E reinou dous annos sobre Israel.</em>",
+      "texto": "Santo Estevão (Act. XIII. 21.) dá a Saul quarenta annos de Reinado. Como se lhe dão logo aqui só dous? Respondo: Que Saul reinou effectivamente quarenta annos, em quanto por quarenta annos foi reputado, e obedecido como Rei: e esse mesmo reinou só dous, em quanto só dous se conservou na simplicidade, pureza, e innocencia d’hum menino, segundo a intelligencia que assima démos á primeira parte deste Texto. Ou reinou só dous annos, em quanto só dous annos esteve sem ser reprovado por Deos, não fazendo a Escritura caso algum dos que depois se seguirão, como annos de hum Reinado que já não era legitimo diante do Senhor. Outros nos quarenta annos que Santo Estevão deo a Saul, contão tambem os que tinhão precedido do governo de Samuel: e pelos dous do presente lugar, os que Saul reinou só. Pereira."
     },
     "fn13_2": {
       "rotulo": "<em>(c) Appellidado a gritos se ajuntou, &c.</em>",
@@ -122,7 +119,11 @@
     },
     "fn13_5": {
       "rotulo": "<em>(f) Sete dias.</em>",
-      "texto": "Não completos, como mostrou o successo da reprehensão dada por Samuel. Pereira.<br><em>(g) Conforme o aprazado por Samuel.</em> De que se fallou assima no Capitulo X, verso 8. Pereira."
+      "texto": "Não completos, como mostrou o successo da reprehensão dada por Samuel. Pereira."
+    },
+    "fn13_5_2": {
+      "rotulo": "<em>(g) Conforme o aprazado por Samuel.</em>",
+      "texto": "De que se fallou assima no Capitulo X, verso 8. Pereira."
     },
     "fn13_6": {
       "rotulo": "<em>(h) Obraste nesciamente.</em>",

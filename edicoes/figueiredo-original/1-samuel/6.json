@@ -20,8 +20,7 @@
     },
     {
       "n": 5,
-      "texto": "<em>(a)</em> Fareis sinco anos d’ouro, e sinco ratos d’ouro, segundo o numero das Provincias dos Filistheos: porque todos vós fostes feridos, vós, e os vossos Principes, d’huma mesma praga. Fareis pois humas imagens da parte do corpo que esteve doente, e humas imagens dos ratos, que devastárão a terra, e dareis assim gloria ao Deos d’Israel: para ver se elle tira a sua mão de sima de vós, de sima dos vossos deoses, e de sima da vossa terra.",
-      "nota": "fn6_1"
+      "texto": "<sup data-nota=\"fn6_1\"><em>(a)</em></sup> Fareis sinco anos d’ouro, e sinco ratos d’ouro, segundo o numero das Provincias dos Filistheos: porque todos vós fostes feridos, vós, e os vossos Principes, d’huma mesma praga. Fareis pois humas imagens da parte do corpo que esteve doente, e humas imagens dos ratos, que devastárão a terra, e dareis assim gloria ao Deos d’Israel: para ver se elle tira a sua mão de sima de vós, de sima dos vossos deoses, e de sima da vossa terra."
     },
     {
       "n": 6,
@@ -73,13 +72,11 @@
     },
     {
       "n": 18,
-      "texto": "com tantos ratos d’ouro, quantas erão as Cidades nas sinco Provincias dos Filistheos, des das Cidades muradas até ás Aldêas sem muros, <em>(b)</em> e até o grande Abel; sobre o qual elles pozerão a Arca do Senhor, <em>(c)</em> que esteve até áquelle dia no campo de Josué Bethsamita.",
-      "nota": "fn6_2"
+      "texto": "com tantos ratos d’ouro, quantas erão as Cidades nas sinco Provincias dos Filistheos, des das Cidades muradas até ás Aldêas sem muros, <sup data-nota=\"fn6_2\"><em>(b)</em></sup> e até o grande Abel; sobre o qual elles pozerão a Arca do Senhor, <sup data-nota=\"fn6_2_2\"><em>(c)</em></sup> que esteve até áquelle dia no campo de Josué Bethsamita."
     },
     {
       "n": 19,
-      "texto": "Mas o Senhor castigou de morte os habitantes de Bethsames, <em>(d)</em> porque tinhão visto a Arca do Senhor; e fez morrer setenta homens do Povo, <em>(e)</em> e sincoenta mil do vulgo. E chorou o Povo, por ter o Senhor ferido a Plebe com huma tão grande praga.",
-      "nota": "fn6_3"
+      "texto": "Mas o Senhor castigou de morte os habitantes de Bethsames, <sup data-nota=\"fn6_3\"><em>(d)</em></sup> porque tinhão visto a Arca do Senhor; e fez morrer setenta homens do Povo, <sup data-nota=\"fn6_3_2\"><em>(e)</em></sup> e sincoenta mil do vulgo. E chorou o Povo, por ter o Senhor ferido a Plebe com huma tão grande praga."
     },
     {
       "n": 20,
@@ -97,11 +94,19 @@
     },
     "fn6_2": {
       "rotulo": "<em>(b) E até o grande Abel.</em>",
-      "texto": "Isto he, e até a pedra chamada <em>o grande Abel</em>: nome que parece se não deo áquella pedra, senão depois da mortandade que Deos executou nos Bethsamitas, como se refere no verso seguinte. Mas os Setenta vertêrão simplesmente: <em>e até a grande pedra</em>. Donde parece que elles em lugar de <em>Abel</em> achavão no Original <em>Aben</em>. Pereira.<br><em>(c) Que esteve até aquelle dia, &amp;c.</em> Pelo relativo <em>quae</em> se vê, que o nosso Interprete referio esta extancia para a Arca, unico nome feminino que proximamente precedêra. Mas o Hebreo, que em lugar de <em>até aquelle dia</em>, traz aqui, <em>até este dia</em>, ou <em>até o dia d’hoje</em>, parece notar, que falla da extancia da pedra, e que esta perseverava no campo de Josué até o tempo do Author deste Livro. Pereira."
+      "texto": "Isto he, e até a pedra chamada <em>o grande Abel</em>: nome que parece se não deo áquella pedra, senão depois da mortandade que Deos executou nos Bethsamitas, como se refere no verso seguinte. Mas os Setenta vertêrão simplesmente: <em>e até a grande pedra</em>. Donde parece que elles em lugar de <em>Abel</em> achavão no Original <em>Aben</em>. Pereira."
+    },
+    "fn6_2_2": {
+      "rotulo": "<em>(c) Que esteve até aquelle dia, &amp;c.</em>",
+      "texto": "Pelo relativo <em>quae</em> se vê, que o nosso Interprete referio esta extancia para a Arca, unico nome feminino que proximamente precedêra. Mas o Hebreo, que em lugar de <em>até aquelle dia</em>, traz aqui, <em>até este dia</em>, ou <em>até o dia d’hoje</em>, parece notar, que falla da extancia da pedra, e que esta perseverava no campo de Josué até o tempo do Author deste Livro. Pereira."
     },
     "fn6_3": {
       "rotulo": "<em>(d) Porque tinhão visto a Arca.</em>",
-      "texto": "Mirando-a curiosamente, ou (como pelo Hebreo sentem Pagnino, Manoel de Sá, Mariana, e outros) vendo o que estava dentro. O que tudo era prohibido sob pena de morte até aos Levitas, quanto mais ao Povo. Num. IV. 15. 19. 20. Pereira.<br><em>(e) E sincoenta mil do vulgo.</em> Lyra, o Abulense, e com elles Menoquio, e Bochard, parecendo-lhe incrivel que num pequeno espaço de tempo, e numa pequena Cidade podessem sincoenta mil pessoas ter mirado a Arca, para todos por isso morrerem: pretendem que o Texto se deva ler assim: <em>E fez morrer setenta pessoas d’entre sincoenta mil que estavão presentes.</em> Porque dizem ser este o sentido que insinua o Hebreo, e que José exprimio no Livro III. Cap. X. Mas as palavras da Vulgata não parecem admittir outro sentido, que o que vai no Corpo. Para o que notão outros com Gordon, que tudo podéra muito bem ser, suppondo-se acontecido em muitos dias successivos, e com concurrentes de diversos lugares. Pereira."
+      "texto": "Mirando-a curiosamente, ou (como pelo Hebreo sentem Pagnino, Manoel de Sá, Mariana, e outros) vendo o que estava dentro. O que tudo era prohibido sob pena de morte até aos Levitas, quanto mais ao Povo. Num. IV. 15. 19. 20. Pereira."
+    },
+    "fn6_3_2": {
+      "rotulo": "<em>(e) E sincoenta mil do vulgo.</em>",
+      "texto": "Lyra, o Abulense, e com elles Menoquio, e Bochard, parecendo-lhe incrivel que num pequeno espaço de tempo, e numa pequena Cidade podessem sincoenta mil pessoas ter mirado a Arca, para todos por isso morrerem: pretendem que o Texto se deva ler assim: <em>E fez morrer setenta pessoas d’entre sincoenta mil que estavão presentes.</em> Porque dizem ser este o sentido que insinua o Hebreo, e que José exprimio no Livro III. Cap. X. Mas as palavras da Vulgata não parecem admittir outro sentido, que o que vai no Corpo. Para o que notão outros com Gordon, que tudo podéra muito bem ser, suppondo-se acontecido em muitos dias successivos, e com concurrentes de diversos lugares. Pereira."
     }
   }
 }

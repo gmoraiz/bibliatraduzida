@@ -565,7 +565,7 @@ let state = {
   darkMode: false,
 };
 
-let activePopup = null;
+let chapterRenderer;
 let pdfModalHistoryActive = false;
 let ignoreNextModalPopstate = false;
 let pdfModalGesturesBound = false;
@@ -1072,14 +1072,14 @@ function updateUrlFromState(historyMode = 'replace') {
     nextPath += `/${state.currentVerse}`;
   }
   if (state.compareMode && state.compareEditionIds.length > 0) {
-    const cp = state.compareEditionIds.length === 1 ? state.compareEditionIds[0] : 'all';
+    const cp = state.compareEditionIds.join(',');
     nextPath += `/compare/${cp}`;
   }
 
   let hashRoute = route;
   if (state.currentVerse) hashRoute += `/${state.currentVerse}`;
   if (state.compareMode && state.compareEditionIds.length > 0) {
-    const cp = state.compareEditionIds.length === 1 ? state.compareEditionIds[0] : 'all';
+    const cp = state.compareEditionIds.join(',');
     hashRoute += `/compare/${cp}`;
   }
 
@@ -1197,7 +1197,8 @@ function syncCurrentBookInSelector() {
 
 function scrollToVerse(verseNumber) {
   if (!verseNumber) return false;
-  const selector = `#content .verse[data-v="${verseNumber}"]`;
+  const container = state.compareMode ? '#compare-grid' : '#content';
+  const selector = `${container} .verse[data-v="${verseNumber}"]`;
   const verseEl = document.querySelector(selector);
   if (!verseEl) return false;
 
@@ -1231,7 +1232,7 @@ function buildShareUrl() {
   const route = `${state.currentEditionId}/${state.currentBookId}/${state.currentChapter}`
     + (state.currentVerse ? `/${state.currentVerse}` : '');
   const cp = state.compareMode && state.compareEditionIds.length > 0
-    ? (state.compareEditionIds.length === 1 ? state.compareEditionIds[0] : 'all')
+    ? state.compareEditionIds.join(',')
     : '';
   const compareSegment = cp ? `/compare/${cp}` : '';
   return `${window.location.origin}${window.location.pathname}${window.location.search}#/${route}${compareSegment}`;
@@ -1243,12 +1244,11 @@ function getCurrentVerseText() {
   if (!chapterData || !chapterData.versiculos || !state.currentVerse) return null;
 
   const verse = chapterData.versiculos.find(v => v && v.tipo !== 'bio' && Number(v.n) === state.currentVerse);
-  return verse && verse.texto ? verse.texto.trim() : null;
+  return chapterRenderer.versePlainText(verse);
 }
 
-function getCompareVerseText() {
-  if (!state.compareMode || !state.compareEditionIds.length || !state.currentVerse) return null;
-  const compareEditionId = state.compareEditionIds[0];
+function getCompareVerseText(compareEditionId) {
+  if (!state.currentVerse) return null;
   const ed = state.editions.find(e => e.id === compareEditionId);
   if (!ed || !ed.livros) return null;
   const bookFile2 = ed.livros.find(f => f.includes('/' + state.currentBookId + '/'));
@@ -1257,7 +1257,7 @@ function getCompareVerseText() {
   const chapterData = state.loadedChapters[bookDir2 + '/' + state.currentChapter];
   if (!chapterData || !chapterData.versiculos) return null;
   const verse = chapterData.versiculos.find(v => v && v.tipo !== 'bio' && Number(v.n) === state.currentVerse);
-  return verse && verse.texto ? verse.texto.trim() : null;
+  return chapterRenderer.versePlainText(verse);
 }
 
 function getShareLabel() {
@@ -1273,19 +1273,18 @@ function getShareLabel() {
 
   const primaryLine = verseText ? `${ref} — ${verseText}` : ref;
 
-  if (state.compareMode && state.compareEditionIds.length > 0) {
-    const compareEditionId = state.compareEditionIds[0];
+  const lines = [primaryLine];
+  for (const compareEditionId of state.compareEditionIds) {
     const compareEdition = state.editions.find(e => e.id === compareEditionId);
     const compareName = compareEdition ? compareEdition.edicao : compareEditionId;
-    const compareVerseText = getCompareVerseText();
+    const compareVerseText = getCompareVerseText(compareEditionId);
     const compareRef = state.currentVerse
       ? `${bookTitle} (${compareName}), ${state.currentChapter}, ${state.currentVerse}`
       : `${bookTitle} (${compareName}), ${state.currentChapter}`;
-    const compareLine = compareVerseText ? `Vulgata: ${compareVerseText}` : compareRef;
-    return `${primaryLine}\n\n${compareLine}`;
+    lines.push(compareVerseText ? `${compareRef} — ${compareVerseText}` : compareRef);
   }
 
-  return primaryLine;
+  return lines.join('\n\n');
 }
 
 async function shareCurrentVerse() {
@@ -1358,22 +1357,7 @@ async function restoreNavigationFromState(nav, options = {}) {
   const selectedEdition = state.editions.find(e => e.id === editionId);
   document.getElementById('topbar-edition-label').textContent = selectedEdition.edicao;
 
-  if (nav && nav.compareEditionId && nav.compareEditionId !== editionId) {
-    let newIds;
-    if (nav.compareEditionId === 'all') {
-      newIds = state.editions.filter(e => e.id !== editionId && e.livros && e.livros.length > 0).map(e => e.id);
-    } else {
-      const compareEdition = state.editions.find(e => e.id === nav.compareEditionId && e.livros && e.livros.length > 0);
-      newIds = compareEdition ? [compareEdition.id] : [];
-    }
-    if (newIds.length > 0) {
-      state.compareMode = true;
-      state.compareEditionIds = newIds;
-      const area = document.getElementById('main-area');
-      area.classList.remove('single');
-      area.classList.add('compare');
-    }
-  }
+  state.compareEditionIds = comparison.parseComparison(nav?.compareEditionId, getComparableEditions(editionId));
 
   const bookFile = nav && nav.bookId
     ? (findBookFileByBookId(editionId, nav.bookId) || selectedEdition.livros[0])
@@ -1404,6 +1388,10 @@ async function init() {
   initPdfPinchGestures();
 
   try {
+    [chapterRenderer, comparison] = await Promise.all([
+      import('./src/utils/render.js'), import('./src/utils/comparison.js'),
+    ]);
+    chapterRenderer.bindFootnotes();
     const res = await fetch(BASE_URL);
     if (!res.ok) throw new Error(`Não foi possível carregar edicoes/index.json (HTTP ${res.status})`);
     state.editions = await res.json();
@@ -1430,40 +1418,7 @@ async function init() {
     const nav = parseNavigationFromUrl();
     if (!nav) return;
 
-    if (nav.compareEditionId && nav.compareEditionId !== (nav.editionId || state.currentEditionId)) {
-      const currentEditionId = nav.editionId || state.currentEditionId;
-      let newIds;
-      if (nav.compareEditionId === 'all') {
-        newIds = state.editions.filter(e => e.id !== currentEditionId && e.livros && e.livros.length > 0).map(e => e.id);
-      } else {
-        const compareEdition = state.editions.find(e => e.id === nav.compareEditionId && e.livros && e.livros.length > 0);
-        newIds = compareEdition ? [compareEdition.id] : [];
-      }
-      state.compareEditionIds = newIds;
-      state.compareMode = newIds.length > 0;
-      const area = document.getElementById('main-area');
-      area.classList.toggle('compare', state.compareMode);
-      area.classList.toggle('single', !state.compareMode);
-      if (!state.compareMode) {
-        document.getElementById('compare-grid').innerHTML = '';
-        document.getElementById('content-compare').innerHTML = '';
-      }
-    } else {
-      state.compareMode = false;
-      state.compareEditionIds = [];
-      const areaOff = document.getElementById('main-area');
-      areaOff.classList.remove('compare');
-      areaOff.classList.add('single');
-      document.getElementById('compare-grid').innerHTML = '';
-      document.getElementById('content-compare').innerHTML = '';
-    }
-
-    const editionId = nav.editionId && state.editions.some(e => e.id === nav.editionId)
-      ? nav.editionId
-      : state.currentEditionId;
-    const bookFile = findBookFileByBookId(editionId, nav.bookId) || findBookFileByBookId(editionId, state.currentBookId);
-    if (!bookFile) return;
-    await loadBook(editionId, bookFile, nav.chapter || 1, nav.verse || null, { scrollToTop: false, syncUrl: false });
+    await restoreNavigationFromState(nav, { syncUrl: false });
   });
 }
 
@@ -1489,46 +1444,21 @@ function getVulgataEdition() {
     || null;
 }
 
-function getComparableEditions() {
-  return state.editions.filter(e => e.id !== state.currentEditionId && e.livros && e.livros.length > 0);
-}
+let comparison;
+let syncComparisonPicker;
 
-function buildCompareSelectHtml(options = {}) {
-  const idAttr = options.withId === false ? '' : ' id="compare-select"';
-  const comparableEditions = getComparableEditions();
-  if (comparableEditions.length === 0) return '';
-
-  const currentValue = state.compareMode && state.compareEditionIds.length > 0
-    ? (state.compareEditionIds.length === 1 ? state.compareEditionIds[0] : 'all')
-    : '';
-
-  const optionsHtml = comparableEditions.map(ed => {
-    const sel = currentValue === ed.id ? ' selected' : '';
-    return `<option value="${ed.id}"${sel}>${ed.edicao}</option>`;
-  }).join('');
-
-  const allOption = comparableEditions.length > 1
-    ? `<option value="all"${currentValue === 'all' ? ' selected' : ''}>Todos</option>`
-    : '';
-
-  const activeClass = state.compareMode ? ' active' : '';
-  return `<select${idAttr} class="compare-toggle-btn compare-select${activeClass}" onchange="onCompareSelectChange(this.value)" title="Comparar com outra edição"><option value=""${!currentValue ? ' selected' : ''}>Comparar com</option>${optionsHtml}${allOption}</select>`;
+function getComparableEditions(editionId = state.currentEditionId) {
+  return state.editions.filter(e => e.id !== editionId && e.livros?.length);
 }
 
 function updateCompareSelect() {
-  const sel = document.getElementById('compare-select');
-  if (!sel) return;
-
-  const comparableEditions = getComparableEditions();
-  const shouldHide = comparableEditions.length === 0 || state.chapterViewMode === 'pdf';
-  sel.style.display = shouldHide ? 'none' : '';
-
-  const currentValue = state.compareMode && state.compareEditionIds.length > 0
-    ? (state.compareEditionIds.length === 1 ? state.compareEditionIds[0] : 'all')
-    : '';
-  sel.value = currentValue;
-  sel.classList.toggle('active', state.compareMode);
-  sel.disabled = state.chapterViewMode === 'pdf';
+  const picker = document.getElementById('compare-picker');
+  const editions = getComparableEditions();
+  picker.hidden = !editions.length || state.chapterViewMode === 'pdf';
+  if (picker.hidden) return;
+  syncComparisonPicker = comparison.configureComparisonPicker(picker, editions, setComparison);
+  syncComparisonPicker(state.compareEditionIds);
+  document.getElementById('content-wrapper').classList.toggle('compare-all', state.compareEditionIds.length > 1);
 }
 
 function onEditionChange(editionId) {
@@ -1585,13 +1515,6 @@ async function fetchChapter(bookDir, num) {
 
 function bookDirFromFile(bookFile) {
   return bookFile.substring(0, bookFile.lastIndexOf('/'));
-}
-
-function getChapterAssets(bookDir, chapterNumber) {
-  const pdfUrl = bookDir + '/' + chapterNumber + '.pdf';
-  const pdfOldUrl = bookDir.replace('/figueiredo/', '/figueiredo-original/') + '/' + chapterNumber + '.pdf';
-  const hasPdf = bookDir.includes('/figueiredo/');
-  return { pdfUrl, pdfOldUrl, hasPdf };
 }
 
 function isMissingChapterError(error) {
@@ -1682,6 +1605,9 @@ async function loadBook(editionId, bookFile, chapter = 1, verse = null, options 
     }
     saveNavigationToStorage();
 
+    if (state.compareMode && state.compareEditionIds.length > 0) {
+      await loadCompareChapter();
+    }
     requestAnimationFrame(() => {
       if (state.currentVerse) {
         scrollToVerse(state.currentVerse);
@@ -1689,10 +1615,6 @@ async function loadBook(editionId, bookFile, chapter = 1, verse = null, options 
         window.scrollTo(0, 0);
       }
     });
-
-    if (state.compareMode && state.compareEditionIds.length > 0) {
-      await loadCompareChapter();
-    }
   } catch (e) {
     document.getElementById('content').innerHTML = `<p class="error-msg">Erro ao carregar livro: ${e.message}</p>`;
   }
@@ -1713,54 +1635,21 @@ function renderChapter(ch, bookDir, targetId) {
     destroyPdfViewerSession('inline');
   }
 
-  const chapterSummary = typeof ch.sumario === 'string' ? ch.sumario : '';
+  const chapterSummary = chapterRenderer.renderChapterSummary(ch, targetId);
 
-  let sumarioNotaHtml = '';
-  if (ch.sumarioNota && ch.notas && ch.notas[ch.sumarioNota]) {
-    const snNota = ch.notas[ch.sumarioNota];
-    const snPopupId = `popup_${targetId}_sumarioNota`;
-    sumarioNotaHtml = `<sup class="fnref" onclick="togglePopup(event,'${snPopupId}')">(*)` +
-      `<span class="fn-popup" id="${snPopupId}"><button class="fn-close" onclick="closePopup(event)">✕</button>` +
-      `<span class="fn-label">${snNota.rotulo}</span> — <span>${snNota.texto}</span></span></sup>`;
-  }
+  const lines = chapterRenderer.renderChapterHtml(ch, targetId);
 
-  const notaKeys = ch.notas
-    ? ch.versiculos
-        .map(v => v.nota)
-        .filter((k, i, arr) => k && ch.notas[k] && arr.indexOf(k) === i)
-    : [];
-
-  const verses = ch.versiculos.filter(i => i.tipo !== 'bio');
-  const bios   = ch.versiculos.filter(i => i.tipo === 'bio');
-  const ordered = [...verses, ...bios];
-
-  const lines = ordered.map(item => {
-    if (item.tipo === 'bio') {
-      return `<div class="bio"><div class="bio-title">${item.titulo}</div><p>${item.texto}</p></div>`;
-    }
-    let fnHtml = '';
-    if (item.nota && ch.notas && ch.notas[item.nota]) {
-      const nota = ch.notas[item.nota];
-      const fnNum = notaKeys.indexOf(item.nota) + 1;
-      const popupId = `popup_${targetId}_${item.nota}`;
-      fnHtml = `<sup class="fnref" onclick="togglePopup(event,'${popupId}')">[${fnNum}]<span class="fn-popup" id="${popupId}"><button class="fn-close" onclick="closePopup(event)">✕</button><span class="fn-label">${nota.rotulo}</span> — <span>${nota.texto}</span></span></sup>`;
-    }
-    const vnumLabel = item.n === 0 ? '' : item.n;
-    return `<p class="verse" id="v-${item.n}" data-v="${item.n}"><span class="vnum"><a href="#" onclick="onVerseNumberClick(event, ${item.n}); return false;" name="v${item.n}">${vnumLabel}</a></span>${item.texto}${fnHtml}</p>`;
-  }).join('\n');
-
-  const { pdfUrl, pdfOldUrl, hasPdf } = getChapterAssets(bookDir, ch.num);
+  const { pdfUrl, pdfOldUrl, hasPdf } = chapterRenderer.getChapterAssets(bookDir, ch.num);
   const originalLink = getOriginalLinkForChapter(ch);
   const pdfBtn = hasPdf ? `<button class="ver-original-btn" onclick="openPdfPanel('${pdfUrl}', 'Ver PDF 1950', 'recent')">Ver PDF 1950</button>` : '';
   const pdfOldBtn = hasPdf ? `<button class="ver-original-btn" onclick="openPdfPanel('${pdfOldUrl}', 'Ver PDF original', 'original')">Ver PDF original</button>` : '';
   const linkBtn = originalLink ? `<button class="ver-original-btn" onclick="openPdfPanel('${originalLink}', 'Ver no Wikisource', 'link')">Ver no Wikisource</button>` : '';
-  const compareBtn = buildCompareSelectHtml();
 
   document.getElementById(targetId).innerHTML = `
     <div class="chapter-header">
       <h1>Capítulo ${ch.num}</h1>
-      <div class="summary">${chapterSummary}${sumarioNotaHtml}</div>
-      <div class="chapter-header-actions">${pdfOldBtn}${pdfBtn}${linkBtn}${compareBtn}</div>
+      <div class="summary">${chapterSummary}</div>
+      <div class="chapter-header-actions">${pdfOldBtn}${pdfBtn}${linkBtn}</div>
     </div>
     <hr class="section-rule">
     ${lines}
@@ -1789,7 +1678,7 @@ function renderChapter(ch, bookDir, targetId) {
 
 function renderChapterPdfFallback(chapterNumber, bookDir, targetId) {
   const container = document.getElementById(targetId);
-  const { pdfUrl, pdfOldUrl, hasPdf } = getChapterAssets(bookDir, chapterNumber);
+  const { pdfUrl, pdfOldUrl, hasPdf } = chapterRenderer.getChapterAssets(bookDir, chapterNumber);
 
   if (!hasPdf) {
     container.innerHTML = '<p class="error-msg">Texto do capítulo indisponível e não há PDF para fallback.</p>';
@@ -1812,7 +1701,6 @@ function renderChapterPdfFallback(chapterNumber, bookDir, targetId) {
       <div class="inline-pdf-toolbar chapter-header-actions">
         <button class="ver-original-btn inline-pdf-toggle${activeType === 'recent' ? ' active' : ''}" data-pdf-type="recent" onclick="switchInlinePdfFallback('recent')">Ver PDF 1950</button>
         <button class="ver-original-btn inline-pdf-toggle${activeType === 'original' ? ' active' : ''}" data-pdf-type="original" onclick="switchInlinePdfFallback('original')">Ver PDF original</button>
-        ${buildCompareSelectHtml()}
       </div>
     </div>
     <hr class="section-rule">
@@ -1841,7 +1729,7 @@ function switchInlinePdfFallback(type) {
   if (!state.currentBookDir || !state.currentChapter) return;
 
   const nextType = type === 'original' ? 'original' : 'recent';
-  const { pdfUrl, pdfOldUrl } = getChapterAssets(state.currentBookDir, state.currentChapter);
+  const { pdfUrl, pdfOldUrl } = chapterRenderer.getChapterAssets(state.currentBookDir, state.currentChapter);
   state.inlinePdfType = nextType;
   const nextUrl = nextType === 'original' ? pdfOldUrl : pdfUrl;
 
@@ -2149,21 +2037,6 @@ function pdfViewerFitWidth(viewerKey) {
   setPdfViewerScale(viewerKey, 1);
 }
 
-function renderVerseHtml(item, notas, notaKeys, prefix) {
-  if (item.tipo === 'bio') {
-    return `<div class="bio"><div class="bio-title">${item.titulo}</div><p>${item.texto}</p></div>`;
-  }
-  let fnHtml = '';
-  if (item.nota && notas && notas[item.nota]) {
-    const nota = notas[item.nota];
-    const fnNum = notaKeys.indexOf(item.nota) + 1;
-    const popupId = `popup_${prefix}_${item.nota}`;
-    fnHtml = `<sup class="fnref" onclick="togglePopup(event,'${popupId}')">[${fnNum}]<span class="fn-popup" id="${popupId}"><button class="fn-close" onclick="closePopup(event)">✕</button><span class="fn-label">${nota.rotulo}</span> — <span>${nota.texto}</span></span></sup>`;
-  }
-  const vnumLabel = item.n === 0 ? '' : item.n;
-  return `<span class="vnum"><a href="#" onclick="onVerseNumberClick(event, ${item.n}); return false;" name="v${item.n}_${prefix}">${vnumLabel}</a></span>${item.texto}${fnHtml}`;
-}
-
 // compareEntries: [{editionId, ch, bookDir, error}]
 function renderCompareGrid(ch1, bookDir1, compareEntries) {
   const grid = document.getElementById('compare-grid');
@@ -2181,7 +2054,7 @@ function renderCompareGrid(ch1, bookDir1, compareEntries) {
 
   const ed1 = state.editions.find(e => e.id === state.currentEditionId);
 
-  const makeHeaderCell = (ed, ch, bookDir, isLastCompare = false) => {
+  const makeHeaderCell = (ed, ch, bookDir) => {
     const div = document.createElement('div');
     div.className = 'cg-cell cg-header-cell';
     if (!ch) {
@@ -2189,17 +2062,9 @@ function renderCompareGrid(ch1, bookDir1, compareEntries) {
         + `<div class="cg-summary-text compare-unavailable">Não disponível nesta edição</div>`;
       return div;
     }
-    const chapterSummary = typeof ch.sumario === 'string' ? ch.sumario : '';
-    let cgSumarioNotaHtml = '';
-    if (ch.sumarioNota && ch.notas && ch.notas[ch.sumarioNota]) {
-      const snNota = ch.notas[ch.sumarioNota];
-      const snPopupId = `popup_cg_${ed ? ed.id : 'main'}_${ch.num}_sumarioNota`;
-      cgSumarioNotaHtml = `<sup class="fnref" onclick="togglePopup(event,'${snPopupId}')">(*)` +
-        `<span class="fn-popup" id="${snPopupId}"><button class="fn-close" onclick="closePopup(event)">✕</button>` +
-        `<span class="fn-label">${snNota.rotulo}</span> — <span>${snNota.texto}</span></span></sup>`;
-    }
+    const chapterSummary = chapterRenderer.renderChapterSummary(ch, `cg_${ed ? ed.id : 'main'}_${ch.num}`);
     const originalLink = getOriginalLinkForChapter(ch);
-    const { hasPdf, pdfUrl, pdfOldUrl } = getChapterAssets(bookDir, ch.num);
+    const { hasPdf, pdfUrl, pdfOldUrl } = chapterRenderer.getChapterAssets(bookDir, ch.num);
     let buttonsHtml = '';
     if (hasPdf) {
       buttonsHtml += `<button class="ver-original-btn" onclick="openPdfPanel('${pdfUrl}', 'Ver PDF 1950', 'recent')">Ver PDF 1950</button>`
@@ -2208,23 +2073,20 @@ function renderCompareGrid(ch1, bookDir1, compareEntries) {
     if (originalLink) {
       buttonsHtml += `<button class="ver-original-btn" onclick="openPdfPanel('${originalLink}', 'Ver no Wikisource', 'link')">Ver no Wikisource</button>`;
     }
-    if (isLastCompare) {
-      buttonsHtml += `<button class="ver-original-btn compare-undo-btn" onclick="onCompareSelectChange('')" title="Desfazer comparação">✕ Desfazer comparação</button>`;
-    }
     const actionsHtml = buttonsHtml ? `<div class="chapter-header-actions">${buttonsHtml}</div>` : '';
     div.innerHTML = `<div class="cg-edition-label">${ed ? ed.edicao : ''}</div>`
       + `<div class="cg-chapter-title">Capítulo ${ch.num}</div>`
-      + `<div class="cg-summary-text">${chapterSummary}${cgSumarioNotaHtml}</div>`
+      + `<div class="cg-summary-text">${chapterSummary}</div>`
       + actionsHtml;
     return div;
   };
 
   grid.appendChild(makeHeaderCell(ed1, ch1, bookDir1));
-  for (let i = 0; i < compareEntries.length; i++) {
-    const entry = compareEntries[i];
+  for (const entry of compareEntries) {
     const ed = state.editions.find(e => e.id === entry.editionId);
-    const isLast = i === compareEntries.length - 1;
-    grid.appendChild(makeHeaderCell(ed, entry.ch, entry.bookDir, isLast));
+    const header = makeHeaderCell(ed, entry.ch, entry.bookDir);
+    comparison.addRemoveComparisonButton(header, ed, removeComparison);
+    grid.appendChild(header);
   }
 
   const rule = document.createElement('div');
@@ -2234,13 +2096,7 @@ function renderCompareGrid(ch1, bookDir1, compareEntries) {
   const allVersesList = [ch1, ...compareEntries.map(e => e.ch)].map(ch =>
     ch ? ch.versiculos.filter(i => i.tipo !== 'bio') : []
   );
-  const allNotaKeys = [ch1, ...compareEntries.map(e => e.ch)].map(ch =>
-    ch && ch.notas
-      ? ch.versiculos
-          .map(v => v.nota)
-          .filter((k, i, arr) => k && ch.notas[k] && arr.indexOf(k) === i)
-      : []
-  );
+  const allNotaKeys = [ch1, ...compareEntries.map(e => e.ch)].map(chapterRenderer.numberedNotes);
   const allBios = [ch1, ...compareEntries.map(e => e.ch)].map(ch =>
     ch ? ch.versiculos.filter(i => i.tipo === 'bio') : []
   );
@@ -2257,7 +2113,7 @@ function renderCompareGrid(ch1, bookDir1, compareEntries) {
       const cell = document.createElement('div');
       cell.className = 'cg-cell';
       if (item) {
-        cell.innerHTML = `<p class="verse compare-verse" data-v="${item.n}">${renderVerseHtml(item, notas, notaKeys, `cg${col + 1}`)}</p>`;
+        cell.innerHTML = `<p class="verse compare-verse" data-v="${item.n}">${chapterRenderer.renderVerseHtml(item, notas, notaKeys, `cg${col + 1}`, true)}</p>`;
       }
       grid.appendChild(cell);
     }
@@ -2329,7 +2185,7 @@ function updateNav(bookIndex) {
 }
 
 function goChapter(n) {
-  if (activePopup) { activePopup.classList.remove('active'); activePopup = null; }
+  chapterRenderer.dismissFootnote();
   const ed = state.editions.find(e => e.id === state.currentEditionId);
   const bookFile = ed.livros.find(f => f.includes('/' + state.currentBookId + '/'));
   markUserNavigation();
@@ -2356,63 +2212,25 @@ async function nextBook() {
 //  MODO COMPARAÇÃO
 // ══════════════════════════════════════════════════════════════
 
-function onCompareSelectChange(value) {
+function removeComparison(id) {
+  setComparison(state.compareEditionIds.filter(selected => selected !== id));
+  document.querySelector('#compare-picker summary').focus({ preventScroll: true });
+}
+
+function setComparison(ids) {
+  if (state.chapterViewMode === 'pdf') return;
   markUserNavigation();
+  state.compareEditionIds = ids;
+  state.compareMode = ids.length > 0;
+  syncComparisonPicker(ids);
 
   const area = document.getElementById('main-area');
-
-  if (state.chapterViewMode === 'pdf') {
-    alert('Comparação indisponível em capítulos sem transcrição.');
-    updateCompareSelect();
-    return;
-  }
-
-  if (!value) {
-    state.compareMode = false;
-    state.compareEditionIds = [];
-    area.classList.replace('compare', 'single');
-    document.getElementById('compare-grid').innerHTML = '';
-    document.getElementById('content-compare').innerHTML = '';
-    updateCompareSelect();
-    updateUrlFromState('push');
-    return;
-  }
-
-  let newIds;
-  if (value === 'all') {
-    newIds = getComparableEditions().map(e => e.id);
-  } else {
-    newIds = [value];
-  }
-
-  state.compareMode = true;
-  state.compareEditionIds = newIds;
-  area.classList.replace('single', 'compare');
-  loadCompareChapter();
-  updateCompareSelect();
+  area.classList.toggle('compare', state.compareMode);
+  area.classList.toggle('single', !state.compareMode);
+  document.getElementById('content-wrapper').classList.toggle('compare-all', ids.length > 1);
   updateUrlFromState('push');
-}
-
-function buildCompareEditionSelector() {
-  const sel = document.getElementById('sel-compare-edition');
-  sel.innerHTML = '<option value="">— selecionar edição —</option>';
-  state.editions.forEach(ed => {
-    if (ed.id === state.currentEditionId) return;
-    const opt = document.createElement('option');
-    opt.value = ed.id;
-    opt.textContent = ed.edicao;
-    if (ed.livros.length === 0) opt.disabled = true;
-    sel.appendChild(opt);
-  });
-}
-
-function onCompareEditionChange(editionId) {
-  if (!editionId) return;
-  markUserNavigation();
-  state.compareEditionIds = [editionId];
-  state.compareMode = true;
-  loadCompareChapter();
-  updateUrlFromState('push');
+  if (ids.length) loadCompareChapter();
+  else document.getElementById('compare-grid').replaceChildren();
 }
 
 async function loadCompareChapter() {
@@ -2429,7 +2247,8 @@ async function loadCompareChapter() {
 
   const ch1 = state.loadedChapters[state.currentBookDir + '/' + state.currentChapter];
 
-  const compareEntries = await Promise.all(state.compareEditionIds.map(async (compareEdId) => {
+  const selection = state.compareEditionIds;
+  const compareEntries = await Promise.all(selection.map(async (compareEdId) => {
     const ed = state.editions.find(e => e.id === compareEdId);
     if (!ed || !ed.livros.length) {
       return { editionId: compareEdId, ch: null, bookDir: null, error: 'Edição sem livros disponíveis' };
@@ -2447,14 +2266,10 @@ async function loadCompareChapter() {
     }
   }));
 
-  const firstError = compareEntries.find(e => e.error && !e.ch);
-  if (firstError && compareEntries.every(e => !e.ch)) {
-    grid.innerHTML = `<p class="error-msg" style="grid-column:1/-1">${firstError.error}</p>`;
-    document.getElementById('compare-status').textContent = firstError.error;
-    return;
-  }
+  if (selection !== state.compareEditionIds) return;
 
   renderCompareGrid(ch1, state.currentBookDir, compareEntries);
+  highlightSelectedVerses(state.currentVerse);
 }
 
 // ══════════════════════════════════════════════════════════════
@@ -2496,28 +2311,6 @@ function closeBooks() { document.getElementById('book-selector').classList.remov
 function closeBooksOverlay(e) {
   if (e.target === document.getElementById('book-selector')) closeBooks();
 }
-
-// ══════════════════════════════════════════════════════════════
-//  POPUPS DE NOTAS
-// ══════════════════════════════════════════════════════════════
-
-function togglePopup(e, popupId) {
-  e.stopPropagation();
-  const popup = document.getElementById(popupId);
-  if (!popup) return;
-  if (activePopup && activePopup !== popup) activePopup.classList.remove('active');
-  popup.classList.toggle('active');
-  activePopup = popup.classList.contains('active') ? popup : null;
-}
-
-function closePopup(e) {
-  e.stopPropagation();
-  if (activePopup) { activePopup.classList.remove('active'); activePopup = null; }
-}
-
-document.addEventListener('click', () => {
-  if (activePopup) { activePopup.classList.remove('active'); activePopup = null; }
-});
 
 // ══════════════════════════════════════════════════════════════
 //  DRAWER / VISUALIZAÇÃO DE PDF

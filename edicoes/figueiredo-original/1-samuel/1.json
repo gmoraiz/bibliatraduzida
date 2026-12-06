@@ -4,8 +4,8 @@
   "versiculos": [
     {
       "n": 1,
-      "texto": "Houve hum homem <em>(a)</em> Efrateo de Ramathaim-Sofim do monte d’Efraim, cujo nome era Elcana, filho de Jeroboão, filho d’Eliu, filho de Thohu, filho de Sufh.",
-      "nota": "fn1_1"
+      "texto": "Houve hum homem <sup data-nota=\"fn1_1\"><em>(a)</em></sup> Efrateo de Ramathaim-Sofim do monte d’Efraim, cujo nome era Elcana, filho de Jeroboão, filho d’Eliu, filho de Thohu, filho de Sufh.",
+      "margem": "Anno do M. 2848. antes de J.C. 1156."
     },
     {
       "n": 2,
@@ -21,8 +21,7 @@
     },
     {
       "n": 5,
-      "texto": "<em>(b)</em> A Anna porém não deo senão huma, e deo-lha triste, porque amava a Anna. Mas o Senhor a tinha feito esteril.",
-      "nota": "fn1_2"
+      "texto": "<sup data-nota=\"fn1_2\"><em>(b)</em></sup> A Anna porém não deo senão huma, e deo-lha triste, porque amava a Anna. Mas o Senhor a tinha feito esteril."
     },
     {
       "n": 6,
@@ -82,13 +81,12 @@
     },
     {
       "n": 20,
-      "texto": "E succedeo que passado o circulo dos dias, concebeo Anna, e pario hum filho, a quem poz o nome de Samuel, <em>(c)</em> porque o tinha pedido ao Senhor.",
-      "nota": "fn1_3"
+      "texto": "E succedeo que passado o circulo dos dias, concebeo Anna, e pario hum filho, a quem poz o nome de Samuel, <sup data-nota=\"fn1_3\"><em>(c)</em></sup> porque o tinha pedido ao Senhor.",
+      "margem": "Anno do M. 2849. antes de J.C. 1155."
     },
     {
       "n": 21,
-      "texto": "E Elcana seu marido subio com toda a sua familia a immolar <em>(d)</em> a hostia do costume, e cumprir o seu voto.",
-      "nota": "fn1_4"
+      "texto": "E Elcana seu marido subio com toda a sua familia a immolar <sup data-nota=\"fn1_4\"><em>(d)</em></sup> a hostia do costume, e cumprir o seu voto."
     },
     {
       "n": 22,
@@ -116,14 +114,13 @@
     },
     {
       "n": 28,
-      "texto": "Por tanto eu o entrego tambem ao Senhor, <em>(e)</em> para que elle seja do Senhor toda a sua vida. E adorárão alli ao Senhor. E Anna orou, e disse.",
-      "nota": "fn1_5"
+      "texto": "Por tanto eu o entrego tambem ao Senhor, <sup data-nota=\"fn1_5\"><em>(e)</em></sup> para que elle seja do Senhor toda a sua vida. E adorárão alli ao Senhor. E Anna orou, e disse."
     }
   ],
   "notas": {
     "fn1_1": {
       "rotulo": "<em>(a) Efrateo.</em>",
-      "texto": "Isto he, Efraimita: porque <em>Efrateo</em> aqui não vem de <em>Efrata</em>, por outro nome <em>Besem</em> (como 1. Reg. XVII. 12.) mas de <em>Efraim</em>. E o chamar-se assim Elcana não he porque fosse da Tribu d’Efraim: (pois consta dos Paralipomenos, que era da Tribu de Levi, da familia de Caath. (I. Par. VI. 26.) mas porque habitava no districto da dita Tribu. Pereira.<br><small>À margem do versículo — Anno do M. 2848. antes de J.C. 1156.</small>"
+      "texto": "Isto he, Efraimita: porque <em>Efrateo</em> aqui não vem de <em>Efrata</em>, por outro nome <em>Besem</em> (como 1. Reg. XVII. 12.) mas de <em>Efraim</em>. E o chamar-se assim Elcana não he porque fosse da Tribu d’Efraim: (pois consta dos Paralipomenos, que era da Tribu de Levi, da familia de Caath. (I. Par. VI. 26.) mas porque habitava no districto da dita Tribu. Pereira."
     },
     "fn1_2": {
       "rotulo": "<em>(b) A Anna porém não deo senão huma.</em>",
@@ -131,7 +128,7 @@
     },
     "fn1_3": {
       "rotulo": "<em>(c) Porque o tinha pedido ao Senhor.</em>",
-      "texto": "Razão do nome imposto: porque <em>Samuel</em>, como explicão Filo e José, quer dizer <em>Pedido</em>, ou <em>Esperado de Deos.</em> Pereira.<br><small>À margem do versículo — Anno do M. 2849. antes de J.C. 1155.</small>"
+      "texto": "Razão do nome imposto: porque <em>Samuel</em>, como explicão Filo e José, quer dizer <em>Pedido</em>, ou <em>Esperado de Deos.</em> Pereira."
     },
     "fn1_4": {
       "rotulo": "<em>(d) A hostia do costume.</em>",

@@ -5,7 +5,7 @@
     {
       "n": 1,
       "texto": "Depois disto vierão dizer a David: Eis-ahi estão os Filistheos atacando a Ceila, e roubando as eiras.",
-      "nota": "fn23_1"
+      "margem": "Anno do M. 2945. ant. de Chr. 1059."
     },
     {
       "n": 2,
@@ -37,8 +37,7 @@
     },
     {
       "n": 9,
-      "texto": "David tendo sido avisado, que Saul se preparava secretamente para perdello, disse para o Pontifice Abiathar: <em>(a)</em> Toma o efod.",
-      "nota": "fn23_2"
+      "texto": "David tendo sido avisado, que Saul se preparava secretamente para perdello, disse para o Pontifice Abiathar: <sup data-nota=\"fn23_2\"><em>(a)</em></sup> Toma o efod."
     },
     {
       "n": 10,
@@ -50,8 +49,7 @@
     },
     {
       "n": 12,
-      "texto": "Tornou a dizer David: Dar-se-ha caso, que os de Ceila me entreguem com a minha gente nas mãos de Saul? E o Senhor lhe respondeo: <em>(b)</em> Hão de entregar-te.",
-      "nota": "fn23_3"
+      "texto": "Tornou a dizer David: Dar-se-ha caso, que os de Ceila me entreguem com a minha gente nas mãos de Saul? E o Senhor lhe respondeo: <sup data-nota=\"fn23_3\"><em>(b)</em></sup> Hão de entregar-te."
     },
     {
       "n": 13,
@@ -95,8 +93,7 @@
     },
     {
       "n": 23,
-      "texto": "Examinai, averiguai todos os escondrijos, onde elle se costuma occultar; e depois de bem certificados de tudo, vinde-mo dizer, para eu ir comvosco: pois ainda que elle se tenha escondido nas entranhas da terra, eu o irei buscar <em>(c)</em> entre todos os milhares de Juda.",
-      "nota": "fn23_4"
+      "texto": "Examinai, averiguai todos os escondrijos, onde elle se costuma occultar; e depois de bem certificados de tudo, vinde-mo dizer, para eu ir comvosco: pois ainda que elle se tenha escondido nas entranhas da terra, eu o irei buscar <sup data-nota=\"fn23_4\"><em>(c)</em></sup> entre todos os milhares de Juda."
     },
     {
       "n": 24,
@@ -108,8 +105,7 @@
     },
     {
       "n": 26,
-      "texto": "Costeava Saul o monte por huma parte; e David com os seus o costeava pela outra. <em>(d)</em> E desesperava David de poder escapar das mãos de Saul: porque Saul, e os seus tinhão cercado a David, e a sua gente em fórma de coroa, para os prender.",
-      "nota": "fn23_5"
+      "texto": "Costeava Saul o monte por huma parte; e David com os seus o costeava pela outra. <sup data-nota=\"fn23_5\"><em>(d)</em></sup> E desesperava David de poder escapar das mãos de Saul: porque Saul, e os seus tinhão cercado a David, e a sua gente em fórma de coroa, para os prender."
     },
     {
       "n": 27,
@@ -121,10 +117,6 @@
     }
   ],
   "notas": {
-    "fn23_1": {
-      "rotulo": "À margem",
-      "texto": "Anno do M. 2945. ant. de Chr. 1059."
-    },
     "fn23_2": {
       "rotulo": "<em>(a) Toma o Efod.</em>",
       "texto": "Entende-se não o simples efod de linho, que correspondia ás nossas <em>Sobrepellizes</em>, e era commum não só aos Sacerdotes, e Levitas, mas ainda alguma vez aos Leigos: mas sim o efod proprio do Pontifice, que era tecido, e bordado de ouro, jacinto, e purpura, e se chamava <em>Superhumeral</em>. Exod. XXVIII. 6. Sem tomar este ornamento não fazia o Pontifice função alguma religiosa, e muito menos a de consultar ao Senhor nos casos graves. A’ imitação disto ainda hoje nos Pontificaes veste o Papa por baixo do Pallio o chamado <em>Fanbone</em>: vestidura correspondente ao Superhumeral dos Hebreos, e tão privativamente propria do Pontifice Romano, que querendo Clemente XI. a instancia de ElRei D. João V. condecorar extraordinariamente ao Patriarca de Lisboa, lhe concedeo por hum singular privilegio o poder usar della. Pereira."

@@ -105,6 +105,29 @@ class ConferenciaEditorialTest(unittest.TestCase):
         with self.assertRaisesRegex(ValueError, "ilegível"):
             self.exigir()
 
+    def test_chamadas_no_texto_exigem_sinal_e_destino_proprios(self):
+        verso = self.capitulo["versiculos"][0]
+        verso["texto"] = 'Começo <sup data-nota="a"><em>(a)</em></sup> do <sup data-nota="b">(b)</sup> trecho.'
+        self.capitulo["notas"] = {k: {"rotulo": k, "texto": "Rodapé."} for k in ("a", "b")}
+        self.gravar(self.json, self.capitulo)
+        self.registrar_ocr()
+        self.exigir()
+        for sinal in ("", "&nbsp;"):
+            with self.subTest(sinal=sinal):
+                original = verso["texto"]
+                verso["texto"] = original.replace("<em>(a)</em>", sinal)
+                self.gravar(self.json, self.capitulo)
+                self.registrar_ocr()
+                with self.assertRaisesRegex(ValueError, "sem sinal"):
+                    self.exigir()
+                verso["texto"] = original
+        verso["nota"] = "a"
+        del self.capitulo["notas"]["b"]
+        self.gravar(self.json, self.capitulo)
+        self.registrar_ocr()
+        with self.assertRaisesRegex(ValueError, "chamada repetida.*nota referenciada e ausente: b"):
+            self.exigir()
+
     def test_alteracoes_dos_arquivos_invalidam_o_registro(self):
         self.registrar_ocr()
         for arquivo in (self.volume, self.recorte, self.json):

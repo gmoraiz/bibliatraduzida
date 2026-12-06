@@ -4,8 +4,7 @@
   "versiculos": [
     {
       "n": 1,
-      "texto": "Tomou pois Samuel huma pequena redoma d’oleo, <em>(a)</em> e a derramou sobre a cabeça de Saul, e o beijou, e lhe disse: Eis-aqui te ungio o Senhor por Principe da sua herança, <em>(b)</em> e tu livrarás o seu Povo da mão de seus inimigos, que o cércão. E este será o sinal, de que Deos te ungio por Principe.",
-      "nota": "fn10_1"
+      "texto": "Tomou pois Samuel huma pequena redoma d’oleo, <sup data-nota=\"fn10_1\"><em>(a)</em></sup> e a derramou sobre a cabeça de Saul, e o beijou, e lhe disse: Eis-aqui te ungio o Senhor por Principe da sua herança, <sup data-nota=\"fn10_1_2\"><em>(b)</em></sup> e tu livrarás o seu Povo da mão de seus inimigos, que o cércão. E este será o sinal, de que Deos te ungio por Principe."
     },
     {
       "n": 2,
@@ -29,8 +28,7 @@
     },
     {
       "n": 7,
-      "texto": "Quando pois te acontecerem todos estes sinaes, faze tudo <em>(c)</em> o que achar a tua mão: porque a mão do Senhor he comtigo.",
-      "nota": "fn10_2"
+      "texto": "Quando pois te acontecerem todos estes sinaes, faze tudo <sup data-nota=\"fn10_2\"><em>(c)</em></sup> o que achar a tua mão: porque a mão do Senhor he comtigo."
     },
     {
       "n": 8,
@@ -98,13 +96,11 @@
     },
     {
       "n": 24,
-      "texto": "Então disse Samuel a todo o Povo: Vós bem vedes quem he o que o Senhor escolheo, <em>(d)</em> que não ha em todo o Povo quem lhe seja semelhante. E todo o Povo o acclamou, e disse: <em>(e)</em> Viva o Rei.",
-      "nota": "fn10_3"
+      "texto": "Então disse Samuel a todo o Povo: Vós bem vedes quem he o que o Senhor escolheo, <sup data-nota=\"fn10_3\"><em>(d)</em></sup> que não ha em todo o Povo quem lhe seja semelhante. E todo o Povo o acclamou, e disse: <sup data-nota=\"fn10_3_2\"><em>(e)</em></sup> Viva o Rei."
     },
     {
       "n": 25,
-      "texto": "<em>(f)</em> Depois pronunciou Samuel diante do Povo a Lei do Reino, que elle escreveo num Livro, <em>(g)</em> e depositou diante do Senhor. E feito isto, despedio Samuel todo o Povo, cada hum para sua casa.",
-      "nota": "fn10_4"
+      "texto": "<sup data-nota=\"fn10_4\"><em>(f)</em></sup> Depois pronunciou Samuel diante do Povo a Lei do Reino, que elle escreveo num Livro, <sup data-nota=\"fn10_4_2\"><em>(g)</em></sup> e depositou diante do Senhor. E feito isto, despedio Samuel todo o Povo, cada hum para sua casa."
     },
     {
       "n": 26,
@@ -118,7 +114,11 @@
   "notas": {
     "fn10_1": {
       "rotulo": "<em>(a) E a derramou, &amp;c.</em>",
-      "texto": "Este rito de sagrar com oleo bento os Reis, passou entre os Hebreos de Saul a todos seus successores, como se irá vendo pelo decurso da Sagrada Historia. E daqui veio aos Reis o nome de <em>Christos</em>, que quer dizer <em>Ungidos</em>: (adiante, XII. 3. 5. e Salm. CIV. 15.) para denotar, que as suas Pessoas se não devião ter por menos sagradas, do que as dos Sacerdotes. Pereira.<br><em>(b) E tu livrarás o seu Povo, &amp;c.</em> Tudo o que vai daqui até o fim do verso, diz Manoel de Sá, que se não acha nem no Hebreo, nem nos Setenta: Mariana, que só se acha na Vulgata. Mas ambos se enganárão quanto aos Setenta: porque se bem o não trazem no Grego as Polyglottas Complutenses e Antuerpienses, trazem-no sem dúvida algumas outras Edições melhores, como a Aldina de 1518., e a Romana de 1587. E pela Tigurina de Grabe consta, que assim o trazia tambem o Manuscrito Alexandrino. Pereira."
+      "texto": "Este rito de sagrar com oleo bento os Reis, passou entre os Hebreos de Saul a todos seus successores, como se irá vendo pelo decurso da Sagrada Historia. E daqui veio aos Reis o nome de <em>Christos</em>, que quer dizer <em>Ungidos</em>: (adiante, XII. 3. 5. e Salm. CIV. 15.) para denotar, que as suas Pessoas se não devião ter por menos sagradas, do que as dos Sacerdotes. Pereira."
+    },
+    "fn10_1_2": {
+      "rotulo": "<em>(b) E tu livrarás o seu Povo, &amp;c.</em>",
+      "texto": "Tudo o que vai daqui até o fim do verso, diz Manoel de Sá, que se não acha nem no Hebreo, nem nos Setenta: Mariana, que só se acha na Vulgata. Mas ambos se enganárão quanto aos Setenta: porque se bem o não trazem no Grego as Polyglottas Complutenses e Antuerpienses, trazem-no sem dúvida algumas outras Edições melhores, como a Aldina de 1518., e a Romana de 1587. E pela Tigurina de Grabe consta, que assim o trazia tambem o Manuscrito Alexandrino. Pereira."
     },
     "fn10_2": {
       "rotulo": "<em>(c) O que achar a tua mão.</em>",
@@ -126,11 +126,19 @@
     },
     "fn10_3": {
       "rotulo": "<em>(d) Que não ha, &amp;c.</em>",
-      "texto": "Em todas as Nações gostão os vassallos, que quem os ha de governar, seja bem apessoado. Aristoteles o reconhece nos Livros da Politica, allegando com os Ethiopes, e Indios. Virgilio em prova de que Eneas nascêra para Rei, o louva de grande, e magestosa estatura. Pereira.<br><em>(e) Viva o Rei.</em> Daqui se vê, quão antigas são no mundo estas Acclamações, no Acto do Levantamento do Rei novo. Pereira."
+      "texto": "Em todas as Nações gostão os vassallos, que quem os ha de governar, seja bem apessoado. Aristoteles o reconhece nos Livros da Politica, allegando com os Ethiopes, e Indios. Virgilio em prova de que Eneas nascêra para Rei, o louva de grande, e magestosa estatura. Pereira."
+    },
+    "fn10_3_2": {
+      "rotulo": "<em>(e) Viva o Rei.</em>",
+      "texto": "Daqui se vê, quão antigas são no mundo estas Acclamações, no Acto do Levantamento do Rei novo. Pereira."
     },
     "fn10_4": {
       "rotulo": "<em>(f) Depois pronunciou Samuel diante do Povo a Lei do Reino.</em>",
-      "texto": "Não se sabe que Lei fosse esta, que Samuel pronunciou: porque ainda que elle a deixou por escrito, este Livro perdeo-se. O que parece mais provavel he, que por esta Lei do Reino se deve entender não o que Samuel no Capitulo VIII. verso 11. chama <em>Direito do Rei</em>, o qual todos interpretão do abuso do poder: mas sim a Lei fundamental do Reino, que regulasse quaes erão os deveres dos vassallos para com o Rei, e os do Rei para com os vassallos. Este he o sentimento de Estio, de Grocio, e d’outros muitos. Pereira.<br><em>(g) E depositou diante do Senhor.</em> Pondo-o em deposito no Tabernaculo junto da Arca. Pereira."
+      "texto": "Não se sabe que Lei fosse esta, que Samuel pronunciou: porque ainda que elle a deixou por escrito, este Livro perdeo-se. O que parece mais provavel he, que por esta Lei do Reino se deve entender não o que Samuel no Capitulo VIII. verso 11. chama <em>Direito do Rei</em>, o qual todos interpretão do abuso do poder: mas sim a Lei fundamental do Reino, que regulasse quaes erão os deveres dos vassallos para com o Rei, e os do Rei para com os vassallos. Este he o sentimento de Estio, de Grocio, e d’outros muitos. Pereira."
+    },
+    "fn10_4_2": {
+      "rotulo": "<em>(g) E depositou diante do Senhor.</em>",
+      "texto": "Pondo-o em deposito no Tabernaculo junto da Arca. Pereira."
     }
   }
 }

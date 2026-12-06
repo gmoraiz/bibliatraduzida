@@ -16,8 +16,7 @@
     },
     {
       "n": 4,
-      "texto": "Então disse Saul <em>(a)</em> para o seu escudeiro: Desembainha a tua espada, e atravessa-me com ella: não succeda que venhão estes incircumcidados, e me tirem a vida, fazendo escarneo de mim. Mas o seu escudeiro o não quiz fazer; porque se apoderou delle <em>(b)</em> hum excessivo terror. Tomou então Saul a sua espada, <em>(c)</em> e deixou-se cahir sobre ella.",
-      "nota": "fn31_1"
+      "texto": "Então disse Saul <sup data-nota=\"fn31_1\"><em>(a)</em></sup> para o seu escudeiro: Desembainha a tua espada, e atravessa-me com ella: não succeda que venhão estes incircumcidados, e me tirem a vida, fazendo escarneo de mim. Mas o seu escudeiro o não quiz fazer; porque se apoderou delle <sup data-nota=\"fn31_1_2\"><em>(b)</em></sup> hum excessivo terror. Tomou então Saul a sua espada, <sup data-nota=\"fn31_1_3\"><em>(c)</em></sup> e deixou-se cahir sobre ella."
     },
     {
       "n": 5,
@@ -53,14 +52,21 @@
     },
     {
       "n": 13,
-      "texto": "E tomárão os seus ossos, e sepultárão-nos no bosque de Jabés, <em>(d)</em> e jejuárão sete dias.",
-      "nota": "fn31_2"
+      "texto": "E tomárão os seus ossos, e sepultárão-nos no bosque de Jabés, <sup data-nota=\"fn31_2\"><em>(d)</em></sup> e jejuárão sete dias."
     }
   ],
   "notas": {
     "fn31_1": {
       "rotulo": "<em>(a) Para o seu escudeiro.</em>",
-      "texto": "A Tradição dos Hebreos, segundo escreve S. Jeronymo, tem que este escudeiro era Doeg Idomeo, aquelle de que se fallou no Capitulo XXI. deste Livro, verso 7. Menoquio.<br><em>(b) Hum excessivo horror.</em> Causado ou da consideração de tamanha atrocidade, ou da reverencia para com o Rei seu Amo. Menoquio.<br><em>(c) E deixou-se cahir sobre ella.</em> Prolixamente disputão alguns, se se condemnou Saul morrendo como morreo? O fruto desta disputa deve ser, que cada hum se acautele de tal loucura. Estio. Nicoláo de Lyra com os seus Rabbinos se inclinou a crer, que Saul se salvára pela paciencia, e conformidade com que dizem que elle levára a resposta que lhe deo Samuel, e da sua morte na instante batalha. Mas dizendo a Escritura claramente (I. Paral. X. 13.) <em>Mortuus est ergo Saul propter iniquitates suas</em> (ou como trazem o Hebreo, e os Setenta, <em>in iniquitatibus suis</em>) <em>eo quod prævaricatus sit mandatum Domini, &c.</em> não sei com que fundamento se possa dizer o que disserão aquelles Rabbinos: principalmente quando com a Escritura está tambem em contrario pela condemnação de Saul a Tradição dos Santos Padres, Ambrosio, Jeronymo, Chrysostomo, Agostinho, Bernardo: e a torrente dos Theologos Escriturarios, como Caetano, Estio, Pineda, Saliano. Tirino."
+      "texto": "A Tradição dos Hebreos, segundo escreve S. Jeronymo, tem que este escudeiro era Doeg Idomeo, aquelle de que se fallou no Capitulo XXI. deste Livro, verso 7. Menoquio."
+    },
+    "fn31_1_2": {
+      "rotulo": "<em>(b) Hum excessivo horror.</em>",
+      "texto": "Causado ou da consideração de tamanha atrocidade, ou da reverencia para com o Rei seu Amo. Menoquio."
+    },
+    "fn31_1_3": {
+      "rotulo": "<em>(c) E deixou-se cahir sobre ella.</em>",
+      "texto": "Prolixamente disputão alguns, se se condemnou Saul morrendo como morreo? O fruto desta disputa deve ser, que cada hum se acautele de tal loucura. Estio. Nicoláo de Lyra com os seus Rabbinos se inclinou a crer, que Saul se salvára pela paciencia, e conformidade com que dizem que elle levára a resposta que lhe deo Samuel, e da sua morte na instante batalha. Mas dizendo a Escritura claramente (I. Paral. X. 13.) <em>Mortuus est ergo Saul propter iniquitates suas</em> (ou como trazem o Hebreo, e os Setenta, <em>in iniquitatibus suis</em>) <em>eo quod prævaricatus sit mandatum Domini, &c.</em> não sei com que fundamento se possa dizer o que disserão aquelles Rabbinos: principalmente quando com a Escritura está tambem em contrario pela condemnação de Saul a Tradição dos Santos Padres, Ambrosio, Jeronymo, Chrysostomo, Agostinho, Bernardo: e a torrente dos Theologos Escriturarios, como Caetano, Estio, Pineda, Saliano. Tirino."
     },
     "fn31_2": {
       "rotulo": "<em>(d) E jejuárão, &c.</em>",

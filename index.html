@@ -56,13 +56,6 @@
   </div>
 </div>
 
-<!-- ════════════════════════════════════════ COMPARE BAR -->
-<div id="compare-bar">
-  <select id="sel-compare-edition" onchange="onCompareEditionChange(this.value)">
-    <!-- preenchido quando compare ativo -->
-  </select>
-</div>
-
 <!-- ════════════════════════════════════════ NAV: livro + capítulo -->
 <div id="nav">
   <div class="nav-row">
@@ -78,6 +71,10 @@
   <div class="chapter-links" id="chapter-links">
     <span class="label">Capítulos:</span>
   </div>
+  <details id="compare-picker" hidden>
+    <summary class="compare-toggle-btn">Comparar com</summary>
+    <div class="compare-options" role="group" aria-label="Edições para comparação"></div>
+  </details>
   <span id="compare-status" class="compare-status"></span>
 </div>
 

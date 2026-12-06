@@ -28,13 +28,11 @@
     },
     {
       "n": 7,
-      "texto": "E disse David para o Pontifice Abiathar, filho d’Aquimelec: <em>(a)</em> Chega-me cá o efod. <em>(b)</em> E Abiathar chegou o efod a David.",
-      "nota": "fn30_1"
+      "texto": "E disse David para o Pontifice Abiathar, filho d’Aquimelec: <sup data-nota=\"fn30_1\"><em>(a)</em></sup> Chega-me cá o efod. <sup data-nota=\"fn30_1_2\"><em>(b)</em></sup> E Abiathar chegou o efod a David."
     },
     {
       "n": 8,
-      "texto": "<em>(c)</em> E David consultou ao Senhor por estas palavras: Perseguirei eu a estes ladrõesinhos? e apanhal-los-hei eu, ou não? E o Senhor lhe respondeo: Persegue-os: porque indubitavelmente os apanharás, e tirar-lhes-has das mãos tudo o que elles levárão.",
-      "nota": "fn30_2"
+      "texto": "<sup data-nota=\"fn30_2\"><em>(c)</em></sup> E David consultou ao Senhor por estas palavras: Perseguirei eu a estes ladrõesinhos? e apanhal-los-hei eu, ou não? E o Senhor lhe respondeo: Persegue-os: porque indubitavelmente os apanharás, e tirar-lhes-has das mãos tudo o que elles levárão."
     },
     {
       "n": 9,
@@ -102,8 +100,7 @@
     },
     {
       "n": 25,
-      "texto": "<em>(d)</em> E isto he o que se ficou praticando des daquelle dia; e daqui se formou para o diante huma Regra certa em Israel, e como huma Lei que dura até hoje.",
-      "nota": "fn30_3"
+      "texto": "<sup data-nota=\"fn30_3\"><em>(d)</em></sup> E isto he o que se ficou praticando des daquelle dia; e daqui se formou para o diante huma Regra certa em Israel, e como huma Lei que dura até hoje."
     },
     {
       "n": 26,
@@ -133,7 +130,11 @@
   "notas": {
     "fn30_1": {
       "rotulo": "<em>(a) Chega-me cá o efod.</em>",
-      "texto": "Estas palavras, tomadas assim como soão, podem admittir dous sentidos. Hum o que lhe dá Calmet: <em>Chega-me cá o efod</em>, isto he, veste-mo. Outro que he o commum dos Interpretes, e que eu tenho por unicamente verdadeiro: <em>Chega-me cá o efod</em>, isto he, toma-o a meu respeito. Porque dado que o efod não fosse tão privativo dos Sacerdotes, que o não usassem tambem os que o não erão, como prova os exemplos de Samuel, I. Reg. II. 18., e de David, II. Reg. VI. 14. allegados por Calmet: isto se deve entender do efod ou Sobrepelliz de linho, que era commum aos Sacerdotes e Levitas; e não do efod de ouro, e jacinto, e purpura, que era proprio do Pontifice, e se chamava tambem <em>Superhumerale</em>, segundo o que fica notado no Capitulo XXIII. deste Livro, verso 9. Veja-se aqui Estio. Pereira.<br><em>(b) E Abiathar chegou o efod a David.</em> Isto he, tomou-o a seu respeito, segundo o que dissemos na precedente Nota. Pereira."
+      "texto": "Estas palavras, tomadas assim como soão, podem admittir dous sentidos. Hum o que lhe dá Calmet: <em>Chega-me cá o efod</em>, isto he, veste-mo. Outro que he o commum dos Interpretes, e que eu tenho por unicamente verdadeiro: <em>Chega-me cá o efod</em>, isto he, toma-o a meu respeito. Porque dado que o efod não fosse tão privativo dos Sacerdotes, que o não usassem tambem os que o não erão, como prova os exemplos de Samuel, I. Reg. II. 18., e de David, II. Reg. VI. 14. allegados por Calmet: isto se deve entender do efod ou Sobrepelliz de linho, que era commum aos Sacerdotes e Levitas; e não do efod de ouro, e jacinto, e purpura, que era proprio do Pontifice, e se chamava tambem <em>Superhumerale</em>, segundo o que fica notado no Capitulo XXIII. deste Livro, verso 9. Veja-se aqui Estio. Pereira."
+    },
+    "fn30_1_2": {
+      "rotulo": "<em>(b) E Abiathar chegou o efod a David.</em>",
+      "texto": "Isto he, tomou-o a seu respeito, segundo o que dissemos na precedente Nota. Pereira."
     },
     "fn30_2": {
       "rotulo": "<em>(c) E David consultou ao Senhor, &c.</em>",

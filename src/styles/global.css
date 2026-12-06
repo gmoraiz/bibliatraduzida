@@ -319,8 +319,7 @@ select {
   cursor: pointer;
 }
 
-/* ── Compare mode toggle ── */
-#compare-bar { display: none !important; }
+
 
 /* ── Nav ── */
 #nav {
@@ -406,38 +405,32 @@ select {
   margin-top: 0;
 }
 
-/* Compare select styled as a badge */
-select.compare-toggle-btn {
-  display: inline-block;
-  appearance: none;
-  -webkit-appearance: none;
-  -moz-appearance: none;
-  padding: 4px 26px 4px 10px;
-  background-color: #f6f7fb;
-  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='10' height='6' viewBox='0 0 10 6'%3E%3Cpath d='M0 0l5 6 5-6z' fill='%234d5568'/%3E%3C/svg%3E");
-  background-repeat: no-repeat;
-  background-position: right 8px center;
-  background-size: 8px 5px;
-  min-width: 100px;
-  field-sizing: content;
+#compare-picker {
+  margin: 6px 0;
 }
 
-select.compare-toggle-btn.active {
-  background-color: #e8edf9;
-  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='10' height='6' viewBox='0 0 10 6'%3E%3Cpath d='M0 0l5 6 5-6z' fill='%232f4f9d'/%3E%3C/svg%3E");
-  background-repeat: no-repeat;
-  background-position: right 8px center;
-  background-size: 8px 5px;
-  border-color: #6f85c9;
-  color: #2f4f9d;
+#compare-picker summary {
+  display: inline-flex;
+  list-style: none;
 }
 
-.compare-toggle-label {
-  display: inline-block;
+#compare-picker summary::-webkit-details-marker { display: none; }
+#compare-picker summary::after { content: '▾'; }
+#compare-picker[open] summary::after { content: '▴'; }
+
+.compare-options {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 2px 16px;
+  margin-top: 4px;
 }
 
-.compare-toggle-icon {
-  display: none;
+.compare-options label {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  padding: 3px 0;
+  cursor: pointer;
 }
 
 .ver-original-btn:hover,
@@ -447,19 +440,7 @@ select.compare-toggle-btn.active {
   text-decoration: none;
 }
 
-select.compare-toggle-btn:hover {
-  background-color: #efe6c4;
-  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='10' height='6' viewBox='0 0 10 6'%3E%3Cpath d='M0 0l5 6 5-6z' fill='%23493f34'/%3E%3C/svg%3E");
-  background-repeat: no-repeat;
-  background-position: right 8px center;
-  background-size: 8px 5px;
-}
 
-.compare-toggle-btn.disabled,
-.compare-toggle-btn:disabled {
-  opacity: 0.45;
-  cursor: not-allowed;
-}
 
 .compare-status {
   color: #888;
@@ -637,6 +618,26 @@ sup.fnref {
   position: relative;
 }
 
+sup.fn-inline {
+  margin: 0;
+  vertical-align: baseline;
+  font-size: inherit;
+}
+.fn-toggle {
+  padding: 0;
+  border: 0;
+  background: none;
+  color: inherit;
+  font: inherit;
+  cursor: pointer;
+}
+.fn-toggle:hover { text-decoration: underline; }
+.verse-margin {
+  display: block;
+  margin-top: .25em;
+  font-style: italic;
+}
+
 /* ── Inline footnote popup ── */
 .fn-popup {
   display: none;
@@ -649,8 +650,10 @@ sup.fnref {
   line-height: 1.6;
   width: 420px;
   max-width: 90vw;
+  max-height: 65vh;
+  overflow-y: auto;
   box-shadow: 2px 3px 8px rgba(0,0,0,0.18);
-  left: 0;
+  left: var(--note-left, 0);
   top: 1.4em;
   color: #111;
   text-align: left;
@@ -1249,32 +1252,7 @@ body.dark-mode .compare-toggle-btn {
   color: #c7d0e5;
 }
 
-body.dark-mode select.compare-toggle-btn {
-  background-color: #2a2f3b;
-  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='10' height='6' viewBox='0 0 10 6'%3E%3Cpath d='M0 0l5 6 5-6z' fill='%23c7d0e5'/%3E%3C/svg%3E");
-  background-repeat: no-repeat;
-  background-position: right 8px center;
-  background-size: 8px 5px;
-}
 
-body.dark-mode select.compare-toggle-btn.active {
-  background-color: #1e2d50;
-  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='10' height='6' viewBox='0 0 10 6'%3E%3Cpath d='M0 0l5 6 5-6z' fill='%23a0b8e8'/%3E%3C/svg%3E");
-  background-repeat: no-repeat;
-  background-position: right 8px center;
-  background-size: 8px 5px;
-  border-color: #4a68c0;
-  color: #a0b8e8;
-}
-
-body.dark-mode select.compare-toggle-btn:hover {
-  background-color: #5a4a24;
-  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='10' height='6' viewBox='0 0 10 6'%3E%3Cpath d='M0 0l5 6 5-6z' fill='%23e8d8a0'/%3E%3C/svg%3E");
-  background-repeat: no-repeat;
-  background-position: right 8px center;
-  background-size: 8px 5px;
-  border-color: #a0864b;
-}
 
 body.dark-mode .ver-original-btn:hover,
 body.dark-mode .compare-toggle-btn:hover {
@@ -1282,12 +1260,7 @@ body.dark-mode .compare-toggle-btn:hover {
   border-color: #a0864b;
 }
 
-body.dark-mode .compare-toggle-btn.disabled,
-body.dark-mode .compare-toggle-btn:disabled {
-  background: #2b313d;
-  border-color: #4d576d;
-  color: #9ba6bd;
-}
+
 
 body.dark-mode .compare-status,
 body.dark-mode .nav-row .dimmed {

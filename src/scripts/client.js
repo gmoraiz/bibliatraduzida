@@ -3,6 +3,10 @@
 //  Adapted from app.js - reads pageData embedded in page
 // ══════════════════════════════════════════════════════════════
 
+import { bindFootnotes, getChapterAssets, numberedNotes, renderChapterSummary, renderVerseHtml, versePlainText } from '../utils/render.js';
+
+import { addRemoveComparisonButton, configureComparisonPicker, parseComparison } from '../utils/comparison.js';
+
 const THEME_STORAGE_KEY = 'biblia:theme';
 const REVIEW_POPUP_STORAGE_KEY = 'biblia:hide-review-popup';
 const INSTALL_POPUP_STORAGE_KEY = 'biblia:hide-install-popup-until';
@@ -25,7 +29,7 @@ const pdfViewers = {
   modal: createPdfViewerState(),
 };
 
-let activePopup = null;
+
 let pdfModalHistoryActive = false;
 let ignoreNextModalPopstate = false;
 let pdfModalGesturesBound = false;
@@ -234,26 +238,6 @@ async function registerPwaServiceWorker() {
   }
 }
 
-// ── FOOTNOTE POPUPS ───────────────────────────────────────────
-
-function togglePopup(e, popupId) {
-  e.stopPropagation();
-  const popup = document.getElementById(popupId);
-  if (!popup) return;
-  if (activePopup && activePopup !== popup) activePopup.classList.remove('active');
-  popup.classList.toggle('active');
-  activePopup = popup.classList.contains('active') ? popup : null;
-}
-
-function closePopup(e) {
-  e.stopPropagation();
-  if (activePopup) { activePopup.classList.remove('active'); activePopup = null; }
-}
-
-document.addEventListener('click', () => {
-  if (activePopup) { activePopup.classList.remove('active'); activePopup = null; }
-});
-
 // ── VERSE CLICK ───────────────────────────────────────────────
 
 function highlightSelectedVerses(verseNumber) {
@@ -273,15 +257,11 @@ async function onVerseNumberClick(e, verseNumber) {
   // Update URL with verse via query string, preserving compare mode if active
   const url = new URL(window.location);
   url.searchParams.set('v', String(n));
-  if (compareMode && compareEditionIds.length > 0) {
-    const compareValue = compareEditionIds.length === 1 ? compareEditionIds[0] : 'all';
-    url.searchParams.set('compare', compareValue);
-  }
   window.history.replaceState(null, '', url.toString());
 
   // Share
   const verse = pageData.chapterData?.versiculos?.find(v => v && v.tipo !== 'bio' && Number(v.n) === n);
-  const text = verse?.texto?.trim() || '';
+  const text = versePlainText(verse);
   const bookTitle = pageData.bookTitulo || '';
   const ref = `${bookTitle} ${pageData.chapter}, ${n}`;
   const shareText = text ? `${ref} — ${text}` : ref;
@@ -299,8 +279,14 @@ async function onVerseNumberClick(e, verseNumber) {
 // ── EDITION SELECTOR ──────────────────────────────────────────
 
 function onEditionChange(editionId) {
-  if (!editionId || editionId === pageData.edition) return;
-  window.location.href = `/${editionId}/${pageData.book}/${pageData.chapter}/`;
+  const edition = pageData.editions.find(e => e.id === editionId);
+  if (!edition || editionId === pageData.edition) return;
+  const path = edition.hasBook ? `/${editionId}/${pageData.book}/${pageData.chapter}/` : edition.startUrl;
+  if (!path) return;
+  const url = new URL(path, window.location.href);
+  const ids = compareEditionIds.filter(id => id !== editionId);
+  if (ids.length) url.searchParams.set('compare', ids.join(','));
+  window.location.href = url.href;
 }
 
 // ── BOOK SELECTOR ─────────────────────────────────────────────
@@ -318,21 +304,6 @@ function closeBooksOverlay(e) {
 }
 
 // ── COMPARE MODE ──────────────────────────────────────────────
-
-function renderVerseHtml(item, notas, notaKeys, prefix) {
-  if (item.tipo === 'bio') {
-    return `<div class="bio"><div class="bio-title">${item.titulo}</div><p>${item.texto}</p></div>`;
-  }
-  let fnHtml = '';
-  if (item.nota && notas && notas[item.nota]) {
-    const nota = notas[item.nota];
-    const fnNum = notaKeys.indexOf(item.nota) + 1;
-    const popupId = `popup_${prefix}_${item.nota}`;
-    fnHtml = `<sup class="fnref" onclick="togglePopup(event,'${popupId}')">[${fnNum}]<span class="fn-popup" id="${popupId}"><button class="fn-close" onclick="closePopup(event)">✕</button><span class="fn-label">${nota.rotulo}</span> — <span>${nota.texto}</span></span></sup>`;
-  }
-  const vnumLabel = item.n === 0 ? '' : item.n;
-  return `<span class="vnum"><a href="#" onclick="onVerseNumberClick(event, ${item.n}); return false;" name="v${item.n}_${prefix}">${vnumLabel}</a></span>${item.texto}${fnHtml}`;
-}
 
 function getPanelIconByLabel(label) {
   return label === 'Ver no Wikisource' ? '🔗' : '📄';
@@ -354,25 +325,15 @@ function renderCompareGrid(ch1, bookDir1, compareEntries) {
 
   const currentEdition = (pageData.editions || []).find(e => e.id === pageData.edition);
 
-  const makeHeaderCell = (ed, ch, bookDir, isLastCompare = false) => {
+  const makeHeaderCell = (ed, ch, bookDir) => {
     const div = document.createElement('div');
     div.className = 'cg-cell cg-header-cell';
     if (!ch) {
       div.innerHTML = `<div class="cg-edition-label">${ed?.edicao || ''}</div><div class="cg-summary-text compare-unavailable">Não disponível nesta edição</div>`;
       return div;
     }
-    const chapterSummary = typeof ch.sumario === 'string' ? ch.sumario : '';
-    let cgSumarioNotaHtml = '';
-    if (ch.sumarioNota && ch.notas && ch.notas[ch.sumarioNota]) {
-      const snNota = ch.notas[ch.sumarioNota];
-      const snPopupId = `popup_cg_${ed?.id || 'main'}_${ch.num}_sumarioNota`;
-      cgSumarioNotaHtml = `<sup class="fnref" onclick="togglePopup(event,'${snPopupId}')">(*)` +
-        `<span class="fn-popup" id="${snPopupId}"><button class="fn-close" onclick="closePopup(event)">✕</button>` +
-        `<span class="fn-label">${snNota.rotulo}</span> — <span>${snNota.texto}</span></span></sup>`;
-    }
-    const pdfUrl = bookDir ? `/${bookDir}/${ch.num}.pdf` : null;
-    const pdfOldUrl = bookDir ? `/${bookDir.replace('/figueiredo/', '/figueiredo-original/')}/${ch.num}.pdf` : null;
-    const hasPdf = bookDir ? bookDir.includes('/figueiredo/') : false;
+    const chapterSummary = renderChapterSummary(ch, `cg_${ed?.id || 'main'}_${ch.num}`);
+    const { hasPdf, pdfUrl, pdfOldUrl } = getChapterAssets(`/${bookDir}`, ch.num);
     let buttonsHtml = '';
     if (ch.link) {
       buttonsHtml += `<button class="ver-original-btn" onclick="openPdfPanel('${ch.link}', 'Ver no Wikisource', 'link')">Ver no Wikisource</button>`;
@@ -381,19 +342,17 @@ function renderCompareGrid(ch1, bookDir1, compareEntries) {
       buttonsHtml += `<button class="ver-original-btn" onclick="openPdfPanel('${pdfUrl}', 'Ver PDF 1950', 'recent')">Ver PDF 1950</button>`;
       buttonsHtml += `<button class="ver-original-btn" onclick="openPdfPanel('${pdfOldUrl}', 'Ver PDF original', 'original')">Ver PDF original</button>`;
     }
-    if (isLastCompare) {
-      buttonsHtml += `<button class="ver-original-btn compare-undo-btn" onclick="onCompareSelectChange('')" title="Desfazer comparação">✕ Desfazer comparação</button>`;
-    }
     const actionsHtml = buttonsHtml ? `<div class="chapter-header-actions">${buttonsHtml}</div>` : '';
-    div.innerHTML = `<div class="cg-edition-label">${ed?.edicao || ''}</div><div class="cg-chapter-title">Capítulo ${ch.num}</div><div class="cg-summary-text">${chapterSummary}${cgSumarioNotaHtml}</div>${actionsHtml}`;
+    div.innerHTML = `<div class="cg-edition-label">${ed?.edicao || ''}</div><div class="cg-chapter-title">Capítulo ${ch.num}</div><div class="cg-summary-text">${chapterSummary}</div>${actionsHtml}`;
     return div;
   };
 
   grid.appendChild(makeHeaderCell(currentEdition, ch1, bookDir1));
-  for (let i = 0; i < compareEntries.length; i++) {
-    const entry = compareEntries[i];
+  for (const entry of compareEntries) {
     const ed = (pageData.editions || []).find(e => e.id === entry.editionId);
-    grid.appendChild(makeHeaderCell(ed, entry.ch, entry.bookDir, i === compareEntries.length - 1));
+    const header = makeHeaderCell(ed, entry.ch, entry.bookDir);
+    addRemoveComparisonButton(header, ed, removeComparison);
+    grid.appendChild(header);
   }
 
   const rule = document.createElement('div');
@@ -403,11 +362,7 @@ function renderCompareGrid(ch1, bookDir1, compareEntries) {
   const allVersesList = [ch1, ...compareEntries.map(e => e.ch)].map(ch =>
     ch ? ch.versiculos.filter(i => i.tipo !== 'bio') : []
   );
-  const allNotaKeys = [ch1, ...compareEntries.map(e => e.ch)].map(ch =>
-    ch?.notas
-      ? ch.versiculos.map(v => v.nota).filter((k, i, arr) => k && ch.notas[k] && arr.indexOf(k) === i)
-      : []
-  );
+  const allNotaKeys = [ch1, ...compareEntries.map(e => e.ch)].map(numberedNotes);
   const allBios = [ch1, ...compareEntries.map(e => e.ch)].map(ch =>
     ch ? ch.versiculos.filter(i => i.tipo === 'bio') : []
   );
@@ -424,7 +379,7 @@ function renderCompareGrid(ch1, bookDir1, compareEntries) {
       const cell = document.createElement('div');
       cell.className = 'cg-cell';
       if (item) {
-        cell.innerHTML = `<p class="verse compare-verse" data-v="${item.n}">${renderVerseHtml(item, notas, notaKeys, `cg${col + 1}`)}</p>`;
+        cell.innerHTML = `<p class="verse compare-verse" data-v="${item.n}">${renderVerseHtml(item, notas, notaKeys, `cg${col + 1}`, true)}</p>`;
       }
       grid.appendChild(cell);
     }
@@ -448,21 +403,20 @@ function renderCompareGrid(ch1, bookDir1, compareEntries) {
   }
 }
 
-let compareMode = false;
 let compareEditionIds = [];
+let syncComparisonPicker;
 
 async function loadCompareChapter() {
   const grid = document.getElementById('compare-grid');
-  const status = document.getElementById('compare-status');
   if (!grid) return;
-  if (status) status.textContent = '';
 
   grid.innerHTML = '<p class="loading-msg" style="grid-column:1/-1">Carregando…</p>';
 
   const ch1 = pageData.chapterData;
   const bookDir1 = pageData.bookDir;
 
-  const compareEntries = await Promise.all(compareEditionIds.map(async (compareEdId) => {
+  const selection = compareEditionIds;
+  const compareEntries = await Promise.all(selection.map(async (compareEdId) => {
     const ed = (pageData.editions || []).find(e => e.id === compareEdId);
     if (!ed) return { editionId: compareEdId, ch: null, bookDir: null, error: 'Edição não encontrada' };
 
@@ -477,50 +431,40 @@ async function loadCompareChapter() {
     }
   }));
 
+  if (selection !== compareEditionIds) return;
   renderCompareGrid(ch1, bookDir1, compareEntries);
+  highlightSelectedVerses(parseInt(new URL(window.location.href).searchParams.get('v'), 10));
 }
 
-function onCompareSelectChange(value) {
+function removeComparison(id) {
+  setComparison(compareEditionIds.filter(selected => selected !== id));
+  document.querySelector('#compare-picker summary')?.focus({ preventScroll: true });
+}
+
+function setComparison(ids) {
+  compareEditionIds = ids;
+  syncComparisonPicker(ids);
   const area = document.getElementById('main-area');
-  const wrapper = document.getElementById('content-wrapper');
-  if (!area) return;
+  area.classList.toggle('compare', ids.length > 0);
+  area.classList.toggle('single', ids.length === 0);
+  document.getElementById('content-wrapper').classList.toggle('compare-all', ids.length > 1);
 
-  if (!value) {
-    compareMode = false;
-    compareEditionIds = [];
-    area.classList.replace('compare', 'single') || (area.classList.remove('compare'), area.classList.add('single'));
-    if (wrapper) wrapper.classList.remove('compare-all');
-    const grid = document.getElementById('compare-grid');
-    if (grid) grid.innerHTML = '';
-    const cc = document.getElementById('content-compare');
-    if (cc) cc.innerHTML = '';
-    // reset compare select
-    const sel = document.getElementById('compare-select');
-    if (sel) sel.value = '';
-    return;
+  const updateUrl = target => {
+    if (ids.length) target.searchParams.set('compare', ids.join(','));
+    else target.searchParams.delete('compare');
+  };
+  const url = new URL(window.location.href);
+  updateUrl(url);
+  window.history.replaceState(window.history.state, '', url.href);
+  const links = document.querySelectorAll('#nav a[href^="/"], #bottomnav a[href^="/"], #book-selector a[href^="/"]');
+  for (const link of links) {
+    const target = new URL(link.href);
+    updateUrl(target);
+    link.href = target.pathname + target.search;
   }
 
-  let newIds;
-  const otherEditions = (pageData.editions || []).filter(e => e.id !== pageData.edition);
-  if (value === 'all') {
-    newIds = otherEditions.map(e => e.id);
-    if (wrapper) wrapper.classList.add('compare-all');
-  } else {
-    newIds = [value];
-    if (wrapper) wrapper.classList.remove('compare-all');
-  }
-
-  compareMode = true;
-  compareEditionIds = newIds;
-  area.classList.replace('single', 'compare') || (area.classList.remove('single'), area.classList.add('compare'));
-  loadCompareChapter();
-}
-
-function onCompareEditionChange(editionId) {
-  if (!editionId) return;
-  compareEditionIds = [editionId];
-  compareMode = true;
-  loadCompareChapter();
+  if (ids.length) return loadCompareChapter();
+  document.getElementById('compare-grid').replaceChildren();
 }
 
 // ── PDF VIEWER STATE ──────────────────────────────────────────
@@ -935,7 +879,7 @@ window.addEventListener('popstate', () => {
  */
 function initPdfFallback() {
   if (!pageData.isPdfFallback) return;
-  const activeUrl = pageData.pdfUrl;
+  const activeUrl = pageData.edition === 'figueiredo-original' ? pageData.pdfOldUrl : pageData.pdfUrl;
   if (window.innerWidth < 768) {
     const frame = document.getElementById('chapter-pdf-fallback-frame');
     const toolbar = document.getElementById('chapter-pdf-toolbar');
@@ -973,12 +917,9 @@ window.toggleDarkMode = toggleDarkMode;
 window.openBooks = openBooks;
 window.closeBooks = closeBooks;
 window.closeBooksOverlay = closeBooksOverlay;
-window.togglePopup = togglePopup;
-window.closePopup = closePopup;
 window.onVerseNumberClick = onVerseNumberClick;
 window.onEditionChange = onEditionChange;
-window.onCompareSelectChange = onCompareSelectChange;
-window.onCompareEditionChange = onCompareEditionChange;
+
 window.openPdfPanel = openPdfPanel;
 window.closePdfPanel = closePdfPanel;
 window.openPdfModal = openPdfModal;
@@ -1024,100 +965,22 @@ function initFabScrollBehavior() {
 
 // ── VERSE SCROLL SUPPORT ───────────────────────────────────────
 
-function scrollToVerse(verseNumber, waitForComparison = false) {
-  if (!verseNumber || !Number.isFinite(verseNumber) || verseNumber <= 0) return false;
-  const selector = `#content .verse[data-v="${verseNumber}"]`;
-  const verseEl = document.querySelector(selector);
-  if (!verseEl) return false;
-  
-  highlightSelectedVerses(verseNumber);
-  
-  // Se waitForComparison, usa uma estratégia mais inteligente
-  if (waitForComparison) {
-    const grid = document.getElementById('compare-grid');
-    if (grid) {
-      const attemptScrollWhenReady = () => {
-        const el = document.querySelector(selector);
-        if (el && el.offsetParent !== null) {
-          el.scrollIntoView({ behavior: 'smooth', block: 'start' });
-          return true;
-        }
-        return false;
-      };
-      
-      // Se o grid já tem conteúdo, scrolla imediatamente
-      if (grid.innerHTML.length > 0 && grid.querySelector('.verse')) {
-        attemptScrollWhenReady();
-        return true;
-      }
-      
-      // Caso contrário, observa mudanças no grid
-      const observer = new MutationObserver(() => {
-        if (grid.querySelector('.verse') && attemptScrollWhenReady()) {
-          observer.disconnect();
-        }
-      });
-      
-      observer.observe(grid, { childList: true, subtree: true });
-      
-      // Timeout de segurança: se não conseguir em 3s, tenta de qualquer jeito
-      setTimeout(() => {
-        observer.disconnect();
-        attemptScrollWhenReady();
-      }, 3000);
-      
-      return true;
-    }
-  }
-  
-  // Scroll normal com retry: tenta múltiplas vezes para garantir que funcione
-  const attemptScroll = (delay) => {
-    setTimeout(() => {
-      const el = document.querySelector(selector);
-      if (el && el.offsetParent !== null) {
-        el.scrollIntoView({ behavior: 'smooth', block: 'start' });
-      }
-    }, delay);
-  };
-  
-  // Tenta scroll com delays crescentes
-  attemptScroll(100);    // Primeiro render
-  attemptScroll(500);    // Layout reflow
-  attemptScroll(1200);   // Comparação típica (com cache)
-  attemptScroll(2000);   // Comparação lenta (rede)
-  return true;
-}
-
-function initVerseAndCompareFromUrl() {
+async function initVerseAndCompareFromUrl() {
   const params = new URLSearchParams(window.location.search);
-  
-  const verseParam = params.get('v');
-  const compareParam = params.get('compare');
-  
-  // Se tem comparação, ativa PRIMEIRO
-  if (compareParam) {
-    const select = document.getElementById('compare-select');
-    if (select && select.querySelector(`option[value="${compareParam}"]`)) {
-      select.value = compareParam;
-      onCompareSelectChange(compareParam);
-      
-      // Faz scroll para versículo após ativar comparação (com flag para esperar render)
-      if (verseParam) {
-        const verseNum = parseInt(verseParam, 10);
-        if (Number.isFinite(verseNum) && verseNum > 0) {
-          scrollToVerse(verseNum, true);  // Passa true para waitForComparison
-        }
-      }
-      return;
-    }
+  const picker = document.getElementById('compare-picker');
+  if (picker) {
+    const editions = pageData.editions.filter(edition => edition.id !== pageData.edition);
+    syncComparisonPicker = configureComparisonPicker(picker, editions, setComparison);
+    if (params.has('compare')) await setComparison(parseComparison(params.get('compare'), editions));
   }
-  
-  // Se não tem comparação, apenas faz scroll para versículo
-  if (verseParam) {
-    const verseNum = parseInt(verseParam, 10);
-    if (Number.isFinite(verseNum) && verseNum > 0) {
-      scrollToVerse(verseNum);
-    }
+
+  const verse = parseInt(params.get('v'), 10);
+  if (!Number.isFinite(verse) || verse <= 0) return;
+  const container = compareEditionIds.length ? '#compare-grid' : '#content';
+  const element = document.querySelector(`${container} .verse[data-v="${verse}"]`);
+  if (element) {
+    highlightSelectedVerses(verse);
+    element.scrollIntoView({ behavior: 'smooth', block: 'start' });
   }
 }
 
@@ -1125,6 +988,7 @@ function initVerseAndCompareFromUrl() {
 // dev mode (Vite pode executar módulos antes de DOMContentLoaded).
 
 function runInit() {
+  bindFootnotes();
   try { initTheme(); } catch (_) {}
   try { initFabScrollBehavior(); } catch (_) {}
   try { initReviewPopup(); } catch (_) {}

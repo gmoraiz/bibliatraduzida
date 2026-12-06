@@ -5,12 +5,12 @@
     {
       "n": 1,
       "texto": "Falecido Samuel, todo o Israel se juntou a chorallo, e elle foi enterrado na sua propria casa em Ramatha. Então se retirou David para o deserto de Faran.",
-      "nota": "fn25_1"
+      "margem": "Anno ant. de Chr. 1077."
     },
     {
       "n": 2,
       "texto": "Ora no deserto de Maon havia hum homem, que tinha as suas possessões no Carmelo, e era muito rico; porque tinha tres mil ovelhas, e mil cabras. Succedeo ir este fazer a tosquia do seu gado ao Carmelo.",
-      "nota": "fn25_2"
+      "margem": "Anno do M. 2947. antes de J. C. 1057."
     },
     {
       "n": 3,
@@ -70,8 +70,7 @@
     },
     {
       "n": 17,
-      "texto": "Por tanto considera nisto, e vê o que deves fazer: porque o mal está de todo decretado contra teu marido, e contra a tua casa: <em>(a)</em> e elle he hum filho de Belial, de maneira que ninguem he ousado a fallar-lhe.",
-      "nota": "fn25_3"
+      "texto": "Por tanto considera nisto, e vê o que deves fazer: porque o mal está de todo decretado contra teu marido, e contra a tua casa: <sup data-nota=\"fn25_3\"><em>(a)</em></sup> e elle he hum filho de Belial, de maneira que ninguem he ousado a fallar-lhe."
     },
     {
       "n": 18,
@@ -91,8 +90,7 @@
     },
     {
       "n": 22,
-      "texto": "Deos trate com todo o seu rigor <em>(b)</em> os inimigos de David, se eu até á manhã deixar viva cousa que seja delle <em>(c)</em> ainda a hum dos que ourinão á parede.",
-      "nota": "fn25_4"
+      "texto": "Deos trate com todo o seu rigor <sup data-nota=\"fn25_4\"><em>(b)</em></sup> os inimigos de David, se eu até á manhã deixar viva cousa que seja delle <sup data-nota=\"fn25_4_2\"><em>(c)</em></sup> ainda a hum dos que ourinão á parede."
     },
     {
       "n": 23,
@@ -180,26 +178,21 @@
     },
     {
       "n": 44,
-      "texto": "Saul porém <em>(d)</em> tinha dado Micol sua filha, e mulher de David, a Falti filho de Lais, que era de Gallion.",
-      "nota": "fn25_5"
+      "texto": "Saul porém <sup data-nota=\"fn25_5\"><em>(d)</em></sup> tinha dado Micol sua filha, e mulher de David, a Falti filho de Lais, que era de Gallion."
     }
   ],
   "notas": {
-    "fn25_1": {
-      "rotulo": "À margem",
-      "texto": "Anno ant. de Chr. 1077."
-    },
-    "fn25_2": {
-      "rotulo": "À margem",
-      "texto": "Anno do M. 2947. antes de J. C. 1057."
-    },
     "fn25_3": {
       "rotulo": "<em>(a) E elle he hum filho de Belial.</em>",
       "texto": "Isto he, como diz o Hebreo, hum homem muito máo: ou como vertem os Setenta, hum homem pestilente. Nós diremos, <em>hum homem do diabo</em>. Pereira."
     },
     "fn25_4": {
       "rotulo": "<em>(b) Os inimigos de David, &c.</em>",
-      "texto": "Parece incoherente este juramento de David. Pois que mal era para David, que Deos tratasse severamente os seus Inimigos? Com effeito alguns exemplares dos Setenta dizem aqui: <em>Deos trate com todo o seu rigor a David</em>, porém o Hebreo, e o Caldeo estão pela Vulgata, e assim mesmo outros Exemplares dos Setenta. Daqui conclue Calmet com Manoel de Sá, Estio, Malvenda, e Menoquio, que por esta expressão deseja David verdadeiramente para si todos os males, se elle se não vinga de Nabal: mas que em lugar de se nomear a si, nomea a seus inimigos, ou por perturbação de animo, ou para mitigar á imprecação, ou para evitar máos presagios. Todos porém assentão contra Theodoreto, que David peccára gravemente em jurar nesta fórma, pelas razões que por si estão patentes. Pereira.<br><em>(b) Ainda a hum dos que ourinão á parede.</em> Fórmula proverbial e hyperbolica dos Hebreos, que veremos repetida adiante no verso 34. e III. Reg. XIV. 10. e III. Reg. XXI. 21. por perifrase do cão. Que isso quer dizer a palavra <em>masthim</em>, que aqui traz o Hebreo, donde vem, que não só em Castelhano, mas tambem em Portuguez, se chama assim o cão do gado. <em>Valerosos mastins</em>, diz Sousa na Vida de D. Fr. Bartholomeu dos Martyres. Vejão-se aqui Mariana, e Malvenda. Bochart com alguns Rabbinos vai por outro caminho, querendo que David só jurasse matar todos os machos, que são os que elle entende debaixo do nome <em>mingentem ad parietem</em>, porque só os machos ourinão á parede. Mas a primeira exposição he a commua dos Interpretes; a saber: de Caetano, Vatablo, Estio, Sanches, del-Rio, e os mais que costumo citar. Pereira."
+      "texto": "Parece incoherente este juramento de David. Pois que mal era para David, que Deos tratasse severamente os seus Inimigos? Com effeito alguns exemplares dos Setenta dizem aqui: <em>Deos trate com todo o seu rigor a David</em>, porém o Hebreo, e o Caldeo estão pela Vulgata, e assim mesmo outros Exemplares dos Setenta. Daqui conclue Calmet com Manoel de Sá, Estio, Malvenda, e Menoquio, que por esta expressão deseja David verdadeiramente para si todos os males, se elle se não vinga de Nabal: mas que em lugar de se nomear a si, nomea a seus inimigos, ou por perturbação de animo, ou para mitigar á imprecação, ou para evitar máos presagios. Todos porém assentão contra Theodoreto, que David peccára gravemente em jurar nesta fórma, pelas razões que por si estão patentes. Pereira."
+    },
+    "fn25_4_2": {
+      "rotulo": "<em>(b) Ainda a hum dos que ourinão á parede.</em>",
+      "texto": "Fórmula proverbial e hyperbolica dos Hebreos, que veremos repetida adiante no verso 34. e III. Reg. XIV. 10. e III. Reg. XXI. 21. por perifrase do cão. Que isso quer dizer a palavra <em>masthim</em>, que aqui traz o Hebreo, donde vem, que não só em Castelhano, mas tambem em Portuguez, se chama assim o cão do gado. <em>Valerosos mastins</em>, diz Sousa na Vida de D. Fr. Bartholomeu dos Martyres. Vejão-se aqui Mariana, e Malvenda. Bochart com alguns Rabbinos vai por outro caminho, querendo que David só jurasse matar todos os machos, que são os que elle entende debaixo do nome <em>mingentem ad parietem</em>, porque só os machos ourinão á parede. Mas a primeira exposição he a commua dos Interpretes; a saber: de Caetano, Vatablo, Estio, Sanches, del-Rio, e os mais que costumo citar. Pereira."
     },
     "fn25_5": {
       "rotulo": "<em>(d) Tinha dado Micol sua filha, &c.</em>",

@@ -5,7 +5,7 @@
     {
       "n": 1,
       "texto": "Por este tempo fugio David de Naioth, que he ao pé de Ramatha, e veio fallar a Jonathas, dizendo: Que fiz eu? que maldade he a minha? e que peccado commetti contra teu pai, que anda buscando como me tirará a vida?",
-      "nota": "fn20_1"
+      "margem": "Anno do M. 2944. antes de J. C. 1060."
     },
     {
       "n": 2,
@@ -13,8 +13,7 @@
     },
     {
       "n": 3,
-      "texto": "E novamente o jurou a David. Mas David lhe disse: Teu pai sabe muito bem, que eu te cahi em graça: e assim dirá lá comsigo: Não o saiba Jonathas, para que se não entristeça. Porque eu te juro pelo Senhor, e te juro pela minha vida, <em>(a)</em> que não ha senão hum degráo (por assim dizer) entre a minha vida, e a minha morte.",
-      "nota": "fn20_2"
+      "texto": "E novamente o jurou a David. Mas David lhe disse: Teu pai sabe muito bem, que eu te cahi em graça: e assim dirá lá comsigo: Não o saiba Jonathas, para que se não entristeça. Porque eu te juro pelo Senhor, e te juro pela minha vida, <sup data-nota=\"fn20_2\"><em>(a)</em></sup> que não ha senão hum degráo (por assim dizer) entre a minha vida, e a minha morte."
     },
     {
       "n": 4,
@@ -34,8 +33,7 @@
     },
     {
       "n": 8,
-      "texto": "Faze pois esta graça ao teu servo, já que quizeste que eu teu servo fizesse comtigo <em>(b)</em> concerto d’amizade no Senhor. Mas se eu tenho alguma culpa, tira-me tu mesmo a vida; e não me obrigues a apparecer diante de teu pai.",
-      "nota": "fn20_3"
+      "texto": "Faze pois esta graça ao teu servo, já que quizeste que eu teu servo fizesse comtigo <sup data-nota=\"fn20_3\"><em>(b)</em></sup> concerto d’amizade no Senhor. Mas se eu tenho alguma culpa, tira-me tu mesmo a vida; e não me obrigues a apparecer diante de teu pai."
     },
     {
       "n": 9,
@@ -55,8 +53,7 @@
     },
     {
       "n": 13,
-      "texto": "o Senhor trate a Jonathas com toda a sua severidade. Mas se a má vontade de meu pai continuar todavia contra ti, eu te avisarei disso, e te deixarei ir em paz: e o Senhor seja comigo, <em>(c)</em> como foi com meu pai.",
-      "nota": "fn20_4"
+      "texto": "o Senhor trate a Jonathas com toda a sua severidade. Mas se a má vontade de meu pai continuar todavia contra ti, eu te avisarei disso, e te deixarei ir em paz: e o Senhor seja comigo, <sup data-nota=\"fn20_4\"><em>(c)</em></sup> como foi com meu pai."
     },
     {
       "n": 14,
@@ -64,8 +61,7 @@
     },
     {
       "n": 15,
-      "texto": "não cessarás nunca d’usar de compaixão com a minha casa, quando o Senhor tiver arrancado todos os inimigos de David hum por hum: <em>(d)</em> tire o Senhor a Jonathas de sua casa, e vingue-se dos inimigos de David.",
-      "nota": "fn20_5"
+      "texto": "não cessarás nunca d’usar de compaixão com a minha casa, quando o Senhor tiver arrancado todos os inimigos de David hum por hum: <sup data-nota=\"fn20_5\"><em>(d)</em></sup> tire o Senhor a Jonathas de sua casa, e vingue-se dos inimigos de David."
     },
     {
       "n": 16,
@@ -105,13 +101,11 @@
     },
     {
       "n": 25,
-      "texto": "E tendo-se assentado, segundo o costume, na sua cadeira, que estava junto á parede, <em>(e)</em> levantou-se Jonathas, e Abner se assentou ao lado de Saul, e o lugar de David appareceo vasio.",
-      "nota": "fn20_6"
+      "texto": "E tendo-se assentado, segundo o costume, na sua cadeira, que estava junto á parede, <sup data-nota=\"fn20_6\"><em>(e)</em></sup> levantou-se Jonathas, e Abner se assentou ao lado de Saul, e o lugar de David appareceo vasio."
     },
     {
       "n": 26,
-      "texto": "Naquelle primeiro dia não disse Saul nada; porque creo que talvez David <em>(f)</em> se não tivesse achado limpo, nem pacificado.",
-      "nota": "fn20_7"
+      "texto": "Naquelle primeiro dia não disse Saul nada; porque creo que talvez David <sup data-nota=\"fn20_7\"><em>(f)</em></sup> se não tivesse achado limpo, nem pacificado."
     },
     {
       "n": 27,
@@ -127,8 +121,7 @@
     },
     {
       "n": 30,
-      "texto": "Então Saul irado contra Jonathas, lhe disse: <em>(g)</em> Filho de má mulher, tu cuidas que eu não sei que amas ao filho d’Isai, para confusão tua, e para vergonha da tua infame mãi?",
-      "nota": "fn20_8"
+      "texto": "Então Saul irado contra Jonathas, lhe disse: <sup data-nota=\"fn20_8\"><em>(g)</em></sup> Filho de má mulher, tu cuidas que eu não sei que amas ao filho d’Isai, para confusão tua, e para vergonha da tua infame mãi?"
     },
     {
       "n": 31,
@@ -176,8 +169,7 @@
     },
     {
       "n": 42,
-      "texto": "E disse Jonathas a David: Vai-te em paz. <em>(h)</em> Tudo o que nós jurámos ambos em nome do Senhor, dizendo: O Senhor seja para sempre testemunha entre ti, e eu, entre a tua geração, e a minha geração.",
-      "nota": "fn20_9"
+      "texto": "E disse Jonathas a David: Vai-te em paz. <sup data-nota=\"fn20_9\"><em>(h)</em></sup> Tudo o que nós jurámos ambos em nome do Senhor, dizendo: O Senhor seja para sempre testemunha entre ti, e eu, entre a tua geração, e a minha geração."
     },
     {
       "n": 43,
@@ -185,10 +177,6 @@
     }
   ],
   "notas": {
-    "fn20_1": {
-      "rotulo": "À margem",
-      "texto": "Anno do M. 2944. antes de J. C. 1060."
-    },
     "fn20_2": {
       "rotulo": "<em>(a) Que não ha senão hum degráo, &c.</em>",
       "texto": "Ou, <em>senão hum passo</em>, como do Hebreo, e Caldeo traduzem outros. Saci, e de Carrieres, <em>senão hum ponto</em>. De qualquer modo que se verta, he esta huma hyperbole elegantissima, que mostra bem a proximidade, e certeza da ultima ruina. O parenthesis (<em>por assim dizer</em>) he do Interprete Latino. Pereira."

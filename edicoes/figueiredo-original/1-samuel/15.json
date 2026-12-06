@@ -24,8 +24,7 @@
     },
     {
       "n": 6,
-      "texto": "<em>(a)</em> e disse aos Cinéos: Ide-vos, retirai-vos, separai-vos dos Amalecitas: não succeda que eu vos involva com elles. Porque vós usastes de misericordia com todos os filhos d’Israel, quando elles vinhão do Egypto. Retirárão-se pois os Cinéos do meio dos Amalecitas.",
-      "nota": "fn15_1"
+      "texto": "<sup data-nota=\"fn15_1\"><em>(a)</em></sup> e disse aos Cinéos: Ide-vos, retirai-vos, separai-vos dos Amalecitas: não succeda que eu vos involva com elles. Porque vós usastes de misericordia com todos os filhos d’Israel, quando elles vinhão do Egypto. Retirárão-se pois os Cinéos do meio dos Amalecitas."
     },
     {
       "n": 7,
@@ -37,8 +36,7 @@
     },
     {
       "n": 9,
-      "texto": "Mas Saul, e o Povo perdoárão a Agag, e ao melhor dos rebanhos d’ovelhas, e de vacadas, <em>(b)</em> e aos vestidos, e carneiros, e geralmente a tudo o que era de preço; e não o quizerão destruir: mas tudo o que houve de vil, e desprezivel, isso destruírão.",
-      "nota": "fn15_2"
+      "texto": "Mas Saul, e o Povo perdoárão a Agag, e ao melhor dos rebanhos d’ovelhas, e de vacadas, <sup data-nota=\"fn15_2\"><em>(b)</em></sup> e aos vestidos, e carneiros, e geralmente a tudo o que era de preço; e não o quizerão destruir: mas tudo o que houve de vil, e desprezivel, isso destruírão."
     },
     {
       "n": 10,
@@ -50,8 +48,7 @@
     },
     {
       "n": 12,
-      "texto": "E tendo-se levantado Samuel antes de dia, para ir ter com Saul pela manhã, vierão-lhe dizer, que Saul tinha ido ao Carmelo, onde levantára hum arco triunfal; e que tendo voltado de lá, tinha passado, e descido a Galgala. <em>(c)</em> Veio pois Samuel em busca de Saul, e Saul estava offerecendo ao Senhor hum holocausto das primicias da preza, que tinha trazido d’Amalec.",
-      "nota": "fn15_3"
+      "texto": "E tendo-se levantado Samuel antes de dia, para ir ter com Saul pela manhã, vierão-lhe dizer, que Saul tinha ido ao Carmelo, onde levantára hum arco triunfal; e que tendo voltado de lá, tinha passado, e descido a Galgala. <sup data-nota=\"fn15_3\"><em>(c)</em></sup> Veio pois Samuel em busca de Saul, e Saul estava offerecendo ao Senhor hum holocausto das primicias da preza, que tinha trazido d’Amalec."
     },
     {
       "n": 13,
@@ -123,8 +120,7 @@
     },
     {
       "n": 30,
-      "texto": "E Saul lhe disse: <em>(d)</em> Pequei; mas honra-me nesta occasião diante dos Anciãos do meu Povo, e diante d’Israel, e volta comigo, para eu adorar o Senhor teu Deos.",
-      "nota": "fn15_4"
+      "texto": "E Saul lhe disse: <sup data-nota=\"fn15_4\"><em>(d)</em></sup> Pequei; mas honra-me nesta occasião diante dos Anciãos do meu Povo, e diante d’Israel, e volta comigo, para eu adorar o Senhor teu Deos."
     },
     {
       "n": 31,
@@ -132,13 +128,11 @@
     },
     {
       "n": 32,
-      "texto": "Então disse Samuel: Trazei-me cá a Agag Rei d’Amalec. E foi-lhe presentado Agag, que era mui gordo, todo tremendo. E Agag disse: <em>(e)</em> Assim me separa a morte amarga?",
-      "nota": "fn15_5"
+      "texto": "Então disse Samuel: Trazei-me cá a Agag Rei d’Amalec. E foi-lhe presentado Agag, que era mui gordo, todo tremendo. E Agag disse: <sup data-nota=\"fn15_5\"><em>(e)</em></sup> Assim me separa a morte amarga?"
     },
     {
       "n": 33,
-      "texto": "E Samuel lhe disse: Assim como a tua espada tirou os filhos a tantas mãis, assim perderá tua mãi os seus filhos. <em>(f)</em> E Samuel o dividio em quartos diante do Senhor em Galgala.",
-      "nota": "fn15_6"
+      "texto": "E Samuel lhe disse: Assim como a tua espada tirou os filhos a tantas mãis, assim perderá tua mãi os seus filhos. <sup data-nota=\"fn15_6\"><em>(f)</em></sup> E Samuel o dividio em quartos diante do Senhor em Galgala."
     },
     {
       "n": 34,
@@ -146,8 +140,7 @@
     },
     {
       "n": 35,
-      "texto": "Desde então <em>(g)</em> não vio Samuel mais a Saul até o dia da sua morte: <em>(h)</em> porém Samuel chorava a Saul, porque o Senhor se tinha arrependido de o ter feito Rei sobre Israel.",
-      "nota": "fn15_7"
+      "texto": "Desde então <sup data-nota=\"fn15_7\"><em>(g)</em></sup> não vio Samuel mais a Saul até o dia da sua morte: <sup data-nota=\"fn15_7_2\"><em>(h)</em></sup> porém Samuel chorava a Saul, porque o Senhor se tinha arrependido de o ter feito Rei sobre Israel."
     }
   ],
   "notas": {
@@ -177,7 +170,11 @@
     },
     "fn15_7": {
       "rotulo": "<em>(g) Não vio Samuel mais a Saul.</em>",
-      "texto": "Em contrario se diz adiante no Capitulo XIX. verso 24. que Saul com outros profetára diante de Samuel. Responde-se, que o que daqui se deve colligir, he que no presente lugar o verbo <em>ver</em> se deve tomar na significação de <em>visitar</em>, como I. Reg. XX. 29., e IV. Reg. XIV. 8. Estio.<br><em>(h) Porém Samuel chorava a Saul.</em> Chorava-o, não para mudar a sentença do Senhor, que elle sabia que era immutavel; mas chorava-o com huma commiseração humana. Estio."
+      "texto": "Em contrario se diz adiante no Capitulo XIX. verso 24. que Saul com outros profetára diante de Samuel. Responde-se, que o que daqui se deve colligir, he que no presente lugar o verbo <em>ver</em> se deve tomar na significação de <em>visitar</em>, como I. Reg. XX. 29., e IV. Reg. XIV. 8. Estio."
+    },
+    "fn15_7_2": {
+      "rotulo": "<em>(h) Porém Samuel chorava a Saul.</em>",
+      "texto": "Chorava-o, não para mudar a sentença do Senhor, que elle sabia que era immutavel; mas chorava-o com huma commiseração humana. Estio."
     }
   }
 }

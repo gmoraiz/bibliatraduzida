@@ -2,6 +2,7 @@
 import { readFileSync } from 'fs';
 import Base from '../layouts/Base.astro';
 import { CANONICAL_BOOK_CATALOG } from '../data/catalog.js';
+import { getEditionStartUrl } from '../utils/chapter.js';
 
 const editions = JSON.parse(readFileSync('edicoes/index.json', 'utf-8'));
 
@@ -83,10 +84,10 @@ const homeDataJson = JSON.stringify({ bookTitleMap, editionNameMap });
     <section class="home-editions">
       <h2>Edições disponíveis</h2>
       <div class="edition-cards">
-        {editions.map(ed => (
-          <a href={`/${ed.id}/genesis/1/`} class="edition-card">
+        {editions.filter(ed => ed.livros?.length).map(ed => (
+          <a href={getEditionStartUrl(ed)} class="edition-card">
             <strong>{ed.edicao}</strong>
-            <span>{ed.idioma === 'pt-BR' ? 'Português' : ed.idioma === 'la' ? 'Latim' : 'English'}</span>
+            <span>{ed.idioma?.startsWith('pt') ? 'Português' : ed.idioma === 'la' ? 'Latim' : 'English'}</span>
           </a>
         ))}
       </div>

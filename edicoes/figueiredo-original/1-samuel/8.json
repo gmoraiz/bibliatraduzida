@@ -5,7 +5,7 @@
     {
       "n": 1,
       "texto": "Tendo Samuel chegado aos annos da velhice, constituio por Juizes d’Israel a seus filhos.",
-      "nota": "fn8_1"
+      "margem": "Anno do M. 2909. antes de J.C. 1095."
     },
     {
       "n": 2,
@@ -21,8 +21,7 @@
     },
     {
       "n": 5,
-      "texto": "Tu bem vês que estás velho, e que teus filhos não andão pelos teus caminhos: constitue-nos pois hum Rei, <em>(a)</em> como o tem todas as outras Nações, para que elle nos julgue.",
-      "nota": "fn8_2"
+      "texto": "Tu bem vês que estás velho, e que teus filhos não andão pelos teus caminhos: constitue-nos pois hum Rei, <sup data-nota=\"fn8_2\"><em>(a)</em></sup> como o tem todas as outras Nações, para que elle nos julgue."
     },
     {
       "n": 6,
@@ -38,8 +37,7 @@
     },
     {
       "n": 9,
-      "texto": "Ouve pois o que elles te dizem. Mas logo de primeiro faze-os comprehender bem, e declara-lhes <em>(b)</em> qual será o Direito do Rei, que deve reinar sobrelles.",
-      "nota": "fn8_3"
+      "texto": "Ouve pois o que elles te dizem. Mas logo de primeiro faze-os comprehender bem, e declara-lhes <sup data-nota=\"fn8_3\"><em>(b)</em></sup> qual será o Direito do Rei, que deve reinar sobrelles."
     },
     {
       "n": 10,
@@ -75,8 +73,7 @@
     },
     {
       "n": 18,
-      "texto": "<em>(c)</em> Naquelle dia clamareis vós sobre o vosso Rei, que vós mesmos escolhestes: e o Senhor vos não ouvirá naquelle dia, porque vós mesmos fostes os que pedistes, que se vos désse hum Rei.",
-      "nota": "fn8_4"
+      "texto": "<sup data-nota=\"fn8_4\"><em>(c)</em></sup> Naquelle dia clamareis vós sobre o vosso Rei, que vós mesmos escolhestes: e o Senhor vos não ouvirá naquelle dia, porque vós mesmos fostes os que pedistes, que se vos désse hum Rei."
     },
     {
       "n": 19,
@@ -96,10 +93,6 @@
     }
   ],
   "notas": {
-    "fn8_1": {
-      "rotulo": "À margem",
-      "texto": "Anno do M. 2909. antes de J.C. 1095."
-    },
     "fn8_2": {
       "rotulo": "<em>(a) Como o tem todas as outras Nações.</em>",
       "texto": "De tempos mui pouco affastados do Diluvio, tinhão já Reis os Babylonios, os Egypcios, os Cananeos, como consta do Livro do Genesis. Donde se segue, que o Governo Monarquico he o primeiro que houve no mundo. Isso mesmo quiz dizer Justino, quando começou a sua Historia por estas palavras: <em>Principio rerum, gentium, nationumque imperium penes Reges erat.</em> Pereira."

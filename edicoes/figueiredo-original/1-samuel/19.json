@@ -52,8 +52,7 @@
     },
     {
       "n": 13,
-      "texto": "Depois tomou Micol huma estatua, e deitou-a em sima da cama, e poz-lhe ao redor da cabeça huma pélle de cabra <em>(a)</em> com o pelo, e cubrio-a com a roupa.",
-      "nota": "fn19_1"
+      "texto": "Depois tomou Micol huma estatua, e deitou-a em sima da cama, e poz-lhe ao redor da cabeça huma pélle de cabra <sup data-nota=\"fn19_1\"><em>(a)</em></sup> com o pelo, e cubrio-a com a roupa."
     },
     {
       "n": 14,
@@ -69,8 +68,7 @@
     },
     {
       "n": 17,
-      "texto": "Então disse Saul a Micol: Porque me illudiste tu assim? e porque deixaste escapar o meu inimigo? E Micol respondeo a Saul: <em>(b)</em> Foi porque elle me disse: Deixa-me ir, senão matar-te-hei.",
-      "nota": "fn19_2"
+      "texto": "Então disse Saul a Micol: Porque me illudiste tu assim? e porque deixaste escapar o meu inimigo? E Micol respondeo a Saul: <sup data-nota=\"fn19_2\"><em>(b)</em></sup> Foi porque elle me disse: Deixa-me ir, senão matar-te-hei."
     },
     {
       "n": 18,
@@ -86,8 +84,7 @@
     },
     {
       "n": 21,
-      "texto": "Avisado disto Saul, mandou outros messageiros, que tambem profetárão. Mandou terceira vez outros: e tambem estes profetárão. <em>(c)</em> Então irado por extremo,",
-      "nota": "fn19_3"
+      "texto": "Avisado disto Saul, mandou outros messageiros, que tambem profetárão. Mandou terceira vez outros: e tambem estes profetárão. <sup data-nota=\"fn19_3\"><em>(c)</em></sup> Então irado por extremo,"
     },
     {
       "n": 22,
@@ -99,8 +96,7 @@
     },
     {
       "n": 24,
-      "texto": "E ainda por si mesmo <em>(d)</em> se despojou dos seus vestidos, e profetou com os outros diante de Samuel, <em>(e)</em> e esteve nú por terra todo aquelle dia, e a noite. Da-qui sahio o proverbio: Tambem Saul entre os Profetas?",
-      "nota": "fn19_4"
+      "texto": "E ainda por si mesmo <sup data-nota=\"fn19_4\"><em>(d)</em></sup> se despojou dos seus vestidos, e profetou com os outros diante de Samuel, <sup data-nota=\"fn19_4_2\"><em>(e)</em></sup> e esteve nú por terra todo aquelle dia, e a noite. Da-qui sahio o proverbio: Tambem Saul entre os Profetas?"
     }
   ],
   "notas": {
@@ -118,7 +114,11 @@
     },
     "fn19_4": {
       "rotulo": "<em>(d) Se despojou dos seus vestidos.</em>",
-      "texto": "Isto se deve entender dos vestidos Reaes, e não de sorte, que Saul ficasse despojado indecentemente. Pereira.<br><em>(e) E esteve nú por terra, &c.</em> Nú se diz que fica, o que fica em gibão, ou em camiza. Neste sentido diz Virgilio, que o lavrador, e o seifeiro devem trabalhar nús; isto he, fazer cada hum o seu officio em tempo, que possão estar vestidos á fresca.<br><em>Nudus ara, sere nudus: hiems ignava colono.</em> Pereira."
+      "texto": "Isto se deve entender dos vestidos Reaes, e não de sorte, que Saul ficasse despojado indecentemente. Pereira."
+    },
+    "fn19_4_2": {
+      "rotulo": "<em>(e) E esteve nú por terra, &c.</em>",
+      "texto": "Nú se diz que fica, o que fica em gibão, ou em camiza. Neste sentido diz Virgilio, que o lavrador, e o seifeiro devem trabalhar nús; isto he, fazer cada hum o seu officio em tempo, que possão estar vestidos á fresca.<br><em>Nudus ara, sere nudus: hiems ignava colono.</em> Pereira."
     }
   }
 }

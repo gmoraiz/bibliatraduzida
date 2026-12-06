@@ -1,7 +1,8 @@
 ---
 import { readFileSync } from 'fs';
 import Base from '../../../layouts/Base.astro';
-import { renderChapterHtml } from '../../../utils/render.js';
+import { getChapterAssets, renderChapterHtml, renderChapterSummary } from '../../../utils/render.js';
+import { getEditionStartUrl } from '../../../utils/chapter.js';
 import { CANONICAL_BOOK_CATALOG } from '../../../data/catalog.js';
 
 export async function getStaticPaths() {
@@ -60,6 +61,7 @@ export async function getStaticPaths() {
               id: e.id,
               edicao: e.edicao,
               idioma: e.idioma || 'pt-BR',
+              startUrl: getEditionStartUrl(e),
               hasBook: (e.livros || []).some(f => f.includes('/' + bookIndex.id + '/')),
             })),
             bookFile,
@@ -88,15 +90,14 @@ try {
 }
 
 const chapterHtml = renderChapterHtml(chapterData);
-const hasPdf = edition.id === 'figueiredo';
-const pdfUrl = hasPdf ? `/${bookDir}/${capitulo}.pdf` : null;
-const pdfOldUrl = hasPdf ? `/${bookDir.replace('/figueiredo/', '/figueiredo-original/')}/${capitulo}.pdf` : null;
+const { hasPdf, pdfUrl, pdfOldUrl } = getChapterAssets(`/${bookDir}`, capitulo);
+const isOriginal = edition.id === 'figueiredo-original';
 const isPdfFallback = hasPdf && (!chapterData.versiculos || chapterData.versiculos.length === 0);
 
 const title = `${bookIndex.titulo} — Capítulo ${capitulo} | Bíblia ${edition.edicao} | Bíblia Traduzida`;
-const description = chapterData.sumario
-  ? chapterData.sumario.slice(0, 160)
-  : `${bookIndex.titulo}, capítulo ${capitulo} — ${edition.edicao}.`;
+const summaryText = (chapterData.sumario || '').replace(/<\/?(?:em|strong|i|b)>/g, '');
+const description = summaryText.slice(0, 160) || `${bookIndex.titulo}, capítulo ${capitulo} — ${edition.edicao}.`;
+const summaryHtml = renderChapterSummary(chapterData, 'main');
 const canonical = `https://bibliatraduzida.com/${edicao}/${livro}/${capitulo}/`;
 
 const hreflang = allEditions
@@ -191,15 +192,6 @@ const pageDataJson = JSON.stringify({
   </div>
 </div>
 
-<div id="compare-bar">
-  <select id="sel-compare-edition" onchange="onCompareEditionChange(this.value)">
-    <option value="">— selecionar edição —</option>
-    {allEditions.filter(e => e.id !== edition.id).map(e => (
-      <option value={e.id}>{e.edicao}</option>
-    ))}
-  </select>
-</div>
-
 <div id="nav">
   <div class="nav-row">
     {prevBookId
@@ -234,7 +226,12 @@ const pageDataJson = JSON.stringify({
         : <a href={`/${edicao}/${livro}/${n}/`}>{n}</a>
     ))}
   </div>
-  <span id="compare-status" class="compare-status"></span>
+  {!isPdfFallback && allEditions.length > 1 && (
+    <details id="compare-picker">
+      <summary class="compare-toggle-btn">Comparar com</summary>
+      <div class="compare-options" role="group" aria-label="Edições para comparação"></div>
+    </details>
+  )}
 </div>
 
 <div id="main-area" class="single">
@@ -246,9 +243,9 @@ const pageDataJson = JSON.stringify({
           <h1>Capítulo {capitulo}</h1>
           <div class="summary">Texto deste capítulo ainda não foi transcrito. Exibindo o PDF do capítulo.</div>
           <div class="inline-pdf-toolbar chapter-header-actions">
-            <button class="ver-original-btn inline-pdf-toggle active" data-pdf-type="recent"
+            <button class:list={['ver-original-btn inline-pdf-toggle', { active: !isOriginal }]} data-pdf-type="recent"
               onclick="switchInlinePdfFallback('recent')">Ver PDF 1950</button>
-            <button class="ver-original-btn inline-pdf-toggle" data-pdf-type="original"
+            <button class:list={['ver-original-btn inline-pdf-toggle', { active: isOriginal }]} data-pdf-type="original"
               onclick="switchInlinePdfFallback('original')">Ver PDF original</button>
           </div>
           <hr class="section-rule" />
@@ -256,7 +253,7 @@ const pageDataJson = JSON.stringify({
           <iframe
             id="chapter-pdf-fallback-frame"
             class="chapter-pdf-fallback-frame"
-            src={pdfUrl}
+            src={isOriginal ? pdfOldUrl : pdfUrl}
             title={`PDF do capítulo ${capitulo}`}
           ></iframe>
           {/* Mobile: pdf.js (client.js troca automaticamente em telas pequenas) */}
@@ -278,22 +275,11 @@ const pageDataJson = JSON.stringify({
         <>
           <div class="chapter-header">
             <h1>Capítulo {capitulo}</h1>
-            {chapterData.sumario && <div class="summary">{chapterData.sumario}</div>}
+            {summaryHtml && <div class="summary" set:html={summaryHtml} />}
             <div class="chapter-header-actions">
               {chapterData.link && <button class="ver-original-btn" onclick={`openPdfPanel('${chapterData.link}', 'Ver no Wikisource', 'link')`}>Ver no Wikisource</button>}
               {hasPdf && <button class="ver-original-btn" onclick={`openPdfPanel('${pdfOldUrl}', 'Ver PDF original', 'original')`}>Ver PDF original</button>}
               {hasPdf && <button class="ver-original-btn" onclick={`openPdfPanel('${pdfUrl}', 'Ver PDF 1950', 'recent')`}>Ver PDF 1950</button>}
-              {allEditions.filter(e => e.id !== edition.id).length > 0 && (
-                <select id="compare-select" class="compare-toggle-btn compare-select" onchange="onCompareSelectChange(this.value)" title="Comparar com outra edição">
-                  <option value="">Comparar com</option>
-                  {allEditions.filter(e => e.id !== edition.id).map(e => (
-                    <option value={e.id}>{e.edicao}</option>
-                  ))}
-                  {allEditions.filter(e => e.id !== edition.id).length > 1 && (
-                    <option value="all">Todos</option>
-                  )}
-                </select>
-              )}
             </div>
           </div>
           <hr class="section-rule" />

@@ -4,13 +4,11 @@
   "versiculos": [
     {
       "n": 1,
-      "texto": "Havia hum homem da Tribu de Benjamim, por nome Cis, filho d’Abiel, filho de Seror, filho de Beccorath, filho d’Afia, <em>(a)</em> filho d’hum homem de Jemini, <em>(b)</em> de grande força.",
-      "nota": "fn9_1"
+      "texto": "Havia hum homem da Tribu de Benjamim, por nome Cis, filho d’Abiel, filho de Seror, filho de Beccorath, filho d’Afia, <sup data-nota=\"fn9_1\"><em>(a)</em></sup> filho d’hum homem de Jemini, <sup data-nota=\"fn9_1_2\"><em>(b)</em></sup> de grande força."
     },
     {
       "n": 2,
-      "texto": "Tinha Cis hum filho chamado Saul, <em>(c)</em> escolhido e bom: e não havia entre os filhos d’Israel outro melhor. Elle do hombro para sima sobresahia a todo o Povo.",
-      "nota": "fn9_2"
+      "texto": "Tinha Cis hum filho chamado Saul, <sup data-nota=\"fn9_2\"><em>(c)</em></sup> escolhido e bom: e não havia entre os filhos d’Israel outro melhor. Elle do hombro para sima sobresahia a todo o Povo."
     },
     {
       "n": 3,
@@ -38,8 +36,7 @@
     },
     {
       "n": 9,
-      "texto": "Antigamente em Israel todo o que hia consultar a Deos dizia assim: <em>(d)</em> Vinde, vamos ao Vidente. <em>(e)</em> Porque aquelle que hoje se chama Profeta, se chamava então Vidente, <em>(f)</em> isto he, o que vê.",
-      "nota": "fn9_3"
+      "texto": "Antigamente em Israel todo o que hia consultar a Deos dizia assim: <sup data-nota=\"fn9_3\"><em>(d)</em></sup> Vinde, vamos ao Vidente. <sup data-nota=\"fn9_3_2\"><em>(e)</em></sup> Porque aquelle que hoje se chama Profeta, se chamava então Vidente, <sup data-nota=\"fn9_3_3\"><em>(f)</em></sup> isto he, o que vê."
     },
     {
       "n": 10,
@@ -103,8 +100,7 @@
     },
     {
       "n": 25,
-      "texto": "Depois disto, descêrão elles do Alto para a Cidade; e Samuel fallou com Saul no soalheiro, <em>(g)</em> onde fez pôr huma cama a Saul, e este dormio.",
-      "nota": "fn9_4"
+      "texto": "Depois disto, descêrão elles do Alto para a Cidade; e Samuel fallou com Saul no soalheiro, <sup data-nota=\"fn9_4\"><em>(g)</em></sup> onde fez pôr huma cama a Saul, e este dormio."
     },
     {
       "n": 26,
@@ -118,7 +114,11 @@
   "notas": {
     "fn9_1": {
       "rotulo": "<em>(a) Filho d’hum homem de Jemini.</em>",
-      "texto": "Isto he, descendente de Benjamim, como expressamente o traz aqui o Caldeo, e se colhe do verso 21. Todavia como já no principio do verso estava dito, que Cis era da Tribu de Benjamim, querem alguns Interpretes que <em>Jemini</em> designe aqui pessoa deste nome, e não Tribu. Pereira.<br><em>(b) De grande força.</em> Este epitheto podendo-se pelo Texto Latino referir para <em>Afia</em>, quarto avô de Saul; os Setenta pondo-o em nominativo d’apposição logo depois de <em>Cis</em>, nos determinão a referil-lo com Saci, e de Carrieres para o mesmo Cis seu pai. Pereira."
+      "texto": "Isto he, descendente de Benjamim, como expressamente o traz aqui o Caldeo, e se colhe do verso 21. Todavia como já no principio do verso estava dito, que Cis era da Tribu de Benjamim, querem alguns Interpretes que <em>Jemini</em> designe aqui pessoa deste nome, e não Tribu. Pereira."
+    },
+    "fn9_1_2": {
+      "rotulo": "<em>(b) De grande força.</em>",
+      "texto": "Este epitheto podendo-se pelo Texto Latino referir para <em>Afia</em>, quarto avô de Saul; os Setenta pondo-o em nominativo d’apposição logo depois de <em>Cis</em>, nos determinão a referil-lo com Saci, e de Carrieres para o mesmo Cis seu pai. Pereira."
     },
     "fn9_2": {
       "rotulo": "<em>(c) Escolhido e bom.</em>",
@@ -126,7 +126,15 @@
     },
     "fn9_3": {
       "rotulo": "<em>(d) Vinde, vamos ao Vidente.</em>",
-      "texto": "Isto he, ao que vê, como mais abaixo explica o Sagrado Escritor. Os nossos antigos dizião o <em>Veente</em>, como se colhe de Fr. Simão Coelho na Chronica do Carmo. Pereira.<br><em>(e) Porque aquelle que hoje se chama Profeta, &amp;c.</em> Tanto este periodo, como todo o verso, bem se vê, que foi accrescentado por outra mão muito posterior ao tempo de Samuel. E ainda assim não deve esta sua advertencia tomar-se tão geralmente, que cuide alguem, que o nome <em>Vidente</em> ficasse de todo fóra de uso naquelle segundo tempo. Porque o contrario se prova dos Livros dos Paralipomenos, onde a cada passo se encontra <em>Vidente</em>, posto em lugar, e na significação de Profeta. I. Par. IX. e XXI. 9. e XXIX. 29. e II. Par. I. e 25. e XVI. 10. e XIX. 2. Pereira.<br><em>(f) Isto he, o que vê.</em> O que vê a Deos, como expõe S. Jeronymo na Carta a Paulino: <em>Unde Prophetae appellabantur Videntes, quia videbant Deum, quem ceteri non videbant.</em> Por isso os Profetas se chamavão <em>Videntes</em>, porque vião aquelle que os outros não vião. E por isso tambem as Profecias se chamão na Escritura <em>Visões</em>. Pereira."
+      "texto": "Isto he, ao que vê, como mais abaixo explica o Sagrado Escritor. Os nossos antigos dizião o <em>Veente</em>, como se colhe de Fr. Simão Coelho na Chronica do Carmo. Pereira."
+    },
+    "fn9_3_2": {
+      "rotulo": "<em>(e) Porque aquelle que hoje se chama Profeta, &amp;c.</em>",
+      "texto": "Tanto este periodo, como todo o verso, bem se vê, que foi accrescentado por outra mão muito posterior ao tempo de Samuel. E ainda assim não deve esta sua advertencia tomar-se tão geralmente, que cuide alguem, que o nome <em>Vidente</em> ficasse de todo fóra de uso naquelle segundo tempo. Porque o contrario se prova dos Livros dos Paralipomenos, onde a cada passo se encontra <em>Vidente</em>, posto em lugar, e na significação de Profeta. I. Par. IX. e XXI. 9. e XXIX. 29. e II. Par. I. e 25. e XVI. 10. e XIX. 2. Pereira."
+    },
+    "fn9_3_3": {
+      "rotulo": "<em>(f) Isto he, o que vê.</em>",
+      "texto": "O que vê a Deos, como expõe S. Jeronymo na Carta a Paulino: <em>Unde Prophetae appellabantur Videntes, quia videbant Deum, quem ceteri non videbant.</em> Por isso os Profetas se chamavão <em>Videntes</em>, porque vião aquelle que os outros não vião. E por isso tambem as Profecias se chamão na Escritura <em>Visões</em>. Pereira."
     },
     "fn9_4": {
       "rotulo": "<em>(g) Onde fez pôr huma cama, &amp;c.</em>",

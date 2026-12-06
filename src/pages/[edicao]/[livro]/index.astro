@@ -1,6 +1,7 @@
 ---
 import { readFileSync } from 'fs';
 import Base from '../../../layouts/Base.astro';
+import { getEditionStartUrl } from '../../../utils/chapter.js';
 
 export async function getStaticPaths() {
   const editions = JSON.parse(readFileSync('edicoes/index.json', 'utf-8'));
@@ -17,7 +18,7 @@ export async function getStaticPaths() {
       }
       paths.push({
         params: { edicao: edition.id, livro: bookIndex.id },
-        props: { bookIndex, edition: { id: edition.id, edicao: edition.edicao, idioma: edition.idioma || 'pt-BR' } },
+        props: { bookIndex, edition: { id: edition.id, edicao: edition.edicao, idioma: edition.idioma || 'pt-BR', startUrl: getEditionStartUrl(edition) } },
       });
     }
   }
@@ -35,7 +36,7 @@ const canonical = `https://bibliatraduzida.com/${edicao}/${livro}/`;
 <div style="max-width:900px;margin:0 auto;padding:24px 16px;">
   <nav style="font-size:14px;margin-bottom:16px;">
     <a href="/">Início</a> &rsaquo;
-    <a href={`/${edicao}/genesis/1/`}>{edition.edicao}</a> &rsaquo;
+    <a href={edition.startUrl}>{edition.edicao}</a> &rsaquo;
     <span>{bookIndex.titulo}</span>
   </nav>
   <h1 style="font-family:'David Libre',Georgia,serif;font-size:1.8rem;margin-bottom:8px;">{bookIndex.titulo}</h1>
