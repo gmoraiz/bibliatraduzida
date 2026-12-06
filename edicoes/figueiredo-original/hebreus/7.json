@@ -124,31 +124,7 @@
     },
     "fn7_b": {
       "rotulo": "<em>(b) Sem pai, &c.</em>",
-      "texto": "Daqui tirárão certos hereges antigos, chamados por isso <em>Melquisedequianos</em>, não ter sido Melquisedech homem, mas ou o Espirito Santo, ou o Filho de Deos, ou alguma virtude divina superior a tudo o creado. Mas qu[a]ndo o Apostolo diz, que Melquisedech he sem pai, e sem mãi, sem genealogia, sem principio, nem fim de vida; o que qu[e]r dizer he, que a Escritura lhe não aponta pai, nem mãi, nem genealogia, nem nascimento, nem morte; e que por este silencio da Escritura se significa a eternidade de Jesu Christo, de que Melquisedech foi figura. Pereira.",
-      "correcoes": [
-        {
-          "imagem": "/edicoes/figueiredo-original/hebreus/7-nota-b.png",
-          "descricao": "A letra entre «qu» e «ndo» perdeu quase toda a tinta.",
-          "local": "Tomo V, p. 244 (página física 266), Hebreus 7:3, nota (b).",
-          "sugestao": "a",
-          "explicacao": "A leitura entre colchetes é conjectural.",
-          "fonte": {
-            "titulo": "A nota (b) de Hebreus 9:4 imprime «quando o Apostolo diz» na p. 256 do mesmo tomo."
-          },
-          "pdf": "/edicoes/figueiredo-original/hebreus/7.pdf#page=2"
-        },
-        {
-          "imagem": "/edicoes/figueiredo-original/hebreus/7-nota-b.png",
-          "descricao": "Entre «qu» e «r» restam vestígios da letra.",
-          "local": "Tomo V, p. 244 (página física 266), Hebreus 7:3, nota (b).",
-          "sugestao": "e",
-          "explicacao": "A leitura entre colchetes é conjectural.",
-          "fonte": {
-            "titulo": "A nota (d) de Hebreus 4:9 traz «que quer dizer, celebração do sabbado» no mesmo tomo."
-          },
-          "pdf": "/edicoes/figueiredo-original/hebreus/7.pdf#page=2"
-        }
-      ]
+      "texto": "Daqui tirárão certos hereges antigos, chamados por isso <em>Melquisedequianos</em>, não ter sido Melquisedech homem, mas ou o Espirito Santo, ou o Filho de Deos, ou alguma virtude divina superior a tudo o creado. Mas quando o Apostolo diz, que Melquisedech he sem pai, e sem mãi, sem genealogia, sem principio, nem fim de vida; o que quer dizer he, que a Escritura lhe não aponta pai, nem mãi, nem genealogia, nem nascimento, nem morte; e que por este silencio da Escritura se significa a eternidade de Jesu Christo, de que Melquisedech foi figura. Pereira."
     },
     "fn7_c": {
       "rotulo": "<em>(c) He d outra Tribu, &c.</em>",

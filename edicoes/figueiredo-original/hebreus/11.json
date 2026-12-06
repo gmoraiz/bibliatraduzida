@@ -206,20 +206,7 @@
     },
     "fn11_g": {
       "rotulo": "<em>(g) E adorou a summidade da sua vara.</em>",
-      "texto": "Eis-aqui outro lugar, em que S. Paulo allegou o Texto do Genesis, conforme a Versão Grega dos Setenta. Porque o Hebreo de Aquila, de Symmaco, e de S. Jeronymo tem: <em>E fez huma profunda reverencia para a cabeceira do leito</em>. Sobre o que vejão-se os Commentarios de Francisco Ribera, e os de Jansenio, Bispo de Gand. Segundo a Ve[r]são Grega porém dos Setenta, que o Apostolo tantas vezes canonizou, e que Santo Agostinho na Questão 162. sobre o Genesis reconhece não carecer de mysterio no presente lugar: esta vara de José era a que elle trazia dada por Faraó, como insignia do poder, que nelle depositára: (que por isso Amelote em lugar de <em>vara</em> traduz <em>sceptro</em>) e assim na vara de José reconheceo Jacob a Authoridade Real de Jesu Christo: assim na ponta da vara adorou ao que se chama Cabeça do mesmo Jesu Christo, que he Deos Padre. <em>Caput autem Christi Deus</em>. Pereira.",
-      "correcoes": [
-        {
-          "imagem": "/edicoes/figueiredo-original/hebreus/11-nota-g.png",
-          "descricao": "Entre «Ve» e «são» há um espaço na linha.",
-          "local": "Tomo V, p. 278 (página física 300), Hebreus 11:21, nota (g).",
-          "sugestao": "r",
-          "explicacao": "A leitura entre colchetes é conjectural.",
-          "fonte": {
-            "titulo": "A mesma nota traz «conforme a Versão Grega dos Setenta» na p. 278."
-          },
-          "pdf": "/edicoes/figueiredo-original/hebreus/11.pdf#page=6"
-        }
-      ]
+      "texto": "Eis-aqui outro lugar, em que S. Paulo allegou o Texto do Genesis, conforme a Versão Grega dos Setenta. Porque o Hebreo de Aquila, de Symmaco, e de S. Jeronymo tem: <em>E fez huma profunda reverencia para a cabeceira do leito</em>. Sobre o que vejão-se os Commentarios de Francisco Ribera, e os de Jansenio, Bispo de Gand. Segundo a Versão Grega porém dos Setenta, que o Apostolo tantas vezes canonizou, e que Santo Agostinho na Questão 162. sobre o Genesis reconhece não carecer de mysterio no presente lugar: esta vara de José era a que elle trazia dada por Faraó, como insignia do poder, que nelle depositára: (que por isso Amelote em lugar de <em>vara</em> traduz <em>sceptro</em>) e assim na vara de José reconheceo Jacob a Authoridade Real de Jesu Christo: assim na ponta da vara adorou ao que se chama Cabeça do mesmo Jesu Christo, que he Deos Padre. <em>Caput autem Christi Deus</em>. Pereira."
     },
     "fn11_h": {
       "rotulo": "<em>(h) O opprobrio de Christo, &c.</em>",
@@ -271,20 +258,7 @@
     },
     "fn11_u": {
       "rotulo": "<em>(u) E escondendo-se nas covas, e nas cavernas da terra.</em>",
-      "texto": "Taes forão os cem Profetas do Senhor, que Abdias escondeo, e sustentou em tempo da perseguição de Jesabel. Pere[i]ra.",
-      "correcoes": [
-        {
-          "imagem": "/edicoes/figueiredo-original/hebreus/11-nota-u.png",
-          "descricao": "Na assinatura após «Jesabel» há um espaço entre «Pere» e «ra».",
-          "local": "Tomo V, p. 283 (página física 305), Hebreus 11:38, nota (u).",
-          "sugestao": "i",
-          "explicacao": "A leitura entre colchetes é conjectural.",
-          "fonte": {
-            "titulo": "A nota (t) da mesma página traz a assinatura «Pereira»."
-          },
-          "pdf": "/edicoes/figueiredo-original/hebreus/11.pdf#page=11"
-        }
-      ]
+      "texto": "Taes forão os cem Profetas do Senhor, que Abdias escondeo, e sustentou em tempo da perseguição de Jesabel. Pereira."
     },
     "fn11_x": {
       "rotulo": "<em>(x) Ainda com tudo não recebêrão a recompensa promettida.</em>",

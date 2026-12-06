@@ -75,48 +75,11 @@
     },
     "fn4_b": {
       "rotulo": "<em>(b) Naquelles, que a tinhão ouvido.</em>",
-      "texto": "A Vulgata Latina diz aqui: <em>Non admis[t]us fid[e]i ex iis, quæ audierunt</em>. Isto he, não sendo acompanhada da fé, que elles concebessem por aquellas cousas, que tinhão ouvido. E assim verteo Amelote. Porém o Grego, e o Syriaco, como advertio Estio, tem deste modo: <em>Non admistus fidei iis, qui audierunt</em>. E este he o sentido, que exprimi no corpo, seguindo o exemplo dos de Mons, Saci, Huré, Messengui. Pereira.",
-      "correcoes": [
-        {
-          "imagem": "/edicoes/figueiredo-original/hebreus/4-nota-b.png",
-          "descricao": "A linha tem um intervalo entre «admis» e «us».",
-          "local": "Tomo V, p. 225 (página física 247), Hebreus 4:2, nota (b).",
-          "sugestao": "t",
-          "explicacao": "A leitura entre colchetes é conjectural.",
-          "fonte": {
-            "titulo": "A citação seguinte na mesma nota, na p. 226, começa «Non admistus fidei iis»."
-          },
-          "pdf": "/edicoes/figueiredo-original/hebreus/4.pdf#page=4"
-        },
-        {
-          "imagem": "/edicoes/figueiredo-original/hebreus/4-nota-b.png",
-          "descricao": "Resta parte do contorno da letra entre «fid» e «i».",
-          "local": "Tomo V, p. 225 (página física 247), Hebreus 4:2, nota (b).",
-          "sugestao": "e",
-          "explicacao": "A leitura entre colchetes é conjectural.",
-          "fonte": {
-            "titulo": "A palavra «fidei» está legível na segunda citação da mesma nota, na p. 226."
-          },
-          "pdf": "/edicoes/figueiredo-original/hebreus/4.pdf#page=4"
-        }
-      ]
+      "texto": "A Vulgata Latina diz aqui: <em>Non admistus fidei ex iis, quæ audierunt</em>. Isto he, não sendo acompanhada da fé, que elles concebessem por aquellas cousas, que tinhão ouvido. E assim verteo Amelote. Porém o Grego, e o Syriaco, como advertio Estio, tem deste modo: <em>Non admistus fidei iis, qui audierunt</em>. E este he o sentido, que exprimi no corpo, seguindo o exemplo dos de Mons, Saci, Huré, Messengui. Pereira."
     },
     "fn4_c": {
       "rotulo": "<em>(c) Daquelle descanço, &c.</em>",
-      "texto": "E certamente Deos falla do repouso que succedeo ao complemento das suas obras na creação do mundo. O Apostolo pretende provar neste lugar tres repousos, ou descanços pela Escritura. O primeiro pertence a Deos; o segundo aos Judeos; e o terceiro aos verdadeiros Christãos. E assim continúa: <em>Porque em certo lugar fallou assim a Escritura do dia setimo: e repousou Deos no setimo dia, de todas as suas obras</em>. O que succedeo depois de haver concluido as obras do mundo, quando deixou de criar de novo, ainda que não de governallas. Do segundo repouso que foi na possessão da Palestina; e do terceiro figurado pelo segundo, accrescenta, e diz: E neste lugar allegado de David se diz outra vez de outro repouso: <em>Não entraráõ no meu repouso</em>. E por quanto hão de entrar nelle alguns, e os Judeos, a quem primeiramente foi promettido o descanço da terra santa, não entrárão nelle pela sua incrédulidade, á excepção de Josué, e de Caleb; por isso assina a Escritura hum dia determinado, chamando-lhe por David Ho[j]e, e isto tanto tempo depois do repouso da Palestina; e dizendo, como deixamos dito: <em>Se ouvirdes Hoje a sua voz não endureçais os vossos corações</em>. Prova o Apostolo neste lugar, que David pelo repouso da Palestina figurava outro repouso differente; por quanto fallando David, largo tempo depois da entrada de Josué na Palestina, nos determina hum dia certo, que não chama setimo, como o Génesis, senão <em>Hoje</em>, isto he, o de hoje; e assim não o entende, nem do primeiro descanço de Deos, nem do segundo da terra da Palestina, senão em quanto era figura do terceiro. Porque se Jesus Nave, ou Josué lhes houvera dado hum verdadeiro descanço, não houvera fallado depois David de outro dia differente, avisando-nos, que não endureçamos os nossos corações, para não ficarmos excluidos do verdadeiro, e eterno descanço. S. João Chrysostomo.",
-      "correcoes": [
-        {
-          "imagem": "/edicoes/figueiredo-original/hebreus/4-nota-c.png",
-          "descricao": "Entre «Ho» e «e» resta um traço curto.",
-          "local": "Tomo V, p. 227 (página física 249), Hebreus 4:3, nota (c).",
-          "sugestao": "j",
-          "explicacao": "A leitura entre colchetes é conjectural.",
-          "fonte": {
-            "titulo": "A mesma nota imprime «Se ouvirdes Hoje a sua voz» três linhas adiante, na p. 227."
-          },
-          "pdf": "/edicoes/figueiredo-original/hebreus/4.pdf#page=6"
-        }
-      ]
+      "texto": "E certamente Deos falla do repouso que succedeo ao complemento das suas obras na creação do mundo. O Apostolo pretende provar neste lugar tres repousos, ou descanços pela Escritura. O primeiro pertence a Deos; o segundo aos Judeos; e o terceiro aos verdadeiros Christãos. E assim continúa: <em>Porque em certo lugar fallou assim a Escritura do dia setimo: e repousou Deos no setimo dia, de todas as suas obras</em>. O que succedeo depois de haver concluido as obras do mundo, quando deixou de criar de novo, ainda que não de governallas. Do segundo repouso que foi na possessão da Palestina; e do terceiro figurado pelo segundo, accrescenta, e diz: E neste lugar allegado de David se diz outra vez de outro repouso: <em>Não entraráõ no meu repouso</em>. E por quanto hão de entrar nelle alguns, e os Judeos, a quem primeiramente foi promettido o descanço da terra santa, não entrárão nelle pela sua incrédulidade, á excepção de Josué, e de Caleb; por isso assina a Escritura hum dia determinado, chamando-lhe por David Hoje, e isto tanto tempo depois do repouso da Palestina; e dizendo, como deixamos dito: <em>Se ouvirdes Hoje a sua voz não endureçais os vossos corações</em>. Prova o Apostolo neste lugar, que David pelo repouso da Palestina figurava outro repouso differente; por quanto fallando David, largo tempo depois da entrada de Josué na Palestina, nos determina hum dia certo, que não chama setimo, como o Génesis, senão <em>Hoje</em>, isto he, o de hoje; e assim não o entende, nem do primeiro descanço de Deos, nem do segundo da terra da Palestina, senão em quanto era figura do terceiro. Porque se Jesus Nave, ou Josué lhes houvera dado hum verdadeiro descanço, não houvera fallado depois David de outro dia differente, avisando-nos, que não endureçamos os nossos corações, para não ficarmos excluidos do verdadeiro, e eterno descanço. S. João Chrysostomo."
     },
     "fn4_d": {
       "rotulo": "<em>(d) Pelo que resta hum sabbatismo, &c.</em>",

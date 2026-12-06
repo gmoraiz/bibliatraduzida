@@ -18,6 +18,6 @@
     "trecho": "ao Filho perfeito eternamente."
   },
   "recorte_sha256": "decf2738bb66dc93bab98f4888266eae8ab9550e91988b76edfd55fdc78d8ee3",
-  "observacao": "As sete páginas do PDF preexistente correspondem ao tomo V. Na p. física 266, 7:3 (b), a fotografia documenta a restituição conjectural «qu[a]ndo». Na p. física 266, 7:3 (b), a fotografia documenta a restituição conjectural «qu[e]r».",
-  "ocr_sha256": "003c6c2f45a652637354a0c3234942d7fe78794784f77adff3267cce8ec7ca51"
+  "observacao": "As sete páginas do PDF preexistente correspondem ao tomo V. Na p. física 266, a revisão humana confirmou «quando» e «quer» na nota de 7:3 (b).",
+  "ocr_sha256": "29d406bdc02c40a56fd36481f39fa1835263019cfd522009942cfc11d4e70913"
 }

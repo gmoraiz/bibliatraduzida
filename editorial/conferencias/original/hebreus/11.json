@@ -18,6 +18,6 @@
     "trecho": "sem nós, não fossem consummados."
   },
   "recorte_sha256": "b531b8eaf606f2b4afa64fcaf5d8a3954a583f0721c8730deb5f2c3864bb20cc",
-  "observacao": "O PDF anterior iniciava na p. 297. O título e 11:1 encontram-se na p. 295. O v. 40 começa na p. 306 e termina na p. 307, antes de XII. Na p. física 300, 11:21 (g), a fotografia documenta a restituição conjectural «Ve[r]são». Na p. física 305, 11:38 (u), a fotografia documenta a restituição conjectural «Pere[i]ra».",
-  "ocr_sha256": "3bb31da9a69bc3f25f160da0d7ace42c613acb122258badd78d8aa8f18348c6e"
+  "observacao": "O PDF anterior iniciava na p. 297. O título e 11:1 encontram-se na p. 295. O v. 40 começa na p. 306 e termina na p. 307, antes de XII. Na p. física 300, a revisão humana confirmou «Versão» na nota de 11:21 (g). Na p. física 305, a revisão humana confirmou «Pereira» na nota de 11:38 (u).",
+  "ocr_sha256": "1757d4c61f887eb48ccbba811ed33dc4fb7a0ec38462d8797c869776f0177bec"
 }

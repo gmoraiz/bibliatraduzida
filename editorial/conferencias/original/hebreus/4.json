@@ -18,6 +18,6 @@
     "trecho": "para sermos soccorridos em tempo opportuno."
   },
   "recorte_sha256": "5438971b279222accf34dc094e9bc2ba3c274aa09e73b165829621c9bc8312d7",
-  "observacao": "A p. 253 traz o final de IV e o começo de V. Na p. física 247, 4:2 (b), a fotografia documenta a restituição conjectural «admis[t]us». Na p. física 247, 4:2 (b), a fotografia documenta a restituição conjectural «fid[e]i». Na p. física 249, 4:3 (c), a fotografia documenta a restituição conjectural «Ho[j]e».",
-  "ocr_sha256": "6c0c2cc45f7c2e000265feb96dd7532743f4b567fecb9f84bc7f0e67dd2055cf"
+  "observacao": "A p. 253 traz o final de IV e o começo de V. Na p. física 247, a revisão humana confirmou «admistus fidei» na nota de 4:2 (b). Na p. física 249, a revisão humana confirmou «Hoje» na nota de 4:3 (c).",
+  "ocr_sha256": "fd1fb22a9bb1ea578dffc6167bc7a6b07c935ca81fb908fb3fb18311c2401031"
 }
