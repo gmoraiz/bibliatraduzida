@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-05.pdf",
+      "paginas": [
+        316,
+        325
+      ],
+      "sha256": "7eb2204d85daf2469222ecfd5532414a80b739bedcab00880e4c20da63775ef8"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Joab filho de Sarvia"
+  },
+  "ultimo": {
+    "versiculo": 33,
+    "trecho": "o Rei deo o osculo a Absalão."
+  },
+  "recorte_sha256": "e045e545d5b597972b9b8416aadcb595d92e46dc586e02446d63ee0941b9a9ab",
+  "observacao": "Título, sumário, último versículo e rodapés conferidos no tomo V.",
+  "ocr_sha256": "f5d5b658e25eb6e60726526f4a77a8c3198e5275b0e95ed28363a14448738031"
+}

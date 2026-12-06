@@ -30,11 +30,13 @@ No celular, conecte o ChatGPT ao PC e escolha o projeto local `bibliatraduzida`,
 | Livro | Edição de 1950 | Edição original |
 | --- | --- | --- |
 | 1 Samuel (`1-samuel`) | [Introdução e 31 capítulos](edicoes/figueiredo/1-samuel/index.json) em texto e PDF. [Conferência no volume III](editorial/pendencias/1950-1-samuel-livro-ocr.md). | [Prefação e 31 capítulos](edicoes/figueiredo-original/1-samuel/index.json) em texto e PDF. [Conferência no tomo V](editorial/pendencias/original-1-samuel-livro-ocr.md). |
-| 2 Samuel (`2-samuel`) | 24 PDFs em `edicoes/figueiredo/2-samuel/`. Conferir e usar para o OCR. | Faltam os recortes e o texto. |
+| 2 Samuel (`2-samuel`) | [24 capítulos em texto e PDF](edicoes/figueiredo/2-samuel/). [Conferência nas páginas físicas 117–204 do volume III](editorial/pendencias/1950-2-samuel-livro-ocr.md). | [24 capítulos em texto e PDF](edicoes/figueiredo-original/2-samuel/). [Conferência nas páginas físicas 229–401 do tomo V](editorial/pendencias/original-2-samuel-livro-ocr.md). |
 
 O capítulo 1 de **1 Samuel** começa na página física **25** de `material/biblia-figueiredo-original/at-05.pdf` e na página física **9** de `material/biblia-figueiredo-1950/volume-03.pdf`. Ambos trazem “Reis” e “Primeiro Livro de Samuel” na abertura. A introdução aos quatro livros precede o capítulo em cada exemplar. [Coleção original](https://drive.google.com/drive/folders/1mvO_FCFjprnPMe1lRw9zQQ5FbRCMVkFC) · [Sumário e volumes de 1950](https://alexandriacatolica.blogspot.com/2021/01/colecao-biblia-vulgata-pe-figueiredo.html)
 
-**Pendência na comparação em inglês.** Os JSONs publicados da Douay-Rheims sob `1-samuel` e `2-samuel` contêm 1 e 2 Reis (22 e 25 capítulos). As cópias de Samuel para revisão ficam em `material/wikisource/douay-rheims/` e podem ser recriadas com o [extrator do Wikisource](scripts/extrair_wikisource.py). Antes de publicar, confira os 31 e 24 capítulos e reconcilie os índices e arquivos antigos, inclusive o capítulo 25 indevido em `2-samuel`. A Vulgata do projeto usa `Liber I Regum` e `Liber II Regum` para Samuel. [1 Samuel em inglês](https://en.wikisource.org/wiki/Bible_(Douay-Rheims,_Challoner)/1_Samuel) · [2 Samuel em inglês](https://en.wikisource.org/wiki/Bible_(Douay-Rheims,_Challoner)/2_Samuel)
+Na Douay-Rheims, **2 Samuel** tem 24 capítulos conferidos com o Wikisource. O mesmo cotejo na Vulgata Clementina, sob o título *Liber II Regum*, recuperou a continuação de 19:40. [Conferência do inglês e do latim](editorial/pendencias/douay-rheims-2-samuel-livro-cotejo.md)
+
+**1 Samuel em inglês ainda aguarda correção.** Os 22 capítulos publicados sob esse nome pertencem a 1 Reis. A prévia local de 1 Samuel tem 31 capítulos e pode ser recriada com o extrator do Wikisource. [Pendência de 1 Samuel](editorial/pendencias/douay-rheims-1-samuel-livro-cotejo.md) · [Extrator](scripts/extrair_wikisource.py)
 
 ## Leitor local
 

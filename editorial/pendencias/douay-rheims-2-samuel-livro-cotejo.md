@@ -1,8 +1,10 @@
 # Conferir a reimportação de 2 Samuel em inglês
 
-- Estado: backlog
+- Estado: concluido
 - Prioridade: normal
 
-O [índice publicado sob 2 Samuel](../../edicoes/douay-rheims/2-samuel/index.json) tem 25 capítulos. O primeiro começa com a rebelião de Moab após a morte de Acab e coincide com [2 Reis](../../edicoes/douay-rheims/2-reis/1.json). A [prévia local de 2 Samuel](../../material/wikisource/douay-rheims/2-samuel/) tem 24 capítulos e começa após a morte de Saul. [Fonte inglesa de 2 Samuel](https://en.wikisource.org/wiki/Bible_(Douay-Rheims,_Challoner)/2_Samuel)
+Os 25 capítulos anteriormente publicados sob 2 Samuel reproduziam os de 2 Reis, inclusive as notas. A comparação dos JSONs encontrou diferenças apenas no campo `link`. O [índice corrigido](../../edicoes/douay-rheims/2-samuel/index.json) abre *2 Samuel* após a morte de Saul. O capítulo 25 continua disponível em [2 Reis](../../edicoes/douay-rheims/2-reis/25.json).
 
-Conferir capítulos, versículos, notas, âncoras e índice da prévia contra a fonte. Para recriá-la, executar `python scripts/extrair_wikisource.py douay-rheims 2-samuel`. Indicar no relatório como reconciliar o [capítulo 25 excedente](../../edicoes/douay-rheims/2-samuel/25.json) quando a incorporação for solicitada. A entrega deste cartão é a revisão local. A publicação é uma decisão separada.
+Conferidos o título, os destinos das 24 âncoras e o texto de cada um dos 695 versículos contra os parágrafos da fonte. A sequência começa em 1 em cada capítulo. Nenhum versículo tem chamada de nota nessa página. [Revisão inglesa 14496406](https://en.wikisource.org/w/index.php?oldid=14496406)
+
+No mesmo cotejo, a Vulgata apresentou 24 capítulos e 695 versículos. O segundo período de 19:40 estava ausente. O parágrafo seguinte continua o versículo 40 antes do sobrescrito 41. A frase foi reposta no [capítulo 19](../../edicoes/vulgata/2-samuel/19.json). Os outros 23 capítulos e o índice coincidem com a extração conferida. [Revisão latina 147295](https://la.wikisource.org/w/index.php?oldid=147295)

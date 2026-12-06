@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-03.pdf",
+      "paginas": [
+        124,
+        129
+      ],
+      "sha256": "e8b28f13986a0c425aa355720df0da8d6d3322db6a5e70f3a943f1b3cf27b911"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Houve pois uma longa guerra"
+  },
+  "ultimo": {
+    "versiculo": 39,
+    "trecho": "segundo a sua malícia."
+  },
+  "recorte_sha256": "7ef00cb88e722b4c68bce7b2f13b779b7649490fef27be765364b92fe25fd175",
+  "observacao": "A página 124 também contém o fim do capítulo 2. A página 129 também contém o início do capítulo 4.",
+  "ocr_sha256": "04b44cdd821b973b24904ec052118f178117206c7366f47bc7bd2ad46d3aab84"
+}

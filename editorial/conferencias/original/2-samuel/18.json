@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-05.pdf",
+      "paginas": [
+        347,
+        355
+      ],
+      "sha256": "7eb2204d85daf2469222ecfd5532414a80b739bedcab00880e4c20da63775ef8"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "David pois, tendo feito revista"
+  },
+  "ultimo": {
+    "versiculo": 33,
+    "trecho": "Absalão meu filho!"
+  },
+  "recorte_sha256": "594aa2f98afb098335909d4ad08acffc7a3e74ac1e0740c36d6cdb35f9c12dc8",
+  "observacao": "O rodapé (f) de 18:33 termina na mesma página 355.",
+  "ocr_sha256": "c6d096c3bd5249377cf6308559d7b5bbade292dcf5bb9eeb08a0c5a0757d7416"
+}

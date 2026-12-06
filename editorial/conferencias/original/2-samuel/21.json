@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-05.pdf",
+      "paginas": [
+        372,
+        378
+      ],
+      "sha256": "7eb2204d85daf2469222ecfd5532414a80b739bedcab00880e4c20da63775ef8"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Houve tambem em tempo de David"
+  },
+  "ultimo": {
+    "versiculo": 22,
+    "trecho": "e das suas gentes."
+  },
+  "recorte_sha256": "f204139afd0f6a7c46bc6838d07d9ffbc87d934c04e4861bada8cafad5455c47",
+  "observacao": "Título, sumário, último versículo e rodapés conferidos no tomo V.",
+  "ocr_sha256": "9e04518197dc50d60137affd1ddc4185e910384172a2b33e5c9cb89cf63fb493"
+}

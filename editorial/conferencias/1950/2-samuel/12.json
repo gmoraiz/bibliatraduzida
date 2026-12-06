@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-03.pdf",
+      "paginas": [
+        151,
+        155
+      ],
+      "sha256": "e8b28f13986a0c425aa355720df0da8d6d3322db6a5e70f3a943f1b3cf27b911"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Enviou o Senhor pois Natan a Davi"
+  },
+  "ultimo": {
+    "versiculo": 31,
+    "trecho": "todo o exército para Jerusalém."
+  },
+  "recorte_sha256": "08302368bd9d774514131da3c4e2c44dd52d3caf8001d03fac17e7dca52eb16e",
+  "observacao": "A página 151 também contém o fim do capítulo 11. A página 155 também contém o início do capítulo 13. A nota (5) de 12:30 continua no rodapé da página física 156, antes da nota (1) de 13:2.",
+  "ocr_sha256": "0bd1e8038d4e18bf1c048e6ada3a2c9918e806b09f38003eee42a927cd9792a7"
+}

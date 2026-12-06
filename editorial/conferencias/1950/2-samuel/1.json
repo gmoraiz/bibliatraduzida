@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-03.pdf",
+      "paginas": [
+        117,
+        120
+      ],
+      "sha256": "e8b28f13986a0c425aa355720df0da8d6d3322db6a5e70f3a943f1b3cf27b911"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Sucedeu depois da morte de Saul"
+  },
+  "ultimo": {
+    "versiculo": 27,
+    "trecho": "as armas guerreiras?"
+  },
+  "recorte_sha256": "7d1bf9af13ad8399de139013a0876c1894ced6edf7e7fb6b0839d99aea0bd23a",
+  "observacao": "A página 120 também contém o início do capítulo 2.",
+  "ocr_sha256": "6f85d40efe1a7b2aa3d4d4531adf4be8e2cf1164017cfc8c19dbe5a3539ee253"
+}

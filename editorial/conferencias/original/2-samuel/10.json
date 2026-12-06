@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-05.pdf",
+      "paginas": [
+        285,
+        289
+      ],
+      "sha256": "7eb2204d85daf2469222ecfd5532414a80b739bedcab00880e4c20da63775ef8"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Algum tempo depois disto"
+  },
+  "ultimo": {
+    "versiculo": 19,
+    "trecho": "aos Ammonitas."
+  },
+  "recorte_sha256": "33ca1945d952360e6bbb02455c6e14549266c2351b6171f36048e4b66dd7e1e7",
+  "observacao": "Título, sumário, último versículo e rodapés conferidos no tomo V.",
+  "ocr_sha256": "20a92b18941a62e551dec2873213c85fbcb6544a88d0594ea41fa55d3c4a2101"
+}

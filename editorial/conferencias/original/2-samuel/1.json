@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-05.pdf",
+      "paginas": [
+        229,
+        237
+      ],
+      "sha256": "7eb2204d85daf2469222ecfd5532414a80b739bedcab00880e4c20da63775ef8"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Succedeo depois da morte de Saul"
+  },
+  "ultimo": {
+    "versiculo": 27,
+    "trecho": "as armas guerreiras?"
+  },
+  "recorte_sha256": "8fa12218315eba5f0db3e8c97de134ff15e476fd803052ab19bada650ecc77a4",
+  "observacao": "A página 229 traz o título do livro e a data à margem. A página 237 também abre o capítulo II.",
+  "ocr_sha256": "caa62592238912bb5ec6dde0b50825a8ecf4609f5fc0d595ae94083b342884e4"
+}

@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-03.pdf",
+      "paginas": [
+        165,
+        169
+      ],
+      "sha256": "e8b28f13986a0c425aa355720df0da8d6d3322db6a5e70f3a943f1b3cf27b911"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "E depois disto mandou Absalão"
+  },
+  "ultimo": {
+    "versiculo": 37,
+    "trecho": "Absalão em Jerusalém. (9)"
+  },
+  "recorte_sha256": "2f86989eb3a65b5ebd158483666dc03df4129768e694f5387105c222b852232d",
+  "observacao": "A página 169 também contém o início do capítulo 16.",
+  "ocr_sha256": "5a629bbb29a71c25095d077394134fa510b7b7bbc4271b489277fa60ac5d7815"
+}

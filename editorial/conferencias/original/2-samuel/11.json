@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-05.pdf",
+      "paginas": [
+        290,
+        296
+      ],
+      "sha256": "7eb2204d85daf2469222ecfd5532414a80b739bedcab00880e4c20da63775ef8"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Hum anno depois"
+  },
+  "ultimo": {
+    "versiculo": 27,
+    "trecho": "foi desagradavel aos olhos do Senhor."
+  },
+  "recorte_sha256": "25bfe5e0c897a71c003cc54e08a592237ac7e042080b2e0e9ea42bf3c62faa3d",
+  "observacao": "Título, sumário, último versículo e rodapés conferidos no tomo V.",
+  "ocr_sha256": "552ff60582ddded01c3d73d05dfa5c0074d024a99f81044b5f48ff1ec7c496dd"
+}

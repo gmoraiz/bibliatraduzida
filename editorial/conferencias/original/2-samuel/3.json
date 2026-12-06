@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-05.pdf",
+      "paginas": [
+        243,
+        252
+      ],
+      "sha256": "7eb2204d85daf2469222ecfd5532414a80b739bedcab00880e4c20da63775ef8"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Houve pois huma longa guerra"
+  },
+  "ultimo": {
+    "versiculo": 39,
+    "trecho": "segundo a sua malicia."
+  },
+  "recorte_sha256": "8167e09d3207e931e3cb84495a45020e2362ddf97ef9b6a613ed7b8c547c0f0c",
+  "observacao": "O capítulo começa abaixo de 2:32. O versículo 39 passa da página 251 à 252, onde terminam também as notas (k) e (l) antes do capítulo IV.",
+  "ocr_sha256": "03f75bfe51818f9ade9bc0a66ca20c34222dbfd54f1ac817e7ee202987b3c262"
+}

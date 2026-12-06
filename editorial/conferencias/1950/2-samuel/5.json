@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-03.pdf",
+      "paginas": [
+        131,
+        134
+      ],
+      "sha256": "e8b28f13986a0c425aa355720df0da8d6d3322db6a5e70f3a943f1b3cf27b911"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "E vieram tôdas as tribos de Israel"
+  },
+  "ultimo": {
+    "versiculo": 25,
+    "trecho": "até chegar a Gezer."
+  },
+  "recorte_sha256": "4a015a1c6512b5646ca66b2880efad1bc0bbccdc7f894db17609a0cd467569e3",
+  "observacao": "A página 134 também contém o início do capítulo 6.",
+  "ocr_sha256": "bfa536fa513931ee4df793a251bf8fc5e2e1c441ac7ea6ca5433d6b8df80a157"
+}

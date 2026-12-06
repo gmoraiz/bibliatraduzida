@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-03.pdf",
+      "paginas": [
+        176,
+        180
+      ],
+      "sha256": "e8b28f13986a0c425aa355720df0da8d6d3322db6a5e70f3a943f1b3cf27b911"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Davi pois tendo feito resenha"
+  },
+  "ultimo": {
+    "versiculo": 33,
+    "trecho": "filho meu Absalão? (6)"
+  },
+  "recorte_sha256": "22845797189ffc6caeefc6d9634394547bb171f5b001e48208985902793b447d",
+  "observacao": "A página 176 também contém o fim do capítulo 17. A página 180 também contém o início do capítulo 19. A nota (6) de 18:33 continua no rodapé da página física 181, antes da nota (1) de 19:4.",
+  "ocr_sha256": "0af3fc4304d5c3daa1bcc0396d173c1f1232f7c2cc175cc98829229039e0192d"
+}

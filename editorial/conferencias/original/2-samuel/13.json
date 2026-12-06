@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-05.pdf",
+      "paginas": [
+        307,
+        316
+      ],
+      "sha256": "7eb2204d85daf2469222ecfd5532414a80b739bedcab00880e4c20da63775ef8"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Aconteceo depois disto"
+  },
+  "ultimo": {
+    "versiculo": 39,
+    "trecho": "já se tinha consolado da morte d’Amnon."
+  },
+  "recorte_sha256": "a3b72d37ad1412bae3bfa1757840393b6fc75143551f7c76571e2a12d9d2bc6e",
+  "observacao": "A página 316 traz 13:39, seu rodapé (h) e o começo do capítulo XIV.",
+  "ocr_sha256": "84a444df8b9b02cd71d00a22185508dc0cadf45474e7d2a5d1a36d2cad6959fc"
+}

@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-03.pdf",
+      "paginas": [
+        169,
+        172
+      ],
+      "sha256": "e8b28f13986a0c425aa355720df0da8d6d3322db6a5e70f3a943f1b3cf27b911"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Tendo pois Davi passado algum tanto"
+  },
+  "ultimo": {
+    "versiculo": 23,
+    "trecho": "quando estava com Absalão."
+  },
+  "recorte_sha256": "39c4e271ae184b20828df8326acac76c847ea0f69d31e4f45fe12fdb36a47e07",
+  "observacao": "A página 169 também contém o fim do capítulo 15. A página 172 também contém o início do capítulo 17.",
+  "ocr_sha256": "e15bd804eb9e537e4a6f93b3b1dc425ad2b6f8025e1843ed9ebf8145850bf0ff"
+}

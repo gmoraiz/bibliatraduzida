@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-03.pdf",
+      "paginas": [
+        134,
+        137
+      ],
+      "sha256": "e8b28f13986a0c425aa355720df0da8d6d3322db6a5e70f3a943f1b3cf27b911"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Ajuntou pois Davi de novo"
+  },
+  "ultimo": {
+    "versiculo": 23,
+    "trecho": "até o dia da sua morte."
+  },
+  "recorte_sha256": "c0d9d9b6eef6eb072add5548bb400b2a4350aa301b0c954347f69f7d1b6809ea",
+  "observacao": "A página 134 também contém o fim do capítulo 5. A página 137 também contém o início do capítulo 7.",
+  "ocr_sha256": "c77c4ebcdb1b554c2174fd886d4d7046647fc33fe733b5d507645034ee214c17"
+}

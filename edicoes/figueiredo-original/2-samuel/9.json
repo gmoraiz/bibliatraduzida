@@ -1,0 +1,76 @@
+{
+  "num": 9,
+  "sumario": "<em>David manda vir para junto da sua pessoa a Mifiboseth filho de Jonathas.</em>",
+  "versiculos": [
+    {
+      "n": 1,
+      "texto": "Hum dia disse David: Sabeis se ficou algum da casa de Saul, para que eu lhe faça bem, por amor de Jonathas?"
+    },
+    {
+      "n": 2,
+      "texto": "Ora havia hum criado da casa de Saul, chamado Siba, a quem tendo o Rei chamado á sua presença, lhe disse: Tu es Siba? E elle respondeo; Eu sou teu servo."
+    },
+    {
+      "n": 3,
+      "texto": "E o Rei proseguio: Por ventura ficou algum da casa de Saul, a quem eu possa fazer grandes mercês? E Siba respondeo ao Rei: Ficou ainda hum filho de Jonathas, que he debil das pernas."
+    },
+    {
+      "n": 4,
+      "texto": "Onde está elle? disse David. Está, disse Siba, em Lodabar, em casa de Maquir, filho d’Ammiel."
+    },
+    {
+      "n": 5,
+      "texto": "Mandou pois o Rei David quem o fosse buscar, e trouxerão-lho de Lodabat, de casa de Maquir filho d’Ammiel."
+    },
+    {
+      "n": 6,
+      "texto": "E Mifiboseth filho de Jonathas, filho de Saul, tendo chegado á presença de David, se prostrou com o rosto por terra, e o adorou. E disse-lhe David: Mifiboseth. E elle respondeo: Aqui estou teu servo."
+    },
+    {
+      "n": 7,
+      "texto": "E David ajuntou: Não temas, porque eu estou resoluto a te fazer todo o bem, em attenção a Jonathas teu pai: eu te restituirei todos os campos <sup data-nota=\"fn9_1\"><em>(a)</em></sup> de Saul teu pai; e tu comerás sempre á minha meza."
+    },
+    {
+      "n": 8,
+      "texto": "E Mifiboseth inclinando-se profundamente, lhe disse: Quem sou eu teu servo, para tu teres olhado para hum cão morto, qual eu sou?"
+    },
+    {
+      "n": 9,
+      "texto": "Mandou pois o Rei chamar a Siba criado de Saul, e lhe disse: Eu dei <sup data-nota=\"fn9_2\"><em>(b)</em></sup> ao filho de teu Amo tudo o que pertencia a Saul, e toda a sua casa."
+    },
+    {
+      "n": 10,
+      "texto": "Tu pois, e teus filhos, e teus servos, trabalhar-lhe-heis as suas terras; e tu cuidarás de subministrar <sup data-nota=\"fn9_3\"><em>(c)</em></sup> ao filho de teu Amo alimentos <sup data-nota=\"fn9_4\"><em>(d)</em></sup> para que se sustente. Mas Mifiboseth filho de teu Amo comerá sempre á minha meza. He de saber, que Siba tinha quinze filhos, e vinte servos."
+    },
+    {
+      "n": 11,
+      "texto": "E Siba disse ao Rei: Conforme tu mandaste, ó Rei meu Senhor, ao teu servo, assim o fará teu servo. E Mifiboseth comerá á minha meza, como hum dos filhos do Rei."
+    },
+    {
+      "n": 12,
+      "texto": "Ora Mifiboseth tinha hum filho ainda criança, chamado Micca: e toda a parentela da casa de Siba servia a Mifiboseth."
+    },
+    {
+      "n": 13,
+      "texto": "Vivia pois Mifiboseth em Jerusalem, porque todos os dias comia á meza do Rei: e elle era coxo d’ambos os pés."
+    }
+  ],
+  "notas": {
+    "fn9_1": {
+      "rotulo": "<em>(a) De Saul teu pai.</em>",
+      "texto": "<em>Pai</em> por avô: bem como noutras partes se acha <em>filho</em> por neto: frase frequentissima na Escritura. Pereira."
+    },
+    "fn9_2": {
+      "rotulo": "<em>(b) Ao filho de teu Amo.</em>",
+      "texto": "Graves Interpretes, como Lyra, Caetano, Mariana, Saliano, Menoquio, e Tirino, por <em>filho de teu Amo</em> entendem aqui não a Mifiboseth, mas a Micca seu filho, do qual por isso se faz menção no verso 12. Pereira."
+    },
+    "fn9_3": {
+      "rotulo": "<em>(c) Ao filho de teu Amo.</em>",
+      "texto": "Isto he a Micca, segundo a Nota precedente. Pereira."
+    },
+    "fn9_4": {
+      "rotulo": "<em>(d) Para que se sustente.</em>",
+      "texto": "Elle e sua familia. Pereira."
+    }
+  }
+}

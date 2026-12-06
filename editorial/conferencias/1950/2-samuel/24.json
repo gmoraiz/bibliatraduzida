@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-03.pdf",
+      "paginas": [
+        201,
+        204
+      ],
+      "sha256": "e8b28f13986a0c425aa355720df0da8d6d3322db6a5e70f3a943f1b3cf27b911"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Tornou-se de novo a acender"
+  },
+  "ultimo": {
+    "versiculo": 25,
+    "trecho": "o flagelo que assolava a Israel."
+  },
+  "recorte_sha256": "2e4e6d1059981210cd1803da3e8a2b0f1d04c6b472124f48a9c3f06f8f8f72ca",
+  "observacao": "A página 201 também contém o fim do capítulo 23.",
+  "ocr_sha256": "2b460f5f9824b7f1f8ddc8d1a2bbc1d27fc95f028b1509cb59d83dec13af771a"
+}

@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-05.pdf",
+      "paginas": [
+        326,
+        334
+      ],
+      "sha256": "7eb2204d85daf2469222ecfd5532414a80b739bedcab00880e4c20da63775ef8"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Passado isto, mandou Absalão"
+  },
+  "ultimo": {
+    "versiculo": 37,
+    "trecho": "entrou tambem nella Absalão."
+  },
+  "recorte_sha256": "4d6e196b6125559283bc21d4d71644c0f18d12304a8e5d671024302bb3c19df9",
+  "observacao": "Título, sumário, último versículo e rodapés conferidos no tomo V.",
+  "ocr_sha256": "abc78155a60577c55efd2a447524c4b766ab88642d31e4ca1669eae475ce3730"
+}

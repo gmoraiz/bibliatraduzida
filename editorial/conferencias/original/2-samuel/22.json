@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-05.pdf",
+      "paginas": [
+        379,
+        386
+      ],
+      "sha256": "7eb2204d85daf2469222ecfd5532414a80b739bedcab00880e4c20da63775ef8"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "E David fallou ao Senhor"
+  },
+  "ultimo": {
+    "versiculo": 51,
+    "trecho": "com a sua descendencia para sempre."
+  },
+  "recorte_sha256": "84e05003eb757a72bf4e4e389e50e3d8863cee94272aa8dca7a817b0278fd28f",
+  "observacao": "Título, sumário, último versículo e rodapés conferidos no tomo V.",
+  "ocr_sha256": "76907805312fe31efe196b57ebcd98cd1ad2735df684ecaae2c0d2178bd8ff78"
+}

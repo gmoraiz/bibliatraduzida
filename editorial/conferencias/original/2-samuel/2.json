@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-05.pdf",
+      "paginas": [
+        237,
+        243
+      ],
+      "sha256": "7eb2204d85daf2469222ecfd5532414a80b739bedcab00880e4c20da63775ef8"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Depois disto, consultou David"
+  },
+  "ultimo": {
+    "versiculo": 32,
+    "trecho": "chegou a Hebron ao raiar do dia."
+  },
+  "recorte_sha256": "dcdd29099397d9821be391ee465947f39093692bf6832fb7347960cc412b57ce",
+  "observacao": "A página 237 também contém 1:27. A página 243 traz 2:32 e abre o capítulo III. O rodapé dessa página pertence a 3:3.",
+  "ocr_sha256": "f5639ab62bed5baa325a19ccb9a058ca4b2e25f09f1559a48d29e7aa1d740147"
+}

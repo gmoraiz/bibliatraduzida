@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-03.pdf",
+      "paginas": [
+        145,
+        148
+      ],
+      "sha256": "e8b28f13986a0c425aa355720df0da8d6d3322db6a5e70f3a943f1b3cf27b911"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Aconteceu depois disto morrer o rei"
+  },
+  "ultimo": {
+    "versiculo": 19,
+    "trecho": "dar socorro aos amonitas."
+  },
+  "recorte_sha256": "9db8c8cc9b9fa4e6cc0341869d75bcce743612f070b3599529e1ae14375f09e8",
+  "observacao": "A página 145 também contém o fim do capítulo 9. A página 148 também contém o início do capítulo 11.",
+  "ocr_sha256": "96b07bbfe2e9f6293c49744144701abedb0f7f1f48193736d8a4ddb9f24a4bbf"
+}

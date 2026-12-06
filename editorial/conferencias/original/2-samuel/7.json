@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-05.pdf",
+      "paginas": [
+        270,
+        277
+      ],
+      "sha256": "7eb2204d85daf2469222ecfd5532414a80b739bedcab00880e4c20da63775ef8"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Tendo-se o Rei estabelecido em sua casa"
+  },
+  "ultimo": {
+    "versiculo": 29,
+    "trecho": "bemdita a casa de teu servo."
+  },
+  "recorte_sha256": "c5192c1f6c346fcbc670d2385aab80c13a7046025d14f697d66e6dfa36045b43",
+  "observacao": "A página 277 traz o fim de 7:29 e o título do capítulo VIII.",
+  "ocr_sha256": "c059c1265ced4604f5a01279862753981e8c09bee9752d18adcc35b6ef59b06e"
+}

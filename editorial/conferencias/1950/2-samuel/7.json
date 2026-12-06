@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-03.pdf",
+      "paginas": [
+        137,
+        141
+      ],
+      "sha256": "e8b28f13986a0c425aa355720df0da8d6d3322db6a5e70f3a943f1b3cf27b911"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Aconteceu pois que estando já o rei"
+  },
+  "ultimo": {
+    "versiculo": 29,
+    "trecho": "a casa de teu servo."
+  },
+  "recorte_sha256": "ff8537a05b0425d3a831703e5c7b22ff3b765dafd52caa55100d9bf13b731d76",
+  "observacao": "A página 137 também contém o fim do capítulo 6. A página 141 também contém o início do capítulo 8.",
+  "ocr_sha256": "33f0ad3b90adf9ee00315faf998a063b4d91151aee6131559a9eb1ca49f14b49"
+}

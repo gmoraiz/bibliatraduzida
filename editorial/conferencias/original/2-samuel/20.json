@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-05.pdf",
+      "paginas": [
+        366,
+        371
+      ],
+      "sha256": "7eb2204d85daf2469222ecfd5532414a80b739bedcab00880e4c20da63775ef8"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Succedeo achar-se alli"
+  },
+  "ultimo": {
+    "versiculo": 26,
+    "trecho": "era Sacerdote de David."
+  },
+  "recorte_sha256": "88ef66d7cc20f2557bcb66be0c7c1967c6360642f4050f87e02d5bffc805b1c9",
+  "observacao": "Título, sumário, último versículo e rodapés conferidos no tomo V.",
+  "ocr_sha256": "aa192f2283cb9c9410c3df3620ec569e861d4f106a3ab3f07a4bc30124e9e82a"
+}

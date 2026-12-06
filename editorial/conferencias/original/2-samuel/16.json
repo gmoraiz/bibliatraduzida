@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-05.pdf",
+      "paginas": [
+        334,
+        340
+      ],
+      "sha256": "7eb2204d85daf2469222ecfd5532414a80b739bedcab00880e4c20da63775ef8"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Depois de David ter passado"
+  },
+  "ultimo": {
+    "versiculo": 23,
+    "trecho": "ora estivesse com Absalão."
+  },
+  "recorte_sha256": "612a7520d8e428e0e891b12ad3fca7ca042be8f0ec1f1a4a4fd84b4bf8e27ee1",
+  "observacao": "Título, sumário, último versículo e rodapés conferidos no tomo V.",
+  "ocr_sha256": "9b28304aec6f1c3de3e0697b8ec19f5be87081025fa004f69e6093e0cf34b1e9"
+}

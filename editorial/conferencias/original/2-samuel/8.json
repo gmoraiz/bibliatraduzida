@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-05.pdf",
+      "paginas": [
+        277,
+        281
+      ],
+      "sha256": "7eb2204d85daf2469222ecfd5532414a80b739bedcab00880e4c20da63775ef8"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Depois disto foi, que David"
+  },
+  "ultimo": {
+    "versiculo": 18,
+    "trecho": "erão Sacerdotes."
+  },
+  "recorte_sha256": "6524d9e05e37c0347a6c6cd6aeda62b01209fddf535bfaaa0101bb47d156ef9b",
+  "observacao": "Título, sumário, último versículo e rodapés conferidos no tomo V.",
+  "ocr_sha256": "1c152b709fd1aa64a4928b3c62d1ec80185c6158afa559483a58ca23345c5147"
+}

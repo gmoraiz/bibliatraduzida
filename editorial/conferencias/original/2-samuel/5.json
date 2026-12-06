@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-05.pdf",
+      "paginas": [
+        257,
+        263
+      ],
+      "sha256": "7eb2204d85daf2469222ecfd5532414a80b739bedcab00880e4c20da63775ef8"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Então (a) todas as Tribus"
+  },
+  "ultimo": {
+    "versiculo": 25,
+    "trecho": "até Gezer."
+  },
+  "recorte_sha256": "baa41171959e9d4f81a4579c30d1c398d5211fd412fa602ba50cf4800c83c104",
+  "observacao": "A página 263 é compartilhada com o capítulo VI.",
+  "ocr_sha256": "47574ce5ae5400d2778e1d3394c2e2fe5bb35e9f284aca1eac5f5d63d9303468"
+}

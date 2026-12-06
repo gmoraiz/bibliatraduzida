@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-05.pdf",
+      "paginas": [
+        340,
+        347
+      ],
+      "sha256": "7eb2204d85daf2469222ecfd5532414a80b739bedcab00880e4c20da63775ef8"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Disse pois Aquitofel a Absalão"
+  },
+  "ultimo": {
+    "versiculo": 29,
+    "trecho": "de sede, e de fadiga."
+  },
+  "recorte_sha256": "d87ddcb071049a576c899f322918477c75b3ae78f40453082fb0163e5a45aed1",
+  "observacao": "A página 347 traz a conclusão de 17:29 e do rodapé de Calmet antes do capítulo XVIII.",
+  "ocr_sha256": "5e2341917e8d6fc116754ece45d1a0a28dc373c21455fa7c117ba87f6c0c5823"
+}

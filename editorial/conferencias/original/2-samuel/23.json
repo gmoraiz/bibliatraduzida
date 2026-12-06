@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-05.pdf",
+      "paginas": [
+        386,
+        394
+      ],
+      "sha256": "7eb2204d85daf2469222ecfd5532414a80b739bedcab00880e4c20da63775ef8"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Estas são (a) as ultimas palavras de"
+  },
+  "ultimo": {
+    "versiculo": 39,
+    "trecho": "São por todos trinta e sete."
+  },
+  "recorte_sha256": "c98b1a0bc9f9c1671cb1aa8bc6587d6df6c2907d71c51de8f83c7f1d4bdd29a5",
+  "observacao": "Na página 394, o rodapé (n) vem entre 23:39 e o título do capítulo XXIV.",
+  "ocr_sha256": "11d90efeaeaae3cbd3c2030903469efd2b3cfe2fc4c6729adecb9e040c5e5b1c"
+}

@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-05.pdf",
+      "paginas": [
+        252,
+        256
+      ],
+      "sha256": "7eb2204d85daf2469222ecfd5532414a80b739bedcab00880e4c20da63775ef8"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Tendo ouvido Isboseth filho de Saul"
+  },
+  "ultimo": {
+    "versiculo": 12,
+    "trecho": "no sepulcro d’Abner em Hebron."
+  },
+  "recorte_sha256": "01a3e4388f25e50ebc1f44fe7a2292831c90f8e9649b20c0fa706e6a9df5e11e",
+  "observacao": "A página 252 também encerra o capítulo III. O capítulo V começa na página 257.",
+  "ocr_sha256": "9c8e7c1fc27fb4c6aa8fe4d96c87bc4eea4a5ed0c735652a4a87c62729b7268f"
+}

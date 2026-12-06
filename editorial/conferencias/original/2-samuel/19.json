@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-05.pdf",
+      "paginas": [
+        356,
+        365
+      ],
+      "sha256": "7eb2204d85daf2469222ecfd5532414a80b739bedcab00880e4c20da63775ef8"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Ao mesmo tempo forão noticiar a Joab"
+  },
+  "ultimo": {
+    "versiculo": 43,
+    "trecho": "de Juda respondêrão com desabrimento aos d’Israel."
+  },
+  "recorte_sha256": "8501d920eee83f0fe5c2b395a58d21ba44f2f87fe59ebeaef8fe2592ba7c0687",
+  "observacao": "Título, sumário, último versículo e rodapés conferidos no tomo V.",
+  "ocr_sha256": "cc909bd41c37207d3f47cd2e9fadef57c2bf32da699aa8b1286b399b2817bc5c"
+}

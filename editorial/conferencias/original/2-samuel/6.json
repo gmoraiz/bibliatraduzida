@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-05.pdf",
+      "paginas": [
+        263,
+        270
+      ],
+      "sha256": "7eb2204d85daf2469222ecfd5532414a80b739bedcab00880e4c20da63775ef8"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Tornou David a ajuntar toda a flor"
+  },
+  "ultimo": {
+    "versiculo": 23,
+    "trecho": "até o dia da sua morte."
+  },
+  "recorte_sha256": "326db88fcb539566ba77ac05573c8177d787e0889e654d1413bf1dc381b3f4b7",
+  "observacao": "As páginas 263 e 270 são compartilhadas com os capítulos V e VII.",
+  "ocr_sha256": "f9c2c49ffec905b01ab5baf77d491a0dac97668b10da30f5eada67f0fcb365b8"
+}

@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-05.pdf",
+      "paginas": [
+        296,
+        306
+      ],
+      "sha256": "7eb2204d85daf2469222ecfd5532414a80b739bedcab00880e4c20da63775ef8"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Enviou o Senhor pois Nathan a David"
+  },
+  "ultimo": {
+    "versiculo": 31,
+    "trecho": "com todo o seu exercito."
+  },
+  "recorte_sha256": "dd85e922fce1215d10c92623fc6312aefd16c5117867cf81b07fa2039279b472",
+  "observacao": "Título, sumário, último versículo e rodapés conferidos no tomo V.",
+  "ocr_sha256": "0813424f1443bec7d6e6ce6d550c5a2f29407bf6354d86cd37c0c2249708ac52"
+}

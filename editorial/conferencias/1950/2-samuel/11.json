@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-03.pdf",
+      "paginas": [
+        148,
+        151
+      ],
+      "sha256": "e8b28f13986a0c425aa355720df0da8d6d3322db6a5e70f3a943f1b3cf27b911"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Sucedeu porém que tendo decorrido um ano"
+  },
+  "ultimo": {
+    "versiculo": 27,
+    "trecho": "aos olhos do Senhor. (7)"
+  },
+  "recorte_sha256": "862de50db3d897119d0c516eb7247d3892c5a82e49f57ce5399430f7997a2538",
+  "observacao": "A página 148 também contém o fim do capítulo 10. A página 151 também contém o início do capítulo 12.",
+  "ocr_sha256": "e22edf0127e5c9817b86773cf5ccab641cdbe0f614c359b7b43532ac4edb538a"
+}

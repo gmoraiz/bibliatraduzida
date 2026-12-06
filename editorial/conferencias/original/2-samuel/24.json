@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-05.pdf",
+      "paginas": [
+        394,
+        401
+      ],
+      "sha256": "7eb2204d85daf2469222ecfd5532414a80b739bedcab00880e4c20da63775ef8"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "(a) Tornou-se de novo a accender o"
+  },
+  "ultimo": {
+    "versiculo": 25,
+    "trecho": "cessou o flagello que assolava a Israel."
+  },
+  "recorte_sha256": "1999ef22ec7fd0da8c2beb516309dd0577b70a775b9335742079bfc0c43d2634",
+  "observacao": "A página física 401, impressa 377, encerra o versículo 25, o livro e o rodapé de Pereira. A seguinte está em branco.",
+  "ocr_sha256": "a46439fd1478166ca97c117d546c8967f5632ac225828686fdc053dc16614a2a"
+}

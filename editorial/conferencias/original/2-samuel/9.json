@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-05.pdf",
+      "paginas": [
+        282,
+        284
+      ],
+      "sha256": "7eb2204d85daf2469222ecfd5532414a80b739bedcab00880e4c20da63775ef8"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Hum dia disse David"
+  },
+  "ultimo": {
+    "versiculo": 13,
+    "trecho": "e elle era coxo d’ambos os pés."
+  },
+  "recorte_sha256": "964f9b32e5b685a02b55886c7c51208125dc84c51871c73df5b889f1c20afd0d",
+  "observacao": "Título, sumário, último versículo e rodapés conferidos no tomo V.",
+  "ocr_sha256": "4d22744d0462a4d8e43820457096d7b723a30ebfb4760ceba60c4a96bbb69ca8"
+}
