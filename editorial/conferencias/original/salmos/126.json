@@ -1,0 +1,22 @@
+{
+  "fontes": [
+    {
+      "volume": "at-10.pdf",
+      "paginas": [
+        323,
+        324
+      ],
+      "sha256": "f1c5b577b51a01f23535e98f72c5c6d86c9f5b774fdc302d59dda0f6119ef0e9"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Cantico gradual"
+  },
+  "ultimo": {
+    "versiculo": 5,
+    "trecho": "seus inimigos na porta."
+  },
+  "recorte_sha256": "0846b7f5f57dde66428a4bec760b1534df40f0dbe47003c40825d87e784598f7",
+  "ocr_sha256": "65e8bd0c6d6a216c09bf88ece5e53ef78f07dd638d6280217092830cac54a129"
+}

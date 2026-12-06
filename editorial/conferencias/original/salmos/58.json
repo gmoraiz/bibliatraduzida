@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-09.pdf",
+      "paginas": [
+        387,
+        392
+      ],
+      "sha256": "25dde1999caaa579062192ec625f9b0289e29c1e46203d14d15d2b5bb9fc4a5e"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 0,
+    "trecho": "Para o fim,"
+  },
+  "ultimo": {
+    "versiculo": 18,
+    "trecho": "Deos meu, misericordia minha."
+  },
+  "recorte_sha256": "df42865c9d0afe2939bd2a78c9b7301fded5e48fb93e2ce927f4ba3f84cf4347",
+  "observacao": "Tomo IX, pp. impressas 273–278. A última página traz o v. 18 e a nota (k).",
+  "ocr_sha256": "d7259b93fa3ea8f56ec39ef7ce7dec0778853d621cec8cad73986f78ed91587b"
+}

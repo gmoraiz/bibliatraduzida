@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-05.pdf",
+      "paginas": [
+        182,
+        184
+      ],
+      "sha256": "44d5189a26a2f5236151235dbb0274f9b979e2c53841f489cfabb5d828ec2d21"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Cântico do Salmo da Ressurreição."
+  },
+  "ultimo": {
+    "versiculo": 20,
+    "trecho": "nem apartou a sua misericórdia de mim."
+  },
+  "recorte_sha256": "0781953032757290a368aa7905e149dcf9170855f92abc3c1ea38ef84544c6c1",
+  "observacao": "O título do Salmo 65 está na página 182 e o versículo final na página 184.",
+  "ocr_sha256": "8c452228ba383b875c6bbed9a501a65adae1cfd3bab6d8052972183e0766f9be"
+}

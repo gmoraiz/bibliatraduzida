@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-05.pdf",
+      "paginas": [
+        154,
+        155
+      ],
+      "sha256": "44d5189a26a2f5236151235dbb0274f9b979e2c53841f489cfabb5d828ec2d21"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Para instrução de Davi,"
+  },
+  "ultimo": {
+    "versiculo": 9,
+    "trecho": "os meus inimigos. (3)"
+  },
+  "recorte_sha256": "51b3b49f6c4cb8208161dd81eb25ea889217a998301c8ce4abda0234275d63d9",
+  "observacao": "O Salmo 54 começa na página 155.",
+  "ocr_sha256": "7b42c85b5b2cd654f93e130556e21cda315d1c9e751d53f6b5a983fd10dfe34a"
+}

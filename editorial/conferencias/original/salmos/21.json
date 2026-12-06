@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-09.pdf",
+      "paginas": [
+        199,
+        210
+      ],
+      "sha256": "25dde1999caaa579062192ec625f9b0289e29c1e46203d14d15d2b5bb9fc4a5e"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Para o fim Salmo de David"
+  },
+  "ultimo": {
+    "versiculo": 32,
+    "trecho": "ao Povo que ha de nascer, ao qual fez o Senhor."
+  },
+  "recorte_sha256": "86438bb5c3137fd2fe319a5780759ac89bb9762fc961ac39eac25636f81a22cf",
+  "observacao": "A nota (n) atravessa as páginas 204–206.",
+  "ocr_sha256": "b821234dd546599ef594fe7288acd906034c0db8edd6238804d1a6b7b92651cb"
+}

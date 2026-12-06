@@ -1,6 +1,6 @@
 {
   "num": 145,
-  "sumario": "Lauda, anima. We are not to trust in men, but in God alone.",
+  "sumario": "Lauda, anima. <em>We are not to trust in men, but in God alone.</em>",
   "versiculos": [
     {
       "n": 1,
@@ -40,7 +40,7 @@
     },
     {
       "n": 10,
-      "texto": "The Lord shall reign for ever: thy God, O Sion, unto generation and generation. ​"
+      "texto": "The Lord shall reign for ever: thy God, O Sion, unto generation and generation."
     }
   ],
   "notas": {},

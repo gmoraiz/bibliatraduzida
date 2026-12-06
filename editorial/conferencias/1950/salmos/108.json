@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-05.pdf",
+      "paginas": [
+        295,
+        298
+      ],
+      "sha256": "44d5189a26a2f5236151235dbb0274f9b979e2c53841f489cfabb5d828ec2d21"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Ao regente do côro"
+  },
+  "ultimo": {
+    "versiculo": 31,
+    "trecho": "a minha alma dos perseguidores."
+  },
+  "recorte_sha256": "0d93e9d8a0a49983de828c04f53f5f6f6639753c88e80f0fe3a435c68034ef30",
+  "observacao": "A página 295 contém também o final do Salmo 107. A página 298 contém também o início do Salmo 109. Na nota (5) de 108:15, a fotografia da página 297 documenta a falha. O texto para leitura traz [trecho apagado] na lacuna.",
+  "ocr_sha256": "61894a27c2033a2df939582b426502ff651b66e81aa85b0f5684540363a80f67"
+}

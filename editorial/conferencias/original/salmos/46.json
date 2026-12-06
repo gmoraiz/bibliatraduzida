@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-09.pdf",
+      "paginas": [
+        328,
+        331
+      ],
+      "sha256": "25dde1999caaa579062192ec625f9b0289e29c1e46203d14d15d2b5bb9fc4a5e"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "(a) Para o fim, para os filhos de Coré, Salmo."
+  },
+  "ultimo": {
+    "versiculo": 10,
+    "trecho": "grandemente exaltados."
+  },
+  "recorte_sha256": "06e696b1dbd7fedf7507c902a2d589d33b92835c17a9617305517fbdd78ebb1f",
+  "observacao": "Páginas impressas 214–217. A primeira traz o final do Salmo 45. Na última, o versículo 10 tem as chamadas (e), (f) e (g), com os três rodapés na própria página.",
+  "ocr_sha256": "80143566548d4845b3806c8758db6cb7fe627776d851f0a4c997de6d56a49ed1"
+}

@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-05.pdf",
+      "paginas": [
+        360,
+        361
+      ],
+      "sha256": "44d5189a26a2f5236151235dbb0274f9b979e2c53841f489cfabb5d828ec2d21"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Ao regente do côro salmo de Davi."
+  },
+  "ultimo": {
+    "versiculo": 14,
+    "trecho": "habitarão em a tua presença."
+  },
+  "recorte_sha256": "b7cc55435277905f45bacf674ca5d1febba56a43d9d2a5903865c594d63326ba",
+  "observacao": "A página 360 é compartilhada com o Salmo 138. A página 361 é compartilhada com o Salmo 140.",
+  "ocr_sha256": "2f982987bd6102529daf6a87c49291a4b6fd0fb363f256a3abd490c1bfd10737"
+}

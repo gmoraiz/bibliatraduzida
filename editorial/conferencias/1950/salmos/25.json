@@ -1,0 +1,22 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-05.pdf",
+      "paginas": [
+        76,
+        78
+      ],
+      "sha256": "44d5189a26a2f5236151235dbb0274f9b979e2c53841f489cfabb5d828ec2d21"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Salmo de Davi."
+  },
+  "ultimo": {
+    "versiculo": 12,
+    "trecho": "te bendirei, ó Senhor."
+  },
+  "recorte_sha256": "a69394610999ccfbf5e4b530fdfb281647531f1c41c56520cf7f3eae992a9b03",
+  "ocr_sha256": "b7d580fa899023af1e1c8ad96b1ff2d08adfe3f473c43e2308f50198db60a24c"
+}

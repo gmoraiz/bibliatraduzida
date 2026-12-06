@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-09.pdf",
+      "paginas": [
+        167,
+        173
+      ],
+      "sha256": "25dde1999caaa579062192ec625f9b0289e29c1e46203d14d15d2b5bb9fc4a5e"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "(a) Inscripção do titulo pelo mesmo David"
+  },
+  "ultimo": {
+    "versiculo": 10,
+    "trecho": "deleites na tua direita para sempre."
+  },
+  "recorte_sha256": "31c6d643b13f1b84ff7b23f67bb7e837f634e640f88ee3bb51c3ac5e5faf7eaf",
+  "observacao": "A estrofe «A mim me fizeste conhecer» segue o número 10 sem nova numeração.",
+  "ocr_sha256": "c73910b8a958ec8837b06c2022bc3a757cd9da9cb064d3eefda03aba6ab70c77"
+}

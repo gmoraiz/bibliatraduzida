@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-05.pdf",
+      "paginas": [
+        308,
+        309
+      ],
+      "sha256": "44d5189a26a2f5236151235dbb0274f9b979e2c53841f489cfabb5d828ec2d21"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Amei, porque o Senhor ouvirá"
+  },
+  "ultimo": {
+    "versiculo": 9,
+    "trecho": "na região dos vivos. (2)"
+  },
+  "recorte_sha256": "4e0d5d5690f70da191798e7caeb56296ae24c009ff560cdacddf5ee006c8b016",
+  "observacao": "A página 308 é compartilhada com o Salmo 113. A página 309 é compartilhada com o Salmo 115.",
+  "ocr_sha256": "880de14544692cfdc5949823382b441d406452131a377ed25c64d7ad023ae3bd"
+}

@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-09.pdf",
+      "paginas": [
+        383,
+        387
+      ],
+      "sha256": "25dde1999caaa579062192ec625f9b0289e29c1e46203d14d15d2b5bb9fc4a5e"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 0,
+    "trecho": "Para o fim,"
+  },
+  "ultimo": {
+    "versiculo": 12,
+    "trecho": "sobre a terra."
+  },
+  "recorte_sha256": "f00db990e7fecab6e11ec8ade54ab39207c52df1663696443e5c1243ea71fe26",
+  "observacao": "Tomo IX, pp. impressas 269–273. As notas (a), (c) e (f) atravessam mudanças de página.",
+  "ocr_sha256": "bd942d60717d7715e3ae0b11445a0d5dc181db3bad7ec412de7b382fbc9207d5"
+}

@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-10.pdf",
+      "paginas": [
+        405,
+        407
+      ],
+      "sha256": "f1c5b577b51a01f23535e98f72c5c6d86c9f5b774fdc302d59dda0f6119ef0e9"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "(a) Alleluia."
+  },
+  "ultimo": {
+    "versiculo": 6,
+    "trecho": "louve o Senhor. Alleluia."
+  },
+  "recorte_sha256": "add380a602c591907423671bf948662fd7ce54a97efd46eba148bfef303eca5f",
+  "observacao": "A página final traz a última nota e «Fim dos Salmos.». A primeira palavra da citação de Jerônimo na nota (f) tem tinta falhada; ver fotografia e cartão. Leitura proposta «[Om]ne», baseada na citação de Jerônimo, Sl 150:6.",
+  "ocr_sha256": "bab2baccdc671f33bbcd4c7e0def7ed7308afeecb48f65658029b1e973f0dcab"
+}

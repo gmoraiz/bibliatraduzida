@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-05.pdf",
+      "paginas": [
+        39,
+        40
+      ],
+      "sha256": "44d5189a26a2f5236151235dbb0274f9b979e2c53841f489cfabb5d828ec2d21"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Ao regente do côro, salmo de Davi."
+  },
+  "ultimo": {
+    "versiculo": 8,
+    "trecho": "olha para a eqüidade."
+  },
+  "recorte_sha256": "3227f738a360d15cf9ec3c82d2117680b9e207fab704967de78d780880b1bb23",
+  "observacao": "Começa após o “Salmo 10 segundo os hebreus”, que ocupa as pp. 37–38. Na p. 40 começa o Sl 11.",
+  "ocr_sha256": "0bc6b69d86786da4f7dd7e28ee19631c6d37097c2c506efc988ce9d6b6190a53"
+}

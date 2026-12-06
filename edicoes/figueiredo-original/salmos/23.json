@@ -1,0 +1,61 @@
+{
+  "num": 23,
+  "sumario": "<em>Salmo Historico, e moral: As faustas acclamações do Povo com o Rei, ao trasladar-se a Arca da casa de Obededom para o Tabernaculo de Sião, em figura do triunfo da Ascensão ao Ceo.</em>",
+  "versiculos": [
+    {
+      "n": 1,
+      "texto": "<sup data-nota=\"fn23_a\"><em>(a)</em></sup> Para o primeiro dia da semana, Salmo de David.<br>Do Senhor he a terra, e tudo o que a enche: a redondeza da terra, e todos os seus habitadores.",
+      "margem": "Ps. XLIX. 12. I. Cor. X. 26."
+    },
+    {
+      "n": 2,
+      "texto": "Porque elle a fundou <sup data-nota=\"fn23_b\"><em>(b)</em></sup> sobre os mares: e a estabeleceo sobre os rios."
+    },
+    {
+      "n": 3,
+      "texto": "Quem subirá ao monte do Senhor? ou quem estará no seu santo Lugar?"
+    },
+    {
+      "n": 4,
+      "texto": "O innocente de mãos e limpo de coração, <sup data-nota=\"fn23_c\"><em>(c)</em></sup> o que não recebeo em vão a sua alma, nem fez juramentos dolosos ao seu proximo."
+    },
+    {
+      "n": 5,
+      "texto": "Este receberá a benção do Senhor: e a misericordia de Deos seu Salvador."
+    },
+    {
+      "n": 6,
+      "texto": "Esta he a geração dos que o buscão, dos que buscão a face do Deos de Jacob."
+    },
+    {
+      "n": 7,
+      "texto": "Levantai, ó Principes, as vossas portas, levantai-vos, ó portas eternas: e entrará o Rei da Gloria."
+    },
+    {
+      "n": 8,
+      "texto": "Quem he este Rei da Gloria? o Senhor forte e poderoso: o Senhor poderoso na batalha."
+    },
+    {
+      "n": 9,
+      "texto": "Levantai, ó Principes, as vossas portas: levantai-vos, ó portas eternas: e entrará o Rei da Gloria."
+    },
+    {
+      "n": 10,
+      "texto": "Quem he este Rei da Gloria? o Senhor das virtudes esse he o Rei da Gloria."
+    }
+  ],
+  "notas": {
+    "fn23_a": {
+      "rotulo": "(a)",
+      "texto": "<em>Para o primeiro dia da semana. Prima sabbati</em>, diz a Vulgata com os Setenta, o que denota o Domingo. O Syriaco tem, <em>de die quâ cœpit Deus creare</em>: Sobre o dia, em que Deos começou a creação do Mundo. Mas no Hebreo não se acha tal inscripção: e assim admiro-me de que Le Gros a pozesse, tendo-se proposto traduzir a Biblia sobre os Textos originaes. Pereira."
+    },
+    "fn23_b": {
+      "rotulo": "(b)",
+      "texto": "<em>Sobre os mares.</em> Assim mais adiante, <em>sobre os rios.</em> E em ambos os lugares quer dizer o Salmista, que Deos fundará a terra superior aos mares, e aos rios, pelos altos montes, e despenhadas serranias, de que cercou as aguas, para com estas, como Fortalezas, que lhes impôz, cohibir a sua furia. Bossuet."
+    },
+    "fn23_c": {
+      "rotulo": "(c)",
+      "texto": "<em>O que não recebeo em vão a sua alma.</em> O que não jurou falso contra a sua alma. Bossuet."
+    }
+  }
+}

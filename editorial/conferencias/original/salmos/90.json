@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-10.pdf",
+      "paginas": [
+        134,
+        137
+      ],
+      "sha256": "f1c5b577b51a01f23535e98f72c5c6d86c9f5b774fdc302d59dda0f6119ef0e9"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 0,
+    "trecho": "(a) Louvor de Cantico de David."
+  },
+  "ultimo": {
+    "versiculo": 16,
+    "trecho": "o meu Salvador."
+  },
+  "recorte_sha256": "8d138483b2ee0e732c2cf3734588953a362390ec1323ed76671bfaf08c9f69b1",
+  "observacao": "Tomo X, páginas impressas 126–129.",
+  "ocr_sha256": "cd24d8aceaf844c10a189ab36d025172437ed054033eca75650be6f0d33c52ef"
+}

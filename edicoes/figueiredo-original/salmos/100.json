@@ -1,0 +1,56 @@
+{
+  "num": 100,
+  "sumario": "<em>David na sua pessoa põe diante de todos os Principes hum espelho, em que devem vêr-se para o governo dos seus Estados.</em>",
+  "versiculos": [
+    {
+      "n": 1,
+      "texto": "<sup data-nota=\"fn100_1\"><em>(a)</em></sup> Salmo do mesmo David. Eu te cantarei a ti, Senhor, a tua misericordia, <sup data-nota=\"fn100_2\"><em>(b)</em></sup> e a tua justiça. Direi Salmos,"
+    },
+    {
+      "n": 2,
+      "texto": "e me applicarei a conhecer o caminho da innocencia, quando vieres a mim. Caminhava eu na innocencia do meu coração, no meio da minha casa."
+    },
+    {
+      "n": 3,
+      "texto": "Não punha diante dos meus olhos <sup data-nota=\"fn100_3\"><em>(c)</em></sup> cousa injusta: aborrecia aos que fazião prevaricações. Não se unia a mim"
+    },
+    {
+      "n": 4,
+      "texto": "coração depravado: ao malicioso que se affastava de mim não o conhecia."
+    },
+    {
+      "n": 5,
+      "texto": "Ao que secretamente dizia mal do seu proximo, a este perseguia. Com homem de olhos soberbos, e de coração insaciavel, com esse não comia."
+    },
+    {
+      "n": 6,
+      "texto": "Os meus olhos só olhavão para os fiéis do paiz para que se assentassem comigo: o que andava em caminho de innocencia, esse me servia."
+    },
+    {
+      "n": 7,
+      "texto": "Não habitará no meio da minha casa o que obra com soberba: o que falla cousas iniquas não entrou direito <sup data-nota=\"fn100_4\"><em>(d)</em></sup> na vista dos meus olhos."
+    },
+    {
+      "n": 8,
+      "texto": "Pela manhã entregava á morte todos os peccadores da terra: a fim de exterminar da Cidade do Senhor a todos os que obravão maldade."
+    }
+  ],
+  "notas": {
+    "fn100_1": {
+      "rotulo": "<em>(a) Salmo, &amp;c.</em>",
+      "texto": "O Padre de Carrieres observa, que todos os versos deste Salmo, que na Vulgata são do preterito, no Hebreo se achão no futuro. Donde elle conclue, que, segundo a Vulgata se deve considerar este Salmo, como huma Acção de graças, que o Real Profeta dá ao Senhor pelas virtudes que elle com o soccorro Divino praticou: e, segundo o Hebreo, como huma Oração, que David faz a Deos, pedindo-lhe as virtudes, que lhe erão necessarias, para cumprir as obrigações de hum Principe. Pereira."
+    },
+    "fn100_2": {
+      "rotulo": "<em>(b) E a tua justiça.</em>",
+      "texto": "Porque todas as obras de Deos se comprehendem na misericordia, e na justiça, e este he digno argumento dos louvores do Senhor, e dos nossos Canticos. P. Scio."
+    },
+    "fn100_3": {
+      "rotulo": "<em>(c) Cousa injusta, &amp;c.</em>",
+      "texto": "Não me propunha cousa injusta para praticalla, ou para permitilla em outros. Pereira."
+    },
+    "fn100_4": {
+      "rotulo": "<em>(d) Na vista, &amp;c.</em>",
+      "texto": "O Hebreo diz: <em>Não habitará no interior da minha Casa o que faz engano: o que falla mentiras de nenhuma maneira se firmará diante dos meus olhos.</em> P. Scio."
+    }
+  }
+}

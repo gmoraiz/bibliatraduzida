@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-10.pdf",
+      "paginas": [
+        268,
+        306
+      ],
+      "sha256": "f1c5b577b51a01f23535e98f72c5c6d86c9f5b774fdc302d59dda0f6119ef0e9"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 0,
+    "trecho": "(a) Alleluia."
+  },
+  "ultimo": {
+    "versiculo": 176,
+    "trecho": "esqueci dos teus mandamentos."
+  },
+  "recorte_sha256": "f0485fdd608564370aa92a4e9a1c5837afe8f4d0f17527b7e93b5b84c1c800fe",
+  "observacao": "Tomo X, páginas impressas 260–298. O salmo tem 22 estrofes com oito versículos cada. A nota da epígrafe atravessa três páginas. A nota (ss) precede a respectiva chamada de 118:80 na página seguinte. A última página inclui a nota (kk), junto ao começo do Salmo 119. P. 270, nota (u) ao v. 38: a tinta falhou em três linhas. Publicadas as sugestões «p[ala]vra» e «serv[o]» e dois trechos apagados com fotografia. P. 273, nota (dd) ao v. 48: «d[e]sejo», com imagem da quebra de linha.",
+  "ocr_sha256": "a3800baf998f27bf00c1ba9e1b15d1b4017135394b1edf7ee9b07fef21839db5"
+}

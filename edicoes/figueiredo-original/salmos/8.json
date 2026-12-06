@@ -1,0 +1,62 @@
+{
+  "num": 8,
+  "sumario": "<em>David neste Salmo engrandece a admiravel providencia que Deos usou com o homem, tanto na sua primeira creação, como na sua renovação por meio de Jesu Christo.</em>",
+  "versiculos": [
+    {
+      "n": 1,
+      "texto": "Para o fim <sup data-nota=\"fn8_a\"><em>(a)</em></sup> para os lagares, Salmo de David."
+    },
+    {
+      "n": 2,
+      "texto": "Senhor, nosso Dominador Soberano, que admiravel he o teu Nome em toda a terra!<br>Porque a tua magnificencia se elevou sobre os Ceos."
+    },
+    {
+      "n": 3,
+      "texto": "<sup data-nota=\"fn8_b\"><em>(b)</em></sup> Tu fizeste sahir da boca dos infantes e dos que mammão hum louvor perfeito, por causa de teus inimigos, para destruires ao inimigo e o vingativo."
+    },
+    {
+      "n": 4,
+      "texto": "Porque eu hei de ver os teus Ceos, obra dos teus dedos: a Lua e as estrellas, que tu estabeleceste."
+    },
+    {
+      "n": 5,
+      "texto": "Que he o homem, para tu te lembrares delle? ou que he o filho do homem, para tu o visitares?"
+    },
+    {
+      "n": 6,
+      "texto": "Pouco menor o fizeste que os Anjos, de gloria e de honra o coroaste:",
+      "margem": "Heb. II. 7."
+    },
+    {
+      "n": 7,
+      "texto": "e tu o pozeste sobre as obras das tuas mãos."
+    },
+    {
+      "n": 8,
+      "texto": "<sup data-nota=\"fn8_c\"><em>(c)</em></sup> Todas as cousas sujeitaste debaixo de seus pés, as ovelhas e as vacas todas: e além destes os outros animaes do campo.",
+      "margem": "Gen. I. 28. 1. Cor. XV. 26."
+    },
+    {
+      "n": 9,
+      "texto": "As aves do Ceo, e os peixes do mar, que discorrem pelas veredas do mar."
+    },
+    {
+      "n": 10,
+      "texto": "Senhor, nosso Dominador Soberano, que admiravel he o teu Nome em toda a terra!"
+    }
+  ],
+  "notas": {
+    "fn8_a": {
+      "rotulo": "(a)",
+      "texto": "<em>Para os lagares.</em> Hẽ o que quer dizer, <em>Pro torcularibus</em>, que a Vulgata seguindo aos Setenta traz não só aqui no Salmo VIII. mas tambem nos Salmos LXXX. e LXXXIII. E este he outro Titulo, em cuja intelligencia andão os Interpretes ás apalpadelas: assim porque o termo <em>Gittith</em>, que vem no Hebreo, não tem nada com os lagares; (pois que se cremos a Calmet, o que sôa <em>Gittith</em>, he precisamente a mulher natural de <em>Geth</em>) como porque no Texto do Salmo não se diz nada de vindimas.<br><br>O Padre Houbigant na Versão Latina da sua Biblia Hebraica sim conservou aqui o mesmo Titulo, <em>Pro torcularibus</em>: mas logo advertio, que como estes Titulos pela maior parte são inintelligiveis, a sua tenção era, não tanto explical-los, como não os omittir.<br><br>A Bossuet lembrava-lhe, que este Titulo poderia ser posto para denotar, que os taes Salmos erão cantados na grande Festa dos Tabernaculos, que concorria com o tempo das vindimas. E eu creio que Bossuet teria fallado com mais confiança e asseveração, se houvera advertido, que Santo Athanasio na Carta a Marcellino tinha chamado a estes Salmos, <em>Canticos Vindimaes</em>.<br><br>Santo Agostinho, que no expôr dos Salmos sempre busca como principal o sentido mystico, diz que pelos <em>lagares</em> se devem aqui entender as Igrejas particulares, de que se compõe a Igreja universal. Nas quaes Igrejas, ou Igreja estão misturados os máos com os bons, assim como na videira, e oliveira está misturado o que não ha de ser vinho, nem azeite, como o que o ha de ser; até que o pezo, e compressão da vara do lagar, symbolo do Juizo de Deos, venha a separar o vinho da grainha, o azeite da agua ruça. Pereira."
+    },
+    "fn8_b": {
+      "rotulo": "(b)",
+      "texto": "<em>Tu fizeste sahir da boca dos infantes, &c.</em> Este lugar accommodou Christo a si, em occasião que com effeito o louvavão os meninos de Jerusalem. Matth. XXI. 16. Bossuet."
+    },
+    "fn8_c": {
+      "rotulo": "(c)",
+      "texto": "<em>Todas as cousas, &c.</em> S. Paulo, Hebr. II. 5. nos ensina, que isto só a Christo convem perfeitamente. Bossuet."
+    }
+  }
+}

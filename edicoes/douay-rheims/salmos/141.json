@@ -1,6 +1,6 @@
 {
   "num": 141,
-  "sumario": "Voce mea. A prayer of David in extremity of danger.",
+  "sumario": "Voce mea. <em>A prayer of David in extremity of danger.</em>",
   "versiculos": [
     {
       "n": 1,
@@ -32,7 +32,7 @@
     },
     {
       "n": 8,
-      "texto": "Bring my soul out of prison, that I may praise thy name: the just wait for me, until thou reward me. ​"
+      "texto": "Bring my soul out of prison, that I may praise thy name: the just wait for me, until thou reward me."
     }
   ],
   "notas": {},

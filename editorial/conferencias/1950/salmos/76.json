@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-05.pdf",
+      "paginas": [
+        217,
+        219
+      ],
+      "sha256": "44d5189a26a2f5236151235dbb0274f9b979e2c53841f489cfabb5d828ec2d21"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Ao regente do côro, para Iditum, salmo de Asaf."
+  },
+  "ultimo": {
+    "versiculo": 21,
+    "trecho": "pela mão de Moisés e de Aarão."
+  },
+  "recorte_sha256": "f0a688524c89eb55dc6797643e6d760d9911544ab4252a6763cd921883dd2c47",
+  "observacao": "O Salmo 75 termina na página 217.",
+  "ocr_sha256": "dec8adfdf12a00bbccb6e30a9ef67a05d01376480ade84d71e87b5d850bbc998"
+}

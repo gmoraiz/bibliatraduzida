@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-09.pdf",
+      "paginas": [
+        296,
+        300
+      ],
+      "sha256": "25dde1999caaa579062192ec625f9b0289e29c1e46203d14d15d2b5bb9fc4a5e"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "(a) Para o fim, Salmo do mesmo David."
+  },
+  "ultimo": {
+    "versiculo": 14,
+    "trecho": "assim seja, assim seja."
+  },
+  "recorte_sha256": "7003671734df396b0f800c5d908eaafa3ba8046c0f627a6ef15cccba97205a8a",
+  "observacao": "Tomo IX, pp. impressas 182–186. A nota (h) continua na p. impressa 187, página física 301 de at-09.pdf.",
+  "ocr_sha256": "c56d633b0bea042b59247bca765e16af8c5d8de54adc7307f12cf7c5339f8f12"
+}

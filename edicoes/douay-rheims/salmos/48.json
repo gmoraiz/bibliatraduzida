@@ -1,6 +1,6 @@
 {
   "num": 48,
-  "sumario": "Audite haec, omnes gentes. The folly of worldlings, who live on in sin, without thinking of death or hell.",
+  "sumario": "Audite haec, omnes gentes. <em>The folly of worldlings, who live on in sin, without thinking of death or hell.</em>",
   "versiculos": [
     {
       "n": 1,
@@ -84,7 +84,7 @@
     },
     {
       "n": 21,
-      "texto": "Man when he was in honour did not understand: he hath been compared to senseless beasts, and made like to them. ​"
+      "texto": "Man when he was in honour did not understand: he hath been compared to senseless beasts, and made like to them."
     }
   ],
   "notas": {},

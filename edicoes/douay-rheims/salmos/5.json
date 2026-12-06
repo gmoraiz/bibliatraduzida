@@ -1,6 +1,6 @@
 {
   "num": 5,
-  "sumario": "Verba mea auribul. A prayer to God against the iniquities of men.",
+  "sumario": "Verba mea auribul. <em>A prayer to God against the iniquities of men.</em>",
   "versiculos": [
     {
       "n": 1,
@@ -44,8 +44,7 @@
     },
     {
       "n": 11,
-      "texto": "Their throat is an open sepulchre: they dealt deceitfully with their tongues: judge them, O God. Let them fall from their devices: according to the multitude of their wickedness cast them out: for they have provoked thee, O Lord.",
-      "nota": "fn5_7"
+      "texto": "<sup data-nota=\"fn5_7\">[7]</sup>Their throat is an open sepulchre: they dealt deceitfully with their tongues: judge them, O God. Let them fall from their devices: according to the multitude of their wickedness cast them out: for they have provoked thee, O Lord."
     },
     {
       "n": 12,
@@ -53,7 +52,7 @@
     },
     {
       "n": 13,
-      "texto": "For thou wilt bless the just. O Lord, thou hast crowned us, as with a shield of thy good will. ​"
+      "texto": "For thou wilt bless the just. O Lord, thou hast crowned us, as with a shield of thy good will."
     }
   ],
   "notas": {

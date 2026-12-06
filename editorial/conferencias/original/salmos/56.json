@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-09.pdf",
+      "paginas": [
+        380,
+        383
+      ],
+      "sha256": "25dde1999caaa579062192ec625f9b0289e29c1e46203d14d15d2b5bb9fc4a5e"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 0,
+    "trecho": "Para o fim,"
+  },
+  "ultimo": {
+    "versiculo": 12,
+    "trecho": "a tua gloria sobre toda a terra."
+  },
+  "recorte_sha256": "a1e1b421987fd782bfa03dbdb0d87767ea59f5a09a5c4c320a6b951e83472e56",
+  "observacao": "Tomo IX, pp. impressas 266–269. A p. 269 também abre o Salmo LVII.",
+  "ocr_sha256": "5022c96a7352ab5f3dad178eac4cc78ec35a7b7be8b41cd65c4b02ee47db7690"
+}

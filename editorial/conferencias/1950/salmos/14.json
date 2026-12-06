@@ -1,0 +1,22 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-05.pdf",
+      "paginas": [
+        45,
+        45
+      ],
+      "sha256": "44d5189a26a2f5236151235dbb0274f9b979e2c53841f489cfabb5d828ec2d21"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Salmo de Davi."
+  },
+  "ultimo": {
+    "versiculo": 5,
+    "trecho": "descansará eternamente."
+  },
+  "recorte_sha256": "87a15ef875371e9578c2bcf5b026a60ed74bde58f72eabb9c60d73f56c9d136d",
+  "ocr_sha256": "d49da2a9a027ff481bd7cf04818c9f69609a630fa3e31fb6405d0410a7da4896"
+}

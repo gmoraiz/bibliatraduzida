@@ -1,0 +1,22 @@
+{
+  "fontes": [
+    {
+      "volume": "at-09.pdf",
+      "paginas": [
+        212,
+        214
+      ],
+      "sha256": "25dde1999caaa579062192ec625f9b0289e29c1e46203d14d15d2b5bb9fc4a5e"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "(a) Para o primeiro dia da semana"
+  },
+  "ultimo": {
+    "versiculo": 10,
+    "trecho": "o Senhor das virtudes esse he o Rei da Gloria."
+  },
+  "recorte_sha256": "3b7c1a0371e0f14ceb3bbbb52cb928f569c5b8de7ae4c06506fa088315c53e6b",
+  "ocr_sha256": "26aebfa2757f82eb3a6b914d1c7d38d2b59bf8e286c3c967e77c6cdafb578d61"
+}

@@ -1,0 +1,44 @@
+{
+  "num": 127,
+  "sumario": "<em>Frutos do temor de Deos. Póde applicar-se a ambos os Testamentos.</em>",
+  "versiculos": [
+    {
+      "n": 1,
+      "texto": "Cantico gradual.<br>Bemaventurados todos os que temem ao Senhor, os que andão nos seus caminhos."
+    },
+    {
+      "n": 2,
+      "texto": "Porque comerás dos trabalhos das tuas mãos: bemaventurado és, e te hirá bem."
+    },
+    {
+      "n": 3,
+      "texto": "Tua mulher será <sup data-nota=\"fn127_a\"><em>(a)</em></sup> no retiro de tua casa, como vide abundante.<br>Teus filhos <sup data-nota=\"fn127_b\"><em>(b)</em></sup> como pimpolhos de oliveiras, estarão ao redor da tua mesa."
+    },
+    {
+      "n": 4,
+      "texto": "Eis-aqui como será abençoado o homem, que teme ao Senhor."
+    },
+    {
+      "n": 5,
+      "texto": "Abençôe-te o Senhor <sup data-nota=\"fn127_c\"><em>(c)</em></sup> des de Sião: e vejas os bens de Jerusalem todos os dias da tua vida."
+    },
+    {
+      "n": 6,
+      "texto": "E vejas os filhos de teus filhos, e a paz sobre Israel."
+    }
+  ],
+  "notas": {
+    "fn127_a": {
+      "rotulo": "<em>(a) No retiro da tua casa.</em>",
+      "texto": "A este sentido nos conduz S. Jeronymo, que onde a Vulgata diz <em>in lateribus domûs tuæ</em>, tem elle, <em>in penetralibus domûs tuæ</em>. Nisto se encerra hum excellente documento ácerca do retiro que devem guardar as mulheres casadas em suas casas para attender ao governo domestico, e a cuidar da familia; do que resultará nellas o socego, e além disso a abundancia. Pereira."
+    },
+    "fn127_b": {
+      "rotulo": "<em>(b) Como pimpolhos, &c.</em>",
+      "texto": "Terás o gosto de ver teus filhos á maneira de fermosos renovos de oliveiras sentados junto de ti, e coroando a tua mesa. Santo Hilario."
+    },
+    "fn127_c": {
+      "rotulo": "<em>(c) Des de Sião, &c.</em>",
+      "texto": "Onde estava a Arca, ou des de o Ceo figurado pelo monte Sião. Pereira."
+    }
+  }
+}

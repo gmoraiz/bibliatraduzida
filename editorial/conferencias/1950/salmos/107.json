@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-05.pdf",
+      "paginas": [
+        293,
+        295
+      ],
+      "sha256": "44d5189a26a2f5236151235dbb0274f9b979e2c53841f489cfabb5d828ec2d21"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Cântico e salmo do mesmo Davi"
+  },
+  "ultimo": {
+    "versiculo": 14,
+    "trecho": "a um nada os nossos inimigos."
+  },
+  "recorte_sha256": "a58f03657d3092f632d65ebea7953a965c51d566a366d8ff33f62dde1274e987",
+  "observacao": "A página 293 contém também o final do Salmo 106. A página 295 contém também o início do Salmo 108.",
+  "ocr_sha256": "91a8289cea1ec93af2ae823f711d14b129224b5321848068d3c22d22838b1f75"
+}

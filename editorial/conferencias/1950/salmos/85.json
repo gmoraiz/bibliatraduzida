@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-05.pdf",
+      "paginas": [
+        239,
+        241
+      ],
+      "sha256": "44d5189a26a2f5236151235dbb0274f9b979e2c53841f489cfabb5d828ec2d21"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Inclina, Senhor, o teu ouvido"
+  },
+  "ultimo": {
+    "versiculo": 17,
+    "trecho": "e me tens consolado."
+  },
+  "recorte_sha256": "39e9483d3ce8c88c562b16007ea92d04975d3ffa33f33370eb9bc833af95c1c2",
+  "observacao": "A página 239 contém também o final do Salmo 84. A página 241 contém também o início do Salmo 86. Na nota (3) de 85:13, a fotografia da página 241 documenta a falha. A restituição de “ta” está assinalada entre colchetes.",
+  "ocr_sha256": "801712b688708cabb38c16b4713c8244137ac2d513950ee199c7d3105ef0b99a"
+}

@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-09.pdf",
+      "paginas": [
+        301,
+        305
+      ],
+      "sha256": "25dde1999caaa579062192ec625f9b0289e29c1e46203d14d15d2b5bb9fc4a5e"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "(a) De intelligencia aos filhos de Coré."
+  },
+  "ultimo": {
+    "versiculo": 12,
+    "trecho": "salvação do meu rosto, e Deos meu."
+  },
+  "recorte_sha256": "2c849d39a7f8dae88542c351295e2bc13a192298f03bfdda50b1deaaec6a185b",
+  "observacao": "Tomo IX, pp. impressas 187–191. A p. 191 contém o final do v. 11 e o v. 12.",
+  "ocr_sha256": "9376b7b48f06dd88121b0837eb8e574ffeb4bcea87221d8e3f43618d6e38a58a"
+}

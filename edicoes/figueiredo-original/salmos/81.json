@@ -1,0 +1,57 @@
+{
+  "num": 81,
+  "sumario": "<em>O Profeta exhorta aos Juizes da terra a que fação justiça aos pobres, e aos orfãos, por ser Deos o Supremo Juiz de todos os Juizes.</em>",
+  "versiculos": [
+    {
+      "n": 1,
+      "texto": "<sup data-nota=\"fn81_1\"><em>(a)</em></sup> Salmo de Asaf. Deos assistio sempre no conselho dos deoses: no meio delles <sup data-nota=\"fn81_2\"><em>(b)</em></sup> julga os mesmos deoses."
+    },
+    {
+      "n": 2,
+      "texto": "Até quando julgareis injustamente: e tereis respeito ás faces dos peccadores?"
+    },
+    {
+      "n": 3,
+      "texto": "Fazei justiça ao necessitado, e ao orfão: attendei á razão do humilde, e do pobre."
+    },
+    {
+      "n": 4,
+      "texto": "Tirai ao pobre: e livrai ao desvalido da mão do peccador.",
+      "margem": "Prov. XXIV. 11."
+    },
+    {
+      "n": 5,
+      "texto": "Não souberão, nem entendêrão, andão em trevas: <sup data-nota=\"fn81_3\"><em>(c)</em></sup> serão abalados todos os fundamentos da terra."
+    },
+    {
+      "n": 6,
+      "texto": "Eu disse: Sois deoses, e todos filhos do Excelso."
+    },
+    {
+      "n": 7,
+      "texto": "Mas vós como homens morrereis: e cahireis como hum dos Principes."
+    },
+    {
+      "n": 8,
+      "texto": "Levanta-te, ó Deos, julga a terra: porque tu <sup data-nota=\"fn81_4\"><em>(d)</em></sup> herdarás em todas as Gentes."
+    }
+  ],
+  "notas": {
+    "fn81_1": {
+      "rotulo": "<em>(a) Salmo, &amp;c.</em>",
+      "texto": "O objecto deste Salmo he representar o terrivel juizo que ha de fazer Deos dos Juizes injustos. O titulo do Hebreo he o mesmo que o da Vulgata. P. Scio."
+    },
+    "fn81_2": {
+      "rotulo": "<em>(b) Julga os mesmos deoses.</em>",
+      "texto": "Nome que algumas vezes se attribue aos Magistrados, pela representação da magestade, e do imperio de Deos, <em>Exod.</em> XXI. 6. XXII. 8. cujas vezes fazem na terra. E Deos, Juiz supremo de todos os Juizes, pronunciará sentença conforme ao proceder de cada hum delles: e isto significa a palavra <em>dijudicat</em>, que o Grego lê <em>dijudicabit</em>. P. Scio."
+    },
+    "fn81_3": {
+      "rotulo": "<em>(c) Serão abalados, &amp;c.</em>",
+      "texto": "Desta corrupção dos Juizes procede huma geral perturbação das familias, e ruina do Estado: <em>Proverbios</em> XIV. 34. Porque as bases dos Reinos, e de todas as Republicas são a Justiça, e a observancia das Leis. Pereira."
+    },
+    "fn81_4": {
+      "rotulo": "<em>(d) Herdarás, &amp;c.</em>",
+      "texto": "He apóstrofe que o Profeta faz a Deos. Já que os vossos Ministros tem pervertido toda a justiça, vem tu mesmo a restabelecella, e a ser o Juiz de toda a terra, posto que teu he o dominio de todas as Nações, que a todas has de possuir. Segundo os Padres, he hum vaticinio expresso da conversão dos Gentios á Fé de Christo. P. Scio."
+    }
+  }
+}

@@ -1,6 +1,6 @@
 {
   "num": 149,
-  "sumario": "Cantate Domino. The church is particularly bound to praise God.",
+  "sumario": "Cantate Domino. <em>The church is particularly bound to praise God.</em>",
   "versiculos": [
     {
       "n": 1,
@@ -36,7 +36,7 @@
     },
     {
       "n": 9,
-      "texto": "To execute upon them the judgment that is written: this glory is to all his saints. Alleluia. ​"
+      "texto": "To execute upon them the judgment that is written: this glory is to all his saints. Alleluia."
     }
   ],
   "notas": {},

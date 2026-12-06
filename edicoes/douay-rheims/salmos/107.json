@@ -1,6 +1,6 @@
 {
   "num": 107,
-  "sumario": "Paratum cor meum. The prophet praiseth God for benefits received.",
+  "sumario": "Paratum cor meum. <em>The prophet praiseth God for benefits received.</em>",
   "versiculos": [
     {
       "n": 1,
@@ -56,7 +56,7 @@
     },
     {
       "n": 14,
-      "texto": "Through God we shall do mightily: and he will bring our enemies to nothing. ​"
+      "texto": "Through God we shall do mightily: and he will bring our enemies to nothing."
     }
   ],
   "notas": {},

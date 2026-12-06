@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-05.pdf",
+      "paginas": [
+        164,
+        166
+      ],
+      "sha256": "44d5189a26a2f5236151235dbb0274f9b979e2c53841f489cfabb5d828ec2d21"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 0,
+    "trecho": "Ao regente do côro."
+  },
+  "ultimo": {
+    "versiculo": 12,
+    "trecho": "De certo há Deus que os julga sôbre a terra."
+  },
+  "recorte_sha256": "8f2cab8d6b81709b42900bc64cc2e79028602ccd56740ed9dcad38a9b2372ba9",
+  "observacao": "O Salmo 56 termina na página 164. O Salmo 58 começa na página 166.",
+  "ocr_sha256": "0eb03fc0ca3f93698aa77244aeb5c8349ce0f290fed0eef3586e762ca60139f6"
+}

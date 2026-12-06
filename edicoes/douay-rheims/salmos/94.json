@@ -1,6 +1,6 @@
 {
   "num": 94,
-  "sumario": "Venite exultemus. An invitation to adore and serve God, and to hear his voice. Praise of a canticle for David himself.",
+  "sumario": "Venite exultemus. <em>An invitation to adore and serve God, and to hear his voice.</em> <em>Praise of a canticle for David himself.</em>",
   "versiculos": [
     {
       "n": 1,
@@ -44,7 +44,7 @@
     },
     {
       "n": 11,
-      "texto": "And these men have not known my ways: so I swore in my wrath that they shall not enter into my rest. ​"
+      "texto": "And these men have not known my ways: so I swore in my wrath that they shall not enter into my rest."
     }
   ],
   "notas": {},

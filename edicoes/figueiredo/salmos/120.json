@@ -1,9 +1,9 @@
 {
   "num": 120,
-  "sumario": "Salmo didático. O homem fiel a Deus tem por meio da fé afiançado o seu socorro contra todos os perigos e trabalhos. Cântico gradual.",
+  "sumario": "SALMO DIDÁTICO. O HOMEM FIEL A DEUS TEM POR MEIO DA FÉ AFIANÇADO O SEU SOCORRO CONTRA TODOS OS PERIGOS E TRABALHOS.",
   "versiculos": [
-    { "n": 0, "tipo": "epigrafe", "texto": "Cântico gradual.", "nota": "fn120_0" },
-    { "n": 1, "texto": "Levantei os meus olhos aos montes, de onde me virá o socorro.", "nota": "fn120_1" },
+    { "n": 0, "tipo": "epigrafe", "texto": "Cântico gradual. <sup data-nota=\"fn120_0\">(1)</sup>" },
+    { "n": 1, "texto": "Levantei os meus olhos aos montes, de onde me virá o socorro. <sup data-nota=\"fn120_1\">(2)</sup>" },
     { "n": 2, "texto": "O meu socorro vem do Senhor, que fêz o céu, e a terra." },
     { "n": 3, "texto": "Não permita que vacile o teu pé:<br>Nem dormite aquêle que te guarda." },
     { "n": 4, "texto": "Eis que não adormecerá, nem dormirá o que guarda a Israel." },
@@ -14,12 +14,12 @@
   ],
   "notas": {
     "fn120_0": {
-      "rotulo": "Cântico gradual",
+      "rotulo": "(1)",
       "texto": "Êste salmo está escrito com muita simplicidade e elegância, traduzindo uma grande serenidade de alma. Tem quatro estrofes."
     },
     "fn120_1": {
-      "rotulo": "Levantei os meus olhos aos montes",
-      "texto": "LEVANTEI OS MEUS OLHOS AOS MONTES — Alude ao sítio montanhoso, onde estava a cidade de Jerusalém e em especial ao monte de Sião. O sentido é êste: para os montes de Jerusalém levantei os meus olhos, que é onde o Senhor tem a sua morada, e de onde certamente espero que me há de vir o socorro."
+      "rotulo": "(2) LEVANTEI OS MEUS OLHOS AOS MONTES",
+      "texto": "Alude ao sítio montanhoso, onde estava a cidade de Jerusalém e em especial ao monte de Sião. O sentido é êste: para os montes de Jerusalém levantei os meus olhos, que é onde o Senhor tem a sua morada, e de onde certamente espero que me há de vir o socorro."
     }
   }
 }

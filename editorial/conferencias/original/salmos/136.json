@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-10.pdf",
+      "paginas": [
+        353,
+        356
+      ],
+      "sha256": "f1c5b577b51a01f23535e98f72c5c6d86c9f5b774fdc302d59dda0f6119ef0e9"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "(b) Junto dos rios de Babylonia"
+  },
+  "ultimo": {
+    "versiculo": 9,
+    "trecho": "teus tenros filhos."
+  },
+  "recorte_sha256": "71a26aea0c0b71a1480acd54a51946db0e44e103088aa4a5248a57dcf4829fbb",
+  "observacao": "O rodapé (h) continua na página física 357 (impressa 349) do tomo X, já no Salmo 137.",
+  "ocr_sha256": "34b97b3800c8f81e07e4948c97acb99dbacf826703fcda183e296ce2482605ca"
+}

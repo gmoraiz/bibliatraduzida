@@ -1,6 +1,6 @@
 {
   "num": 11,
-  "sumario": "Salvum me fac. The prophet calls for God’s help against the wicked.",
+  "sumario": "Salvum me fac. <em>The prophet calls for God’s help against the wicked.</em>",
   "versiculos": [
     {
       "n": 1,
@@ -36,7 +36,7 @@
     },
     {
       "n": 9,
-      "texto": "The wicked walk round about: according to thy highness, thou best multiplied the children of men. ​"
+      "texto": "The wicked walk round about: according to thy highness, thou best multiplied the children of men."
     }
   ],
   "notas": {},

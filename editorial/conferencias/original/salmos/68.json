@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-10.pdf",
+      "paginas": [
+        11,
+        21
+      ],
+      "sha256": "f1c5b577b51a01f23535e98f72c5c6d86c9f5b774fdc302d59dda0f6119ef0e9"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Para o fim, para os que"
+  },
+  "ultimo": {
+    "versiculo": 37,
+    "trecho": "Nome, habitarão nella."
+  },
+  "recorte_sha256": "4a9cc004789515d165c49909530b75c8a4a51a9a62cced4062cc0e9eb8c9e8ef",
+  "observacao": "Tomo X, páginas impressas 3–13. O Salmo 67 termina no tomo IX.",
+  "ocr_sha256": "90cff590e4f2e6521acea82275dfec3271df4b18806b7997b31d72fa06082627"
+}

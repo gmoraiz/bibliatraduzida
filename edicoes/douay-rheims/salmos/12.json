@@ -1,6 +1,6 @@
 {
   "num": 12,
-  "sumario": "Usquequo, Domine. A prayer in tribulation.",
+  "sumario": "Usquequo, Domine. <em>A prayer in tribulation.</em>",
   "versiculos": [
     {
       "n": 1,
@@ -12,7 +12,19 @@
     },
     {
       "n": 3,
-      "texto": "How long shall my enemy be exalted over me? 4 Consider, and hear me, O Lord my God. Enlighten my eyes that I never sleep in death:5 lest at any time my enemy say: I have prevailed against him. They that trouble me will rejoice when I am moved: 6 but I have trusted in thy mercy. My heart shall rejoice in thy salvation: I will sing to the Lord, who giveth me good things: yea I will sing to the name of the Lord the most high."
+      "texto": "How long shall my enemy be exalted over me?"
+    },
+    {
+      "n": 4,
+      "texto": "Consider, and hear me, O Lord my God. Enlighten my eyes that I never sleep in death:"
+    },
+    {
+      "n": 5,
+      "texto": "lest at any time my enemy say: I have prevailed against him. They that trouble me will rejoice when I am moved:"
+    },
+    {
+      "n": 6,
+      "texto": "but I have trusted in thy mercy. My heart shall rejoice in thy salvation: I will sing to the Lord, who giveth me good things: yea I will sing to the name of the Lord the most high."
     }
   ],
   "notas": {},

@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-05.pdf",
+      "paginas": [
+        146,
+        150
+      ],
+      "sha256": "44d5189a26a2f5236151235dbb0274f9b979e2c53841f489cfabb5d828ec2d21"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Ao regente do côro, salmo de Davi."
+  },
+  "ultimo": {
+    "versiculo": 21,
+    "trecho": "sôbre o teu altar bezerros. (11)"
+  },
+  "recorte_sha256": "07044eda752b6c2b4a31241779d263802e31efe1f2973ffc2d1c2c0e98f4705e",
+  "observacao": "O Salmo 49 termina na página 146. A nota (11), «ENTÃO ACEITARÁS», passa do fim da página 150 («estabe-») ao rodapé da 151 («lecimento da sua Igreja»).",
+  "ocr_sha256": "9a5369b23400d7555cfb789a618b932058bfcd7c455ef5c4ea6b78835426939b"
+}

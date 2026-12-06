@@ -1,0 +1,112 @@
+{
+  "num": 144,
+  "sumario": "<em>Louva se neste Salmo a bondade, e misericordia do Senhor, que como Rei soberano governa, e conserva todas as cousas.</em>",
+  "versiculos": [
+    {
+      "n": 1,
+      "texto": "<sup data-nota=\"fn144_a\"><em>(a)</em></sup> Louvor do mesmo David.<br>Eu te exaltarei, ó Deos, Rei meu: e bemdirei o teu Nome pelo seculo, e pelo seculo do seculo."
+    },
+    {
+      "n": 2,
+      "texto": "Cada dia te bemdirei: e louvarei o teu Nome pelo seculo, e pelo seculo do seculo."
+    },
+    {
+      "n": 3,
+      "texto": "Grande he o Senhor, e muito digno de louvor: e a sua grandeza não tem limites."
+    },
+    {
+      "n": 4,
+      "texto": "<sup data-nota=\"fn144_b\"><em>(b)</em></sup> A geração e geração louvarão as tuas obras: e publicarão o teu poder."
+    },
+    {
+      "n": 5,
+      "texto": "Fallarão da magnificencia da gloria da tua santidade: e contarão as tuas maravilhas."
+    },
+    {
+      "n": 6,
+      "texto": "E dirão as virtudes das tuas cousas terriveis: e contarão a tua grandeza."
+    },
+    {
+      "n": 7,
+      "texto": "Farão larguissima memoria da abundancia da tua suavidade: e exultarão com a tua justiça."
+    },
+    {
+      "n": 8,
+      "texto": "Clemente e misericordioso he o Senhor: soffrido, e muito misericordioso."
+    },
+    {
+      "n": 9,
+      "texto": "Suave he o Senhor para com todos: <sup data-nota=\"fn144_c\"><em>(c)</em></sup> e as suas misericordias são sobre todas as suas obras."
+    },
+    {
+      "n": 10,
+      "texto": "Dem-te gloria a ti, Senhor, todas as tuas obras: e os teus Santos te bemdigão."
+    },
+    {
+      "n": 11,
+      "texto": "A gloria do teu Reino publicarão: e o teu poder celebrarão."
+    },
+    {
+      "n": 12,
+      "texto": "Para fazerem conhecer aos filhos dos homens o teu poder: e a gloria da magnificencia do teu Reino."
+    },
+    {
+      "n": 13,
+      "texto": "O teu Reino he Reino, que se estende a todos os seculos: e o teu Imperio a toda a geração e geração.<br>Fiel he o Senhor em todas as suas palavras: e santo em todas as suas obras."
+    },
+    {
+      "n": 14,
+      "texto": "O Senhor sustêm a todos os que estão para cahir: e levanta a todos os opprimidos."
+    },
+    {
+      "n": 15,
+      "texto": "<sup data-nota=\"fn144_d\"><em>(d)</em></sup> Os olhos de todos esperão em ti, Senhor: e tu lhes dás o sustento em tempo opportuno."
+    },
+    {
+      "n": 16,
+      "texto": "Tu abres a tua mão: e enches a todo o animal de benção."
+    },
+    {
+      "n": 17,
+      "texto": "Justo he o Senhor em todos os seus caminhos: e Santo em todas as suas obras."
+    },
+    {
+      "n": 18,
+      "texto": "Perto está o Senhor de todos os que o invocão: de todos os que <sup data-nota=\"fn144_e\"><em>(e)</em></sup> o invocão em verdade."
+    },
+    {
+      "n": 19,
+      "texto": "Elle cumprirá a vontade dos que o temem, e attenderá a sua oração: e os salvará."
+    },
+    {
+      "n": 20,
+      "texto": "O Senhor guarda a todos os que o amão: e exterminará a todos os peccadores."
+    },
+    {
+      "n": 21,
+      "texto": "A minha boca publicará o louvor do Senhor: e bemdiga toda a carne o seu santo Nome, pelo seculo, e pelo seculo do seculo."
+    }
+  ],
+  "notas": {
+    "fn144_a": {
+      "rotulo": "<em>(a) Louvor do mesmo David.</em>",
+      "texto": "Tambem se póde dizer: Salmo de David em que se exaltão os Divinos attributos, e se encerra huma continuada Profecia do Reino de Jesu Christo. He alfabetico, e assim cada hum dos versos começa por huma letra, seguindo a ordem do alfabeto Hebreo, sómente falta o versiculo <em>Nun</em>, que devia ser o 14; porém parece certo que o houve, pois se acha nos Setenta Interpretes, e começa <em>fidelis Dominus</em>, ao que no Hebreo corresponde <em>neem an Jehováh</em>. Era tão celebre, e de tanto uso este Salmo, que nos primeiros tempos da Igreja o cantavão os Neófytos em acção de graças, quando erão admittidos á participação do Corpo, e sangue de Jesu Christo. S. João Chrysostomo."
+    },
+    "fn144_b": {
+      "rotulo": "<em>(b) A geração e geração, &c.</em>",
+      "texto": "He Hebraismo. Todas as gerações: a da Lei velha, a da Lei nova: a da vida presente, e a da vida vindoura, que não terá fim. Pereira."
+    },
+    "fn144_c": {
+      "rotulo": "<em>(c) E as suas misericordias, &c.</em>",
+      "texto": "Póde tambem expor-se: e as suas misericordias excedem a todas as suas obras, em quanto aos effeitos; porque debaixo de outro respeito todos os Attributos de Deos são igualmente grandes. S. Gregorio Nazianzeno."
+    },
+    "fn144_d": {
+      "rotulo": "<em>(d) Os olhos de todos, &c.</em>",
+      "texto": "A palavra <em>omnium</em> se estende a todos os generos; porque Deos não sómente provê a seu tempo de alimento ao homem, senão tambem aos animaes, plantas . . . A Igreja applica estas palavras áquella Celestial Comida propria dos Fieis, que he a Divina Eucaristia. Pereira."
+    },
+    "fn144_e": {
+      "rotulo": "<em>(e) O invocão em verdade.</em>",
+      "texto": "Invocão-no em verdade os que o buscão a elle, e não se buscão a si mesmos. Porém se tu es ditoso porque Deos te tem dado tantas cousas; quanto mais ditoso serás, visto que a si mesmo se te tem dado? Santo Agostinho."
+    }
+  }
+}

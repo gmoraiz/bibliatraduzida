@@ -1,6 +1,6 @@
 {
   "num": 143,
-  "sumario": "Benedictus Dominus. The prophet praiseth God, and prayeth to be delivered from his enemies. No worldly happiness is to be compared with that of serving God. A psalm of David against Goliath.",
+  "sumario": "Benedictus Dominus. <em>The prophet praiseth God, and prayeth to be delivered from his enemies. No worldly happiness is to be compared with that of serving God.</em> A psalm of David against Goliath.",
   "versiculos": [
     {
       "n": 1,
@@ -60,7 +60,7 @@
     },
     {
       "n": 15,
-      "texto": "They have called the people happy, that hath these things: but happy is that people whose God is the Lord. ​"
+      "texto": "They have called the people happy, that hath these things: but happy is that people whose God is the Lord."
     }
   ],
   "notas": {},

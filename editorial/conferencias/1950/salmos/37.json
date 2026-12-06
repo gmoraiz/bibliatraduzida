@@ -1,0 +1,22 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-05.pdf",
+      "paginas": [
+        109,
+        111
+      ],
+      "sha256": "44d5189a26a2f5236151235dbb0274f9b979e2c53841f489cfabb5d828ec2d21"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Salmo de Davi, em memória"
+  },
+  "ultimo": {
+    "versiculo": 23,
+    "trecho": "Senhor Deus da minha salvação."
+  },
+  "recorte_sha256": "5a0285bd8f5b74922146d74696c04b32bf06c1c0f8a05856e84f760b05c3dd65",
+  "ocr_sha256": "c71e203068be5959742b80b6d4212b13f465db870294a9f3b30874ce0b65b50e"
+}

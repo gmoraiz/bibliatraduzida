@@ -1,0 +1,83 @@
+{
+  "num": 147,
+  "sumario": "<em>Deve se louvar o Senhor, porque só elle he quem nos dá todos os bens.</em>",
+  "versiculos": [
+    {
+      "n": 0,
+      "texto": "<sup data-nota=\"fn147_a\"><em>(a)</em></sup> Alleluia.",
+      "tipo": "epigrafe"
+    },
+    {
+      "n": 12,
+      "texto": "Louva, ó Jerusalem, ao Senhor: louva, ó Sião o teu Deos."
+    },
+    {
+      "n": 13,
+      "texto": "Porque fortificou <sup data-nota=\"fn147_b\"><em>(b)</em></sup> os ferrolhos das tuas portas: abençôou os teus filhos dentro de ti."
+    },
+    {
+      "n": 14,
+      "texto": "O que estabeleceo a paz nos teus limites: <sup data-nota=\"fn147_c\"><em>(c)</em></sup> e da flor da farinha te farta."
+    },
+    {
+      "n": 15,
+      "texto": "O que envia a sua palavra á terra: velozmente corre a sua palavra."
+    },
+    {
+      "n": 16,
+      "texto": "O que dá neve como lãa: espalha a névoa como cinza."
+    },
+    {
+      "n": 17,
+      "texto": "Envia o seu gelo como em pedaços de pão: diante da intensão do seu frio quem poderá suster-se?"
+    },
+    {
+      "n": 18,
+      "texto": "Enviará a sua palavra, e os derreterá: soprará <sup data-nota=\"fn147_d\"><em>(d)</em></sup> o seu Espirito, e correrão feitos em aguas."
+    },
+    {
+      "n": 19,
+      "texto": "O que annuncia a sua palavra a Jacob: as suas justiças, e juizos a Israel."
+    },
+    {
+      "n": 20,
+      "texto": "<sup data-nota=\"fn147_e\"><em>(e)</em></sup> Não o fez assim a toda a outra Nação: e não lhes manifestou os seus juizos. Alleluia."
+    }
+  ],
+  "notas": {
+    "fn147_a": {
+      "rotulo": "<em>(a) Alleluia.</em>",
+      "texto": "No fim deste Salmo, e não no principio he que se lê Halelu-iah no Hebreo: o que dá a en[t]ender que os Hebreos o olhão como huma continuação do precedente, e o assumpto he sem dúvida o mesmo. Como no Salmo IX. se apartárão os Gregos dos Latinos no modo de os contar, aqui se tornão a concordar, e por fim todos contão 150 Salmos. Pereira.",
+      "correcoes": [
+        {
+          "imagem": "/edicoes/figueiredo-original/salmos/147-nota-a.png",
+          "descricao": "Linha com o segmento «o que dá a en…ender que os Hebreos».",
+          "local": "Original, tomo X, p. 388 (física 396), nota (a) da epígrafe de Sl 147.",
+          "pdf": "/edicoes/figueiredo-original/salmos/147.pdf#page=1",
+          "explicacao": "O mesmo comentário de 1950 traz «dá a entender».",
+          "sugestao": "t",
+          "fonte": {
+            "titulo": "Figueiredo, 1950, Salmo 147, nota 1.",
+            "url": "/edicoes/figueiredo/salmos/147.pdf#page=1"
+          }
+        }
+      ]
+    },
+    "fn147_b": {
+      "rotulo": "<em>(b) Os ferrolhos, &c.</em>",
+      "texto": "Ou trancas que são as que assegurão as portas. Elle tirou a teus filhos do cativeiro, e reedificando os teus muros tem feito as tuas portas invenciveis a todos os esforços dos teus inimigos. Elle te tem cheio de toda a sorte de bens, e reunio dentro de ti a todos os que andavão dispersos por terras estranhas, e remotas. Elle por fim tem fortificado a sua Igreja, especialmente por virtude da Cruz, contra as portas do inferno. Pereira."
+    },
+    "fn147_c": {
+      "rotulo": "<em>(c) E da flor da farinha, &c.</em>",
+      "texto": "<em>Adeps frumenti</em>, significa <em>a nata do trigo</em>, ou flor da farinha, e o trigo mais mimoso; como o <em>adeps olei</em> o azeite mais puro. He Hebraismo frequente nas Escrituras. Pereira."
+    },
+    "fn147_d": {
+      "rotulo": "<em>(d) O seu Espirito, &c.</em>",
+      "texto": "Hum vento quente como o do Meiodia, pelo qual se derrete o gelo. Este gelo, e saraiva denota, que por meio dos trabalhos se chega ás consolações, e por meio da mortificação á vida que dá aos seus o Espirito, aquelle Espirito consolador. S. Hilario."
+    },
+    "fn147_e": {
+      "rotulo": "<em>(e) Não o fez assim, &c.</em>",
+      "texto": "Porque só este Povo entre todos os da terra he a quem revelou os seus mais occultos juizos, e mysterios. Pereira."
+    }
+  }
+}

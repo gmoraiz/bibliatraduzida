@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-05.pdf",
+      "paginas": [
+        215,
+        217
+      ],
+      "sha256": "44d5189a26a2f5236151235dbb0274f9b979e2c53841f489cfabb5d828ec2d21"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Ao regente do côro."
+  },
+  "ultimo": {
+    "versiculo": 13,
+    "trecho": "terrível aos reis da terra. (6)"
+  },
+  "recorte_sha256": "3f29af631054c9e87a6ef2d8248cd7fcb0b1e59fb0c447f0374951c93511e507",
+  "observacao": "O Salmo 74 termina na página 215. O Salmo 76 começa na página 217.",
+  "ocr_sha256": "aef0b8f5e977d53533e66cefbb1d5f7b7f12247b537fce7f560ede7e6f86e18b"
+}

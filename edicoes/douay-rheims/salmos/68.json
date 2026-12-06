@@ -1,6 +1,6 @@
 {
   "num": 68,
-  "sumario": "Salvum me fac, Deus. Christ in his passion declareth the greatness of his sufferings, and the malice of his persecutors the Jews; and foretelleth their reprobation.",
+  "sumario": "Salvum me fac, Deus. <em>Christ in his passion declareth the greatness of his sufferings, and the malice of his persecutors the Jews; and foretelleth their reprobation.</em>",
   "versiculos": [
     {
       "n": 1,
@@ -148,7 +148,7 @@
     },
     {
       "n": 37,
-      "texto": "And the seed of his servants shall possess it; and they that love his name shall dwell therein. ​"
+      "texto": "And the seed of his servants shall possess it; and they that love his name shall dwell therein."
     }
   ],
   "notas": {},

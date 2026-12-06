@@ -1,0 +1,22 @@
+{
+  "fontes": [
+    {
+      "volume": "at-10.pdf",
+      "paginas": [
+        402,
+        404
+      ],
+      "sha256": "f1c5b577b51a01f23535e98f72c5c6d86c9f5b774fdc302d59dda0f6119ef0e9"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "(a) Alleluia."
+  },
+  "ultimo": {
+    "versiculo": 9,
+    "trecho": "para todos os seus Santos. Alleluia."
+  },
+  "recorte_sha256": "97074e256149c1c13014049e31a13bdb3529e71c49c6539a91cc2fc841f3ba38",
+  "ocr_sha256": "c79ce0e6dc3885d5f222c15bcdf8ed59cb8e3165e879b66c015bf94d0b682623"
+}

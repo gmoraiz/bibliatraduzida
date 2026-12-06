@@ -1,0 +1,22 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-05.pdf",
+      "paginas": [
+        58,
+        61
+      ],
+      "sha256": "44d5189a26a2f5236151235dbb0274f9b979e2c53841f489cfabb5d828ec2d21"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Ao regente do côro, salmo de Davi."
+  },
+  "ultimo": {
+    "versiculo": 15,
+    "trecho": "e Redentor meu."
+  },
+  "recorte_sha256": "ac904466a45ba7eb184925a036c9d34b236980548794dacd32dcb3b88ec952fd",
+  "ocr_sha256": "b9951018105397c8b29e7b0fa304616fc7dc4f57504b78e64f2f21bf51c17403"
+}

@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-05.pdf",
+      "paginas": [
+        254,
+        256
+      ],
+      "sha256": "44d5189a26a2f5236151235dbb0274f9b979e2c53841f489cfabb5d828ec2d21"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Para o dia do Sábado."
+  },
+  "ultimo": {
+    "versiculo": 16,
+    "trecho": "não há injustiça nêle."
+  },
+  "recorte_sha256": "4a6c001514a3562b5eb68d7d733162cc17a0fd7c9b05316d8c5be4f620340186",
+  "observacao": "A página 254 contém também o final do Salmo 90. A página 256 contém também o início do Salmo 92.",
+  "ocr_sha256": "6459550957bee587267d97cfbe52565123e0c2a3f9ec99fceae0a284a43c7757"
+}

@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-05.pdf",
+      "paginas": [
+        353,
+        355
+      ],
+      "sha256": "44d5189a26a2f5236151235dbb0274f9b979e2c53841f489cfabb5d828ec2d21"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Junto dos rios de Babilônia"
+  },
+  "ultimo": {
+    "versiculo": 9,
+    "trecho": "numa pedra teus tenros filhos."
+  },
+  "recorte_sha256": "987cfd8838b37fa47c4545925bfa4142045d7e7d091be60cd27155fa9c3c3134",
+  "observacao": "A página 353 é compartilhada com o Salmo 135. A página 355 é compartilhada com o Salmo 137.",
+  "ocr_sha256": "b38f8052a0f23d3420139eafa8236bba58f5ac3104e268072e3397e2b606bd3e"
+}

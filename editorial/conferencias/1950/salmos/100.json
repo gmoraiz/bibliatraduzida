@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-05.pdf",
+      "paginas": [
+        269,
+        270
+      ],
+      "sha256": "44d5189a26a2f5236151235dbb0274f9b979e2c53841f489cfabb5d828ec2d21"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Salmo do mesmo Davi."
+  },
+  "ultimo": {
+    "versiculo": 8,
+    "trecho": "todos os que obravam maldade."
+  },
+  "recorte_sha256": "00fa40b0cfb8775007937d7caf2aa47426afa26271d8715cbf2ca77a1b6b7359",
+  "observacao": "A página 270 contém também o início do Salmo 101.",
+  "ocr_sha256": "092c08217fc4f40635069a047d18705c3928bc34cc63e8f111f5a32ce78a3083"
+}

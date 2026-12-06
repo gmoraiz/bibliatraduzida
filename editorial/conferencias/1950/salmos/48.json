@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-05.pdf",
+      "paginas": [
+        140,
+        143
+      ],
+      "sha256": "44d5189a26a2f5236151235dbb0274f9b979e2c53841f489cfabb5d828ec2d21"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Ao regente do côro, aos filhos de Coré, salmo."
+  },
+  "ultimo": {
+    "versiculo": 21,
+    "trecho": "e se fêz semelhante a êles."
+  },
+  "recorte_sha256": "097eacc52815bc3f9cee520bc0a4a6daa936b59ccf5ce8b1ef00a08c5a97e218",
+  "observacao": "O Salmo 47 termina na página 140.",
+  "ocr_sha256": "e32404b754252054f37bf1cd4a9bd685ec9efb5af1796357ed25f19727d76d76"
+}

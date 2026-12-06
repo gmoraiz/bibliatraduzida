@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-10.pdf",
+      "paginas": [
+        189,
+        197
+      ],
+      "sha256": "f1c5b577b51a01f23535e98f72c5c6d86c9f5b774fdc302d59dda0f6119ef0e9"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 0,
+    "trecho": "(a) Alleluia."
+  },
+  "ultimo": {
+    "versiculo": 45,
+    "trecho": "e buscassem a sua Lei."
+  },
+  "recorte_sha256": "b4205d2b876c92c43e71cb6eec1b9738d3639a292f18fbc6f7eae6dfa741d4be",
+  "observacao": "Tomo X, páginas impressas 181–189.",
+  "ocr_sha256": "a27cfde362480b6a09441e063a1a9fe2c87a688878c681cfb61edd8fcc1ce98d"
+}

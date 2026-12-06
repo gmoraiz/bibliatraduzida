@@ -1,0 +1,22 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-05.pdf",
+      "paginas": [
+        52,
+        58
+      ],
+      "sha256": "44d5189a26a2f5236151235dbb0274f9b979e2c53841f489cfabb5d828ec2d21"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Ao regente do côro do servo"
+  },
+  "ultimo": {
+    "versiculo": 51,
+    "trecho": "por todos os séculos."
+  },
+  "recorte_sha256": "ce15ff9ae0d02bc10c52b003f7ea8bcef2d700d1c4c73c30a40a47af54ae4fd8",
+  "ocr_sha256": "a3bf3795c75c3cb0f0b51c53b14821cafe2c65802304a7c8967608e132357c2f"
+}

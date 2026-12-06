@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-09.pdf",
+      "paginas": [
+        117,
+        121
+      ],
+      "sha256": "25dde1999caaa579062192ec625f9b0289e29c1e46203d14d15d2b5bb9fc4a5e"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "(a) Por que razão"
+  },
+  "ultimo": {
+    "versiculo": 13,
+    "trecho": "todos os que confião nelle."
+  },
+  "recorte_sha256": "2765d87fbcece12418d2e2678dead9d608c5a158a1fc81d863c9f5507b1f9bb8",
+  "observacao": "Na p. 117 termina o Salmo I. O rodapé (h) termina na p. 121, antes de começar o salmo III.",
+  "ocr_sha256": "3b8f99dd63e89c0be95c6c90f58bbb5b689e9b708b9e5ff04e88d9303e960c95"
+}

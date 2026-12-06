@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-05.pdf",
+      "paginas": [
+        259,
+        261
+      ],
+      "sha256": "44d5189a26a2f5236151235dbb0274f9b979e2c53841f489cfabb5d828ec2d21"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Vinde, regozijemo-nos no Senhor"
+  },
+  "ultimo": {
+    "versiculo": 11,
+    "trecho": "Não entraram no meu repouso. (6)"
+  },
+  "recorte_sha256": "cf665785a38ddcb6ce85520683e1d4b32dba00359c72f2136c944fcaedc19043",
+  "observacao": "A página 259 contém também o final do Salmo 93.",
+  "ocr_sha256": "1692f4be73c8cb2cc5803aece52be2f4ca9a768efe1adc26b040871cb92fafb4"
+}

@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-05.pdf",
+      "paginas": [
+        311,
+        311
+      ],
+      "sha256": "44d5189a26a2f5236151235dbb0274f9b979e2c53841f489cfabb5d828ec2d21"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Louvai tôdas as gentes"
+  },
+  "ultimo": {
+    "versiculo": 2,
+    "trecho": "permanece eternamente. (2)"
+  },
+  "recorte_sha256": "580781011949708d5d9f61a791c7abfb7f4e9d7ee2200458371941df825ff51b",
+  "observacao": "A página 311 é compartilhada com o Salmo 117.",
+  "ocr_sha256": "341367507195e66a379412287d254b1c03ffc478e76c925f7c017af308d6cd2e"
+}

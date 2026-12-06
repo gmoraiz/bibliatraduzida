@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-09.pdf",
+      "paginas": [
+        165,
+        166
+      ],
+      "sha256": "25dde1999caaa579062192ec625f9b0289e29c1e46203d14d15d2b5bb9fc4a5e"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "(a) Salmo de David."
+  },
+  "ultimo": {
+    "versiculo": 5,
+    "trecho": "não será jámais commovido."
+  },
+  "recorte_sha256": "1345a882ad74c4cfdfcd47f07a044c000618d071631396cca54f38a5f411a2af",
+  "observacao": "As chamadas (b) e (c), na p. 166, aparecem no mesmo versículo.",
+  "ocr_sha256": "bf95e6d3a5ec4cb5be814d48ea23f27ef7504740a8d6c43a41db8df017b055d1"
+}

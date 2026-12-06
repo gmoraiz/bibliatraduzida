@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-05.pdf",
+      "paginas": [
+        298,
+        300
+      ],
+      "sha256": "44d5189a26a2f5236151235dbb0274f9b979e2c53841f489cfabb5d828ec2d21"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Salmo de Davi."
+  },
+  "ultimo": {
+    "versiculo": 7,
+    "trecho": "levantará a sua cabeça. (8)"
+  },
+  "recorte_sha256": "0606b935c667207e75f91a7d8b9a8fc2701d876d2b0bd4ec0e3ca0b32a87e6a2",
+  "observacao": "A página 298 contém também o final do Salmo 108. A nota (8) de 109:7 continua no alto dos rodapés da página 301 do volume V, no recorte do Salmo 110.",
+  "ocr_sha256": "f206edeef11c13476f41fc6a40cbf342bcb25cd5ad75e509f82b401fb5dd341f"
+}

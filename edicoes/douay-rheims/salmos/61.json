@@ -1,6 +1,6 @@
 {
   "num": 61,
-  "sumario": "Nonne Deo. The prophet encourageth himself and all others to trust in God, and serve him.",
+  "sumario": "Nonne Deo. <em>The prophet encourageth himself and all others to trust in God, and serve him.</em>",
   "versiculos": [
     {
       "n": 1,
@@ -40,8 +40,7 @@
     },
     {
       "n": 10,
-      "texto": "But vain are the sons of men, the sons of men are liars in the balances: that by vanity they may together deceive.",
-      "nota": "fn61_27"
+      "texto": "But vain are the sons of men, the sons of men are liars in the balances: that by vanity they may together deceive.<sup data-nota=\"fn61_27\">[27]</sup>"
     },
     {
       "n": 11,
@@ -53,13 +52,13 @@
     },
     {
       "n": 13,
-      "texto": "And mercy to thee, O Lord; for thou wilt render to every man according to his works. ​"
+      "texto": "And mercy to thee, O Lord; for thou wilt render to every man according to his works."
     }
   ],
   "notas": {
     "fn61_27": {
       "rotulo": "Nota 27",
-      "texto": "Are liars in the balances, etc. They are so vain and light, that if they are put into the scales, they will be found to be of no weight; and to be mere lies, deceit, and vanity. Or, They are liars in their balances, by weighing things by false weights, and preferring the temporal before the eternal."
+      "texto": "<em>Are liars in the balances, etc.</em> They are so vain and light, that if they are put into the scales, they will be found to be of no weight; and to be mere lies, deceit, and vanity. Or, They are liars in their balances, by weighing things by false weights, and preferring the temporal before the eternal."
     }
   },
   "link": "https://en.wikisource.org/wiki/Bible_(Douay-Rheims,_Challoner)/Psalms#PSALM_61"

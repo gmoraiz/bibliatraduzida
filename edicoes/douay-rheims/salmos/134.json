@@ -1,6 +1,6 @@
 {
   "num": 134,
-  "sumario": "Laudate nomen. An exhortation to praise God: the vanity of idols. Alleluia",
+  "sumario": "Laudate nomen. <em>An exhortation to praise God: the vanity of idols.</em> Alleluia",
   "versiculos": [
     {
       "n": 1,
@@ -84,7 +84,7 @@
     },
     {
       "n": 21,
-      "texto": "Blessed be the Lord out of Sion, who dwelleth in Jerusalem. ​"
+      "texto": "Blessed be the Lord out of Sion, who dwelleth in Jerusalem."
     }
   ],
   "notas": {},

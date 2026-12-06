@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-10.pdf",
+      "paginas": [
+        332,
+        337
+      ],
+      "sha256": "f1c5b577b51a01f23535e98f72c5c6d86c9f5b774fdc302d59dda0f6119ef0e9"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "(a) Cantico gradual."
+  },
+  "ultimo": {
+    "versiculo": 18,
+    "trecho": "a minha santificação."
+  },
+  "recorte_sha256": "a0235ae3cae29587168060354aabe4ed5a4cd683fa5b5902995de03287c8a64b",
+  "observacao": "A página 337 contém a nota (k) e o começo do Salmo 132.",
+  "ocr_sha256": "b4a17344a910767b48990ca443ed6d3167ecd6e18bedd6942f3b9d7e13d3df67"
+}

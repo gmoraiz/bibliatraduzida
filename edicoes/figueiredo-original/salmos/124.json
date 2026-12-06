@@ -1,0 +1,32 @@
+{
+  "num": 124,
+  "sumario": "<em>Os justos vivem seguros á sombra da Divina Providencia: os impios perecerão.</em>",
+  "versiculos": [
+    {
+      "n": 1,
+      "texto": "Cantico gradual.<br>Os que confião no Senhor, estão firmes como o monte de Sião: nunca jámais será commovido o que mora"
+    },
+    {
+      "n": 2,
+      "texto": "em Jerusalem.<br>Ella está cercada de montes: e o Senhor está ao redor do seu Povo, desde agora, e para sempre."
+    },
+    {
+      "n": 3,
+      "texto": "Porque <sup data-nota=\"fn124_a\"><em>(a)</em></sup> não deixará o Senhor a vara dos peccadores sobre a sorte dos justos: para que os justos não extendão as suas mãos á iniquidade."
+    },
+    {
+      "n": 4,
+      "texto": "Faze bem, Senhor, aos bons, e aos rectos de coração."
+    },
+    {
+      "n": 5,
+      "texto": "Mas aos que se desvião para caminhos torcidos, leva-los-ha o Senhor com os que obrão iniquidade: paz seja sobre Israel."
+    }
+  ],
+  "notas": {
+    "fn124_a": {
+      "rotulo": "<em>(a) Não deixará o Senhor, &c.</em>",
+      "texto": "Porque o Senhor que he fiel, e justo não permittirá que os seus servos sejão tentados sobre as suas forças; e pelo contrario fará que se lhes converta em bem a tentação. O Hebreo diz: <em>Porque não repousará a vara</em>, a tyrannia, a perseguição <em>dos peccadores sobre a sorte dos justos, sobre os justos que são a herança, e sorte do Senhor</em>. Pereira."
+    }
+  }
+}

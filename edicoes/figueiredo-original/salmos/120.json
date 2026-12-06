@@ -1,0 +1,58 @@
+{
+  "num": 120,
+  "sumario": "<em>O homem fiel a Deos tem por meio da fé afiançado o seu soccorro contra todos os perigos, e trabalhos.</em>",
+  "versiculos": [
+    {
+      "n": 0,
+      "texto": "Cantico gradual.",
+      "tipo": "epigrafe"
+    },
+    {
+      "n": 1,
+      "texto": "<sup data-nota=\"fn120_a\"><em>(a)</em></sup> Levantei os meus olhos aos montes, de donde me virá o soccorro.",
+      "margem": "II. Par. XX. 17."
+    },
+    {
+      "n": 2,
+      "texto": "O meu soccorro vem do Senhor, que fez o Ceo, e a terra."
+    },
+    {
+      "n": 3,
+      "texto": "<sup data-nota=\"fn120_b\"><em>(b)</em></sup> Não permitta que vacille o teu pé: nem dormite aquelle que te guarda."
+    },
+    {
+      "n": 4,
+      "texto": "Eis-que não adormecerá, nem dormirá o que guarda a Israel."
+    },
+    {
+      "n": 5,
+      "texto": "O Senhor está em tua guarda, o Senhor he a tua protecção, elle está <sup data-nota=\"fn120_c\"><em>(c)</em></sup> á tua mão direita."
+    },
+    {
+      "n": 6,
+      "texto": "De dia o Sol não te queimará: nem a Lua de noite."
+    },
+    {
+      "n": 7,
+      "texto": "O Senhor te guarda de todo o mal: guarde a tua alma o Senhor."
+    },
+    {
+      "n": 8,
+      "texto": "O Senhor guarde a tua entrada, e a tua sahida: des de agora, e para sempre."
+    }
+  ],
+  "notas": {
+    "fn120_a": {
+      "rotulo": "<em>(a) Levantei os meus olhos aos montes, &c.</em>",
+      "texto": "Allude ao sitio montuoso, onde estava a Cidade de Jerusalem, e em especial ao monte de Sião, symbolo da nossa patria celestial, para onde devemos levantar a vista em todo o tempo, e muito mais na tribulação. O sentido he este: Para os montes de Jerusalem levantei os meus olhos, que he onde o Senhor tem a sua morada, e de donde certamente espero que me ha de vir o soccorro. Pereira."
+    },
+    "fn120_b": {
+      "rotulo": "<em>(b) Não permitta, &c.</em>",
+      "texto": "O Profeta falla comsigo mesmo, e na sua pessoa a todos os Israelitas, e Christãos. Pereira."
+    },
+    "fn120_c": {
+      "rotulo": "<em>(c) A’ tua mão direita.</em>",
+      "texto": "Por esta mão direita se entendem os bens incommutaveis, e eternos, os quaes o Senhor nos promette, e nos communica liberalmente. Santo Agostinho."
+    }
+  }
+}

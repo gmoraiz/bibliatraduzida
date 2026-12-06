@@ -1,0 +1,31 @@
+{
+  "num": 116,
+  "sumario": "<em>Os Padres e Interpretes entendem commummente este Salmo da vocação dos Gentios, e da união de todos os Povos da terra para formar hum só corpo que he o da Igreja.</em>",
+  "versiculos": [
+    {
+      "n": 0,
+      "texto": "Alleluia.",
+      "tipo": "epigrafe"
+    },
+    {
+      "n": 1,
+      "texto": "<sup data-nota=\"fn116_a\"><em>(a)</em></sup> Louvai todas as gentes ao Senhor: louvai-o todos os Povos.",
+      "margem": "Rom. XV. 11."
+    },
+    {
+      "n": 2,
+      "texto": "Porque sobre nós <sup data-nota=\"fn116_b\"><em>(b)</em></sup> foi confirmada a sua misericordia: e a verdade do Senhor permanece eternamente.",
+      "margem": "Joan. XII. 34."
+    }
+  ],
+  "notas": {
+    "fn116_a": {
+      "rotulo": "<em>(a) Louvai, &c.</em>",
+      "texto": "He claro que se não louva senão o que se conhece. O Salmista convida todas as Nações a louvarem a Deos: logo espera que todas o conheção. Este raciocinio nos conduz a reconhecer com S. Paulo, <em>Rom. XV.</em> 21. que neste Salmo se contém huma manifesta profecia da conversão dos Gentios: e profecia que hoje vemos cumprida á risca. Pereira."
+    },
+    "fn116_b": {
+      "rotulo": "<em>(b) Foi confirmada, &c.</em>",
+      "texto": "Aquella misericordia da promessa que Deos fizera a Abrahão, de que por hum seu descendente, isto he, como expõem S. Paulo, Gal. III. 16. por Jesu Christo serião benditas todas as Nações. <em>Gen. XII.</em> 3. <em>XVIII.</em> 18. <em>XXII.</em> 18. Pereira."
+    }
+  }
+}

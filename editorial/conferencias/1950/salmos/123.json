@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-05.pdf",
+      "paginas": [
+        337,
+        337
+      ],
+      "sha256": "44d5189a26a2f5236151235dbb0274f9b979e2c53841f489cfabb5d828ec2d21"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Cântico gradual."
+  },
+  "ultimo": {
+    "versiculo": 8,
+    "trecho": "que fêz o céu e a terra."
+  },
+  "recorte_sha256": "5bd4835f903077f95f7d25f33e771d94ff23d89c68dd60b859bdddd7bb54761e",
+  "observacao": "A página 337 é compartilhada com o Salmo 122.",
+  "ocr_sha256": "91e6936eada2c4c538c2a8f88a07b45c0ca68ec2ad878f56c70d445595c83b47"
+}

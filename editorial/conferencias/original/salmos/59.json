@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-09.pdf",
+      "paginas": [
+        393,
+        399
+      ],
+      "sha256": "25dde1999caaa579062192ec625f9b0289e29c1e46203d14d15d2b5bb9fc4a5e"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 0,
+    "trecho": "Para o fim,"
+  },
+  "ultimo": {
+    "versiculo": 14,
+    "trecho": "aos que nos affligem."
+  },
+  "recorte_sha256": "1bfcf433aa1726ee359367d32764f4dc72884e2755f05f2c49ed482c2d44d67a",
+  "observacao": "Tomo IX, pp. impressas 279–285. A p. 285 encerra o salmo e as notas (n) e (o). No v. 8 a chamada (h) tem o rótulo (i) no rodapé da p. 282.",
+  "ocr_sha256": "f78df6572d927e32beea2889bda1ae953b6da2d7b443c53b159ec51dfe155f94"
+}

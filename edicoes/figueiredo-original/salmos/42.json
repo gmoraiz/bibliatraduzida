@@ -1,0 +1,49 @@
+{
+  "num": 42,
+  "sumario": "<em>Do mesmo assumpto que o precedente. Vivendo entre infiéis, suspira David por ver a Jerusalem, e o Tabernaculo do Senhor. Com esta esperança se consola, e anima.</em>",
+  "versiculos": [
+    {
+      "n": 0,
+      "texto": "<sup data-nota=\"fn42_a\"><em>(a)</em></sup> Salmo de David.",
+      "tipo": "epigrafe"
+    },
+    {
+      "n": 1,
+      "texto": "Julga-me, ó Deos, e separa a minha causa <sup data-nota=\"fn42_b\"><em>(b)</em></sup> de huma gente não santa, livra-me do homem iniquo, e enganador."
+    },
+    {
+      "n": 2,
+      "texto": "Porque és, ó Deos, a minha fortaleza: porque me repelliste? e porque ando triste, quando me afflige o meu inimigo?"
+    },
+    {
+      "n": 3,
+      "texto": "Envia a tua luz e a tua verdade: <sup data-nota=\"fn42_c\"><em>(c)</em></sup> estas me conduzirão, e me levarão ao teu santo monte, e aos teus Tabernaculos."
+    },
+    {
+      "n": 4,
+      "texto": "E entrarei ao Altar de Deos: ao Deos, <sup data-nota=\"fn42_d\"><em>(d)</em></sup> que alegra a minha mocidade.<br>O’ Deos, Deos meu, eu te louvarei com a cythara:"
+    },
+    {
+      "n": 5,
+      "texto": "porque estás tu triste, alma minha? e porque me conturbas?<br>Espera em Deos, porque ainda tenho de o louvar: salvação do meu rosto, e Deos meu."
+    }
+  ],
+  "notas": {
+    "fn42_a": {
+      "rotulo": "<em>(a) Salmo de David.</em>",
+      "texto": "Este Salmo não tem titulo no Hebreo: he como hum compendio do precedente. Alguns o referem ao cativeiro de Babylonia: e outros a David desterrado, e fugitivo de Saul. P. Scio."
+    },
+    "fn42_b": {
+      "rotulo": "<em>(b) De huma gente, &amp;c.</em>",
+      "texto": "Alguns unem estas palavras com as seguintes: salva-me, ou livra-me de huma gente ímpia, incredula... e de hum homem injusto. O primeiro póde entender-se dos Babylonios, que erão idólatras: ou tambem dos Cortezãos, e Vassallos do Rei Aquis: ou em geral dos inimigos de David, gente cruel, e sem piedade. O segundo de Saul, ou em geral dos perseguidores de David, e tambem dos Babylonios, inimigos do Povo de Deos. P. Scio."
+    },
+    "fn42_c": {
+      "rotulo": "<em>(c) Estas me conduzirão, e me levarão, &amp;c.</em>",
+      "texto": "No preterito o traz a Vulgata, <em>ipsa me deduxerunt, &amp; adduxerunt</em>: por isso o verti assim com De Carrieres. Mas o Hebreo de S. Jeronymo diz no futuro, <em>ipsa ducent me, &amp; introducent me</em>: ellas me hão de conduzir, e me hão de introduzir, &amp;c. como com effeito verteo Saci, e como parece pedil-lo o contexto deste verso comparado com o seguinte. Pereira."
+    },
+    "fn42_d": {
+      "rotulo": "<em>(d) Que alegra a minha mocidade.</em>",
+      "texto": "O Hebreo tem: <em>Alegria do meu gozo</em>: mas a voz Hebraica, que occorre mui poucas vezes, está trasladada nos Setenta <em>minha mocidade</em>, como na Vulgata. Metaforicamente póde a mocidade chamar-se <em>a alegria</em>, assim como se diz <em>a flor da idade</em>. P. Scio."
+    }
+  }
+}

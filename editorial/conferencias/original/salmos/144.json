@@ -1,0 +1,22 @@
+{
+  "fontes": [
+    {
+      "volume": "at-10.pdf",
+      "paginas": [
+        386,
+        390
+      ],
+      "sha256": "f1c5b577b51a01f23535e98f72c5c6d86c9f5b774fdc302d59dda0f6119ef0e9"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "(a) Louvor do mesmo David."
+  },
+  "ultimo": {
+    "versiculo": 21,
+    "trecho": "e pelo seculo do seculo."
+  },
+  "recorte_sha256": "56f5417bfa68000aa187dcb9d844d727c8560d99376145505f4d8311637a183e",
+  "ocr_sha256": "7a3e7bbb726205f37368c31f9f77229113fc67d87a47101e4cc1393a32232268"
+}

@@ -1,0 +1,138 @@
+{
+  "num": 143,
+  "sumario": "<em>David dá graças ao Senhor pelas victorias passadas, as quaes lhe dão alento para conseguir outras maiores.</em>",
+  "versiculos": [
+    {
+      "n": 0,
+      "texto": "<sup data-nota=\"fn143_a\"><em>(a)</em></sup> Salmo de David.",
+      "tipo": "epigrafe"
+    },
+    {
+      "n": 1,
+      "texto": "Contra Golias.<br>Bemdito seja o Senhor Deos meu, que a déstra as minhas mãos para a batalha, e os meus dedos para a guerra."
+    },
+    {
+      "n": 2,
+      "texto": "Elle para mim he misericordia, e o meu refugio: amparador meu, e libertador meu:<br>Protector meu, e nelle esperei: elle o que submette o meu Povo á minha authoridade."
+    },
+    {
+      "n": 3,
+      "texto": "<sup data-nota=\"fn143_b\"><em>(b)</em></sup> Senhor, que he o homem, pois tu a elle te manifestaste? ou o filho do homem para tu assim o estimares?"
+    },
+    {
+      "n": 4,
+      "texto": "O homem se tem feito semelhante á vaidade: os seus dias passão como sombra.",
+      "margem": "Job. VIII 9. & XIV. 2."
+    },
+    {
+      "n": 5,
+      "texto": "Senhor, <sup data-nota=\"fn143_c\"><em>(c)</em></sup> inclina os teus Ceos, e desce: toca os montes, e fumegarão."
+    },
+    {
+      "n": 6,
+      "texto": "Vibra os teus coriscos, e dissipa-los-has: despede as tuas settas, e conturba-los-has:"
+    },
+    {
+      "n": 7,
+      "texto": "Envia a tua mão lá do alto, tira-me, e liv[r]a-me <sup data-nota=\"fn143_d\"><em>(d)</em></sup> das muitas aguas: <sup data-nota=\"fn143_e\"><em>(e)</em></sup> d[a] mão dos filhos estranhos. <sup data-nota=\"ed143_7\">(ed.)</sup>"
+    },
+    {
+      "n": 8,
+      "texto": "<sup data-nota=\"fn143_f\"><em>(f)</em></sup> Cuja boca fallou vaidade: e a sua direita, he direita de iniquidade."
+    },
+    {
+      "n": 9,
+      "texto": "O’ Deos, eu te cantarei huma nova Canção: com o salterio de dez cordas te louvarei."
+    },
+    {
+      "n": 10,
+      "texto": "Tu que dás saude aos Reis: que redemiste a David teu servo <sup data-nota=\"fn143_g\"><em>(g)</em></sup> da espada maligna:"
+    },
+    {
+      "n": 11,
+      "texto": "livra-me.<br>E tira-me da mão dos filhos estranhos, cuja boca fallou vaidade: e a direita delles, he direita de iniquidade:"
+    },
+    {
+      "n": 12,
+      "texto": "<sup data-nota=\"fn143_h\"><em>(h)</em></sup> Cujos filhos são como plantas novas na sua mocidade.<br>As suas filhas andão compostas: adornadas todas como simulacro de Templo."
+    },
+    {
+      "n": 13,
+      "texto": "Atulhadas estão as suas despensas, arrevesando d’humas para outras.<br>As suas ovelhas são fecundas, abundantes nas suas sahidas:"
+    },
+    {
+      "n": 14,
+      "texto": "as suas vaccas são gordas.<br><sup data-nota=\"fn143_i\"><em>(i)</em></sup> Não ha ruina de muro, nem passagem na sua cerca: nem estrondo nas suas praças."
+    },
+    {
+      "n": 15,
+      "texto": "Bemaventurado chamárão ao Povo, que tem estas cousas: bemaventurado o Povo, que tem ao Senhor por seu Deos."
+    }
+  ],
+  "notas": {
+    "fn143_a": {
+      "rotulo": "<em>(a) Salmo de David.</em>",
+      "texto": "Todos os Salmos que se seguem são de Acção de graças. Ainda que a palavra contra Golias não está no Hebreo, acha-se com tudo no Grego de que usamos, e esteve nas Héxaplas. Parece que o compôz David depois de haver conseguido alguma victoria contra os Filisthêos. O principal intento se refere ao Reino do Messias, e ás victorias de Jesu Christo contra o Principe das trévas, como o explicão os Padres. Pereira."
+    },
+    "fn143_b": {
+      "rotulo": "<em>(b) Senhor, que he o homem, &c.</em>",
+      "texto": "Conservando-o, e tratando com elle, e revelando-lhe os teus mysterios por meio dos teus Anjos, e Profetas? Mas principalmente se manifestou Deos ao homem <em>innotuit homini</em>; encarnando, e fazendo-se homem como elle: e aqui he onde Deos fez conhecer mais a consideração do homem, e a estima e amor com que o attendia: por quanto aquella he huma obra da sua <em>extremada caridade. Ephes. II.</em> 4. P. Scio."
+    },
+    "fn143_c": {
+      "rotulo": "<em>(c) Inclina os teus Ceos, &c.</em>",
+      "texto": "Assim parece que succede quando se vem as nuvens perto da terra. He huma representação, ou imagem poetica, como se Deos baixasse na sua carroça des de o Ceo. Porem he sentido mais genuino: <em>inclinou Deos os Ceos, e desceo</em>, quando foi unida a Natureza Divina com a humana. Pereira."
+    },
+    "fn143_d": {
+      "rotulo": "<em>(d) Das muitas aguas, &c.</em>",
+      "texto": "Do terrivel perigo que ameaça ao teu Povo. Pereira."
+    },
+    "fn143_e": {
+      "rotulo": "<em>(e) Da mão dos filhos estranhos.</em>",
+      "texto": "Destes estrangeiros, destes idólatras; o que se póde entender dos Filistheos. Pereira."
+    },
+    "fn143_f": {
+      "rotulo": "<em>(f) Cuja boca fallou, &c.</em>",
+      "texto": "Vangloriando-se do poder dos seus idolos, que são vaidade, mentira; e blazonando das suas proprias forças como Golias, insultando o Povo de Deos. Bossuet."
+    },
+    "fn143_g": {
+      "rotulo": "<em>(g) Da espada, &c.</em>",
+      "texto": "Da espada do impio, e idólatra, isto he, de Golias, e dos Filisthêos. Saci."
+    },
+    "fn143_h": {
+      "rotulo": "<em>(h) Cujos filhos, &c.</em>",
+      "texto": "No Hebreo se lê tudo o que se segue na primeira pessoa do plural: <em>nossos filhos, nossas filhas, nossas ovelhas, nossas vaccas . . . nossas ruas e praças</em> . . . . E por isso alguns entendem que isto pertence ao Povo dos Justos, ou dos Hebreos: porém pela Vulgata, e pelos Setenta se vê claramente que se deve applicar ao dos idólatras, ou ímpios: <em>Job. XXI.</em> 24. E ainda o Texto Hebreo se póde reduzir ao mesmo sentido, pondo estas palavras na boca dos mesmos que se vangloriavão, e jactavão de possuir estes bens: <em>Eripe me de manu filiorum alienorum, quorum os locutum est vanitatem: filii nostri, cellaria nostra.</em> P. Scio."
+    },
+    "fn143_i": {
+      "rotulo": "<em>(i) Não ha ruina de muro, &c.</em>",
+      "texto": "As cercas que guardão as suas vinhas, e possessões, e que estão inteiras e bem reparadas, não franqueando passo livre para que possão entrar a roubar os seus frutos. Pereira."
+    },
+    "ed143_7": {
+      "rotulo": "Nota editorial",
+      "texto": "Duas letras têm impressão falhada no versículo.",
+      "correcoes": [
+        {
+          "imagem": "/edicoes/figueiredo-original/salmos/143-v7.png",
+          "descricao": "As duas linhas de «tira-me, e liv…a-me» a «mão dos filhos estranhos».",
+          "local": "Original, tomo X, p. 375 (física 383), Sl 143, versículo 7.",
+          "pdf": "/edicoes/figueiredo-original/salmos/143.pdf#page=3",
+          "explicacao": "O mesmo verbo está legível no v. 11.",
+          "sugestao": "r",
+          "fonte": {
+            "titulo": "Tomo X, p. 376, Sl 143:11."
+          }
+        },
+        {
+          "imagem": "/edicoes/figueiredo-original/salmos/143-v7.png",
+          "descricao": "As duas linhas de «tira-me, e liv…a-me» a «mão dos filhos estranhos».",
+          "local": "Original, tomo X, p. 375 (física 383), Sl 143, versículo 7.",
+          "pdf": "/edicoes/figueiredo-original/salmos/143.pdf#page=3",
+          "explicacao": "A forma aparece no título da nota (e) e no v. 11.",
+          "sugestao": "a",
+          "fonte": {
+            "titulo": "Tomo X, pp. 375–376, nota (e) e v. 11."
+          }
+        }
+      ]
+    }
+  }
+}

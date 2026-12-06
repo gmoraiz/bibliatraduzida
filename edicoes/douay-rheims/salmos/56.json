@@ -1,11 +1,10 @@
 {
   "num": 56,
-  "sumario": "Miserere mei, Deus. The prophet prays in his affliction, and praises God for his delivery.",
+  "sumario": "Miserere mei, Deus. <em>The prophet prays in his affliction, and praises God for his delivery.</em>",
   "versiculos": [
     {
       "n": 1,
-      "texto": "Unto the end, destroy not, for David, for an inscription of a title, when he fled from Saul into the cave. [1 Kings 24]",
-      "nota": "fn56_25"
+      "texto": "Unto the end, destroy not<sup data-nota=\"fn56_25\">[25]</sup>, for David, for an inscription of a title, when he fled from Saul into the cave. [1 Kings 24]"
     },
     {
       "n": 2,
@@ -49,7 +48,7 @@
     },
     {
       "n": 12,
-      "texto": "Be thou exalted, O God, above the heavens: and thy glory above all the earth. ​"
+      "texto": "Be thou exalted, O God, above the heavens: and thy glory above all the earth."
     }
   ],
   "notas": {

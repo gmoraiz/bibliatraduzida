@@ -1,6 +1,6 @@
 {
   "num": 56,
-  "sumario": "Salmo deprecatório. Davi pede socorro contra os seus inimigos.",
+  "sumario": "SALMO DEPRECATÓRIO. DAVI PEDE SOCORRO CONTRA OS SEUS INIMIGOS.",
   "versiculos": [
     {
       "n": 0,
@@ -9,13 +9,11 @@
     },
     {
       "n": 1,
-      "texto": "Não destruas, Davi pôs esta inscrição Miktham quando fugindo da presença de Saul se retirou à cova. (1 Rs 22, 1; 24, 4.)",
-      "nota": "fn56_1"
+      "texto": "Não destruas, Davi pôs esta inscrição <em>Miktham</em> quando fugindo da presença de Saul se retirou à cova. (1 Rs 22, 1; 24, 4.) <sup data-nota=\"fn56_1\">(1)</sup>"
     },
     {
       "n": 2,
-      "texto": "Tem piedade de mim, ó Deus, tem piedade de mim: Porque em ti confia a minha alma. E na sombra das tuas asas esperarei, até que passe a iniqüidade.",
-      "nota": "fn56_2"
+      "texto": "Tem piedade de mim, ó Deus, tem piedade de mim: Porque em ti confia a minha alma.<br>E na sombra das tuas asas esperarei, até que passe a iniqüidade. <sup data-nota=\"fn56_2\">(2)</sup>"
     },
     {
       "n": 3,
@@ -23,12 +21,11 @@
     },
     {
       "n": 4,
-      "texto": "Enviou desde o céu, e livrou-me: Cobriu de opróbrio aos que me pisavam. Enviou Deus a sua misericórdia, e a sua verdade,"
+      "texto": "Enviou desde o céu, e livrou-me: Cobriu de opróbrio aos que me pisavam.<br>Enviou Deus a sua misericórdia, e a sua verdade,"
     },
     {
       "n": 5,
-      "texto": "e tirou a minha alma do meio dos cachorros dos leões: conturbado dormi. Filhos dos homens, os dentes são armas e setas e a sua língua espada aguçada.",
-      "nota": "fn56_5"
+      "texto": "e tirou a minha alma do meio dos cachorros dos leões: conturbado dormi. <sup data-nota=\"fn56_5\">(3)</sup><br>Filhos dos homens, os dentes são armas e setas e a sua língua espada aguçada."
     },
     {
       "n": 6,
@@ -36,7 +33,7 @@
     },
     {
       "n": 7,
-      "texto": "Êles têm preparado laço aos meus pés: E têm feito encurvar a minha alma. Cavaram diante de mim uma cova: E caíram nela."
+      "texto": "Êles têm preparado laço aos meus pés: E têm feito encurvar a minha alma.<br>Cavaram diante de mim uma cova: E caíram nela."
     },
     {
       "n": 8,
@@ -44,8 +41,7 @@
     },
     {
       "n": 9,
-      "texto": "Levanta-te, glória minha, levanta-te, saltério e cítara: Levantar-me-ei de manhã.",
-      "nota": "fn56_9"
+      "texto": "Levanta-te, glória minha, levanta-te, saltério e cítara: Levantar-me-ei de manhã. <sup data-nota=\"fn56_9\">(4)</sup>"
     },
     {
       "n": 10,
@@ -62,20 +58,20 @@
   ],
   "notas": {
     "fn56_1": {
-      "rotulo": "MIKTHAM",
-      "texto": "A Vulgata traduziu esta palavra por titulus; é o nome dos seus Salmos 15, 55. 59. A sua significação é obscura, mas parece querer significar um salmo dum sentido profundo e oculto. QUANDO FUGINDO — Davi compôs êste salmo quando se viu obrigado a refugiar-se na cova de Odolão, fugindo do furor de Saul, que ia em seu seguimento. 22, 1. As palavras, no disperdas, se explicam comumente como saindo da bôca de Davi falando com Deus: Não me entregues a meus inimigos para que me tirem a vida. Mas outros confessam ingênuamente que não sabem a que propósito estão aqui. No hebreu lhes correspondem, Al thasheth: e se crê que são ou princípio de uma canção vulgar, a cujo som se devia cantar êste salmo, ou título de orações feitas em perigos graves da vida, ou o nome de instrumento: e assim trasladam o título do hebreu dêste modo: 'Hicthám de Davi quando se retirou à cova fugindo de Saul, dado ao Mestre dos músicos sôbre Al tascheth.' Duguet havendo observado que os salmos, que têm por título Ne disperdas, estão cheios de ameaças contra os pecadores, e de promessas a favor dos justos, crê ser esta uma oração breve, e a epígrafe do salmo. Êste salmo é muito regular; tem quatro estrofes de seis versos. — Miktham."
+      "rotulo": "(1) MIKTHAM",
+      "texto": "A Vulgata traduziu esta palavra por titulus; é o nome dos seus Salmos 15, 55. 59. A sua significação é obscura, mas parece querer significar um salmo dum sentido profundo e oculto.<br>QUANDO FUGINDO — Davi compôs êste salmo quando se viu obrigado a refugiar-se na cova de Odolão, fugindo do furor de Saul, que ia em seu seguimento. 22, 1. As palavras, no disperdas, se explicam comumente como saindo da bôca de Davi falando com Deus: Não me entregues a meus inimigos para que me tirem a vida. Mas outros confessam ingênuamente que não sabem a que propósito estão aqui. No hebreu lhes correspondem, Al thasteth: e se crê que são ou princípio de uma canção vulgar, a cujo som se devia cantar êste salmo, ou título de orações feitas em perigos graves da vida, ou o nome de instrumento: e assim trasladam o título do hebreu dêste modo: “Hicthám de Davi quando se retirou à cova fugindo de Saul, dado ao Mestre dos músicos sôbre Al tascheth.” Duguet havendo observado que os salmos, que têm por título Ne disperdas, estão cheios de ameaças contra os pecadores, e de promessas a favor dos justos, crê ser esta uma oração breve, e a epígrafe do salmo. Êste salmo é muito regular; tem quatro estrofes de seis versos. — Miktham."
     },
     "fn56_2": {
-      "rotulo": "ATÉ QUE PASSE A INIQUIDADE",
-      "texto": "Donec transeant ærumnas. Os tormentos, e tribulações que me ocasionam a iniqüidade, e o ódio dos meus contrários. — Pereira."
+      "rotulo": "(2) ATÉ QUE PASSE A INIQÜIDADE",
+      "texto": "Donec transeant ærumn. Os tormentos, e tribulações que me ocasionam a iniqüidade, e o ódio dos meus contrários. — Pereira."
     },
     "fn56_5": {
-      "rotulo": "CONTURBADO DORMI",
-      "texto": "Outros dizem: inter quos dormivi conturbatus; porque o temor de me ver cercado dêles, não me deixava repousar, ou conciliar o sono. No hebreu se expõem de diversos modos. \"A minha alma dormiu no meio de ferozes leões\", outros aplicam o Feroces a filii hominum dêste modo: Feroces sunt filii hominum: dentes eorum. — P. Scio."
+      "rotulo": "(3) CONTURBADO DORMI",
+      "texto": "Outros dizem: inter quos dormivi conturbatus; porque o temor de me ver cercado dêles, não me deixava repousar, ou conciliar o sono. No hebreu se expõem de diversos modos. “A minha alma dormiu no meio de ferozes leões”, outros aplicam o Feroces afilii hominum dêste modo: Feroces sunt filii hominum: dentes eorum. — P. Scio."
     },
     "fn56_9": {
-      "rotulo": "LEVANTAR-ME-EI DE MANHÃ",
-      "texto": "É uma prosopopéia sôbre o que diz Santo Agostinho: \"Persuado-me que reconheceis nestas palavras a Cristo que ressuscita.\" — Pereira."
+      "rotulo": "(4) LEVANTAR-ME-EI DE MANHÃ",
+      "texto": "E’ uma prosopopéia sôbre o que diz Santo Agostinho: “Persuado-me que reconheceis nestas palavras a Cristo que ressuscita.” — Pereira."
     }
   }
 }

@@ -1,10 +1,10 @@
 {
   "num": 22,
-  "sumario": "Dominus regit me. God’s spiritual benefits to faithful souls.",
+  "sumario": "Dominus regit me. <em>God’s spiritual benefits to faithful souls.</em>",
   "versiculos": [
     {
       "n": 1,
-      "texto": "A psalm for David. THE Lord ruleth me[[FNREF:18]]: and I shall want nothing."
+      "texto": "A psalm for David. THE Lord ruleth me<sup data-nota=\"fn22_18\">[18]</sup>: and I shall want nothing."
     },
     {
       "n": 2,
@@ -27,6 +27,11 @@
       "texto": "And thy mercy will follow me all the days of my life. And that I may dwell in the house of the Lord unto length of days."
     }
   ],
-  "notas": {},
+  "notas": {
+    "fn22_18": {
+      "rotulo": "Nota 18",
+      "texto": "<em>ruleth me.</em> In Hebrew, Is my shepherd, viz., to feed, guide, and govern me."
+    }
+  },
   "link": "https://en.wikisource.org/wiki/Bible_(Douay-Rheims,_Challoner)/Psalms#PSALM_22"
 }

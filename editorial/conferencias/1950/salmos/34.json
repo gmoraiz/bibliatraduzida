@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-05.pdf",
+      "paginas": [
+        98,
+        102
+      ],
+      "sha256": "44d5189a26a2f5236151235dbb0274f9b979e2c53841f489cfabb5d828ec2d21"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Do mesmo Davi."
+  },
+  "ultimo": {
+    "versiculo": 28,
+    "trecho": "todo o dia o teu louvor. (9)"
+  },
+  "recorte_sha256": "cd47efbb1a353df332932c9997bb4d8a53f7e56aa9f6121cd0eddef321a29167",
+  "observacao": "A chamada (9) segue o último versículo.",
+  "ocr_sha256": "21bcd63feeac124a400b59c54b5f0ededf7b41f3524be8ea2bbca90d692fc8c5"
+}

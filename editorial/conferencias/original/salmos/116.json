@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-10.pdf",
+      "paginas": [
+        260,
+        260
+      ],
+      "sha256": "f1c5b577b51a01f23535e98f72c5c6d86c9f5b774fdc302d59dda0f6119ef0e9"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 0,
+    "trecho": "Alleluia."
+  },
+  "ultimo": {
+    "versiculo": 2,
+    "trecho": "permanece eternamente."
+  },
+  "recorte_sha256": "30dd1058f4f0c67caf92d4ef1457106b71c93960a41a763afc7f204618ab1289",
+  "observacao": "A nota (b) continua na página suplementar 261 do tomo X.",
+  "ocr_sha256": "a6b7bd8874798a99de335b847b31c46f871a4dfcdbc56b978e524c7de9672222"
+}

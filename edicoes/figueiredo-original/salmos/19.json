@@ -1,0 +1,64 @@
+{
+  "num": 19,
+  "sumario": "<em>Salmo deprecatorio, por occasião de partir o Rei para a guerra.</em>",
+  "versiculos": [
+    {
+      "n": 1,
+      "texto": "<sup data-nota=\"fn19_a\"><em>(a)</em></sup> Para o fim, Salmo de David."
+    },
+    {
+      "n": 2,
+      "texto": "O Senhor te ouça <sup data-nota=\"fn19_b\"><em>(b)</em></sup> no dia da tribulação: o Nome do Deos de Jacob te proteja."
+    },
+    {
+      "n": 3,
+      "texto": "Envie-te soccorro desde o Santuario: e desde Sião te proteja."
+    },
+    {
+      "n": 4,
+      "texto": "Elle se lembre de todos os teus sacrificios: e o holocausto que tu lhe offereces lhe seja agradavel."
+    },
+    {
+      "n": 5,
+      "texto": "Reparta comtigo segundo o teu coração: e cumpra todos os teus designios."
+    },
+    {
+      "n": 6,
+      "texto": "Alegrar-nos-hemos <sup data-nota=\"fn19_c\"><em>(c)</em></sup> na tua salvação: <sup data-nota=\"fn19_d\"><em>(d)</em></sup> e em Nome do nosso Deos seremos engrandecidos."
+    },
+    {
+      "n": 7,
+      "texto": "Cumpra o Senhor todas as tuas petições: agora tenho conhecido que o Senhor salvou ao seu Christo.<br>Elle o ouvirá desde o seu santo Ceo: nos Potentados a salvação he da sua direita."
+    },
+    {
+      "n": 8,
+      "texto": "Estes confião nas suas carroças, e aquelles nos seus cavallos: mas nós invocaremos o Nome do Senhor nosso Deos."
+    },
+    {
+      "n": 9,
+      "texto": "Elles ficárão atados, e cahírão: mas nós nos levantámos e fomos sustidos."
+    },
+    {
+      "n": 10,
+      "texto": "Senhor, salva ao Rei: e ouve-nos no día, em que te invocarmos."
+    }
+  ],
+  "notas": {
+    "fn19_a": {
+      "rotulo": "(a)",
+      "texto": "<em>Para o fim, &c.</em> Este Salmo he huma oração que faz o Povo de Israel pelo féliz successo da guerra, que David emprendia contra os seus inimigos; e parece que o compôz quando sahio contra os Assyrios, que colligados com os Ammonitas tinhão quarenta mil homens de cavallo, e setecentas carroças. II. Reg. X. 18. ao que parece alludir-se no v. 8. Depois ficou como huma formula de rogativa para todas as expedições dos Reis de Juda, e a Igreja em iguaes circumstancias a põe na boca dos Fiéis, para que roguem a favor dos Principes Christãos. P. Scio."
+    },
+    "fn19_b": {
+      "rotulo": "(b)",
+      "texto": "<em>No dia da tribulação, &c.</em> Da tribulação da guerra, que sempre he huma grande calamidade. Bossuet."
+    },
+    "fn19_c": {
+      "rotulo": "(c)",
+      "texto": "<em>Na tua salvação, &c.</em> Cantaremos pela victoria, e pela salvação que nos dará o Senhor. O Latim <em>salutari</em>, e o Grego σωτήριον significão propriamente a <em>salvação</em> que nos vem do <em>Salvador</em>. Bossuet."
+    },
+    "fn19_d": {
+      "rotulo": "(d)",
+      "texto": "<em>E em Nome do nosso Deos seremos engrandecidos.</em> O Hebreo lê, <em>alçaremos</em>, ou <em>tremolaremos bandeiras</em> em honra do nosso Deos, em sinal da victoria. Bossuet."
+    }
+  }
+}

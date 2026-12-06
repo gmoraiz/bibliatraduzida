@@ -1,0 +1,85 @@
+{
+  "num": 110,
+  "sumario": "<em>Salmo de louvor, pelas maravilhas obradas por Deos a favor do seu Povo.</em>",
+  "versiculos": [
+    {
+      "n": 0,
+      "texto": "<sup data-nota=\"fn110_1\"><em>(a)</em></sup> Alleluia."
+    },
+    {
+      "n": 1,
+      "texto": "Louvar-te-hei, Senhor, com todo o meu coração: no conselho dos justos, <sup data-nota=\"fn110_2\"><em>(b)</em></sup> e na congregação."
+    },
+    {
+      "n": 2,
+      "texto": "Grandes são as obras do Senhor: apropriadas a todas as suas vontades."
+    },
+    {
+      "n": 3,
+      "texto": "A obra delle he gloria, e magnificencia: e a sua justiça permanece pelo seculo do seculo."
+    },
+    {
+      "n": 4,
+      "texto": "Deixou memoria das suas maravilhas o Senhor, que he misericordioso e compassivo:"
+    },
+    {
+      "n": 5,
+      "texto": "<sup data-nota=\"fn110_3\"><em>(c)</em></sup> deo sustento aos que o temem. <sup data-nota=\"fn110_4\"><em>(d)</em></sup> Lembrar-se-ha eternamente da sua alliança:"
+    },
+    {
+      "n": 6,
+      "texto": "annunciará ao seu Povo a virtude das suas obras."
+    },
+    {
+      "n": 7,
+      "texto": "Para lhes dar a elles a herança das gentes: as obras das suas mãos são verdade, e justiça."
+    },
+    {
+      "n": 8,
+      "texto": "<sup data-nota=\"fn110_5\"><em>(e)</em></sup> Fiéis são todos os seus mandamentos: confirmados em todos os seculos, feitos em verdade e em equidade."
+    },
+    {
+      "n": 9,
+      "texto": "<sup data-nota=\"fn110_6\"><em>(f)</em></sup> Redempção enviou ao seu Povo: estabeleceo para sempre a sua alliança. Santo, e terrivel he o Nome delle:"
+    },
+    {
+      "n": 10,
+      "texto": "<sup data-nota=\"fn110_7\"><em>(g)</em></sup> o temor do Senhor he principio da Sabedoria. <sup data-nota=\"fn110_8\"><em>(h)</em></sup> He bom entendimento o de todos os que obrão como elle: o seu louvor permanece para sempre.",
+      "margem": "Prov. I. 7. &amp; IX. 10. Eccle. 16."
+    }
+  ],
+  "notas": {
+    "fn110_1": {
+      "rotulo": "<em>(a) Alleluia.</em>",
+      "texto": "Este Salmo he acrostico, de maneira que cada verso contém duas Lettras iniciaes do Alfabeto Hebreo, pelas quaes principia cada hum dos seus hemistiquios. Nos dois versos ultimos se notão as seis ultimas letras do Alfabeto Hebreo. A maior parte o attribue a David. P. Scio."
+    },
+    "fn110_2": {
+      "rotulo": "<em>(b) E na congregação.</em>",
+      "texto": "O Hebreo tem: No <em>secreto</em> congresso, e congregação, ou junta pública dos <em>justos.</em> O que se explica desta maneira: Em todas, te darei gloria, já nas minhas conversações privadas, e particulares, e já no Templo, quando pública e solemnemente acudão a elle os teus Servos para te adorar. Segundo a letra dos Setenta a Versão seria esta: No Senado, e na Synagoga. P. Scio."
+    },
+    "fn110_3": {
+      "rotulo": "<em>(c) Deo sustento aos que o temem.</em>",
+      "texto": "Bossuet o entende do manná, que Deos choveo no deserto. Calmet da restituição do Povo Judaico ás ferteis terras da sua Patria. Isto he no sentido historico; porque no sentido espiritual os Padres huns entendem por este sustento o Pão Eucaristico, outros a palavra de Deos. Pereira."
+    },
+    "fn110_4": {
+      "rotulo": "<em>(d) Lembrar-se-ha, &amp;c.</em>",
+      "texto": "Do seu concerto, e alliança que fez com Abrahão, e renovou com o seu Povo. Pereira."
+    },
+    "fn110_5": {
+      "rotulo": "<em>(e) Fiéis são todos os seus mandamentos, &amp;c.</em>",
+      "texto": "Fiéis, estaveis, e infalliveis tem sido sempre as suas promessas: nunca poderão faltar, como apoiadas pela sua verdade, e justiça: e assim mesmo são fiéis, e se cumprem sempre as promessas do Senhor aos que observão os seus preceitos, e temem as ameaças aos que os quebrantão. Santo Agostinho."
+    },
+    "fn110_6": {
+      "rotulo": "<em>(f) Redempção, &amp;c.</em>",
+      "texto": "Outros lem <em>Redemptor</em>. Este Redemptor a respeito do Povo cativo no Egypto, foi Moysés; a respeito do Povo cativo em Babylonia, foi Cyro. E ambos estes Redemptores erão figuras de Jesu Christo, que foi o que resgatou do cativeiro de Satanaz, e do peccado a todo o genero humano. Pereira."
+    },
+    "fn110_7": {
+      "rotulo": "<em>(g) O temor do Senhor, &amp;c.</em>",
+      "texto": "Pelo temor se começa a ser sabio, e a caridade he a que dá a perfeição a esta sabedoria: mas ah infeliz daquelle que intentar romper esta alliança! porque Santo e terrivel he o Nome do Senhor. Temão-no pois todos, que o temor de Deos he a verdadeira Sabedoria. P. Scio."
+    },
+    "fn110_8": {
+      "rotulo": "<em>(h) He bom entendimento, &amp;c.</em>",
+      "texto": "A sabedoria do Christão não consiste na simples contemplação, senão na acção; e por conseguinte aquelle he verdadeiramente sabio, que teme a Deos, e que obra conforme este Santo temor. P. Scio."
+    }
+  }
+}

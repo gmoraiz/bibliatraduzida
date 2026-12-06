@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-09.pdf",
+      "paginas": [
+        343,
+        349
+      ],
+      "sha256": "25dde1999caaa579062192ec625f9b0289e29c1e46203d14d15d2b5bb9fc4a5e"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "(a) Salmo de ou para Asaph."
+  },
+  "ultimo": {
+    "versiculo": 23,
+    "trecho": "a salvação de Deos."
+  },
+  "recorte_sha256": "8bd01df6878842f3512f48efe41bd11b4f8f994b3f74cdbb89498787b6f9a586",
+  "observacao": "Tomo IX, pp. impressas 229–235. O v. 21 tem três chamadas individuais; a nota (n) conclui-se na p. 235.",
+  "ocr_sha256": "dc5dae365ecca0d159bf8b921d10f68a1dcc044cdffb152ce91b6a6186a838f6"
+}

@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-05.pdf",
+      "paginas": [
+        172,
+        173
+      ],
+      "sha256": "44d5189a26a2f5236151235dbb0274f9b979e2c53841f489cfabb5d828ec2d21"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "De Davi."
+  },
+  "ultimo": {
+    "versiculo": 9,
+    "trecho": "Para cumprir os meus votos cada dia. (4)"
+  },
+  "recorte_sha256": "72c39442dd8565dfd5fa446ac3e16cd72ec27f9d7e49d551a032eba3047d32f1",
+  "observacao": "O Salmo 61 começa na página 173.",
+  "ocr_sha256": "f7df978330634f5c9d0cc3eb398a03327eb855817fed906ea95e387873fce6e6"
+}

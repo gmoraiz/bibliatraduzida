@@ -1,0 +1,1222 @@
+{
+  "num": 118,
+  "sumario": "<em>Elogios da Lei divina. Oração para pedir a Deos a graça de entendel-la, amal-la, e observal-la.</em>",
+  "versiculos": [
+    {
+      "n": 0,
+      "texto": "<sup data-nota=\"fn118_a\"><em>(a)</em></sup> Alleluia.",
+      "tipo": "epigrafe"
+    },
+    {
+      "tipo": "estrofe",
+      "titulo": "ALEPH.",
+      "texto": "<sup data-nota=\"fn118_b\"><em>(b)</em></sup>",
+      "chamadaAntes": true
+    },
+    {
+      "n": 1,
+      "texto": "Bemaventurados os que se conservão sem mácula no caminho: os que andão na Lei do Senhor."
+    },
+    {
+      "n": 2,
+      "texto": "Bemaventurados os que considerão os seus testemunhos: os que de todo o coração o buscão."
+    },
+    {
+      "n": 3,
+      "texto": "Porque os que obrão iniquidade, <sup data-nota=\"fn118_c\"><em>(c)</em></sup> não tem andado nos caminhos delle."
+    },
+    {
+      "n": 4,
+      "texto": "Tu ordenaste que os teus mandamentos fossem guardados á risca."
+    },
+    {
+      "n": 5,
+      "texto": "<sup data-nota=\"fn118_d\"><em>(d)</em></sup> Oxalá que os meus caminhos sejão dirigidos ao cumprimento das tuas justificações."
+    },
+    {
+      "n": 6,
+      "texto": "Então não serei confundido, quando me empregar attento na observancia de todos os teus mandamentos."
+    },
+    {
+      "n": 7,
+      "texto": "Eu te louvarei com rectidão de coração: porque tenho aprendido os juizos da tua justiça."
+    },
+    {
+      "n": 8,
+      "texto": "Guardarei as tuas justificações: <sup data-nota=\"fn118_e\"><em>(e)</em></sup> não me desampares jámais."
+    },
+    {
+      "tipo": "estrofe",
+      "titulo": "BETH.",
+      "texto": "<sup data-nota=\"fn118_f\"><em>(f)</em></sup>",
+      "chamadaAntes": true
+    },
+    {
+      "n": 9,
+      "texto": "De que modo emenda o mancebo o seu caminho? guardando as tuas palavras."
+    },
+    {
+      "n": 10,
+      "texto": "De todo o meu coração te busquei: não me deixes sahir dos teus mandamentos."
+    },
+    {
+      "n": 11,
+      "texto": "No meu coração escondi as tuas palavras: para não peccar contra ti."
+    },
+    {
+      "n": 12,
+      "texto": "Bemdito és, Senhor: ensina-me as tuas justificações."
+    },
+    {
+      "n": 13,
+      "texto": "Com os meus labios pronunciei todos os juizos da tua boca."
+    },
+    {
+      "n": 14,
+      "texto": "Eu me deleitei no caminho de teus testemunhos, como em todas as riquezas."
+    },
+    {
+      "n": 15,
+      "texto": "Nos teus mandamentos me exercitarei: e considerarei os teus caminhos."
+    },
+    {
+      "n": 16,
+      "texto": "Nas tuas justificações meditarei: não me esquecerei das tuas palavras."
+    },
+    {
+      "tipo": "estrofe",
+      "titulo": "GIMEL.",
+      "texto": "<sup data-nota=\"fn118_g\"><em>(g)</em></sup>",
+      "chamadaAntes": true
+    },
+    {
+      "n": 17,
+      "texto": "Concede esta graça ao teu servo, dá-me vida: e eu guardarei as tuas palavras."
+    },
+    {
+      "n": 18,
+      "texto": "Tira o véo dos meus olhos: e eu considerarei as maravilhas da tua Lei."
+    },
+    {
+      "n": 19,
+      "texto": "Eu sou peregrino na terra: <sup data-nota=\"fn118_h\"><em>(h)</em></sup> não escondas de mim os teus mandamentos."
+    },
+    {
+      "n": 20,
+      "texto": "A minha alma desejou anciosa em todo o tempo as tuas justificações."
+    },
+    {
+      "n": 21,
+      "texto": "<sup data-nota=\"fn118_i\"><em>(i)</em></sup> Increpaste os soberbos: malditos os que se apartão dos teus mandamentos."
+    },
+    {
+      "n": 22,
+      "texto": "Livra-me do opprobrio, e desprezo: porque busquei cuidadoso os teus mandamentos."
+    },
+    {
+      "n": 23,
+      "texto": "Posto que se sentárão os Principes, e fallavão contra mim <sup data-nota=\"fn118_k\"><em>(k)</em></sup> o teu servo todavia se exercitava nas tuas justificações."
+    },
+    {
+      "n": 24,
+      "texto": "Porque tanto os teus testemunhos são a minha meditação: como as tuas justificações <sup data-nota=\"fn118_l\"><em>(l)</em></sup> são o meu conselho."
+    },
+    {
+      "tipo": "estrofe",
+      "titulo": "DALETH.",
+      "texto": "<sup data-nota=\"fn118_m\"><em>(m)</em></sup>",
+      "chamadaAntes": true
+    },
+    {
+      "n": 25,
+      "texto": "<sup data-nota=\"fn118_n\"><em>(n)</em></sup> A minha alma esteve pegada com o chão: dá-me vida, segundo a tua palavra."
+    },
+    {
+      "n": 26,
+      "texto": "Eu te expuz os meus caminhos, e tu me attendeste: <sup data-nota=\"fn118_o\"><em>(o)</em></sup> ensina-me as tuas justificações."
+    },
+    {
+      "n": 27,
+      "texto": "Instrue-me no caminho das tuas justificações: e exercitar-me-hei nas tuas maravilhas."
+    },
+    {
+      "n": 28,
+      "texto": "<sup data-nota=\"fn118_p\"><em>(p)</em></sup> A minha alma adormeceo de tedio: fortifica-me com as tuas palavras."
+    },
+    {
+      "n": 29,
+      "texto": "Aparta de mim o caminho da iniquidade: e tem misericordia de mim, <sup data-nota=\"fn118_q\"><em>(q)</em></sup> segundo a tua Lei."
+    },
+    {
+      "n": 30,
+      "texto": "Eu escolhi o caminho da verdade: não me esqueci dos teus juizos."
+    },
+    {
+      "n": 31,
+      "texto": "Eu, Senhor, me tenho apoiado nos teus testemunhos: não me queiras confundir."
+    },
+    {
+      "n": 32,
+      "texto": "Corri pelo caminho dos teus mandamentos, <sup data-nota=\"fn118_r\"><em>(r)</em></sup> quando dilataste o meu coração."
+    },
+    {
+      "tipo": "estrofe",
+      "titulo": "HE.",
+      "texto": "<sup data-nota=\"fn118_s\"><em>(s)</em></sup>",
+      "chamadaAntes": true
+    },
+    {
+      "n": 33,
+      "texto": "<sup data-nota=\"fn118_t\"><em>(t)</em></sup> Impõe-me por Lei, Senhor, o caminho das tuas justificações: e buscallo-hei sempre."
+    },
+    {
+      "n": 34,
+      "texto": "Dá-me intelligencia, e estudarei na tua Lei: e a guardarei de todo o meu coração."
+    },
+    {
+      "n": 35,
+      "texto": "Guia-me pela vareda dos teus mandamentos: porque essa mesma desejei."
+    },
+    {
+      "n": 36,
+      "texto": "Inclina o meu coração para os teus testemunhos: e não para a avareza."
+    },
+    {
+      "n": 37,
+      "texto": "Aparta os meus olhos para que não vejão a vaidade: no teu caminho dá-me a vida."
+    },
+    {
+      "n": 38,
+      "texto": "<sup data-nota=\"fn118_u\"><em>(u)</em></sup> Faze firme ao teu servo a tua palavra, mediante o teu temor."
+    },
+    {
+      "n": 39,
+      "texto": "Aparta de mim o opprobrio, que eu temi: porque os teus juizos são agradaveis."
+    },
+    {
+      "n": 40,
+      "texto": "Tu vês que eu desejei muito os teus mandamentos: faze que eu viva na tua justiça."
+    },
+    {
+      "tipo": "estrofe",
+      "titulo": "VAU.",
+      "texto": "<sup data-nota=\"fn118_x\"><em>(x)</em></sup>",
+      "chamadaAntes": true
+    },
+    {
+      "n": 41,
+      "texto": "E venha sobre mim a tua misericordia, Senhor: <sup data-nota=\"fn118_y\"><em>(y)</em></sup> a tua salvação segundo a tua palavra."
+    },
+    {
+      "n": 42,
+      "texto": "E darei em resposta aos que me insultão: que puz a minha esperança nas tuas palavras."
+    },
+    {
+      "n": 43,
+      "texto": "E não tires jámais da minha boca a palavra de verdade: porque nos teus juizos tenho esperado muito."
+    },
+    {
+      "n": 44,
+      "texto": "E guardarei sempre a tua Lei: por seculos <sup data-nota=\"fn118_z\"><em>(z)</em></sup> e por seculos de seculos."
+    },
+    {
+      "n": 45,
+      "texto": "<sup data-nota=\"fn118_aa\"><em>(aa)</em></sup> E andava em largura: porque busquei cuidadoso os teus mandamentos."
+    },
+    {
+      "n": 46,
+      "texto": "E fallava dos teus testemunhos diante dos Reis: <sup data-nota=\"fn118_bb\"><em>(bb)</em></sup> e não me envergonhava."
+    },
+    {
+      "n": 47,
+      "texto": "<sup data-nota=\"fn118_cc\"><em>(cc)</em></sup> E meditava nos teus mandamentos, que amei."
+    },
+    {
+      "n": 48,
+      "texto": "<sup data-nota=\"fn118_dd\"><em>(dd)</em></sup> E levantei as minhas mãos aos teus mandamentos, que amei: e me exercitava nas tuas justificações."
+    },
+    {
+      "tipo": "estrofe",
+      "titulo": "ZAIN.",
+      "texto": "<sup data-nota=\"fn118_ee\"><em>(ee)</em></sup>",
+      "chamadaAntes": true
+    },
+    {
+      "n": 49,
+      "texto": "<sup data-nota=\"fn118_ff\"><em>(ff)</em></sup> Lembra-te da tua palavra a favor do teu servo, na qual me tens feito esperar."
+    },
+    {
+      "n": 50,
+      "texto": "<sup data-nota=\"fn118_gg\"><em>(gg)</em></sup> Isto me consolou no meu abatimento: porque a tua palavra me deo vida."
+    },
+    {
+      "n": 51,
+      "texto": "<sup data-nota=\"fn118_hh\"><em>(hh)</em></sup> Os soberbos obravão sem cessar iniquamente: mas eu não me apartei da tua Lei."
+    },
+    {
+      "n": 52,
+      "texto": "Eu me lembrei dos juizos que exerceste em todos os seculos, Senhor: e me consolei."
+    },
+    {
+      "n": 53,
+      "texto": "Eu desfaleci, <sup data-nota=\"fn118_ii\"><em>(ii)</em></sup> vendo aos peccadores que deixavão a tua Lei."
+    },
+    {
+      "n": 54,
+      "texto": "As tuas justificações erão dignas de ser cantadas por mim, <sup data-nota=\"fn118_kk\"><em>(kk)</em></sup> no lugar da minha peregrinação."
+    },
+    {
+      "n": 55,
+      "texto": "Lembrei-me do teu Nome, Senhor, durante a noite: e guardei a tua Lei."
+    },
+    {
+      "n": 56,
+      "texto": "Isto me veio: porque busquei cuidadoso as tuas justificações."
+    },
+    {
+      "tipo": "estrofe",
+      "titulo": "HETH.",
+      "texto": "<sup data-nota=\"fn118_ll\"><em>(ll)</em></sup>",
+      "chamadaAntes": true
+    },
+    {
+      "n": 57,
+      "texto": "Eu disse, Senhor, a minha pertença he guardar a tua Lei."
+    },
+    {
+      "n": 58,
+      "texto": "Roguei na tua presença de todo o meu coração: compadece-te de mim segundo a tua palavra."
+    },
+    {
+      "n": 59,
+      "texto": "<sup data-nota=\"fn118_mm\"><em>(mm)</em></sup> Considerei os meus caminhos: e voltei os meus pés para os teus testemunhos."
+    },
+    {
+      "n": 60,
+      "texto": "Prompto estou, e em nada me tenho perturbado: para guardar os teus mandamentos."
+    },
+    {
+      "n": 61,
+      "texto": "Laços de peccadores me cingírão por todas as partes: e eu me não esqueci da tua Lei."
+    },
+    {
+      "n": 62,
+      "texto": "A’ meia noite me levantava para te louvar, sobre os juizos da tua justificação."
+    },
+    {
+      "n": 63,
+      "texto": "<sup data-nota=\"fn118_nn\"><em>(nn)</em></sup> Eu sou participante de todos os que te temem: e dos que guardão os teus mandamentos."
+    },
+    {
+      "n": 64,
+      "texto": "A terra está cheia, Senhor, da tua misericordia: ensina-me as tuas justificações."
+    },
+    {
+      "tipo": "estrofe",
+      "titulo": "TETH.",
+      "texto": "<sup data-nota=\"fn118_oo\"><em>(oo)</em></sup>",
+      "chamadaAntes": true
+    },
+    {
+      "n": 65,
+      "texto": "De bondade tens usado com o teu servo, Senhor, segundo a tua palavra."
+    },
+    {
+      "n": 66,
+      "texto": "Ensina-me bondade, e doutrina, e sciencia: porque dei credito aos teus mandamentos."
+    },
+    {
+      "n": 67,
+      "texto": "<sup data-nota=\"fn118_pp\"><em>(pp)</em></sup> Antes de ser humilhado eu delinqui: por isso guardei a tua palavra."
+    },
+    {
+      "n": 68,
+      "texto": "Tu és bom: e segundo tua bondade ensina-me as tuas justificações."
+    },
+    {
+      "n": 69,
+      "texto": "A iniquidade dos soberbos se multiplicou sobre mim: mas eu de todo o meu coração estudarei os teus mandamentos."
+    },
+    {
+      "n": 70,
+      "texto": "<sup data-nota=\"fn118_qq\"><em>(qq)</em></sup> O coração delles se coalhou como leite: porém eu me puz a meditar na tua Lei."
+    },
+    {
+      "n": 71,
+      "texto": "Para mim foi-me bom que tu me humilhasses: para eu aprender as tuas justificações."
+    },
+    {
+      "n": 72,
+      "texto": "Para mim foi melhor a Lei que sahio da tua boca, do que milhões de ouro, e de prata."
+    },
+    {
+      "tipo": "estrofe",
+      "titulo": "IOD.",
+      "texto": "<sup data-nota=\"fn118_rr\"><em>(rr)</em></sup>",
+      "chamadaAntes": true
+    },
+    {
+      "n": 73,
+      "texto": "As tuas mãos me fizerão, e me formárão: dá-me intelligencia, e eu aprenderei os teus mandamentos."
+    },
+    {
+      "n": 74,
+      "texto": "Os que te temem me veráõ, e se alegraráõ: porque puz toda a minha esperança nas tuas palavras."
+    },
+    {
+      "n": 75,
+      "texto": "Tenho conhecido, Senhor, que os teus juizos são de equidade: e na tua verdade me humilhaste."
+    },
+    {
+      "n": 76,
+      "texto": "Seja a tua misericordia para consolar-me, segundo a palavra que déste a teu servo."
+    },
+    {
+      "n": 77,
+      "texto": "Venhão a mim as tuas misericordias, e vivirei: porque a tua Lei he a minha meditação."
+    },
+    {
+      "n": 78,
+      "texto": "Sejão confundidos os soberbos, pois injustamente maquinárão males para mim: mas eu nos teus mandamentos me exercitarei."
+    },
+    {
+      "n": 79,
+      "texto": "Voltem-se para mim os que te temem: e os que conhecem os teus testemunhos."
+    },
+    {
+      "n": 80,
+      "texto": "Seja immaculado o meu coração na prática <sup data-nota=\"fn118_ss\"><em>(ss)</em></sup> das tuas justificações, para que eu não seja confundido."
+    },
+    {
+      "tipo": "estrofe",
+      "titulo": "CAPH.",
+      "texto": "<sup data-nota=\"fn118_tt\"><em>(tt)</em></sup>",
+      "chamadaAntes": true
+    },
+    {
+      "n": 81,
+      "texto": "<sup data-nota=\"fn118_uu\"><em>(uu)</em></sup> Desfaleceo a minha alma pela tua salvação: e na tua palavra tenho posto toda a minha esperança."
+    },
+    {
+      "n": 82,
+      "texto": "Os meus olhos se enfraquecêrão de attentos á tua palavra, dizendo: Quando me consolarás?"
+    },
+    {
+      "n": 83,
+      "texto": "Porque eu me tornei <sup data-nota=\"fn118_xx\"><em>(xx)</em></sup> como couro exposto á geada: mas não me esqueci das tuas justificações."
+    },
+    {
+      "n": 84,
+      "texto": "<sup data-nota=\"fn118_yy\"><em>(yy)</em></sup> Quantos são os dias de teu servo: quando farás juizo dos que me perseguem?"
+    },
+    {
+      "n": 85,
+      "texto": "<sup data-nota=\"fn118_zz\"><em>(zz)</em></sup> Contárão-me os ímpios cousas frivolas: mas não como tua Lei."
+    },
+    {
+      "n": 86,
+      "texto": "Todos os teus mandamentos são verdade: injustamente me tem perseguido, dá-me soccorro."
+    },
+    {
+      "n": 87,
+      "texto": "Por pouco não derão cabo de mim na terra: mas eu não abandonei os teus mandamentos."
+    },
+    {
+      "n": 88,
+      "texto": "Segundo a tua misericordia vivifica-me: e eu guardarei os testemunhos da tua boca."
+    },
+    {
+      "tipo": "estrofe",
+      "titulo": "LAMED.",
+      "texto": "<sup data-nota=\"fn118_a_2\"><em>(a)</em></sup>",
+      "chamadaAntes": true
+    },
+    {
+      "n": 89,
+      "texto": "Senhor, para sempre no Ceo permanece a tua palavra."
+    },
+    {
+      "n": 90,
+      "texto": "Por geração e geração subsiste a tua verdade: tu fundaste a terra, e ella permanece."
+    },
+    {
+      "n": 91,
+      "texto": "Por tua ordem <sup data-nota=\"fn118_b_2\"><em>(b)</em></sup> persevéra o dia: porque todas as cousas te servem."
+    },
+    {
+      "n": 92,
+      "texto": "Se a tua Lei não houvera sido a minha meditação: então de certo houvera eu perecido na minha afflicção."
+    },
+    {
+      "n": 93,
+      "texto": "Nunca jámais me esquecerei das tuas justificações: porque nellas me vivificaste."
+    },
+    {
+      "n": 94,
+      "texto": "Eu sou teu, salva-me: porque as tuas justificações busquei ancioso."
+    },
+    {
+      "n": 95,
+      "texto": "Os peccadores me esperárão para me perder: os teus testemunhos tenho entendido."
+    },
+    {
+      "n": 96,
+      "texto": "Tenho visto o fim de <sup data-nota=\"fn118_c_2\"><em>(c)</em></sup> toda a cousa acabada: o teu mandamento he largo sem medida."
+    },
+    {
+      "tipo": "estrofe",
+      "titulo": "MEM.",
+      "texto": "<sup data-nota=\"fn118_d_2\"><em>(d)</em></sup>",
+      "chamadaAntes": true
+    },
+    {
+      "n": 97,
+      "texto": "De que modo tenho eu Senhor amado a tua Lei? ella he a minha meditação todo o dia."
+    },
+    {
+      "n": 98,
+      "texto": "Mais que os meus inimigos me fizeste prudente no teu mandamento: porque o tenho perpetuamente diante de meus olhos."
+    },
+    {
+      "n": 99,
+      "texto": "<sup data-nota=\"fn118_e_2\"><em>(e)</em></sup> Mais que todos os que me ensinavão tenho entendido: porque os teus testemunhos são a minha meditação."
+    },
+    {
+      "n": 100,
+      "texto": "Mais que os Anciãos entendi: porque busquei os teus mandamentos."
+    },
+    {
+      "n": 101,
+      "texto": "De todo o máo caminho retirei os meus pés: para guardar as tuas palavras."
+    },
+    {
+      "n": 102,
+      "texto": "De teus juizos não me tenho apartado: porque tu me prescreveste huma Lei."
+    },
+    {
+      "n": 103,
+      "texto": "Quão doces são as tuas palavras ao meu paladar, <sup data-nota=\"fn118_f_2\"><em>(f)</em></sup> mais que o mel á minha boca!"
+    },
+    {
+      "n": 104,
+      "texto": "Pelos teus mandamentos tenho adquirido intelligencia: por isso aborreço todo o caminho de iniquidade."
+    },
+    {
+      "tipo": "estrofe",
+      "titulo": "NUN.",
+      "texto": "<sup data-nota=\"fn118_g_2\"><em>(g)</em></sup>",
+      "chamadaAntes": true
+    },
+    {
+      "n": 105,
+      "texto": "Tocha resplendecente para os meus pés he a tua palavra, e luz para os meus caminhos."
+    },
+    {
+      "n": 106,
+      "texto": "Jurei, e determinei guardar os juizos da tua justiça."
+    },
+    {
+      "n": 107,
+      "texto": "Tenho sido humilhado, Senhor, de todos os modos: faze-me viver segundo a tua palavra."
+    },
+    {
+      "n": 108,
+      "texto": "Faze, Senhor, que te seja agradavel <sup data-nota=\"fn118_h_2\"><em>(h)</em></sup> o voluntario da minha boca: e ensina-me os teus juizos."
+    },
+    {
+      "n": 109,
+      "texto": "A minha alma está sempre nas minhas mãos: e não me esqueci da tua Lei."
+    },
+    {
+      "n": 110,
+      "texto": "Laço me tem armado os peccadores: e dos teus mandamentos não me apartei."
+    },
+    {
+      "n": 111,
+      "texto": "Por herança tenho adquirido os teus testemunhos para sempre: porque são a alegria do meu coração."
+    },
+    {
+      "n": 112,
+      "texto": "Inclinei o meu coração a praticar eternamente as tuas justificações, <sup data-nota=\"fn118_i_2\"><em>(i)</em></sup> pela retribuição."
+    },
+    {
+      "tipo": "estrofe",
+      "titulo": "SAMECH.",
+      "texto": "<sup data-nota=\"fn118_k_2\"><em>(k)</em></sup>",
+      "chamadaAntes": true
+    },
+    {
+      "n": 113,
+      "texto": "Tenho aborrecido aos iniquos: e tenho amado a tua Lei."
+    },
+    {
+      "n": 114,
+      "texto": "Tu és <sup data-nota=\"fn118_l_2\"><em>(l)</em></sup> o meu favorecedor, e o meu amparador: e tenho posto toda a minha esperança na tua palavra."
+    },
+    {
+      "n": 115,
+      "texto": "<sup data-nota=\"fn118_m_2\"><em>(m)</em></sup> Retirai-vos de mim, malignos: e eu estudarei os mandamentos do meu Deos."
+    },
+    {
+      "n": 116,
+      "texto": "Ampara-me segundo a tua palavra, e vivirei: e não permittas que eu seja confundido no que espero."
+    },
+    {
+      "n": 117,
+      "texto": "Favorece-me, e serei salvo: e meditarei sempre nas tuas justificações."
+    },
+    {
+      "n": 118,
+      "texto": "Desprezaste a todos os que se desvião dos teus juizos: porque he injusto o seu pensamento."
+    },
+    {
+      "n": 119,
+      "texto": "<sup data-nota=\"fn118_n_2\"><em>(n)</em></sup> Reputei por prevaricadores a todos os peccadores da terra: por isso amei os teus testemunhos."
+    },
+    {
+      "n": 120,
+      "texto": "Traspassa com o teu temor <sup data-nota=\"fn118_o_2\"><em>(o)</em></sup> as minhas carnes: porque tenho temido os teus juizos."
+    },
+    {
+      "tipo": "estrofe",
+      "titulo": "AIN.",
+      "texto": "<sup data-nota=\"fn118_p_2\"><em>(p)</em></sup>",
+      "chamadaAntes": true
+    },
+    {
+      "n": 121,
+      "texto": "Tenho feito juizo e justiça: não me entregues <sup data-nota=\"fn118_q_2\"><em>(q)</em></sup> aos que me calumnião."
+    },
+    {
+      "n": 122,
+      "texto": "Ampara ao teu servo para bem: não me calumniem os soberbos."
+    },
+    {
+      "n": 123,
+      "texto": "Os meus olhos desfallecêrão na expectação da tua salvação: e pela palavra da tua justiça."
+    },
+    {
+      "n": 124,
+      "texto": "Obra com teu servo segundo a tua misericordia: e ensina-me as tuas justificações."
+    },
+    {
+      "n": 125,
+      "texto": "Eu sou teu servo: dá-me intelligencia, para que saiba os teus testemunhos."
+    },
+    {
+      "n": 126,
+      "texto": "<sup data-nota=\"fn118_r_2\"><em>(r)</em></sup> He tempo d’assim o fazeres, Senhor: elles dissipárão a tua Lei."
+    },
+    {
+      "n": 127,
+      "texto": "Por isso amei os teus mandamentos, mais do que o ouro e o topazio."
+    },
+    {
+      "n": 128,
+      "texto": "Pelo que me tenho dirigido a todos os teus mandamentos: e aborreci todo o caminho máo."
+    },
+    {
+      "tipo": "estrofe",
+      "titulo": "PHE.",
+      "texto": "<sup data-nota=\"fn118_s_2\"><em>(s)</em></sup>",
+      "chamadaAntes": true
+    },
+    {
+      "n": 129,
+      "texto": "Maravilhosos são teus testemunhos: por isso os tem investigado a minha alma."
+    },
+    {
+      "n": 130,
+      "texto": "A exposição das tuas palavras allumîa: e dá intelligencia aos pequeninos."
+    },
+    {
+      "n": 131,
+      "texto": "Abri a minha boca, <sup data-nota=\"fn118_t_2\"><em>(t)</em></sup> e attrahi o alento: porque desejava os teus mandamentos."
+    },
+    {
+      "n": 132,
+      "texto": "Olha para mim, e compadece-te de mim, segundo o juizo que usas com os que amão o teu Nome."
+    },
+    {
+      "n": 133,
+      "texto": "Encaminha os meus passos segundo a tua palavra: e não me predomine iniquidade alguma."
+    },
+    {
+      "n": 134,
+      "texto": "Redime-me das injurias dos homens: para que guarde os teus mandamentos."
+    },
+    {
+      "n": 135,
+      "texto": "Faze que a luz do teu rosto reluza sobre o teu servo: e ensina-me as tuas justificações."
+    },
+    {
+      "n": 136,
+      "texto": "<sup data-nota=\"fn118_u_2\"><em>(u)</em></sup> Rios de lagrimas derramárão os meus olhos: <sup data-nota=\"fn118_x_2\"><em>(x)</em></sup> porque não guardárão a tua Lei."
+    },
+    {
+      "tipo": "estrofe",
+      "titulo": "SADE.",
+      "texto": "<sup data-nota=\"fn118_y_2\"><em>(y)</em></sup>",
+      "chamadaAntes": true
+    },
+    {
+      "n": 137,
+      "texto": "Tu és justo, Senhor: e he recto o teu juizo."
+    },
+    {
+      "n": 138,
+      "texto": "Mandaste estreitamente observar os teus preceitos: como a tua summa verdade."
+    },
+    {
+      "n": 139,
+      "texto": "O meu zelo me tem feito entisicar: porque os meus inimigos se esquecêrão das tuas palavras."
+    },
+    {
+      "n": 140,
+      "texto": "A tua palavra he ardente em grande maneira: e o teu servo a tem amado."
+    },
+    {
+      "n": 141,
+      "texto": "Eu sou mancebinho, e desprezivel: não estou esquecido das tuas justificações."
+    },
+    {
+      "n": 142,
+      "texto": "A tua justiça, he justiça eterna: e a tua Lei he a mesma verdade."
+    },
+    {
+      "n": 143,
+      "texto": "A tribulação, e a angustia me surprendêrão: os teus mandamentos são a minha meditação."
+    },
+    {
+      "n": 144,
+      "texto": "Os teus testemunhos são cheios d’huma eterna equidade: dá-me intelligencia delles, e vivirei."
+    },
+    {
+      "tipo": "estrofe",
+      "titulo": "COPH.",
+      "texto": "<sup data-nota=\"fn118_z_2\"><em>(z)</em></sup>",
+      "chamadaAntes": true
+    },
+    {
+      "n": 145,
+      "texto": "Clamei de todo o meu coração, ouve-me, Senhor: as tuas justificações buscarei."
+    },
+    {
+      "n": 146,
+      "texto": "Clamei a ti, salva-me: para que guarde os teus mandamentos."
+    },
+    {
+      "n": 147,
+      "texto": "Eu me anticipei pela manhãa, e clamei: porque esperei firmemente nas tuas palavras."
+    },
+    {
+      "n": 148,
+      "texto": "Os meus olhos se adiantárão para ti <sup data-nota=\"fn118_aa_2\"><em>(aa)</em></sup> de madrugada: para meditar as tuas palavras."
+    },
+    {
+      "n": 149,
+      "texto": "Ouve a minha voz segundo a tua misericordia, Senhor: e dá-me vida segundo o teu juizo."
+    },
+    {
+      "n": 150,
+      "texto": "Os meus perseguidores se chegárão para a iniquidade: e da tua Lei se desviárão."
+    },
+    {
+      "n": 151,
+      "texto": "Perto estás tu, Senhor: e todos os teus caminhos são verdade."
+    },
+    {
+      "n": 152,
+      "texto": "A’cerca dos teus testemunhos <sup data-nota=\"fn118_bb_2\"><em>(bb)</em></sup> des do principio tenho reconhecido: que tu os estabeleceste para sempre."
+    },
+    {
+      "tipo": "estrofe",
+      "titulo": "RES.",
+      "texto": "<sup data-nota=\"fn118_cc_2\"><em>(cc)</em></sup>",
+      "chamadaAntes": true
+    },
+    {
+      "n": 153,
+      "texto": "Olha para o meu abatimento, e livra-me: porque não me tenho esquecido da tua Lei."
+    },
+    {
+      "n": 154,
+      "texto": "Julga a minha causa, e liberta-me: faze-me viver pela tua palavra."
+    },
+    {
+      "n": 155,
+      "texto": "Longe está dos peccadores a salvação: porque não tem buscado as tuas justificações."
+    },
+    {
+      "n": 156,
+      "texto": "Muitas são, Senhor, as tuas misericordias: dá-me vida segundo o teu juizo."
+    },
+    {
+      "n": 157,
+      "texto": "Muitos são os que me perseguem, e me attribulão: entretanto eu não me desviei dos teus testemunhos."
+    },
+    {
+      "n": 158,
+      "texto": "Vi os prevaricadores, e me consumia: porque elles não tem guardado as tuas palavras."
+    },
+    {
+      "n": 159,
+      "texto": "Olha que tenho amado os teus mandamentos, Senhor: dá-me vida pela tua misericordia."
+    },
+    {
+      "n": 160,
+      "texto": "O principio das tuas palavras he a verdade: todos os juizos da tua justiça são eternos."
+    },
+    {
+      "tipo": "estrofe",
+      "titulo": "SIN.",
+      "texto": "<sup data-nota=\"fn118_dd_2\"><em>(dd)</em></sup>",
+      "chamadaAntes": true
+    },
+    {
+      "n": 161,
+      "texto": "<sup data-nota=\"fn118_ee_2\"><em>(ee)</em></sup> Os Principes me perseguírão sem causa: e o meu coração temeo as tuas palavras."
+    },
+    {
+      "n": 162,
+      "texto": "Eu me alegrarei sobre as tuas palavras: como quem acha muitos despojos."
+    },
+    {
+      "n": 163,
+      "texto": "Tenho aborrecido, e abominado a iniquidade: tenho porém amado a tua Lei."
+    },
+    {
+      "n": 164,
+      "texto": "<sup data-nota=\"fn118_ff_2\"><em>(ff)</em></sup> Sete vezes no dia te disse louvor, sobre os juizos da tua justiça."
+    },
+    {
+      "n": 165,
+      "texto": "Gozão muita paz os que amão a tua Lei: e não ha para elles tropeço."
+    },
+    {
+      "n": 166,
+      "texto": "<sup data-nota=\"fn118_gg_2\"><em>(gg)</em></sup> Esperava a tua salvação, Senhor: e amei os teus mandamentos."
+    },
+    {
+      "n": 167,
+      "texto": "A minha alma guardou os teus testemunhos: e em grande maneira os amou."
+    },
+    {
+      "n": 168,
+      "texto": "Guardei os teus preceitos, e os teus testemunhos: porque todos os meus caminhos estão expostos aos teus olhos."
+    },
+    {
+      "tipo": "estrofe",
+      "titulo": "TAU.",
+      "texto": "<sup data-nota=\"fn118_hh_2\"><em>(hh)</em></sup>",
+      "chamadaAntes": true
+    },
+    {
+      "n": 169,
+      "texto": "Cheguem, Senhor, os meus rogos á tua presença: dá-me entendimento segundo a tua palavra."
+    },
+    {
+      "n": 170,
+      "texto": "Entre a minha petição até ao teu acatamento: livra-me segundo a tua palavra."
+    },
+    {
+      "n": 171,
+      "texto": "Sahiráõ dos meus labios com grande impeto hymnos, quando me ensinares as tuas justificações."
+    },
+    {
+      "n": 172,
+      "texto": "Annunciará a minha lingua a tua palavra: porque todos os teus mandamentos são equidade."
+    },
+    {
+      "n": 173,
+      "texto": "Estende a tua mão para salvar-me: porque elegi os teus mandamentos."
+    },
+    {
+      "n": 174,
+      "texto": "Tenho desejado, Senhor, a tua salvação: e a tua Lei he a minha meditação."
+    },
+    {
+      "n": 175,
+      "texto": "Vivirá a minha alma, e te louvará: e os teus juizos seráõ o meu apoio."
+    },
+    {
+      "n": 176,
+      "texto": "Andei errante, <sup data-nota=\"fn118_ii_2\"><em>(ii)</em></sup> como ovelha, que se desgarrou: <sup data-nota=\"fn118_kk_2\"><em>(kk)</em></sup> busca o teu servo, porque me não esqueci dos teus mandamentos."
+    }
+  ],
+  "notas": {
+    "fn118_a": {
+      "rotulo": "<em>(a) Alleluia, &c.</em>",
+      "texto": "Quanto á materia deste Salmo, ou elle tenha por Author a David, como quer a maior parte dos Interpretes, ou seja Obra d’outro algum Profeta durante o cativeiro de Babylonia, como sente Calmet: os Santos Padres o considerão como hum admiravel Compendio, ou Resumo da Moral ainda Evangelica: e Santo Agostinho nota, que quanto este Salmo parece mais claro, tanto elle o acha mais profundo.<br>O seu Author todo se occupa na meditação da Lei de Deos, e em se excitar a observa-la; reconhecendo entre tanto, que sem o soccorro da divina graça não só não pode o homem entender, mas nem ainda amar, ou desejar observar a mesma Lei. Por isso pede a Deos huma, e outra cousa. Vejão-se os versos 18. 26. 32. 34. 36, e seguintes.<br>A esta Lei divina dá o Salmista diversos nomes, segundo os diversos respeitos, que ella diz a diversos objectos. Chama-lhe Palavra, ou Palavras; porque este he o nome commum a todas as significações da divina vontade. Chama-lhe Caminho por onde guiados por Deos caminhemos para a vida. Chama-lhe Mandamentos; porque o que a Lei contém he o que Deos ordena que façamos. Chama-lhe Testemunhos; assim porque a respeito de Deos he a Lei hum testemunho do seu supremo dominio sobre nós, como porque a respeito de nós a Lei he a que dá testemunho á nossa consciencia, e á dos outros. Chama-lhe Justificações; porque toda a Lei he fundada em justiça e verdade; e pela Lei he que regulamos as nossas acções, para estas sahirem rectas; e pela sua observancia nos dispômos a ser justos. Chama-lhe Juizos; porque conforme forem as nossas obras, assim será a recompensa que por ellas recebamos, ou de prémio, ou de castigo.<br>Para convencer a falsidade, e impiedade da nova Doutrina do Probabilismo, tanto directo, como reflexo, não he necessario mais do que lêr com attenção, e espirito éste Salmo.<br>Quanto á fórma com que elle foi composto, he este Salmo hum Salmo Acrostico oitavado, porque se divide em vinte e duas Partes, segundo he o numero das Letras do Alfabeto Hebreo: e cada parte consta de oito versos, que começão pela mesma letra, como se verá pelo decurso de todo o Salmo conforme o costumão trazer as Biblias, e Versões ainda Vulgares.<br>Os profundos sentidos, documentos, e mysterios que se encerrão neste Salmo, que na letra parece mui facil, se alcanção melhor por meio de huma attenta e continuada meditação, do que por largos Commentarios. Por esta razão tem ordenado a Igreja, que os seus Ministros o digão todos os dias nas Horas Canonicas de Prima, Tercia, Sexta, e Noa. Alguns Padres tem a opinião que David, depois da sua penitencia e reconciliação com Deos, compôz êste Salmo para instrucção de seu filho Salamão, por ser elle como hum compendio da verdade mais pura, e sublime. Pereira."
+    },
+    "fn118_b": {
+      "rotulo": "<em>(b) Aleph,</em>",
+      "texto": "significa <em>Doutrina</em>. Esta he a primeira letra do Alfabeto Hebreo, a que he inicial de cada hum destes primeiros oito versos. Pereira."
+    },
+    "fn118_c": {
+      "rotulo": "<em>(c) Não tem andado nos caminhos delle.</em>",
+      "texto": "O Hebreo se póde trasladar: <em>Porque não obrão iniquidade os que andão nos seus caminhos</em>. P. Scio."
+    },
+    "fn118_d": {
+      "rotulo": "<em>(d) Oxalá que os meus caminhos, &c.</em>",
+      "texto": "O Hebreo diz: <em>sejão firmados</em>, assegurados. Quer dizer: Mas para isto he necessario que sejas tu mesmo o que encaminhes os meus passos, para que não ponha o pé onde escorregando me precipite. P. Scio."
+    },
+    "fn118_e": {
+      "rotulo": "<em>(e) Não me desampares jámais.</em>",
+      "texto": "Da-me sempre a graça para cumprir com rectidão os teus Santos Decretos; com o que assegurarei a tua protecção, para poder resistir á minha natural fraqueza. <em>Non me planè deseras.</em> Theodoreto."
+    },
+    "fn118_f": {
+      "rotulo": "<em>(f) Beth.</em>",
+      "texto": "Significa segundo huns, <em>Casa</em>; conforme outros, <em>Confusão</em>. Pereira."
+    },
+    "fn118_g": {
+      "rotulo": "<em>(g) Gimel</em>",
+      "texto": "he <em>Retribuição</em>, ou <em>Enchente</em>. A palavra <em>retribue</em> se toma por <em>dar liberalmente</em>, e he o seu sentido proprio. Ha quem a toma pelo mesmo que <em>vingar</em>: vinga os aggravos feitos ao teu servo, como no <em>Salm. XVII. Cantabo Domino, qui retribuit super me</em>, e no CXXXVII. <em>Dominus retribuet pro me.</em> Pereira."
+    },
+    "fn118_h": {
+      "rotulo": "<em>(h) Não escondas, &c.</em>",
+      "texto": "Vê que sou peregrino, e estrangeiro sobre a terra: não me negues a tua luz, para que possa seguir o caminho de teus divinos Mandamentos. Pereira."
+    },
+    "fn118_i": {
+      "rotulo": "<em>(i) Increpaste os soberbos, &c.</em>",
+      "texto": "O Hebreo faz este sentido: <em>Increpaste aos soberbos malditos, que se desvião dos teus Mandamentos.</em> Pereira."
+    },
+    "fn118_k": {
+      "rotulo": "<em>(k) O teu servo todavia, &c.</em>",
+      "texto": "Quando se levantárão contra mim homens poderosos, e muito de assento deliberárão tomando as suas medidas para perder-me; eu entretanto não tinha outra occupação, que meditar na tua Lei. Pereira."
+    },
+    "fn118_l": {
+      "rotulo": "<em>(l) São o meu conselho:</em>",
+      "texto": "O Hebreo diz: <em>São as minhas delicias, os varões do meu conselho</em>; os meus conselheiros com quem consulto, para deixar, ou tomar as minhas emprezas, são as tuas leis. P. Scio."
+    },
+    "fn118_m": {
+      "rotulo": "<em>(m) Daleth.</em>",
+      "texto": "Se interpreta: <em>Porta</em>, ou <em>Temor</em>. P. Scio."
+    },
+    "fn118_n": {
+      "rotulo": "<em>(n) A minha alma esteve pegada com o chão, &c.</em>",
+      "texto": "Quer dizer, Vejo-me languido e sem alento, estive proximo á morte, e á sepultura, por alguma enfermidade, ou talvez pela afflicção, e angustia que padecia na sua alma. Outros o explicão do tedio, e acedia que sentia; e para a lançar fóra de si se levantava a cantar Salmos, e louvores ao Senhor. E esta exposição he conforme ao que depois se diz no verso 28. Pereira."
+    },
+    "fn118_o": {
+      "rotulo": "<em>(o) Ensina-me, &c.</em>",
+      "texto": "Pela infusão do teu Divino Espirito na minha alma, não só para que eu saiba o que devo fazer, senão tambem para que eu o faça. Santo Agostinho."
+    },
+    "fn118_p": {
+      "rotulo": "<em>(p) A minha alma adormeceo, &c.</em>",
+      "texto": "Cassiano no Livro X. das Instituições Monasticas, Cap. 4. entende por este <em>tedio</em> o espirito <em>d’acedia</em>, que he quando o nosso animo enfastiado das cousas espirituaes se relaxa em ocio, e preguiça, e inquieto busca os prazeres sensuaes. O remedio então he pedir a Deos, que fortifique a nossa vacillante fé, e com a sua palavra introduza em nós aquelle gosto que S. Paulo quer que tenhamos sempre no Senhor, e nas suas cousas. <em>Gaudete in Domino semper: iterum dico gaudete.</em> Ad Philip. IV. 4. Pereira."
+    },
+    "fn118_q": {
+      "rotulo": "<em>(q) Segundo a tua lei.</em>",
+      "texto": "Faze-me digno da misericordia que tens promettido aos que com fidelidade te servem, e obedecem. Pereira."
+    },
+    "fn118_r": {
+      "rotulo": "<em>(r) Quando dilataste, &c.</em>",
+      "texto": "Quando dilatas este apertado coração, <em>e o confortas com o espirito da santa dilecção</em>; então he quando corro com alegria, e velocidade pelo caminho dos teus mandamentos. Santo Agostinho."
+    },
+    "fn118_s": {
+      "rotulo": "<em>(s) He.</em>",
+      "texto": "Significa: <em>o que he o</em> vivo. P. Scio."
+    },
+    "fn118_t": {
+      "rotulo": "<em>(t) Impõe-me por Lei, &c.</em>",
+      "texto": "O Hebreo tem: <em>Mostra-me, Senhor, o caminho</em>. Põe-me como norma, e regra das minhas acções o caminho dos teus mandamentos. Veja-se S. Hilario. O Caldeo lê: <em>Ensina-me o caminho dos teus Decretos, e eu o guardarei até ao seu complemento.</em> P. Scio."
+    },
+    "fn118_u": {
+      "rotulo": "<em>(u) Faze firme ao teu servo, &c.</em>",
+      "texto": "O Hebreo diz: <em>Confirma ao teu servo a tua p[ala]vra</em>: faze que penetre, e arreigue a tua [trecho apagado] immovelmente no coração do teu serv[o] [trecho apagado] meio do teu temor: ou para que o teu servo te tema. Pereira.",
+      "correcoes": [
+        {
+          "imagem": "/edicoes/figueiredo-original/salmos/118-nota-u.png",
+          "descricao": "Últimas quatro linhas do rodapé (u) na p. 270.",
+          "local": "Original, tomo X, p. 270 (física 278), nota (u) de 118:38.",
+          "pdf": "/edicoes/figueiredo-original/salmos/118.pdf#page=11",
+          "explicacao": "A palavra do próprio versículo confirma a leitura proposta.",
+          "sugestao": "ala",
+          "fonte": {
+            "titulo": "Sl 118:38, tomo X, p. 270: «ao teu servo a tua palavra»."
+          }
+        },
+        {
+          "imagem": "/edicoes/figueiredo-original/salmos/118-nota-u.png",
+          "descricao": "Últimas quatro linhas do rodapé (u) na p. 270.",
+          "local": "Original, tomo X, p. 270 (física 278), nota (u) de 118:38.",
+          "pdf": "/edicoes/figueiredo-original/salmos/118.pdf#page=11",
+          "explicacao": "A tinta desapareceu na extremidade direita da linha. A nota continua na p. 271 com «meio do teu temor».",
+          "fonte": {
+            "titulo": "Fac-símile da mesma edição, pp. 270–271."
+          }
+        },
+        {
+          "imagem": "/edicoes/figueiredo-original/salmos/118-nota-u.png",
+          "descricao": "Últimas quatro linhas do rodapé (u) na p. 270.",
+          "local": "Original, tomo X, p. 270 (física 278), nota (u) de 118:38.",
+          "pdf": "/edicoes/figueiredo-original/salmos/118.pdf#page=11",
+          "explicacao": "A palavra aparece por inteiro na primeira linha da nota e no versículo.",
+          "sugestao": "o",
+          "fonte": {
+            "titulo": "Sl 118:38, tomo X, p. 270: «ao teu servo a tua palavra»."
+          }
+        },
+        {
+          "imagem": "/edicoes/figueiredo-original/salmos/118-nota-u.png",
+          "descricao": "Últimas quatro linhas do rodapé (u) na p. 270.",
+          "local": "Original, tomo X, p. 270 (física 278), nota (u) de 118:38.",
+          "pdf": "/edicoes/figueiredo-original/salmos/118.pdf#page=11",
+          "explicacao": "A tinta desapareceu na extremidade direita da linha. A nota continua na p. 271 com «meio do teu temor».",
+          "fonte": {
+            "titulo": "Fac-símile da mesma edição, pp. 270–271."
+          }
+        }
+      ]
+    },
+    "fn118_x": {
+      "rotulo": "<em>(x) Vau.</em>",
+      "texto": "Sexta Letra do Alfabeto Hebreo, que significa <em>Esta</em>, ou tambem <em>e</em>, e por tanto todos estes oito versos no Latim principião com a copulativa <em>et</em>, e no Portuguez, com <em>e</em>. Pereira."
+    },
+    "fn118_y": {
+      "rotulo": "<em>(y) A tua salvação, &c.</em>",
+      "texto": "Sobentende-se repetido o verbo do primeiro membro: E venha a tua Salvação, ou o teu Salvador conforme as tuas promessas. Pereira."
+    },
+    "fn118_z": {
+      "rotulo": "<em>(z) E por seculos de seculos.</em>",
+      "texto": "Para sempre, isto he: em quanto me concederes respirar nesta vida, não occupará o meu pensamento outro cuidado que o de observar exactamente a tua santa Lei. Pereira."
+    },
+    "fn118_aa": {
+      "rotulo": "<em>(aa) E andava em largura, &c.</em>",
+      "texto": "Quer dizer: o meu coração estava em socego, e quietação. Pereira."
+    },
+    "fn118_bb": {
+      "rotulo": "<em>(bb) E não me envergonhava.</em>",
+      "texto": "Assim o fizerão muitos Santos Martyres e Confessores diante dos Principes, e ainda dos Tyrannos, preferindo a gloria de Deos a todos os respeitos humanos, e á sua propria vida. Actor. XXIV. Pereira."
+    },
+    "fn118_cc": {
+      "rotulo": "<em>(cc) E meditava, &c.</em>",
+      "texto": "<em>E deleitar-me-hei</em>, diz o Hebreo, onde todos estes tempos se lem no futuro. P. Scio."
+    },
+    "fn118_dd": {
+      "rotulo": "<em>(dd) E levantei as minhas mãos, &c.</em>",
+      "texto": "He huma acção que manifesta hum ardentissimo d[e]sejo de conseguir alguma cousa. P. Scio.",
+      "correcoes": [
+        {
+          "imagem": "/edicoes/figueiredo-original/salmos/118-nota-dd.png",
+          "descricao": "Continuação da nota (dd), com a quebra de linha em «d…-sejo».",
+          "local": "Original, tomo X, p. 273 (física 281), nota (dd) de 118:48.",
+          "pdf": "/edicoes/figueiredo-original/salmos/118.pdf#page=14",
+          "explicacao": "Os traços antes da quebra e as letras «sejo» depois dela sustentam a restituição.",
+          "sugestao": "e",
+          "fonte": {
+            "titulo": "Tomo X, pp. 273 e 290, nota (dd) e Sl 118:131."
+          }
+        }
+      ]
+    },
+    "fn118_ee": {
+      "rotulo": "<em>(ee) Záin.</em>",
+      "texto": "Se interpreta segundo S. Jeronymo. <em>Esta.</em> outros lhe dão outra interpretação. P. Scio."
+    },
+    "fn118_ff": {
+      "rotulo": "<em>(ff) Lembra-te da tua palavra, &c.</em>",
+      "texto": "Lembra-te da tua promessa, sobre que está fundada toda a minha esperança. A promessa da salvação que déste a todos os que amão os teus mandamentos. S. João Chrysostomo."
+    },
+    "fn118_gg": {
+      "rotulo": "<em>(gg) Isto me consolou, &c.</em>",
+      "texto": "Idiotismo dos Hebreos, que carecem do genero neutro, e em seu lugar usão do feminino; e o mesmo no verso 56. P. Scio."
+    },
+    "fn118_hh": {
+      "rotulo": "<em>(hh) Os soberbos, &c.</em>",
+      "texto": "O Hebreo lê: <em>Os soberbos me insultárão extremamente.</em> P. Scio."
+    },
+    "fn118_ii": {
+      "rotulo": "<em>(ii) Vendo aos peccadores, &c.</em>",
+      "texto": "Considerando os seus atrozes peccados, e os terriveis castigos que lhes tens preparado. Pode tambem expor-se: <em>Pena</em>, afflicção, tormento <em>me occupou da parte dos peccadores</em>, que abandonando a tua Lei me perseguírão, e insultárão. Pereira."
+    },
+    "fn118_kk": {
+      "rotulo": "<em>(kk) No lugar da minha peregrinação, &c.</em>",
+      "texto": "Quando o furor dos meus perseguidores me obrigava a peregrinar. Pereira."
+    },
+    "fn118_ll": {
+      "rotulo": "<em>(ll) Heth.</em>",
+      "texto": "Oitava letra que significa, <em>Vida</em>, Pavor, ou Cuidado. P. Scio."
+    },
+    "fn118_mm": {
+      "rotulo": "<em>(mm) Considerei, &c.</em>",
+      "texto": "Os Setenta lem: <em>Considerei os teus caminhos.</em> Examinei miudamente todos os meus passos, e toda a minha fadiga encaminhei a guardar a tua santa Lei. P. Scio."
+    },
+    "fn118_nn": {
+      "rotulo": "<em>(nn) Eu sou participante, &c.</em>",
+      "texto": "Estou em communhão com todos aquelles que te temem. Onde se acha expresso o Artigo da nossa Fé sobre a Communhão ou Communicação dos Santos. Pereira."
+    },
+    "fn118_oo": {
+      "rotulo": "<em>(oo) Teth.</em>",
+      "texto": "Segnifica: <em>Exclusão</em>, ou <em>Bom.</em> P. Scio."
+    },
+    "fn118_pp": {
+      "rotulo": "<em>(pp) Antes de ser humilhado, &c.</em>",
+      "texto": "O Hebreo diz: <em>Antes que fosse humilhado</em>, quebrantado, affligido, <em>errava; mas agora guardo a tua palavra.</em> Eu pequei, e fallei, antes que a tua misericordiosa mão me humilhasse: e esta paternal correcção me servio para que velasse sobre a observancia exacta da tua santissima Lei. Pereira."
+    },
+    "fn118_qq": {
+      "rotulo": "<em>(qq) O coração delles se coalhou, &c.</em>",
+      "texto": "O Hebreo diz: <em>Engrossou-se o seu coração como cebo:</em> por causa das commodidades que de ti tem recebido, das quaes de tal maneira tem abusado, que se tem tornado como nescios, e insensatos. <em>Job. XV. 27. Salm. XVI. 10. LXXII. 7.</em> P. Scio."
+    },
+    "fn118_rr": {
+      "rotulo": "<em>(rr) Jod.</em>",
+      "texto": "Se interpreta <em>Principio.</em> P. Scio."
+    },
+    "fn118_ss": {
+      "rotulo": "<em>(ss) Das tuas justificações, &c.</em>",
+      "texto": "Para que eu as cumpra com a maior fidelidade, e perfeição, e com innocencia e rectidão de coração; para que não tenha a desgraça de ser confundido, e arrancado da tua presença. Pereira."
+    },
+    "fn118_tt": {
+      "rotulo": "<em>(tt) Caph.</em>",
+      "texto": "he: <em>Cousa encurvada</em>, ou <em>palma da mão.</em> P. Scio."
+    },
+    "fn118_uu": {
+      "rotulo": "<em>(uu) Desfaleceo a minha alma, &c.</em>",
+      "texto": "Desejando ardentemente, e esperando a <em>tua Salvação</em>, a Jesu Christo Salvador nosso; <em>e toda a minha esperança está posta no teu Verbo</em>, que ha de vir em carne. Pereira."
+    },
+    "fn118_xx": {
+      "rotulo": "<em>(xx) Como couro exposto á geada, &c.</em>",
+      "texto": "O Hebreo lê: <em>Como couro ao fumo</em>, que se secca, e se enruga. Minha alma se acha árida e fria, como huma pelle que se enruga, e endurece exposta ao gêlo: mas nem por isso deixo de ser fiel, e constante na tua Lei. P. Scio."
+    },
+    "fn118_yy": {
+      "rotulo": "<em>(yy) Quantos são os dias, &c.</em>",
+      "texto": "De meus males e calamidades, <em>Salm. XXXVIII. 5.</em> ou da minha vida: como se dissera: Já que a minha vida he de tão curta duração, tem piedade de mim, e não permittas que os meus inimigos a acabem. Pereira."
+    },
+    "fn118_zz": {
+      "rotulo": "<em>(zz) Contárão-me, &c.</em>",
+      "texto": "Oh e que cousas tão frivolas, e vans são as que me contão! quão contrarias, e oppostas são á tua rectissima Lei. O Hebreo diz: <em>Os soberbos me tem cavado covas</em>, e armado insidias como caçadores. Pereira."
+    },
+    "fn118_a_2": {
+      "rotulo": "<em>(a) Lámed.</em>",
+      "texto": "Significa <em>Disciplina.</em> No Salterio Romano e em S. Jeronymo, e Santo Ambrosio: <em>Coração.</em> O sentido do verso he: Porque em virtude da tua palavra o Ceo subsiste para sempre. P. Scio."
+    },
+    "fn118_b_2": {
+      "rotulo": "<em>(b) Persevera o dia, &c.</em>",
+      "texto": "No Hebreo se continúa a mesma imagem: <em>A teus juizos</em>, á tua ordenação, ou mando, <em>perseverão até hoje</em> o Ceo, e a Terra: <em>porque todas as cousas</em>, como creaturas tuas <em>te servem</em>, e te obedecem. Pereira."
+    },
+    "fn118_c_2": {
+      "rotulo": "<em>(c) Toda a cousa acabada, &c.</em>",
+      "texto": "Quer dizer, bem acabada, perfeita. Alguns explicão a palavra <em>consummationem</em> no sentido de fadiga, trabalho, calamidade, angustia. Tudo o que he creado tem fim, e se acaba; porém o teu mandamento he immutavel, e eterno. Santo Agostinho accrescenta a isto, que este mandamento que aqui se indica, he o da caridade que a tudo se extende, e tudo comprehende, pois elle só encerra em si todo o ambito da Lei. Calmet."
+    },
+    "fn118_d_2": {
+      "rotulo": "<em>(d) Mem.</em>",
+      "texto": "Significa: <em>Elles mesmos</em> no Salterio Romano. Outros: <em>Entranhas.</em> Santo Ambrosio."
+    },
+    "fn118_e_2": {
+      "rotulo": "<em>(e) Mais que todos, &c.</em>",
+      "texto": "Os Doutores da Lei, e os Anciãos de Israel não penetravão o espirito da Letra da Lei; porém David, amestrado pelo mesmo Senhor, entendia a Lei, e a praticava. Saci."
+    },
+    "fn118_f_2": {
+      "rotulo": "<em>(f) Mais que o mel, &c.</em>",
+      "texto": "Esta he aquella suavidade que inspira Deos no coração do homem, para que a nossa terra dê o seu fruto. Santo Agostinho."
+    },
+    "fn118_g_2": {
+      "rotulo": "<em>(g) Nun.</em>",
+      "texto": "Significa <em>Unico: Seus pastos; Sempiterno.</em> P. Scio."
+    },
+    "fn118_h_2": {
+      "rotulo": "<em>(h) O voluntario da minha boca, &c.</em>",
+      "texto": "Os hymnos de louvor, e sacrificios, que a minha boca te offerece voluntariamente. Saci."
+    },
+    "fn118_i_2": {
+      "rotulo": "<em>(i) Pela retribuição.</em>",
+      "texto": "S. Jeronymo ajunta o <em>in æternum</em> com o <em>retributionem</em> deste modo: <em>por causa da eterna recompensa.</em> O Hebreo diz: <em>inclinei o meu coração a seguir os teus estatutos para sempre.</em> A minha enfermidade necessita de que a alentes com a esperança do premio: mas eu sómente desejo servir-te, e amar-te por ti mesmo, e sem outro premio. Este galardão não he outro que o mesmo Deos, ou a possessão de Deos, conforme aquillo que disse Deos a Abrahão: <em>Ego protector tuus sum, & merces tua magna nimis. Genes. XV.</em> 1. Pereira."
+    },
+    "fn118_k_2": {
+      "rotulo": "<em>(k) Sámech.</em>",
+      "texto": "Significa: <em>Ouve</em>, ou <em>firmamento</em>, e segundo S. Jeronymo <em>Soccorro.</em> P. Scio."
+    },
+    "fn118_l_2": {
+      "rotulo": "<em>(l) O meu favorecedor, &c.</em>",
+      "texto": "O Hebreo diz: <em>O meu escondedouro, e o meu escudo és tu. Favorecedor</em> para fazer-nos o bem; <em>Amparador</em> para livrar-nos do mal. Santo Agostinho."
+    },
+    "fn118_m_2": {
+      "rotulo": "<em>(m) Retirai-vos, &c.</em>",
+      "texto": "Retirai-vos de mim, gente maliciosa; em vão pretendeis arrastar-me ao vosso partido; pois eu sómente quero occupar-me em meditar, e cumprir as ordens do meu Deos. P. Scio."
+    },
+    "fn118_n_2": {
+      "rotulo": "<em>(n) Reputei por prevaricadores, &c.</em>",
+      "texto": "Se todos os peccadores da terra são prevaricadores, logo ha huma Lei, que obriga a todos: porque, segundo escreve o Apostolo aos Romanos, <em>onde não ha lei, não ha prevaricação.</em> Esta Lei porém não póde ser a que Deos escreveo em Taboas de pedra: porque esta só foi intimada aos Judeos. Logo he a Lei natural, que todos os homens tem gravada nos seus corações. Santo Agostinho."
+    },
+    "fn118_o_2": {
+      "rotulo": "<em>(o) As minhas carnes, &c.</em>",
+      "texto": "Santo Agostinho interpreta, as minhas concupiscencias, ou as minhas paixões. Pereira."
+    },
+    "fn118_p_2": {
+      "rotulo": "<em>(p) Ain, ou Ngháin</em>",
+      "texto": "se interpreta, conforme Santo Ambrosio, <em>Olho</em>, ou <em>Fonte.</em> P. Scio."
+    },
+    "fn118_q_2": {
+      "rotulo": "<em>(q) Aos que me calumnião.</em>",
+      "texto": "O Hebreo diz: Aos meus oppressores. Pereira."
+    },
+    "fn118_r_2": {
+      "rotulo": "<em>(r) He tempo, &c.</em>",
+      "texto": "Tempo he de que te levantes para fazer brilhar a tua justiça contra os violentos Tyrannos que não tem conta com a tua Lei, tendo chegado já ao summo da malicia. Tempo he de fazer que venha o teu Christo Restaurador da Lei e Reparador do genero humano. S. Hilario."
+    },
+    "fn118_s_2": {
+      "rotulo": "<em>(s) Phe.</em>",
+      "texto": "A letra <em>Phe</em> se interpreta: <em>Osso</em>, segundo S. Jeronymo. P. Scio."
+    },
+    "fn118_t_2": {
+      "rotulo": "<em>(t) E attrahi o alento, &c.</em>",
+      "texto": "Póde tambem expôr-se: <em>abri a minha boca, como para tomar alento, e poder respirar</em>, tomando-o dos que fatigados, e sedentos correm velozes em busca de alguma fonte para refrigerar a sede, significando-se nisto o grande zelo que tinha pela Lei de Deos. Pereira."
+    },
+    "fn118_u_2": {
+      "rotulo": "<em>(u) Rios de lagrimas, &c.</em>",
+      "texto": "Isto diz renovando a dor da penitencia da sua prevaricação. Santo Agostinho."
+    },
+    "fn118_x_2": {
+      "rotulo": "<em>(x) Porque não guardárão, &c.</em>",
+      "texto": "Póde tambem interpretar-se: <em>Porque a tua Lei não he observada</em>, entendendo-se <em>os impios.</em> Pereira."
+    },
+    "fn118_y_2": {
+      "rotulo": "<em>(y) Sáde.</em>",
+      "texto": "Significa, segundo Santo Ambrosio, <em>Consolação</em>; conforme o Salterio Romano, <em>Justiça.</em> P. Scio."
+    },
+    "fn118_z_2": {
+      "rotulo": "<em>(z) Coph.</em>",
+      "texto": "<em>He conclusão</em>, ou <em>vocação.</em> P. Scio."
+    },
+    "fn118_aa_2": {
+      "rotulo": "<em>(aa) De madrugada, &c.</em>",
+      "texto": "O Hebreo diz: <em>Prevenírão os meus olhos as vigilias</em>, isto he: Eu por mim mesmo me desperto, antes que se mudem as guardas, ou sentinellas da noite. P. Scio."
+    },
+    "fn118_bb_2": {
+      "rotulo": "<em>(bb) Desde o principio, &c.</em>",
+      "texto": "Póde tambem trasladar-se: <em>Desde os meus primeiros annos.</em> Pereira."
+    },
+    "fn118_cc_2": {
+      "rotulo": "<em>(cc) Res.</em>",
+      "texto": "No Salterio Romano se interpreta: <em>Cabeça</em>: Santo Ambrosio a traslada, <em>Primado.</em> P. Scio."
+    },
+    "fn118_dd_2": {
+      "rotulo": "<em>(dd) Sin.</em>",
+      "texto": "Se interpreta: <em>sobre a chaga</em>, ou <em>dos dentes.</em> P. Scio."
+    },
+    "fn118_ee_2": {
+      "rotulo": "<em>(ee) Os Principes, &c.</em>",
+      "texto": "O temor de Deos impedio a David que se vingasse de Saul que injustamente o perseguia; e podendo não o fez por duas vezes que o Senhor o pôz entre as suas mãos. Isto mesmo tem imitado muitos, que injustamente tem padecido em defensa da verdade, e da justiça. P. Scio."
+    },
+    "fn118_ff_2": {
+      "rotulo": "<em>(ff) Sete vezes, &c.</em>",
+      "texto": "Ainda que o número de <em>sete vezes</em> na frase da Escritura significa commummente hum número indeterminado, isto não obstante, parece que a Igreja tomou deste lugar o Santo costume de orar a Deos, e louvallo sete vezes no dia nas suas sete Horas Canonicas, em que está distribuido o Officio Ecclesiastico de cada dia: assim como póde ser que tomasse o uso de cantar as Matinas á meia noite daquell’outro lugar em que o Profeta diz: <em>que se levantava á meia noite para louvar a Deos.</em> P. Scio."
+    },
+    "fn118_gg_2": {
+      "rotulo": "<em>(gg) Esperava, &c.</em>",
+      "texto": "<em>Que lhes houvera aproveitado aos justos antigos o haver amado os mandamentos de Deos, se Christo, que he o Salvador, ou a Salvação de Deos, os não houvera livrado?</em> Santo Agostinho."
+    },
+    "fn118_hh_2": {
+      "rotulo": "<em>(hh) Tau.</em>",
+      "texto": "Segundo Santo Ambrosio: <em>Errou.</em> segundo outros: <em>Consummou.</em> o Salterio Romano o interpreta, <em>Sinaes.</em> P. Scio."
+    },
+    "fn118_ii_2": {
+      "rotulo": "<em>(ii) Como ovelha, que se desgarrou.</em>",
+      "texto": "Alguns explicão isto da vida errante que seguia para se livrar da violenta perseguição de Saul: porém os Padres commummente entendem ser huma confissão que David faz dos seus proprios desvarios. Saci."
+    },
+    "fn118_kk_2": {
+      "rotulo": "<em>(kk) Busca o teu servo, &c.</em>",
+      "texto": "Roga por fim o Profeta ao Senhor que envie aquelle Bom Pastor, que havia de ir ancioso em busca da ovelha perdida, e achada a havia de conduzir sobre seus hombros ao redil, e havia de celebrar com festa o achado. <em>Luc. XV.</em> Theodoreto."
+    }
+  }
+}

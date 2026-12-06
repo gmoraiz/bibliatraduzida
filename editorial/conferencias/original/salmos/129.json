@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-10.pdf",
+      "paginas": [
+        328,
+        330
+      ],
+      "sha256": "f1c5b577b51a01f23535e98f72c5c6d86c9f5b774fdc302d59dda0f6119ef0e9"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Cantico gradual."
+  },
+  "ultimo": {
+    "versiculo": 8,
+    "trecho": "de todas as suas iniquidades."
+  },
+  "recorte_sha256": "ff1fb6daa74baaa229f2552810bd633f93748139ebdda1925029fc5321f78004",
+  "observacao": "Páginas extremas compartilhadas com os Salmos 128 e 130.",
+  "ocr_sha256": "e8d3203a7a235199ff22d9e5d560f6d341be9ab2eade9cd0f91fec1ac46a45c4"
+}

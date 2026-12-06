@@ -1,0 +1,48 @@
+{
+  "num": 123,
+  "sumario": "<em>Protesta o Profeta em nome do Povo, que sómente a protecção do Senhor o podia livrar de todos os perigos.</em>",
+  "versiculos": [
+    {
+      "n": 1,
+      "texto": "<sup data-nota=\"fn123_a\"><em>(a)</em></sup> Cantico gradual.<br>A não haver estado o Senhor entre nós, diga-o agora Israel:"
+    },
+    {
+      "n": 2,
+      "texto": "a não haver estado o Senhor entre nós.<br>Quando se levantavão os homens contra nós,"
+    },
+    {
+      "n": 3,
+      "texto": "de certo nos houverão devorado vivos:<br>Quando se incendia o furor delles contra nós,"
+    },
+    {
+      "n": 4,
+      "texto": "sem dúvida a agua nos houvera sorvido."
+    },
+    {
+      "n": 5,
+      "texto": "A nossa alma passou o arroio: certamente houvera passado a nossa alma huma agua insuperavel."
+    },
+    {
+      "n": 6,
+      "texto": "<sup data-nota=\"fn123_b\"><em>(b)</em></sup> Bemdito o Senhor, que não nos deo por preza aos dentes delles."
+    },
+    {
+      "n": 7,
+      "texto": "A nossa alma como pássaro escapou do laço dos caçadores: o laço foi quebrado, e nós ficámos livres."
+    },
+    {
+      "n": 8,
+      "texto": "Nosso soccorro está no Nome do Senhor, que fez o Ceo e a terra."
+    }
+  ],
+  "notas": {
+    "fn123_a": {
+      "rotulo": "<em>(a) Cantico gradual.</em>",
+      "texto": "No Hebreo se accrescenta <em>de David</em>. A letra deste Salmo parece que principalmente tem por assumpto o modo milagroso, com que Deos tirou ao seu Povo da escravidão dos Egypcios; bem que pode applicar-se a todos aquelles que com assistencia, e soccorro de Deos vencem as tentações, e perigos graves. P. Scio."
+    },
+    "fn123_b": {
+      "rotulo": "<em>(b) Bemdito o Senhor, &c.</em>",
+      "texto": "Pois fez que se abrissem as aguas do mar, para nos darem passo livre, não permittindo que fossemos preza dos dentes daquelles perfidos, que traçavão a nossa ruina. Pereira."
+    }
+  }
+}

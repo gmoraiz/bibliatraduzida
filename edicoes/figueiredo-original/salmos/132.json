@@ -1,0 +1,36 @@
+{
+  "num": 132,
+  "sumario": "<em>Elogio da concordia, e união fraterna.</em>",
+  "versiculos": [
+    {
+      "n": 1,
+      "texto": "<sup data-nota=\"fn132_a\"><em>(a)</em></sup> Cantico gradual de David.<br>O’ quão bom, e quão suave he, habitarem os irmãos em união."
+    },
+    {
+      "n": 2,
+      "texto": "<sup data-nota=\"fn132_b\"><em>(b)</em></sup> He como o perfume derramado na cabeça que desceo sobre toda a barba de Aarão.<br>Que desceo sobre a orla do seu vestido:"
+    },
+    {
+      "n": 3,
+      "texto": "como o orvalho que cahe sobre o Hermon, <sup data-nota=\"fn132_c\"><em>(c)</em></sup> que desce sobre o monte Sião.<br><sup data-nota=\"fn132_d\"><em>(d)</em></sup> Porque alli enviou o Senhor benção, e vida para sempre."
+    }
+  ],
+  "notas": {
+    "fn132_a": {
+      "rotulo": "<em>(a) Cantico gradual, &c.</em>",
+      "texto": "Muitos Expositores attribuem este Cantico, ou Salmo a David, e tem por certo que o compoz quando vio reunidas ao seu dominio todas as Tribus de Israel. Outros com menos fundamento opinão, que foi composto á volta do cativeiro de Babylonia. Pereira."
+    },
+    "fn132_b": {
+      "rotulo": "<em>(b) He como o perfume, &c.</em>",
+      "texto": "Onde a Vulgata só diz, <em>sicut unguentum in capite</em>, accrescenta a Versão de S. Jeronymo, <em>sicut unguentum optimum</em>. Este suavissimo perfume porém era o Oleo Sagrado, de que Deos mandava que fossem ungidos os Sacerdotes, <em>Exod. XXX. 25.</em> E elle se derramava em tanta cópia, que da cabeça descia á barba, da barba corria pelo vestido abaixo.<br>No sentido espiritual, e mystico, este Sacerdote assim ungido em tanta cópia, era figura de Christo, que ungido do Espirito Santo, não o recebeo por medida, <em>Joan. III.</em> 34. mas recebeo-o em tanta plenitude, que della todos nós participámos, <em>Joan. I.</em> 16. Bossuet."
+    },
+    "fn132_c": {
+      "rotulo": "<em>(c) Que desce sobre o monte Sião.</em>",
+      "texto": "Sendo evidente, que o orvalho, que cahe sobre hum monte, não póde cahir sobre outro, advertem bem Bossuet, e Calmet, que as palavras da Vulgata, <em>Sicut ros Hermon, qui descendit in montem Sion</em>, se devem supprir, e expôr, como se o Texto dissesse: <em>Sicut ros, qui descendit in Hermon, & qui descendit in montem Sion</em>. O mesmo P. Calmet, e outros porém affirmão que o Sião de que aqui se falla não he o de Jerusalem, onde estava o Templo, mas huma collina do mesmo monte Hermon: de maneira que todo o monte se chamava geralmente Hermon, e este se dividia em duas partes: a huma determinadamente se lhe dá o nome de Hermon, e á outra o de Sião. Veja-se a Nota ao <em>Deuteron. IV.</em> 48. e o lugar do <em>Ecclesiast. XXIV.</em> 17. Pereira."
+    },
+    "fn132_d": {
+      "rotulo": "<em>(d) Porque alli, &c.</em>",
+      "texto": "Alli, isto he, onde os irmãos vivem em concordia. Bossuet."
+    }
+  }
+}

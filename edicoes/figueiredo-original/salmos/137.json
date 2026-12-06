@@ -1,0 +1,52 @@
+{
+  "num": 137,
+  "sumario": "<em>David dá graças a Deos pelos beneficios recebidos da sua bondade, e diz que contará sempre com a Divina assistencia.</em>",
+  "versiculos": [
+    {
+      "n": 1,
+      "texto": "<sup data-nota=\"fn137_a\"><em>(a)</em></sup> Do mesmo David.<br>Eu te glorificarei a ti, Senhor, de todo o meu coração: porque ouviste as palavras da minha boca.<br><sup data-nota=\"fn137_b\"><em>(b)</em></sup> A’ vista dos Anjos te cantarei Salmos:"
+    },
+    {
+      "n": 2,
+      "texto": "eu te adorarei no teu santo Templo, e glorificarei o teu Nome.<br>Sobre a tua misericordia, e a tua verdade: porque engrandeceste sobre tudo, o teu santo Nome."
+    },
+    {
+      "n": 3,
+      "texto": "Em qualquer dia que te invocar, ouve-me: tu augmentarás na minha alma a fortaleza."
+    },
+    {
+      "n": 4,
+      "texto": "Louvem-te, Senhor, todos os Reis da terra: porque ouvirão todas as palavras da tua boca:"
+    },
+    {
+      "n": 5,
+      "texto": "E cantem nos caminhos do Senhor: que a gloria do Senhor he grande."
+    },
+    {
+      "n": 6,
+      "texto": "Porque o Senhor he excelso, e olha para as cousas humildes: e conhece de longe as cousas altas."
+    },
+    {
+      "n": 7,
+      "texto": "Se eu andar no meio da tribulação, me farás viver: e sobre a ira dos meus inimigos extendeste a tua mão, e me salvou a tua direita."
+    },
+    {
+      "n": 8,
+      "texto": "O Senhor <sup data-nota=\"fn137_c\"><em>(c)</em></sup> retribuirá por mim: Senhor, a tua misericordia he para sempre: não desprezes as obras das tuas mãos."
+    }
+  ],
+  "notas": {
+    "fn137_a": {
+      "rotulo": "<em>(a) Do mesmo David.</em>",
+      "texto": "Muitos tem para si que David compôz este Salmo, quando livre do furor de Saul, e de outros inimigos seus, dava graças ao Senhor, convidando para o mesmo a todos os Reis seus visinhos, que havião sido testemunhas dos prodigios que Deos havia obrado em seu favor. Bossuet o refere ao tempo, em que David, concluida a guerra com os Assyrios, e vencidos muitos Reis, celebrava as maravilhas, que Deos tinha obrado por elle. Calmet o attribue aos Judeos, depois de livres do cativeiro de Babylonia, e desassombrados dos inimigos, que os perseguião. Pereira."
+    },
+    "fn137_b": {
+      "rotulo": "<em>(b) A’ vista dos Anjos, &c.</em>",
+      "texto": "No Hebreo se lê a palavra <em>Eloím</em>, que na Vulgata se traslada <em>Anjos</em>; no que parece alludir-se aos Querubins que cobrião a Arca. Os Santos Anjos assistem e presidem ás orações dos Fiéis, e as apresentão ao Altissimo. <em>Apocal. VIII.</em> 3. 4. Pereira."
+    },
+    "fn137_c": {
+      "rotulo": "<em>(c) Retribuirá, &c.</em>",
+      "texto": "Outros trasladão assim este lugar: O Senhor tomará a minha defensa, responderá por mim, será meu fiador, conforme o Hebreo: <em>Obrará por mim</em>. Pereira."
+    }
+  }
+}

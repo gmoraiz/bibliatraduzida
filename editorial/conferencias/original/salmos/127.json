@@ -1,0 +1,22 @@
+{
+  "fontes": [
+    {
+      "volume": "at-10.pdf",
+      "paginas": [
+        325,
+        326
+      ],
+      "sha256": "f1c5b577b51a01f23535e98f72c5c6d86c9f5b774fdc302d59dda0f6119ef0e9"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Cantico gradual."
+  },
+  "ultimo": {
+    "versiculo": 6,
+    "trecho": "e a paz sobre Israel."
+  },
+  "recorte_sha256": "4d81fa8f53d033fbce3895348167b179711787dedd45c2ee0086fad4fad7e03b",
+  "ocr_sha256": "31cbfa6b41ad0f9f1891233e55ae8b28ab9bfb4afdfa3bcd9a8535a69058e1f5"
+}

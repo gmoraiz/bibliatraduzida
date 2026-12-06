@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-05.pdf",
+      "paginas": [
+        336,
+        337
+      ],
+      "sha256": "44d5189a26a2f5236151235dbb0274f9b979e2c53841f489cfabb5d828ec2d21"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Levantei os meus olhos para ti"
+  },
+  "ultimo": {
+    "versiculo": 4,
+    "trecho": "e de desprêzo para os soberbos."
+  },
+  "recorte_sha256": "ccb6bdb0c3dd9fb7ba0bf7bac5c9d4a07dcef9c607eb19e703505506b31846d6",
+  "observacao": "A página 336 é compartilhada com o Salmo 121. A página 337 é compartilhada com o Salmo 123.",
+  "ocr_sha256": "5b39bdf7cc6379a88aa975e95813fdbdff3da51511ab797a12432e59ff0a4664"
+}

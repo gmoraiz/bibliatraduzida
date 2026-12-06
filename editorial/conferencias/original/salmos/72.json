@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-10.pdf",
+      "paginas": [
+        38,
+        45
+      ],
+      "sha256": "f1c5b577b51a01f23535e98f72c5c6d86c9f5b774fdc302d59dda0f6119ef0e9"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "(a) Salmo de Asaf."
+  },
+  "ultimo": {
+    "versiculo": 28,
+    "trecho": "nas portas da filha de Sião."
+  },
+  "recorte_sha256": "2bc76c6a8092dba01eec50791117e93fb3cc8a080cb0b8a79677b46e5b77ac83",
+  "observacao": "Tomo X, páginas impressas 30–37. O rodapé inicial ainda contém o fim da nota (m) do Salmo 71. O Salmo 73 começa na última página.",
+  "ocr_sha256": "56ba42c3702f82e4ffbe92ada75a5877517d045f16c721cd77d73835240e18da"
+}

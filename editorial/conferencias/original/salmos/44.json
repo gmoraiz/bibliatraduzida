@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-09.pdf",
+      "paginas": [
+        315,
+        324
+      ],
+      "sha256": "25dde1999caaa579062192ec625f9b0289e29c1e46203d14d15d2b5bb9fc4a5e"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Para o fim, para aquelles, que hão de ser mudados,"
+  },
+  "ultimo": {
+    "versiculo": 18,
+    "trecho": "e pelos seculos dos seculos."
+  },
+  "recorte_sha256": "5d4db7606f71692dce785a155c5cfad95966d2497a781e3730285ea94cb3fd33",
+  "observacao": "Tomo IX, pp. impressas 201–210. Na p. 210 concluem-se o v. 18 e a nota (u).",
+  "ocr_sha256": "0473956c257cbca27d52fff55bf4c063ee4abb542805680987511f12118a3ebc"
+}

@@ -4,38 +4,34 @@
   "versiculos": [
     {
       "n": 1,
-      "texto": "Psalmus Asaph."
+      "texto": "Psalmus Asaph. Deus stetit in synagoga deorum ; in medio autem deos dijudicat."
     },
     {
       "n": 2,
-      "texto": "Deus stetit in synagoga deorum; in medio autem deos dijudicat."
+      "texto": "Usquequo judicatis iniquitatem, et facies peccatorum sumitis ?"
     },
     {
       "n": 3,
-      "texto": "Usquequo judicatis iniquitatem, et facies peccatorum sumitis?"
+      "texto": "Judicate egeno et pupillo ; humilem et pauperem justificate."
     },
     {
       "n": 4,
-      "texto": "Judicate egeno et pupillo; humilem et pauperem justificate."
-    },
-    {
-      "n": 5,
       "texto": "Eripite pauperem, et egenum de manu peccatoris liberate."
     },
     {
+      "n": 5,
+      "texto": "Nescierunt, neque intellexerunt ; in tenebris ambulant : movebuntur omnia fundamenta terræ."
+    },
+    {
       "n": 6,
-      "texto": "Nescierunt, neque intellexerunt; in tenebris ambulant: movebuntur omnia fundamenta terræ."
+      "texto": "Ego dixi : Dii estis, et filii Excelsi omnes."
     },
     {
       "n": 7,
-      "texto": "Ego dixi: Dii estis, et filii Excelsi omnes."
-    },
-    {
-      "n": 8,
       "texto": "Vos autem sicut homines moriemini, et sicut unus de principibus cadetis."
     },
     {
-      "n": 9,
+      "n": 8,
       "texto": "Surge, Deus, judica terram, quoniam tu hæreditabis in omnibus gentibus."
     }
   ],

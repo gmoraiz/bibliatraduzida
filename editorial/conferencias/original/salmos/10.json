@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-09.pdf",
+      "paginas": [
+        154,
+        156
+      ],
+      "sha256": "25dde1999caaa579062192ec625f9b0289e29c1e46203d14d15d2b5bb9fc4a5e"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "(a) Para o fim, Salmo de David."
+  },
+  "ultimo": {
+    "versiculo": 8,
+    "trecho": "o seu rosto olha para a equidade."
+  },
+  "recorte_sha256": "a5df9aab9fcd3f6afd90ead48059f5154394f3743dcdd4969e61bcc44060a3cb",
+  "observacao": "O fim do Sl IX está na primeira página; o título e a primeira nota do XI estão na última.",
+  "ocr_sha256": "d27e93446055eb64d7c7336b6408b185026d6b36843034d031720f0eba697321"
+}

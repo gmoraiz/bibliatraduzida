@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-10.pdf",
+      "paginas": [
+        22,
+        23
+      ],
+      "sha256": "f1c5b577b51a01f23535e98f72c5c6d86c9f5b774fdc302d59dda0f6119ef0e9"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Em memoria"
+  },
+  "ultimo": {
+    "versiculo": 6,
+    "trecho": "Senhor, não te demores."
+  },
+  "recorte_sha256": "b368394dc98c59b9c3f09b2fdc002111780d195f3ab812cf3da00f9f844b6103",
+  "observacao": "Páginas impressas 14–15. O versículo 3 e a nota (c) atravessam a virada de página. A nota (d) termina na página do versículo 6.",
+  "ocr_sha256": "e2512851e913d2d774d79c9ea8aa6b6f0c9f3a275e05f54179cd22d7c4cf7ec3"
+}

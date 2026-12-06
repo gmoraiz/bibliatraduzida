@@ -1,6 +1,6 @@
 {
   "num": 127,
-  "sumario": "Beati omnes. The fear of God is the way to happiness. A gradual canticle.",
+  "sumario": "Beati omnes. <em>The fear of God is the way to happiness.</em> A gradual canticle.",
   "versiculos": [
     {
       "n": 1,
@@ -24,7 +24,7 @@
     },
     {
       "n": 6,
-      "texto": "And mayest thou see thy children’s children, peace upon Israel. ​"
+      "texto": "And mayest thou see thy children’s children, peace upon Israel."
     }
   ],
   "notas": {},

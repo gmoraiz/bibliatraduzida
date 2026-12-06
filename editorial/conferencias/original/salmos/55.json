@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-09.pdf",
+      "paginas": [
+        374,
+        379
+      ],
+      "sha256": "25dde1999caaa579062192ec625f9b0289e29c1e46203d14d15d2b5bb9fc4a5e"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 0,
+    "trecho": "Para o fim,"
+  },
+  "ultimo": {
+    "versiculo": 13,
+    "trecho": "no lume dos viventes."
+  },
+  "recorte_sha256": "0beaebb44023f8b5b9a7221adcd7182c69e1e633f53289ee2407952090d0ba21",
+  "observacao": "Tomo IX, pp. impressas 260–265. A nota (a) atravessa três páginas, e a nota (g) termina na p. 265.",
+  "ocr_sha256": "ffb0ad8f8f5576ff8e737fbd0b3489c432c846adc6b5fdb179341801e35941a2"
+}

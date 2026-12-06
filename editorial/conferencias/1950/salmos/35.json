@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-05.pdf",
+      "paginas": [
+        102,
+        104
+      ],
+      "sha256": "44d5189a26a2f5236151235dbb0274f9b979e2c53841f489cfabb5d828ec2d21"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Ao regente do côro, do mesmo Davi"
+  },
+  "ultimo": {
+    "versiculo": 13,
+    "trecho": "não se puderam levantar. (7)"
+  },
+  "recorte_sha256": "fe6cb245351c9583082e30d982c3450ef58120d3a8ef2e9c04cece37529ac027",
+  "observacao": "A chamada (7) segue o último versículo.",
+  "ocr_sha256": "2848c15d4d5d57ac818ec76423f4f52717da794564c3283138cc7e9b670e44ba"
+}

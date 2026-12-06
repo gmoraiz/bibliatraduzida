@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-05.pdf",
+      "paginas": [
+        207,
+        210
+      ],
+      "sha256": "44d5189a26a2f5236151235dbb0274f9b979e2c53841f489cfabb5d828ec2d21"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Salmo de Asaf."
+  },
+  "ultimo": {
+    "versiculo": 28,
+    "trecho": "nas portas da cidade de Sião. (8)"
+  },
+  "recorte_sha256": "2e12aa33a262c981987585a4e3dae182a17bbb4a633d158af7ed456fcdff06df",
+  "observacao": "O Salmo 73 começa na página 210. O fim do versículo 28 e seu rodapé (8) estão na página 210, acima do texto e das notas do Salmo 73.",
+  "ocr_sha256": "a043c2a6d4afc231240e6f62d21a42fbe603b1e7aa9b9dc86bf3e21e00cc97ee"
+}

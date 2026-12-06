@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-05.pdf",
+      "paginas": [
+        233,
+        235
+      ],
+      "sha256": "44d5189a26a2f5236151235dbb0274f9b979e2c53841f489cfabb5d828ec2d21"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Cântico de salmo de Asaf."
+  },
+  "ultimo": {
+    "versiculo": 19,
+    "trecho": "Altíssimo em tôda a terra."
+  },
+  "recorte_sha256": "f5bc02ac9d28a00fc61d39cac4a5329dfd2f2f39265455b17be3f186422284c9",
+  "observacao": "A página 233 contém também o final do Salmo 81.",
+  "ocr_sha256": "7d3900d476098cf2d4ed862a285c38e7a1f07599ccbace5c09cea93efb39cb12"
+}

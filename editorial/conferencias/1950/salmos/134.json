@@ -1,0 +1,22 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-05.pdf",
+      "paginas": [
+        349,
+        350
+      ],
+      "sha256": "44d5189a26a2f5236151235dbb0274f9b979e2c53841f489cfabb5d828ec2d21"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Aleluia."
+  },
+  "ultimo": {
+    "versiculo": 21,
+    "trecho": "que habita em Jerusalém. (3)"
+  },
+  "recorte_sha256": "80246fbb57587447edafa6542cd8e34d0b14bc43a5e19134a70f41db5fb296a0",
+  "ocr_sha256": "2831bce779062c0aa412565dae58ccd2bedcd1eeb3cee0edf9f55127b3ccb309"
+}

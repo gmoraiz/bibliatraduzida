@@ -1,6 +1,6 @@
 {
   "num": 104,
-  "sumario": "Confitemini Domino. A thanksgiving to God for his benefits to his people Israel.'",
+  "sumario": "Confitemini Domino. <em>A thanksgiving to God for his benefits to his people Israel.'</em>",
   "versiculos": [
     {
       "n": 1,
@@ -180,7 +180,7 @@
     },
     {
       "n": 45,
-      "texto": "That they might observe his justifications, and seek after his law. ​"
+      "texto": "That they might observe his justifications, and seek after his law."
     }
   ],
   "notas": {},

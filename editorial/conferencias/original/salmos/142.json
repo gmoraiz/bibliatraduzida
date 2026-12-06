@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-10.pdf",
+      "paginas": [
+        378,
+        381
+      ],
+      "sha256": "f1c5b577b51a01f23535e98f72c5c6d86c9f5b774fdc302d59dda0f6119ef0e9"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "(a) Quando seu filho Absalão"
+  },
+  "ultimo": {
+    "versiculo": 12,
+    "trecho": "porque eu sou teu servo."
+  },
+  "recorte_sha256": "ff657271669eaf4fbc4814b8e348bff2250c5b928766a4325c449167c8b94eb5",
+  "observacao": "O título «Salmo de David.» precede a numeração no impresso.",
+  "ocr_sha256": "1536e3d1374cafe141bc5d6c9e81e6c5425578a5fcff6e45295cb95f7dd381df"
+}

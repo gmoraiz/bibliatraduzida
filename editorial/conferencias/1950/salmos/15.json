@@ -1,0 +1,22 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-05.pdf",
+      "paginas": [
+        46,
+        49
+      ],
+      "sha256": "44d5189a26a2f5236151235dbb0274f9b979e2c53841f489cfabb5d828ec2d21"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Cântico de Davi."
+  },
+  "ultimo": {
+    "versiculo": 10,
+    "trecho": "Deleites na tua direita para sempre."
+  },
+  "recorte_sha256": "765f245aeb2c2b4cf78a79a3d8fb5c5fdeba27f63b8e9ab4eaa8c2f1b7b644e7",
+  "ocr_sha256": "237d9fc9d043623606718d1f144a3b4c02b538d38c9da396d2f0bbf661ae4e8b"
+}

@@ -1,0 +1,22 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-05.pdf",
+      "paginas": [
+        104,
+        109
+      ],
+      "sha256": "44d5189a26a2f5236151235dbb0274f9b979e2c53841f489cfabb5d828ec2d21"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Salmo do mesmo Davi."
+  },
+  "ultimo": {
+    "versiculo": 40,
+    "trecho": "Porque esperaram nêle."
+  },
+  "recorte_sha256": "c1753a246412c17bd46f7b7cd3dae273757cf120fb8ec24db7cc94c5ba443fdd",
+  "ocr_sha256": "cad95ef283501d59f60c231d3528389645be120d7a317eea85073faa632f535f"
+}

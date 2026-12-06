@@ -1,36 +1,36 @@
 {
   "num": 113,
-  "sumario": "Salmo histórico. Grandeza de Deus na liberdade que deu ao seu povo. Vaidade dos ídolos. O Senhor é protetor dos que o temem.",
+  "sumario": "SALMO HISTÓRICO. GRANDEZA DE DEUS NA LIBERDADE QUE DEU AO SEU POVO. VAIDADE DOS ÍDOLOS. O SENHOR E’ PROTETOR DOS QUE O TEMEM.",
   "versiculos": [
-    { "n": 0, "tipo": "epigrafe", "texto": "Aleluia.", "nota": "fn113_0" },
-    { "n": 1, "texto": "Quando Israel saiu do Egito, a casa de Jacó do meio de um povo bárbaro:", "nota": "fn113_1" },
-    { "n": 2, "texto": "Consagrou Deus a Judéia ao seu serviço, e estabeleceu em Israel o seu império.", "nota": "fn113_2" },
-    { "n": 3, "texto": "O mar o viu, e fugiu:<br>E o Jordão recuou para trás.", "nota": "fn113_3" },
+    { "n": 0, "tipo": "epigrafe", "texto": "Aleluia. <sup data-nota=\"fn113_0\">(1)</sup>" },
+    { "n": 1, "texto": "Quando Israel saiu do Egito, a casa de Jacó do meio de um povo bárbaro: <sup data-nota=\"fn113_1\">(2)</sup>" },
+    { "n": 2, "texto": "Consagrou Deus a Judéia ao seu serviço, e estabeleceu em Israel o seu império. <sup data-nota=\"fn113_2\">(3)</sup>" },
+    { "n": 3, "texto": "O mar o viu, e fugiu:<br>E o Jordão recuou para trás. <sup data-nota=\"fn113_3\">(4)</sup>" },
     { "n": 4, "texto": "Os montes saltaram de alegria como carneiros:<br>E as colinas como cordeiros do rebanho." },
     { "n": 5, "texto": "Que tiveste tu, ó mar, que fugiste:<br>E tu, Jordão, para retrocederes?" },
-    { "n": 6, "texto": "Ó montes, que saltais de prazer como carneiros, e vós colinas como cordeiros de rebanho." },
+    { "n": 6, "texto": "O’ montes, que saltais de prazer como carneiros, e vós colinas como cordeiros de rebanho." },
     { "n": 7, "texto": "Comoveu-se a terra na presença do Senhor:<br>Perante o Deus de Jacó." },
-    { "n": 8, "texto": "Que converteu as pedras em tanques de águas, e o rochedo em fontes de águas.", "nota": "fn113_8" }
+    { "n": 8, "texto": "Que converteu as pedras em tanques de águas, e o rochedo em fontes de águas. <sup data-nota=\"fn113_8\">(5)</sup>" }
   ],
   "bis": {
     "sumario": "Salmo 113 bis",
     "versiculos": [
-      { "n": 1, "texto": "Não a nós, Senhor, não a nós:<br>Mas ao teu nome dá a glória.", "nota": "fn113bis_1" },
+      { "n": 1, "texto": "Não a nós, Senhor, não a nós:<br>Mas ao teu nome dá a glória. <sup data-nota=\"fn113bis_1\">(6)</sup>" },
       { "n": 2, "texto": "Para fazeres resplandecer a tua misericórdia, e a tua verdade:<br>Para que nunca digam as nações: Onde está o seu Deus?" },
       { "n": 3, "texto": "Mas o nosso Deus está no céu:<br>Tudo quanto quis, fêz." },
       { "n": 4, "texto": "Os ídolos das gentes não são senão prata, e ouro, obras de mãos de homens." },
       { "n": 5, "texto": "Têm bôca, e não falarão:<br>Têm olhos e não verão." },
       { "n": 6, "texto": "Têm ouvidos, e não ouvirão:<br>Têm narizes, e não cheirarão." },
       { "n": 7, "texto": "Têm mãos, e não apalparão:<br>Têm pés, e não andarão:<br>Não clamarão com a sua garganta." },
-      { "n": 8, "texto": "Sejam semelhantes a êles os que os fazem:<br>E todos os que confiam nêles.", "nota": "fn113bis_8" },
-      { "n": 9, "texto": "A casa de Israel esperou no Senhor:<br>Êle é seu favorecedor e seu protetor.", "nota": "fn113bis_9" },
+      { "n": 8, "texto": "Sejam semelhantes a êles os que os fazem:<br>E todos os que confiam nêles. <sup data-nota=\"fn113bis_8\">(7)</sup>" },
+      { "n": 9, "texto": "A casa de Israel esperou no Senhor:<br>Êle é seu favorecedor e seu protetor. <sup data-nota=\"fn113bis_9\">(8)</sup>" },
       { "n": 10, "texto": "A casa de Aarão esperou no Senhor:<br>Êle é seu favorecedor e seu protetor." },
       { "n": 11, "texto": "Os que temem ao Senhor, esperaram no Senhor:<br>Êle é seu favorecedor e seu protetor." },
       { "n": 12, "texto": "O Senhor se lembrou de nós:<br>E nos abençoou.<br>Abençoou a casa de Israel:<br>Abençoou a casa de Aarão." },
       { "n": 13, "texto": "Abençoou a todos os que temem ao Senhor, aos pequenos como aos grandes." },
       { "n": 14, "texto": "Acrescenta o Senhor bênção sôbre vós:<br>Sôbre vós, e sôbre vossos filhos." },
       { "n": 15, "texto": "Sêde benditos do Senhor, que fêz o céu e a terra." },
-      { "n": 16, "texto": "O mais alto dos céus é para o Senhor:<br>Mas a terra a deu aos filhos dos homens.", "nota": "fn113bis_16" },
+      { "n": 16, "texto": "O mais alto dos céus é para o Senhor:<br>Mas a terra a deu aos filhos dos homens. <sup data-nota=\"fn113bis_16\">(9)</sup>" },
       { "n": 17, "texto": "Os mortos, Senhor, não te louvarão:<br>Nem algum dos que descem ao inferno." },
       { "n": 18, "texto": "Mas nós que vivemos, bendizemos ao Senhor, desde agora e por todos os séculos." }
     ]
@@ -38,38 +38,52 @@
   "notas": {
     "fn113_0": {
       "rotulo": "Aleluia",
-      "texto": "Êste salmo resume os milagres que o Senhor operou para libertar o seu povo do jugo de Faraó. Os egípcios são designados por povo bárbaro, no sentido primitivo da palavra, antigo têrmo barbaras, análogo a balbus, o que fala uma língua estrangeira. Tem quatro estrofes, e é, no original, um modêlo de paralelismo sinonímico."
+      "texto": "Êste salmo resume os milagres que o Senhor operou para libertar o seu povo do jugo de Faraó. Os egípcios são designados por povo bárbaro, no sentido primitivo da palavra, antigo têrmo bárbaras, análogo a balbus, o que fala uma língua estrangeira. Tem quatro estrofes, e é, no original, um modêlo de paralelismo sinonímico."
     },
     "fn113_1": {
-      "rotulo": "Quando Israel",
-      "texto": "QUANDO ISRAEL — É muito provável que fôsse Davi o autor dêste salmo, e que o compôs com o destino de pôr à vista do povo a grandeza com que o Senhor o tirou do Egito, e introduziu na terra prometida para conhecer por êste meio a eficácia da sua proteção. Os hebreus dividem êste salmo em dois, começando o segundo pelo vers. 9 da Vulgata."
+      "rotulo": "QUANDO ISRAEL",
+      "texto": "QUANDO ISRAEL — E’ muito provável que fôsse Davi o autor dêste salmo, e que o compôs com o destino de pôr à vista do povo a grandeza com que o Senhor o tirou do Egito, e introduziu na terra prometida para conhecer por êste meio a eficácia da sua proteção. Os hebreus dividem êste salmo em dois, começando o segundo pelo vers. 9 da Vulgata."
     },
     "fn113_2": {
-      "rotulo": "Consagrou Deus a Judéia ao seu serviço",
-      "texto": "CONSAGROU DEUS A JUDÉIA AO SEU SERVIÇO — Em conformidade do que êle tinha prometido ao mesmo povo, estando ainda no deserto, quando lhe disse por Moisés, Êx 19, 5-6: Eritis mihi peculium de cunctis populis . . . et in regnum sacerdotale, et gens sancta. Vós sereis a minha própria e particular herança, e em vós estabelecerei eu o meu reino e o meu sacerdócio. É de advertir que no presente lugar do salmo, onde a Vulgata diz Facta est Judæa sanctificatio ejus, tem S. Jerônimo com o hebreu: Factus est Iudas in sanctificatione ejus. De onde se vê que já no tempo da saída do povo do cativeiro do Egito, era Judas, ou a sua tribo, a que denominava tôda a nação. — Pereira."
+      "rotulo": "CONSAGROU DEUS A JUDÉIA AO SEU SERVIÇO",
+      "texto": "CONSAGROU DEUS A JUDÉIA AO SEU SERVIÇO — Em conformidade do que êle tinha prometido ao mesmo povo, estando ainda no deserto, quando lhe disse por Moisés, Êx 19, 5-6: Eritis mihi in [p]eculium di cunctis populis . . . et in regnum sacerdotale, et gens sancta. Vós sereis a minha própria e particular herança, e em vós estabelecerei eu o meu reino e o meu sacerdócio. E’ de advertir que no presente lugar do salmo, onde a Vulgata diz Facta est Judeæ sanctificatio ejus, tem S. Jerônimo com o hebreu: Factus est Iudas in sanctificatione ejus. De onde se vê que já no tempo da saída do povo do cativeiro do Egito, era Judas, ou a sua tribo, a que denominava tôda a nação. — Pereira.",
+      "correcoes": [
+        {
+          "imagem": "/edicoes/figueiredo/salmos/113-nota-3.png",
+          "descricao": "Ampliação das linhas do rodapé (3) na página 306.",
+          "local": "Figueiredo, 1950, volume V, p. 306, Sl 113:2, nota (3).",
+          "explicacao": "O primeiro caractere da palavra latina está falho. Êxodo 19:5, citado no rodapé, traz “in peculium”.",
+          "pdf": "/edicoes/figueiredo/salmos/113.pdf#page=2",
+          "sugestao": "p",
+          "fonte": {
+            "titulo": "Vulgata Clementina, Êxodo 19:5",
+            "url": "/edicoes/vulgata/exodo/19.json"
+          }
+        }
+      ]
     },
     "fn113_3": {
-      "rotulo": "O mar o viu",
+      "rotulo": "O MAR O VIU",
       "texto": "O MAR O VIU — Quando apareceu por meio do anjo na coluna de nuvem. Tudo isto são têrmos e imagens poéticas. — Pereira. RECUOU PARA TRÁS — Quando passaram os israelitas. Jos 3, 16. — Pereira."
     },
     "fn113_8": {
-      "rotulo": "E o rochedo",
+      "rotulo": "E O ROCHEDO",
       "texto": "E O ROCHEDO — O que aconteceu no deserto para dar água ao povo sedento, Êx 15, 25. Núm 20, 8. — Pereira."
     },
     "fn113bis_1": {
-      "rotulo": "Não a nós",
-      "texto": "NÃO A NÓS — No texto hebreu se dá aqui princípio a outro salmo; porém na versão dos Setenta, na siríaca, arábica, etiópica, e em tôdas as cópias da Vulgata, antes e depois da correção, não se reconhece senão um só salmo, e o confirma o seu contexto. É uma oração de Israel, dirigida a Deus para obter o seu socorro."
+      "rotulo": "NÃO A NÓS",
+      "texto": "NÃO A NÓS — No texto hebreu se dá aqui princípio a outro salmo; porém na versão dos Setenta, na siríaca, arábica, etiópica, e em tôdas as cópias da Vulgata, antes e depois da correção, não se reconhece senão um só salmo, e o confirma o seu contexto. E’ uma oração de Israel, dirigida a Deus para obter o seu socorro."
     },
     "fn113bis_8": {
-      "rotulo": "Sejam semelhantes",
+      "rotulo": "SEJAM SEMELHANTES",
       "texto": "SEJAM SEMELHANTES — Os que forjam tais deuses semelhantes são a êles pela sua estupidez e cegueira, pois adoram as obras das suas próprias mãos e dos seus caprichos e põem vãmente nelas a sua esperança. — Pereira."
     },
     "fn113bis_9": {
-      "rotulo": "A casa de Israel",
+      "rotulo": "A CASA DE ISRAEL",
       "texto": "A CASA DE ISRAEL — Pela casa de Israel se entende aqui tôda a nação dos judeus; pela de Aarão todos os da linhagem sacerdotal; e pelos que temem ao Senhor e esperam nêle, todos os fiéis em geral de qualquer nação, estado e condição que sejam. Desta mesma sorte se distinguia a Igreja em dois estados: de clero e povo. — P. Scio."
     },
     "fn113bis_16": {
-      "rotulo": "O mais alto dos céus",
+      "rotulo": "O MAIS ALTO DOS CÉUS",
       "texto": "O MAIS ALTO DOS CÉUS — À letra: O Céu do Céu. O Céu empíreo, ou o mais elevado dos Céus, no que se nos dá a entender a infinita distância e elevação que tem o Senhor sôbre todo o criado. — P. Scio."
     }
   }

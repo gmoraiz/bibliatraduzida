@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-05.pdf",
+      "paginas": [
+        43,
+        44
+      ],
+      "sha256": "44d5189a26a2f5236151235dbb0274f9b979e2c53841f489cfabb5d828ec2d21"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Ao regente do côro, salmo de Davi."
+  },
+  "ultimo": {
+    "versiculo": 7,
+    "trecho": "e alegrar-se-á Israel. (2)"
+  },
+  "recorte_sha256": "436ba5a6ab6280780a8d23bd82341fb2c4210ff43c3c1ae093705ad6eaf04cd0",
+  "observacao": "A chamada (2) segue o último versículo.",
+  "ocr_sha256": "adbc66b87b57e6bddb1590e0ad7a94ab29020cb59c6c197ade73d1b540f298be"
+}

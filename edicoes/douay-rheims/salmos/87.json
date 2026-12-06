@@ -1,6 +1,6 @@
 {
   "num": 87,
-  "sumario": "Domine, Deus salutis. A prayer of one under grievous affliction: it agrees to Christ in his passion, and alludes to his death and burial.",
+  "sumario": "Domine, Deus salutis. <em>A prayer of one under grievous affliction: it agrees to Christ in his passion, and alludes to his death and burial.</em>",
   "versiculos": [
     {
       "n": 1,
@@ -76,7 +76,7 @@
     },
     {
       "n": 19,
-      "texto": "Friend and neighbour thou hast put far from me: and my acquaintance, because of misery. ​"
+      "texto": "Friend and neighbour thou hast put far from me: and my acquaintance, because of misery."
     }
   ],
   "notas": {},

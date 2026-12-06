@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-10.pdf",
+      "paginas": [
+        113,
+        117
+      ],
+      "sha256": "f1c5b577b51a01f23535e98f72c5c6d86c9f5b774fdc302d59dda0f6119ef0e9"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 0,
+    "trecho": "Cantico de Salmo,"
+  },
+  "ultimo": {
+    "versiculo": 19,
+    "trecho": "por causa da minha miseria."
+  },
+  "recorte_sha256": "977767fdff8e42b50b19824ee549cbc5088368ab61013cc9af5edffc03376f86",
+  "observacao": "Tomo X, páginas impressas 105–109.",
+  "ocr_sha256": "47e3d8b7b10f1c7416ae38d93b2967ae6615b32b89b053f179769b51e6c2c931"
+}

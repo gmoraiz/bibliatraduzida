@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-05.pdf",
+      "paginas": [
+        343,
+        344
+      ],
+      "sha256": "44d5189a26a2f5236151235dbb0274f9b979e2c53841f489cfabb5d828ec2d21"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Cântico gradual."
+  },
+  "ultimo": {
+    "versiculo": 8,
+    "trecho": "de tôdas as suas iniqüidades."
+  },
+  "recorte_sha256": "0bdd368f30a761bc65f16573aa11cf8f14ed5a995b2b495b030511b377e097d8",
+  "observacao": "A página 344 é compartilhada com o Salmo 130.",
+  "ocr_sha256": "eaa694898e2e98b944e6e4d6902365bef50b3a8aeca0ec5f97b45b3cf97058ef"
+}

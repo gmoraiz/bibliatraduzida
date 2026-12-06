@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-10.pdf",
+      "paginas": [
+        255,
+        256
+      ],
+      "sha256": "f1c5b577b51a01f23535e98f72c5c6d86c9f5b774fdc302d59dda0f6119ef0e9"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 0,
+    "trecho": "(a) Alleluia."
+  },
+  "ultimo": {
+    "versiculo": 9,
+    "trecho": "na Região dos vivos."
+  },
+  "recorte_sha256": "3729553cfc9097ea2175dfb5ffbac67ae98df76411959a465797d8b53606e3db",
+  "observacao": "A nota (e) termina na página suplementar 257 do tomo X, antes da nota (a) do Salmo 115.",
+  "ocr_sha256": "b62bdc272ef3f0c2fbf7e3d71ec65795608650d5ce8d6f10e1c0a2cdabc1db91"
+}

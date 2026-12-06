@@ -1,41 +1,71 @@
 {
   "num": 32,
-  "sumario": "Exorta Davi aos fiéis a que louvem o Senhor, por causa das obras do seu poder, e da fidelidade das suas promessas, e da particular Providência com que governa e atende pela sua Igreja: tendo sempre presente a ruína, e extermínio dos ímpios.",
+  "sumario": "EXORTA DAVI AOS FIÉIS A QUE LOUVEM O SENHOR, POR CAUSA DAS OBRAS DO SEU PODER, E DA FIDELIDADE DAS SUAS PROMESSAS, E DA PARTICULAR PROVIDÊNCIA COM QUE GOVERNA E ATENDE PELA SUA IGREJA: TENDO SEMPRE PRESENTE A RUÍNA, E EXTERMÍNIO DOS ÍMPIOS.",
   "versiculos": [
-    { "n": 0, "tipo": "epigrafe", "texto": "Salmo de Davi.", "nota": "fn32_0" },
-    { "n": 1, "texto": "Exultai, ó justos, no Senhor: Aos retos convém que o louvem.", "nota": "fn32_1" },
+    { "n": 0, "tipo": "epigrafe", "texto": "Salmo de Davi. <sup data-nota=\"fn32_0\">(1)</sup>" },
+    { "n": 1, "texto": "Exultai, ó justos, no Senhor: Aos retos convém que o louvem. <sup data-nota=\"fn32_1\">(2)</sup>" },
     { "n": 2, "texto": "Louvai ao Senhor com a cítara: Cantai-lhe hinos a êle com o saltério de dez cordas." },
     { "n": 3, "texto": "Cantai-lhe a êle um novo cântico: Celebrai-o com concêrto de instrumentos e de vozes." },
     { "n": 4, "texto": "Porque a palavra do Senhor é reta, e a sua fidelidade resplandece em tôdas as suas obras." },
     { "n": 5, "texto": "Êle ama a misericórdia e a justiça: Da misericórdia do Senhor está cheia tôda a terra." },
-    { "n": 6, "texto": "Pela palavra do Senhor se firmaram os céus: E pelo Espírito da sua bôca tôda a sua virtude.", "nota": "fn32_6" },
+    { "n": 6, "texto": "Pela palavra do Senhor se firmaram os céus: E pelo Espírito da sua bôca tôda a sua virtude. <sup data-nota=\"fn32_6\">(3)</sup>" },
     { "n": 7, "texto": "Êle ajunta como em odre as águas do mar: Êle põe os abismos em tesouros." },
     { "n": 8, "texto": "Tôda a terra tema ao Senhor: E todos os que habitam o universo tremam dêle." },
     { "n": 9, "texto": "Porque êle disse, e foram feitas as coisas: Êle mandou e foram criadas." },
-    { "n": 10, "texto": "O Senhor dissipa os projetos das nações: E reprova os intentos dos povos, e arruina os conselhos dos príncipes.", "nota": "fn32_10" },
+    { "n": 10, "texto": "O Senhor dissipa os projetos das nações: E reprova os intentos dos povos, e arruina os conselhos dos príncipes. <sup data-nota=\"fn32_10\">(4)</sup>" },
     { "n": 11, "texto": "Mas o conselho do Senhor permanece eternamente: Os pensamentos do seu coração de geração em geração." },
-    { "n": 12, "texto": "Bem-aventurada a gente que tem ao Senhor por seu Deus: O povo, a quem escolheu em herança para si.", "nota": "fn32_12" },
-    { "n": 13, "texto": "Desde o céu olhou o Senhor e viu todos os filhos dos homens.", "nota": "fn32_13" },
+    { "n": 12, "texto": "Bem-aventurada a gente que tem ao Senhor por seu Deus: O povo, a quem escolheu em herança para si. <sup data-nota=\"fn32_12\">(5)</sup>" },
+    { "n": 13, "texto": "Desde o céu olhou o Senhor e viu todos os filhos dos homens. <sup data-nota=\"fn32_13\">(6)</sup>" },
     { "n": 14, "texto": "Desde a sua morada que tem preparada olhou sôbre todos os que habitam a terra." },
-    { "n": 15, "texto": "Êle é o que formou o coração de cada um dêles: O que entende tôdas as suas obras.", "nota": "fn32_15" },
+    { "n": 15, "texto": "Êle é o que formou o coração de cada um dêles: O que entende tôdas as suas obras. <sup data-nota=\"fn32_15\">(7)</sup>" },
     { "n": 16, "texto": "Não se salva o rei por grande exército: Nem o gigante se salvará pela sua fôrça." },
-    { "n": 17, "texto": "Enganoso o cavalo para a salvação: E em a sua grande fôrça não se salvará.", "nota": "fn32_17" },
+    { "n": 17, "texto": "Enganoso o cavalo para a salvação: E em a sua grande fôrça não se salvará. <sup data-nota=\"fn32_17\">(8)</sup>" },
     { "n": 18, "texto": "Eis-aqui os olhos do Senhor sôbre os que o temem: E em aqueles que esperam sôbre a sua misericórdia." },
     { "n": 19, "texto": "Para livrar da morte as suas almas: E para os sustentar na sua fome." },
-    { "n": 20, "texto": "A nossa alma espera ao Senhor: Porque é nosso favorecedor e protetor.", "nota": "fn32_20" },
+    { "n": 20, "texto": "A nossa alma espera ao Senhor: Porque é nosso favorecedor e protetor. <sup data-nota=\"fn32_20\">(9)</sup>" },
     { "n": 21, "texto": "Porque nêle se alegrará o nosso coração: E no seu santo Nome temos esperado." },
-    { "n": 22, "texto": "Faça-se, Senhor, sôbre nós a tua misericórdia: Da maneira que em ti temos esperado.", "nota": "fn32_22" }
+    { "n": 22, "texto": "Faça-se, Senhor, sôbre nós a tua misericórdia: Da maneira que em ti temos esperado. <sup data-nota=\"fn32_22\">(10)</sup>" }
   ],
   "notas": {
-    "fn32_0": { "rotulo": "Salmo de Davi", "texto": "SALMO DE DAVI — Êste título não aparece no hebreu. Êste Salmo foi composto quando Israel foi livre do jugo estrangeiro. O paralelismo sinonímico é mantido em todo o poema. Tem dez estrofes." },
-    "fn32_1": { "rotulo": "Aos retos convém que o louvem", "texto": "AOS RETOS CONVÉM QUE O LOUVEM — No que não devem ter parte os hipócritas, e ímpios, que profanam o Nome de Deus, se estando longe dêle o seu coração o pronunciam com a bôca. Vejam-se sôbre isto o Sl 108, 7. Prov 28, 9. Zac 11, 5. — P. Scio." },
-    "fn32_6": { "rotulo": "Pela palavra do Senhor", "texto": "PELA PALAVRA DO SENHOR — Pela manifestação da sua vontade e eficaz Decreto: ou pela sua palavra subsistente, que é a Pessoa do Verbo, pelo Espírito da sua bôca, que é a terceira pessoa da Trindade, inseparável das duas, assim na essência, como nas operações. Gên 1, 2. 26, Jó 28, 4. Neste versículo se dá idéia das três Pessoas da Santíssima Trindade, pelas palavras; Dominus, Verbum, et Spiritus. — P. Scio." },
-    "fn32_10": { "rotulo": "E arruína os conselhos dos príncipes", "texto": "E ARRUINA OS CONSELHOS DOS PRÍNCIPES — Estas últimas palavras não se lêem no hebreu, lêem-se na versão dos Setenta. — Pereira." },
-    "fn32_12": { "rotulo": "O povo a quem escolheu", "texto": "O POVO A QUEM ESCOLHEU — Isto conveio ao povo dos hebreus; porém com maior razão, e melhor título se apropria aos cristãos, que é genus electum, regale Sacerdotium, gens sancta, 1 Pdr 2, 9. — P. Scio." },
-    "fn32_13": { "rotulo": "Desde o céu", "texto": "DESDE O CÉU — O que explica a admirável Providência com que o Senhor atende a tôdas as coisas humanas, e as governa. — Pereira." },
-    "fn32_15": { "rotulo": "Êle é o que formou o coração", "texto": "ÊLE É O QUE FORMOU O CORAÇÃO — Dêste texto deduzia S. Jerônimo que as nossas almas não propagadas umas das outras, as dos filhos das dos pais, mas criadas imediatamente por Deus cada uma de per si. — Pereira." },
-    "fn32_17": { "rotulo": "Não se salvará", "texto": "NÃO SE SALVARÁ — Isto é, não se salvará a si, nem a quem o monta, nem a multidão, nem a fôrça da cavalaria poderá defender, ou pôr a salvo, e fora de todo o perigo ao que não tem a Deus em seu favor, nem conta com êle em tôdas as suas emprêsas. — P. Scio." },
-    "fn32_20": { "rotulo": "A nossa alma espera ao Senhor", "texto": "A NOSSA ALMA ESPERA AO SENHOR — O sustinet da Vulgata no sentido de expectat, quer significar: que espera com paciência que o Senhor lhe assista, e o socorra. — P. Scio." },
-    "fn32_22": { "rotulo": "Da maneira que em ti temos esperado", "texto": "DA MANEIRA QUE EM TI TEMOS ESPERADO — Daqui se colhe quão grande era a esperança de Davi, que por ela quer que o Senhor meça a sua misericórdia sôbre êle. — Teodoreto." }
+    "fn32_0": {
+      "rotulo": "(1) SALMO DE DAVI",
+      "texto": "Êste título não aparece no hebreu. Êste Salmo foi composto quando Israel foi livre do jugo estrangeiro. O paralelismo sinonímico é mantido em todo o poema. Tem dez estrofes."
+    },
+    "fn32_1": {
+      "rotulo": "(2) AOS RETOS CONVÉM QUE O LOUVEM",
+      "texto": "No que não devem ter parte os hipócritas, e ímpios, que profanam o Nome de Deus, se estando longe dêle o seu coração o pronunciam com a bôca. Vejam-se sôbre isto o Sl 108, 7. Prov 28, 9. Zac 11, 5. — P. Scio."
+    },
+    "fn32_6": {
+      "rotulo": "(3) PELA PALAVRA DO SENHOR",
+      "texto": "Pela manifestação da sua vontade e eficaz Decreto: ou pela sua palavra subsistente, que é a Pessoa do Verbo, pelo Espírito da sua bôca, que é a terceira pessoa da Trindade, inseparável das duas, assim na essência, como nas operações. Gên 1, 2. 26, Jó 28, 4. Neste versículo se dá idéia das três Pessoas da Santíssima Trindade, pelas palavras; Dominus, Verbum, et Spiritus. — P. Scio."
+    },
+    "fn32_10": {
+      "rotulo": "(4) E ARRUÍNA OS CONSELHOS DOS PRÍNCIPES",
+      "texto": "E ARRUINA OS CONSELHOS DOS PRÍNCIPES — Estas últimas palavras não se lêem no hebreu, lêem-se na versão dos Setenta. — Pereira."
+    },
+    "fn32_12": {
+      "rotulo": "(5) O POVO A QUEM ESCOLHEU",
+      "texto": "Isto conveio ao povo dos hebreus; porém com maior razão, e melhor título se apropria aos cristãos, que é genus electum, regale Sacerdotium, gens sancta, 1 Pdr 2, 9. — P. Scio."
+    },
+    "fn32_13": {
+      "rotulo": "(6) DESDE O CÉU",
+      "texto": "O que explica a admirável Providência com que o Senhor atende a tôdas as coisas humanas, e as governa. — Pereira."
+    },
+    "fn32_15": {
+      "rotulo": "(7) ÊLE É O QUE FORMOU O CORAÇÃO",
+      "texto": "Dêste texto deduzia S. Jerônimo que as nossas almas não propagadas umas das outras, as dos filhos das dos pais, mas criadas imediatamente por Deus cada uma de per si. — Pereira."
+    },
+    "fn32_17": {
+      "rotulo": "(8) NÃO SE SALVARÁ",
+      "texto": "Isto é, não se salvará a si, nem a quem o monta, nem a multidão, nem a fôrça da cavalaria poderá defender, ou pôr a salvo, e fora de todo o perigo ao que não tem a Deus em seu favor, nem conta com êle em tôdas as suas emprêsas. — P. Scio."
+    },
+    "fn32_20": {
+      "rotulo": "(9) A NOSSA ALMA ESPERA AO SENHOR",
+      "texto": "O sustinet da Vulgata no sentido de expectat, quer significar: que espera com paciência que o Senhor lhe assista, e o socorra. — P. Scio."
+    },
+    "fn32_22": {
+      "rotulo": "(10) DA MANEIRA QUE EM TI TEMOS ESPERADO",
+      "texto": "Daqui se colhe quão grande era a esperança de Davi, que por ela quer que o Senhor meça a sua misericórdia sôbre êle. — Teodoreto."
+    }
   }
 }

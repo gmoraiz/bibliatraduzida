@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-10.pdf",
+      "paginas": [
+        399,
+        402
+      ],
+      "sha256": "f1c5b577b51a01f23535e98f72c5c6d86c9f5b774fdc302d59dda0f6119ef0e9"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Alleluia."
+  },
+  "ultimo": {
+    "versiculo": 14,
+    "trecho": "lhe appropinqua. Alleluia."
+  },
+  "recorte_sha256": "addbd9858a5558237c59e52731ac15910b1c4ab0d9002f464c1aebd17e5e36a6",
+  "observacao": "No sumário só se lê «cous» da palavra final. Ver a fotografia e o cartão da leitura. Sugestão «cous[as.]» fundamentada no v. 5 e no sumário de 1950.",
+  "ocr_sha256": "d2c52b611008d7bad995bc6eec0cef5923a737339ba9d5ec9827f49083fdd9b9"
+}

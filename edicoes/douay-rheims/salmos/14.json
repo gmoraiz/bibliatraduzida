@@ -1,6 +1,6 @@
 {
   "num": 14,
-  "sumario": "Domine, quis habitabit. What kind of men shall dwell in the heavenly Sion.",
+  "sumario": "Domine, quis habitabit. <em>What kind of men shall dwell in the heavenly Sion.</em>",
   "versiculos": [
     {
       "n": 1,
@@ -16,7 +16,11 @@
     },
     {
       "n": 4,
-      "texto": "In his sight the malignant is brought to nothing: but he glorifieth them that fear the Lord. He that sweareth to his neighbour, and deceiveth not; 5 he that hath not put out his money to usury, nor taken bribes against the innocent: He that doth these things shall not be moved for ever. ​"
+      "texto": "In his sight the malignant is brought to nothing: but he glorifieth them that fear the Lord. He that sweareth to his neighbour, and deceiveth not;"
+    },
+    {
+      "n": 5,
+      "texto": "he that hath not put out his money to usury, nor taken bribes against the innocent: He that doth these things shall not be moved for ever."
     }
   ],
   "notas": {},

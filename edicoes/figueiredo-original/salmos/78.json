@@ -1,0 +1,90 @@
+{
+  "num": 78,
+  "sumario": "<em>Salmo Profetico, em que se expressão os lamentos dos Fiéis pelos damnos feitos á Synagoga, e ao seu Templo, e allegoricamente á Igreja Christã.</em>",
+  "versiculos": [
+    {
+      "n": 1,
+      "texto": "<sup data-nota=\"fn78_1\"><em>(a)</em></sup> Salmo de Asaf. O’ Deos, vierão as Nações á tua herança, contaminárão o teu santo Templo: tornárão a Jerusalem <sup data-nota=\"fn78_2\"><em>(b)</em></sup> como despensa de guardar frutas."
+    },
+    {
+      "n": 2,
+      "texto": "Derão os cadaveres dos teus servos para comida ás aves do Ceo: as carnes dos teus Santos aos animaes da terra."
+    },
+    {
+      "n": 3,
+      "texto": "Derramárão o sangue delles <sup data-nota=\"fn78_3\"><em>(c)</em></sup> como agua á roda de Jerusalem: e não havia quem lhes desse sepultura."
+    },
+    {
+      "n": 4,
+      "texto": "Temos chegado a ser o opprobrio de nossos vizinhos: o escarneo, e a mofa daquelles que estão em roda de nós."
+    },
+    {
+      "n": 5,
+      "texto": "Até quando, Senhor, te has de irar sem applacar-te: até quando se accenderá como fogo o teu zelo?"
+    },
+    {
+      "n": 6,
+      "texto": "<sup data-nota=\"fn78_4\"><em>(d)</em></sup> Derrama a tua ira sobre as Nações, que te não conhecem: e sobre os Reinos que não invocárão o teu Nome.",
+      "margem": "Jer. X. 25."
+    },
+    {
+      "n": 7,
+      "texto": "Porque elle tem devorado a Jacob: <sup data-nota=\"fn78_5\"><em>(e)</em></sup> e tem assolado a sua casa."
+    },
+    {
+      "n": 8,
+      "texto": "Não te lembres das nossas antigas maldades, anticipem-se logo as tuas misericordias: porque temos sido reduzidos a extrema miseria.",
+      "margem": "Isai. LXIV. 9."
+    },
+    {
+      "n": 9,
+      "texto": "Ajuda-nos, ó Deos, Salvador nosso: e pela gloria do teu Nome, Senhor, livra-nos: e perdôa os nossos peccados, por amor do teu Nome:"
+    },
+    {
+      "n": 10,
+      "texto": "Para que não digão talvez as Gentes: Onde está o Deos delles? e se divulgue tal blasfemia entre as Nações ante os nossos olhos. A vingança do sangue dos teus servos, que foi derramado:"
+    },
+    {
+      "n": 11,
+      "texto": "os gemidos dos que estão em cadêas cheguem á tua presença. Segundo a grandeza do teu braço, conserva os filhos dos que forão mortos."
+    },
+    {
+      "n": 12,
+      "texto": "E dá a nossos vizinhos <sup data-nota=\"fn78_6\"><em>(f)</em></sup> sete tantos no seio delles: <sup data-nota=\"fn78_7\"><em>(g)</em></sup> seja opprobrio dos mesmos aquillo, com que, Senhor, te improperavão."
+    },
+    {
+      "n": 13,
+      "texto": "Mas nós que somos Povo teu, e ovelhas de teu pasto, te glorificaremos para sempre: De geração em geração publicaremos o teu louvor."
+    }
+  ],
+  "notas": {
+    "fn78_1": {
+      "rotulo": "<em>(a) Salmo de Asaf.</em>",
+      "texto": "A opinião que parece mais bem fundada he a dos que crem que este Salmo allude á perseguição de Antioco no tempo dos Maccabeos: I. <em>Machab.</em> I. 23. e seg. II. <em>Machab.</em> VI. 1. e seg. pois aquelles successos forão o cumprimento do que estava profetizado neste Salmo. P. Scio."
+    },
+    "fn78_2": {
+      "rotulo": "<em>(b) Como despensa, &amp;c.</em>",
+      "texto": "O Hebreo tem: <em>Em montões de pedras.</em> <em>Miqueas</em> I. 6. A expressão da Vulgata he semelhante á de <em>Isaias</em> I. 8. onde fallando da desolação de Jerusalem, diz: <em>E ficará a filha de Sião, como choça em vinha, e como cabana em meloal.</em> P. Scio."
+    },
+    "fn78_3": {
+      "rotulo": "<em>(c) Como agua, &amp;c.</em>",
+      "texto": "Quer dizer: Em grande abundancia. Este verso allegou o Sagrado Escritor da <em>Hist. dos Maccab.</em> L. I. Cap. VII. 25. como pertencente a estes tempos. Nos tres primeiros seculos da Igreja Christã foi tal o número dos Martyres, e tanta a effusão de sangue Christão, que vem justa, e certa a expressão da Letra. Pereira."
+    },
+    "fn78_4": {
+      "rotulo": "<em>(d) Derrama a tua ira sobre as Nações, &amp;c.</em>",
+      "texto": "Este, e os seguintes versos traz tambem Jeremias no Capitulo X. E com este mesmo prova Santo Agostinho, ser a infidelidade dos idólatras hum peccado, que diante de Deos os torna réos de pena eterna. Pereira."
+    },
+    "fn78_5": {
+      "rotulo": "<em>(e) E tem assolado, &amp;c.</em>",
+      "texto": "O Caldeo interpreta a palavra <em>locum ejus</em> pelo <em>Templo de Jerusalem</em>. S. Jeronymo, a sua <em>formosura</em>, entendendo o Tabernaculo, e a Arca: o que tudo denota principalmente a Igreja Christã. P. Scio."
+    },
+    "fn78_6": {
+      "rotulo": "<em>(f) Sete tantos, &amp;c.</em>",
+      "texto": "Isto he: hum castigo muito maior, e que seja como sete vezes mais, do que elles nos fizerão padecer. O número determinado pelo indeterminado. Lançar no <em>seio delles</em>, significa em abundancia, e sem número. Em <em>Jeremias</em> XLIV. <em>Ezequiel</em> XXV. XXVI. e <em>Abdias</em>, se lê o modo com que Deos castigou aos que insultárão os Israelitas nas suas infelicidades. Calmet."
+    },
+    "fn78_7": {
+      "rotulo": "<em>(g) Seja opprobrio dos mesmos, &amp;c.</em>",
+      "texto": "Converte contra elles os improperios com que te tem insultado. Todas estas expressões se devem olhar mais como Profecias do que havia de succeder, do que como imprecações, que no estilo commum poderião mostrar desejo de vingança: o que já deixámos advertido em varios lugares. Pereira."
+    }
+  }
+}

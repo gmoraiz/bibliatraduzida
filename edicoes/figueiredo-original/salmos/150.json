@@ -1,0 +1,70 @@
+{
+  "num": 150,
+  "sumario": "<em>Que se ha de louvar o Senhor, porque só elle he digno de que se louve de todas as maneiras.</em>",
+  "versiculos": [
+    {
+      "n": 1,
+      "texto": "<sup data-nota=\"fn150_a\"><em>(a)</em></sup> Alleluia.<br>Louvai ao Senhor <sup data-nota=\"fn150_b\"><em>(b)</em></sup> no seu Santuario: louvai-o no firmamento da sua virtude."
+    },
+    {
+      "n": 2,
+      "texto": "Louvai-o nas Virtudes delle: louvai-o segundo a multidão da sua Grandeza."
+    },
+    {
+      "n": 3,
+      "texto": "Louvai-o ao som da trombeta: louvai-o com salterio, e cithara."
+    },
+    {
+      "n": 4,
+      "texto": "Louvai-o com adufe, <sup data-nota=\"fn150_c\"><em>(c)</em></sup> e frauta: louvai-o com cordas, <sup data-nota=\"fn150_d\"><em>(d)</em></sup> e orgão."
+    },
+    {
+      "n": 5,
+      "texto": "Louvai-o com cymbalos sonoros: louvai-o <sup data-nota=\"fn150_e\"><em>(e)</em></sup> com cymbalos de júbilo:"
+    },
+    {
+      "n": 6,
+      "texto": "<sup data-nota=\"fn150_f\"><em>(f)</em></sup> todo o espirito louve o Senhor. Alleluia."
+    }
+  ],
+  "notas": {
+    "fn150_a": {
+      "rotulo": "<em>(a) Alleluia.</em>",
+      "texto": "Segundo as allegorias d’Origenes, o ultimo Salmo por causa dos dez preceitos da Lei, tem dez vezes, <em>Louvai.</em> E por causa dos quatro Evangelhos, em que Deos deve ser louvado, tem as quatro cousas, em que elle nos exhorta a que louvem ao Senhor: a saber, no seu Santuario, no seu Throno, nos effeitos da sua Virtude, e na sua infinita Grandeza. Os oito Instrumentos Musicos, que aqui se nomêão, são significativos do dia oitavo, em que o Senhor resurgio; e da oitava idade, em que a Igreja tambem resuscitada em carne, ha de reinar com elle para sempre. Santo Agostinho tambem aqui allegoriza muito sobre o número de sincoenta. Pereira."
+    },
+    "fn150_b": {
+      "rotulo": "<em>(b) No seu Santuario, &c.</em>",
+      "texto": "<em>In sanctis</em> está no genero neutro, e corresponde ao Hebreo, onde se lê: <em>no Santo</em>, ou Santidade <em>delle</em>: isto he: ou no Ceo, que he como Santuario, e o Throno do seu poder: ou sobre a terra nos effeitos da sua Virtude . . . Outros explicão isto referindo o primeiro versiculo aos Espiritos celestiaes desta maneira: <em>Louvai ao Senhor, vós que estais no seu Santuario: Louvai-o os que estais no Firmamento, onde resplendece o seu poder</em>; e o segundo versiculo aos homens desta maneira: <em>Louvai-o</em>, Israelitas, nas provas <em>que faz vêr</em> da sua virtude omnipotente: <em>Louvai-o pelo grande numero de testemunhos que vos dá</em> de sua Grandeza infinita. Pereira."
+    },
+    "fn150_c": {
+      "rotulo": "<em>(c) E frauta.</em>",
+      "texto": "Assim de Carrieres, o que na Vulgata se diz, <em>& choro</em>. Onde o nome <em>chorus</em>, como já antes tinha advertido Duhamel, não se deve tomar por ajuntamento de cantores, mas por hum certo genero de dança. <em>Est tibiæ genus, non cœtus canentium.</em> E isto mesmo se colhe do que na Nota precedente ouvimos a Origines dos oito Instrumentos Musicos. Pereira."
+    },
+    "fn150_d": {
+      "rotulo": "<em>(d) E orgão.</em>",
+      "texto": "Já do seu tempo dizia Santo Agostinho, que o orgão, de que fallão os Salmos, não devia ser como o nosso orgão de folles. Calmet crê, que não era outra cousa mais, do que hum composto de flautas de cana pegadas com grude humas ás outras, que successivamente se corrião pelos beiços, e fazião hum som harmonioso. Nelle se póde ver a sua figura, como as dos mais Instrumentos Musicos, de que usárão os Antigos. Pereira"
+    },
+    "fn150_e": {
+      "rotulo": "<em>(e) Com cymbalos, &c.</em>",
+      "texto": "O Profeta exhortando aos Israelitas a cantar os louvores do Senhor com toda esta diversidade de instrumentos, nos adverte que o façamos de huma maneira muito mais santa; isto he, com todos os membros do nosso corpo, e com todas as potencias, e affectos da nossa alma. S. João Chrysostomo."
+    },
+    "fn150_f": {
+      "rotulo": "<em>(f) Todo o espirito, &c.</em>",
+      "texto": "Onde a Vulgata diz, <em>omnis spiritus</em>, tem S. Jeronymo, <em>[Om]ne quod spirat</em>, tudo o que tem fôlego. Pereira.",
+      "correcoes": [
+        {
+          "imagem": "/edicoes/figueiredo-original/salmos/150-nota-f.png",
+          "descricao": "Nota (f), com a primeira palavra falhada na expressão latina antes de «quod spirat».",
+          "local": "Original, tomo X, p. 399 (física 407), Sl 150:6, nota (f).",
+          "pdf": "/edicoes/figueiredo-original/salmos/150.pdf#page=3",
+          "explicacao": "Os traços da primeira metade da palavra falham. A formulação de Jerônimo sustenta a leitura proposta.",
+          "sugestao": "Om",
+          "fonte": {
+            "titulo": "Biblia Sacra Vulgata, Psalmi iuxta Hebraeos, 150:6.",
+            "url": "https://www.die-bibel.de/bibel/VUL/PSA.150"
+          }
+        }
+      ]
+    }
+  }
+}

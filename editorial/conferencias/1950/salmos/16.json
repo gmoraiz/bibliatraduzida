@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-05.pdf",
+      "paginas": [
+        50,
+        52
+      ],
+      "sha256": "44d5189a26a2f5236151235dbb0274f9b979e2c53841f489cfabb5d828ec2d21"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Oração de Davi."
+  },
+  "ultimo": {
+    "versiculo": 15,
+    "trecho": "quando aparecer a tua glória."
+  },
+  "recorte_sha256": "51998ac0e32aeb6c44d95d15d316a352cd86394939903b7386be971c7c699088",
+  "observacao": "Na p. 52 começa o Sl 17.",
+  "ocr_sha256": "94b94c90af844dcbbe54077df8d8fc4bc24816a183f57438a3ec15cbc3e32767"
+}

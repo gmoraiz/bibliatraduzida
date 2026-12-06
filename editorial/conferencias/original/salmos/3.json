@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-09.pdf",
+      "paginas": [
+        122,
+        124
+      ],
+      "sha256": "25dde1999caaa579062192ec625f9b0289e29c1e46203d14d15d2b5bb9fc4a5e"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Salmo de David,"
+  },
+  "ultimo": {
+    "versiculo": 9,
+    "trecho": "a tua benção."
+  },
+  "recorte_sha256": "7233e8d331e6a4667ff2ac69f27d62cd81fb84c5d7f553ae0360dbd16194c976",
+  "observacao": "Na p. 124 começam o sumário, o v. 1 e a nota (a) do salmo IV, depois do rodapé (d) do salmo III.",
+  "ocr_sha256": "919c24c7d7c96b6b741495366f511b519a9c5d636bb10782eaa6bb24fb801ea3"
+}

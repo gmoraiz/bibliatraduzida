@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-05.pdf",
+      "paginas": [
+        90,
+        93
+      ],
+      "sha256": "44d5189a26a2f5236151235dbb0274f9b979e2c53841f489cfabb5d828ec2d21"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Bem-aventurados aquêles"
+  },
+  "ultimo": {
+    "versiculo": 11,
+    "trecho": "no reto do coração."
+  },
+  "recorte_sha256": "9a7b3b88e267cbfab8a4f3efd2c3e3ac6fec00b990d37bf8f3f04ea18a855960",
+  "observacao": "O título “De Davi, Maskil.”, com chamada (1), está na p. 90; o versículo 1 começa na p. 91.",
+  "ocr_sha256": "639c94754b3366da15b85a06fa846d2ce0c8a1510b15a0d78badbdf2c980669e"
+}

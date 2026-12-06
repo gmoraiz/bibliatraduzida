@@ -1,6 +1,6 @@
 {
   "num": 66,
-  "sumario": "Deus misereatur. A prayer for the propagation of the church.",
+  "sumario": "Deus misereatur. <em>A prayer for the propagation of the church.</em>",
   "versiculos": [
     {
       "n": 1,
@@ -32,7 +32,7 @@
     },
     {
       "n": 8,
-      "texto": "May God bless us: and all the ends of the earth fear him. ​"
+      "texto": "May God bless us: and all the ends of the earth fear him."
     }
   ],
   "notas": {},

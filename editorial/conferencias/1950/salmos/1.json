@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-05.pdf",
+      "paginas": [
+        17,
+        18
+      ],
+      "sha256": "44d5189a26a2f5236151235dbb0274f9b979e2c53841f489cfabb5d828ec2d21"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Bem-aventurado o varão"
+  },
+  "ultimo": {
+    "versiculo": 6,
+    "trecho": "o caminho dos ímpios perecerá."
+  },
+  "recorte_sha256": "d1af3e2caaa10ba769d1e77f77b24a542833bfcd235db745faebb3b903ba6f9f",
+  "ocr_sha256": "080b4c18b96f7dbe668592798c62556002fbb1a3e64769f2a0ad089dc3baa924",
+  "observacao": "A introdução foi cotejada separadamente nas pp. 5–16 do volume V, do primeiro parágrafo até “mais santo e de mais sublime.”. O texto integral está no índice do livro."
+}

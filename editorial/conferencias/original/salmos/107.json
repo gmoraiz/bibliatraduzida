@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-10.pdf",
+      "paginas": [
+        217,
+        220
+      ],
+      "sha256": "f1c5b577b51a01f23535e98f72c5c6d86c9f5b774fdc302d59dda0f6119ef0e9"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "(a) Cantico de Salmo do mesmo David."
+  },
+  "ultimo": {
+    "versiculo": 14,
+    "trecho": "a hum nada os nossos inimigos."
+  },
+  "recorte_sha256": "01642c20621decd1375840488d1e4e560d40cca4dfbad5500d440cc4f32563cf",
+  "observacao": "Tomo X, páginas impressas 209–212. A nota (g) de 107,10 termina na página física 221 (impressa 213).",
+  "ocr_sha256": "0f02059435bcc03627297d16011ed407e8429fa03f6b30b1483c0186c3e5e719"
+}

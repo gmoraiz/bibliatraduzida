@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-09.pdf",
+      "paginas": [
+        156,
+        158
+      ],
+      "sha256": "25dde1999caaa579062192ec625f9b0289e29c1e46203d14d15d2b5bb9fc4a5e"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "(a) Para o fim para a oitava"
+  },
+  "ultimo": {
+    "versiculo": 9,
+    "trecho": "multiplicaste os filhos dos homens."
+  },
+  "recorte_sha256": "020a6a05c0dea1cea7f403fdcbf33d4343da2abe72958c42de757f41ea1e17fb",
+  "observacao": "A nota (c) continua após a virada na p. 158.",
+  "ocr_sha256": "1a8f4cf948ab12dff754c2023e184793fdecb6c6adaee7eccc2d3d0db4599d1c"
+}

@@ -1,10 +1,10 @@
 {
   "num": 146,
-  "sumario": "Salmo gratulatório. Deve louvar-se o Senhor, porque só êle é admirável.",
+  "sumario": "SALMO GRATULATÓRIO. DEVE LOUVAR-SE O SENHOR, PORQUE SÓ ÊLE É ADMIRÁVEL.",
   "versiculos": [
-    { "n": 1, "texto": "Aleluia.<br>Louvai ao Senhor, porque bom é o salmo: Agradável seja ao nosso Deus, e digno dêle o louvor.", "nota": "fn146_1" },
-    { "n": 2, "texto": "O Senhor que edifica a Jerusalém: Congregará as dispersões de Israel.", "nota": "fn146_2" },
-    { "n": 3, "texto": "O que sara aos atribulados de coração: E liga as suas fraturas.", "nota": "fn146_3" },
+    { "n": 1, "texto": "Aleluia. <sup data-nota=\"fn146_1\">(1)</sup><br>Louvai ao Senhor, porque bom é o salmo: Agradável seja ao nosso Deus, e digno dêle o louvor. <sup data-nota=\"fn146_1b\">(2)</sup>" },
+    { "n": 2, "texto": "O Senhor que edifica a Jerusalém: Congregará as dispersões de Israel. <sup data-nota=\"fn146_2\">(3)</sup>" },
+    { "n": 3, "texto": "O que sara aos atribulados de coração: E liga as suas fraturas. <sup data-nota=\"fn146_3\">(4)</sup>" },
     { "n": 4, "texto": "O que conta a multidão das estrêlas: E as chama a tôdas elas pelos seus nomes:" },
     { "n": 5, "texto": "Grande é nosso Senhor, e grande o seu poder: E a sua sabedoria não tem têrmo." },
     { "n": 6, "texto": "O Senhor é quem ampara aos humildes: E o que abate aos pecadores até à terra." },
@@ -16,16 +16,20 @@
   ],
   "notas": {
     "fn146_1": {
-      "rotulo": "Aleluia / Louvai",
-      "texto": "Êste salmo e os seguintes até ao salmo 150, são de Neemias ou ao menos da sua época, e tem por assunto agradecer a Deus o restabelecimento do povo judaico em Jerusalém. Não há no original divisão de estrofes. — LOUVAI — O hebreu diz: \"Louvai ao Senhor porque boa coisa é cantar salmos ao nosso Deus; porquanto um festivo hino lhe corresponde.\" E o sentido é: Louvai, ó israelitas, ao Senhor, porque muito útil vos será o cantar-lhe salmos, porém salmos que lhe sejam agradáveis, e que nasçam de corações abrasados no seu amor. Santo Agostinho diz: \"ouve como será agradável o nosso louvor ao Senhor, se se louva vivendo bem.\" — Pereira."
+      "rotulo": "(1)",
+      "texto": "Êste salmo e os seguintes até ao salmo 150, são de Neemias ou ao menos da sua época, e tem por assunto agradecer a Deus o restabelecimento do povo judaico em Jerusalém. Não há no original divisão de estrofes."
     },
     "fn146_2": {
-      "rotulo": "Edifica a Jerusalém",
-      "texto": "EDIFICA A JERUSALÉM — O Senhor reedificou Jerusalém revogando a proibição da sua restauração. AS DISPERSÕES DE ISRAEL — Hebraísmo por Israel disperso."
+      "rotulo": "(3) EDIFICA A JERUSALÉM",
+      "texto": "O Senhor reedificou Jerusalém revogando a proibição da sua restauração. AS DISPERSÕES DE ISRAEL — Hebraísmo por Israel disperso."
     },
     "fn146_3": {
-      "rotulo": "E liga as suas fraturas",
-      "texto": "E LIGA AS SUAS FRATURAS — O hebreu diz: \"O que ata as dores dêles,\" as suas feridas dolorosas. O efeito pela causa. — Pereira."
+      "rotulo": "(4) E LIGA AS SUAS FRATURAS",
+      "texto": "O hebreu diz: “O que ata as dores dêles,” as suas feridas dolorosas. O efeito pela causa. — Pereira."
+    },
+    "fn146_1b": {
+      "rotulo": "(2) LOUVAI",
+      "texto": "O hebreu diz: “Louvai ao Senhor porque boa coisa é cantar salmos ao nosso Deus; porquanto um festivo hino lhe corresponde.” E o sentido é: Louvai, ó israelitas, ao Senhor, porque muito útil vos será o cantar-lhe salmos, porém salmos que lhe sejam agradáveis, e que nasçam de corações abrasados no seu amor. Santo Agostinho diz: “ouve como será agradável o nosso louvor ao Senhor, se se louva vivendo bem.” — Pereira."
     }
   }
 }

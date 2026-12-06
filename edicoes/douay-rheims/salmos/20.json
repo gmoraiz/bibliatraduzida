@@ -1,6 +1,6 @@
 {
   "num": 20,
-  "sumario": "Domine, in virtute. Praise to God for Christ’s exaltation after his passion.",
+  "sumario": "Domine, in virtute. <em>Praise to God for Christ’s exaltation after his passion.</em>",
   "versiculos": [
     {
       "n": 1,
@@ -52,8 +52,7 @@
     },
     {
       "n": 13,
-      "texto": "For thou shalt make them turn their back: in thy remnants thou shalt prepare their face.",
-      "nota": "fn20_16"
+      "texto": "For thou shalt make them turn their back: in thy remnants thou shalt prepare their face.<sup data-nota=\"fn20_16\">[16]</sup>"
     },
     {
       "n": 14,
@@ -63,7 +62,7 @@
   "notas": {
     "fn20_16": {
       "rotulo": "Nota 16",
-      "texto": "In thy remnants thou shalt prepare their face. Or thou shalt set thy remnants against their faces. That is, thou shalt make them see what punishments remain for them hereafter from thy justice. Instead of remnants, St. Jerome renders it funes, that is, cords or strings, viz., of the bow of divine justice, from which God directs his arrows against the faces of his enemies."
+      "texto": "<em>In thy remnants thou shalt prepare their face.</em> Or thou shalt set thy remnants against their faces. That is, thou shalt make them see what punishments remain for them hereafter from thy justice. Instead of remnants, St. Jerome renders it funes, that is, cords or strings, viz., of the bow of divine justice, from which God directs his arrows against the faces of his enemies."
     }
   },
   "link": "https://en.wikisource.org/wiki/Bible_(Douay-Rheims,_Challoner)/Psalms#PSALM_20"

@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-10.pdf",
+      "paginas": [
+        93,
+        94
+      ],
+      "sha256": "f1c5b577b51a01f23535e98f72c5c6d86c9f5b774fdc302d59dda0f6119ef0e9"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "(a) Salmo de Asaf."
+  },
+  "ultimo": {
+    "versiculo": 8,
+    "trecho": "em todas as Gentes."
+  },
+  "recorte_sha256": "c684b9218901f205bcec740bf70a75075434ca61e990dbf3651474a67cef81e5",
+  "observacao": "Tomo X, páginas impressas 85–86. A nota (d) de 81,8 termina na página física 95 (impressa 87).",
+  "ocr_sha256": "9a4cac97361bc6f7747c8edd531d7141688476f9894bb8091a4deddac76db7ce"
+}

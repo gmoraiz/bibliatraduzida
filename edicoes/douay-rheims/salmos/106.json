@@ -1,7 +1,11 @@
 {
   "num": 106,
-  "sumario": "Confitemini Domino. All are invited to give thanks to God for his perpetual providence over men. Alleluia. Give glory to the Lord, for he is good: for his mercy endureth for ever.",
+  "sumario": "Confitemini Domino. <em>All are invited to give thanks to God for his perpetual providence over men.</em> Alleluia.",
   "versiculos": [
+    {
+      "n": 1,
+      "texto": "Give glory to the Lord, for he is good: for his mercy endureth for ever."
+    },
     {
       "n": 2,
       "texto": "Let them say so that have been redeemed by the Lord, whom he hath redeemed from the hand of the enemy: and gathered out of the countries."
@@ -168,7 +172,7 @@
     },
     {
       "n": 43,
-      "texto": "Who is wise, and will keep these things: and will understand the mercies of the Lord? ​"
+      "texto": "Who is wise, and will keep these things: and will understand the mercies of the Lord?"
     }
   ],
   "notas": {},

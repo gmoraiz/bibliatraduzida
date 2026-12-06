@@ -1,0 +1,36 @@
+{
+  "num": 130,
+  "sumario": "<em>David pôem a Deos por testemunha de que o seu coração estava livre da ambição que lhe imputavão.</em>",
+  "versiculos": [
+    {
+      "n": 1,
+      "texto": "<sup data-nota=\"fn130_a\"><em>(a)</em></sup> Cantico gradual de David.<br>Senhor, o meu coração não se ensoberbecêo: nem os meus olhos se elevárão.<br>Não andei em grandezas, nem em magnificencias sobre a minha sorte."
+    },
+    {
+      "n": 2,
+      "texto": "<sup data-nota=\"fn130_b\"><em>(b)</em></sup> Se eu não tinha sentimentos humildes: e pelo contrario elevei o meu coração:<br><sup data-nota=\"fn130_c\"><em>(c)</em></sup> Como o menino apartado já do peito da mãi está em seus braços, assim seja o galardão na minha alma."
+    },
+    {
+      "n": 3,
+      "texto": "<sup data-nota=\"fn130_d\"><em>(d)</em></sup> Espere Israel no Senhor des d’agora e para sempre."
+    }
+  ],
+  "notas": {
+    "fn130_a": {
+      "rotulo": "<em>(a) Cantico gradual, &c.</em>",
+      "texto": "Parece que David compôz este Salmo para justificar o seu procedimento dos cargos que lhe fazião os Cortezãos de Saul, attribuindo o seu designio a intenções ambiciosas sobre o Reino. Saci."
+    },
+    "fn130_b": {
+      "rotulo": "<em>(b) Se eu não tinha sentimentos, &c.</em>",
+      "texto": "A expressão do Hebreo, he como huma formula de juramento assertorio, que affirma com mais certeza. Na verdade sentia eu humildemente, &c. P. Scio."
+    },
+    "fn130_c": {
+      "rotulo": "<em>(c) Como o menino, &c.</em>",
+      "texto": "Quer dizer: a minha alma se veja reduzida á afflição, e pena que sente hum menino quando o apartão do peito de sua mãi. Pereira."
+    },
+    "fn130_d": {
+      "rotulo": "<em>(d) Espere Israel, &c.</em>",
+      "texto": "Siga Israel o meu exemplo, e espere, que se obedecer humilde á voz do Senhor, nunca se apartará delle a sua protecção. <em>Até que cheguemos á eternidade, esperemos no nosso Deos</em>. Santo Agostinho."
+    }
+  }
+}

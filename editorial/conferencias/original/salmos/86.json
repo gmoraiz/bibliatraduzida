@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-10.pdf",
+      "paginas": [
+        111,
+        113
+      ],
+      "sha256": "f1c5b577b51a01f23535e98f72c5c6d86c9f5b774fdc302d59dda0f6119ef0e9"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "(a) Para os filhos de Coré,"
+  },
+  "ultimo": {
+    "versiculo": 7,
+    "trecho": "he dentro de ti."
+  },
+  "recorte_sha256": "995091fb3e229b6527a8ee8ad4d62ae35602c166465de7cfd8cb0d7330020daa",
+  "observacao": "Tomo X, páginas impressas 103–105.",
+  "ocr_sha256": "20df7e20f17ee993370440371d4e1bb90c3f52fe59f59e612ddaeb83237cad4b"
+}

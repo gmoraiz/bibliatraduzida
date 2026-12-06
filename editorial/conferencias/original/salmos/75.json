@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-10.pdf",
+      "paginas": [
+        55,
+        58
+      ],
+      "sha256": "f1c5b577b51a01f23535e98f72c5c6d86c9f5b774fdc302d59dda0f6119ef0e9"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Para o fim, para louvar, Salmo de Asaf,"
+  },
+  "ultimo": {
+    "versiculo": 13,
+    "trecho": "ao que he terrivel aos Reis da terra."
+  },
+  "recorte_sha256": "172cf54129085570752d3d1bdde876596fa08d8b1e19d34c303a4565e1b33995",
+  "observacao": "Tomo X, pp. impressas 47–50. A p. 50 contém o fim do v. 12, o v. 13 e a nota (g).",
+  "ocr_sha256": "ef094213b97484b33f42f628907ee6fff8dd73111b4421220394a9282852ea03"
+}

@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-09.pdf",
+      "paginas": [
+        231,
+        234
+      ],
+      "sha256": "25dde1999caaa579062192ec625f9b0289e29c1e46203d14d15d2b5bb9fc4a5e"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "(a) Na consummação do Tabernaculo."
+  },
+  "ultimo": {
+    "versiculo": 11,
+    "trecho": "o Senhor bemdirá ao seu Povo em paz."
+  },
+  "recorte_sha256": "656c60b745a523de40f2f141501526b2fd359ebea55b295ea4ecc759b46fa558",
+  "observacao": "O título não numerado antecede o número 1.",
+  "ocr_sha256": "f8b4055c79a210c0d3890118e509300dd18bb5b2e60cc8fff0436e01e32cf0f9"
+}

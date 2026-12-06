@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-05.pdf",
+      "paginas": [
+        84,
+        86
+      ],
+      "sha256": "44d5189a26a2f5236151235dbb0274f9b979e2c53841f489cfabb5d828ec2d21"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Na dedicação da casa de Davi."
+  },
+  "ultimo": {
+    "versiculo": 13,
+    "trecho": "eu te louvarei eternamente."
+  },
+  "recorte_sha256": "892bddb391eb6e041de5d0f0acd9e9121671c37d28b944e5e22f2010d1f35ace",
+  "observacao": "“Salmo ou Cântico de Davi.” precede o versículo 1.",
+  "ocr_sha256": "b0180486acf21a05c25fe08e293d17e262ec579ddb081f3de1f4570fc14a76c7"
+}

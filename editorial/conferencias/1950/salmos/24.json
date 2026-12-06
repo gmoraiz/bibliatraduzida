@@ -1,0 +1,22 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-05.pdf",
+      "paginas": [
+        73,
+        76
+      ],
+      "sha256": "44d5189a26a2f5236151235dbb0274f9b979e2c53841f489cfabb5d828ec2d21"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Ao regente do côro, salmo de Davi."
+  },
+  "ultimo": {
+    "versiculo": 22,
+    "trecho": "de tôdas as suas tribulações."
+  },
+  "recorte_sha256": "af52e9a7211ca40dacabc17f3149cd82aa7a15db009e7f38dd0b8b8afefd9d00",
+  "ocr_sha256": "786951626a88c29fe4e339b5ef3e96be76f0e95735ff73fd9ef367cdbc45de46"
+}

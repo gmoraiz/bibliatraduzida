@@ -1,6 +1,6 @@
 {
   "num": 122,
-  "sumario": "Ad te levavi. A prayer in affliction, with confidence in God. A gradual canticle.",
+  "sumario": "Ad te levavi. <em>A prayer in affliction, with confidence in God.</em> A gradual canticle.",
   "versiculos": [
     {
       "n": 1,
@@ -16,7 +16,7 @@
     },
     {
       "n": 4,
-      "texto": "For our soul is greatly filled: we are a reproach to the rich, and contempt to the proud. ​"
+      "texto": "For our soul is greatly filled: we are a reproach to the rich, and contempt to the proud."
     }
   ],
   "notas": {},

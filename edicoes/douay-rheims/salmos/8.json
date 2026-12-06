@@ -1,11 +1,10 @@
 {
   "num": 8,
-  "sumario": "Domine, Dominus noster. God is wonderful in his works; especially in mankind, singularly exalted by the incarnation of Christ.",
+  "sumario": "Domine, Dominus noster. <em>God is wonderful in his works; especially in mankind, singularly exalted by the incarnation of Christ.</em>",
   "versiculos": [
     {
       "n": 1,
-      "texto": "Unto the end, for the presses: a psalm of David.",
-      "nota": "fn8_10"
+      "texto": "Unto the end, for the presses<sup data-nota=\"fn8_10\">[10]</sup>: a psalm of David."
     },
     {
       "n": 2,
@@ -47,7 +46,7 @@
   "notas": {
     "fn8_10": {
       "rotulo": "Nota 10",
-      "texto": "The presses. In Hebrew, Gittith, supposed to be a musical instrument."
+      "texto": "<em>The presses</em>. In Hebrew, Gittith, supposed to be a musical instrument."
     }
   },
   "link": "https://en.wikisource.org/wiki/Bible_(Douay-Rheims,_Challoner)/Psalms#PSALM_8"

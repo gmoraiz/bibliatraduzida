@@ -1,0 +1,22 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-05.pdf",
+      "paginas": [
+        86,
+        90
+      ],
+      "sha256": "44d5189a26a2f5236151235dbb0274f9b979e2c53841f489cfabb5d828ec2d21"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Ao regente do côro, salmo de Davi."
+  },
+  "ultimo": {
+    "versiculo": 25,
+    "trecho": "que esperais no Senhor."
+  },
+  "recorte_sha256": "378ccf641b1887dd5e04e12414a96561db080e9639a2f3e8037e90665f9864f5",
+  "ocr_sha256": "5333f710137d2065945ab51fb43974230f5f180f8d9eb69843ad91a45d1402c8"
+}

@@ -1,10 +1,14 @@
 {
   "num": 24,
-  "sumario": "Ad te, Domine, levavi. A prayer for grace, mercy, and protection against our enemies.",
+  "sumario": "Ad te, Domine, levavi. <em>A prayer for grace, mercy, and protection against our enemies.</em>",
   "versiculos": [
     {
       "n": 1,
-      "texto": "Unto the end, a psalm for David. TO thee, O Lord, have I lifted up my soul.2 In thee, O my God, I put my trust; let me not be ashamed."
+      "texto": "Unto the end, a psalm for David. TO thee, O Lord, have I lifted up my soul."
+    },
+    {
+      "n": 2,
+      "texto": "In thee, O my God, I put my trust; let me not be ashamed."
     },
     {
       "n": 3,

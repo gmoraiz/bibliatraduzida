@@ -1,0 +1,22 @@
+{
+  "fontes": [
+    {
+      "volume": "at-10.pdf",
+      "paginas": [
+        367,
+        370
+      ],
+      "sha256": "f1c5b577b51a01f23535e98f72c5c6d86c9f5b774fdc302d59dda0f6119ef0e9"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Para o fim,"
+  },
+  "ultimo": {
+    "versiculo": 14,
+    "trecho": "habitarão em a tua presença."
+  },
+  "recorte_sha256": "1dde44a2d522d118418a81eab92593a5d2414ed6e809753d117f21aa963f0665",
+  "ocr_sha256": "ad7303666417991b182570a411add3a111ab99add2b46f3801d8e1b262d4367d"
+}

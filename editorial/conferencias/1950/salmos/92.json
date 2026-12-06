@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-05.pdf",
+      "paginas": [
+        256,
+        257
+      ],
+      "sha256": "44d5189a26a2f5236151235dbb0274f9b979e2c53841f489cfabb5d828ec2d21"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "O Senhor reinou"
+  },
+  "ultimo": {
+    "versiculo": 5,
+    "trecho": "por diuturnidade de dias."
+  },
+  "recorte_sha256": "a9d3b8b615b3a59bd0471272b589f79d0a49a5468b1629ed09bca05258f20ae1",
+  "observacao": "A página 256 contém também o final do Salmo 91. A página 257 contém também o início do Salmo 93.",
+  "ocr_sha256": "b82a766c63df69fd4b57b992700d2cbb64a5389ed0b33c4c20c2deb6a8fdebe9"
+}

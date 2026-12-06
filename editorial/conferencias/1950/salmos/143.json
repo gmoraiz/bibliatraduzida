@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-05.pdf",
+      "paginas": [
+        366,
+        368
+      ],
+      "sha256": "44d5189a26a2f5236151235dbb0274f9b979e2c53841f489cfabb5d828ec2d21"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Contra Golias."
+  },
+  "ultimo": {
+    "versiculo": 15,
+    "trecho": "que tem ao Senhor por seu Deus."
+  },
+  "recorte_sha256": "88363be5fdeac1bf4e5c2f2dc6b183a7cb3baf9c929a6e473c596c14e00ec113",
+  "observacao": "A página 366 é compartilhada com o Salmo 142.",
+  "ocr_sha256": "10607ab683b6d5797f2ed35ba2627d43c329100f11c2d6f12f662ddcc0ddfcea"
+}

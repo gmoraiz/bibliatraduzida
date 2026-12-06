@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-05.pdf",
+      "paginas": [
+        178,
+        179
+      ],
+      "sha256": "44d5189a26a2f5236151235dbb0274f9b979e2c53841f489cfabb5d828ec2d21"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Salmo de Davi."
+  },
+  "ultimo": {
+    "versiculo": 11,
+    "trecho": "e serão louvados todos os retos de coração."
+  },
+  "recorte_sha256": "72705f469f5f5b7cd26378a7360be5297c89a1c05f25989d62cf02391a3986cf",
+  "observacao": "A página 178 traz o final do Salmo 62 antes do sumário, da epígrafe e do versículo 1 do Salmo 63. A página 179 contém o versículo 11 completo e o final da nota (5).",
+  "ocr_sha256": "d6bd54797a4d3b7830e83a3e47d09d9b50d2edd4235de51a696d872e75a975d6"
+}

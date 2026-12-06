@@ -1,0 +1,92 @@
+{
+  "num": 16,
+  "sumario": "<em>Salmo moral em que David pede a Deos o livre das traições, e crueldades de seus inimigos: recommenda a bondade, e paciencia de Deos.</em>",
+  "versiculos": [
+    {
+      "n": 1,
+      "texto": "<sup data-nota=\"fn16_a\"><em>(a)</em></sup> Oração de David.<br>Ouve, Senhor, a minha justiça: attende ao meu humilde rogo.<br>Chegue aos teus ouvidos a oração que te faço, não com labios enganosos."
+    },
+    {
+      "n": 2,
+      "texto": "Do teu rosto saia o meu juizo: vejão teus olhos a equidade."
+    },
+    {
+      "n": 3,
+      "texto": "Provaste o meu coração, e o visitaste de noite: no fogo me examinaste, e não se achou em mim a iniquidade."
+    },
+    {
+      "n": 4,
+      "texto": "Para que a minha boca não falle as obras dos homens: por amor ás palavras de teus labios <sup data-nota=\"fn16_b\"><em>(b)</em></sup> tenho guardado caminhos penosos."
+    },
+    {
+      "n": 5,
+      "texto": "Firma os meus passos nas tuas varedas: <sup data-nota=\"fn16_c\"><em>(c)</em></sup> para que os meus pés não vacillem."
+    },
+    {
+      "n": 6,
+      "texto": "Eu clamei, porque tu me tens ouvido, ó Deos: inclina para mim a tua orelha, e ouve as minhas palavras."
+    },
+    {
+      "n": 7,
+      "texto": "Faze que sejão maravilhosas as tuas misericordias, tu que salvas aos que esperão em ti."
+    },
+    {
+      "n": 8,
+      "texto": "Guarda-me dos que resistem á tua direita, como á menina do olho.<br>Debaixo da sombra das tuas azas defende-me:"
+    },
+    {
+      "n": 9,
+      "texto": "da face dos ímpios que me affligírão.<br>Os meus inimigos cercárão a minha alma,"
+    },
+    {
+      "n": 10,
+      "texto": "cerrárão as suas entranhas: a sua boca fallou com soberba."
+    },
+    {
+      "n": 11,
+      "texto": "Depois. de me terem lançado fóra me cercão agora: e resolvêrão abaixar os seus olhos para a terra."
+    },
+    {
+      "n": 12,
+      "texto": "Elles me recebêrão como o leão preparado á preza: e como hum cachorro do leão, que habita nos lugares occultos."
+    },
+    {
+      "n": 13,
+      "texto": "Levanta-te, Senhor, vem antes delle, e prostra-o: <sup data-nota=\"fn16_d\"><em>(d)</em></sup> livra a minha alma do ímpio, tua espada,"
+    },
+    {
+      "n": 14,
+      "texto": "dos inimigos da tua dextra.<br><sup data-nota=\"fn16_e\"><em>(e)</em></sup> Separa-os, Senhor, em vida delles, dos que são poucos sobre a terra: de tuas cousas escondidos se tem repleto o seu ventre.<br>Fartárão-se de filhos: e deixárão suas sobras <sup data-nota=\"fn16_f\"><em>(f)</em></sup> aos seus pequeninos."
+    },
+    {
+      "n": 15,
+      "texto": "Mas eu com justiça comparecerei na tua presença: saciar-me-hei quando apparecer a tua gloria."
+    }
+  ],
+  "notas": {
+    "fn16_a": {
+      "rotulo": "(a)",
+      "texto": "<em>Oração de David.</em> Este Salmo contém a oração que fez David a Deos no tempo da cruel perseguição que padecia pela inveja, e pelo odio de Saul; e figura a oração que fez Jesu Christo ao seu Eterno Padre por si, e pelos seus escolhidos, como Cabeça da Igreja. P. Scio."
+    },
+    "fn16_b": {
+      "rotulo": "(b)",
+      "texto": "<em>Tenho guardado caminhos penosos.</em> Bossuet interpreta os caminhos estreitos, que são os que guião para a vida eterna. <em>Matth. VII.</em> 14. Pereira."
+    },
+    "fn16_c": {
+      "rotulo": "(c)",
+      "texto": "<em>Para que os meus pés não vacillem.</em> Palavras de hum homem que sabe, que não póde fazer o bem, nem perseverar nelle sem o socorro da divina graça. Pereira."
+    },
+    "fn16_d": {
+      "rotulo": "(d)",
+      "texto": "<em>Livra a minha alma do ímpio, &c.</em> Do ímpio que he a tua espada, accrescenta na sua Versão S. Jeronymo. <em>Ab impio qui est gladius tuus.</em> Porque do ímpio usa Deos como de instrumento para castigar. Bossuet."
+    },
+    "fn16_e": {
+      "rotulo": "(e)",
+      "texto": "<em>Separa-os, Senhor, &c.</em> A Igreja quer, segundo a Parabola, que lemos em S. Mattheus, XIII. 25. que ainda nesta vida se separe o joio do trigo, os máos dos bons, ou dos escolhidos, que são poucos. Mas debalde o quer: porque eis-aqui a divina resposta que lemos no mesmo Cap. XIII. v. 30. <em>Sinite utrosque crescere usque ad messem</em>: Deixai que cresção huns e outros até o tempo da messe. S. Jeronymo."
+    },
+    "fn16_f": {
+      "rotulo": "(f)",
+      "texto": "<em>Aos seus pequeninos.</em> Em lugar do que a Vulgata diz, <em>parvulis suis</em>, aos seus pequeninos, tem S. Jeronymo <em>parvulis eorum</em>, aos pequeninos delles, isto he, aos netos. Bossuet."
+    }
+  }
+}

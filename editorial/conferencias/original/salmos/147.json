@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-10.pdf",
+      "paginas": [
+        396,
+        398
+      ],
+      "sha256": "f1c5b577b51a01f23535e98f72c5c6d86c9f5b774fdc302d59dda0f6119ef0e9"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 12,
+    "trecho": "Louva, ó Jerusalem,"
+  },
+  "ultimo": {
+    "versiculo": 20,
+    "trecho": "os seus juizos. Alleluia."
+  },
+  "recorte_sha256": "1e23c897d44cfedaeb4f7dca487d3b2aca5e44e59c929a2e190614de03200d44",
+  "observacao": "A numeração do impresso continua a do salmo anterior, de 12 a 20, após a epígrafe sem número. Tomo X, página impressa 388 (física 396). A letra entre «en» e «ender» conserva apenas um ponto de tinta. A nota correspondente de 1950 tem a redação «o que dá a entender que os hebreus». A leitura publicada é «en[t]ender».",
+  "ocr_sha256": "5d5fd193a4c580d7bf8e7e52d56e5d10c36403790a80e57adb72db7892847857"
+}

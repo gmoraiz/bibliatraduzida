@@ -1,6 +1,6 @@
 {
   "num": 25,
-  "sumario": "Judica me, Domine. David’s prayer to God in his distress, to be delivered, that he may come to worship him in his tabernacle.",
+  "sumario": "Judica me, Domine. <em>David’s prayer to God in his distress, to be delivered, that he may come to worship him in his tabernacle.</em>",
   "versiculos": [
     {
       "n": 1,
@@ -48,7 +48,7 @@
     },
     {
       "n": 12,
-      "texto": "My foot hath stood in the direct way: in the churches I will bless thee, O Lord. ​"
+      "texto": "My foot hath stood in the direct way: in the churches I will bless thee, O Lord."
     }
   ],
   "notas": {},

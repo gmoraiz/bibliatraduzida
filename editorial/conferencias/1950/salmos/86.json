@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-05.pdf",
+      "paginas": [
+        241,
+        243
+      ],
+      "sha256": "44d5189a26a2f5236151235dbb0274f9b979e2c53841f489cfabb5d828ec2d21"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Salmo dos filhos de Coré."
+  },
+  "ultimo": {
+    "versiculo": 7,
+    "trecho": "os que habitam em ti. (7)"
+  },
+  "recorte_sha256": "9b63455e798e70c70168d17b1bb9cefceb1f2d70ec6e6754def54c36a722ac46",
+  "observacao": "A página 241 contém também o final do Salmo 85. A página 243 contém também o início do Salmo 87.",
+  "ocr_sha256": "4794c10258dc382b9534ef6e09448e3b2202a00708d22e1a769a86583b851b18"
+}

@@ -1,0 +1,22 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-05.pdf",
+      "paginas": [
+        72,
+        73
+      ],
+      "sha256": "44d5189a26a2f5236151235dbb0274f9b979e2c53841f489cfabb5d828ec2d21"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Para o primeiro dia da semana"
+  },
+  "ultimo": {
+    "versiculo": 10,
+    "trecho": "êsse é o rei da glória."
+  },
+  "recorte_sha256": "f03315288c27e8bd191d9556d34415ec9ae658136f79cfd53378b3d8bb9a75e7",
+  "ocr_sha256": "bfdc8b4bb2317d06fde7cbc25c64769e0a21491093e8f0f03769e90f94be0dda"
+}

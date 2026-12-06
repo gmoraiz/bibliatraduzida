@@ -1,6 +1,6 @@
 {
   "num": 21,
-  "sumario": "Deus Deus meus. Christ’s passion: and the conversion of the Gentiles.",
+  "sumario": "Deus Deus meus. <em>Christ’s passion: and the conversion of the Gentiles.</em>",
   "versiculos": [
     {
       "n": 1,
@@ -8,8 +8,7 @@
     },
     {
       "n": 2,
-      "texto": "O God my God, look upon me: why hast thou forsaken me? Far from my salvation are the words of my sins.",
-      "nota": "fn21_17"
+      "texto": "O God my God, look upon me: why hast thou forsaken me? Far from my salvation are the words of my sins.<sup data-nota=\"fn21_17\">[17]</sup>"
     },
     {
       "n": 3,
@@ -129,13 +128,13 @@
     },
     {
       "n": 32,
-      "texto": "There shall be declared to the Lord a generation to come: and the heavens shall shew forth his justice to a people that shall be born, which the Lord hath made. ​"
+      "texto": "There shall be declared to the Lord a generation to come: and the heavens shall shew forth his justice to a people that shall be born, which the Lord hath made."
     }
   ],
   "notas": {
     "fn21_17": {
       "rotulo": "Nota 17",
-      "texto": "The words of my sins. That is, the sins of the world, which I have taken upon myself, cry out against me, and are the cause of all my sufferings."
+      "texto": "<em>The words of my sins.</em> That is, the sins of the world, which I have taken upon myself, cry out against me, and are the cause of all my sufferings."
     }
   },
   "link": "https://en.wikisource.org/wiki/Bible_(Douay-Rheims,_Challoner)/Psalms#PSALM_21"

@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-10.pdf",
+      "paginas": [
+        103,
+        106
+      ],
+      "sha256": "f1c5b577b51a01f23535e98f72c5c6d86c9f5b774fdc302d59dda0f6119ef0e9"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Para o fim,"
+  },
+  "ultimo": {
+    "versiculo": 14,
+    "trecho": "no caminho os seus passos."
+  },
+  "recorte_sha256": "cab1397779b1c8a86651fde2d0154430bc5d25520b9dd76dae150cd87cff5002",
+  "observacao": "Tomo X, páginas impressas 95–98.",
+  "ocr_sha256": "deeeacaf8f5f5b5df11f4c0fcedae7182a9f81d19e7deed9347c970d21a24f85"
+}

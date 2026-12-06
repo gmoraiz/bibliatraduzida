@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-10.pdf",
+      "paginas": [
+        45,
+        51
+      ],
+      "sha256": "f1c5b577b51a01f23535e98f72c5c6d86c9f5b774fdc302d59dda0f6119ef0e9"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "(a) De intelligencia de Asaf."
+  },
+  "ultimo": {
+    "versiculo": 23,
+    "trecho": "que te aborrecem, sobe continuamente."
+  },
+  "recorte_sha256": "c405245a7d073906d11bc38b336040547a328142f1f3c8805d8f6ea38f93499b",
+  "observacao": "Tomo X, páginas impressas 37–43. O Salmo 72 termina na primeira página.",
+  "ocr_sha256": "094e86e19d36330208901f47c7bbcfc2353b282a489a712e8cb67ea2629f5b00"
+}

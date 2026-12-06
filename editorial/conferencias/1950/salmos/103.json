@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-05.pdf",
+      "paginas": [
+        276,
+        280
+      ],
+      "sha256": "44d5189a26a2f5236151235dbb0274f9b979e2c53841f489cfabb5d828ec2d21"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Do mesmo Davi."
+  },
+  "ultimo": {
+    "versiculo": 35,
+    "trecho": "Bendiz, ó alma minha, ao Senhor."
+  },
+  "recorte_sha256": "b941783a8036cc166bcb15e3fc14a8c9ba5830cddc7c2bd5ba9530dd83cde690",
+  "observacao": "A página 276 contém também o final do Salmo 102. A página 280 contém também o início do Salmo 104.",
+  "ocr_sha256": "569aae61724bcd256d8dee79436985c15675633b4d40f36b363df392c2f62798"
+}

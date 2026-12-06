@@ -1,6 +1,6 @@
 {
   "num": 33,
-  "sumario": "Benedicam Dominum. An exhortation to the praise, and service of God.",
+  "sumario": "Benedicam Dominum. <em>An exhortation to the praise, and service of God.</em>",
   "versiculos": [
     {
       "n": 1,
@@ -92,7 +92,7 @@
     },
     {
       "n": 23,
-      "texto": "The Lord will redeem the souls of his servants: and none of them that trust in him shall offend. ​"
+      "texto": "The Lord will redeem the souls of his servants: and none of them that trust in him shall offend."
     }
   ],
   "notas": {},

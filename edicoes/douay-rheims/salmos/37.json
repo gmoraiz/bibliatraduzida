@@ -1,6 +1,6 @@
 {
   "num": 37,
-  "sumario": "Domine, ne in furore. A prayer of a penitent for the remission of his sins. The third penitential psalm.",
+  "sumario": "Domine, ne in furore. <em>A prayer of a penitent for the remission of his sins. The third penitential psalm.</em>",
   "versiculos": [
     {
       "n": 1,
@@ -92,7 +92,7 @@
     },
     {
       "n": 23,
-      "texto": "Attend unto my help, O Lord, the God of my salvation. ​"
+      "texto": "Attend unto my help, O Lord, the God of my salvation."
     }
   ],
   "notas": {},

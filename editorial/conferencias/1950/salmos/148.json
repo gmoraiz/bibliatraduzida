@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-05.pdf",
+      "paginas": [
+        375,
+        377
+      ],
+      "sha256": "44d5189a26a2f5236151235dbb0274f9b979e2c53841f489cfabb5d828ec2d21"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Aleluia."
+  },
+  "ultimo": {
+    "versiculo": 14,
+    "trecho": "o povo que se lhe aproxima. Aleluia."
+  },
+  "recorte_sha256": "91fbbd1aee8e034f8809aed2e9c51c76d9c084ad8c654309bdac1baab8644a80",
+  "observacao": "A página 375 é compartilhada com o Salmo 147. A página 377 é compartilhada com o Salmo 149.",
+  "ocr_sha256": "a4ef3be05ee72131aee8eed7b262e4be2d8d59b9c0e72752ffe17df19c31f888"
+}

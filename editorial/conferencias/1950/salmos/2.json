@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-05.pdf",
+      "paginas": [
+        19,
+        21
+      ],
+      "sha256": "44d5189a26a2f5236151235dbb0274f9b979e2c53841f489cfabb5d828ec2d21"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Por que se embraveceram as nações"
+  },
+  "ultimo": {
+    "versiculo": 13,
+    "trecho": "os que confiam nêle."
+  },
+  "recorte_sha256": "d9ae857fb2f49f652e38f1bc126382aafe2cd65ad9e6ad1103695bca8704533f",
+  "observacao": "Na p. 21 começa o Sl 3.",
+  "ocr_sha256": "11445d0c0cf4980ebee28f9c8b43df8acda456cd812be5b6e842131c7968427b"
+}

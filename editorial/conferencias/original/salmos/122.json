@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-10.pdf",
+      "paginas": [
+        316,
+        317
+      ],
+      "sha256": "f1c5b577b51a01f23535e98f72c5c6d86c9f5b774fdc302d59dda0f6119ef0e9"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 0,
+    "trecho": "Cantico gradual."
+  },
+  "ultimo": {
+    "versiculo": 4,
+    "trecho": "de desprezo para os soberbos."
+  },
+  "recorte_sha256": "0f63e03341c05bbe71ace3dc68571aba78291e4553e3d9f68a22bfde883a550c",
+  "observacao": "A página 317 contém a abertura do Salmo 123 e o fim da nota (a) de 122:2.",
+  "ocr_sha256": "3e103d2c8a2e685d6a15e484574db8116fb5c96553c02e34d6f3a7b8cad95c15"
+}

@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-09.pdf",
+      "paginas": [
+        145,
+        154
+      ],
+      "sha256": "25dde1999caaa579062192ec625f9b0289e29c1e46203d14d15d2b5bb9fc4a5e"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Para o fim"
+  },
+  "ultimo": {
+    "versiculo": 18,
+    "trecho": "mais engrandecer-se sobre a terra."
+  },
+  "recorte_sha256": "64f1bc483579751f334d06a1659bec69a4f334bf3ace42695acdb31dad5a6fcd",
+  "observacao": "A p. 150 traz “Salmo X. segundo os Hebreos.” com reinício da numeração, até 18 na p. 154, que também contém o início de X.",
+  "ocr_sha256": "d84e19ee0206c882c8e0e6684941c9d2fd826eb619c2a38ab4db8e101a1af389"
+}

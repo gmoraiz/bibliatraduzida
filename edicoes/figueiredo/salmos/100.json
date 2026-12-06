@@ -1,8 +1,8 @@
 {
   "num": 100,
-  "sumario": "Salmo didático. Davi na sua pessoa põe diante de todos os príncipes um espelho, em que devem ver-se para o govêrno dos seus estados.",
+  "sumario": "SALMO DIDÁTICO. DAVI NA SUA PESSOA PÕE DIANTE DE TODOS OS PRÍNCIPES UM ESPELHO, EM QUE DEVEM VER-SE PARA O GOVÊRNO DOS SEUS ESTADOS.",
   "versiculos": [
-    { "n": 1, "texto": "Salmo do mesmo Davi.<br>Eu te cantarei, a ti, Senhor, a tua misericórdia, e a tua justiça.<br>Direi salmos.", "nota": "fn100_1" },
+    { "n": 1, "texto": "Salmo do mesmo Davi. <sup data-nota=\"fn100_1\">(1)</sup><br>Eu te cantarei, a ti, Senhor, a tua misericórdia, e a tua justiça.<br>Direi salmos." },
     { "n": 2, "texto": "E me aplicarei a conhecer o caminho da inocência, quando vieres a mim.<br>Caminhava eu na inocência do meu coração, no meio da minha casa." },
     { "n": 3, "texto": "Não punha diante dos meus olhos causa injusta: Aborrecia aos que faziam prevaricações.<br>Não se unia a mim." },
     { "n": 4, "texto": "Coração depravado: Ao malicioso que se afastava de mim não o conhecia." },

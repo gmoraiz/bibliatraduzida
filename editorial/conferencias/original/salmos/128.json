@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-10.pdf",
+      "paginas": [
+        327,
+        328
+      ],
+      "sha256": "f1c5b577b51a01f23535e98f72c5c6d86c9f5b774fdc302d59dda0f6119ef0e9"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Cantico gradual."
+  },
+  "ultimo": {
+    "versiculo": 8,
+    "trecho": "em Nome do Senhor."
+  },
+  "recorte_sha256": "fa737b6572c0d027f5679428f8eb14a2f7b002a85a5d4019c910c1847bb68b89",
+  "observacao": "Página final compartilhada com o início do Salmo 129.",
+  "ocr_sha256": "898cba99092d811a6bf6aef290b2637abd99b75110242991f8480d1fc874042b"
+}

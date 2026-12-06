@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-10.pdf",
+      "paginas": [
+        88,
+        92
+      ],
+      "sha256": "f1c5b577b51a01f23535e98f72c5c6d86c9f5b774fdc302d59dda0f6119ef0e9"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 0,
+    "trecho": "Para o fim,"
+  },
+  "ultimo": {
+    "versiculo": 17,
+    "trecho": "os fartou de mel da pedra."
+  },
+  "recorte_sha256": "e087078eb4021acd00192140d6c05f2321afb09fd8dee11d46378cbc2660e8f6",
+  "observacao": "Tomo X, páginas impressas 80–84. A nota (i) de 80,17 termina na página física 93 (impressa 85).",
+  "ocr_sha256": "de82561396d68624fa1a89dc64dc0703e7aaaa6c49cc36018ee33444bbc16bce"
+}

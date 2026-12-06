@@ -1,6 +1,6 @@
 {
   "num": 88,
-  "sumario": "Misericordias Domini. The perpetuity of the church of Christ, in consequence of the promise of God: which, notwithstanding, God permits her to suffer sometimes most grievous afflictions.",
+  "sumario": "Misericordias Domini. <em>The perpetuity of the church of Christ, in consequence of the promise of God: which, notwithstanding, God permits her to suffer sometimes most grievous afflictions.</em>",
   "versiculos": [
     {
       "n": 1,
@@ -212,7 +212,7 @@
     },
     {
       "n": 53,
-      "texto": "Blessed be the Lord for evermore. So be it. So be it. ​"
+      "texto": "Blessed be the Lord for evermore. So be it. So be it."
     }
   ],
   "notas": {},

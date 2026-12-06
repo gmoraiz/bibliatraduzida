@@ -1,6 +1,6 @@
 {
   "num": 23,
-  "sumario": "Domini est terra. Who are they that shall ascend to heaven: Christ’s triumphant ascension thither.",
+  "sumario": "Domini est terra. <em>Who are they that shall ascend to heaven: Christ’s triumphant ascension thither.</em>",
   "versiculos": [
     {
       "n": 1,
@@ -40,7 +40,7 @@
     },
     {
       "n": 10,
-      "texto": "Who is this King of Glory? the Lord of hosts, he is the King of Glory. ​"
+      "texto": "Who is this King of Glory? the Lord of hosts, he is the King of Glory."
     }
   ],
   "notas": {},

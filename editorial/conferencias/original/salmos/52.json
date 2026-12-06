@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-09.pdf",
+      "paginas": [
+        361,
+        363
+      ],
+      "sha256": "25dde1999caaa579062192ec625f9b0289e29c1e46203d14d15d2b5bb9fc4a5e"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Sobre Maeleth de intelligencia de David."
+  },
+  "ultimo": {
+    "versiculo": 7,
+    "trecho": "e alegrar-se-ha Israel."
+  },
+  "recorte_sha256": "091ef029687f0cf3796c81c51f56958a538e71f51aa91bccac255faf70c79857",
+  "observacao": "Tomo IX, pp. impressas 247–249. A nota (a) continua na p. 248 e a nota (b) na p. 249.",
+  "ocr_sha256": "ec8480f4afbfdc7a96348ead11f7fd2f6f0e0ab6a67525bb7bf986091b7cc448"
+}

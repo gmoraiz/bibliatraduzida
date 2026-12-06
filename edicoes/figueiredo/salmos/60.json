@@ -1,6 +1,6 @@
 {
   "num": 60,
-  "sumario": "Salmo deprecatório e profético, em que Davi implora o auxílio do Senhor, e suspira pelo tabernáculo do seu Deus: anunciando o reino eterno do Messias.",
+  "sumario": "SALMO DEPRECATÓRIO E PROFÉTICO, EM QUE DAVI IMPLORA O AUXÍLIO DO SENHOR, E SUSPIRA PELO TABERNÁCULO DO SEU DEUS: ANUNCIANDO O REINO ETERNO DO MESSIAS.",
   "versiculos": [
     {
       "n": 0,
@@ -9,8 +9,7 @@
     },
     {
       "n": 1,
-      "texto": "De Davi.",
-      "nota": "fn60_1"
+      "texto": "De Davi. <sup data-nota=\"fn60_1\">(1)</sup>"
     },
     {
       "n": 2,
@@ -18,8 +17,7 @@
     },
     {
       "n": 3,
-      "texto": "Desde os fins da terra a ti clamei: Quando estava angustiado o meu coração, na pedra me colocaste. Guiaste-me,",
-      "nota": "fn60_3"
+      "texto": "Desde os fins da terra a ti clamei: Quando estava angustiado o meu coração, na pedra me colocaste. <sup data-nota=\"fn60_3\">(2)</sup><br>Guiaste-me,"
     },
     {
       "n": 4,
@@ -35,8 +33,7 @@
     },
     {
       "n": 7,
-      "texto": "Acrescentarás dias aos dias do rei: Os seus anos durarão até o dia de uma e de outra geração.",
-      "nota": "fn60_7"
+      "texto": "Acrescentarás dias aos dias do rei: Os seus anos durarão até o dia de uma e de outra geração. <sup data-nota=\"fn60_7\">(3)</sup>"
     },
     {
       "n": 8,
@@ -44,25 +41,24 @@
     },
     {
       "n": 9,
-      "texto": "Assim cantarei eu salmo ao teu nome pelo século do século: Para cumprir os meus votos cada dia.",
-      "nota": "fn60_9"
+      "texto": "Assim cantarei eu salmo ao teu nome pelo século do século: Para cumprir os meus votos cada dia. <sup data-nota=\"fn60_9\">(4)</sup>"
     }
   ],
   "notas": {
     "fn60_1": {
-      "rotulo": "DE DAVI",
+      "rotulo": "(1)",
       "texto": "Êste salmo foi composto durante a revolta de Absalão quando Davi fugia para Maanaim, perto de Galaad. Tem três estrofes de seis versos. Primeira (2-4). Davi fugindo pede a Deus que o guarde e conduza. Segunda (4-6). Deus é a sua fôrça; deseja pois habitar sempre junto do Tabernáculo. Terceira (7-9). Que Deus dê longos dias ao rei, que o guarde, e êste lhe agradecerá celebrando o seu Santo nome."
     },
     "fn60_3": {
-      "rotulo": "DESDE OS FINS DA TERRA",
+      "rotulo": "(2) DESDE OS FINS DA TERRA",
       "texto": "Isto mostra que Davi compôs êste salmo, quando fugiu de Absalão, para os confins do reino de Israel, 2 Rs 18, 22, ainda que o atribuem indeterminadamente ao tempo em que vivia longe de Jerusalém, e do tabernáculo, sofrendo a violenta perseguição de Saul. Sl 41, 8. Em outro sentido se dá a entender que a Igreja se estenderia até às extremidades da terra, e que em todo o lugar seria adorado, e invocado o seu Deus. — P. Scio."
     },
     "fn60_7": {
-      "rotulo": "ATÉ AO DIA",
-      "texto": "Fazendo que viva, e reine sob a proteção da tua graça, e constante amor todo o tempo que tiveres determinado: e que o reino da tua Igreja seja eterno no Messias, que há de nascer da minha descendência. Estas palavras de consentimento unânime de todos os padres, e ainda dos rabinos antigos, não tiveram o seu perfeito cumprimento, nem se verificaram senão só na pessoa de Jesus Cristo, cujo reino não tem fim, e o seu dia é o da nova geração, porque somos \"reproduzidos nêle\" para uma vida que nunca se há de acabar. — P. Scio."
+      "rotulo": "(3) ATÉ AO DIA",
+      "texto": "Fazendo que viva, e reine sob a proteção da tua graça, e constante amor todo o tempo que tiveres determinado: e que o reino da tua Igreja seja eterno no Messias, que há de nascer da minha descendência. Estas palavras de consentimento unânime de todos os padres, e ainda dos rabinos antigos, não tiveram o seu perfeito cumprimento, nem se verificaram senão só na pessoa de Jesus Cristo, cujo reino não tem fim, e o seu dia é o da nova geração, porque somos “reproduzidos nêle” para uma vida que nunca se há de acabar. — P. Scio."
     },
     "fn60_9": {
-      "rotulo": "PELO SÉCULO DO SÉCULO",
+      "rotulo": "(4) PELO SÉCULO DO SÉCULO",
       "texto": "O reino em Davi era temporal, em Cristo não tem fim. Esta misericórdia, e esta verdade serão para mim digno argumento de eternos hinos e louvores. — P. Scio."
     }
   }

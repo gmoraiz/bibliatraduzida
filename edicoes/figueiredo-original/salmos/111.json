@@ -1,0 +1,76 @@
+{
+  "num": 111,
+  "sumario": "<em>Feliz o homem que teme verdadeiramente a Deos, ainda que seja aborrecido dos impios.</em>",
+  "versiculos": [
+    {
+      "n": 0,
+      "texto": "Alleluia, <sup data-nota=\"fn111_1\"><em>(a)</em></sup> Da Remigração de Aggêo, e de Zacarias."
+    },
+    {
+      "n": 1,
+      "texto": "Bemaventurado o varão, que teme ao Senhor: nos seus mandamentos <sup data-nota=\"fn111_2\"><em>(b)</em></sup> se comprazerá muito."
+    },
+    {
+      "n": 2,
+      "texto": "Poderosa será a sua posteridade sobre a terra: bemdita será a geração dos justos."
+    },
+    {
+      "n": 3,
+      "texto": "Ha gloria, e riquezas na sua casa: e a justiça delle permanece por todos os seculos."
+    },
+    {
+      "n": 4,
+      "texto": "<sup data-nota=\"fn111_3\"><em>(c)</em></sup> Nas trévas <sup data-nota=\"fn111_4\"><em>(d)</em></sup> nasceo a luz aos rectos: misericordioso he, e compassivo, e justo."
+    },
+    {
+      "n": 5,
+      "texto": "Ditoso o homem que se compadece e empresta, <sup data-nota=\"fn111_5\"><em>(e)</em></sup> elle disporá os seus discursos com juizo:"
+    },
+    {
+      "n": 6,
+      "texto": "porque nunca jámais será commovido."
+    },
+    {
+      "n": 7,
+      "texto": "A memoria do justo será eterna: <sup data-nota=\"fn111_6\"><em>(f)</em></sup> não temerá ouvir palavra má. O seu coração está sempre apparelhado para esperar no Senhor,"
+    },
+    {
+      "n": 8,
+      "texto": "fortalecido está o seu coração: não será commovido até que veja abatidos a seus inimigos."
+    },
+    {
+      "n": 9,
+      "texto": "Distribuio, deo aos pobres: a sua justiça premanece por todos os seculos, o seu poder será exaltado na gloria."
+    },
+    {
+      "n": 10,
+      "texto": "Vêlô-ha o peccador, e se indignará, rangerá com os seus dentes e se consumirá: o desejo dos peccadores perecerá."
+    }
+  ],
+  "notas": {
+    "fn111_1": {
+      "rotulo": "<em>(a) Da Remigração de Aggêo, e de Zacarias.</em>",
+      "texto": "O Hebreo e os Setenta não trazem por titulo deste Salmo, senão o <em>Alleluia.</em> O mais que se accrescenta he proprio do Author da Vulgata, ou de outro mais antigo, que com esta addição quiz significar, ou que Aggêo, e Zacarias se servirão deste Salmo, repetindo-o na retirada que o Povo fez de Babylonia para Jerusalem; ou que elle fora então composto em acção de graças a Deos pela restituição daquelles dois santos Profetas. Pereira."
+    },
+    "fn111_2": {
+      "rotulo": "<em>(b) Se comprazerá muito.</em>",
+      "texto": "Terá huma ardente vontade, e desejo de cumprir perfeitamente os divinos mandamentos. Pereira."
+    },
+    "fn111_3": {
+      "rotulo": "<em>(c) Nas trévas, &amp;c.</em>",
+      "texto": "Da tribulação, e da angustia. Pereira."
+    },
+    "fn111_4": {
+      "rotulo": "<em>(d) Nasceo a luz aos rectos, &amp;c.</em>",
+      "texto": "A luz da sua consolação e protecção Christo Senhor nosso, que disse de si: <em>Eu sou a Luz do mundo.</em> Pereira."
+    },
+    "fn111_5": {
+      "rotulo": "<em>(e) Elle disporá os seus discursos com juizo.</em>",
+      "texto": "He como S. Gregorio Nazianzeno no Elogio Fúnebre de Santo Athanasio entende o que diz o Texto, <em>disponet sermones suos in judicio</em>; e como depois o entendeo tambem S. Jeronymo, a quem seguem muitos Interpretes. Com tudo S. João Chrysostomo expõe aquelle <em>in judicio</em> não como ablativo de modo, mas como ablativo de tempo, ou de lugar, como se o Salmista dissesse: o justo conduzirá de tal sorte os seus negocios, que não terá nada que temer no dia do Juizo. Pereira."
+    },
+    "fn111_6": {
+      "rotulo": "<em>(f) Não temerá ouvir palavra má.</em>",
+      "texto": "Por esta palavra má entendem S. Jeronymo, e Santo Agostinho aquella terrivel sentença no dia ultimo: <em>Apartai-vos de mim, malditos, para o fogo eterno.</em> E esta mesma interpretação adoptou delles o nosso S. Julião, Arcebispo de Toledo no seu <em>Prognostico do Seculo futuro.</em> Pereira."
+    }
+  }
+}

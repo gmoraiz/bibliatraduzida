@@ -1,11 +1,10 @@
 {
   "num": 2,
-  "sumario": "Quare fremuerunt. The vain efforts of persecutors against Christ and his church.",
+  "sumario": "Quare fremuerunt. <em>The vain efforts of persecutors against Christ and his church.</em>",
   "versiculos": [
     {
       "n": 1,
-      "texto": "Why have the Gentiles raged, and the people devised vain things?",
-      "nota": "fn2_3"
+      "texto": "Why<sup data-nota=\"fn2_3\">[3]</sup> have the Gentiles raged, and the people devised vain things?"
     },
     {
       "n": 2,
@@ -29,8 +28,7 @@
     },
     {
       "n": 7,
-      "texto": "The Lord hath said to me: Thou art my son, this day have I begotten thee.",
-      "nota": "fn2_4"
+      "texto": "<sup data-nota=\"fn2_4\">[4]</sup>The Lord hath said to me: Thou art my son, this day have I begotten thee."
     },
     {
       "n": 8,
@@ -38,8 +36,7 @@
     },
     {
       "n": 9,
-      "texto": "Thou shalt rule them with a rod of iron, and shalt break them in pieces like a potter’s vessel.",
-      "nota": "fn2_5"
+      "texto": "<sup data-nota=\"fn2_5\">[5]</sup>Thou shalt rule them with a rod of iron, and shalt break them in pieces like a potter’s vessel."
     },
     {
       "n": 10,
@@ -47,7 +44,11 @@
     },
     {
       "n": 11,
-      "texto": "Serve ye the Lord with fear: and rejoice unto him with trembling. ​12 Embrace discipline, lest at any time the Lord be angry, and you perish from the just way."
+      "texto": "Serve ye the Lord with fear: and rejoice unto him with trembling."
+    },
+    {
+      "n": 12,
+      "texto": "Embrace discipline, lest at any time the Lord be angry, and you perish from the just way."
     },
     {
       "n": 13,

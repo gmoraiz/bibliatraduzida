@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-10.pdf",
+      "paginas": [
+        52,
+        55
+      ],
+      "sha256": "f1c5b577b51a01f23535e98f72c5c6d86c9f5b774fdc302d59dda0f6119ef0e9"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "(a) Para o fim. Não destruas, Salmo de Cantico de Asaf."
+  },
+  "ultimo": {
+    "versiculo": 11,
+    "trecho": "e será exaltada a gloria do Justo."
+  },
+  "recorte_sha256": "dc528cfae1de4cfe8a6ef992abc3b5c10b68ad6983a984b31f88654cd8331538",
+  "observacao": "Tomo X, pp. impressas 44–47. A p. 47 termina o v. 11 antes do salmo seguinte.",
+  "ocr_sha256": "d6dc42069157e7caaaf3f92f0f931cf27a6ae4405deb74a1c1f388bb6db11e56"
+}

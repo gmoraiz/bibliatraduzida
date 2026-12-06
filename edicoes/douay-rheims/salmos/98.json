@@ -1,6 +1,6 @@
 {
   "num": 98,
-  "sumario": "Dominus regnavit. The reign of the Lord in Sion: that is, of Christ in his church.",
+  "sumario": "Dominus regnavit. <em>The reign of the Lord in Sion: that is, of Christ in his church.</em>",
   "versiculos": [
     {
       "n": 1,
@@ -12,7 +12,11 @@
     },
     {
       "n": 3,
-      "texto": "Let them give praise to thy great name: for it is terrible and holy: 4 and the king’s honour loveth judgment. Thou hast prepared directions: thou hast done judgment and justice in Jacob."
+      "texto": "Let them give praise to thy great name: for it is terrible and holy:"
+    },
+    {
+      "n": 4,
+      "texto": "and the king’s honour loveth judgment. Thou hast prepared directions: thou hast done judgment and justice in Jacob."
     },
     {
       "n": 5,
@@ -20,7 +24,11 @@
     },
     {
       "n": 6,
-      "texto": "Moses and Aaron among his priests: and Samuel among them that call upon his name. They called upon the Lord, and he heard them: 7 He spoke to them in the pillar of the cloud. They kept his testimonies, and the commandment which he gave them."
+      "texto": "Moses and Aaron among his priests: and Samuel among them that call upon his name. They called upon the Lord, and he heard them:"
+    },
+    {
+      "n": 7,
+      "texto": "He spoke to them in the pillar of the cloud. They kept his testimonies, and the commandment which he gave them."
     },
     {
       "n": 8,

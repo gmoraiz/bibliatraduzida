@@ -1,0 +1,22 @@
+{
+  "fontes": [
+    {
+      "volume": "at-09.pdf",
+      "paginas": [
+        238,
+        245
+      ],
+      "sha256": "25dde1999caaa579062192ec625f9b0289e29c1e46203d14d15d2b5bb9fc4a5e"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Para o fim, Salmo de David,"
+  },
+  "ultimo": {
+    "versiculo": 25,
+    "trecho": "de todos vós os que esperais no Senhor."
+  },
+  "recorte_sha256": "8970d9c98c62de9263319869e2fd4fdae2c48cd29565ba9b13123320dbf39280",
+  "ocr_sha256": "1161895e786965ca20d92f2a5f8505aed7dfe9cebb9fbe878244fc9aea70de7e"
+}

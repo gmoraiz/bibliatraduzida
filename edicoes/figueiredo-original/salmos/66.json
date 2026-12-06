@@ -1,0 +1,57 @@
+{
+  "num": 66,
+  "sumario": "<em>A Igreja pede a Deos que derrame sobre ella as suas abundantes bençãos, e que as extenda tambem a todos os Povos da terra debaixo do imperio, e governo do Messias, para que de todos seja temido, servido, e adorado.</em>",
+  "versiculos": [
+    {
+      "n": 0,
+      "texto": "Para o fim,",
+      "tipo": "epigrafe"
+    },
+    {
+      "n": 1,
+      "texto": "Sobre os hymnos, <sup data-nota=\"fn66_a\"><em>(a)</em></sup> Salmo de-Cantico de David."
+    },
+    {
+      "n": 2,
+      "texto": "Deos tenha piedade de nós, e nos abençôe: faça resplandecer seu rosto sobre nós, e tenha piedade de nós."
+    },
+    {
+      "n": 3,
+      "texto": "<sup data-nota=\"fn66_b\"><em>(b)</em></sup> Para que conheçamos na terra o teu caminho: em todas as Gentes a tua salvação."
+    },
+    {
+      "n": 4,
+      "texto": "Glorifiquem te a ti, ó Deos, os Povos: glorifiquem-te os Povos todos."
+    },
+    {
+      "n": 5,
+      "texto": "Alegrem-se e regozijem-se as Gentes: por quanto julgas os Povos em equidade, e governas as Gentes sobre a terra."
+    },
+    {
+      "n": 6,
+      "texto": "Glorifiquem-te a ti, ó Deos, os Povos: glorifiquem-te os Povos todos:"
+    },
+    {
+      "n": 7,
+      "texto": "a terra deo o seu fruto.<br>Abençôe-nos <sup data-nota=\"fn66_c\"><em>(c)</em></sup> Deos, o nosso Deos,"
+    },
+    {
+      "n": 8,
+      "texto": "abençôe-nos Deos: e temão-no todos os limites da terra."
+    }
+  ],
+  "notas": {
+    "fn66_a": {
+      "rotulo": "<em>(a) Salmo de Cantico, &amp;c.</em>",
+      "texto": "O Profeta neste Salmo pede a Deos, que todas as Nações alcancem o seu conhecimento por meio da vinda do seu Messias, cujo sentido immediato reconhecem geralmente todos os Padres e Interpretes. Alguns querem que David o compozesse por hum espirito profetico, para que os Israelitas o cantassem tambem, quando estivessem para sahir de Babylonia. O titulo que tem, fica explicado já em outros lugares: o do Hebreo diz assim: <em>Salmo de Cantico</em> dado ao <em>Mestre dos musicos sobre o Neghinoth</em>. P. Scio."
+    },
+    "fn66_b": {
+      "rotulo": "<em>(b) Para que conheçamos, &amp;c.</em>",
+      "texto": "Para que conheçamos na terra o teu Messias, que he o caminho por onde podemos chegar a ti: <em>Joann.</em> XIV. 6. conheçamos aquelle Salvador, que pela tua misericordia nos enviarás para beneficio, e redempção de todas as Nações. P. Scio."
+    },
+    "fn66_c": {
+      "rotulo": "<em>(c) Deos, o nosso Deos.</em>",
+      "texto": "A repetição do Nome de Deos por tres vezes com hum só verbo no singular, significa no sentir dos Santos Padres, e Expositores, o Augusto Mysterio da Trindade. Calmet."
+    }
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-09.pdf",
+      "paginas": [
+        115,
+        117
+      ],
+      "sha256": "25dde1999caaa579062192ec625f9b0289e29c1e46203d14d15d2b5bb9fc4a5e"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "(a) Bemaventurado o varão"
+  },
+  "ultimo": {
+    "versiculo": 6,
+    "trecho": "o caminho dos ímpios perecerá."
+  },
+  "recorte_sha256": "02513a2eab3c814476af72404e0e725b459fdbb16299a93f40c2b2a5bca7a566",
+  "observacao": "Na p. 117, após o rodapé (e), começa o Salmo II. A primeira página traz o título do livro. Os oito prolegômenos foram cotejados separadamente no tomo IX (at-09.pdf), páginas físicas 11–113, impressas I–CIII, de “PROLEGOMENOS AOS SALMOS.” até “desta notavel parte dos Livros Santos.”. A transcrição está no índice do livro, com ligação ao recorte introducao.pdf.",
+  "ocr_sha256": "8c46eb077a5e52ca5c03f8b1cc12f0414ecaaa99795610d45d61a953f79e6bc3"
+}

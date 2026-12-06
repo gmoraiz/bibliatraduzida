@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-09.pdf",
+      "paginas": [
+        161,
+        164
+      ],
+      "sha256": "25dde1999caaa579062192ec625f9b0289e29c1e46203d14d15d2b5bb9fc4a5e"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "(a) Para o fim, Salmo de David."
+  },
+  "ultimo": {
+    "versiculo": 7,
+    "trecho": "e alegrar-se-ha Israel."
+  },
+  "recorte_sha256": "efa05f7b78a47323a6668892d1fff456ff2db251efa616c320a047f44c9c2044",
+  "observacao": "A nota (a) termina na p. 162; a nota (b) e as linhas do v. 3 continuam na p. 163.",
+  "ocr_sha256": "020f29c0c0ea4caa728ad8c59f4be5fb0c48cb5e5585a62d44601bdf5d625b0e"
+}

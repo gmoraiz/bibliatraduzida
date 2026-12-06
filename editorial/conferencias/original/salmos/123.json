@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-10.pdf",
+      "paginas": [
+        317,
+        319
+      ],
+      "sha256": "f1c5b577b51a01f23535e98f72c5c6d86c9f5b774fdc302d59dda0f6119ef0e9"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "(a) Cantico gradual."
+  },
+  "ultimo": {
+    "versiculo": 8,
+    "trecho": "que fez o Ceo e a terra."
+  },
+  "recorte_sha256": "9cdc866d88f68be0fcb55ba7695229fd497dc66868d685b4ef4412b699fd995f",
+  "observacao": "Páginas 317 e 319 compartilhadas com os Salmos 122 e 124.",
+  "ocr_sha256": "161978bbcbb39b8a4b957964602d4d34f8e7c6118196bbd5c81cc5cedc19b781"
+}

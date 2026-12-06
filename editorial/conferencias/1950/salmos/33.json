@@ -1,0 +1,22 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-05.pdf",
+      "paginas": [
+        96,
+        98
+      ],
+      "sha256": "44d5189a26a2f5236151235dbb0274f9b979e2c53841f489cfabb5d828ec2d21"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Salmo de Davi, quando mudou"
+  },
+  "ultimo": {
+    "versiculo": 23,
+    "trecho": "esperam nêle não perecerão."
+  },
+  "recorte_sha256": "e436db741c3d91690b9ca8a42163c69fd3f6fb90c6ea2177cdfe2717489c9ebc",
+  "ocr_sha256": "7c5b957c9be5b27dbeb51b99a15c6122b3a0d32b77375781692962190902fc0a"
+}

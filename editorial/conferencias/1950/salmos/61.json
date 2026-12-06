@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-05.pdf",
+      "paginas": [
+        173,
+        175
+      ],
+      "sha256": "44d5189a26a2f5236151235dbb0274f9b979e2c53841f489cfabb5d828ec2d21"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Para Iditum, salmo de Davi."
+  },
+  "ultimo": {
+    "versiculo": 13,
+    "trecho": "segundo as suas obras."
+  },
+  "recorte_sha256": "c5a007a5337214d99b1e7dfd9759896ff60e40fc876aaed61dbc745c48383481",
+  "observacao": "O Salmo 60 termina na página 173.",
+  "ocr_sha256": "1f230c47326cb5c5a73ccb11981adc022dd7b238185c6df60a1c9a9007d0e4a1"
+}

@@ -1,6 +1,6 @@
 {
   "num": 1,
-  "sumario": "Beatus vir. The happiness of the just and the evil state of the wicked.",
+  "sumario": "Beatus vir. <em>The happiness of the just and the evil state of the wicked.</em>",
   "versiculos": [
     {
       "n": 1,
@@ -8,13 +8,11 @@
     },
     {
       "n": 2,
-      "texto": "But his will is in the law of the Lord, and on his law he shall meditate day and night.",
-      "nota": "fn1_1"
+      "texto": "<sup data-nota=\"fn1_1\">[1]</sup>But his will is in the law of the Lord, and on his law he shall meditate day and night."
     },
     {
       "n": 3,
-      "texto": "And he shall be like a tree which is planted near the running waters, which shall bring forth its fruit, in due season. And his leaf shall not fall off: and all whatsoever he shall do shall prosper.",
-      "nota": "fn1_2"
+      "texto": "<sup data-nota=\"fn1_2\">[2]</sup>And he shall be like a tree which is planted near the running waters, which shall bring forth its fruit, in due season. And his leaf shall not fall off: and all whatsoever he shall do shall prosper."
     },
     {
       "n": 4,

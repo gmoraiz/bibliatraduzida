@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-10.pdf",
+      "paginas": [
+        238,
+        241
+      ],
+      "sha256": "f1c5b577b51a01f23535e98f72c5c6d86c9f5b774fdc302d59dda0f6119ef0e9"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 0,
+    "trecho": "(a) Alleluia."
+  },
+  "ultimo": {
+    "versiculo": 10,
+    "trecho": "o seu louvor permanece para sempre."
+  },
+  "recorte_sha256": "468ab0c6a58a81bd45355401dcf4c415dfc559567697b45c6dd2e35074ad1e69",
+  "observacao": "Tomo X, páginas impressas 230–233.",
+  "ocr_sha256": "c94ee9168ca1ac65692b6160baad35dc4a4a2cc94aeaf1d874a28087e5297d79"
+}

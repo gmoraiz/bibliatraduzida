@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-10.pdf",
+      "paginas": [
+        248,
+        254
+      ],
+      "sha256": "f1c5b577b51a01f23535e98f72c5c6d86c9f5b774fdc302d59dda0f6119ef0e9"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 0,
+    "trecho": "Alleluia."
+  },
+  "ultimo": {
+    "versiculo": 18,
+    "trecho": "por todos os Seculos. (p)"
+  },
+  "recorte_sha256": "38dd4a52702b001dc5eeffe6e7de5f0fca164a216686919f25823849dcc800e7",
+  "observacao": "Tomo X, páginas impressas 240–246.",
+  "ocr_sha256": "4b41d6e35e1e178722fc451610edd4e7fade19282a06f066db2f1ff3195b352d"
+}

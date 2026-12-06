@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-05.pdf",
+      "paginas": [
+        124,
+        126
+      ],
+      "sha256": "44d5189a26a2f5236151235dbb0274f9b979e2c53841f489cfabb5d828ec2d21"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Julga-me, ó Deus, e separa a minha causa"
+  },
+  "ultimo": {
+    "versiculo": 5,
+    "trecho": "Salvação do meu rosto, e Deus meu."
+  },
+  "recorte_sha256": "604b1e9ad8f9358276db947e5abdeb84a93a135e00f9b14597490950468e52ba",
+  "observacao": "A página 124 traz a epígrafe sem número, com chamada (1), e o início de 42:1. A página 126 contém o fim de 42:5, o final da nota (5) e o começo do Salmo 43.",
+  "ocr_sha256": "265da7cb3237609b21c4d6af2531be676bdcb2fa5a87c8c4991d1251a86d99a5"
+}

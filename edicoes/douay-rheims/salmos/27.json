@@ -1,6 +1,6 @@
 {
   "num": 27,
-  "sumario": "Ad te, Domine, clamabo. David’s prayer that his enemies may not prevail over him.",
+  "sumario": "Ad te, Domine, clamabo. <em>David’s prayer that his enemies may not prevail over him.</em>",
   "versiculos": [
     {
       "n": 1,
@@ -36,7 +36,7 @@
     },
     {
       "n": 9,
-      "texto": "Save, O Lord, thy people, and bless thy inheritance: and rule them and exalt them for ever. ​"
+      "texto": "Save, O Lord, thy people, and bless thy inheritance: and rule them and exalt them for ever."
     }
   ],
   "notas": {},

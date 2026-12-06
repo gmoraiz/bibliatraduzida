@@ -1,0 +1,22 @@
+{
+  "fontes": [
+    {
+      "volume": "at-09.pdf",
+      "paginas": [
+        272,
+        279
+      ],
+      "sha256": "25dde1999caaa579062192ec625f9b0289e29c1e46203d14d15d2b5bb9fc4a5e"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "(a) Salmo do mesmo David."
+  },
+  "ultimo": {
+    "versiculo": 40,
+    "trecho": "porque esperárão nelle."
+  },
+  "recorte_sha256": "ac8c8658d3e0d1a177f5bc1e0a078c8f8f4eae89869a47d08799db38e847920c",
+  "ocr_sha256": "eaf0cbf70443ab340f84dc4fb33e92655e5eec01f7b744e69c56df802a26e766"
+}

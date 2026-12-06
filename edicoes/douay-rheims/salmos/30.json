@@ -1,6 +1,6 @@
 {
   "num": 30,
-  "sumario": "In te, Domine, speravi. A prayer of a just man under affliction.",
+  "sumario": "In te, Domine, speravi. <em>A prayer of a just man under affliction.</em>",
   "versiculos": [
     {
       "n": 1,
@@ -100,7 +100,7 @@
     },
     {
       "n": 25,
-      "texto": "Do ye manfully, and let your heart be strengthened, all ye that hope in the Lord. ​"
+      "texto": "Do ye manfully, and let your heart be strengthened, all ye that hope in the Lord."
     }
   ],
   "notas": {},

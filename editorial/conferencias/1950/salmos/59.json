@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-05.pdf",
+      "paginas": [
+        169,
+        171
+      ],
+      "sha256": "44d5189a26a2f5236151235dbb0274f9b979e2c53841f489cfabb5d828ec2d21"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 0,
+    "trecho": "Ao regente do côro."
+  },
+  "ultimo": {
+    "versiculo": 14,
+    "trecho": "aos que nos afligem. (11)"
+  },
+  "recorte_sha256": "a096094d0fc395377b1d889f46487c9b4dc16b4a35faf3a46ae1f9f3464f9654",
+  "observacao": "O Salmo 58 termina na página 169.",
+  "ocr_sha256": "12ef460572ce1f3d715fa56f8bf36308500d0c21a887e2473ff0117741a4194f"
+}

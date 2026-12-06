@@ -1,6 +1,6 @@
 {
   "num": 64,
-  "sumario": "Te decet. God is to be praised in his church, to which all nations shall be called.",
+  "sumario": "Te decet. <em>God is to be praised in his church, to which all nations shall be called.</em>",
   "versiculos": [
     {
       "n": 1,
@@ -56,7 +56,7 @@
     },
     {
       "n": 14,
-      "texto": "The rams of the flock are clothed, and the vales shall abound with corn: they shall shout, yea they shall sing a hymn. ​"
+      "texto": "The rams of the flock are clothed, and the vales shall abound with corn: they shall shout, yea they shall sing a hymn."
     }
   ],
   "notas": {},

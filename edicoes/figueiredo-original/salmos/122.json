@@ -1,0 +1,33 @@
+{
+  "num": 122,
+  "sumario": "<em>O Profeta protestando em nome de todo o Povo, que só de Deos espera o remedio, e allivio dos seus trabalhos, implora a sua misericordia.</em>",
+  "versiculos": [
+    {
+      "n": 0,
+      "texto": "Cantico gradual.",
+      "tipo": "epigrafe"
+    },
+    {
+      "n": 1,
+      "texto": "Levantei os meus olhos para ti, que habitas nos Ceos."
+    },
+    {
+      "n": 2,
+      "texto": "Vede que assim como os olhos dos servos estão pregados <sup data-nota=\"fn122_a\"><em>(a)</em></sup> nas mãos de seus senhores,<br>Como os olhos da escrava nas mãos de sua senhora: assim os nossos olhos estão fitos no Senhor nosso Deos, até que tenha misericordia de nós."
+    },
+    {
+      "n": 3,
+      "texto": "Tem misericordia de nós, Senhor, tem misericordia de nós: porque estamos mui fartos de desprezo:"
+    },
+    {
+      "n": 4,
+      "texto": "Porque mui chêa está a nossa alma: sendo objecto de escarneo para os ricos, e de desprezo para os soberbos."
+    }
+  ],
+  "notas": {
+    "fn122_a": {
+      "rotulo": "<em>(a) Nas mãos de seus senhores, &c.</em>",
+      "texto": "Como os servos estão sempre attentos ás minimas insinuações de seus senhores; e como a criada está de contínuo álerta para ver o que ordena sua ama: da mesma sorte nós temos os nossos olhos sempre voltados para ti, Senhor, e Deos nosso, até que nos faças ver cumprir os effeitos da tua misericordia. Pereira."
+    }
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-05.pdf",
+      "paginas": [
+        220,
+        226
+      ],
+      "sha256": "44d5189a26a2f5236151235dbb0274f9b979e2c53841f489cfabb5d828ec2d21"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Salmo didático, de Asaf."
+  },
+  "ultimo": {
+    "versiculo": 72,
+    "trecho": "com suas mãos hábeis os conduziu. (12)"
+  },
+  "recorte_sha256": "4dc481e395e22c87b4aed28537c0ee811e797a7ac9f4050e6f3d4dc5c8bb65da",
+  "observacao": "A página 226 contém também o início do Salmo 78.",
+  "ocr_sha256": "560b63ddd8863ca17def869186c9a82b0dfe3eb4562d16f3b107ccc9a6e00cb6"
+}

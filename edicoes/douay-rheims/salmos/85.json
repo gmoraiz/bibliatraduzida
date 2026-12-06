@@ -1,6 +1,6 @@
 {
   "num": 85,
-  "sumario": "Inclina, Domine. A prayer for God’s grace to assist us to the end.",
+  "sumario": "Inclina, Domine. <em>A prayer for God’s grace to assist us to the end.</em>",
   "versiculos": [
     {
       "n": 1,
@@ -68,7 +68,7 @@
     },
     {
       "n": 17,
-      "texto": "Shew me a token for good: that they who hate me may see, and be confounded, because thou, O Lord, hast helped me and hast comforted me. ​"
+      "texto": "Shew me a token for good: that they who hate me may see, and be confounded, because thou, O Lord, hast helped me and hast comforted me."
     }
   ],
   "notas": {},

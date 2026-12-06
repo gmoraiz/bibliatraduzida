@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-09.pdf",
+      "paginas": [
+        409,
+        412
+      ],
+      "sha256": "25dde1999caaa579062192ec625f9b0289e29c1e46203d14d15d2b5bb9fc4a5e"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "(a) Salmo de David."
+  },
+  "ultimo": {
+    "versiculo": 11,
+    "trecho": "todos os rectos de coração."
+  },
+  "recorte_sha256": "17e8ab8238f64a867c3944491b81cd4060067a0a37a0b91cc6ed581b9c87876d",
+  "observacao": "Páginas impressas 295–298. A primeira contém o final do Salmo 62. Na última, a continuação da nota (f) precede o sumário do Salmo 64. Na página 410 a nota (c) apresenta uma palavra com traços apagados. A fotografia mostra «buc» e «ndo» separados por traços. A restituição buc[a]ndo apoia-se no paralelo «buscando» da edição de 1950, nota (3), página 179. A presença de s no exemplar antigo continua em revisão humana.",
+  "ocr_sha256": "850d540822f1c644ccebf87add34460b2ed51475b8e59c02232328734ff62479"
+}

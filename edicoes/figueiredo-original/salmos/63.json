@@ -1,0 +1,95 @@
+{
+  "num": 63,
+  "sumario": "<em>Descreve David as violencias dos que o perseguem; e pede ao Senhor, que o livre das suas mãos, intimando-lhes o terrivel juizo, que Deos fará delles para gloria sua, e para consolação dos bons.</em>",
+  "versiculos": [
+    {
+      "n": 0,
+      "texto": "Para o fim,",
+      "tipo": "epigrafe"
+    },
+    {
+      "n": 1,
+      "texto": "<sup data-nota=\"fn63_a\"><em>(a)</em></sup> Salmo de David."
+    },
+    {
+      "n": 2,
+      "texto": "Ouve, ó Deos, a minha oração quando te rogo: do temor do inimigo livra a minha alma."
+    },
+    {
+      "n": 3,
+      "texto": "Defendeste-me da conspiração dos malignos: da multidão dos que obrão iniquidade."
+    },
+    {
+      "n": 4,
+      "texto": "Porque aguçárão como espada as suas linguas: entesárão o arco <sup data-nota=\"fn63_b\"><em>(b)</em></sup> cousa amarga,"
+    },
+    {
+      "n": 5,
+      "texto": "para de emboscada assétear ao innocente."
+    },
+    {
+      "n": 6,
+      "texto": "De subito o assétearáõ: obstinarão-se na sua depravada resolução.<br>Tratárão de esconder laços: disserão: Quem os verá?"
+    },
+    {
+      "n": 7,
+      "texto": "<sup data-nota=\"fn63_c\"><em>(c)</em></sup> Esquadrinhárão iniquidades, <sup data-nota=\"fn63_d\"><em>(d)</em></sup> faltárão os esquadrinhadores no escrutinio.<br><sup data-nota=\"fn63_e\"><em>(e)</em></sup> Chegar-se-ha o homem ao profundo do coração:"
+    },
+    {
+      "n": 8,
+      "texto": "e Deos será exaltado.<br>As feridas que elles fazem são <sup data-nota=\"fn63_f\"><em>(f)</em></sup> como as das fréchas de crianças:"
+    },
+    {
+      "n": 9,
+      "texto": "e as suas linguas perdêrão a força voltando-se contra elles mesmos.<br>Conturbados forão todos os que os vião:"
+    },
+    {
+      "n": 10,
+      "texto": "e todo o homem temeo.<br>E annunciárão as obras de Deos: e entendêrão os seus feitos."
+    },
+    {
+      "n": 11,
+      "texto": "Alegrar-se-ha o justo no Senhor, e esperará nelle, e serão louvados todos os rectos de coração."
+    }
+  ],
+  "notas": {
+    "fn63_a": {
+      "rotulo": "<em>(a) Salmo de David.</em>",
+      "texto": "Este Salmo, assim como o precedente se attribue ao tempo das perseguições de David, sem que possa determinar-se em qual foi composto. No sentido espiritual os Padres o explicão de Jesu Christo. O titulo no Hebreo he este: <em>Salmo de David</em>, dado ao <em>Mestre dos musicos</em>. P. Scio."
+    },
+    "fn63_b": {
+      "rotulo": "<em>(b) Cousa amarga.</em>",
+      "texto": "Porque as settas se despedem envenenadas. O Hebreo póde tambem interpretar-se: <em>Extenderão a sua setta, palavra amarga</em>, isto he: em lugar de settas despedirão contra mim palavras amargas de calumnias, e falsas accusações para me tirarem a vida. P. Scio."
+    },
+    "fn63_c": {
+      "rotulo": "<em>(c) Esquadrinhárão iniquidades, &amp;c.</em>",
+      "texto": "Crimes, que me imputar. Como vertem Saci, de Carrieres, e Calmet. Outros com Bossuet expõem: elles andárão buc[a]ndo com todo o cuidado as iniquidades, isto he, os iníquos meios de me fazerem mal. Pereira.",
+      "correcoes": [
+        {
+          "imagem": "/edicoes/figueiredo-original/salmos/63-nota-c.png",
+          "descricao": "Linha da nota (c) com os traços da palavra entre «andárão» e «com todo o cuidado».",
+          "local": "Original, tomo IX, página 296 (física 410), Salmo 63:7, nota (c).",
+          "pdf": "/edicoes/figueiredo-original/salmos/63.pdf#page=2",
+          "explicacao": "Distinguem-se «buc» e «ndo». Entre o c e o n ficaram dois pequenos traços. A leitura [a] apoia-se na posição e no paralelo «buscando» da edição de 1950. Entre o u e o c não se distingue um s nem há espaço claro para ele.",
+          "sugestao": "a",
+          "fonte": {
+            "titulo": "Figueiredo, 1950, tomo V, página 179, Salmo 63:7, nota (3)",
+            "url": "/edicoes/figueiredo/salmos/63.pdf#page=2"
+          }
+        }
+      ]
+    },
+    "fn63_d": {
+      "rotulo": "<em>(d) Faltárão os esquadrinhadores, &amp;c.</em>",
+      "texto": "O Hebreo diz: <em>Perfecerunt scrutinium scrutinii</em>: Elles levárão ao fim o exame do exame. Como se dissera: Não tiverão mais que indagar, e nada achárão. Pereira."
+    },
+    "fn63_e": {
+      "rotulo": "<em>(e) Chegar-se-ha o homem ao profundo do coração.</em>",
+      "texto": "Quer dizer, que o homem ímpio, quando não ache no innocente obras, que arguir, passará a accusar até os seus occultos pensamentos. Bossuet."
+    },
+    "fn63_f": {
+      "rotulo": "<em>(f) Como as das frechas de crianças.</em>",
+      "texto": "O Hebreo diz: <em>Mas Deos os assetteará</em>. Esta he huma antithesis do verso 4: <em>As suas feridas serão como de repentina setta</em>, quando estejão mais engolfados nos seus longos pensamentos, e projectos. Outros: <em>Mas Deos os assetteará com setta: de repente serão as suas feridas. E farão cahir sobre si as suas mesmas linguas: espantar-se-hão todos os que os virem</em>. Isto he: os seus mesmos malvados conselhos, e acordos, que tomarão, e deliberárão com as suas linguas recahirão sobre elles. <em>Salm.</em> XXXIII. 22. XCIII. 23. Os Setenta lêrão sem dúvida <em>parvulorum simplicium</em>, em vez de <em>subito, repente</em>. P. Scio."
+    }
+  }
+}

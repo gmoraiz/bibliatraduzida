@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-05.pdf",
+      "paginas": [
+        21,
+        23
+      ],
+      "sha256": "44d5189a26a2f5236151235dbb0274f9b979e2c53841f489cfabb5d828ec2d21"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Salmo de Davi quando fugia"
+  },
+  "ultimo": {
+    "versiculo": 9,
+    "trecho": "tua bênção. (5)"
+  },
+  "recorte_sha256": "fa0aa5539a943cbb7d3e94774e30845b0d5fbb8cd94c00c8a929fce16cc0ebea",
+  "observacao": "Começa na página final do Sl 2; na p. 23 começa o Sl 4. A chamada (5) segue a bênção.",
+  "ocr_sha256": "427f0d6472b21b1167ec9996b7e6963683dcef8b6480b52cb7db65b5a9fdc222"
+}

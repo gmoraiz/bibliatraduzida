@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-05.pdf",
+      "paginas": [
+        27,
+        29
+      ],
+      "sha256": "44d5189a26a2f5236151235dbb0274f9b979e2c53841f489cfabb5d828ec2d21"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Ao regente do côro"
+  },
+  "ultimo": {
+    "versiculo": 11,
+    "trecho": "de ignomínia num instante. (4)"
+  },
+  "recorte_sha256": "ca92b55aa05bae2eedc77f0dd2c78ea6f27d505be00b6a2015880cc58ae71a99",
+  "observacao": "Começa na página final do Sl 5. A chamada (4) segue o último versículo.",
+  "ocr_sha256": "dbfbda5f3bcaf55e21cb21164935b1729d910ccc05c163089c9b7e079c66ebcb"
+}

@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-09.pdf",
+      "paginas": [
+        124,
+        128
+      ],
+      "sha256": "25dde1999caaa579062192ec625f9b0289e29c1e46203d14d15d2b5bb9fc4a5e"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "(a) Para o fim entre os Canticos"
+  },
+  "ultimo": {
+    "versiculo": 10,
+    "trecho": "me tens firmado na esperança."
+  },
+  "recorte_sha256": "61804b4e6ad255b9210cff326d60694ac521cdc8a280bfe43147a978668b2db2",
+  "observacao": "Na p. 124 termina o salmo III. O rodapé (g) termina na p. 128.",
+  "ocr_sha256": "2e5a6647252cbc62df0de8b1cf59bb6fc614459061afff6d5f77c09d78a13fd4"
+}

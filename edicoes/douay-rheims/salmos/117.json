@@ -1,6 +1,6 @@
 {
   "num": 117,
-  "sumario": "Confitemini Domino. The psalmist praiseth God for his delivery from evils: putteth his whole trust in him; and foretelleth the coming of Christ. Alleluia.",
+  "sumario": "Confitemini Domino. <em>The psalmist praiseth God for his delivery from evils: putteth his whole trust in him; and foretelleth the coming of Christ.</em> Alleluia.",
   "versiculos": [
     {
       "n": 1,
@@ -116,7 +116,7 @@
     },
     {
       "n": 29,
-      "texto": "O praise ye the Lord, for he is good: for his mercy endureth for ever. ​"
+      "texto": "O praise ye the Lord, for he is good: for his mercy endureth for ever."
     }
   ],
   "notas": {},

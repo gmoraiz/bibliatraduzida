@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-05.pdf",
+      "paginas": [
+        200,
+        203
+      ],
+      "sha256": "44d5189a26a2f5236151235dbb0274f9b979e2c53841f489cfabb5d828ec2d21"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Dos filhos de Jonadab, e dos primeiros cativos."
+  },
+  "ultimo": {
+    "versiculo": 24,
+    "trecho": "os que me solicitam males."
+  },
+  "recorte_sha256": "ea5d4b87f8a34056775c8e975eb85d76981100699e6d505f60fc5723d797d939",
+  "observacao": "O Salmo 69 termina na página 200. O Salmo 71 começa na página 203.",
+  "ocr_sha256": "7e5f924e9371335d3136aa28e3a0fde2a5e86aad920ccb7b44e923f68112a8d1"
+}

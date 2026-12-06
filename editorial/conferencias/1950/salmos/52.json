@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-05.pdf",
+      "paginas": [
+        152,
+        153
+      ],
+      "sha256": "44d5189a26a2f5236151235dbb0274f9b979e2c53841f489cfabb5d828ec2d21"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Sôbre Maelet"
+  },
+  "ultimo": {
+    "versiculo": 7,
+    "trecho": "e alegrar-se-á Israel. (4)"
+  },
+  "recorte_sha256": "9f0cf1c86c4f3501648a1650ad2acdac947db165b92526793406d29e816e2a45",
+  "observacao": "O Salmo 51 termina na página 152.",
+  "ocr_sha256": "fef91b10f941a3e999532b374fae537580cf204ee305e89d51f6e3aeefa55145"
+}

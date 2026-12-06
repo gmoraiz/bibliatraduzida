@@ -1,0 +1,80 @@
+{
+  "num": 28,
+  "sumario": "<em>David descreve neste Salmo os maravilhosos effeitos da Omnipotencia do Senhor, manifestada pela voz do trovão.</em>",
+  "versiculos": [
+    {
+      "n": 0,
+      "texto": "Salmo de David,"
+    },
+    {
+      "n": 1,
+      "texto": "<sup data-nota=\"fn28_a\"><em>(a)</em></sup> Na consummação do Tabernaculo.<br>Trazei ao Senhor, ó filhos de Deos: trazei ao Senhor tenros cordeiros."
+    },
+    {
+      "n": 2,
+      "texto": "Rendei ao Senhor gloria e honra, rendei ao Senhor a gloria devida ao seu Nome: adorai ao Senhor <sup data-nota=\"fn28_b\"><em>(b)</em></sup> no atrio do seu Santuario."
+    },
+    {
+      "n": 3,
+      "texto": "<sup data-nota=\"fn28_c\"><em>(c)</em></sup> Voz do Senhor sobre as aguas, o Deos da magestade trovejou: o Senhor sobre muitas aguas."
+    },
+    {
+      "n": 4,
+      "texto": "Voz do Senhor em poder: voz do Senhor em magnificencia."
+    },
+    {
+      "n": 5,
+      "texto": "Voz do Senhor que quebra os cedros: e o Senhor quebrará os cedros do Libano."
+    },
+    {
+      "n": 6,
+      "texto": "<sup data-nota=\"fn28_d\"><em>(d)</em></sup> E os fará em pequenos pedaços como a hum bezerro do Libano: e ao filho amado do unicornio."
+    },
+    {
+      "n": 7,
+      "texto": "Voz do Senhor que divide a chamma do fogo:"
+    },
+    {
+      "n": 8,
+      "texto": "Voz do Senhor que abala o deserto: porque o Senhor fará tremer o deserto de Cades."
+    },
+    {
+      "n": 9,
+      "texto": "Voz do Senhor <sup data-nota=\"fn28_e\"><em>(e)</em></sup> que prepara os veados, e descubrirá as espessuras: e no seu Templo todos annunciarão a sua gloria."
+    },
+    {
+      "n": 10,
+      "texto": "<sup data-nota=\"fn28_f\"><em>(f)</em></sup> O Senhor faz habitar no diluvio: e o Senhor sentar-se-ha como Rei para sempre."
+    },
+    {
+      "n": 11,
+      "texto": "O Senhor dará fortaleza ao seu Povo: o Senhor bemdirá ao seu Povo em paz."
+    }
+  ],
+  "notas": {
+    "fn28_a": {
+      "rotulo": "(a)",
+      "texto": "<em>Na consummação do Tabernaculo.</em> Assim em termos a Vulgata, <em>In consummatione Tabernaculi.</em> Porém como este titulo falta no Hebreo, e em lugar delle trazem os Setenta est'outro, <em>In exitu Tabernaculi</em>, na sahida do Tabernaculo: Querem alguns Interpretes, que aquelle <em>In consummatione Tabernaculi</em>, se deve entender assim: Na sahida da festa dos Tabernaculos. Bossuet."
+    },
+    "fn28_b": {
+      "rotulo": "(b)",
+      "texto": "<em>No atrio do seu Santuario, &c.</em> O atrio do Santuario, ou Tabernaculo era o lugar onde se congregava o Povo, para assistir ao culto, e aos sacrificios, e representava a Igreja Christã, na qual os Fiéis dão a Deos o verdadeiro culto, e offerecem o sacrificio do Cordeiro immaculado. P. Scio."
+    },
+    "fn28_c": {
+      "rotulo": "(c)",
+      "texto": "<em>Voz do Senhor sobre as aguas, &c.</em> O trovão se chama a cada passo na Escritura <em>voz de Deos.</em> Com esta linguagem sublime se symbolisa a palavra do Evangelho, annunciada pelos Apostolos a toda a terra, cuja soada se ouvio como hum trovão. Calmet."
+    },
+    "fn28_d": {
+      "rotulo": "(d)",
+      "texto": "<em>E os fará em pequenos pedaços, &c. E os fará saltar</em> (diz o Hebreo) <em>como ao bezerro: ao Libano, e ao Sarion, como filhos de unicornios.</em> Isto he, esmagará os cedros com os seus raios, e com violentos furacões os arrancará: e desencaixando-se os penhascos do Libano, e do Sarion com terremotos, saltarão pelo ar, como saltão os bezerrinhos, e os filhos dos unicornios. O Texto dos Setenta, e o da Vulgata são mui obscuros, por se haver trasladado o nome proprio Hebraico, que he do monte Sarion, ou Hermion. <em>Deuteron. III. 9.</em> A voz <em>amado</em> se refere sem dúvida ao Verbo Encarnado, ao Unigenito do Padre, em cuja virtude os Apostolos obrárão cousas maravilhosas na conversão do Mundo. P. Scio."
+    },
+    "fn28_e": {
+      "rotulo": "(e)",
+      "texto": "<em>Que prepara os veados, &c.</em> Assim diz o Hebreo, o que commummente se explica desta maneira: o ruido espantoso do trovão <em>prepara</em> as corças, e as dispõe para que se descarreguem das suas crias antes de tempo, porque segundo o curso ordinario da natureza experimentão para isto maior trabalho, e difficuldade que a maior parte dos outros animaes. Veja-se <em>Job.</em> XXXIX. 1. O <em>Concutientes desertum Cades</em> do verso 8. tambem se deve trasladar no mesmo sentido. Pereira."
+    },
+    "fn28_f": {
+      "rotulo": "(f)",
+      "texto": "<em>O Senhor faz habitar, &c.</em> Lugar escurissimo, como mostrão as varias traducções que delle se encontrão nos Authores. Porque De Carrieres traduz. <em>O Senhor faz demorar sobre a terra hum diluvio d'agua.</em> Saci: <em>O Senhor he o que suspende no ar hum diluvio.</em> Berthier: <em>O Senhor faz habitar os homens no lugar mesmo do diluvio.</em> Hum douto Moderno preferio: <em>O Senhor faz deter o diluvio.</em> Eu segui á letra a Vulgata, deixando ao juizo de cada hum a escolha. Pereira."
+    }
+  }
+}

@@ -1,7 +1,11 @@
 {
   "num": 105,
-  "sumario": "Confitemini Domino. A confession of the manifold sins and ingratitudes of the Israelites. Alleluia. Give glory to the Lord, for he is good: for his mercy endureth for ever.",
+  "sumario": "Confitemini Domino. <em>A confession of the manifold sins and ingratitudes of the Israelites.</em> Alleluia.",
   "versiculos": [
+    {
+      "n": 1,
+      "texto": "Give glory to the Lord, for he is good: for his mercy endureth for ever."
+    },
     {
       "n": 2,
       "texto": "Who shall declare the powers of the Lord? who shall set forth all his praises?"
@@ -16,7 +20,15 @@
     },
     {
       "n": 5,
-      "texto": "That we may see the good of thy chosen, that we may rejoice in the joy of thy nation: that thou mayst be praised with thy inheritance. ​6 We have sinned with our fathers: we have acted unjustly, we have wrought iniquity. 7 Our fathers understood not thy wonders in Egypt: they remembered not the multitude of thy mercies: And they provoked to wrath going up to the sea, even the Red Sea."
+      "texto": "That we may see the good of thy chosen, that we may rejoice in the joy of thy nation: that thou mayst be praised with thy inheritance."
+    },
+    {
+      "n": 6,
+      "texto": "We have sinned with our fathers: we have acted unjustly, we have wrought iniquity."
+    },
+    {
+      "n": 7,
+      "texto": "Our fathers understood not thy wonders in Egypt: they remembered not the multitude of thy mercies: And they provoked to wrath going up to the sea, even the Red Sea."
     },
     {
       "n": 8,
@@ -180,7 +192,7 @@
     },
     {
       "n": 48,
-      "texto": "Blessed be the Lord the God of Israel, from everlasting to everlasting: and let all the people say: So be it, so be it. ​"
+      "texto": "Blessed be the Lord the God of Israel, from everlasting to everlasting: and let all the people say: So be it, so be it."
     }
   ],
   "notas": {},

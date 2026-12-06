@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-05.pdf",
+      "paginas": [
+        347,
+        348
+      ],
+      "sha256": "44d5189a26a2f5236151235dbb0274f9b979e2c53841f489cfabb5d828ec2d21"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Salmo gradual de Davi."
+  },
+  "ultimo": {
+    "versiculo": 3,
+    "trecho": "a bênção, e vida para sempre."
+  },
+  "recorte_sha256": "192c66ed03b7d7dab36c82b2061a695a6221175b08e165e5aaf9d4fab5e5a061",
+  "observacao": "A página 347 é compartilhada com o Salmo 131. A página 348 é compartilhada com o Salmo 133.",
+  "ocr_sha256": "074c13de40207a3fb9c8e91198d905b8a315360c24d99a837161457aced62f87"
+}

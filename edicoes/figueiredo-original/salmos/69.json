@@ -1,0 +1,53 @@
+{
+  "num": 69,
+  "sumario": "<em>David opprimido de huma grande calamidade, se volta a Deos pedindo-lhe prompto soccorro para que fiquem confundidos os seus inimigos, e para consolação, e alegria dos Fiéis.</em>",
+  "versiculos": [
+    {
+      "n": 0,
+      "texto": "<sup data-nota=\"fn69_a\"><em>(a)</em></sup> Para o fim, Salmo de David.",
+      "tipo": "epigrafe"
+    },
+    {
+      "n": 1,
+      "texto": "Em memoria <sup data-nota=\"fn69_b\"><em>(b)</em></sup> de que o Senhor o havia salvado."
+    },
+    {
+      "n": 2,
+      "texto": "O’ Deos, attende ao meu soccorro: Senhor, vem logo para ajudar-me."
+    },
+    {
+      "n": 3,
+      "texto": "<sup data-nota=\"fn69_c\"><em>(c)</em></sup> Confundidos sejão, e envergonhados, os que buscão a minha alma."
+    },
+    {
+      "n": 4,
+      "texto": "<sup data-nota=\"fn69_d\"><em>(d)</em></sup> Voltem-se atrás, e sejão envergonhados, os que me desejão males:<br>Voltem-se logo cheios de confusão, os que me dizem: Bem, bem."
+    },
+    {
+      "n": 5,
+      "texto": "Regozijem-se, e alegrem-se em ti todos os que te buscão, e os que amão a tua salvação digão sempre: Engrandecido seja o Senhor."
+    },
+    {
+      "n": 6,
+      "texto": "Mas eu sou necessitado, e pobre: ó Deos, soccorre-me.<br>O meu favorecedor, e o meu libertador és tu: Senhor, não te demores."
+    }
+  ],
+  "notas": {
+    "fn69_a": {
+      "rotulo": "<em>(a) Para o fim, &amp;c.</em>",
+      "texto": "Parece que David compôz este Salmo quando hia fugindo de Saul ou talvez de Absalão: póde ser tambem que fosse huma formula commum de oração, que usasse o Santo Rei, quando se via em algum grave perigo. P. Scio."
+    },
+    "fn69_b": {
+      "rotulo": "<em>(b) De que o Senhor, &amp;c.</em>",
+      "texto": "No Hebreo faltão estas ultimas palavras, e só se diz: <em>Salmo de David para memoria</em>, ou para lembrar-se, dado <em>ao Mestre dos musicos</em>. Saci."
+    },
+    "fn69_c": {
+      "rotulo": "<em>(c) Confundidos sejão, &amp;c.</em>",
+      "texto": "No Salmo XXXIV. desde o verso 18 por diante se contém com pouca differença quanto ha no presente. Pereira."
+    },
+    "fn69_d": {
+      "rotulo": "<em>(d) Voltem-se atrás, &amp;c.</em>",
+      "texto": "Voltem-se atrás por lhes haverem sahido vans as suas esperanças, os que dizem de mim palavras de injúria, e me desejão a morte. Pereira."
+    }
+  }
+}

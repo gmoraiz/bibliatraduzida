@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-05.pdf",
+      "paginas": [
+        280,
+        284
+      ],
+      "sha256": "44d5189a26a2f5236151235dbb0274f9b979e2c53841f489cfabb5d828ec2d21"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Louvai ao Senhor, e invocai"
+  },
+  "ultimo": {
+    "versiculo": 45,
+    "trecho": "e buscassem a sua lei."
+  },
+  "recorte_sha256": "8032cf9bd4e0486eac52913c6aeff891c4523430055cd03e581f816f9e9c6112",
+  "observacao": "A página 280 contém também o final do Salmo 103. A página 284 contém também o início do Salmo 105. Na nota (4) de 104:12, a fotografia da página 282 documenta a falha. A restituição de “a” está assinalada entre colchetes.",
+  "ocr_sha256": "2aff8b6eafb32265ef5a2c6e43d800b699a3999621aee3e63e7111a25cfb1595"
+}

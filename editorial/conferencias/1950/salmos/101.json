@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-05.pdf",
+      "paginas": [
+        270,
+        274
+      ],
+      "sha256": "44d5189a26a2f5236151235dbb0274f9b979e2c53841f489cfabb5d828ec2d21"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Oração do pobre,"
+  },
+  "ultimo": {
+    "versiculo": 29,
+    "trecho": "dirigida eternamente. (10)"
+  },
+  "recorte_sha256": "31b29d4eadd1f502a852f821f6289288a4009bb73effd1969a5568f3e607e793",
+  "observacao": "A página 270 contém também o final do Salmo 100. A página 274 contém também o início do Salmo 102.",
+  "ocr_sha256": "46795e8c24afeb99d39e6332348536be93d09ce781c0f49fbf932ee5c4fa0694"
+}

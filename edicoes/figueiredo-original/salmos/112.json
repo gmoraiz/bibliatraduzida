@@ -1,0 +1,65 @@
+{
+  "num": 112,
+  "sumario": "<em>Deos olhando des de o Ceo para os bons e humildes a fim de os proteger e amparar.</em>",
+  "versiculos": [
+    {
+      "n": 0,
+      "texto": "<sup data-nota=\"fn112_1\"><em>(a)</em></sup> Alleluia."
+    },
+    {
+      "n": 1,
+      "texto": "<sup data-nota=\"fn112_2\"><em>(b)</em></sup> Louvai, ó meninos, ao Senhor: louvai o Nome do Senhor."
+    },
+    {
+      "n": 2,
+      "texto": "Seja bemdito o Nome do Senhor: des de agora, e para sempre."
+    },
+    {
+      "n": 3,
+      "texto": "Des de o nascimento do Sol até o seu occaso, he digno de louvor o Nome do Senhor.",
+      "margem": "Mat. I. 12."
+    },
+    {
+      "n": 4,
+      "texto": "Excelso he o Senhor sobre todas as Gentes, e a sua gloria he sobre os Ceos."
+    },
+    {
+      "n": 5,
+      "texto": "Quem ha como o Senhor nosso Deos, que habita nas alturas,"
+    },
+    {
+      "n": 6,
+      "texto": "e attende ás cousas humildes no Ceo e na terra?"
+    },
+    {
+      "n": 7,
+      "texto": "Elle levanta da terra ao desvalido, <sup data-nota=\"fn112_3\"><em>(c)</em></sup> e tira da immundicia ao pobre:"
+    },
+    {
+      "n": 8,
+      "texto": "Para o collocar com os Principes, com os Principes do seu Povo."
+    },
+    {
+      "n": 9,
+      "texto": "Elle faz que habite na casa a mulher esteril, <sup data-nota=\"fn112_4\"><em>(d)</em></sup> alegre de se ver mãi de filhos."
+    }
+  ],
+  "notas": {
+    "fn112_1": {
+      "rotulo": "<em>(a) Alleluia.</em>",
+      "texto": "A maior parte dos Interpretes attribue este Salmo a David, que o compôz contemplando, e meditando na bondade do Senhor, que o havia exaltado, para exhortar aos justos a que louvassem o seu Santo Nome. P. Scio."
+    },
+    "fn112_2": {
+      "rotulo": "<em>(b) Louvai, ó meninos, &amp;c.</em>",
+      "texto": "O Hebreo tem: <em>Louvai, servos do Senhor, louvai o Nome do Senhor.</em> A palavra <em>pueri</em> admitte a significação de <em>servos</em>, e de <em>meninos</em>: porém a maior parte dos Padres a interpreta neste ultimo sentido, crendo que o Salmo he como huma exhortação aos meninos para que louvem o Nome do Senhor; porque segundo Santo Agostinho: <em>Dominum non nisi pueri laudant</em>: Só os meninos he que louvão ao Senhor; porque os soberbos não no sabem louvar, entendendo pelo nome de <em>pueri</em> os humildes, e innocentes. Pereira."
+    },
+    "fn112_3": {
+      "rotulo": "<em>(c) E tira da immundicia ao pobre.</em>",
+      "texto": "Levanta do pó da terra aos humildes, como o fez com Saul, David, José, e com outros muitos. Pereira."
+    },
+    "fn112_4": {
+      "rotulo": "<em>(d) Alegre de se ver mãi, &amp;c.</em>",
+      "texto": "Podem ver-se destes exemplos em Sara, Anna mãi de Samuel, e Isabel mãi do Baptista: porém isto allude á Igreja que he Mãi fecunda, e se alegra na multidão de seus filhos. No Hebreo se accrescenta: Halelu-iah. P. Scio."
+    }
+  }
+}

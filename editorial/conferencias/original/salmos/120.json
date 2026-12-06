@@ -1,0 +1,22 @@
+{
+  "fontes": [
+    {
+      "volume": "at-10.pdf",
+      "paginas": [
+        311,
+        312
+      ],
+      "sha256": "f1c5b577b51a01f23535e98f72c5c6d86c9f5b774fdc302d59dda0f6119ef0e9"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 0,
+    "trecho": "Cantico gradual."
+  },
+  "ultimo": {
+    "versiculo": 8,
+    "trecho": "des de agora, e para sempre."
+  },
+  "recorte_sha256": "caad9045861e985104d0a6160dfb4c9e54b7436995474ffacceed582b6f520c9",
+  "ocr_sha256": "9c9807dfa656f7736eaae02d5de9df38843f17b431b432da4e4c5a7b9121e360"
+}

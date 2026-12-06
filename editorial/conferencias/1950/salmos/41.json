@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-05.pdf",
+      "paginas": [
+        120,
+        123
+      ],
+      "sha256": "44d5189a26a2f5236151235dbb0274f9b979e2c53841f489cfabb5d828ec2d21"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Instrução aos filhos de Coré."
+  },
+  "ultimo": {
+    "versiculo": 12,
+    "trecho": "Salvação do meu rosto, e Deus meu."
+  },
+  "recorte_sha256": "866c3f1cfdad07da6889e713e5b46fb766bfda5bc92446273b07a7e9da6e45fb",
+  "observacao": "O Salmo 40 termina na página 120. O sumário e «Ao regente do côro.» já se encontram na página 120. O versículo 1 começa na 121.",
+  "ocr_sha256": "f174973277df39ba611f540e362a358956bd985e307ad09d5cec97bd4fbfdf3e"
+}

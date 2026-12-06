@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-09.pdf",
+      "paginas": [
+        358,
+        360
+      ],
+      "sha256": "25dde1999caaa579062192ec625f9b0289e29c1e46203d14d15d2b5bb9fc4a5e"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Para o fim, de intelligencia de David."
+  },
+  "ultimo": {
+    "versiculo": 11,
+    "trecho": "diante dos teus Santos."
+  },
+  "recorte_sha256": "e02eb9d20b9462a08ce4d4c5ff1c88988dda2fb490e75dfef74c3e26acd09518",
+  "observacao": "Páginas impressas 244–246. O fim do Salmo 50 precede o título na página 244. A nota (f) continua no tomo IX, página física 361 (impressa 247), antes da nota (a) do Salmo 52.",
+  "ocr_sha256": "49fd9f1e4492d113a5a6b79e243d165b4e0752c2654dc96635d980a161b7e62a"
+}

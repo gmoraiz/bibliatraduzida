@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-05.pdf",
+      "paginas": [
+        232,
+        233
+      ],
+      "sha256": "44d5189a26a2f5236151235dbb0274f9b979e2c53841f489cfabb5d828ec2d21"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Salmo de Asaf."
+  },
+  "ultimo": {
+    "versiculo": 8,
+    "trecho": "em tôdas as gentes. (4)"
+  },
+  "recorte_sha256": "9afe30f1c16d2aa8c654f021637d52d43ce1e157d8d0ee2a12cbb595115985dc",
+  "observacao": "A página 232 contém também o final do Salmo 80. A página 233 contém também o início do Salmo 82.",
+  "ocr_sha256": "c40714e5f1ad1a1c470a6342a47c4ef156fb7548f48aa1eb5916623ccc3ca2c0"
+}

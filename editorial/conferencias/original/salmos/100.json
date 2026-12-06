@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-10.pdf",
+      "paginas": [
+        165,
+        167
+      ],
+      "sha256": "f1c5b577b51a01f23535e98f72c5c6d86c9f5b774fdc302d59dda0f6119ef0e9"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "(a) Salmo do mesmo David."
+  },
+  "ultimo": {
+    "versiculo": 8,
+    "trecho": "a todos os que obravão maldade."
+  },
+  "recorte_sha256": "47b53410a0a6e1c69402568060e8b4afd5b968be024500fc49b5349d8d41593d",
+  "observacao": "Tomo X, páginas impressas 157–159.",
+  "ocr_sha256": "a66bd027cbfa4bbf8e865ffee233ff0a3c958337f979f017aa3c7fddd7452bd6"
+}

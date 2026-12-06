@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-05.pdf",
+      "paginas": [
+        26,
+        27
+      ],
+      "sha256": "44d5189a26a2f5236151235dbb0274f9b979e2c53841f489cfabb5d828ec2d21"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Ao regente do côro"
+  },
+  "ultimo": {
+    "versiculo": 13,
+    "trecho": "nos coroaste, como com escudo."
+  },
+  "recorte_sha256": "5d8582b96df6fbf50319512f6bd0687120ce2900e46131b115c0bce12d349def",
+  "observacao": "Na p. 27 começa o Sl 6.",
+  "ocr_sha256": "dda258c293ba7b83d518bdab27a21f7cba09dbef88f351a523ca18f48ed84205"
+}

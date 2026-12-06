@@ -1,6 +1,6 @@
 {
   "num": 99,
-  "sumario": "Jubilate Deo. All are invited to rejoice in God the creator of all.",
+  "sumario": "Jubilate Deo. <em>All are invited to rejoice in God the creator of all.</em>",
   "versiculos": [
     {
       "n": 1,
@@ -12,7 +12,15 @@
     },
     {
       "n": 3,
-      "texto": "Know ye that the Lord he is God: he made us, and not we ourselves. We are his people and the sheep of his pasture. 4 Go ye into his gates with praise, into his courts with hymns: and give glory to him. Praise ye his name: 5 For the Lord is sweet, his mercy endureth for ever, and his truth to generation and generation. ​"
+      "texto": "Know ye that the Lord he is God: he made us, and not we ourselves. <em>We are</em> his people and the sheep of his pasture."
+    },
+    {
+      "n": 4,
+      "texto": "Go ye into his gates with praise, into his courts with hymns: and give glory to him. Praise ye his name:"
+    },
+    {
+      "n": 5,
+      "texto": "For the Lord is sweet, his mercy endureth for ever, and his truth to generation and generation."
     }
   ],
   "notas": {},

@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-05.pdf",
+      "paginas": [
+        176,
+        178
+      ],
+      "sha256": "44d5189a26a2f5236151235dbb0274f9b979e2c53841f489cfabb5d828ec2d21"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Quando estava no deserto da Iduméia."
+  },
+  "ultimo": {
+    "versiculo": 12,
+    "trecho": "que falam coisas iníquas. (5)"
+  },
+  "recorte_sha256": "2d73160640ec49495bd3a3bebac0b4dba74c370177a70e210a56de1294316b1a",
+  "observacao": "O Salmo 63 começa na página 178.",
+  "ocr_sha256": "22c7ea24a6c4a073c48bdbbfaa11482c98ea37cf48ac02673ebba4f83573df4a"
+}

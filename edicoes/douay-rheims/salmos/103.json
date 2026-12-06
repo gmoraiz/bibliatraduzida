@@ -1,6 +1,6 @@
 {
   "num": 103,
-  "sumario": "Benedic, anima. God is to be praised for his mighty works, and wonderful providence.",
+  "sumario": "Benedic, anima. <em>God is to be praised for his mighty works, and wonderful providence.</em>",
   "versiculos": [
     {
       "n": 1,
@@ -140,7 +140,7 @@
     },
     {
       "n": 35,
-      "texto": "Let sinners be consumed out of the earth, and the unjust, so that they be no more: O my soul, bless thou the Lord. ​"
+      "texto": "Let sinners be consumed out of the earth, and the unjust, so that they be no more: O my soul, bless thou the Lord."
     }
   ],
   "notas": {},

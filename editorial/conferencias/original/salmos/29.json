@@ -1,0 +1,22 @@
+{
+  "fontes": [
+    {
+      "volume": "at-09.pdf",
+      "paginas": [
+        235,
+        238
+      ],
+      "sha256": "25dde1999caaa579062192ec625f9b0289e29c1e46203d14d15d2b5bb9fc4a5e"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "(b) Na Dedicação da casa de David."
+  },
+  "ultimo": {
+    "versiculo": 13,
+    "trecho": "eu te louvarei eternamente."
+  },
+  "recorte_sha256": "b9ea7878bf6a5789873c86aafcf3e25e2dee33e4243eb113b7754875d4415bee",
+  "ocr_sha256": "4dc2389011c1336cd3f3869cad2c0038125668168e701cb525e092c1026e9962"
+}

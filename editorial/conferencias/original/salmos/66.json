@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-09.pdf",
+      "paginas": [
+        422,
+        424
+      ],
+      "sha256": "25dde1999caaa579062192ec625f9b0289e29c1e46203d14d15d2b5bb9fc4a5e"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Sobre os hymnos,"
+  },
+  "ultimo": {
+    "versiculo": 8,
+    "trecho": "todos os limites da terra."
+  },
+  "recorte_sha256": "55fccfda3b0c79dd0d7289922bf0d9745ff9d4c0c7a433496e495793bfb8ddd7",
+  "observacao": "Páginas impressas 308–310. A primeira traz o final do Salmo 65. O título do Salmo 67 vem após a nota (c) de 66:7 na última página.",
+  "ocr_sha256": "54b1b2512db67c6a864bdcf0b4e446c1b09de22b681822ffc7743769883bc40e"
+}

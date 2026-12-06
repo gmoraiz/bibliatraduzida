@@ -1,0 +1,88 @@
+{
+  "num": 29,
+  "sumario": "<em>Neste Salmo David convida a todos os Povos a que se unão a elle para dar graças ao Senhor, pelo ter livrado de grandes tribulações, e da morte de que estava ameaçado.</em>",
+  "versiculos": [
+    {
+      "n": 0,
+      "texto": "<sup data-nota=\"fn29_a\"><em>(a)</em></sup> Salmo de Cantico."
+    },
+    {
+      "n": 1,
+      "texto": "<sup data-nota=\"fn29_b\"><em>(b)</em></sup> Na Dedicação da casa de David."
+    },
+    {
+      "n": 2,
+      "texto": "Eu te glorificarei, Senhor, porque me recebeste: e não comprazeste a meus inimigos, em meu damno."
+    },
+    {
+      "n": 3,
+      "texto": "Senhor meu Deos, eu clamei a ti, e tu me saraste."
+    },
+    {
+      "n": 4,
+      "texto": "Senhor, tiraste do Inferno a minha alma: puzeste-me a salvo dos que descem ao lago."
+    },
+    {
+      "n": 5,
+      "texto": "Santos do Senhor, cantai-lhe hymnos: e celebrai a memoria da sua santidade."
+    },
+    {
+      "n": 6,
+      "texto": "<sup data-nota=\"fn29_c\"><em>(c)</em></sup> Porque elle nos fere na sua ira: e elle nos dá a vida na sua boa vontade.<br><sup data-nota=\"fn29_d\"><em>(d)</em></sup> De tarde estaremos em lagrimas: e de manhã em alegria."
+    },
+    {
+      "n": 7,
+      "texto": "Ora eu tinha dito <sup data-nota=\"fn29_e\"><em>(e)</em></sup> na minha abundancia: Não terei jámais mudança."
+    },
+    {
+      "n": 8,
+      "texto": "Senhor, por teu querer <sup data-nota=\"fn29_f\"><em>(f)</em></sup> déste firmeza á minha prosperidade.<br>Apartaste de mim teu rosto, e eu fiquei conturbado."
+    },
+    {
+      "n": 9,
+      "texto": "A ti, Senhor, clamarei: e ao meu Deos rogarei."
+    },
+    {
+      "n": 10,
+      "texto": "Que proveito ha no meu sangue, se desço á corrupção?<br>Por ventura dirá o pó o teu louvor, ou publicará elle a tua verdade?"
+    },
+    {
+      "n": 11,
+      "texto": "O Senhor me ouvio, e se compadeceo de mim: o Senhor se fez meu ajudador."
+    },
+    {
+      "n": 12,
+      "texto": "Tu converteste o meu pranto em gôzo: tu rasgaste o meu saco, e todo me cercaste d'alegria."
+    },
+    {
+      "n": 13,
+      "texto": "Para que te cante na minha gloria; e eu não tenha penas: Senhor Deos meu, eu te louvarei eternamente."
+    }
+  ],
+  "notas": {
+    "fn29_a": {
+      "rotulo": "(a)",
+      "texto": "<em>Salmo de Cantico.</em> Entre os Hebreos havia huns Salmos, que se chamavão <em>Salmos Canticos</em>, e outros, que se chamavão <em>Canticos Salmos.</em> A differença, que os Interpretes considerão, e apontão, consiste em dizer, que os <em>Salmos Canticos</em> erão aquelles, em que os instrumentos precedião ás vozes: e pelo contrario os <em>Canticos Salmos</em> aquelles, em que as vozes precedião aos instrumentos. Pereira."
+    },
+    "fn29_b": {
+      "rotulo": "(b)",
+      "texto": "<em>Na Dedicação da casa de David.</em> Deste costume de se dedicarem a Deos as casas, se faz menção no Deuteron. XX. 5. E os Interpretes referem a deste titulo para a Dedicação, que se fez da casa de David, depois de polluta por Absalão seu filho, e perseguidor. Bossuet."
+    },
+    "fn29_c": {
+      "rotulo": "(c)",
+      "texto": "<em>Porque elle nos fere na sua ira, &c.</em> O Hebreo lê: <em>Porque a sua ira he momentanea.</em> O que a Vulgata verte: <em>Quoniam ira in indignatione ejus, & vita in voluntate ejus.</em> O que Saci verte: <em>Porque o castigo he a consequencia da sua indignação, e a vida he hum puro effeito do seu amor.</em> De Carrieres: <em>Porque a ira vem da sua indignação, e a vida he hum puro effeito da sua boa vontade.</em> Eu segui a Versão de Calmet, por me parecer mais simples, e desembaraçada. Pereira."
+    },
+    "fn29_d": {
+      "rotulo": "(d)",
+      "texto": "<em>De tarde estaremos em lagrimas, &c.</em> Neste sentido disse Jesu Christo aos seus Apostolos: <em>Mas a vossa tristeza se converterá em gôzo.</em> E com esta comparação se confirma o que fica dito no antecedente verso. Saci."
+    },
+    "fn29_e": {
+      "rotulo": "(e)",
+      "texto": "<em>Na minha abundancia.</em> O Hebreo tem: <em>no estado da minha prosperidade:</em> e assim o exprimio Le Gros. Pereira."
+    },
+    "fn29_f": {
+      "rotulo": "(f)",
+      "texto": "<em>Déste firmeza á minha prosperidade.</em> O Hebreo tem: <em>Senhor, por tua vontade, favor, fizeste estar na minha mente a fortaleza: déste estado firme ao meu Reino, cujo assento estava no monte de Sião.</em> P. Scio."
+    }
+  }
+}

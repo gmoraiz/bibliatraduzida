@@ -1,6 +1,6 @@
 {
   "num": 131,
-  "sumario": "Memento, Domine. A prayer for the fulfilling of the promise made to David. A gradual canticle.",
+  "sumario": "Memento, Domine. <em>A prayer for the fulfilling of the promise made to David.</em> A gradual canticle.",
   "versiculos": [
     {
       "n": 1,
@@ -72,7 +72,7 @@
     },
     {
       "n": 18,
-      "texto": "His enemies I will clothe with confusion: but upon him will my sanctification flourish. ​"
+      "texto": "His enemies I will clothe with confusion: but upon him will my sanctification flourish."
     }
   ],
   "notas": {},

@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-05.pdf",
+      "paginas": [
+        264,
+        266
+      ],
+      "sha256": "44d5189a26a2f5236151235dbb0274f9b979e2c53841f489cfabb5d828ec2d21"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Salmo do mesmo Davi."
+  },
+  "ultimo": {
+    "versiculo": 9,
+    "trecho": "e os povos em eqüidade:"
+  },
+  "recorte_sha256": "e719a865cde8a8c523c8659216675daae26d9fb420da75c40b0a19bb39dbfc3a",
+  "observacao": "A página 264 contém também o final do Salmo 96. A página 266 contém também o início do Salmo 98. O recorte anterior terminava em 97:8. A página 266 completa o salmo com 97:9.",
+  "ocr_sha256": "cb4bdefb45099b948294a14e68c1751e454d5f8da99eb366ea5ed17699581738"
+}

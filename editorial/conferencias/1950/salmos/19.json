@@ -1,0 +1,22 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-05.pdf",
+      "paginas": [
+        61,
+        62
+      ],
+      "sha256": "44d5189a26a2f5236151235dbb0274f9b979e2c53841f489cfabb5d828ec2d21"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Ao regente do côro, salmo de Davi."
+  },
+  "ultimo": {
+    "versiculo": 10,
+    "trecho": "em que te invocarmos."
+  },
+  "recorte_sha256": "549be5fa8e2c5eee8400446f6ebe8e1ffa15f0a3bd04a32068d270af2106f706",
+  "ocr_sha256": "f31669c6ae73d8ccb6c6c92695dccd29824df32f055cef8d5a10b65b1c67292f"
+}

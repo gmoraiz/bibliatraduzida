@@ -1,0 +1,60 @@
+{
+  "num": 52,
+  "sumario": "<em>Descreve David a impiedade, e geral corrupção dos mundanos, e a perseguição que elles tem declarado contra os Fiéis: ameaça-os com o juizo de Deos, desejando que seja promptamente executado para verdadeiro allivio, e consolação da sua Igreja.</em>",
+  "versiculos": [
+    {
+      "n": 0,
+      "texto": "<sup data-nota=\"fn52_a\"><em>(a)</em></sup> Para o fim,",
+      "tipo": "epigrafe"
+    },
+    {
+      "n": 1,
+      "texto": "Sobre Maeleth de intelligencia de David.<br>Disse o nescio no seu coração: Não ha Deos.",
+      "margem": "Psal. XIII. 1."
+    },
+    {
+      "n": 2,
+      "texto": "Pervertêrão-se, e se tem feito abominaveis em iniquidades: não ha quem faça bem."
+    },
+    {
+      "n": 3,
+      "texto": "Deos desde o Ceo olhou sobre os filhos dos homens: para ver se ha quem tenha intelligencia, ou busque a Deos.",
+      "margem": "Psal. XIII. 2."
+    },
+    {
+      "n": 4,
+      "texto": "Todos se desviárão, juntamente se fizerão inuteis: não ha quem faça bem, não ha sequer hum só.",
+      "margem": "Rom. III. 12."
+    },
+    {
+      "n": 5,
+      "texto": "Por ventura não virão em conhecimento todos os que obrão iniquidade, os que devorão o meu Povo como quem come pão?"
+    },
+    {
+      "n": 6,
+      "texto": "Não invocárão a Deos: <sup data-nota=\"fn52_b\"><em>(b)</em></sup> alli tremêrão de medo, onde não havia que temer.<br><sup data-nota=\"fn52_c\"><em>(c)</em></sup> Porque Deos dissipou os ossos daquelles que contentão aos homens: forão confundidos, porque Deos os desprezou."
+    },
+    {
+      "n": 7,
+      "texto": "Quem dará de Sião a salvação a Israël? quando Deos pozer fim ao cativeiro do seu Povo, regozijar-se-ha Jacob, <sup data-nota=\"fn52_d\"><em>(d)</em></sup> e alegrar-se-ha Israel."
+    }
+  ],
+  "notas": {
+    "fn52_a": {
+      "rotulo": "<em>(a) Para o fim, &amp;c.</em>",
+      "texto": "Este Salmo he huma repetição do Salmo XIII, accrescentadas algumas cousas, com que David no Juizo de Theodoreto, e Bossuet parece, que vaticina o desbarato do exercito de Sennaquerib, e a Jerusalem livre do sitio, que elle lhe pozera. Outros com Calmet, e de Carrieres o entendem do tempo, e soltura do cativeiro de Babylonia. O titulo do Hebreo he: <em>Maskil de David</em>, dado <em>ao Mestre dos Musicos sobre Machalath</em>. S. Jeronymo traduz: <em>Sobre o Coro</em>. Outros crêm que o Maeleth ou <em>Machalath</em> seja hum instrumento musico, ao som do qual devia cantar-se este Salmo. Pereira."
+    },
+    "fn52_b": {
+      "rotulo": "<em>(b) Alli tremêrão de medo, &amp;c.</em>",
+      "texto": "O sentido he: Que devendo temer a Deos; temêrão aos homens, a quem não devião procurar agradar. Saci."
+    },
+    "fn52_c": {
+      "rotulo": "<em>(c) Porque Deos, &amp;c.</em>",
+      "texto": "Este versiculo não se lê no <em>Salm.</em> XIII. Deos destroe o poder daquelles, que por contentar aos homens, atropelão a sua divina Lei. Padecerão eterna confusão, porque Deos os apartará de si P. Scio."
+    },
+    "fn52_d": {
+      "rotulo": "<em>(d) E alegrar-se-ha Israel.</em>",
+      "texto": "Quando sahirá de Sião o Salvador de Israel, aquelle que ha de pôr fim á oppressão que padece Israel, livrando ao seu Povo da escravidão do peccado, e do Demonio? O que alegrará em grande maneira a Jacob, e celebrará o novo Povo de Israel com canticos, e festas. P. Scio."
+    }
+  }
+}

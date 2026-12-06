@@ -1,6 +1,6 @@
 {
   "num": 39,
-  "sumario": "Expectans expectavi. Christ’s coming, and redeeming mankind.",
+  "sumario": "Expectans expectavi. <em>Christ’s coming, and redeeming mankind.</em>",
   "versiculos": [
     {
       "n": 1,
@@ -72,7 +72,7 @@
     },
     {
       "n": 18,
-      "texto": "But I am a beggar and poor: the Lord is careful for me. Thou art my helper and my protector: O my God, be not slack. ​"
+      "texto": "But I am a beggar and poor: the Lord is careful for me. Thou art my helper and my protector: O my God, be not slack."
     }
   ],
   "notas": {},

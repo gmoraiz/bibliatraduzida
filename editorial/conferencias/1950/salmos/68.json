@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-05.pdf",
+      "paginas": [
+        194,
+        199
+      ],
+      "sha256": "44d5189a26a2f5236151235dbb0274f9b979e2c53841f489cfabb5d828ec2d21"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Ao regente do côro."
+  },
+  "ultimo": {
+    "versiculo": 37,
+    "trecho": "o seu nome, habitarão nela."
+  },
+  "recorte_sha256": "4e4866fc0cffb22808fa1030ab4bf439fbfad55a44dfffdd059b3e89b967b9a8",
+  "observacao": "O Salmo 67 termina na página 194. O Salmo 69 começa na página 199.",
+  "ocr_sha256": "f9d3252156eb3fc737c164269d2a94ef1ecb90e59e559252d3a3d044792c97fb"
+}

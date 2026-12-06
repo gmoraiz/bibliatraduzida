@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-10.pdf",
+      "paginas": [
+        164,
+        165
+      ],
+      "sha256": "f1c5b577b51a01f23535e98f72c5c6d86c9f5b774fdc302d59dda0f6119ef0e9"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Salmo de louvor."
+  },
+  "ultimo": {
+    "versiculo": 5,
+    "trecho": "de geração em geração."
+  },
+  "recorte_sha256": "8bac7a3e9f5ce447915a2333d917da05c55853fd8dd98bfa9b79016931192540",
+  "observacao": "Tomo X, páginas impressas 156–157.",
+  "ocr_sha256": "87ba95b64c2f27d15dcc0d186eb9ae9bcf92fe429004373b821566cf8b3dbf44"
+}

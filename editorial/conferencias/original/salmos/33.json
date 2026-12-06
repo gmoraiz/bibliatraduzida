@@ -1,0 +1,22 @@
+{
+  "fontes": [
+    {
+      "volume": "at-09.pdf",
+      "paginas": [
+        256,
+        260
+      ],
+      "sha256": "25dde1999caaa579062192ec625f9b0289e29c1e46203d14d15d2b5bb9fc4a5e"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Salmo de David, (a) quando"
+  },
+  "ultimo": {
+    "versiculo": 23,
+    "trecho": "e todos os que esperão nelle não pereceráõ."
+  },
+  "recorte_sha256": "d47e889b8ce336c26b37ddae982c505e12df997b2354e05377ca907a6a9ea41c",
+  "ocr_sha256": "d0bc5e3d404a28c5eafdead8d828dd132a14729b2cfb01df3a45a64dbb0f328b"
+}

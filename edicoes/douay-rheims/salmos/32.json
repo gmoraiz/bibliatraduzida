@@ -1,6 +1,6 @@
 {
   "num": 32,
-  "sumario": "Exultate, justi. An exhortation to praise God, and to trust in him.",
+  "sumario": "Exultate, justi. <em>An exhortation to praise God, and to trust in him.</em>",
   "versiculos": [
     {
       "n": 1,
@@ -88,7 +88,7 @@
     },
     {
       "n": 22,
-      "texto": "Let thy mercy, O Lord, be upon us, as we have hoped in thee. ​"
+      "texto": "Let thy mercy, O Lord, be upon us, as we have hoped in thee."
     }
   ],
   "notas": {},

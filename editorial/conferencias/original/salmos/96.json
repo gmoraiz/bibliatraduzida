@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-10.pdf",
+      "paginas": [
+        155,
+        158
+      ],
+      "sha256": "f1c5b577b51a01f23535e98f72c5c6d86c9f5b774fdc302d59dda0f6119ef0e9"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "O Mesmo David,"
+  },
+  "ultimo": {
+    "versiculo": 12,
+    "trecho": "a memoria da sua santidade."
+  },
+  "recorte_sha256": "a5bdcbc8a392080d2b8c4c3cbdc4dc5953ad0754dede0d51ecae962d8981261f",
+  "observacao": "Tomo X, páginas impressas 147–150.",
+  "ocr_sha256": "2544fd36693103b0e969ad3d33eff78324699757361308a633b7954f64c78be3"
+}

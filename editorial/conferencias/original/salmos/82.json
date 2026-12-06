@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-10.pdf",
+      "paginas": [
+        95,
+        99
+      ],
+      "sha256": "f1c5b577b51a01f23535e98f72c5c6d86c9f5b774fdc302d59dda0f6119ef0e9"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "(a) Cantico de Salmo de Asaf."
+  },
+  "ultimo": {
+    "versiculo": 19,
+    "trecho": "em toda a terra."
+  },
+  "recorte_sha256": "766d5a8cc184aed81cfd3271c0922797e2b9dc277a26c54a5687c0ab05b16ab3",
+  "observacao": "Tomo X, páginas impressas 87–91.",
+  "ocr_sha256": "6c678a1a7d5de9400851c94f09b6114cc4609ae0a79237703959d50f62fae785"
+}

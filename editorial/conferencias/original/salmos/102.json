@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-10.pdf",
+      "paginas": [
+        176,
+        180
+      ],
+      "sha256": "f1c5b577b51a01f23535e98f72c5c6d86c9f5b774fdc302d59dda0f6119ef0e9"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "(a) Do mesmo David."
+  },
+  "ultimo": {
+    "versiculo": 22,
+    "trecho": "ó alma minha, ao Senhor."
+  },
+  "recorte_sha256": "3558767634f9242564ed52b0957cdbd69813a525dbaeb944b60a5edef9c24838",
+  "observacao": "Tomo X, páginas impressas 168–172.",
+  "ocr_sha256": "093b213461824e8addcfdc6de1600b09fa29282b5982810becd3bf1640cf1559"
+}

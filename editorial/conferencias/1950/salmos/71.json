@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-05.pdf",
+      "paginas": [
+        203,
+        206
+      ],
+      "sha256": "44d5189a26a2f5236151235dbb0274f9b979e2c53841f489cfabb5d828ec2d21"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Para Salomão."
+  },
+  "ultimo": {
+    "versiculo": 20,
+    "trecho": "de Davi filho de Jesse. (9)"
+  },
+  "recorte_sha256": "f3f832668160ff891c906805ae1889978945c1539c99101da1e29a3dacd1db9e",
+  "observacao": "O Salmo 70 termina na página 203.",
+  "ocr_sha256": "e2c7cee13e0db7dca5c66ef5ccf7e63d9bc84a519341ca021c6aafe6dd816031"
+}

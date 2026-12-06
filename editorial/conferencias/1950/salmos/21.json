@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-05.pdf",
+      "paginas": [
+        64,
+        70
+      ],
+      "sha256": "44d5189a26a2f5236151235dbb0274f9b979e2c53841f489cfabb5d828ec2d21"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Ao regente do côro, salmo de Davi"
+  },
+  "ultimo": {
+    "versiculo": 32,
+    "trecho": "ao qual fêz o Senhor. (19)"
+  },
+  "recorte_sha256": "1e209ddfc9b15af0a63909ae52392f61642f7f6c82a89b0550bae1de316d51e4",
+  "observacao": "A chamada (19) segue o último versículo. Na p. 64 termina o Sl 20; na p. 70 começa o Sl 22.",
+  "ocr_sha256": "23fd036f81cc2373f82f98ff9ece8e2791efb3e17d5db4b6881a94bf5d1f1ff9"
+}

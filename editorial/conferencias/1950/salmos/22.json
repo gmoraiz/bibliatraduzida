@@ -1,0 +1,22 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-05.pdf",
+      "paginas": [
+        70,
+        71
+      ],
+      "sha256": "44d5189a26a2f5236151235dbb0274f9b979e2c53841f489cfabb5d828ec2d21"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Salmo de Davi."
+  },
+  "ultimo": {
+    "versiculo": 6,
+    "trecho": "por diuturnidade de dias."
+  },
+  "recorte_sha256": "cbf102e796e7ba5ad0e8d7b1e4a1ef96c7b3e0c8227359ce44ed35024d2945f9",
+  "ocr_sha256": "db55e337fcd91bc8f7835d25d1596b16a1dc56c75dde715cbaad75b064e5df10"
+}

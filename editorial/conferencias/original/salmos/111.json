@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-10.pdf",
+      "paginas": [
+        242,
+        244
+      ],
+      "sha256": "f1c5b577b51a01f23535e98f72c5c6d86c9f5b774fdc302d59dda0f6119ef0e9"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 0,
+    "trecho": "Alleluia,"
+  },
+  "ultimo": {
+    "versiculo": 10,
+    "trecho": "o desejo dos peccadores perecerá."
+  },
+  "recorte_sha256": "ca8108a765787fe2c4f8c5b90cef0b2616979ab63b0d2e3e05d074904fabca11",
+  "observacao": "Tomo X, páginas impressas 234–236. A nota (f) de 111,7 termina na página física 245 (impressa 237).",
+  "ocr_sha256": "5adc6cc506233890b1c96a74f58ce877cad1bb21fd576fe759dda27bae33e73f"
+}

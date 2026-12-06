@@ -3,8 +3,12 @@
   "sumario": "In finem. Psalmus David.",
   "versiculos": [
     {
+      "n": 1,
+      "texto": "In finem. Psalmus David."
+    },
+    {
       "n": 2,
-      "texto": "Exaudiat te Dominus in die tribulationis; protegat te nomen Dei Jacob."
+      "texto": "Exaudiat te Dominus in die tribulationis ; protegat te nomen Dei Jacob."
     },
     {
       "n": 3,
@@ -20,19 +24,19 @@
     },
     {
       "n": 6,
-      "texto": "Lætabimur in salutari tuo, et in nomine Dei nostri magnificabimur."
+      "texto": "Lætabimur in salutari tuo ; et in nomine Dei nostri magnificabimur."
     },
     {
       "n": 7,
-      "texto": "Impleat Dominus omnes petitiones tuas. Nunc cognovi quoniam salvum fecit Dominus christum suum. Exaudiet illum de cælo sancto suo, in potentatibus salus dexteræ ejus."
+      "texto": "Impleat Dominus omnes petitiones tuas ; nunc cognovi quoniam salvum fecit Dominus christum suum. Exaudiet illum de cælo sancto suo, in potentatibus salus dexteræ ejus."
     },
     {
       "n": 8,
-      "texto": "Hi in curribus, et hi in equis; nos autem in nomine Domini Dei nostri invocabimus."
+      "texto": "Hi in curribus, et hi in equis ; nos autem in nomine Domini Dei nostri invocabimus."
     },
     {
       "n": 9,
-      "texto": "Ipsi obligati sunt, et ceciderunt; nos autem surreximus, et erecti sumus."
+      "texto": "Ipsi obligati sunt, et ceciderunt ; nos autem surreximus, et erecti sumus."
     },
     {
       "n": 10,

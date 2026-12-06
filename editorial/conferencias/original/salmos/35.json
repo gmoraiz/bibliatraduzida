@@ -1,0 +1,22 @@
+{
+  "fontes": [
+    {
+      "volume": "at-09.pdf",
+      "paginas": [
+        268,
+        272
+      ],
+      "sha256": "25dde1999caaa579062192ec625f9b0289e29c1e46203d14d15d2b5bb9fc4a5e"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "(a) Para o fim, do mesmo David"
+  },
+  "ultimo": {
+    "versiculo": 13,
+    "trecho": "e não se podérão levantar."
+  },
+  "recorte_sha256": "2acc61de938865be901a46822be2a26361242233ee9d3ed92d5c714590a02170",
+  "ocr_sha256": "cf8b5a5f98a49e07e8e8d8fce2b541049b406c76cc4ecde1b37798658aa1c332"
+}

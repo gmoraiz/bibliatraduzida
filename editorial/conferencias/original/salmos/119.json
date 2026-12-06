@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-10.pdf",
+      "paginas": [
+        306,
+        310
+      ],
+      "sha256": "f1c5b577b51a01f23535e98f72c5c6d86c9f5b774fdc302d59dda0f6119ef0e9"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "(a) Cantico gradual."
+  },
+  "ultimo": {
+    "versiculo": 7,
+    "trecho": "elles me contradizião sem razão."
+  },
+  "recorte_sha256": "3edadeeb5544b7f72a0ab7c17d38f24717ce64427cd5ba85a8ae773f310fdee2",
+  "observacao": "A página 306 encerra o Salmo 118 e sua nota (kk).",
+  "ocr_sha256": "6661b9d5dbda5e7101a0ff67cb466c1b0a980f9d5311ebb313282d119cce60a1"
+}

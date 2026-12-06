@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-09.pdf",
+      "paginas": [
+        159,
+        161
+      ],
+      "sha256": "25dde1999caaa579062192ec625f9b0289e29c1e46203d14d15d2b5bb9fc4a5e"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "(a) Para o fim, Salmo de David."
+  },
+  "ultimo": {
+    "versiculo": 6,
+    "trecho": "ao Nome do Senhor Altissimo."
+  },
+  "recorte_sha256": "d7a3089c08e2b94df6371186c6761098f814081f44ac76329f545b1fe063ad1e",
+  "observacao": "O rodapé (e) precede o título do Sl XIII na p. 161.",
+  "ocr_sha256": "57be40f3988b3da6bca4bf4d757443db53d494f523ff49c6da2f6e155443c5a2"
+}

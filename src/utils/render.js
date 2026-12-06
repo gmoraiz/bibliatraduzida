@@ -17,7 +17,7 @@ function renderCorrection(correction, id) {
   const { sugestao, imagem, pdf, local, descricao, explicacao, fonte } = correction;
   const imageUrl = escapeHtmlAttr(imagem);
   const sourceTitle = escapeHtmlAttr(fonte?.titulo);
-  const source = /^https?:\/\//i.test(fonte?.url) ? `<a href="${escapeHtmlAttr(fonte.url)}" target="_blank" rel="noopener noreferrer">${sourceTitle}</a>` : sourceTitle;
+  const source = /^(?:https?:\/\/|\/edicoes\/)/i.test(fonte?.url) ? `<a href="${escapeHtmlAttr(fonte.url)}" target="_blank" rel="noopener noreferrer">${sourceTitle}</a>` : sourceTitle;
   const page = pdf ? `<a href="${escapeHtmlAttr(pdf)}" target="_blank" rel="noopener">Ver página no PDF</a> · ` : '';
   const title = sugestao ? `Sugestão editorial [${escapeHtmlAttr(sugestao)}]` : 'Trecho apagado';
   return `<span class="fn-editorial" id="${id}" role="region" aria-labelledby="${id}_titulo" hidden>
@@ -49,8 +49,32 @@ function endnoteKeys(item) {
 }
 
 export function numberedNotes(chapter) {
-  return [...new Set((chapter?.versiculos || []).flatMap(endnoteKeys)
+  return [...new Set([...(chapter?.versiculos || []), ...(chapter?.bis?.versiculos || [])].flatMap(endnoteKeys)
     .filter(key => chapter.notas?.[key]))];
+}
+
+export function readingVerses(chapter) {
+  const verses = [];
+  let headings = [];
+  for (const section of [chapter, chapter?.bis].filter(Boolean)) {
+    const offset = verses.at(-1)?.n || 0;
+    const isSecondSection = section === chapter.bis;
+    if (isSecondSection && (section.titulo || section.sumario || section.sumarioNota)) headings.push({ section });
+    for (const item of section.versiculos || []) {
+      if (item.tipo === 'bio') continue;
+      if (item.tipo === 'estrofe') {
+        headings.push(item);
+        continue;
+      }
+      const verse = isSecondSection ? {
+        ...item, n: offset + item.n, numeroImpresso: item.numeroImpresso ?? item.n,
+        secao: section.titulo || 'segunda parte',
+      } : item;
+      verses.push(headings.length ? { ...verse, headings } : verse);
+      headings = [];
+    }
+  }
+  return verses;
 }
 
 export function renderVerseHtml(item, notes, numbered, prefix, comparison = false) {
@@ -73,16 +97,32 @@ export function renderVerseHtml(item, notes, numbered, prefix, comparison = fals
     .join('');
   let callIndex = 0;
   const text = linkCorrections(source, passageRefs).replace(calls, () => inlineNotes[callIndex++]);
+  if (item.tipo === 'estrofe') {
+    const title = `<em>${escapeHtmlAttr(item.titulo)}</em>`;
+    const note = text + endnotes;
+    return (item.chamadaAntes ? [note, title] : [title, note]).filter(Boolean).join(' ');
+  }
   const margin = item.margem ? `<small class="verse-margin">À margem — ${linkCorrections(item.margem, passageRefs)}</small>` : '';
   const number = item.n === 0 ? '' : (item.numeroImpresso ?? item.n);
-  return `<span class="vnum"><a href="#${verseId}" name="${name}" onclick="onVerseNumberClick(event,${item.n});return false;">${escapeHtmlAttr(number)}</a></span>${text}${endnotes}${margin}`;
+  const headings = (item.headings || []).map((heading, i) => {
+    const key = `${prefix}_${verseId}_h${i}`;
+    if (heading.section) {
+      const { titulo, tituloEmItalico, ...section } = heading.section;
+      const summary = renderChapterSummary({ ...section, notas: notes }, key);
+      const element = tituloEmItalico ? 'em' : 'strong';
+      const title = titulo ? `<${element}>${escapeHtmlAttr(titulo)}</${element}>` : '';
+      return [title, summary].filter(Boolean).join('<br>') + '<br>';
+    }
+    return renderVerseHtml({ ...heading, n: item.n }, notes, numbered, key, comparison) + '<br>';
+  }).join('');
+  return `${headings}<span class="vnum"><a href="#${verseId}" name="${name}" onclick="onVerseNumberClick(event,${item.n});return false;">${escapeHtmlAttr(number)}</a></span>${text}${endnotes}${margin}`;
 }
 
 export function renderChapterHtml(chapter, prefix = 'main') {
   if (!chapter?.versiculos) return '';
   const notes = chapter.notas || {};
   const numbered = numberedNotes(chapter);
-  const verses = chapter.versiculos.filter(item => item.tipo !== 'bio');
+  const verses = readingVerses(chapter);
   const bios = chapter.versiculos.filter(item => item.tipo === 'bio');
   return [
     ...verses.map(item => `<p class="verse" id="v-${item.n}" data-v="${item.n}">${renderVerseHtml(item, notes, numbered, prefix)}</p>`),
@@ -180,6 +220,7 @@ export function bindFootnotes() {
 export function versePlainText(verse) {
   const template = document.createElement('template');
   template.innerHTML = verse?.texto || '';
+  for (const br of template.content.querySelectorAll('br')) br.replaceWith(' ');
   return template.content.textContent.trim();
 }
 
@@ -196,6 +237,6 @@ export function renderChapterSummary(chapter, prefix) {
   const note = chapter.notas?.[chapter.sumarioNota];
   if (!note) return summaryHtml;
   const refs = [];
-  const footnote = renderFootnote(note, '(*)', `popup_${prefix}_sumarioNota`, false, refs);
+  const footnote = renderFootnote(note, escapeHtmlAttr(chapter.sumarioNotaSinal || '(*)'), `popup_${prefix}_sumarioNota`, false, refs);
   return linkCorrections(summaryHtml, refs) + footnote;
 }

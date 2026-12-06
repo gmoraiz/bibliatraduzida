@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-05.pdf",
+      "paginas": [
+        32,
+        34
+      ],
+      "sha256": "44d5189a26a2f5236151235dbb0274f9b979e2c53841f489cfabb5d828ec2d21"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Ao regente do côro."
+  },
+  "ultimo": {
+    "versiculo": 10,
+    "trecho": "em tôda a terra!"
+  },
+  "recorte_sha256": "01adf3cc6e7341cb12ba685a9c2c04475f9aada95aaa8f55f7d2c292c65389b0",
+  "observacao": "A primeira página contém o fim do Sl 7 e a última o começo do Sl 9.",
+  "ocr_sha256": "5a48dc5919ca90c86ee9b2eef8a746286c439046127a587a6fd58f21de749530"
+}

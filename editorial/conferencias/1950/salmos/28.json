@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-05.pdf",
+      "paginas": [
+        82,
+        84
+      ],
+      "sha256": "44d5189a26a2f5236151235dbb0274f9b979e2c53841f489cfabb5d828ec2d21"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Na consumação do Tabernáculo."
+  },
+  "ultimo": {
+    "versiculo": 11,
+    "trecho": "ao seu povo em paz."
+  },
+  "recorte_sha256": "cd4eca8e00d4a648291c83ab5c768a260480cd32fa26ea3ae3084b581164cdcf",
+  "observacao": "“Salmo de Davi.” precede o versículo 1.",
+  "ocr_sha256": "58a72640fd8e2efcd3e6c3ee8b1b17c5fcfb0bf882acfedf34606d845fb3c74d"
+}

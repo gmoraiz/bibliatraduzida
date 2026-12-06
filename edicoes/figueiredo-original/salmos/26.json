@@ -1,0 +1,88 @@
+{
+  "num": 26,
+  "sumario": "<em>David protesta que a fé que tem no Senhor, o põe a salvo do terror que lhe poderião causar os seus inimigos, e mostra o ardente desejo que tem de habitar sempre no Templo.</em>",
+  "versiculos": [
+    {
+      "n": 1,
+      "texto": "Salmo de David <sup data-nota=\"fn26_a\"><em>(a)</em></sup> antes de ser ungido.<br>O Senhor he a minha luz, e a minha salvação, a quem temerei?<br>O Senhor he o defensor da minha vida, de quem tremerei?"
+    },
+    {
+      "n": 2,
+      "texto": "Em quanto se chegão a mim os daninhos, para comer as minhas carnes:<br>Estes meus inimigos que me angustião, elles mesmos se debilitárão e cahírão."
+    },
+    {
+      "n": 3,
+      "texto": "Ainda que se acampem exercitos contra mim, não temerá o meu coração.<br>Ainda quando se levante batalha contra mim, nisto mesmo esperarei eu."
+    },
+    {
+      "n": 4,
+      "texto": "Huma só cousa pedi ao Senhor, esta tornarei a pedir, que habite eu na Casa do Senhor todos os dias da minha vida.<br>Para ver as delicias do Senhor, e visitar o seu Templo."
+    },
+    {
+      "n": 5,
+      "texto": "Por quanto me escondeo no seu Tabernaculo: <sup data-nota=\"fn26_b\"><em>(b)</em></sup> no dia dos males me pôz a cuberto no escondido do seu Tabernaculo."
+    },
+    {
+      "n": 6,
+      "texto": "Na pedra me exaltou: e agora tem exaltado a minha cabeça sobre os meus inimigos.<br><sup data-nota=\"fn26_c\"><em>(c)</em></sup> Dei voltas, e sacrifiquei no seu Tabernaculo hostia com vozes de júbilo: cantarei, e direi Salmo ao Senhor."
+    },
+    {
+      "n": 7,
+      "texto": "Ouve, Senhor, a minha voz, com que clamei a ti: tem compaixão de mim, e ouve-me."
+    },
+    {
+      "n": 8,
+      "texto": "O meu coração te fallou a ti, os meus olhos te buscárão: teu rosto hei de buscar, Senhor."
+    },
+    {
+      "n": 9,
+      "texto": "Não apartes de mim a tua face: e não te retires do teu servo na tua ira.<br>Sê minha ajuda: não me deixes, nem me desprezes, ó Deos meu Salvador."
+    },
+    {
+      "n": 10,
+      "texto": "<sup data-nota=\"fn26_d\"><em>(d)</em></sup> Porque meu pai, e minha mãi me deixárão: mas o Senhor me recolheo."
+    },
+    {
+      "n": 11,
+      "texto": "Prescreve-me, Senhor, a Lei no teu caminho: e guia-me pela vereda direita por causa de meus inimigos."
+    },
+    {
+      "n": 12,
+      "texto": "Não me entregues ás almas dos que me atribulão: <sup data-nota=\"fn26_e\"><em>(e)</em></sup> porque se tem levantado contra mim testemunhas falsas, mas a iniquidade mentio em seu damno."
+    },
+    {
+      "n": 13,
+      "texto": "Creio ver os bens do Senhor na terra dos viventes."
+    },
+    {
+      "n": 14,
+      "texto": "<sup data-nota=\"fn26_f\"><em>(f)</em></sup> Espera ao Senhor, porta-te varonilmente: e fortifique-se o teu coração, e está firme esperando ao Senhor."
+    }
+  ],
+  "notas": {
+    "fn26_a": {
+      "rotulo": "(a)",
+      "texto": "<em>Antes de ser ungido.</em> Entende-se pelos de Juda, II. Reg. V. 4. Porque antes tinha elle já sido ungido por Samuel em Belém, I. Reg. XVI. 13. Com effeito esta parte do titulo falta não só no Hebreo, mas tambem por testemunho de Theodoreto nas Hexaplas de Origenes. Bossuet."
+    },
+    "fn26_b": {
+      "rotulo": "(b)",
+      "texto": "<em>No dia dos males, &c.</em> O Hebreo lê todo o Texto que se segue no futuro: <em>Por quanto me esconderás, &c.</em> Saci."
+    },
+    "fn26_c": {
+      "rotulo": "(c)",
+      "texto": "<em>Dei voltas, &c.</em> No Hebreo se lê esta palavra unida com a precedente deste modo: <em>E agora exalçará a minha cabeça sobre os meus inimigos que me cercão</em>, ou <em>que estão em roda de mim.</em> Bossuet, e De Carrieres."
+    },
+    "fn26_d": {
+      "rotulo": "(d)",
+      "texto": "<em>Porque meu pai, e minha mãi me deixárão:</em> Isto póde entender-se de quando, havendo corrido a elle seu pai, sua mãi, e todos os seus, se vio na precisão de os deixar em Masfa debaixo da protecção dos Moabitas, e de voltar logo só a Odolão, de donde teve que sahir pouco depois por insinuação do Profeta Gad. I. Reg. XXII. 3. 4. 5. Ou em sentido figurado, com esta expressão se considerava David como hum orfão destituido de todo o soccorro humano: e neste conceito esperava unicamente do Senhor todo o auxilio, como o explica com outros Calmet."
+    },
+    "fn26_e": {
+      "rotulo": "(e)",
+      "texto": "<em>Porque se tem levantado contra mim testemunhas falsas, &c.</em> As mesmas, que dizião a Saul: <em>David quærit malum adversum te:</em> David intenta fazer-te mal, I. Reg. XXIV. 10. Bossuet."
+    },
+    "fn26_f": {
+      "rotulo": "(f)",
+      "texto": "<em>Espera ao Senhor, &c.</em> Palavras de quem exhorta a sua alma. Bossuet."
+    }
+  }
+}

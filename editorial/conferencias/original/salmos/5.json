@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-09.pdf",
+      "paginas": [
+        129,
+        131
+      ],
+      "sha256": "25dde1999caaa579062192ec625f9b0289e29c1e46203d14d15d2b5bb9fc4a5e"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Para o fim,"
+  },
+  "ultimo": {
+    "versiculo": 13,
+    "trecho": "nos coroaste, como com escudo."
+  },
+  "recorte_sha256": "0d18030e92ed6be2ed079908df6b29021c5ad51294a5f3ab13ac24239a2e55ab",
+  "observacao": "O rodapé (a) termina na primeira página. Na p. 131 há três remissões marginais no v. 11.",
+  "ocr_sha256": "d8e70db1a27a5a8920e025f6702c94eddb03c8db18668f986e34ec5e4c7e3f2f"
+}

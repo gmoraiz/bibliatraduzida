@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-10.pdf",
+      "paginas": [
+        79,
+        83
+      ],
+      "sha256": "f1c5b577b51a01f23535e98f72c5c6d86c9f5b774fdc302d59dda0f6119ef0e9"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "(a) Salmo de Asaf."
+  },
+  "ultimo": {
+    "versiculo": 13,
+    "trecho": "publicaremos o teu louvor."
+  },
+  "recorte_sha256": "1440a976c44dc65c3fdc0c26200118630d649126981f701d3d3fbdf73988901f",
+  "observacao": "Tomo X, páginas impressas 71–75.",
+  "ocr_sha256": "9cb25f6eddc05fde64bcbc29e26d8ada9f1efe4cca90d0a0547bc6aa0485d635"
+}

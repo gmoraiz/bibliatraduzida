@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-09.pdf",
+      "paginas": [
+        324,
+        328
+      ],
+      "sha256": "25dde1999caaa579062192ec625f9b0289e29c1e46203d14d15d2b5bb9fc4a5e"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "(a) Para o fim, aos filhos de Coré"
+  },
+  "ultimo": {
+    "versiculo": 12,
+    "trecho": "nosso amparador o Deos de Jacob."
+  },
+  "recorte_sha256": "4bbc516f4d84605964e9fb32670b8c601ee50f40f463526ff8d5cdb108927878",
+  "observacao": "Páginas impressas 210–214. O Salmo 44 termina na primeira e o Salmo 46 começa na última, depois da continuação de (g).",
+  "ocr_sha256": "432d110b03b09112c9b129282c46d4246c1a8cba5369a41b10dca36b7b2aa089"
+}

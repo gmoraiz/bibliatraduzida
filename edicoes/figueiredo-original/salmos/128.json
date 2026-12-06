@@ -1,0 +1,44 @@
+{
+  "num": 128,
+  "sumario": "<em>Protesta o Profeta em nome do Povo, que só com o favor de Deos tem vencido a seus inimigos, aos quaes annuncia a eterna infelicidade.</em>",
+  "versiculos": [
+    {
+      "n": 1,
+      "texto": "Cantico gradual.<br>Muitas vezes me combatêrão <sup data-nota=\"fn128_a\"><em>(a)</em></sup> des de a minha mocidade, diga-o agora Israel."
+    },
+    {
+      "n": 2,
+      "texto": "Muitas vezes me tem combatido des de a minha mocidade: mas não pudérão destruir-me."
+    },
+    {
+      "n": 3,
+      "texto": "Sobre as minhas costas trabalhárão os peccadores: prolongárão a sua iniquidade."
+    },
+    {
+      "n": 4,
+      "texto": "O Senhor, que he justo, cortou as cervizes dos peccadores:"
+    },
+    {
+      "n": 5,
+      "texto": "fiquem confundidos, e voltem a traz todos os que aborrecem a Sião."
+    },
+    {
+      "n": 6,
+      "texto": "Sejão como a herva dos telhados: que antes que se arranque tem seccado."
+    },
+    {
+      "n": 7,
+      "texto": "Da qual nem o que a sega encheo a mão, nem o seu seio o que apanha os feixes."
+    },
+    {
+      "n": 8,
+      "texto": "E não disserão os que passavão: A benção do Senhor seja sobre vós: nós vos abençoámos em Nome do Senhor."
+    }
+  ],
+  "notas": {
+    "fn128_a": {
+      "rotulo": "<em>(a) Des de a minha mocidade, &c.</em>",
+      "texto": "Pela mocidade de Israel se entende o tempo que viveo no Egypto, onde tiverão principio as suas calamidades. <em>Jerem. II. 2.</em> Pereira."
+    }
+  }
+}

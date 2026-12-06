@@ -1,0 +1,32 @@
+{
+  "num": 133,
+  "sumario": "<em>Exhortação aos Ministros do Senhor para que o louvem continuamente.</em>",
+  "versiculos": [
+    {
+      "n": 1,
+      "texto": "<sup data-nota=\"fn133_a\"><em>(a)</em></sup> Cantico gradual.<br>Eis-aqui <sup data-nota=\"fn133_b\"><em>(b)</em></sup> bem-dizei agora ao Senhor, todos os servos do Senhor:<br>Os que persistis na casa do Senhor, nos atrios da casa do nosso Deos."
+    },
+    {
+      "n": 2,
+      "texto": "<sup data-nota=\"fn133_c\"><em>(c)</em></sup> Nas noites levantai as vossas mãos para o Santuario, e bemdizei ao Senhor."
+    },
+    {
+      "n": 3,
+      "texto": "Abençôe-te desde Sião o Senhor, que fez o Ceo e a terra."
+    }
+  ],
+  "notas": {
+    "fn133_a": {
+      "rotulo": "<em>(a) Cantico gradual.</em>",
+      "texto": "Este he o ultimo dos Salmos graduaes, e he verisimil que o compuzesse David para ser cantado pelos Levitas, quando estavão em vigilia, cada hum delles segundo o seu turno. Pereira."
+    },
+    "fn133_b": {
+      "rotulo": "<em>(b) Bem-dizei agora, &c.</em>",
+      "texto": "Logo, sem demora. A palavra Hebraica he huma particula de exhortação, ou demonstração. No Hebreo não se lê <em>nunc</em>. P. Scio."
+    },
+    "fn133_c": {
+      "rotulo": "<em>(c) Nas noites, &c.</em>",
+      "texto": "No Hebreo pertencem estas palavras ao versiculo antecedente, desta sorte: Os que estais as noites na Casa do Senhor, <em>Levantai as vossas mãos</em> . . . o que póde entender-se dos Levitas, que velavão, e fazião de noite a guarda do Templo. O Hebreo se póde trasladar, <em>com santidade</em>, ou com pureza. Pereira."
+    }
+  }
+}

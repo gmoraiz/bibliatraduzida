@@ -1,0 +1,36 @@
+{
+  "num": 126,
+  "sumario": "<em>Toda a diligencia, e industria humana he inutil em quaiquer empreza, se não fôr acompanhada da benção de Deos.</em>",
+  "versiculos": [
+    {
+      "n": 1,
+      "texto": "Cantico gradual <sup data-nota=\"fn126_a\"><em>(a)</em></sup> de Salamão.<br>Se o Senhor não edificar a casa, em vão se tem posto ao trabalho os que a edificão.<br>Se o Senhor não guardar a Cidade, inutilmente se desvela o que a guarda."
+    },
+    {
+      "n": 2,
+      "texto": "Em vão vos levantais vós antes de amanhecer: levantai-vos depois que houverdes repousado vós que comeis o pão de dôr.<br>Quando der somno aos seus amados:"
+    },
+    {
+      "n": 3,
+      "texto": "eis-aqui a herança do Senhor os filhos: <sup data-nota=\"fn126_b\"><em>(b)</em></sup> seu galardão, o fruto do ventre."
+    },
+    {
+      "n": 4,
+      "texto": "Como settas na mão de hum robusto: assim são os filhos dos atribulados."
+    },
+    {
+      "n": 5,
+      "texto": "Ditoso o varão que cumprio o seu desejo sobre elles mesmos: não será confundido quando fallar com os seus inimigos na porta."
+    }
+  ],
+  "notas": {
+    "fn126_a": {
+      "rotulo": "<em>(a) De Salamão, &c.</em>",
+      "texto": "Este Salmo parece foi composto por David, e dirigido a Salamão para sua instrucção. Outros querem que o mesmo Salamão o compuzesse quando se estava edificando o Templo. Não falta quem o attribua ao tempo de Nehemias, quando se reedificava a casa do Senhor. Neste Salmo, em hum sentido sublime, se estabelece a necessidade da Graça de Christo. Pereira."
+    },
+    "fn126_b": {
+      "rotulo": "<em>(b) Seu galardão, &c.</em>",
+      "texto": "Assim Calmet; e quanto á substancia do sentido, todos os mais com elle. Porque todos reconhecem que o <em>filii</em> da Vulgata se deve entender em nominativo de apposição com <em>hereditas</em>: assim como <em>fructus ventris</em>, como hum synonimo de <em>filhos</em>, segundo o estilo Hebreo. Pereira."
+    }
+  }
+}

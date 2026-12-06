@@ -1,0 +1,22 @@
+{
+  "fontes": [
+    {
+      "volume": "at-09.pdf",
+      "paginas": [
+        285,
+        289
+      ],
+      "sha256": "25dde1999caaa579062192ec625f9b0289e29c1e46203d14d15d2b5bb9fc4a5e"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Para o fim, (a) ao mesmo Idithun,"
+  },
+  "ultimo": {
+    "versiculo": 14,
+    "trecho": "antes que me vá, e não exista mais."
+  },
+  "recorte_sha256": "1ba802bcb1ddc304e3d88edafcd08b2d9df2a44a2870f0f325a49a65309eda42",
+  "ocr_sha256": "2d9d459efb1cc0bd91d988150fefbe845dd79503abb807e2ddeb16a1758edc05"
+}

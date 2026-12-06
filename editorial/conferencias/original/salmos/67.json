@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-09.pdf",
+      "paginas": [
+        424,
+        445
+      ],
+      "sha256": "25dde1999caaa579062192ec625f9b0289e29c1e46203d14d15d2b5bb9fc4a5e"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 0,
+    "trecho": "Para o fim,"
+  },
+  "ultimo": {
+    "versiculo": 36,
+    "trecho": "bemdito seja Deos."
+  },
+  "recorte_sha256": "bc3f86d36f6e056c62986fe1c631c8b7dbdbc222884d1e27abb6497d152381c7",
+  "observacao": "Tomo IX, páginas impressas 310–331. O Salmo 66 termina no início da primeira página. O Salmo 68 abre o tomo X. Na página impressa 313, o lema «O Senhor he o seu Nome.» identifica a nota (d), cuja chamada falta no corpo do versículo 5. O vínculo editorial [d] permite abrir o rodapé nessa passagem. A sequência de letras duplas vai de (aa) a (mm).",
+  "ocr_sha256": "5ff6a6d1e284be67f1df604a3fd85885c47d77b71a588d4371626adf755e5088"
+}

@@ -1,0 +1,22 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-05.pdf",
+      "paginas": [
+        341,
+        341
+      ],
+      "sha256": "44d5189a26a2f5236151235dbb0274f9b979e2c53841f489cfabb5d828ec2d21"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Cântico gradual."
+  },
+  "ultimo": {
+    "versiculo": 6,
+    "trecho": "e a paz sôbre Israel."
+  },
+  "recorte_sha256": "50061bb112e511a635988988762d89984666c99bd45651d6f4a72bdbdebd2f9c",
+  "ocr_sha256": "1460cded8a3d5caae325eee0e5f00dc19bb467135a8eb217c8eb2b7afbe069dc"
+}

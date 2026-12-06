@@ -1,0 +1,22 @@
+{
+  "fontes": [
+    {
+      "volume": "at-09.pdf",
+      "paginas": [
+        174,
+        177
+      ],
+      "sha256": "25dde1999caaa579062192ec625f9b0289e29c1e46203d14d15d2b5bb9fc4a5e"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "(a) Oração de David"
+  },
+  "ultimo": {
+    "versiculo": 15,
+    "trecho": "quando apparecer a tua gloria."
+  },
+  "recorte_sha256": "9cadbf40808cd56320772813021daf8b0e7a9f32324330a3f8ea040570e8caec",
+  "ocr_sha256": "541d656614dc338d1b2c105b5b03ade833f83571d4fd3510a25bf4333e1e8ac3"
+}

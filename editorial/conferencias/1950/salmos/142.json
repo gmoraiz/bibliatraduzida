@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-05.pdf",
+      "paginas": [
+        365,
+        366
+      ],
+      "sha256": "44d5189a26a2f5236151235dbb0274f9b979e2c53841f489cfabb5d828ec2d21"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Quando seu filho Absalão o perseguia."
+  },
+  "ultimo": {
+    "versiculo": 12,
+    "trecho": "Porque eu sou teu servo."
+  },
+  "recorte_sha256": "9ee77db4050f8c0ebee195676c962aa8c1fa42f55e19c2908c61299830c8845f",
+  "observacao": "A página 366 é compartilhada com o Salmo 143.",
+  "ocr_sha256": "44c99b1c653d12e1b2d7ede5439bacf9e00bfb32c5d4ff38ca44a416da1d7b37"
+}

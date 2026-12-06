@@ -1,6 +1,6 @@
 {
   "num": 79,
-  "sumario": "Qui regis Israel. A prayer for the church in tribulation, commemorating God’s former favours.",
+  "sumario": "Qui regis Israel. <em>A prayer for the church in tribulation, commemorating God’s former favours.</em>",
   "versiculos": [
     {
       "n": 1,
@@ -80,7 +80,7 @@
     },
     {
       "n": 20,
-      "texto": "O Lord God of hosts, convert us: and shew thy face, and we shall be saved. ​"
+      "texto": "O Lord God of hosts, convert us: and shew thy face, and we shall be saved."
     }
   ],
   "notas": {},

@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-05.pdf",
+      "paginas": [
+        266,
+        267
+      ],
+      "sha256": "44d5189a26a2f5236151235dbb0274f9b979e2c53841f489cfabb5d828ec2d21"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Salmo do mesmo Davi."
+  },
+  "ultimo": {
+    "versiculo": 9,
+    "trecho": "santo é o Senhor nosso Deus. (7)"
+  },
+  "recorte_sha256": "eca1d2a46b2f2132dd640b52a95bdb520429a9519c9d5d1bf6291824499fae74",
+  "observacao": "A página 266 contém também o final do Salmo 97.",
+  "ocr_sha256": "659cd521619da848ca54923c29c03a73dc8aef5d514fd54dffa34489cfd2e090"
+}

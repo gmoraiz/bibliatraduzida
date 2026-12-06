@@ -1,0 +1,54 @@
+{
+  "num": 1,
+  "sumario": "<em>Salmo Doutrinal. Os justos são ditosos; e os máos são infelices.</em>",
+  "versiculos": [
+    {
+      "n": 1,
+      "texto": "<sup data-nota=\"fn1_a\"><em>(a)</em></sup> Bemaventurado o varão, que não se deixou ir apôs o conselho dos ímpios, e <sup data-nota=\"fn1_b\"><em>(b)</em></sup> que não se deteve no caminho dos peccadores; e que não se assentou <sup data-nota=\"fn1_c\"><em>(c)</em></sup> na cadeira da pestilencia:",
+      "margem": "Ios. I. 8."
+    },
+    {
+      "n": 2,
+      "texto": "Mas a sua vontade está posta na Lei do Senhor, e na sua Lei meditará de dia e de noite."
+    },
+    {
+      "n": 3,
+      "texto": "E será como a arvore, que está plantada junto ás correntes das aguas, que a seu tempo dará o seu fructo:<br>E cuja folha não cahirá: e todas as cousas, que elle fizer, serão prosperas.",
+      "margem": "Ier. XVII. 8."
+    },
+    {
+      "n": 4,
+      "texto": "Não assim os ímpios, <sup data-nota=\"fn1_d\"><em>(d)</em></sup> não assim: senão como o pó, que o vento espalha de sima da face da terra."
+    },
+    {
+      "n": 5,
+      "texto": "Por isso os ímpios <sup data-nota=\"fn1_e\"><em>(e)</em></sup> não resurgiráõ no Juizo: nem os peccadores na Congregação dos justos."
+    },
+    {
+      "n": 6,
+      "texto": "Porque o Senhor conhece o caminho dos justos: e o caminho dos ímpios perecerá."
+    }
+  ],
+  "notas": {
+    "fn1_a": {
+      "rotulo": "(a)",
+      "texto": "Este Salmo se acha sem titulo no Hebreo; porque segundo a opinião que allega S. Jeronymo, he como huma prefação do Espirito Santo. Pode ser que fosse composto pela occasião da derrota de Saul. F. Scio."
+    },
+    "fn1_b": {
+      "rotulo": "(b)",
+      "texto": "<em>Que não se deteve, &c.</em> Não disse, <em>Que não andou pelo caminho dos peccadores</em>; porque isso he impossivel, visto que nenhum homem he sem peccado: mas disse, <em>que não se deteve no caminho dos peccadores</em>; porque o justo não se demora nelle, não persevera no mal; mas procura logo metter-se no caminho do Senhor pela penitencia. S. Jeronymo."
+    },
+    "fn1_c": {
+      "rotulo": "(c)",
+      "texto": "<em>Na cadeira da pestilencia.</em> A cadeira da pestilencia he a cadeira da falsa doutrina, ou a do máo exemplo, que como peste corrompe os espiritos. Bossuet."
+    },
+    "fn1_d": {
+      "rotulo": "(d)",
+      "texto": "<em>Não assim.</em> Esta repetição he propria da Vulgata, pois falta no Hebreo. Bossuet."
+    },
+    "fn1_e": {
+      "rotulo": "(e)",
+      "texto": "<em>Não resurgiráõ no Juizo.</em> O Hebreo tem, <em>não subsistiráõ</em>; isto he, perderáõ a causa. Bossuet."
+    }
+  }
+}

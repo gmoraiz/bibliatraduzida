@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-09.pdf",
+      "paginas": [
+        366,
+        373
+      ],
+      "sha256": "25dde1999caaa579062192ec625f9b0289e29c1e46203d14d15d2b5bb9fc4a5e"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "(a) Para o fim, Sobre os canticos"
+  },
+  "ultimo": {
+    "versiculo": 24,
+    "trecho": "mas eu em ti esperei, Senhor."
+  },
+  "recorte_sha256": "212533fb68b827301ee057c097e2338f6b8a4bee54cf56e4194efa550dd746a9",
+  "observacao": "Tomo IX, pp. impressas 252–259. A p. 259 traz o fecho do salmo e as notas (n) e (o).",
+  "ocr_sha256": "bc94057899044b50b505a3018e1855db59fd6f6159d2ea40ad59e224207ba360"
+}

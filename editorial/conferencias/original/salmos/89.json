@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-10.pdf",
+      "paginas": [
+        129,
+        133
+      ],
+      "sha256": "f1c5b577b51a01f23535e98f72c5c6d86c9f5b774fdc302d59dda0f6119ef0e9"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "(a) Oração de Moysés homem de Deos."
+  },
+  "ultimo": {
+    "versiculo": 17,
+    "trecho": "a obra de nossas mãos."
+  },
+  "recorte_sha256": "d9299f4d9479b0afd168486b937e834ac940492398eef2bfcf004413e1d4f8ce",
+  "observacao": "Tomo X, páginas impressas 121–125.",
+  "ocr_sha256": "b720da9a596d621953c19ae44b3cad0e8020c479859f0c25729eb5cec275af43"
+}

@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-10.pdf",
+      "paginas": [
+        340,
+        341
+      ],
+      "sha256": "f1c5b577b51a01f23535e98f72c5c6d86c9f5b774fdc302d59dda0f6119ef0e9"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "(a) Cantico gradual."
+  },
+  "ultimo": {
+    "versiculo": 3,
+    "trecho": "que fez o Ceo e a terra."
+  },
+  "recorte_sha256": "720311e8784a7d9539568ad3e6e19d58c1a4dfa40cd05af8537293e1aacd324e",
+  "observacao": "Na página 341 termina a nota (c), junto ao início do Salmo 134.",
+  "ocr_sha256": "14ba17acffb945a729ff1da84f4e4a2b84ea75ff92f1d36904447055346c0a91"
+}

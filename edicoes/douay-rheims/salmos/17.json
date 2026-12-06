@@ -1,6 +1,6 @@
 {
   "num": 17,
-  "sumario": "Diligam te, Domine. David’s thanks to God for his delivery from all his enemies.",
+  "sumario": "Diligam te, Domine. <em>David’s thanks to God for his delivery from all his enemies.</em>",
   "versiculos": [
     {
       "n": 1,
@@ -16,7 +16,11 @@
     },
     {
       "n": 4,
-      "texto": "Praising I will call upon the Lord: and I shall be saved from my enemies. ​5 The sorrows of death surrounded me: and the torrents of iniquity troubled me."
+      "texto": "Praising I will call upon the Lord: and I shall be saved from my enemies."
+    },
+    {
+      "n": 5,
+      "texto": "The sorrows of death surrounded me: and the torrents of iniquity troubled me."
     },
     {
       "n": 6,
@@ -200,7 +204,7 @@
     },
     {
       "n": 51,
-      "texto": "Giving great deliverance to his king, and shewing mercy to David his anointed: and to his seed for ever. ​"
+      "texto": "Giving great deliverance to his king, and shewing mercy to David his anointed: and to his seed for ever."
     }
   ],
   "notas": {},

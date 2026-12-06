@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-09.pdf",
+      "paginas": [
+        228,
+        231
+      ],
+      "sha256": "25dde1999caaa579062192ec625f9b0289e29c1e46203d14d15d2b5bb9fc4a5e"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "A Ti clamarei, Senhor Deos meu,"
+  },
+  "ultimo": {
+    "versiculo": 9,
+    "trecho": "e exalta-os até á eternidade."
+  },
+  "recorte_sha256": "01ce509eb0edcb1634fd8f4be8ee367b0c40cd3d0a378e4849dbdcfdd14ba9a0",
+  "observacao": "O título e a chamada (a) precedem o número 1.",
+  "ocr_sha256": "9fb09cadf71e45ee8019dca520a06a78d7aaca8ef82da4023b50fb45e0224278"
+}

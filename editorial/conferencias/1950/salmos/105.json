@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-05.pdf",
+      "paginas": [
+        284,
+        289
+      ],
+      "sha256": "44d5189a26a2f5236151235dbb0274f9b979e2c53841f489cfabb5d828ec2d21"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Louvai ao Senhor porque êle é bom"
+  },
+  "ultimo": {
+    "versiculo": 48,
+    "trecho": "Assim seja, assim seja. (9)"
+  },
+  "recorte_sha256": "0ffea0333f33d074b54e9d063a8abeb8c43ff083b04ac4cb281c92054f30cb6c",
+  "observacao": "A página 284 contém também o final do Salmo 104. A página 289 contém também o início do Salmo 106.",
+  "ocr_sha256": "9fce89e58107a27922afb41adb939b3d1a1071f4cec957b36861555a2a771044"
+}

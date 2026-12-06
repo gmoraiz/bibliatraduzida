@@ -1,0 +1,22 @@
+{
+  "fontes": [
+    {
+      "volume": "at-10.pdf",
+      "paginas": [
+        313,
+        315
+      ],
+      "sha256": "f1c5b577b51a01f23535e98f72c5c6d86c9f5b774fdc302d59dda0f6119ef0e9"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "(a) Cantico gradual."
+  },
+  "ultimo": {
+    "versiculo": 9,
+    "trecho": "procurei bens para ti."
+  },
+  "recorte_sha256": "f2dde2fe0f184dd0c14d1bb754b5f34727e4e5a9d58e65cce5380e038dd184d4",
+  "ocr_sha256": "253042fe289ca9b021539525c87320b0645e2eaa152bbac39058627e532481cd"
+}

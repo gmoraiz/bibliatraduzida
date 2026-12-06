@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-10.pdf",
+      "paginas": [
+        221,
+        230
+      ],
+      "sha256": "f1c5b577b51a01f23535e98f72c5c6d86c9f5b774fdc302d59dda0f6119ef0e9"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "(a) Para o fim, Salmo de David."
+  },
+  "ultimo": {
+    "versiculo": 31,
+    "trecho": "a minha alma dos perseguidores."
+  },
+  "recorte_sha256": "185d6430f7c4f4e49b45057d6b9ceb0e9e20bda1da039bd05e1ac16528d4adfb",
+  "observacao": "Tomo X, páginas impressas 213–222.",
+  "ocr_sha256": "24cca59cb9d50c592641d8dfd8c9ba9476cbaf89f10acb73673d63948c39d4c7"
+}

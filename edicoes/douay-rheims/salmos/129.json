@@ -1,7 +1,11 @@
 {
   "num": 129,
-  "sumario": "De profundis. A prayer of a sinner, trusting in the mercies of God. The sixth penitential psalm. A gradual canticle. 1 Out of the depths I have cried to thee, O Lord:",
+  "sumario": "De profundis. <em>A prayer of a sinner, trusting in the mercies of God. The sixth penitential psalm.</em> A gradual canticle.",
   "versiculos": [
+    {
+      "n": 1,
+      "texto": "Out of the depths I have cried to thee, O Lord:"
+    },
     {
       "n": 2,
       "texto": "Lord, hear my voice. Let thy ears be attentive to the voice of my supplication."

@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-05.pdf",
+      "paginas": [
+        377,
+        378
+      ],
+      "sha256": "44d5189a26a2f5236151235dbb0274f9b979e2c53841f489cfabb5d828ec2d21"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Aleluia."
+  },
+  "ultimo": {
+    "versiculo": 9,
+    "trecho": "os seus santos. Aleluia. (3)"
+  },
+  "recorte_sha256": "532cc156d4aa4931810a6641a088aff53ab5c7800d662cb4a6a46996c1011b6d",
+  "observacao": "A página 377 é compartilhada com o Salmo 148. A página 378 é compartilhada com o Salmo 150.",
+  "ocr_sha256": "5a109b37a1a4e9c841b0e05b37768dfb744c87216d8d7a634055f62d6340f737"
+}

@@ -1,6 +1,6 @@
 {
   "num": 19,
-  "sumario": "Exaudiat te Dominus. A prayer for the king.",
+  "sumario": "Exaudiat te Dominus. <em>A prayer for the king.</em>",
   "versiculos": [
     {
       "n": 1,
@@ -28,8 +28,7 @@
     },
     {
       "n": 7,
-      "texto": "The Lord fulfill all thy petitions: now have I known that the Lord hath saved his anointed. He will hear him from his holy heaven: the salvation of his right hand is in powers.",
-      "nota": "fn19_15"
+      "texto": "The Lord fulfill all thy petitions: now have I known that the Lord hath saved his anointed. He will hear him from his holy heaven: the salvation of his right hand is in powers.<sup data-nota=\"fn19_15\">[15]</sup>"
     },
     {
       "n": 8,
@@ -37,13 +36,13 @@
     },
     {
       "n": 9,
-      "texto": "They are bound, and have fallen; but we are risen, and are set upright. O Lord, save the king: and hear us in the day that we shall call upon thee. ​"
+      "texto": "They are bound, and have fallen; but we are risen, and are set upright. O Lord, save the king: and hear us in the day that we shall call upon thee."
     }
   ],
   "notas": {
     "fn19_15": {
       "rotulo": "Nota 15",
-      "texto": "The salvation of his right hand is in powers. That is, in strength. His right hand is strong and mighty to save them that trust in him."
+      "texto": "<em>The salvation of his right hand is in powers.</em> That is, in strength. His right hand is strong and mighty to save them that trust in him."
     }
   },
   "link": "https://en.wikisource.org/wiki/Bible_(Douay-Rheims,_Challoner)/Psalms#PSALM_19"

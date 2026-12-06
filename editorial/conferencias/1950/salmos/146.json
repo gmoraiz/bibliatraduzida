@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-05.pdf",
+      "paginas": [
+        372,
+        373
+      ],
+      "sha256": "44d5189a26a2f5236151235dbb0274f9b979e2c53841f489cfabb5d828ec2d21"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Aleluia."
+  },
+  "ultimo": {
+    "versiculo": 11,
+    "trecho": "daqueles que esperam na sua misericórdia."
+  },
+  "recorte_sha256": "0aac491b8f058ee139ae7fc5339a49f988b2104f86fc31cc44faa337fdec76c0",
+  "observacao": "A página 372 é compartilhada com o Salmo 145.",
+  "ocr_sha256": "6c0ad45da977a21d73532998e8f30d281582f6b1de81d54cf77cd48e190f5e98"
+}

@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-09.pdf",
+      "paginas": [
+        350,
+        358
+      ],
+      "sha256": "25dde1999caaa579062192ec625f9b0289e29c1e46203d14d15d2b5bb9fc4a5e"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Para o fim, Salmo de David."
+  },
+  "ultimo": {
+    "versiculo": 21,
+    "trecho": "sobre o teu Altar bezerros."
+  },
+  "recorte_sha256": "a9edbb7903717c2c6ea6a8a3121f463317a6091e577ea6399ae8ce0bac5f8312",
+  "observacao": "Tomo IX, pp. impressas 236–244. A última nota (l) estende-se das pp. 242 a 244, onde termina também o v. 21.",
+  "ocr_sha256": "8fb21c080b402f106bb87f98a36e2f0e6da6ead21e8781b403e8d93d07c657a4"
+}

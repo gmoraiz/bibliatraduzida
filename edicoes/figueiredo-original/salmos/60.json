@@ -1,0 +1,65 @@
+{
+  "num": 60,
+  "sumario": "<em>Salmo Eucaristico, e profetico, em que David implora o auxilio do Senhor, e suspira pelo Tabernaculo do seu Deos; annunciando o Reino eterno do Messias.</em>",
+  "versiculos": [
+    {
+      "n": 0,
+      "texto": "<sup data-nota=\"fn60_a\"><em>(a)</em></sup> Para o fim,",
+      "tipo": "epigrafe"
+    },
+    {
+      "n": 1,
+      "texto": "Nos Canticos de David."
+    },
+    {
+      "n": 2,
+      "texto": "Ouve, Deos meu, a minha deprecação: attende á minha oração."
+    },
+    {
+      "n": 3,
+      "texto": "<sup data-nota=\"fn60_b\"><em>(b)</em></sup> Desde os fins da terra a ti clamei: quando estava angustiado o meu coração, na pedra me collocaste.<br>Guiaste-me,"
+    },
+    {
+      "n": 4,
+      "texto": "porque te fizeste a minha esperança: torre de fortaleza diante do inimigo."
+    },
+    {
+      "n": 5,
+      "texto": "Habitarei no teu Tabernaculo pelos seculos: abrigar-me-hei á sombra das tuas azas."
+    },
+    {
+      "n": 6,
+      "texto": "Porque tu, Deos meu, ouviste a minha oração: déste herança aos que temem o teu Nome."
+    },
+    {
+      "n": 7,
+      "texto": "Accrescentarás dias aos dias do Rei: os seus annos durarão <sup data-nota=\"fn60_c\"><em>(c)</em></sup> até ao dia de huma e de outra geração."
+    },
+    {
+      "n": 8,
+      "texto": "Elle permanece eternamente na presença de Deos: a misericordia e a verdade delle quem a sondará?"
+    },
+    {
+      "n": 9,
+      "texto": "Assim cantarei eu Salmo ao teu Nome <sup data-nota=\"fn60_d\"><em>(d)</em></sup> pelo seculo do seculo: para cumprir os meus votos cada dia."
+    }
+  ],
+  "notas": {
+    "fn60_a": {
+      "rotulo": "<em>(a) Para o fim, &amp;c.</em>",
+      "texto": "Sobre este titulo veja-se a Nota ao <em>Salm.</em> IV. O Hebreo tem: <em>Salmo de David</em>, dado ao <em>Mestre dos musicos sobre Neghinoth</em>. P. Scio."
+    },
+    "fn60_b": {
+      "rotulo": "<em>(b) Desde os fins da terra:</em>",
+      "texto": "Isto mostra que David compôz este Salmo, quando fugio de Absalão para os confins do Reino de Israel; II. <em>Reg.</em> XVIII. 22. ainda que o attribuem indeterminadamente ao tempo, em que vivia longe de Jerusalem, e do Tabernaculo, soffrendo a violenta perseguição de Saul. <em>Salm.</em> XLI. 8. Em outro sentido se dá a entender que a Igreja se extenderia até ás extremidades da terra, e que em todo o lugar seria adorado, e invocado o seu Deos. P. Scio."
+    },
+    "fn60_c": {
+      "rotulo": "<em>(c) Até ao dia, &amp;c.</em>",
+      "texto": "Fazendo que viva, e reine sob a protecção da tua graça, e constante amor todo o tempo que tiveres determinado; e que o Reino da tua Igreja seja eterno no Messias, que ha de nascer da minha descendencia. Estas palavras de consentimento unanime de todos os Padres, e ainda dos Rabbinos antigos, não tiverão o seu perfeito cumprimento, nem se verificarão senão só na Pessoa de Jesu Christo, cujo Reino não tem fim, e o seu dia he o da nova geração, porque somos <em>reproduzidos nelle</em> para huma vida que nunca se ha de acabar. P. Scio."
+    },
+    "fn60_d": {
+      "rotulo": "<em>(d) Pelo seculo do seculo:</em>",
+      "texto": "O Reino em David era temporal, em Christo não tem fim. Esta misericordia, e esta verdade serão para mim digno argumento de eternos hymnos, e louvores. P. Scio."
+    }
+  }
+}

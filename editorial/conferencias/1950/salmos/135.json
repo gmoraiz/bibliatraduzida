@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-05.pdf",
+      "paginas": [
+        351,
+        353
+      ],
+      "sha256": "44d5189a26a2f5236151235dbb0274f9b979e2c53841f489cfabb5d828ec2d21"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Aleluia."
+  },
+  "ultimo": {
+    "versiculo": 26,
+    "trecho": "Dai glória ao Senhor dos senhores: Porque a sua misericórdia é para sempre."
+  },
+  "recorte_sha256": "dca1db12e5bde06010767a19389dc97195034db381f8afb4ed52458abbb0efb7",
+  "observacao": "A página 353 é compartilhada com o Salmo 136.",
+  "ocr_sha256": "4ae08d48af302a8a436cb13587a5ab7d7fcce2aa5742afb57a069baea48c168d"
+}

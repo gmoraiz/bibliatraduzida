@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-05.pdf",
+      "paginas": [
+        230,
+        232
+      ],
+      "sha256": "44d5189a26a2f5236151235dbb0274f9b979e2c53841f489cfabb5d828ec2d21"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Com a cítara de Get."
+  },
+  "ultimo": {
+    "versiculo": 17,
+    "trecho": "de mel da pedra."
+  },
+  "recorte_sha256": "fa62286d7af191726a14061803c9ed6175db628c49f4da3e828f052ffa5c4687",
+  "observacao": "A página 230 contém também o final do Salmo 79. A página 232 contém também o início do Salmo 81.",
+  "ocr_sha256": "44de6970f4d92e09db8dd01e1cba0e5d74e6437aa83f6ebb0a9a2129d2649682"
+}

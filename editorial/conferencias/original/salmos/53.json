@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-09.pdf",
+      "paginas": [
+        364,
+        366
+      ],
+      "sha256": "25dde1999caaa579062192ec625f9b0289e29c1e46203d14d15d2b5bb9fc4a5e"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "(a) Sobre os Canticos de intelligencia de David,"
+  },
+  "ultimo": {
+    "versiculo": 9,
+    "trecho": "olhárão com desprezo sobre os meus inimigos"
+  },
+  "recorte_sha256": "633fa86ef30b6ab722ef4d56d04c5f20a00720ff660766e4226d7786bed6e2e8",
+  "observacao": "Tomo IX, pp. impressas 250–252. A p. 252 termina o v. 9 e a nota (c), antes do salmo seguinte.",
+  "ocr_sha256": "7fcf0e025f3b1d9fd0370b8215db0829fb723eb27d87aa2138792d758738b736"
+}

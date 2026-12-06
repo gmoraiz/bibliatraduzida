@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-05.pdf",
+      "paginas": [
+        378,
+        379
+      ],
+      "sha256": "44d5189a26a2f5236151235dbb0274f9b979e2c53841f489cfabb5d828ec2d21"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Aleluia."
+  },
+  "ultimo": {
+    "versiculo": 6,
+    "trecho": "Todo o espírito louve o Senhor. Aleluia."
+  },
+  "recorte_sha256": "0de811746abc114c6f5ce83820871407804f57bfd587764a5e87bef39baf7974",
+  "observacao": "A página 378 é compartilhada com o Salmo 149. O último versículo e o fim das notas do Saltério estão na página 379.",
+  "ocr_sha256": "7df283859d16855acad43ba201852c696e550ee4d90f55a0e75c66513717f56d"
+}

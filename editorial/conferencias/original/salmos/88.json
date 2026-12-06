@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-10.pdf",
+      "paginas": [
+        118,
+        128
+      ],
+      "sha256": "f1c5b577b51a01f23535e98f72c5c6d86c9f5b774fdc302d59dda0f6119ef0e9"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Intelligencia de"
+  },
+  "ultimo": {
+    "versiculo": 53,
+    "trecho": "assim seja, assim seja."
+  },
+  "recorte_sha256": "747322e89e62f8bb799a7e1792fe2883c910a60af51de5451c12e5f631941223",
+  "observacao": "Tomo X, páginas impressas 110–120.",
+  "ocr_sha256": "fd94a0d7c0b82c99bcc8058056581c9eb5254e7199e633f9477e3233973c8ac8"
+}

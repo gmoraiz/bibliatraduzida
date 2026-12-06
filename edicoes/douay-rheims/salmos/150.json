@@ -1,6 +1,6 @@
 {
   "num": 150,
-  "sumario": "Laudate Dominum in sanctis. An exhortation to praise God with all sorts of instruments. Alleluia.",
+  "sumario": "Laudate Dominum in sanctis. <em>An exhortation to praise God with all sorts of instruments.</em> Alleluia.",
   "versiculos": [
     {
       "n": 1,
@@ -24,7 +24,7 @@
     },
     {
       "n": 6,
-      "texto": "let every spirit praise the Lord. Alleluia. Old Testament Deuterocanon/Apocrypha New Testament"
+      "texto": "let every spirit praise the Lord. Alleluia."
     }
   ],
   "notas": {},

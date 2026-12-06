@@ -1,9 +1,9 @@
 {
   "num": 96,
-  "sumario": "Salmo gratulatório. Mostra Davi o poder de Deus. A vaidade dos ídolos.",
+  "sumario": "SALMO GRATULATÓRIO. MOSTRA DAVI O PODER DE DEUS, A VAIDADE DOS ÍDOLOS.",
   "versiculos": [
-    { "n": 1, "texto": "O mesmo Davi.<br>Quando foi restabelecida a sua terra.<br>O Senhor reinou, regozije-se a terra: Alegrem-se as muitas ilhas.", "nota": "fn96_1" },
-    { "n": 2, "texto": "Nuvens e escuridão estão ao redor dêle: Justiça e juízo são a base do seu trono.", "nota": "fn96_2" },
+    { "n": 1, "texto": "O mesmo Davi. <sup data-nota=\"fn96_1\">(1)</sup><br>Quando foi restabelecida a sua terra. <sup data-nota=\"fn96_1b\">(2)</sup><br>O Senhor reinou, regozije-se a terra: Alegrem-se as muitas ilhas. <sup data-nota=\"fn96_1c\">(3)</sup>" },
+    { "n": 2, "texto": "Nuvens e escuridão estão ao redor dêle: Justiça e juízo são a base do seu trono. <sup data-nota=\"fn96_2\">(4)</sup>" },
     { "n": 3, "texto": "Fogo irá diante dêle, e abrasará ao redor os seus inimigos." },
     { "n": 4, "texto": "Alumiaram os seus relâmpagos a redondeza da terra: Viu-os a terra, e foi abalada." },
     { "n": 5, "texto": "Os montes como cêra se derreterão ante a face do Senhor: Diante do Senhor tôda a terra." },
@@ -17,11 +17,19 @@
   ],
   "notas": {
     "fn96_1": {
-      "rotulo": "O mesmo Davi / Restabelecida a sua terra / Ilhas",
-      "texto": "(1) Como o antecedente, êste salmo não tem título no original. É o assunto do anterior. Tem quatro estrofes. (2) RESTABELECIDA A SUA TERRA — Estas palavras indicam a época em que Davi foi reconhecido rei por tôdas as tribos. (3) ILHAS — A palavra hebraica que a Vulgata traduziu por Ilhas, significa pròpriamente região longínqua, paragem afastada; sentido que convém perfeitamente a esta passagem."
+      "rotulo": "O mesmo Davi",
+      "texto": "Como o antecedente, êste salmo não tem título no original. E’ o assunto do anterior. Tem quatro estrofes."
+    },
+    "fn96_1b": {
+      "rotulo": "RESTABELECIDA A SUA TERRA",
+      "texto": "RESTABELECIDA A SUA TERRA — Estas palavras indicam a época em que Davi foi reconhecido rei por tôdas as tribos."
+    },
+    "fn96_1c": {
+      "rotulo": "ILHAS",
+      "texto": "ILHAS — A palavra hebraica que a Vulgata traduziu por Ilhas, significa pròpriamente região longínqua, paragem afastada; sentido que convém perfeitamente a esta passagem."
     },
     "fn96_2": {
-      "rotulo": "A base do seu trono",
+      "rotulo": "A BASE DO SEU TRONO",
       "texto": "A BASE DO SEU TRONO — Onde a Vulgata diz: <em>correctio sedis ejus</em>, traz S. Jerônimo do hebreu: <em>firmamentum solis ejus</em>. — Bossuet."
     }
   }

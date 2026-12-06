@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-05.pdf",
+      "paginas": [
+        309,
+        310
+      ],
+      "sha256": "44d5189a26a2f5236151235dbb0274f9b979e2c53841f489cfabb5d828ec2d21"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 10,
+    "trecho": "Acreditei, por isso falei"
+  },
+  "ultimo": {
+    "versiculo": 19,
+    "trecho": "no meio de ti, ó Jerusalém."
+  },
+  "recorte_sha256": "34f28b7ed8f1a7401dccc544440eb1544f888e43ee834e465584aa278f7b908b",
+  "observacao": "A página 309 é compartilhada com o Salmo 114.",
+  "ocr_sha256": "2be3172babc74337ef898e14b85e01ca3ba384b95fecf7fed83c9e3f9ea2c0cd"
+}

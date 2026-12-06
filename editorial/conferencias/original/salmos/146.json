@@ -1,0 +1,22 @@
+{
+  "fontes": [
+    {
+      "volume": "at-10.pdf",
+      "paginas": [
+        393,
+        396
+      ],
+      "sha256": "f1c5b577b51a01f23535e98f72c5c6d86c9f5b774fdc302d59dda0f6119ef0e9"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "(a) Alleluia."
+  },
+  "ultimo": {
+    "versiculo": 11,
+    "trecho": "na sua misericordia."
+  },
+  "recorte_sha256": "c0dd3e4cfe8b378233055c00e81f5118a60f371ff0f479755b06030dc31005da",
+  "ocr_sha256": "325205e3597626679026d379c60f0c87d3569eff16c970532d5da88db0736fd6"
+}

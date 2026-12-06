@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-05.pdf",
+      "paginas": [
+        144,
+        146
+      ],
+      "sha256": "44d5189a26a2f5236151235dbb0274f9b979e2c53841f489cfabb5d828ec2d21"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Salmo de Asaf."
+  },
+  "ultimo": {
+    "versiculo": 23,
+    "trecho": "por onde lhe mostrarei a salvação de Deus."
+  },
+  "recorte_sha256": "ca14502103046a9ee16d7ab03daf38b5462a6352d9c3e90db16d8489a45110aa",
+  "observacao": "O Salmo 50 começa na página 146.",
+  "ocr_sha256": "e4db1001c11d1720809174c893cc566061ffd99403fb953c8ecd0ce5ded2c743"
+}

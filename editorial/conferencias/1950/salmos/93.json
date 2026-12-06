@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-05.pdf",
+      "paginas": [
+        257,
+        259
+      ],
+      "sha256": "44d5189a26a2f5236151235dbb0274f9b979e2c53841f489cfabb5d828ec2d21"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "O Deus das vinganças é o Senhor"
+  },
+  "ultimo": {
+    "versiculo": 23,
+    "trecho": "o Senhor nosso Deus."
+  },
+  "recorte_sha256": "c92beed72df2657c6a085d93c8d54041154cc2452deecdc50b114f11cd66c759",
+  "observacao": "A página 257 contém também o final do Salmo 92. A página 259 contém também o início do Salmo 94.",
+  "ocr_sha256": "a7cc9d84e2e6da7754da908d445691419c8489ae30c95bada63aea44839df587"
+}

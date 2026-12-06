@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-10.pdf",
+      "paginas": [
+        63,
+        79
+      ],
+      "sha256": "f1c5b577b51a01f23535e98f72c5c6d86c9f5b774fdc302d59dda0f6119ef0e9"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "(a) De intelligencia a Asaf."
+  },
+  "ultimo": {
+    "versiculo": 72,
+    "trecho": "das suas mãos os conduzio."
+  },
+  "recorte_sha256": "9009d892a41cfb1765def1a9df87615961e583dffdf575e748a1a67fe93e844d",
+  "observacao": "Tomo X, páginas impressas 55–71.",
+  "ocr_sha256": "0ed033ceecc1c5cfb61737ab5c1b9096d9b9197263192664e1393dbd93984acc"
+}

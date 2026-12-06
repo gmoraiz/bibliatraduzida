@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-10.pdf",
+      "paginas": [
+        261,
+        267
+      ],
+      "sha256": "f1c5b577b51a01f23535e98f72c5c6d86c9f5b774fdc302d59dda0f6119ef0e9"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 0,
+    "trecho": "(a) Alleluia."
+  },
+  "ultimo": {
+    "versiculo": 29,
+    "trecho": "a sua misericordia he para sempre."
+  },
+  "recorte_sha256": "d35e1ae440631376ee144ddfd7f25f5e33274e91a2365b9622335c3f22ee5291",
+  "observacao": "A página 261 começa os rodapés com o fim da nota (b) de 116:2.",
+  "ocr_sha256": "664be97726cf4116ffa41d94677b1cbe36d371fd0f490293ea5cca14b6afb3dc"
+}

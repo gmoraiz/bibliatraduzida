@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-05.pdf",
+      "paginas": [
+        126,
+        130
+      ],
+      "sha256": "44d5189a26a2f5236151235dbb0274f9b979e2c53841f489cfabb5d828ec2d21"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Ao regente do côro para instrução dos filhos de Coré."
+  },
+  "ultimo": {
+    "versiculo": 26,
+    "trecho": "por amor do teu nome."
+  },
+  "recorte_sha256": "e5490bd920b8e7d9e7f9e08a868795ba94f62d3c6d8dfbec906b622278571f5f",
+  "observacao": "O Salmo 42 termina na página 126. O Salmo 44 começa na página 130.",
+  "ocr_sha256": "5417a146269ff8019ebe4b2ecf26decd57c03bfcf3b4183e43619081481e66d5"
+}

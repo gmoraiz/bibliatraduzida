@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-05.pdf",
+      "paginas": [
+        243,
+        245
+      ],
+      "sha256": "44d5189a26a2f5236151235dbb0274f9b979e2c53841f489cfabb5d828ec2d21"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Dos filhos de Coré"
+  },
+  "ultimo": {
+    "versiculo": 19,
+    "trecho": "por causa da minha miséria"
+  },
+  "recorte_sha256": "595e6074909fdbedb8bd957b864cf32d438086f56f8674eccf6de8a0d924c69e",
+  "observacao": "A página 243 contém também o final do Salmo 86. A página 245 contém também o início do Salmo 88.",
+  "ocr_sha256": "f0202c00065bded12f30dfd241b6ef98fbf9329bd3d186479f9391e573427315"
+}

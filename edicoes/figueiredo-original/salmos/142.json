@@ -1,0 +1,85 @@
+{
+  "num": 142,
+  "sumario": "<em>Implora o soccorro do Senhor, castigados seus inimigos.</em>",
+  "versiculos": [
+    {
+      "n": 0,
+      "texto": "Salmo de David.",
+      "tipo": "epigrafe"
+    },
+    {
+      "n": 1,
+      "texto": "<sup data-nota=\"fn142_a\"><em>(a)</em></sup> Quando seu filho Absalão o perseguia. (II. dos Reis XVII.)<br>Senhor, attende a minha oração: percebe nos teus ouvidos o meu rogo segundo a tua verdade: attende-me <sup data-nota=\"fn142_b\"><em>(b)</em></sup> na tua justiça."
+    },
+    {
+      "n": 2,
+      "texto": "E não entres em juizo com o teu servo: porque <sup data-nota=\"fn142_c\"><em>(c)</em></sup> não será justificado na tua presença todo o vivente."
+    },
+    {
+      "n": 3,
+      "texto": "Porque o inimigo me perseguio a minha alma: humilhou a minha vida <sup data-nota=\"fn142_d\"><em>(d)</em></sup> até ao chão.<br>Collocou-me em lugares obscuros como a mortos de muitos seculos:"
+    },
+    {
+      "n": 4,
+      "texto": "e se angustiou o meu espirito sobre mim, em mim se turbou o meu coração."
+    },
+    {
+      "n": 5,
+      "texto": "Tenho-me lembrado dos dias antigos, tenho meditado em todas as tuas obras: meditava nas obras das tuas mãos."
+    },
+    {
+      "n": 6,
+      "texto": "Estendi as minhas mãos a ti: a minha alma para comtigo he como terra sedenta:"
+    },
+    {
+      "n": 7,
+      "texto": "Attende-me, Senhor, com presteza: o meu espirito desfaleceo.<br>Não apartes de mim a tua face: para que não seja semelhante aos que descem ao lago."
+    },
+    {
+      "n": 8,
+      "texto": "Faze-me ouvir <sup data-nota=\"fn142_e\"><em>(e)</em></sup> pela manhãa a tua misericordia: porque em ti tenho esperado.<br>Faze-me conhecer o caminho, em que hei de andar: porque a ti elevei a minha alma."
+    },
+    {
+      "n": 9,
+      "texto": "Livra-me dos meus inimigos, Senhor, a ti me tenho acolhido:"
+    },
+    {
+      "n": 10,
+      "texto": "ensina-me a fazer a tua vontade, porque tu és o meu Deos.<br>O teu Espirito que he bom me conduzirá <sup data-nota=\"fn142_f\"><em>(f)</em></sup> á terra de rectidão:"
+    },
+    {
+      "n": 11,
+      "texto": "pelo teu Nome, Senhor, me vivificarás segundo a tua equidade.<br>Tirarás da tribulação a minha alma:"
+    },
+    {
+      "n": 12,
+      "texto": "e pela tua misericordia dissiparás a meus inimigos.<br>E destruirás a todos os que atribulão a minha alma: porque eu sou teu servo."
+    }
+  ],
+  "notas": {
+    "fn142_a": {
+      "rotulo": "<em>(a) Quando seu filho Absalão o perseguia.</em>",
+      "texto": "Esta circumstancia não a traz o Hebreo, nem S. Jeronymo. Trazem-na os Setenta, mas não em todos os Exemplares, como do seu tempo notava Theodoreto. Este he hum dos Penitenciaes. Bossuet."
+    },
+    "fn142_b": {
+      "rotulo": "<em>(b) Na tua justiça.</em>",
+      "texto": "Segundo a equidade da tua justiça: ou se toma no sentido de misericordia, como a cada passo nas Escrituras. Pereira."
+    },
+    "fn142_c": {
+      "rotulo": "<em>(c) Não será justificado, &c.</em>",
+      "texto": "Réo sou, eu o confesso: mas quem há entre os homens que possa dizer-se justo na tua presença? Pereira."
+    },
+    "fn142_d": {
+      "rotulo": "<em>(d) Até ao chão.</em>",
+      "texto": "Esquecendo-te pois das minhas iniquidades, attende ao furor dos que cruelmente me perseguem, olha o extremo a que a sua violencia me tem reduzido. Pereira."
+    },
+    "fn142_e": {
+      "rotulo": "<em>(e) Pela manhãa, &c.</em>",
+      "texto": "Alguns explicão o <em>mane</em> á letra <em>pela manhãa</em>. Outros o explicão deste modo: Não sejão vans as minhas esperanças, faze que experimente eu promptamente os effeitos visiveis da tua misericordia. Pereira."
+    },
+    "fn142_f": {
+      "rotulo": "<em>(f) A’ terra de rectidão.</em>",
+      "texto": "Terra de rectidão, ou dos Justos, ou dos viventes são nomes synonymos da Cidade de Jerusalem, especialmente da Celestial. Pereira."
+    }
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-09.pdf",
+      "paginas": [
+        406,
+        409
+      ],
+      "sha256": "25dde1999caaa579062192ec625f9b0289e29c1e46203d14d15d2b5bb9fc4a5e"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Quando estava (a) no deserto da Idumea."
+  },
+  "ultimo": {
+    "versiculo": 12,
+    "trecho": "aos que fallão cousas iniquas."
+  },
+  "recorte_sha256": "bd8d98980d2a713b5b9c104623fe01657458e6e67a80c0535a257954d6a9769c",
+  "observacao": "Tomo IX, pp. impressas 292–295. A p. 295 termina o v. 12 antes do salmo seguinte.",
+  "ocr_sha256": "cc01b897a660c1e7f131593975eaad3565d32a1e559c5775d0c07655aca62583"
+}

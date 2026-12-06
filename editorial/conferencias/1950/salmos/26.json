@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-05.pdf",
+      "paginas": [
+        78,
+        80
+      ],
+      "sha256": "44d5189a26a2f5236151235dbb0274f9b979e2c53841f489cfabb5d828ec2d21"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Salmo de Davi antes de ser ungido."
+  },
+  "ultimo": {
+    "versiculo": 14,
+    "trecho": "esperando ao Senhor. (6)"
+  },
+  "recorte_sha256": "51a86ad16ce16b78eff13a098984436bff9dda55e1fdab31c7836038512cd2b5",
+  "observacao": "A chamada (6) segue o versículo final.",
+  "ocr_sha256": "94f16533a5bcc81a6e40d92016f9ddff4e024cd3f3a18686b6b87caccd756ddc"
+}

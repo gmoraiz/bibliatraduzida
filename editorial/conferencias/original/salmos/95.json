@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-10.pdf",
+      "paginas": [
+        152,
+        155
+      ],
+      "sha256": "f1c5b577b51a01f23535e98f72c5c6d86c9f5b774fdc302d59dda0f6119ef0e9"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 0,
+    "trecho": "(a) Cantico do mesmo David,"
+  },
+  "ultimo": {
+    "versiculo": 13,
+    "trecho": "segundo a sua verdade."
+  },
+  "recorte_sha256": "25d2f948cac7fc46ebba41f45f2b47ca7ac926805dd5997850af37fed0f962af",
+  "observacao": "Tomo X, páginas impressas 144–147.",
+  "ocr_sha256": "0b55305352794f52c2f77e526eb2e32d8d0d84d617537394b4b2599dfed277d1"
+}

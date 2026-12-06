@@ -1,6 +1,6 @@
 {
   "num": 101,
-  "sumario": "Domine, exaudi. A prayer for one in affliction: the fifth penitential psalm.",
+  "sumario": "Domine, exaudi. <em>A prayer for one in affliction: the fifth penitential psalm.</em>",
   "versiculos": [
     {
       "n": 1,
@@ -116,7 +116,7 @@
     },
     {
       "n": 29,
-      "texto": "The children of thy servants shall continue: and their seed shall be directed for ever. ​"
+      "texto": "The children of thy servants shall continue: and their seed shall be directed for ever."
     }
   ],
   "notas": {},

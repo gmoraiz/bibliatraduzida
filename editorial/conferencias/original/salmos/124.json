@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-10.pdf",
+      "paginas": [
+        319,
+        320
+      ],
+      "sha256": "f1c5b577b51a01f23535e98f72c5c6d86c9f5b774fdc302d59dda0f6119ef0e9"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Cantico gradual."
+  },
+  "ultimo": {
+    "versiculo": 5,
+    "trecho": "paz seja sobre Israel."
+  },
+  "recorte_sha256": "f9ce09fee32ad8b0516403be41228cc510de0c17fdc57c4fc8d2a05c062db9de",
+  "observacao": "Páginas 319 e 320 compartilhadas com os Salmos 123 e 125.",
+  "ocr_sha256": "494f44fc3bb2f53dd0327e84cce111fc80e506d95ad792906fb98f130c349af2"
+}

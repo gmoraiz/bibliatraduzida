@@ -4,8 +4,7 @@
   "versiculos": [
     {
       "n": 1,
-      "texto": "Unto the end, for the hidden things of the Son. A psalm for David.",
-      "nota": "fn9_11"
+      "texto": "Unto the end, for the hidden things of the Son.<sup data-nota=\"fn9_11\">[11]</sup> A psalm for David."
     },
     {
       "n": 2,
@@ -29,7 +28,15 @@
     },
     {
       "n": 7,
-      "texto": "The swords of the enemy have failed unto the end: and their cities thou hast destroyed. Their memory hath perished with a noise.8 But the Lord remaineth for ever. He hath prepared his throne in judgment:9 and he shall judge the world in equity, he shall judge the people in justice."
+      "texto": "The swords of the enemy have failed unto the end: and their cities thou hast destroyed. Their memory hath perished with a noise."
+    },
+    {
+      "n": 8,
+      "texto": "But the Lord remaineth for ever. He hath prepared his throne in judgment:"
+    },
+    {
+      "n": 9,
+      "texto": "and he shall judge the world in equity, he shall judge the people in justice."
     },
     {
       "n": 10,
@@ -77,8 +84,7 @@
     },
     {
       "n": 21,
-      "texto": "Appoint, O Lord, a lawgiver over them: that the Gentiles may know themselves to be but men.",
-      "nota": "fn9_12"
+      "texto": "Appoint, O Lord, a lawgiver over them: that the Gentiles may know themselves to be but men.<sup data-nota=\"fn9_12\">[12]</sup>"
     },
     {
       "n": 22,
@@ -150,13 +156,13 @@
     },
     {
       "n": 39,
-      "texto": "To judge for the fatherless and for the humble, that man may no more presume to magnify himself upon earth. ​"
+      "texto": "To judge for the fatherless and for the humble, that man may no more presume to magnify himself upon earth."
     }
   ],
   "notas": {
     "fn9_11": {
       "rotulo": "Nota 11",
-      "texto": "The hidden things of the Son. The humility and sufferings of Christ, the Son of God; and of good Christians, who are his sons by adoption; are called hidden things, with regard to the children of this world, who know not the value and merit of them."
+      "texto": "<em>The hidden things of the Son.</em> The humility and sufferings of Christ, the Son of God; and of good Christians, who are his sons by adoption; are called hidden things, with regard to the children of this world, who know not the value and merit of them."
     },
     "fn9_12": {
       "rotulo": "Nota 12",

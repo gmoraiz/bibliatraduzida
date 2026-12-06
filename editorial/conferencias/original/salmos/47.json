@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-09.pdf",
+      "paginas": [
+        332,
+        336
+      ],
+      "sha256": "25dde1999caaa579062192ec625f9b0289e29c1e46203d14d15d2b5bb9fc4a5e"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Salmo de Cantico aos filhos de Coré"
+  },
+  "ultimo": {
+    "versiculo": 15,
+    "trecho": "elle nos governará pelos seculos."
+  },
+  "recorte_sha256": "e652194e8b3c501db3f7c342c24b68121bd1bfd593173f69b0b354f096e89a35",
+  "observacao": "Tomo IX, pp. impressas 218–222. Na p. 222 conclui-se a nota (e) e está a nota (f).",
+  "ocr_sha256": "378d89af9b46501a1b8061850e03ded44f1e341f6f546fbf2663d1d3b050dc39"
+}

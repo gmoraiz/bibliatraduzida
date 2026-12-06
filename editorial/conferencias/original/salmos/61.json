@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-09.pdf",
+      "paginas": [
+        402,
+        405
+      ],
+      "sha256": "25dde1999caaa579062192ec625f9b0289e29c1e46203d14d15d2b5bb9fc4a5e"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "(a) Para Idithun, Salmo de David."
+  },
+  "ultimo": {
+    "versiculo": 13,
+    "trecho": "segundo as suas obras."
+  },
+  "recorte_sha256": "dc8ea94b4476385c9a7224d012887aa39e2e44b326dc7d6c205f58095992925b",
+  "observacao": "Tomo IX, pp. impressas 288–291. A nota (f) termina na p. impressa 292, página física 406 de at-09.pdf.",
+  "ocr_sha256": "1605c99816d252b2463505ba7e8ca5887118cb2625575a00323b29406fbc6da3"
+}

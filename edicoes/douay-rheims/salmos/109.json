@@ -1,6 +1,6 @@
 {
   "num": 109,
-  "sumario": "Dixit Dominus. Christ’s exaltation and everlasting priesthood. A psalm for David.",
+  "sumario": "Dixit Dominus. <em>Christ’s exaltation and everlasting priesthood.</em> A psalm for David.",
   "versiculos": [
     {
       "n": 1,
@@ -28,7 +28,7 @@
     },
     {
       "n": 7,
-      "texto": "He shall drink of the torrent in the way: therefore shall he lift up the head. ​"
+      "texto": "He shall drink of the torrent in the way: therefore shall he lift up the head."
     }
   ],
   "notas": {},

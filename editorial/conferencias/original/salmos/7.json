@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-09.pdf",
+      "paginas": [
+        137,
+        142
+      ],
+      "sha256": "25dde1999caaa579062192ec625f9b0289e29c1e46203d14d15d2b5bb9fc4a5e"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Salmo de David, que cantou"
+  },
+  "ultimo": {
+    "versiculo": 18,
+    "trecho": "Nome do Senhor Altissimo."
+  },
+  "recorte_sha256": "5633d4b92542750cf2411828cb8196215a41d5c6fa364816217c628038db0f08",
+  "observacao": "Na p. 142 começa o salmo VIII depois do último versículo do VII. O rodapé (c) cruza as pp. 139–140.",
+  "ocr_sha256": "186bbf4819ef42272370ed0814a16cc6aae7b8016265b3ec7993b306d547f65b"
+}

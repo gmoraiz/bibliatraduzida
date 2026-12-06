@@ -1,0 +1,60 @@
+{
+  "num": 3,
+  "sumario": "<em>David neste Salmo se volta a Deos, e se fortifica nelle contra todos os insultos dos seus inimigos: seguro com as experiencias passadas, implora o seu auxilio, e lhe pede que novamente o defenda.</em>",
+  "versiculos": [
+    {
+      "n": 1,
+      "texto": "Salmo de David, <sup data-nota=\"fn3_a\"><em>(a)</em></sup> quando fugia de diante da face d’Absalão seu filho. (II. dos Reis XV. 14.)"
+    },
+    {
+      "n": 2,
+      "texto": "Senhor porque são em tão grande número os que me perseguem? muitos se levantão contra mim."
+    },
+    {
+      "n": 3,
+      "texto": "Muitos dizem á minha alma: Não ha salvação para elle em seu Deos."
+    },
+    {
+      "n": 4,
+      "texto": "Porém tu, Senhor, és o meu protector, a minha gloria, e o que exaltas a minha cabeça."
+    },
+    {
+      "n": 5,
+      "texto": "Com a minha voz clamei ao Senhor: e me ouvio des do seu santo monte."
+    },
+    {
+      "n": 6,
+      "texto": "Eu dormi, e estive sepultado no sono: <sup data-nota=\"fn3_b\"><em>(b)</em></sup> e levantei-me, porque o Senhor me amparou."
+    },
+    {
+      "n": 7,
+      "texto": "Não temerei <sup data-nota=\"fn3_c\"><em>(c)</em></sup> aquelles milhares de Povo que me cercão: levanta-te, Senhor, salva-me Deos meu."
+    },
+    {
+      "n": 8,
+      "texto": "Porque tu tens ferido a todos os que me perseguem sem causa: quebraste os dentes dos peccadores."
+    },
+    {
+      "n": 9,
+      "texto": "<sup data-nota=\"fn3_d\"><em>(d)</em></sup> Do Senhor he a salvação: e sobre o teu Povo a tua benção."
+    }
+  ],
+  "notas": {
+    "fn3_a": {
+      "rotulo": "(a)",
+      "texto": "<em>Quando fugia, &c.</em> Este Salmo he historico, e profetico: historico pelo que se diz no titulo, e largamente se refere no II. dos Reis XV. 14: profetico porque os Santos Padres reconhecem na pessoa de David, huma figura do nosso Salvador Jesu Christo; e no verso 6. se reconhece a sua voz expressando a sua Morte, e Ressurreição. Alguns Interpretes tem por certo que o compôz no mesmo acto de ir fugindo de Absalão seu filho: outros, que depois de haver-se retirado e Jerusalem. Nos Setenta, e no Hebreo a voz de <em>David</em> está em dativo, denotando que o Salmo foi inspirado a David. F. Scio."
+    },
+    "fn3_b": {
+      "rotulo": "(b)",
+      "texto": "<em>E levantei-me, &c.</em> Isto he, acordei, como tem o Hebreo, <em>evigilavi</em>. A Igreja accommoda este verso a Jesu Christo resurgindo dos mortos. Bossuet."
+    },
+    "fn3_c": {
+      "rotulo": "(c)",
+      "texto": "<em>Aquelles milhares de Povo, &c.</em> Allude David ao que lhe dissera hum messageiro: <em>Toto corde universus Israël sequitur Absalon.</em> Todo o povo de Israël segue de todo o coração o partido de Absalão contra ti. II. Reg. XV. 13. Bossuet."
+    },
+    "fn3_d": {
+      "rotulo": "(d)",
+      "texto": "<em>Do Senhor he a salvação, &c.</em> A salvação nos vem de Deos, e elle <em>abençôa</em> o seu Povo, isto he, os predestinados pelos merecimentos de Jesu Christo. Santo Agostinho observou que a primeira parte do verso era <em>affirmativa</em>, e a segunda <em>deprecativa</em>. Pereira."
+    }
+  }
+}

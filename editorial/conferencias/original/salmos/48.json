@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-09.pdf",
+      "paginas": [
+        337,
+        343
+      ],
+      "sha256": "25dde1999caaa579062192ec625f9b0289e29c1e46203d14d15d2b5bb9fc4a5e"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "(a) Para o fim, aos filhos de Coré, Salmo."
+  },
+  "ultimo": {
+    "versiculo": 21,
+    "trecho": "e se fez semelhante a elles."
+  },
+  "recorte_sha256": "8b09559d3dc72d0b38076cf0e36b3cfcb9c4b7d36652a1d9c91a7ba32994f1c1",
+  "observacao": "Tomo IX, pp. impressas 223–229. A nota (m) conclui-se na p. 229.",
+  "ocr_sha256": "30d0c57383a40025e88a3660c90d6e255c2e954b72f8e22427e94ad51685dcfe"
+}

@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-05.pdf",
+      "paginas": [
+        238,
+        239
+      ],
+      "sha256": "44d5189a26a2f5236151235dbb0274f9b979e2c53841f489cfabb5d828ec2d21"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Ao regente do côro"
+  },
+  "ultimo": {
+    "versiculo": 14,
+    "trecho": "no caminho os seus passos."
+  },
+  "recorte_sha256": "18b659dfdb4ca0db3c5bbc3718d95af2eb8c6a9fc3511b615fd2a53683ded967",
+  "observacao": "A página 239 contém também o início do Salmo 85.",
+  "ocr_sha256": "ce8b87342a2968b6a69cfa54651c01f351033476b288cd94a1f901319f6fc9e5"
+}

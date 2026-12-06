@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-10.pdf",
+      "paginas": [
+        24,
+        30
+      ],
+      "sha256": "f1c5b577b51a01f23535e98f72c5c6d86c9f5b774fdc302d59dda0f6119ef0e9"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 0,
+    "trecho": "Salmo de David,"
+  },
+  "ultimo": {
+    "versiculo": 24,
+    "trecho": "os que me solicitão males."
+  },
+  "recorte_sha256": "7bdea767e7e61b077f786cdbca684459593826ffb182717699dc50fbd5fad671",
+  "observacao": "Tomo X, páginas impressas 16–22.",
+  "ocr_sha256": "3bb1bf23fcd625b80c8cf8b00882ebef5c7e20ac2189ba908da860e8ba63ef49"
+}

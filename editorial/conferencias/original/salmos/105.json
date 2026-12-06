@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-10.pdf",
+      "paginas": [
+        198,
+        207
+      ],
+      "sha256": "f1c5b577b51a01f23535e98f72c5c6d86c9f5b774fdc302d59dda0f6119ef0e9"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 0,
+    "trecho": "(a) Alleluia."
+  },
+  "ultimo": {
+    "versiculo": 48,
+    "trecho": "Assim seja, assim seja."
+  },
+  "recorte_sha256": "85939f5aeab44a19de91d02a4260b8139d402fa1b29aca0218a090f5d7c679b5",
+  "observacao": "Tomo X, páginas impressas 190–199.",
+  "ocr_sha256": "d1b5a565bd48e3fce3ac70618fb0583490bf980fe59cae0cc6bbaa7b886b362b"
+}

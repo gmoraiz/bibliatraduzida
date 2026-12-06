@@ -1,0 +1,53 @@
+{
+  "num": 10,
+  "sumario": "<em>David neste Salmo, contemplando ao Senhor justo defensor da innocencia, e severo Juiz dos que violentamente a perseguem, põe nelle toda a sua confiança contra o temor que lhe podião causar os artificios de seus inimigos.</em>",
+  "versiculos": [
+    {
+      "n": 1,
+      "texto": "<sup data-nota=\"fn10_a\"><em>(a)</em></sup> Para o fim, Salmo de David."
+    },
+    {
+      "n": 2,
+      "texto": "No Senhor confio: porque dizeis á minha alma: Foge para o monte como pássaro?"
+    },
+    {
+      "n": 3,
+      "texto": "Porque eis-ahi os peccadores estendêrão o seu arco, preparárão as suas séttas na aljava, para as dispararem na obscuridade contra os que são de coração recto."
+    },
+    {
+      "n": 4,
+      "texto": "<sup data-nota=\"fn10_b\"><em>(b)</em></sup> Porque destruírão, o que tu tinhas acabado: e que fez o justo?"
+    },
+    {
+      "n": 5,
+      "texto": "O Senhor habita no seu santo templo, o throno do Senhor he no Ceo.<br>Os seus olhos olhão para o pobre: as suas palpebras fazem perguntas aos filhos dos homens.",
+      "margem": "Hab. II. 20."
+    },
+    {
+      "n": 6,
+      "texto": "O Senhor faz perguntas ao justo e ao ímpio: aquelle porém que ama a iniquidade, aborrece a sua alma."
+    },
+    {
+      "n": 7,
+      "texto": "Fará chover laços sobre os peccadores: o fogo, e o enxofre, e as tempestades <sup data-nota=\"fn10_c\"><em>(c)</em></sup> são a parte que lhes toca."
+    },
+    {
+      "n": 8,
+      "texto": "Porque o Senhor he justo, e elle amou a justiça: o seu rosto olha para a equidade."
+    }
+  ],
+  "notas": {
+    "fn10_a": {
+      "rotulo": "(a)",
+      "texto": "<em>Para o fim, &c.</em> O Hebreo: <em>Ao vencedor de David</em>: isto he, Salmo de David dado ao Mestre de Capella, para que o puzesse em musica como fica explicado: e não se dizendo qual era, provavelmente se deve entender o principal de todos, que era Asaf. I. <em>Paralipom.</em> XVI. 5. 7. 37. Julga-se que David compôz este Salmo quando principiárão as crueis perseguições que teve de soffrer a Saul. P. Scio."
+    },
+    "fn10_b": {
+      "rotulo": "(b)",
+      "texto": "<em>Porque destruírão, &c.</em> A Versão de S. Jeronymo diz com mais individuação: <em>Quia leges dissipatæ sunt</em>: Porque as Leis forão dissipadas. E pelo que a Vulgata accrescenta no preterito, <em>Iustus autem quid fecit</em>, E que fez o justo; verte Le Gros com Bossuet no futuro: <em>Que fará</em>, ou <em>que poderá fazer o justo?</em> a saber, onde não ha Leis nenhumas. Pereira."
+    },
+    "fn10_c": {
+      "rotulo": "(c)",
+      "texto": "<em>São a parte, que lhes toca.</em> Traduzindo á letra, <em>pars calicis eorum</em>, diriamos: São a parte do seu calis. E a metafora foi tirada ou do calis, donde se extrahião as sortes; ou do calis, que nos banquetes servia de medida do que cada hum havia de beber. Pereira."
+    }
+  }
+}

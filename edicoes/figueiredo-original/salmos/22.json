@@ -1,0 +1,46 @@
+{
+  "num": 22,
+  "sumario": "<em>Salmo Moral. A quem Deos apascenta, nada lhe falta.</em>",
+  "versiculos": [
+    {
+      "n": 1,
+      "texto": "<sup data-nota=\"fn22_a\"><em>(a)</em></sup> Salmo de David.<br><sup data-nota=\"fn22_b\"><em>(b)</em></sup> O Senhor me governa, e nada me faltará:",
+      "margem": "Isai. XL. 11. Jerem. XXIII. 5."
+    },
+    {
+      "n": 2,
+      "texto": "em hum lugar de pastos alli me collocou.<br>Elle me conduzio junto a huma agua de refeição:",
+      "margem": "Ezech. XXXIV. 11. 23. I. Pet. II. 25. & V. 3."
+    },
+    {
+      "n": 3,
+      "texto": "converteo a minha alma.<br>Levou-me por veredas de justiça, por amor do seu Nome."
+    },
+    {
+      "n": 4,
+      "texto": "Pois ainda quando andar no meio da sombra da morte, não temerei males: por quanto tu estás comigo.<br>A tua vára, e o teu báculo, elles me consolárão."
+    },
+    {
+      "n": 5,
+      "texto": "Preparaste huma meza diante de mim, á vista daquelles, que me angustiavão.<br><sup data-nota=\"fn22_c\"><em>(c)</em></sup> Ungiste com o oleo pingue a minha cabeça: e o meu calis que embriaga quam precioso he!"
+    },
+    {
+      "n": 6,
+      "texto": "E a tua misericordia irá apos de mim todos os dias da minha vida.<br>E a fim de que eu habite na Casa do Senhor, por diuturnidade de dias."
+    }
+  ],
+  "notas": {
+    "fn22_a": {
+      "rotulo": "(a)",
+      "texto": "<em>Salmo de David.</em> Muitos crem que David compôz este Salmo, quando perseguido de Saul, andava pelos desertos de Ziph, em cujo tempo experimentou singular assistencia do Senhor que o conduzia. Nelle considera o Profeta a Deos como hum bom Pastor, e debaixo desta figura explica admiravelmente o grande cuidado que teve delle a Divina Providencia. Outros com Santo Athanasio o entendem dos Judeos, que ao voltar de Babylonia a Jerusalem davão graças a Deos por livrallos da escravidão. O sentido espiritual offerece aos Christãos materia para que se considerem á maneira de humas ovelhinhas conduzidas pelo Divino Pastor, que as encaminha á Patria celestial. P. Scio."
+    },
+    "fn22_b": {
+      "rotulo": "(b)",
+      "texto": "<em>O Senhor me governa, &c.</em> O Hebreo tem, <em>O Senhor he o meu pastor.</em> De Carrieres."
+    },
+    "fn22_c": {
+      "rotulo": "(c)",
+      "texto": "<em>Ungiste com o oleo pingue a minha cabeça.</em> Assim se costumava nos banquetes, e mais occasiões de alegria. Bossuet."
+    }
+  }
+}

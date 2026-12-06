@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-05.pdf",
+      "paginas": [
+        305,
+        308
+      ],
+      "sha256": "44d5189a26a2f5236151235dbb0274f9b979e2c53841f489cfabb5d828ec2d21"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Quando Israel saiu do Egito"
+  },
+  "ultimo": {
+    "versiculo": 18,
+    "trecho": "desde agora e por todos os séculos."
+  },
+  "recorte_sha256": "28db3226d283d3cbfa98c6ba7ff319a778d9260c44c416727a4b45994921b9e9",
+  "observacao": "A página 305 contém também o final do Salmo 112. A página 308 contém também o início do Salmo 114. Inclui o Salmo 113 bis, do v. 1 na página 306 ao v. 18 na página 308. Na nota (3) de 113:2, a fotografia da página 306 documenta a falha. A restituição de “p” está assinalada entre colchetes.",
+  "ocr_sha256": "227ec73c0e57f580af68f406e983bc9cbf6ae5b87d8754f493db42f29ea6c566"
+}

@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-09.pdf",
+      "paginas": [
+        188,
+        193
+      ],
+      "sha256": "25dde1999caaa579062192ec625f9b0289e29c1e46203d14d15d2b5bb9fc4a5e"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "(a) Para o fim, Salmo de David."
+  },
+  "ultimo": {
+    "versiculo": 15,
+    "trecho": "Senhor favorecedor meu, e Redemptor meu."
+  },
+  "recorte_sha256": "32583fd7f13cd717fdbe2b59628f243662772aff2eb964549ddd67956112694a",
+  "observacao": "A nota (f) continua na p. 193, antes do Salmo XIX.",
+  "ocr_sha256": "1ad4c53964ff003410b9d27d9dc83d212045472991873a6cb810684271152a1f"
+}

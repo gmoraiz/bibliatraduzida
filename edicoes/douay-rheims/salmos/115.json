@@ -1,7 +1,11 @@
 {
   "num": 115,
-  "sumario": "Credidi. This in the Hebrew is joined with the foregoing psalm, and continues to express the faith and gratitude of the psalmist. Alleluia. 1 I have believed, therefore have I spoken; but I have been humbled exceedingly.",
+  "sumario": "Credidi. <em>This in the Hebrew is joined with the foregoing psalm, and continues to express the faith and gratitude of the psalmist.</em> Alleluia.",
   "versiculos": [
+    {
+      "n": 1,
+      "texto": "I have believed, therefore have I spoken; but I have been humbled exceedingly."
+    },
     {
       "n": 2,
       "texto": "I said in my excess: Every man is a liar."
@@ -36,7 +40,7 @@
     },
     {
       "n": 10,
-      "texto": "In the courts of the house of the Lord, in the midst of thee, O Jerusalem. ​"
+      "texto": "In the courts of the house of the Lord, in the midst of thee, O Jerusalem."
     }
   ],
   "notas": {},

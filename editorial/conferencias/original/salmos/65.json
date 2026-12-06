@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-09.pdf",
+      "paginas": [
+        417,
+        422
+      ],
+      "sha256": "25dde1999caaa579062192ec625f9b0289e29c1e46203d14d15d2b5bb9fc4a5e"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 0,
+    "trecho": "Para o fim,"
+  },
+  "ultimo": {
+    "versiculo": 20,
+    "trecho": "a sua misericordia de mim."
+  },
+  "recorte_sha256": "73ef1b99cf9b166bf39c41346dad7426ce42543fe6a1770927cab65fdecf5662",
+  "observacao": "Tomo IX, pp. impressas 303–308. O v. 19 atravessa as pp. 307–308 e a nota (g) fica na p. 307.",
+  "ocr_sha256": "3dcc090f1d8044982f0a364f5fe94355aca1b6cbeca142b951aa67a4244efb17"
+}

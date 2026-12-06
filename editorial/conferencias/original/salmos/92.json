@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-10.pdf",
+      "paginas": [
+        141,
+        143
+      ],
+      "sha256": "f1c5b577b51a01f23535e98f72c5c6d86c9f5b774fdc302d59dda0f6119ef0e9"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 0,
+    "trecho": "Louvor de Cantico do mesmo David"
+  },
+  "ultimo": {
+    "versiculo": 5,
+    "trecho": "por diuturnidade de dias."
+  },
+  "recorte_sha256": "6b59be1a7aafd510ddb5c12878c0a929ce5b973a20be10e1a88b448018960121",
+  "observacao": "Tomo X, páginas impressas 133–135.",
+  "ocr_sha256": "518c1a116f29fa1a9c98dbb5cdd9020c5c2b7d34327f1f429779a9221c07bcb3"
+}

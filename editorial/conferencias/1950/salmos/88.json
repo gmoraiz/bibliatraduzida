@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-05.pdf",
+      "paginas": [
+        245,
+        250
+      ],
+      "sha256": "44d5189a26a2f5236151235dbb0274f9b979e2c53841f489cfabb5d828ec2d21"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Salmo didático de Etan ezraita."
+  },
+  "ultimo": {
+    "versiculo": 53,
+    "trecho": "Assim seja, assim seja."
+  },
+  "recorte_sha256": "fe8aecb8b38e1ba5251530adde24c6eec3e37fe6f40bb09ef09049b542a5db6e",
+  "observacao": "A página 245 contém também o final do Salmo 87. A página 250 contém também o início do Salmo 89.",
+  "ocr_sha256": "4336fe327449400cd37d4ee78f59a673f6b4130ed92bf21638fa4d275f57e75f"
+}

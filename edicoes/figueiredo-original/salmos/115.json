@@ -1,0 +1,79 @@
+{
+  "num": 115,
+  "sumario": "<em>Salmo de Acção de graças, em que David se mostra agradecido ao Senhor pelos seus beneficios, e espera com inteira confiança ver cumpridas todas as promessas, que lhe havia feito o mesmo Senhor.</em>",
+  "versiculos": [
+    {
+      "n": 0,
+      "texto": "<sup data-nota=\"fn115_a\"><em>(a)</em></sup> Alleluia.",
+      "tipo": "epigrafe"
+    },
+    {
+      "n": 10,
+      "texto": "Eu cri, <sup data-nota=\"fn115_b\"><em>(b)</em></sup> por isso fallei: mas eu estive na ultima humiliação.",
+      "margem": "Cor. IV. 13."
+    },
+    {
+      "n": 11,
+      "texto": "Eu disse <sup data-nota=\"fn115_c\"><em>(c)</em></sup> no meu extase: Todo o homem he mentiroso.",
+      "margem": "Rom. III. 4."
+    },
+    {
+      "n": 12,
+      "texto": "Que darei eu em retribuição ao Senhor, por todos os beneficios, que me tem feito?"
+    },
+    {
+      "n": 13,
+      "texto": "<sup data-nota=\"fn115_d\"><em>(d)</em></sup> Tomarei o calis da salvação: e invocarei o Nome do Senhor."
+    },
+    {
+      "n": 14,
+      "texto": "Cumprirei os meus votos ao Senhor: diante de todo o seu Povo:"
+    },
+    {
+      "n": 15,
+      "texto": "<sup data-nota=\"fn115_e\"><em>(e)</em></sup> he preciosa aos olhos do Senhor a morte dos seus Santos:"
+    },
+    {
+      "n": 16,
+      "texto": "O’ Senhor, porque sou teu servo: eu sou teu servo, e filho da tua escrava.<br><sup data-nota=\"fn115_f\"><em>(f)</em></sup> Rompeste os meus laços:"
+    },
+    {
+      "n": 17,
+      "texto": "a ti te offerecerei sacrificio de louvor, e invocarei o Nome do Senhor."
+    },
+    {
+      "n": 18,
+      "texto": "Cumprirei os meus votos ao Senhor á vista de todo o seu Povo:"
+    },
+    {
+      "n": 19,
+      "texto": "nos atrios da Casa do Senhor, no meio de ti, ó Jerusalem."
+    }
+  ],
+  "notas": {
+    "fn115_a": {
+      "rotulo": "<em>(a) Alleluia.</em>",
+      "texto": "Este Salmo no Hebreo he huma continuação do precedente, e os dois fórmão hum. Esta a razão por que os numeros dos versiculos continuão. Pereira."
+    },
+    "fn115_b": {
+      "rotulo": "<em>(b) Por isso fallei, &c.</em>",
+      "texto": "Nada fallo se não aquillo que me dicta a fé interior, e os meus labios confessão e publicão o que há no meu coração. O Apostolo II. Corinth. IV. 13. cita no mesmo sentido este verso. Pereira."
+    },
+    "fn115_c": {
+      "rotulo": "<em>(c) No meu extase, &c.</em>",
+      "texto": "O que a Vulgata diz, <em>in excessu meo</em> pode admitir diversos sentidos, por causa da ambiguidade da palavra <em>excessus</em>. Saci, e de Carrieres vertem <em>na minha fugida</em>. Eu preferí com Calmet <em>no meu extase</em>: porque assim vertêrão do Hebreo os Setenta, com os quaes concordárão depois Aquila, Theodocião, e S. Jeronymo, que todos tres dizem aqui, <em>in stupore meo</em>: isto he; no meu pasmo, ou no meu transporte de espirito. O mesmo preferio Bossuet. Pereira."
+    },
+    "fn115_d": {
+      "rotulo": "<em>(d) Tomarei o calis, &c.</em>",
+      "texto": "Isto he, o calis que se offerece, e se bebe em acção de graças pela salvação alcançada. Bossuet."
+    },
+    "fn115_e": {
+      "rotulo": "<em>(e) He preciosa aos olhos do Senhor, &c.</em>",
+      "texto": "Se na presença do Senhor he preciosa a morte dos seus Santos; devem para nós ser dignas de veneração as reliquias, e os monumentos dos Martyres de Christo. Deste lugar o colligem os Theologos com os Santos Padres. Pereira."
+    },
+    "fn115_f": {
+      "rotulo": "<em>(f) Rompeste os meus laços.</em>",
+      "texto": "Livrando-me das afflicções, tentações, e perigos que me cercavão. Pereira."
+    }
+  }
+}

@@ -1,17 +1,15 @@
 {
   "num": 111,
-  "sumario": "Feliz o homem que teme verdadeiramente a Deus, ainda que seja aborrecido dos ímpios.",
+  "sumario": "FELIZ O HOMEM QUE TEME VERDADEIRAMENTE A DEUS, AINDA QUE SEJA ABORRECIDO DOS ÍMPIOS.",
   "versiculos": [
     {
       "n": 0,
       "tipo": "epigrafe",
-      "texto": "Aleluia, na volta de Ageu, e de Zacarias.",
-      "nota": "fn111_0"
+      "texto": "Aleluia, na volta de Ageu, e de Zacarias. <sup data-nota=\"fn111_0\">(1)</sup>"
     },
     {
       "n": 1,
-      "texto": "Bem-aventurado o varão, que teme ao Senhor:<br>Nos seus mandamentos se comprazerá muito.",
-      "nota": "fn111_1"
+      "texto": "Bem-aventurado o varão, que teme ao Senhor:<br>Nos seus mandamentos se comprazerá muito. <sup data-nota=\"fn111_1\">(2)</sup>"
     },
     {
       "n": 2,
@@ -23,8 +21,7 @@
     },
     {
       "n": 4,
-      "texto": "Nas trevas nasceu a luz aos retos:<br>Misericordioso é, e compassivo, e justo.",
-      "nota": "fn111_4"
+      "texto": "Nas trevas nasceu a luz aos retos:<br>Misericordioso é, e compassivo, e justo. <sup data-nota=\"fn111_4\">(3)</sup>"
     },
     {
       "n": 5,
@@ -36,8 +33,7 @@
     },
     {
       "n": 7,
-      "texto": "A memória do justo será eterna:<br>Não temerá ouvir palavra má.<br>O seu coração está sempre aparelhado para esperar no Senhor,",
-      "nota": "fn111_7"
+      "texto": "A memória do justo será eterna:<br>Não temerá ouvir palavra má. <sup data-nota=\"fn111_7\">(4)</sup><br>O seu coração está sempre aparelhado para esperar no Senhor,"
     },
     {
       "n": 8,
@@ -54,20 +50,20 @@
   ],
   "notas": {
     "fn111_0": {
-      "rotulo": "Na volta de Ageu e de Zacarias",
+      "rotulo": "NA VOLTA DE AGEU E DE ZACARIAS",
       "texto": "NA VOLTA DE AGEU E DE ZACARIAS — O hebreu e os Setenta não trazem título dêste salmo, senão o Aleluia. O mais que se acrescenta é próprio do autor da Vulgata, ou de outro mais antigo, que com esta adição quis significar, ou que Ageu e Zacarias se serviram dêste salmo, repetindo-o na retirada que o povo fêz de Babilónia para Jerusalém, ou que êle fôra então composto em ação de graças a Deus pela restituição daqueles dois santos profetas. S. João Crisóstomo considera êste salmo como continuação do anterior."
     },
     "fn111_1": {
-      "rotulo": "Se comprazerá muito",
+      "rotulo": "SE COMPRAZERÁ MUITO",
       "texto": "SE COMPRAZERÁ MUITO — Terá uma ardente vontade e desejo de cumprir perfeitamente os divinos mandamentos."
     },
     "fn111_4": {
-      "rotulo": "Nasceu a luz aos retos",
-      "texto": "NASCEU A LUZ AOS RETOS — A luz da sua consolação e proteção, Cristo Senhor nosso, que disse de si: \"Eu sou a luz do mundo\". — Pereira."
+      "rotulo": "NASCEU A LUZ AOS RETOS",
+      "texto": "NASCEU A LUZ AOS RETOS — A luz da sua consolação e proteção, Cristo Senhor nosso, que disse de si: “Eu sou a luz do mundo”. — Pereira."
     },
     "fn111_7": {
-      "rotulo": "Não temerá ouvir palavra má",
-      "texto": "NÃO TEMERÁ OUVIR PALAVRA MÁ — Por esta palavra má entendem S. Jerônimo e Santo Agostinho aquela terrível sentença no dia último: \"Apartai-vos de mim, malditos, para o fogo eterno\". E esta mesma interpretação adotou dêles o nosso S. Julião, arcebispo de Toledo, no seu Prognóstico do século futuro. — Pereira."
+      "rotulo": "NÃO TEMERÁ OUVIR PALAVRA MÁ",
+      "texto": "NÃO TEMERÁ OUVIR PALAVRA MÁ — Por esta palavra má entendem S. Jerônimo e Santo Agostinho aquela terrível sentença no dia último: “Apartai-vos de mim, malditos, para o fogo eterno”. E esta mesma interpretação adotou dêles o nosso S. Julião, arcebispo de Toledo, no seu Prognóstico do século futuro. — Pereira."
     }
   }
 }

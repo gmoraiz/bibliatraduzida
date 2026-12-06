@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-10.pdf",
+      "paginas": [
+        161,
+        163
+      ],
+      "sha256": "f1c5b577b51a01f23535e98f72c5c6d86c9f5b774fdc302d59dda0f6119ef0e9"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "(a) Salmo do mesmo David."
+  },
+  "ultimo": {
+    "versiculo": 9,
+    "trecho": "Santo he o Senhor nosso Deos."
+  },
+  "recorte_sha256": "c9b6b51132473c52f74a34c6d45fe80afb4b893aa9ed4e5ab1086f613ae548fa",
+  "observacao": "Tomo X, páginas impressas 153–155. A nota (h) de 98,9 termina na página física 164 (impressa 156).",
+  "ocr_sha256": "9daa98aaa353c001b6bf2e86ca9aaca0aba77b19c5707f515b2ab755dae024b4"
+}

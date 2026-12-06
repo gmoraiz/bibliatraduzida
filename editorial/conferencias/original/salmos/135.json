@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-10.pdf",
+      "paginas": [
+        346,
+        352
+      ],
+      "sha256": "f1c5b577b51a01f23535e98f72c5c6d86c9f5b774fdc302d59dda0f6119ef0e9"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "(a) Alleluia."
+  },
+  "ultimo": {
+    "versiculo": 26,
+    "trecho": "porque a sua misericordia he para sempre."
+  },
+  "recorte_sha256": "81826c72bee85459f9276bce49cf1b4b8afe3d356770d101ca6bd06aee5a700b",
+  "observacao": "O v. 2 tem a forma «ha» no refrão. O v. 26 contém dois membros.",
+  "ocr_sha256": "d2bca32fdc893e2ce297c9577d8aa2a2962093e22624d88303849d4e90cb9acd"
+}

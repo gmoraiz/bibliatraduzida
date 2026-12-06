@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-09.pdf",
+      "paginas": [
+        412,
+        416
+      ],
+      "sha256": "25dde1999caaa579062192ec625f9b0289e29c1e46203d14d15d2b5bb9fc4a5e"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "(a) Cantico de Jeremias, e de Ezequiel"
+  },
+  "ultimo": {
+    "versiculo": 14,
+    "trecho": "porque dirão hymnos."
+  },
+  "recorte_sha256": "707d2e57a5fda70721ae34a569e149f77475784554618bb161bca494727c6788",
+  "observacao": "Páginas impressas 298–302. A primeira contém o final do Salmo 63. O rodapé (g) de 64:14 encontra-se no tomo IX, página física 417 (impressa 303), sob o início do Salmo 65.",
+  "ocr_sha256": "cbb4a98d947489be753cf8eea626fccd5320c2cd9746418b4ace7f141abe16f5"
+}

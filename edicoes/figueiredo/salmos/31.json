@@ -1,27 +1,52 @@
 {
   "num": 31,
-  "sumario": "Salmo deprecatório e didático. Afetos de Davi penitente: podendo chamar-se também êste salmo, como o coração de Davi. Os Santos Padres com o Apóstolo nos fazem reconhecer nêle a graça da justificação como um efeito só da divina Providência.",
+  "sumario": "SALMO DEPRECATÓRIO E DIDÁTICO. AFETOS DE DAVI PENITENTE: PODENDO CHAMAR-SE TAMBÉM ÊSTE SALMO, COMO O CORAÇÃO DE DAVI. OS SANTOS PADRES COM O APÓSTOLO NOS FAZEM RECONHECER NÊLE A GRAÇA DA JUSTIFICAÇÃO COMO UM EFEITO SÓ DA DIVINA PROVIDÊNCIA.",
   "versiculos": [
-    { "n": 0, "tipo": "epigrafe", "texto": "De Davi, <em>Maskil.</em>", "nota": "fn31_0" },
-    { "n": 1, "texto": "Bem-aventurados aqueles cujas iniquidades são perdoadas: E cujos pecados são cobertos.", "nota": "fn31_1" },
-    { "n": 2, "texto": "Bem-aventurado o homem, a quem o Senhor não imputou pecado, e cujo espírito é isento de dolo.", "nota": "fn31_2" },
-    { "n": 3, "texto": "Porque calei, e envelheceram os meus ossos enquanto clamava todo o dia.", "nota": "fn31_3" },
+    { "n": 0, "tipo": "epigrafe", "texto": "De Davi, <em>Maskil.</em> <sup data-nota=\"fn31_0\">(1)</sup>" },
+    { "n": 1, "texto": "Bem-aventurados aquêles cujas iniqüidades são perdoadas: E cujos pecados são cobertos. <sup data-nota=\"fn31_1\">(2)</sup>" },
+    { "n": 2, "texto": "Bem-aventurado o homem, a quem o Senhor não imputou pecado, e cujo espírito é isento de dolo. <sup data-nota=\"fn31_2\">(3)</sup>" },
+    { "n": 3, "texto": "Porque calei, e envelheceram os meus ossos enquanto clamava todo o dia. <sup data-nota=\"fn31_3\">(4)</sup>" },
     { "n": 4, "texto": "Porque a tua mão se fêz pesada sôbre mim de dia e de noite: Eu me converti da minha miséria, enquanto se crava a espinha." },
-    { "n": 5, "texto": "Eu te manifestei o meu pecado: E não ocultei a minha injustiça. Eu disse: Confessarei ao Senhor contra mim a minha injustiça: E tu me perdoaste a impiedade do meu pecado.", "nota": "fn31_5" },
-    { "n": 6, "texto": "Por isso orará a ti todo o santo no tempo oportuno. Mas na inundação das muitas águas, a êle não se chegaram.", "nota": "fn31_6" },
+    { "n": 5, "texto": "Eu te manifestei o meu pecado: E não ocultei a minha injustiça.<br>Eu disse: Confessarei ao Senhor contra mim a minha injustiça: E tu me perdoaste a impiedade do meu pecado. <sup data-nota=\"fn31_5\">(5)</sup>" },
+    { "n": 6, "texto": "Por isso orará a ti todo o santo no tempo oportuno. <sup data-nota=\"fn31_6\">(6)</sup><br>Mas na inundação das muitas águas, a êle não se chegaram." },
     { "n": 7, "texto": "Tu és o meu refúgio na tribulação, que me cercou: Alegria minha, livra-me dos que me cercam." },
     { "n": 8, "texto": "Inteligência te darei, e instruir-te-ei neste caminho, em que hás-de andar: Fixarei sôbre ti os meus olhos." },
-    { "n": 9, "texto": "Não queirais ser como o cavalo e o mulo, que não têm entendimento. Com o bocado e com a brida aperta as queixadas daqueles que não se chegam a ti.", "nota": "fn31_9" },
+    { "n": 9, "texto": "Não queirais ser como o cavalo e o mulo, que não têm entendimento. <sup data-nota=\"fn31_9\">(7)</sup><br>Com o bocado e com a brida aperta as queixadas daqueles que não se chegam a ti. <sup data-nota=\"fn31_9b\">(8)</sup>" },
     { "n": 10, "texto": "Muitos são os açoites para o pecador, mas o que espera no Senhor misericórdia o cercará." },
     { "n": 11, "texto": "Alegrai-vos no Senhor e regozijai-vos, ó justos, e gloriai-vos no reto do coração." }
   ],
   "notas": {
-    "fn31_0": { "rotulo": "Maskil", "texto": "MASKIL — Têrmo hebraico que o Pe. Pereira, segundo a Vulgata, traduziu De inteligência. Esta palavra derivada do verbo Shakal significa o que entende, mas como substantivo significa carmem, cântico, Leopoldo, obr. cit. e designa o cântico destinado a instruir. É o segundo dos salmos penitenciais, e foi composto quando Davi obteve o perdão dos seus pecados. Tem sete estrofes. 1.ª (1-2) Escreve a felicidade do homem a quem foram perdoados os pecados. 2.ª (3-4) O estado moral do pecador antes de obter o perdão. 3.ª (5) Resolução de manifestar o seu pecado, confessando a sua culpa. 4.ª e 5.ª (6-7-8) A alegria que experimenta o que se concilia com Deus. 6.ª e 7.ª (9-10-11) Exortação para não resistir à graça, a fim de se participar da alegria dos justos." },
-    "fn31_1": { "rotulo": "E cujos pecados são cobertos", "texto": "E CUJOS PECADOS SÃO COBERTOS — Assim Deus reveste ao homem da justiça, e inocência de Jesus Cristo, para não registar nêle o que moveria a sua justa ira a desampará-lo, e a apartá-lo de si inteiramente, Gal 3, 14. Apc 3, 18. Esta justiça porém de tal sorte cobre, que de todo apaga o pecado, e justifica a alma de maneira que fica feita amiga de Deus. Neste sentido cita o apóstolo êste versículo. Rom 4, 7. — P. Scio." },
-    "fn31_2": { "rotulo": "É isento de dolo", "texto": "É ISENTO DE DOLO — Isto é, de hipocrisia, ou malícia, e conversão dissimulada, que é incompatível com a verdadeira fé justificante. 1 Tim 1, 5. Assim como o sol dissipa as trevas, da mesma sorte a caridade apaga e destrói o pecado tão perfeitamente, que já não se imputa mais, como se nunca se houvesse cometido. — P. Scio." },
-    "fn31_3": { "rotulo": "Porque calei", "texto": "PORQUE CALEI — Porque não descarreguei a minha consciência com uma sincera confissão dos meus pecados a Deus, procurando por meio da oração o verdadeiro remédio da graça. Quanto a confissão dos pecados nos alivia dêles, tanto a sua reticência os agrava mais. Quantum confessio peccata levat, tantum dissimulantia exaggerat. Tertuliano no livro Da Penitência." },
-    "fn31_5": { "rotulo": "A impiedade do meu pecado", "texto": "A IMPIEDADE DO MEU PECADO — O que no pecado é mortal diante de ti, porque quanto ao resto, Deus ainda depois do perdão, reserva para si a correção paternal do pecador, e a cura da chaga, ou enfermidade da alma, com muitas calamidades e penas temporais, com as quais o mesmo Davi foi visitado. Sl 38, 2; 108, 24. — P. Scio." },
-    "fn31_6": { "rotulo": "Por isso orará a ti todo o santo", "texto": "POR ISSO ORARÁ A TI TODO O SANTO — Aqui temos as preces dos justos em comunidade pelos enfermos. — Bossuet." },
-    "fn31_9": { "rotulo": "Não queirais ser como o cavalo / Com o bocado e com a brida", "texto": "NÃO QUEIRAIS SER COMO O CAVALO — Alguns querem, que continuando o Senhor a sua resposta, seja êste um aviso que faz aos pecadores, para que se não endureçam, e se obstinem no pecado. Outros são de parecer que é apóstrofe que faz Davi aos mesmos, exortando-os a que se aproveitem do seu exemplo, e não se entreguem à sua sensualidade, como animais indómitos, e sem razão. — P. Scio. | COM O BOCADO E COM A BRIDA — O hebreu: \"Com cabresto, e com freio se há de apertar a sua bôca, para que não se cheguem a ti, e te mordam, o façam danos\". Assim como êstes instrumentos são os que domam a rebeldia dos brutos, assim as calamidades dêste mundo são os meios, de que Deus se costuma valer, para coibir a nossa. — Bossuet." }
+    "fn31_0": {
+      "rotulo": "(1) MASKIL",
+      "texto": "Têrmo hebraico que o Pe. Pereira, segundo a Vulgata, traduziu De inteligência. Esta palavra derivada do verbo Shakal significa o que entende, mas como substantivo significa carmem, cântico, Leopoldo, obr. cit. e designa o cântico destinado a instruir. É o segundo dos salmos penitenciais, e foi composto quando Davi obteve o perdão dos seus pecados. Tem sete estrofes. 1.ª (1-2) Escreve a felicidade do homem a quem foram perdoados os pecados. 2.ª (3-4) O estado moral do pecador antes de obter o perdão. 3.ª (5) Resolução de manifestar o seu pecado, confessando a sua culpa. 4.ª e 5.ª (6-7-8) A alegria que experimenta o que se concilia com Deus. 6.ª e 7.ª (9-10-11) Exortação para não resistir à graça, a fim de se participar da alegria dos justos."
+    },
+    "fn31_1": {
+      "rotulo": "(2) E CUJOS PECADOS SÃO COBERTOS",
+      "texto": "Assim Deus reveste ao homem da justiça, e inocência de Jesus Cristo, para não registar nêle o que moveria a sua justa ira a desampará-lo, e a apartá-lo de si inteiramente, Gal 3, 14. Apc 3, 18. Esta justiça porém de tal sorte cobre, que de todo apaga o pecado, e justifica a alma de maneira que fica feita amiga de Deus. Neste sentido cita o apóstolo êste versículo. Rom 4, 7. — P. Scio."
+    },
+    "fn31_2": {
+      "rotulo": "(3) É ISENTO DE DOLO",
+      "texto": "Isto é, de hipocrisia, ou malícia, e conversão dissimulada, que é incompatível com a verdadeira fé justificante. 1 Tim 1, 5. Assim como o sol dissipa as trevas, da mesma sorte a caridade apaga e destrói o pecado tão perfeitamente, que já não se imputa mais, como se nunca se houvesse cometido. — P. Scio."
+    },
+    "fn31_3": {
+      "rotulo": "(4) PORQUE CALEI",
+      "texto": "Porque não descarreguei a minha consciência com uma sincera confissão dos meus pecados a Deus, procurando por meio da oração o verdadeiro remédio da graça. Quanto a confissão dos pecados nos alivia dêles, tanto a sua reticência os agrava mais. Quantum confessio peccata levat, tantum dissimulantia exaggerat. Tertuliano no livro Da Penitência."
+    },
+    "fn31_5": {
+      "rotulo": "(5) A IMPIEDADE DO MEU PECADO",
+      "texto": "O que no pecado é mortal diante de ti, porque quanto ao resto, Deus ainda depois do perdão, reserva para si a correção paternal do pecador, e a cura da chaga, ou enfermidade da alma, com muitas calamidades e penas temporais, com as quais o mesmo Davi foi visitado. Sl 38, 2; 108, 24. — P. Scio."
+    },
+    "fn31_6": {
+      "rotulo": "(6) POR ISSO ORARÁ A TI TODO O SANTO",
+      "texto": "Aqui temos as preces dos justos em comunidade pelos enfermos. — Bossuet."
+    },
+    "fn31_9": {
+      "rotulo": "(7) NÃO QUEIRAIS SER COMO O CAVALO",
+      "texto": "Alguns querem, que continuando o Senhor a sua resposta, seja êste um aviso que faz aos pecadores, para que se não endureçam, e se obstinem no pecado. Outros são de parecer que é apóstrofe que faz Davi aos mesmos, exortando-os a que se aproveitem do seu exemplo, e não se entreguem à sua sensualidade, como animais indômitos, e sem razão. — P. Scio."
+    },
+    "fn31_9b": {
+      "rotulo": "(8) COM O BOCADO E COM A BRIDA",
+      "texto": "O hebreu: \"Com cabresto, e com freio se há de apertar a sua bôca, para que não se cheguem a ti, e te mordam, o façam danos\". Assim como êstes instrumentos são os que domam a rebeldia dos brutos, assim as calamidades dêste mundo são os meios, de que Deus se costuma valer, para coibir a nossa. — Bossuet."
+    }
   }
 }

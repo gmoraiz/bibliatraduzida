@@ -1,8 +1,8 @@
 {
   "num": 123,
-  "sumario": "Salmo gratulatório. Protesta o profeta em nome do povo, que sòmente a proteção do Senhor o podia livrar de todos os perigos.",
+  "sumario": "SALMO GRATULATÓRIO. PROTESTA O PROFETA EM NOME DO POVO, QUE SÒMENTE A PROTEÇÃO DO SENHOR O PODIA LIVRAR DE TODOS OS PERIGOS.",
   "versiculos": [
-    { "n": 1, "texto": "Cântico gradual. A não haver estado o Senhor entre nós, diga-o agora Israel:", "nota": "fn123_1" },
+    { "n": 1, "texto": "Cântico gradual. <sup data-nota=\"fn123_1\">(1)</sup><br>A não haver estado o Senhor entre nós, diga-o agora Israel:" },
     { "n": 2, "texto": "A não haver estado o Senhor entre nós, Quando se levantavam os homens contra nós." },
     { "n": 3, "texto": "De certo nos houveram devorados vivos: Quando se incendia o furor dêles contra nós," },
     { "n": 4, "texto": "sem dúvida a água nos houvera sorvido." },
@@ -12,6 +12,9 @@
     { "n": 8, "texto": "Nosso socorro está no nome do Senhor, que fêz o céu e a terra." }
   ],
   "notas": {
-    "fn123_1": { "rotulo": "Cântico gradual", "texto": "Êste salmo descreve os esforços que empregaram os inimigos do povo de Deus contra o salmista, salvando-o o Senhor. O texto original apresenta-nos muitos aramaísmos, o que indica que a sua composição é relativamente recente. Tem quatro estrofes." }
+    "fn123_1": {
+      "rotulo": "(1)",
+      "texto": "Êste salmo descreve os esforços que empregaram os inimigos do povo de Deus contra o salmista, salvando-o o Senhor. O texto original apresenta-nos muitos aramaísmos, o que indica que a sua composição é relativamente recente. Tem quatro estrofes."
+    }
   }
 }

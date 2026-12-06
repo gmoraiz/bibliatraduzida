@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-09.pdf",
+      "paginas": [
+        305,
+        307
+      ],
+      "sha256": "25dde1999caaa579062192ec625f9b0289e29c1e46203d14d15d2b5bb9fc4a5e"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Julga-me, ó Deos, e separa a minha causa"
+  },
+  "ultimo": {
+    "versiculo": 5,
+    "trecho": "salvação do meu rosto, e Deos meu."
+  },
+  "recorte_sha256": "8bf8a2e6f6e3ea3d69c61875c54300f722d4dffbb42f8c826b35e0c3fa242601",
+  "observacao": "Páginas impressas 191–193. A primeira é compartilhada com o Salmo 41. A nota (b) continua na página seguinte. A nota (d) termina na mesma página do versículo 5.",
+  "ocr_sha256": "13226eceaa7238416d916dbb7b2cd484e38ddc0e2b8298d30be5c2b8578c20de"
+}

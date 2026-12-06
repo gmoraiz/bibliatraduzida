@@ -1,6 +1,6 @@
 {
   "num": 97,
-  "sumario": "Cantate Domino. All are again invited to praise the Lord, for the victories of Christ.",
+  "sumario": "Cantate Domino. <em>All are again invited to praise the Lord, for the victories of Christ.</em>",
   "versiculos": [
     {
       "n": 1,
@@ -24,7 +24,11 @@
     },
     {
       "n": 6,
-      "texto": "With long trumpets, and sound of comet. Make a joyful noise before the Lord our king: 7 let the sea be moved and the fulness thereof: the world and they that dwell therein."
+      "texto": "With long trumpets, and sound of comet. Make a joyful noise before the Lord our king:"
+    },
+    {
+      "n": 7,
+      "texto": "let the sea be moved and the fulness thereof: the world and they that dwell therein."
     },
     {
       "n": 8,

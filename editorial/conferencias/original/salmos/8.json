@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-09.pdf",
+      "paginas": [
+        142,
+        145
+      ],
+      "sha256": "25dde1999caaa579062192ec625f9b0289e29c1e46203d14d15d2b5bb9fc4a5e"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Para o fim"
+  },
+  "ultimo": {
+    "versiculo": 10,
+    "trecho": "o teu Nome em toda a terra!"
+  },
+  "recorte_sha256": "7cd3ecfade705065536320a7185ec48d6ee99d1d37f104617003ceb1d0f3ee0f",
+  "observacao": "A nota (a) cruza as pp. 142–143. Na p. 145 começa o Salmo IX.",
+  "ocr_sha256": "dac34dfbd323994e7c98ab71bca51ddc44bfef8ec0465a61302cc516bc120404"
+}

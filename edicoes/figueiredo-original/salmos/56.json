@@ -1,0 +1,77 @@
+{
+  "num": 56,
+  "sumario": "<em>David em pessoa de Christo pede socorro contra os seus inimigos.</em>",
+  "versiculos": [
+    {
+      "n": 0,
+      "texto": "Para o fim,",
+      "tipo": "epigrafe"
+    },
+    {
+      "n": 1,
+      "texto": "Não destruas, David pôz esta inscripção por titulo, <sup data-nota=\"fn56_a\"><em>(a)</em></sup> quando fugindo da presença de Saul se retirou á cova. (I. dos Reis XXII. 1. e XXIV. 4.)"
+    },
+    {
+      "n": 2,
+      "texto": "Tem piedade de mim ó Deos, tem piedade de mim: porque em ti confia a minha alma.<br>E na sombra das tuas azas esperarei, <sup data-nota=\"fn56_b\"><em>(b)</em></sup> até que passe a iniquidade."
+    },
+    {
+      "n": 3,
+      "texto": "Clamarei ao Deos Altissimo: ao Deos que me fez bens."
+    },
+    {
+      "n": 4,
+      "texto": "Enviou desde o Ceo, e livrou-me: cobrio de opprobrio aos que me pizavão.<br>Enviou Deos a sua misericordia, e a sua verdade,"
+    },
+    {
+      "n": 5,
+      "texto": "e tirou a minha alma do meio dos cachorros dos leões: <sup data-nota=\"fn56_c\"><em>(c)</em></sup> conturbado dormi.<br>Filhos dos homens, os dentes delles são armas e settas: e a sua lingua espada aguçada."
+    },
+    {
+      "n": 6,
+      "texto": "Exalta-te a ti, ó Deos sobre os Ceos: e brilhe a tua gloria por toda a terra."
+    },
+    {
+      "n": 7,
+      "texto": "Elles tem preparado laço aos meus pés: e tem feito encurvar a minha alma.<br>Cavárão diante de mim huma cova: e cahírão nella."
+    },
+    {
+      "n": 8,
+      "texto": "Apparelhado está o meu coração, ó Deos, apparelhado o meu coração: cantarei, e direi salmo."
+    },
+    {
+      "n": 9,
+      "texto": "Levanta-te, gloria minha, levanta-te, Salterio e cithara: <sup data-nota=\"fn56_d\"><em>(d)</em></sup> levantar-me-hei de manhã."
+    },
+    {
+      "n": 10,
+      "texto": "Louvar-te-hei entre os Povos, Senhor: e Salmo te direi entre as Nações:"
+    },
+    {
+      "n": 11,
+      "texto": "Porque a tua misericordia tem sido engrandecida até aos Ceos, e a tua verdade até ás nuvens."
+    },
+    {
+      "n": 12,
+      "texto": "Exalta-te a ti, ó Deos, sobre os Ceos: e brilhe a tua gloria sobre toda a terra."
+    }
+  ],
+  "notas": {
+    "fn56_a": {
+      "rotulo": "<em>(a) Quando fugindo, &amp;c.</em>",
+      "texto": "David compôz este Salmo, quando se vio obrigado a refugiar-se na cova de Odollam, fugindo do furor de Saul, que hia em seu seguimento. I. <em>Reg.</em> XXII. 1. As palavras, <em>ne disperdas</em> se explicão commumente como sahindo da boca de David, fallando com Deos: Não me entregues a meus inimigos para que me tirem a vida: Mas outros confessão ingenuamente, que não sabem a que proposito estão aqui. No Hebreo lhes correspondem, <em>Al-taschéth;</em> e se crê que são ou principio de huma Canção vulgar, a cujo som se devia cantar este Salmo, ou titulo de Orações feitas em perigos graves da vida, ou nome de instrumento: e assim trasladão o titulo do Hebreo deste modo: <em>Hicthám de David quando se retirou á cova fugindo de Saul,</em> dado ao <em>Mestre dos musicos sobre Al-taschéth.</em> Duguet havendo observado que os Salmos que tem por titulo <em>Ne disperdas,</em> estão cheios de ameaças contra os peccadores, e de promessas a favor dos justos, crê ser esta huma oração breve, e a epigrafe do Salmo. P. Scio."
+    },
+    "fn56_b": {
+      "rotulo": "<em>(b) Até que passe a iniquidade:</em>",
+      "texto": "<em>Donec transeant ærumnæ.</em> Os tormentos, e tribulações que me occasionão a iniquidade, e o odio dos meus contrarios. Pereira."
+    },
+    "fn56_c": {
+      "rotulo": "<em>(c) Conturbado dormi:</em>",
+      "texto": "Outros dizem: <em>inter quos dormivi conturbatus;</em> porque o temor de me ver cercado delles, não me deixava repousar, ou conciliar o somno. O Hebreo se expõe de diversos modos: <em>A minha alma dormio no meio de ferozes leões:</em> outros applicão o <em>feroces</em> a <em>filii hominum,</em> deste modo: <em>Feroces sunt, filii hominum: dentes eorum.</em> P. Scio."
+    },
+    "fn56_d": {
+      "rotulo": "<em>(d) Levantar-me-hei de manhã, &amp;c.</em>",
+      "texto": "He huma Prosopopeia, sobre o que diz Santo Agostinho: <em>Persuado-me que reconheceis nestas palavras a Christo que ressuscita.</em> Pereira."
+    }
+  }
+}

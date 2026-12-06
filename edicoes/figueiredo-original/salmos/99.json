@@ -1,0 +1,32 @@
+{
+  "num": 99,
+  "sumario": "<em>Exhorta o Profeta neste Salmo a toda a terra a celebrar, e louvar ao Senhor. Profecia da vocação dos Gentios.</em>",
+  "versiculos": [
+    {
+      "n": 1,
+      "texto": "Salmo de louvor."
+    },
+    {
+      "n": 2,
+      "texto": "Celebrai com júbilo ao Senhor Povos de toda a terra: servi ao Senhor em alegria. Entrai diante delle com alvoroço."
+    },
+    {
+      "n": 3,
+      "texto": "Sabei que o Senhor he Deos: elle nos fez, e não nós-outros a nós. Povo seu, e ovelhas de seu pasto:"
+    },
+    {
+      "n": 4,
+      "texto": "entrai as portas delle com louvor: nos atrios delle com hymnos: glorificai-o. Louvai o seu Nome:"
+    },
+    {
+      "n": 5,
+      "texto": "porque suave he o Senhor: he eterna a sua misericordia: e a sua verdade se dilata <sup data-nota=\"fn99_1\"><em>(a)</em></sup> de geração em geração."
+    }
+  ],
+  "notas": {
+    "fn99_1": {
+      "rotulo": "<em>(a) De geração em geração.</em>",
+      "texto": "Bemdizei o seu Santo Nome, e publicai que he hum Senhor cheio de doçura, e de bondade; que antes faltará o Sol que a sua misericordia; e que a verdade, e a fidelidade das suas promessas resplendecerá eternamente pelos seculos dos seculos. Pereira."
+    }
+  }
+}

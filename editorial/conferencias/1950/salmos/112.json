@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-05.pdf",
+      "paginas": [
+        304,
+        305
+      ],
+      "sha256": "44d5189a26a2f5236151235dbb0274f9b979e2c53841f489cfabb5d828ec2d21"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Louvai, ó meninos, ao Senhor"
+  },
+  "ultimo": {
+    "versiculo": 9,
+    "trecho": "alegre de se ver mãe de filhos."
+  },
+  "recorte_sha256": "c9306e4ac55cd9674cccef59778deb90e86066b8fcbff3befa6ce27ba020dda7",
+  "observacao": "A página 305 contém também o início do Salmo 113.",
+  "ocr_sha256": "c49cb404adb90b547fef1996af4706d36cf7d97332f3a5b440a435a5f01daf56"
+}

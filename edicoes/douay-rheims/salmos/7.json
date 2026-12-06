@@ -1,6 +1,6 @@
 {
   "num": 7,
-  "sumario": "Domine, Deus meus. David, trusting in the justice of his cause, prayeth for God’s help against his enemies.",
+  "sumario": "Domine, Deus meus. <em>David, trusting in the justice of his cause, prayeth for God’s help against his enemies.</em>",
   "versiculos": [
     {
       "n": 1,
@@ -56,8 +56,7 @@
     },
     {
       "n": 14,
-      "texto": "And in it he hath prepared the instruments of death, he hath made ready his arrows for them that burn.",
-      "nota": "fn7_9"
+      "texto": "And in it he hath prepared the instruments of death, he hath made ready his arrows for them that burn.<sup data-nota=\"fn7_9\">[9]</sup>"
     },
     {
       "n": 15,
@@ -73,13 +72,13 @@
     },
     {
       "n": 18,
-      "texto": "I will give glory to the Lord according to his justice: and will sing to the name of the Lord the most high. ​"
+      "texto": "I will give glory to the Lord according to his justice: and will sing to the name of the Lord the most high."
     }
   ],
   "notas": {
     "fn7_9": {
       "rotulo": "Nota 9",
-      "texto": "For them that burn. That is, against the persecutors of his saints."
+      "texto": "<em>For them that burn.</em> That is, against the persecutors of his saints."
     }
   },
   "link": "https://en.wikisource.org/wiki/Bible_(Douay-Rheims,_Challoner)/Psalms#PSALM_7"

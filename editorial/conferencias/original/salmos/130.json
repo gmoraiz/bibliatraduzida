@@ -1,0 +1,22 @@
+{
+  "fontes": [
+    {
+      "volume": "at-10.pdf",
+      "paginas": [
+        330,
+        331
+      ],
+      "sha256": "f1c5b577b51a01f23535e98f72c5c6d86c9f5b774fdc302d59dda0f6119ef0e9"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "(a) Cantico gradual de David."
+  },
+  "ultimo": {
+    "versiculo": 3,
+    "trecho": "des d’agora e para sempre."
+  },
+  "recorte_sha256": "8bcd7c33afc7f47adaa85e7eea33220a5de9ed385a3f361cc44f1406d78658c2",
+  "ocr_sha256": "10bd98090852ddd2df21825e01c4d3ddab2d321b1797cf85efb9a31612d53d71"
+}

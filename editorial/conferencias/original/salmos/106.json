@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-10.pdf",
+      "paginas": [
+        208,
+        216
+      ],
+      "sha256": "f1c5b577b51a01f23535e98f72c5c6d86c9f5b774fdc302d59dda0f6119ef0e9"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 0,
+    "trecho": "Alleluia."
+  },
+  "ultimo": {
+    "versiculo": 43,
+    "trecho": "as misericordias do Senhor?"
+  },
+  "recorte_sha256": "4711e929562c5e510942b111107e41f177044da20410320ee4fcda05591996fd",
+  "observacao": "Tomo X, páginas impressas 200–208.",
+  "ocr_sha256": "238b8a971556e6dbaca960cbcfe3b78ba051fcbc6ecd7b14bc6ef0ccb9dc53dc"
+}

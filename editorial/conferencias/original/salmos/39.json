@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-09.pdf",
+      "paginas": [
+        289,
+        296
+      ],
+      "sha256": "25dde1999caaa579062192ec625f9b0289e29c1e46203d14d15d2b5bb9fc4a5e"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Para o fim, (a) Salmo do mesmo David."
+  },
+  "ultimo": {
+    "versiculo": 18,
+    "trecho": "não tardes."
+  },
+  "recorte_sha256": "41e4dd0c058702118d32a84114867f5ec30d376fe3ca7c777e6ba287925704f6",
+  "observacao": "Tomo IX, pp. impressas 175–182. O último versículo e as notas (p) e (q) terminam na p. 182.",
+  "ocr_sha256": "c29889e39505162515b90dbcb9cca8556f6edf94775fded125fd62a0e961944b"
+}

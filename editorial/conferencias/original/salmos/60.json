@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-09.pdf",
+      "paginas": [
+        399,
+        401
+      ],
+      "sha256": "25dde1999caaa579062192ec625f9b0289e29c1e46203d14d15d2b5bb9fc4a5e"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Nos Canticos de David."
+  },
+  "ultimo": {
+    "versiculo": 9,
+    "trecho": "para cumprir os meus votos cada dia."
+  },
+  "recorte_sha256": "918f54d811ca86a1c5cce0f7806cc61ccf5b554339bf019125f5c9e909caec0c",
+  "observacao": "Tomo IX, pp. impressas 285–287. A nota (a) continua na p. 286.",
+  "ocr_sha256": "10d0bb00a797368ec8240b251e6a6f2042b90b1c6e2103c5dd2336d549bda041"
+}

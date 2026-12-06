@@ -1,11 +1,10 @@
 {
   "num": 15,
-  "sumario": "Conserva me, Domine. Christ’s future victory and triumph over the world and death.",
+  "sumario": "Conserva me, Domine. <em>Christ’s future victory and triumph over the world and death.</em>",
   "versiculos": [
     {
       "n": 1,
-      "texto": "The inscription of a title to David himself. Preserve me, O Lord, for I have put trust in thee.",
-      "nota": "fn15_13"
+      "texto": "The inscription<sup data-nota=\"fn15_13\">[13]</sup> of a title to David himself. Preserve me, O Lord, for I have put trust in thee."
     },
     {
       "n": 2,
@@ -51,7 +50,7 @@
   "notas": {
     "fn15_13": {
       "rotulo": "Nota 13",
-      "texto": "The inscription of a title. That is, of a pillar or monument, staylographia: which is as much as to say, that this psalm is most worthy to be engraved on an everlasting monument."
+      "texto": "<em>The inscription of a title.</em> That is, of a pillar or monument, staylographia: which is as much as to say, that this psalm is most worthy to be engraved on an everlasting monument."
     }
   },
   "link": "https://en.wikisource.org/wiki/Bible_(Douay-Rheims,_Challoner)/Psalms#PSALM_15"

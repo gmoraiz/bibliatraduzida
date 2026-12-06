@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-10.pdf",
+      "paginas": [
+        359,
+        366
+      ],
+      "sha256": "f1c5b577b51a01f23535e98f72c5c6d86c9f5b774fdc302d59dda0f6119ef0e9"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Para o fim,"
+  },
+  "ultimo": {
+    "versiculo": 24,
+    "trecho": "pelo caminho da eternidade."
+  },
+  "recorte_sha256": "e9f1c4bbf85e3d7dfd9cbbcb3341ca05bb96f58a44f5becaba7094925708bcba",
+  "observacao": "No v. 3, o rodapé (c) da p. física 360 termina em «Funiculus he a». Na p. 361 a primeira nota é (d). Ver o cartão da leitura.",
+  "ocr_sha256": "4cdf1f036781ea96725ba5ccec424334678bd67b60b646164aa3eb7a88ca2cf3"
+}

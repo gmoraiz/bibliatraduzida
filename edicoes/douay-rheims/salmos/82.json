@@ -1,6 +1,6 @@
 {
   "num": 82,
-  "sumario": "Deus, quis similis. A prayer against the enemies of God’s church.",
+  "sumario": "Deus, quis similis. <em>A prayer against the enemies of God’s church.</em>",
   "versiculos": [
     {
       "n": 1,
@@ -76,7 +76,7 @@
     },
     {
       "n": 19,
-      "texto": "And let them know that the Lord is thy name: thou alone art the most High over all the earth. ​"
+      "texto": "And let them know that the Lord is thy name: thou alone art the most High over all the earth."
     }
   ],
   "notas": {},

@@ -1,0 +1,22 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-05.pdf",
+      "paginas": [
+        340,
+        340
+      ],
+      "sha256": "44d5189a26a2f5236151235dbb0274f9b979e2c53841f489cfabb5d828ec2d21"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Cântico gradual de Salomão."
+  },
+  "ultimo": {
+    "versiculo": 5,
+    "trecho": "com os seus inimigos na porta."
+  },
+  "recorte_sha256": "5e5c02792c6fa939aa7582e5d687f977dc334826a9d47d18722c59a640d75590",
+  "ocr_sha256": "ac82767b89ba0b38ca602dc251de248985866c4758311c1d4f94ed3d5009eb4d"
+}

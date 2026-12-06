@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-10.pdf",
+      "paginas": [
+        31,
+        37
+      ],
+      "sha256": "f1c5b577b51a01f23535e98f72c5c6d86c9f5b774fdc302d59dda0f6119ef0e9"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 0,
+    "trecho": "Salmo,"
+  },
+  "ultimo": {
+    "versiculo": 20,
+    "trecho": "de David filho de Jesse."
+  },
+  "recorte_sha256": "77384120905298d9297180b04f4604f669cfb4370e90252e23a04a9361f8fe5d",
+  "observacao": "Tomo X, páginas impressas 23–29. A nota (m) continua na página impressa 30, física 38 do tomo X.",
+  "ocr_sha256": "c7e11f8b79485e0b059335157a85f14c87f39e06d73c3dca6e6e8025f43e30bf"
+}

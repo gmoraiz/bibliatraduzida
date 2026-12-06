@@ -3,7 +3,7 @@
 //  Adapted from app.js - reads pageData embedded in page
 // ══════════════════════════════════════════════════════════════
 
-import { bindFootnotes, getChapterAssets, numberedNotes, renderChapterSummary, renderVerseHtml, versePlainText } from '../utils/render.js';
+import { bindFootnotes, getChapterAssets, numberedNotes, readingVerses, renderChapterSummary, renderVerseHtml, versePlainText } from '../utils/render.js';
 
 import { addRemoveComparisonButton, configureComparisonPicker, parseComparison } from '../utils/comparison.js';
 
@@ -15,6 +15,7 @@ const INSTALL_POPUP_DISMISS_DAYS = 7;
 const INSTALL_POPUP_MODE_NATIVE = 'native';
 const INSTALL_POPUP_MODE_IOS_MANUAL = 'ios-manual';
 const MOBILE_PDF_INITIAL_SCALE = 1;
+const comparisonVerses = new WeakMap();
 
 // Read page data embedded by Astro
 let pageData = {};
@@ -260,10 +261,12 @@ async function onVerseNumberClick(e, verseNumber) {
   window.history.replaceState(null, '', url.toString());
 
   // Share
-  const verse = pageData.chapterData?.versiculos?.find(v => v && v.tipo !== 'bio' && Number(v.n) === n);
+  const cell = e?.currentTarget?.closest('.cg-cell');
+  const verse = comparisonVerses.get(cell) || readingVerses(pageData.chapterData).find(v => v.n === n);
   const text = versePlainText(verse);
   const bookTitle = pageData.bookTitulo || '';
-  const ref = `${bookTitle} ${pageData.chapter}, ${n}`;
+  const section = verse?.secao ? ` (${verse.secao})` : '';
+  const ref = `${bookTitle} ${pageData.chapter}${section}, ${verse?.numeroImpresso ?? n}`;
   const shareText = text ? `${ref} — ${text}` : ref;
   const shareUrl = window.location.href;
 
@@ -359,9 +362,7 @@ function renderCompareGrid(ch1, bookDir1, compareEntries) {
   rule.className = 'cg-rule';
   grid.appendChild(rule);
 
-  const allVersesList = [ch1, ...compareEntries.map(e => e.ch)].map(ch =>
-    ch ? ch.versiculos.filter(i => i.tipo !== 'bio') : []
-  );
+  const allVersesList = [ch1, ...compareEntries.map(e => e.ch)].map(readingVerses);
   const allNotaKeys = [ch1, ...compareEntries.map(e => e.ch)].map(numberedNotes);
   const allBios = [ch1, ...compareEntries.map(e => e.ch)].map(ch =>
     ch ? ch.versiculos.filter(i => i.tipo === 'bio') : []
@@ -379,6 +380,7 @@ function renderCompareGrid(ch1, bookDir1, compareEntries) {
       const cell = document.createElement('div');
       cell.className = 'cg-cell';
       if (item) {
+        comparisonVerses.set(cell, item);
         cell.innerHTML = `<p class="verse compare-verse" data-v="${item.n}">${renderVerseHtml(item, notas, notaKeys, `cg${col + 1}`, true)}</p>`;
       }
       grid.appendChild(cell);

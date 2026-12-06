@@ -1,0 +1,22 @@
+{
+  "fontes": [
+    {
+      "volume": "at-09.pdf",
+      "paginas": [
+        246,
+        250
+      ],
+      "sha256": "25dde1999caaa579062192ec625f9b0289e29c1e46203d14d15d2b5bb9fc4a5e"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Bemaventurados aquelles, cujas"
+  },
+  "ultimo": {
+    "versiculo": 11,
+    "trecho": "e gloriai-vos todos os de recto coração."
+  },
+  "recorte_sha256": "c601a1b1f33b9d3e447c8ca11d182f8e370d1ad42a72ffb646ddb7d302fe4395",
+  "ocr_sha256": "4baa82a08119185c83c13f135d695edf06b18be2423baf88783ac095ef598614"
+}

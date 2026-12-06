@@ -1,0 +1,22 @@
+{
+  "fontes": [
+    {
+      "volume": "at-10.pdf",
+      "paginas": [
+        374,
+        377
+      ],
+      "sha256": "f1c5b577b51a01f23535e98f72c5c6d86c9f5b774fdc302d59dda0f6119ef0e9"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "(a) Intelligencia de David."
+  },
+  "ultimo": {
+    "versiculo": 8,
+    "trecho": "até que me dês a retribuição."
+  },
+  "recorte_sha256": "4087e926b754d0ad01e582d1bbe9f2fd33df08627c6023740283cfcbe24afc54",
+  "ocr_sha256": "5d81210906ade2c2720ebadfe83079437a36fcd39a12909331a5c22abfc31266"
+}

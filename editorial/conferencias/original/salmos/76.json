@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-10.pdf",
+      "paginas": [
+        58,
+        63
+      ],
+      "sha256": "f1c5b577b51a01f23535e98f72c5c6d86c9f5b774fdc302d59dda0f6119ef0e9"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "(a) Para o fim, para Idithún,"
+  },
+  "ultimo": {
+    "versiculo": 21,
+    "trecho": "pela mão de Moysés e de Arão."
+  },
+  "recorte_sha256": "a46898e02d66877d2cf1f7e7f53561bd7d6b4d55d960004dc9e43ff1054cb953",
+  "observacao": "Tomo X, pp. impressas 50–55. As notas (e) e (f) estão na p. 54 e a referência marginal acompanha o v. 21 na p. 55.",
+  "ocr_sha256": "cba0c1c5173d98e5aa9b304efd33c402ce52739afea74a8d080fd3c731673b4f"
+}

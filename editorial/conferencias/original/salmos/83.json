@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-10.pdf",
+      "paginas": [
+        100,
+        103
+      ],
+      "sha256": "f1c5b577b51a01f23535e98f72c5c6d86c9f5b774fdc302d59dda0f6119ef0e9"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 0,
+    "trecho": "Para o fim,"
+  },
+  "ultimo": {
+    "versiculo": 13,
+    "trecho": "que espera em ti."
+  },
+  "recorte_sha256": "ee2fc28bcba76a8316513ad0b1660df89a9627435b8c008e9d4773940f4bffce",
+  "observacao": "Tomo X, páginas impressas 92–95.",
+  "ocr_sha256": "559f7a1a1b291eae0d2dd9e4afcfe44b54cdad1b384c0f56d900a04a844fed76"
+}

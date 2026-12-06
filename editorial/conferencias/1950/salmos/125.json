@@ -1,0 +1,22 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-05.pdf",
+      "paginas": [
+        339,
+        339
+      ],
+      "sha256": "44d5189a26a2f5236151235dbb0274f9b979e2c53841f489cfabb5d828ec2d21"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Cântico gradual."
+  },
+  "ultimo": {
+    "versiculo": 6,
+    "trecho": "trazendo os seus feixes."
+  },
+  "recorte_sha256": "8563473d3e069a0f35bcca2e0d17be8a5292b7ab04351f9f4d59c1933e88d727",
+  "ocr_sha256": "1f40477c882bce834e3fcd6a497a526586e032c91a1a6d1221ada7cd36114e67"
+}

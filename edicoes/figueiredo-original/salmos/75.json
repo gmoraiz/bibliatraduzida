@@ -1,0 +1,88 @@
+{
+  "num": 75,
+  "sumario": "<em>A Igreja neste Salmo engrandece o poder, e a justiça de Deos empregados em fazer que triunfe gloriosamente de todos os seus inimigos.</em>",
+  "versiculos": [
+    {
+      "n": 1,
+      "texto": "Para o fim, para louvar, Salmo de Asaf, <sup data-nota=\"fn75_a\"><em>(a)</em></sup> Cantico aos Assyrios."
+    },
+    {
+      "n": 2,
+      "texto": "Conhecido he Deos <sup data-nota=\"fn75_b\"><em>(b)</em></sup> na Judéa: em Israel grande he o seu Nome."
+    },
+    {
+      "n": 3,
+      "texto": "E tem feito o seu assento <sup data-nota=\"fn75_c\"><em>(c)</em></sup> na paz: e a sua morada he em Sião."
+    },
+    {
+      "n": 4,
+      "texto": "Alli quebrou as forças dos arcos, o escudo, a espada, e a guerra."
+    },
+    {
+      "n": 5,
+      "texto": "Fazendo brilhar a tua luz maravilhosa desde os montes eternos:"
+    },
+    {
+      "n": 6,
+      "texto": "todos os nescios de coração <sup data-nota=\"fn75_d\"><em>(d)</em></sup> ficárão perturbados.<br>Dormírão o seu somno: e nada achárão nas suas mãos todos estes homens de riquezas."
+    },
+    {
+      "n": 7,
+      "texto": "A’ tua ameaça, ó Deos de Jacob, <sup data-nota=\"fn75_e\"><em>(e)</em></sup> adormecêrão os que montárão em cavallos."
+    },
+    {
+      "n": 8,
+      "texto": "Tu és terrivel, e quem te resistirá? desde que apparece a tua ira."
+    },
+    {
+      "n": 9,
+      "texto": "Desde o Ceo fizeste ouvir o teu juizo: a terra tremeo e ficou em socego,"
+    },
+    {
+      "n": 10,
+      "texto": "<sup data-nota=\"fn75_f\"><em>(f)</em></sup> Quando se levantou Deos a juizo, para salvar a todos os humildes da terra."
+    },
+    {
+      "n": 11,
+      "texto": "Porque o homem que considere te louvará: e as memorias que hão de ficar te farão dia festivo."
+    },
+    {
+      "n": 12,
+      "texto": "Fazei votos ao Senhor vosso Deos, e cumpri-os todos os que ao redor delle lhe trazeis offrendas.<br>Ao terrivel"
+    },
+    {
+      "n": 13,
+      "texto": "e ao <sup data-nota=\"fn75_g\"><em>(g)</em></sup> que tira o espirito aos Principes, ao que he terrivel aos Reis da terra."
+    }
+  ],
+  "notas": {
+    "fn75_a": {
+      "rotulo": "<em>(a) Cantico aos Assyrios.</em>",
+      "texto": "Isto he, que diz respeito ao desbarato do exercito de Sennaquerib, quando o Anjo do Senhor matou n’huma noite cento e oitenta e quatro mil Assyrios, reinando Ezequias. IV. <em>Reg.</em> XIX. 35. He o sentido, que os Interpretes commummente dão a esta Inscripção, que ainda que falta no Hebreo, acha-se não só na Vulgata, mas tambem nos Setenta. Pereira."
+    },
+    "fn75_b": {
+      "rotulo": "<em>(b) Na Judéa, &amp;c.</em>",
+      "texto": "A distinção que se faz aqui da Judéa, e de Israel deo occasião a alguns para conjecturarem, que o Salmo foi composto depois da divisão das dez Tribus. P. Scio."
+    },
+    "fn75_c": {
+      "rotulo": "<em>(c) Na paz, &amp;c.</em>",
+      "texto": "O Hebreo diz: <em>Está em Salem o seu Tabernaculo</em>. <em>Salem</em> significa <em>paz</em>, que he como se acha trasladado nos Setenta, e na Vulgata, porém he nome proprio de Jerusalem, que primeiramente foi chamada <em>Salem, Genes.</em> XIV. 18. e depois <em>Jebus, Josue</em> XVIII. 28. e quer dizer a Cidade da paz. <em>Hebr.</em> VII. 2. Bossuet."
+    },
+    "fn75_d": {
+      "rotulo": "<em>(d) Ficárão perturbados.</em>",
+      "texto": "O Hebreo diz: <em>Forão despojados os fortes de coração: dormirão o seu somno</em>, o da morte. O que póde com propriedade applicar-se aos Assyrios derrotados de noite: <em>e não acharão as suas mãos todos os varões de fortaleza</em>. As forças lhes faltárão, e o coração: não poderão fazer a menor resistencia. P. Scio."
+    },
+    "fn75_e": {
+      "rotulo": "<em>(e) Adormecêrão, &amp;c.</em>",
+      "texto": "<em>Ficou adormecido o carro, e o cavallo</em>, diz o Hebreo: ficárão de todo inuteis, e inhabeis para a batalha. <em>Exod.</em> XV. 16. <em>Nahum</em> III. 18. P. Scio."
+    },
+    "fn75_f": {
+      "rotulo": "<em>(f) Quando se levantou, &amp;c.</em>",
+      "texto": "He huma representação em fórma de juizo da derrota dos Assyrios. P. Scio."
+    },
+    "fn75_g": {
+      "rotulo": "<em>(g) Que tira o espirito, &amp;c.</em>",
+      "texto": "O Hebreo diz: <em>Tirará</em>, ou <em>vindimará</em> o espirito aos Principes, tirando-lhes de repente a vida. <em>Joel.</em> III. 13. <em>Apoc.</em> XIV. 18. ou apartando delles o dom de conselho, de prudencia, e de governo. P. Scio."
+    }
+  }
+}

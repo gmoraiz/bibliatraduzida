@@ -1,6 +1,6 @@
 {
   "num": 118,
-  "sumario": "Beati immaculati. Of the excellence of virtue consisting in the love and observance of the commandments of God. Alleluia.",
+  "sumario": "Beati immaculati. <em>Of the excellence of virtue consisting in the love and observance of the commandments of God.</em> Alleluia.",
   "versiculos": [
     {
       "n": 1,
@@ -200,7 +200,11 @@
     },
     {
       "n": 50,
-      "texto": "This hath comforted me in my humiliation: because thy word hath enlivened me. ​51 The proud did iniquitously altogether: but I declined not from thy law."
+      "texto": "This hath comforted me in my humiliation: because thy word hath enlivened me."
+    },
+    {
+      "n": 51,
+      "texto": "The proud did iniquitously altogether: but I declined not from thy law."
     },
     {
       "n": 52,
@@ -348,7 +352,11 @@
     },
     {
       "n": 88,
-      "texto": "Quicken thou me according to thy mercy: and I shall keep the testimonies of thy mouth. ​89 LAMED. For ever, O Lord, thy word standeth firm in heaven."
+      "texto": "Quicken thou me according to thy mercy: and I shall keep the testimonies of thy mouth."
+    },
+    {
+      "n": 89,
+      "texto": "LAMED. For ever, O Lord, thy word standeth firm in heaven."
     },
     {
       "n": 90,
@@ -512,7 +520,11 @@
     },
     {
       "n": 130,
-      "texto": "The declaration of thy words giveth light: and giveth understanding to little ones. ​131 I opened my mouth and panted: because I longed for thy commandments."
+      "texto": "The declaration of thy words giveth light: and giveth understanding to little ones."
+    },
+    {
+      "n": 131,
+      "texto": "I opened my mouth and panted: because I longed for thy commandments."
     },
     {
       "n": 132,
@@ -692,7 +704,7 @@
     },
     {
       "n": 176,
-      "texto": "I have gone astray like a sheep that is lost: seek thy servant, because I have not forgotten thy commandments. ​"
+      "texto": "I have gone astray like a sheep that is lost: seek thy servant, because I have not forgotten thy commandments."
     }
   ],
   "notas": {},

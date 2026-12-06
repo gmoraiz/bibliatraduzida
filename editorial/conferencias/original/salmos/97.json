@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-10.pdf",
+      "paginas": [
+        158,
+        160
+      ],
+      "sha256": "f1c5b577b51a01f23535e98f72c5c6d86c9f5b774fdc302d59dda0f6119ef0e9"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "(a) Salmo do mesmo David."
+  },
+  "ultimo": {
+    "versiculo": 9,
+    "trecho": "e os Povos em equidade."
+  },
+  "recorte_sha256": "600061467ec95a3d4ecba768b22f6c439c6b58756919b30d3c70c72756b5566c",
+  "observacao": "Tomo X, páginas impressas 150–152.",
+  "ocr_sha256": "a4e79133973a865caeb54fd5bc5a897d691fa360fd9d49917afc0fbb81f4401e"
+}

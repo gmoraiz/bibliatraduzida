@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-05.pdf",
+      "paginas": [
+        166,
+        169
+      ],
+      "sha256": "44d5189a26a2f5236151235dbb0274f9b979e2c53841f489cfabb5d828ec2d21"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 0,
+    "trecho": "Ao regente do côro."
+  },
+  "ultimo": {
+    "versiculo": 18,
+    "trecho": "Deus meu, misericórdia minha."
+  },
+  "recorte_sha256": "4633d26bd99fa0ed3743d852f2abd8c33c9b6c0b6a0a1247e657dc1faa6e6ce6",
+  "observacao": "O Salmo 57 termina na página 166. O Salmo 59 começa na página 169.",
+  "ocr_sha256": "abeb1791187faceef60b36ec5da625f78ec15df31d6be03922af0640a98f1423"
+}

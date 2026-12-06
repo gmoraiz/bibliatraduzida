@@ -1,0 +1,61 @@
+{
+  "num": 53,
+  "sumario": "<em>David vendo-se apertado de seus inimigos, pede a Deos que o livre do seu furor: e cheio de confiança na protecção do Senhor, lhe promette que os seus beneficios eternamente lhe não cahirão da memoria.</em>",
+  "versiculos": [
+    {
+      "n": 0,
+      "texto": "Para o fim,",
+      "tipo": "epigrafe"
+    },
+    {
+      "n": 1,
+      "texto": "<sup data-nota=\"fn53_a\"><em>(a)</em></sup> Sobre os Canticos de intelligencia de David,"
+    },
+    {
+      "n": 2,
+      "texto": "Quando vierão os Ziféos, e disserão a Saul: Pois que não está David escondido na nossa terra? (I. dos Reis XXIII. 19. e XXVI. 1.)"
+    },
+    {
+      "n": 3,
+      "texto": "Salva-me, ó Deos, em teu Nome: e com o teu poder julga a minha causa."
+    },
+    {
+      "n": 4,
+      "texto": "Escuta, ó Deos, a minha oração: percebe nos teus ouvidos as palavras da minha boca."
+    },
+    {
+      "n": 5,
+      "texto": "<sup data-nota=\"fn53_b\"><em>(b)</em></sup> Porque os estranhos se tem levantado contra mim, e os fortes buscárão a minha alma: e não pozerão a Deos diante de si."
+    },
+    {
+      "n": 6,
+      "texto": "Mas eis-aqui Deos me favorece: e o Senhor he o protector da minha alma."
+    },
+    {
+      "n": 7,
+      "texto": "Faze voltar os males sobre os meus inimigos: e na tua verdade destroe-os."
+    },
+    {
+      "n": 8,
+      "texto": "Eu te offerecerei hum sacrificio voluntario, e louvarei o teu Nome, Senhor: porque he bom."
+    },
+    {
+      "n": 9,
+      "texto": "Por quanto de toda a tribulação me tens livrado: e os meus olhos <sup data-nota=\"fn53_c\"><em>(c)</em></sup> olhárão com desprezo sobre os meus inimigos"
+    }
+  ],
+  "notas": {
+    "fn53_a": {
+      "rotulo": "<em>(a) Sobre os Canticos.</em>",
+      "texto": "Sobre este titulo vejão-se os dos <em>Salmos</em> IV. e XXXI. O do Hebreo diz assim: <em>Maskil de David</em>, dado <em>ao Mestre dos musicos</em> sobre Neghinóth. P. Scio."
+    },
+    "fn53_b": {
+      "rotulo": "<em>(b) Porque os estranhos, &amp;c.</em>",
+      "texto": "Assim chama a Saul, aos do seu partido, e aos Ziféos, ainda que estes erão da Tribu de Judá, porque se portavão com elle sem humanidade alguma, como barbaros, e totalmente estranhos. <em>Psalm.</em> XVII. 4. CXLII. 9. <em>Isai.</em> I. 7. Como a palavra <em>hostis</em> não significa outra cousa senão estrangeiro, forasteiro; os Reinos mostravão a sua moderação em dar este nome a hum inimigo. Cicer. <em>de Offic. Lib.</em> I. Pereira."
+    },
+    "fn53_c": {
+      "rotulo": "<em>(c) Olhárão com desprezo, &amp;c.</em>",
+      "texto": "O Hebreo, e os Setenta tem expressões, que com toda a propriedade significão <em>olhar para o que está debaixo, ou olhar para baixo, e com desprezo</em>, e esta he a força do verbo de que usa a Vulgata <em>despexit</em>: porque David confiado em Deos podia ver, e olhar para seus inimigos sem os temer, e tambem se póde dizer que com desprezo. Pereira."
+    }
+  }
+}

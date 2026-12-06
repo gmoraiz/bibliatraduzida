@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-05.pdf",
+      "paginas": [
+        185,
+        186
+      ],
+      "sha256": "44d5189a26a2f5236151235dbb0274f9b979e2c53841f489cfabb5d828ec2d21"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Com acompanhamento de instrumentos de corda."
+  },
+  "ultimo": {
+    "versiculo": 8,
+    "trecho": "todos os limites da terra."
+  },
+  "recorte_sha256": "7f71eb28be22fb06bd143856f21fb1c99cd4ed5c8b679323fb5fe90d734c75f1",
+  "observacao": "O Salmo 67 começa na página 186.",
+  "ocr_sha256": "30bb9e190ae6a42b00f42c399050537fbbae79fb6c47f5f3bc189263619f7e8b"
+}

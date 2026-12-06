@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-10.pdf",
+      "paginas": [
+        381,
+        385
+      ],
+      "sha256": "f1c5b577b51a01f23535e98f72c5c6d86c9f5b774fdc302d59dda0f6119ef0e9"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Contra Golias."
+  },
+  "ultimo": {
+    "versiculo": 15,
+    "trecho": "que tem ao Senhor por seu Deos."
+  },
+  "recorte_sha256": "e17417edc6adb19106e4748f8d9fa6f22fa1882e17920f757d6da7dbab3f223b",
+  "observacao": "«(a) Salmo de David.» antecede o primeiro versículo. No tomo X, página impressa 375 (física 383), a tinta falha no interior de «livra-me» e na segunda letra de «da». A nota (e) da mesma página repete «Da mão dos filhos estranhos». O v. 11, na página impressa 376, traz «livra-me» e «da mão dos filhos estranhos». As duas sugestões conservam os traços e as letras legíveis ao redor da falha.",
+  "ocr_sha256": "6822e95ff61a7ca1c3c8333e48bd8e46fd4c77c8a9ff28681df3e7b8cd76cea3"
+}

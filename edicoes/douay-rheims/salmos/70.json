@@ -1,6 +1,6 @@
 {
   "num": 70,
-  "sumario": "In te, Domine. A prayer for perseverance.",
+  "sumario": "In te, Domine. <em>A prayer for perseverance.</em>",
   "versiculos": [
     {
       "n": 1,
@@ -96,7 +96,7 @@
     },
     {
       "n": 24,
-      "texto": "Yea and my tongue shall meditate on thy justice all the day; when they shall be confounded and put to shame that seek evils to me. ​"
+      "texto": "Yea and my tongue shall meditate on thy justice all the day; when they shall be confounded and put to shame that seek evils to me."
     }
   ],
   "notas": {},

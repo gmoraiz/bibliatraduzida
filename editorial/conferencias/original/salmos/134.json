@@ -1,0 +1,22 @@
+{
+  "fontes": [
+    {
+      "volume": "at-10.pdf",
+      "paginas": [
+        341,
+        345
+      ],
+      "sha256": "f1c5b577b51a01f23535e98f72c5c6d86c9f5b774fdc302d59dda0f6119ef0e9"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "(a) Alleluia."
+  },
+  "ultimo": {
+    "versiculo": 21,
+    "trecho": "que habita em Jerusalem."
+  },
+  "recorte_sha256": "eaa294acec45f4d688bb9bc2b763449fd011f20a901ae7b5bd82abf1cbcabcf5",
+  "ocr_sha256": "7951e96aad47a6ce29a703a3c03021b5837f9a5e43b627a00506876dd833dac0"
+}

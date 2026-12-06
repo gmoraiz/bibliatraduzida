@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-09.pdf",
+      "paginas": [
+        132,
+        136
+      ],
+      "sha256": "25dde1999caaa579062192ec625f9b0289e29c1e46203d14d15d2b5bb9fc4a5e"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Para o fim entre os Canticos,"
+  },
+  "ultimo": {
+    "versiculo": 11,
+    "trecho": "n’hum instante."
+  },
+  "recorte_sha256": "f28fc01aab5b25d33474679c5739b4a49de5f74226efe37233de6926e36fecb5",
+  "observacao": "A nota (c) atravessa as pp. 134–135. Na última página terminam as notas (e) e (f).",
+  "ocr_sha256": "5965ccf2cf7b852e4d39640bb96bba26d679c7c5ab15017c9ac682c7e176e9bd"
+}

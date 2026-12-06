@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-10.pdf",
+      "paginas": [
+        148,
+        151
+      ],
+      "sha256": "f1c5b577b51a01f23535e98f72c5c6d86c9f5b774fdc302d59dda0f6119ef0e9"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 0,
+    "trecho": "(a) Louvor de Cantico do mesmo David."
+  },
+  "ultimo": {
+    "versiculo": 11,
+    "trecho": "no meu repouso."
+  },
+  "recorte_sha256": "4df480c78d4879d1ded0454fabc25af18f64d652ad26b50d0808ea8cf2698a68",
+  "observacao": "Tomo X, páginas impressas 140–143.",
+  "ocr_sha256": "87d5645b5e2b871d1d85aaf0c781f50bae4a4d3a2489ec8340fffbf04af956f1"
+}

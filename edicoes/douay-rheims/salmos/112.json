@@ -1,6 +1,6 @@
 {
   "num": 112,
-  "sumario": "Laudate, pueri. God is to be praised for his regard to the poor and humble. Alleluia.",
+  "sumario": "Laudate, pueri. <em>God is to be praised for his regard to the poor and humble.</em> Alleluia.",
   "versiculos": [
     {
       "n": 1,
@@ -36,7 +36,7 @@
     },
     {
       "n": 9,
-      "texto": "Who maketh a barren woman to dwell in a house, the joyful mother of children. ​"
+      "texto": "Who maketh a barren woman to dwell in a house, the joyful mother of children."
     }
   ],
   "notas": {},

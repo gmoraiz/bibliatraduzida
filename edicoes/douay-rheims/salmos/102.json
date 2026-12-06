@@ -1,6 +1,6 @@
 {
   "num": 102,
-  "sumario": "Benedic, anima. Thanksgiving to God for his mercies.",
+  "sumario": "Benedic, anima. <em>Thanksgiving to God for his mercies.</em>",
   "versiculos": [
     {
       "n": 1,
@@ -28,8 +28,7 @@
     },
     {
       "n": 7,
-      "texto": "He hath made his ways known to Moses: his wills to the children of Israel.",
-      "nota": "fn102_28"
+      "texto": "He hath made his ways known to Moses: his wills to the children of Israel.<sup data-nota=\"fn102_28\">[28]</sup>"
     },
     {
       "n": 8,
@@ -53,7 +52,15 @@
     },
     {
       "n": 13,
-      "texto": "As a father hath compassion on his children, so hath the Lord compassion on them that fear him:14 for he knoweth our frame. He remembereth that we are dust:15 man’s days are as grass, as the flower of the field so shall he flourish."
+      "texto": "As a father hath compassion on his children, so hath the Lord compassion on them that fear him:"
+    },
+    {
+      "n": 14,
+      "texto": "for he knoweth our frame. He remembereth that we are dust:"
+    },
+    {
+      "n": 15,
+      "texto": "man’s days are as grass, as the flower of the field so shall he flourish."
     },
     {
       "n": 16,
@@ -61,7 +68,11 @@
     },
     {
       "n": 17,
-      "texto": "But the mercy of the Lord is from eternity and unto eternity upon them that fear him: And his justice unto children’s children, 18 to such as keep his covenant, And are mindful of his commandments to do them."
+      "texto": "But the mercy of the Lord is from eternity and unto eternity upon them that fear him: And his justice unto children’s children,"
+    },
+    {
+      "n": 18,
+      "texto": "to such as keep his covenant, And are mindful of his commandments to do them."
     },
     {
       "n": 19,

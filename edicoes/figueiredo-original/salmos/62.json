@@ -1,0 +1,81 @@
+{
+  "num": 62,
+  "sumario": "<em>David perseguido, e apartado do Tabernaculo do Senhor, mostra os grandes desejos que tem de voltar á sua vista. Explica as consolações que recebia do Senhor, e annuncia a ruina dos seus inimigos.</em>",
+  "versiculos": [
+    {
+      "n": 0,
+      "texto": "Salmo de David,",
+      "tipo": "epigrafe"
+    },
+    {
+      "n": 1,
+      "texto": "Quando estava <sup data-nota=\"fn62_a\"><em>(a)</em></sup> no deserto da Idumea. (I. dos Reis XXII. 5.)"
+    },
+    {
+      "n": 2,
+      "texto": "O’ Deos, ó meu Deos, em ti estou vigilante desde o raiar da luz.<br><sup data-nota=\"fn62_b\"><em>(b)</em></sup> De ti teve sede a minha alma, de quantas maneiras será por ti atormentada deste ardor a minha carne."
+    },
+    {
+      "n": 3,
+      "texto": "Em terra deserta, e sem caminho, e sem agua: nella me apresentei a ti como no Santuario, para ver o teu poder, e a tua gloria."
+    },
+    {
+      "n": 4,
+      "texto": "Porque a tua misericordia he melhor que a mesma vida: os meus labios te louvarão."
+    },
+    {
+      "n": 5,
+      "texto": "Assim te bendirei em minha vida: e invocando o teu Nome levantarei as minhas mãos."
+    },
+    {
+      "n": 6,
+      "texto": "<sup data-nota=\"fn62_c\"><em>(c)</em></sup> Como de banha e de gordura seja farta a minha alma: e com labios de jubilo te louvará a minha boca."
+    },
+    {
+      "n": 7,
+      "texto": "Se me tenho lembrado de ti sobre o meu leito, nas madrugadas meditarei em ti:"
+    },
+    {
+      "n": 8,
+      "texto": "porque foste meu defensor.<br>E á sombra das tuas azas me regozijarei,"
+    },
+    {
+      "n": 9,
+      "texto": "a minha alma vai unida após de ti: a tua dextera me acolheo."
+    },
+    {
+      "n": 10,
+      "texto": "Mas elles em vão procurárão tirar-me a vida, entrarão nas profundidades da terra:"
+    },
+    {
+      "n": 11,
+      "texto": "serão entregues nas mãos da espada, <sup data-nota=\"fn62_d\"><em>(d)</em></sup> preza serão das rapozas."
+    },
+    {
+      "n": 12,
+      "texto": "<sup data-nota=\"fn62_e\"><em>(e)</em></sup> Mas o Rei se alegrará em Deos, louvados serão todos os que jurão por elle: pois se fechou a boca aos que fallão cousas iniquas."
+    }
+  ],
+  "notas": {
+    "fn62_a": {
+      "rotulo": "<em>(a) No deserto da Idumea.</em>",
+      "texto": "O Hebreo e os Setenta dizem: <em>quando estava no deserto de Judá, e sobre os confins da Idumea</em>. Compôz David este Salmo no tempo das suas perseguições; ainda que não se póde determinar quando foi. Muitos são de sentir, que o compôz quando fugio para o bosque d’Hareth. I. <em>Reg.</em> XXII. 5, ou para o deserto de Ziph: I. <em>Reg.</em> XXIII. 15. para evitar o furor de Saul. P. Scio."
+    },
+    "fn62_b": {
+      "rotulo": "<em>(b) De ti teve sede, &amp;c.</em>",
+      "texto": "O Hebreo diz: <em>Sitit tibi</em>. Sente a minha alma huma sede tão ardente de ti, que se communicão os seus effeitos ainda ao mesmo corpo. P. Scio."
+    },
+    "fn62_c": {
+      "rotulo": "<em>(c) Como de banha, &amp;c.</em>",
+      "texto": "São symbolos das graças, e consolações espirituaes, e pede o Santo Rei se lhe concedão mui abundantes. Pereira."
+    },
+    "fn62_d": {
+      "rotulo": "<em>(d) Preza serão, &amp;c.</em>",
+      "texto": "Põe a especie pelo genero; por quanto a Judéa, e a Palestina abundavão de raposas, como se vê pelas trezentas que ajuntou Sansão. O sentido he este: Os que me perseguem em vão me buscão para me opprimir; antes de o conseguir ou baixarão vivos aos abysmos, ou perecerão ao fio da espada; e os seus cadaveres ficarão sem sepultura, para pasto das féras. Pereira."
+    },
+    "fn62_e": {
+      "rotulo": "<em>(e) Mas o Rei, &amp;c.</em>",
+      "texto": "Eu David destinado, e eleito por Deos, para Rei sobre o seu Povo: porém aqui o Rei propriamente he Jesu Christo, segundo o commum sentir dos Padres; porque David, posto que havia já sido ungido por Samuel, em quanto viveo Saul, nunca tomou o titulo de Rei. Pereira."
+    }
+  }
+}

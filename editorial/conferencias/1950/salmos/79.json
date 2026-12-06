@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-05.pdf",
+      "paginas": [
+        228,
+        230
+      ],
+      "sha256": "44d5189a26a2f5236151235dbb0274f9b979e2c53841f489cfabb5d828ec2d21"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Ao regente do côro"
+  },
+  "ultimo": {
+    "versiculo": 20,
+    "trecho": "seremos salvos."
+  },
+  "recorte_sha256": "aad2750200deb90fde458bd63967fd17f3065c49eb4980edaf43507bf519c036",
+  "observacao": "A página 230 contém também o início do Salmo 80.",
+  "ocr_sha256": "457885b98fb43c4dd145cbe7a4aa5f423bc57890de362ec81bc76a25930d6f79"
+}

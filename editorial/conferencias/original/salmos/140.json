@@ -1,0 +1,22 @@
+{
+  "fontes": [
+    {
+      "volume": "at-10.pdf",
+      "paginas": [
+        370,
+        374
+      ],
+      "sha256": "f1c5b577b51a01f23535e98f72c5c6d86c9f5b774fdc302d59dda0f6119ef0e9"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "(a) Salmo de David."
+  },
+  "ultimo": {
+    "versiculo": 10,
+    "trecho": "o meu transito."
+  },
+  "recorte_sha256": "8ffc660c978343972f6d7051ec70b26bf276e150c15cb3fe665dfad419fb4f9c",
+  "ocr_sha256": "4e33814210281b749393c0c7f360c83842dcd689d4a2682de3a7253bba9b3213"
+}

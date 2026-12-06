@@ -1,0 +1,22 @@
+{
+  "fontes": [
+    {
+      "volume": "at-10.pdf",
+      "paginas": [
+        390,
+        393
+      ],
+      "sha256": "f1c5b577b51a01f23535e98f72c5c6d86c9f5b774fdc302d59dda0f6119ef0e9"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Alleluia,"
+  },
+  "ultimo": {
+    "versiculo": 10,
+    "trecho": "reinará por todas as gerações."
+  },
+  "recorte_sha256": "b794dbde1f9a260e1e95dcad64665c511f8646a120376b11e08bb6428d2c74a0",
+  "ocr_sha256": "ed73bdff8f15193cb21387e9565dda94625298538ab9d36712522d79353a8607"
+}

@@ -1,13 +1,13 @@
 # Conferir sete notas sem chamada em cinco Salmos
 
-- Estado: backlog
+- Estado: concluido
 - Prioridade: normal
 - Bloqueia: ocr
 - Edição: 1950
 - Livro: salmos
 - Capítulos: 14-16, 42, 63
 
-O comando `python scripts/conferir_ocr.py 1950 salmos` encontrou sete textos de nota cujas chaves não aparecem em uma chamada nos [JSONs dos Salmos](../../edicoes/figueiredo/salmos/).
+O comando `python scripts/conferir_ocr.py 1950 salmos` identificou sete notas publicadas que o leitor não conseguia abrir. O cotejo com o volume V localizou suas chamadas nos cinco salmos abaixo. [JSONs dos Salmos](../../edicoes/figueiredo/salmos/)
 
 | Salmo | Chaves apontadas |
 | --- | --- |
@@ -17,4 +17,10 @@ O comando `python scripts/conferir_ocr.py 1950 salmos` encontrou sete textos de 
 | 42 | `fn42_titulo` |
 | 63 | `fn63_7b` |
 
-A constatação é estrutural. A página impressa ainda precisa ser cotejada para identificar se a chamada pertence a um versículo, título ou epígrafe. Ao resolver um capítulo, registrar a página e a evidência na seção de resolução e ajustar **Capítulos** para manter bloqueados os demais. No último capítulo, manter seu número e encerrar o cartão com a evidência. Se restar dúvida de leitura, abrir um cartão específico de revisão humana antes de liberar o Salmo desta triagem.
+## Resolução
+
+- Em 14:4, página 45 do volume V, (2) segue “Senhor:” e (3) segue “engana.”.
+- Nas páginas 46–49, o impresso traz duas chamadas em 15:1, (1) e (2), e duas em 15:4, (5) e (6).
+- Nas páginas 50–52, 16:1 traz (1) e (2), e 16:14 traz (7) e (8). Cada chamada foi vinculada ao rodapé correspondente.
+- No Salmo 42, a chamada (1) segue a epígrafe “Salmo de Davi.” na página 124 do volume V. Em 42:4, (4) segue “mocidade.” e (5) segue “cítara:”. As notas ocupam as páginas 125–126.
+- Em 63:7, a página 179 do mesmo volume traz (3) após “escrutínio.” e (4) após “coração:”. As duas chamadas abrem seus respectivos rodapés.

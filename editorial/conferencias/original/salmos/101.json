@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-10.pdf",
+      "paginas": [
+        168,
+        175
+      ],
+      "sha256": "f1c5b577b51a01f23535e98f72c5c6d86c9f5b774fdc302d59dda0f6119ef0e9"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "(a) Oração do pobre,"
+  },
+  "ultimo": {
+    "versiculo": 29,
+    "trecho": "será dirigida eternamente."
+  },
+  "recorte_sha256": "cbd6f267fcb7d9985e24c3dcb4c7600fcccd999cd0b6effd63ca300fc5ce3436",
+  "observacao": "Tomo X, páginas impressas 160–167.",
+  "ocr_sha256": "83d88722a7f72c757dc03338974aa8cb441c46e6435ce108ee6d32db6f67726c"
+}

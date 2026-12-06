@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-09.pdf",
+      "paginas": [
+        308,
+        314
+      ],
+      "sha256": "25dde1999caaa579062192ec625f9b0289e29c1e46203d14d15d2b5bb9fc4a5e"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "(a) Para o fim, aos filhos de Coré para intelligencia."
+  },
+  "ultimo": {
+    "versiculo": 26,
+    "trecho": "por amor do teu Nome."
+  },
+  "recorte_sha256": "4d1adc68ca04986ca83318e1339c0f33dd2c437c23830dedabbaca8261d5b07a",
+  "observacao": "Tomo IX, pp. impressas 194–200. A p. 200 contém a continuação do v. 23 e da nota (i), além do fecho do salmo.",
+  "ocr_sha256": "9d3049cd17aef1d5e420e298e24994bb1a82d12f28578244182bee6e645f2e96"
+}

@@ -1,6 +1,6 @@
 {
   "num": 73,
-  "sumario": "Ut quid, Deus. A prayer of the church under grievous persecutions.",
+  "sumario": "Ut quid, Deus. <em>A prayer of the church under grievous persecutions.</em>",
   "versiculos": [
     {
       "n": 1,
@@ -92,7 +92,7 @@
     },
     {
       "n": 23,
-      "texto": "Forget not the voices of thy enemies: the pride of them that hate thee ascendeth continually. ​"
+      "texto": "Forget not the voices of thy enemies: the pride of them that hate thee ascendeth continually."
     }
   ],
   "notas": {},

@@ -1,0 +1,40 @@
+{
+  "num": 14,
+  "sumario": "<em>O Profeta neste Salmo diz, que os verdadeiros membros da Igreja são aquelles que vivem em justiça, e que por ella terão lugar na Celestial Sião.</em>",
+  "versiculos": [
+    {
+      "n": 1,
+      "texto": "<sup data-nota=\"fn14_a\"><em>(a)</em></sup> Salmo de David.<br>Senhor, quem habitará no teu tabernaculo? ou quem descançará no teu santo monte?"
+    },
+    {
+      "n": 2,
+      "texto": "O que caminha na innocencia, e faz obras de justiça:"
+    },
+    {
+      "n": 3,
+      "texto": "O que falla verdade no seu coração, o que não fez engano com a sua lingua:<br>Nem fez mal ao seu proximo, nem consentio que se infamassem seus proximos."
+    },
+    {
+      "n": 4,
+      "texto": "O que nos seus olhos <sup data-nota=\"fn14_b\"><em>(b)</em></sup> olha o malvado como hum nada: mas honra aos que temem ao Senhor:<br><sup data-nota=\"fn14_c\"><em>(c)</em></sup> O que jura a seu proximo, e não o engana."
+    },
+    {
+      "n": 5,
+      "texto": "O que não deo á usura, o seu dinheiro, nem recebeo dadivas sobre o innocente:<br>O que faz estas cousas não será jámais commovido."
+    }
+  ],
+  "notas": {
+    "fn14_a": {
+      "rotulo": "(a)",
+      "texto": "<em>Salmo de David.</em> Muitos entendem, e tem por certo ser composto este Salmo, quando David collocou a Arca sobre o monte de Sião.<br><br>Neste mesmo Salmo o sentido literal, e espiritual parece que he hum mesmo; pois nelle sómente se declara quem he o que há de chegar a possuir as eternas moradas, e ao repouso dos Ceos, figurados pelo Tabernaculo do Senhor, e pelo monte Santo de Sião onde elle estava collocado. P. Scio."
+    },
+    "fn14_b": {
+      "rotulo": "(b)",
+      "texto": "<em>Olha o malvado como hum nada, &c.</em> A esta intelligencia nos conduz S. Jeronymo, quando verte assim do Hebreo: <em>Despicitur in oculis ejus improbus.</em> Pereira."
+    },
+    "fn14_c": {
+      "rotulo": "(c)",
+      "texto": "<em>O que jura a seu proximo</em>, O Hebreo tem: <em>jurou ao máo, e não mudou</em>: quer dizer: que cumpre a sua palavra, e juramento, ainda que aquelle a quem o fez seja hum homem perverso. P. Scio."
+    }
+  }
+}

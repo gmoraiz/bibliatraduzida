@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-09.pdf",
+      "paginas": [
+        178,
+        188
+      ],
+      "sha256": "25dde1999caaa579062192ec625f9b0289e29c1e46203d14d15d2b5bb9fc4a5e"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Para o fim a David servo do Senhor"
+  },
+  "ultimo": {
+    "versiculo": 51,
+    "trecho": "por todos os seculos."
+  },
+  "recorte_sha256": "ea1f40c7b1a6307b28b8e4d97a12e9607553d641820ea48ca51668b28ff67b5f",
+  "observacao": "A nota (m) continua na p. 188, entre o fim do salmo e o título seguinte.",
+  "ocr_sha256": "cb9957354f04d62ed8752710da681aeca4229f4a7d87a4398279287e1125a0b9"
+}

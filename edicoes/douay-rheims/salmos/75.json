@@ -1,6 +1,6 @@
 {
   "num": 75,
-  "sumario": "Notus in Judaea. God is known in his church: and exerts his power in protecting it. It alludes to the slaughter of the Assyrians, in the days of king Ezechias.",
+  "sumario": "Notus in Judaea. <em>God is known in his church: and exerts his power in protecting it. It alludes to the slaughter of the Assyrians, in the days of king Ezechias.</em>",
   "versiculos": [
     {
       "n": 1,
@@ -48,7 +48,11 @@
     },
     {
       "n": 12,
-      "texto": "Vow ye, and pay to the Lord your God: all you that are round about him bring presents. To him that is terrible, 13 even to him who taketh away the spirit of princes: to the terrible with the kings of the earth. ​"
+      "texto": "Vow ye, and pay to the Lord your God: all you that are round about him bring presents. To him that is terrible,"
+    },
+    {
+      "n": 13,
+      "texto": "even to him who taketh away the spirit of princes: to the terrible with the kings of the earth."
     }
   ],
   "notas": {},

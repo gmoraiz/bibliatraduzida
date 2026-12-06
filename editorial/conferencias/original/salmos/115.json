@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-10.pdf",
+      "paginas": [
+        257,
+        259
+      ],
+      "sha256": "f1c5b577b51a01f23535e98f72c5c6d86c9f5b774fdc302d59dda0f6119ef0e9"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 0,
+    "trecho": "(a) Alleluia."
+  },
+  "ultimo": {
+    "versiculo": 19,
+    "trecho": "no meio de ti, ó Jerusalem."
+  },
+  "recorte_sha256": "5e3467c1cf4d60198d556eadafe200d9229c5fd0bc598cc8d8aa04d216a31007",
+  "observacao": "O primeiro rodapé da página 257 conclui a nota (e) de 114:9.",
+  "ocr_sha256": "ec085b4d63ef0bf61470b15ca06eb3ea6893f786a1b702ea58039e21bf540cef"
+}

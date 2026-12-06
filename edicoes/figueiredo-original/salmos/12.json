@@ -1,0 +1,52 @@
+{
+  "num": 12,
+  "sumario": "<em>David cheio de consolação pela firme esperança que acha na Divina misericordia, pede ao Senhor que o livre da violencia de seus inimigos, dos quaes se vê larga, e pertinazmente perseguido.</em>",
+  "versiculos": [
+    {
+      "n": 1,
+      "texto": "<sup data-nota=\"fn12_a\"><em>(a)</em></sup> Para o fim, Salmo de David.<br><sup data-nota=\"fn12_b\"><em>(b)</em></sup> Até quando, Senhor, te esquecerás de mim para sempre? Até quando apartarás de mim a tua face?"
+    },
+    {
+      "n": 2,
+      "texto": "<sup data-nota=\"fn12_c\"><em>(c)</em></sup> Até quando encherei a minha alma de designios, cada dia com dor no meu coração?"
+    },
+    {
+      "n": 3,
+      "texto": "Até quando será o meu inimigo exaltado sobre mim?"
+    },
+    {
+      "n": 4,
+      "texto": "olha para mim, e ouve-me, Senhor Deos meu.<br>Allumia os meus olhos para que eu <sup data-nota=\"fn12_d\"><em>(d)</em></sup> não durma jámais na morte:"
+    },
+    {
+      "n": 5,
+      "texto": "para que nunca o meu inimigo diga: Eu prevaleci contra elle.<br>Os que me attribulão, exultaráõ se eu for abalado:"
+    },
+    {
+      "n": 6,
+      "texto": "porém eu esperei na tua misericordia.<br>O meu coração exultará na salvação que me virá de ti: cantarei ao Senhor <sup data-nota=\"fn12_e\"><em>(e)</em></sup> que me deo bens: e entôarei Salmos ao Nome do Senhor Altissimo."
+    }
+  ],
+  "notas": {
+    "fn12_a": {
+      "rotulo": "(a)",
+      "texto": "<em>Para o fim.</em> O Hebreo diz: <em>Ao Vencedor Salmo de David</em>, como ja fica explicado. Alguns referem este Salmo aos tempos da perseguição de Saul: outros á rebellião de Absalão, e outros ao cativeiro de Babylonia. Todo o homem justo estimulado de hum ardente desejo de sahir das prizões deste Mundo enganoso pode applical-lo em sentido mais elevado. P. Scio."
+    },
+    "fn12_b": {
+      "rotulo": "(b)",
+      "texto": "<em>Até quando, Senhor, te esquecerás de mim, &c.</em> Deve advertir-se, que estas expressões que aqui se lem sómente tem força deprecativa, e equivalem a est’outras: não te esqueças de mim, nem apartes de mim a tua face. <em>Ne permittas, inimicum meum ampliùs exaltari super me.</em> Pereira."
+    },
+    "fn12_c": {
+      "rotulo": "(c)",
+      "texto": "<em>Até quando encherei a minha alma de designios, &c.</em> <em>Ponere consilia in anima</em>, explica o estado de perplexidade em que se acha aquelle, que não está certo em alguma cousa. P. Scio."
+    },
+    "fn12_d": {
+      "rotulo": "(d)",
+      "texto": "<em>Não durma jamais na morte.</em> Em frase dos Hebreos <em>dormir na morte</em>, he morrer eternamente. S. Jeronymo."
+    },
+    "fn12_e": {
+      "rotulo": "(e)",
+      "texto": "<em>Que me deo bens, &c.</em> O Hebraico tem: <em>porque me retribuio</em>: premiou a minha innocencia nesta causa: me deo a recompensa do meu trabalho, paciencia, e esperança; e não se lê aqui: <em>Et psallam nomini tuo altissime</em>, como se lê no Salmo IX. 2. P. Scio."
+    }
+  }
+}

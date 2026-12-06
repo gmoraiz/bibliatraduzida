@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-05.pdf",
+      "paginas": [
+        80,
+        82
+      ],
+      "sha256": "44d5189a26a2f5236151235dbb0274f9b979e2c53841f489cfabb5d828ec2d21"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "A ti clamarei, Senhor Deus meu"
+  },
+  "ultimo": {
+    "versiculo": 9,
+    "trecho": "até à eternidade."
+  },
+  "recorte_sha256": "21b2ee70b7a233db3b514a66f4d131d6fee3f712a39be8346c4807a05c907f55",
+  "observacao": "O título “Salmo do mesmo Davi.”, com chamada (1), precede o número 1 na p. 80.",
+  "ocr_sha256": "0ef3b5d6e20cd3920a8382cbcd2c7e2a517f6602d3ec7a05157b266b2cf4a492"
+}

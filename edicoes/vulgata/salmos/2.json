@@ -4,7 +4,7 @@
   "versiculos": [
     {
       "n": 1,
-      "texto": "Quare fremuerunt gentes, et populi meditati sunt inania?"
+      "texto": "Quare fremuerunt gentes, et populi meditati sunt inania ?"
     },
     {
       "n": 2,
@@ -12,11 +12,11 @@
     },
     {
       "n": 3,
-      "texto": "Dirumpamus vincula eorum : et projiciamus a nobis jugum ipsorum."
+      "texto": "Dirumpamus vincula eorum, et projiciamus a nobis jugum ipsorum."
     },
     {
       "n": 4,
-      "texto": "Qui habitat in cælis, irridebit eos : et Dominus subsannabit eos."
+      "texto": "Qui habitat in cælis irridebit eos, et Dominus subsannabit eos."
     },
     {
       "n": 5,
@@ -24,11 +24,11 @@
     },
     {
       "n": 6,
-      "texto": "Ego autem constitutus sum rex ab eo super Sion montem sanctum ejus, prædicans præceptum ejus."
+      "texto": "Ego autem constitutus sum rex ab eo super Sion, montem sanctum ejus, prædicans præceptum ejus."
     },
     {
       "n": 7,
-      "texto": "Dominus dixit ad me : Filius meus es tu, ego hodie genui te."
+      "texto": "Dominus dixit ad me : Filius meus es tu ; ego hodie genui te."
     },
     {
       "n": 8,
@@ -40,15 +40,19 @@
     },
     {
       "n": 10,
-      "texto": "Et nunc, reges, intelligite : erudimini, qui judicatis terram."
+      "texto": "Et nunc, reges, intelligite ; erudimini, qui judicatis terram."
     },
     {
       "n": 11,
-      "texto": "Servite Domino in timore : et exsultate ei cum tremore."
+      "texto": "Servite Domino in timore, et exsultate ei cum tremore."
     },
     {
       "n": 12,
-      "texto": "Apprehendite disciplinam, nequando irascatur Dominus, et pereatis de via justa. Cum exarserit in brevi ira ejus, beati omnes qui confidunt in eo."
+      "texto": "Apprehendite disciplinam, nequando irascatur Dominus, et pereatis de via justa."
+    },
+    {
+      "n": 13,
+      "texto": "Cum exarserit in brevi ira ejus, beati omnes qui confidunt in eo."
     }
   ],
   "notas": {},

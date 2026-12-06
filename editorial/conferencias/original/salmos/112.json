@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-10.pdf",
+      "paginas": [
+        245,
+        247
+      ],
+      "sha256": "f1c5b577b51a01f23535e98f72c5c6d86c9f5b774fdc302d59dda0f6119ef0e9"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 0,
+    "trecho": "(a) Alleluia."
+  },
+  "ultimo": {
+    "versiculo": 9,
+    "trecho": "alegre de se ver mãi de filhos."
+  },
+  "recorte_sha256": "609ee8acfbdc3d7b13cd2e8998a8c9d55fc77c564e9ceb7e7561a313cf859b4c",
+  "observacao": "Tomo X, páginas impressas 237–239.",
+  "ocr_sha256": "ff73f0ca31a2f2065976174b05878ebb504413c0565a7d0cb1dc5f018a91d832"
+}

@@ -1,6 +1,6 @@
 {
   "num": 43,
-  "sumario": "Deus auribus nostris. The church commemorates former favours, and present afflictions; under which she prays for succour.",
+  "sumario": "Deus auribus nostris. <em>The church commemorates former favours, and present afflictions; under which she prays for succour.</em>",
   "versiculos": [
     {
       "n": 1,
@@ -104,7 +104,7 @@
     },
     {
       "n": 26,
-      "texto": "Arise, O Lord, help us and redeem us for thy name’s sake. ​"
+      "texto": "Arise, O Lord, help us and redeem us for thy name’s sake."
     }
   ],
   "notas": {},

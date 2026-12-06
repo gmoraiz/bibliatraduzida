@@ -1,6 +1,6 @@
 {
   "num": 136,
-  "sumario": "Super flumina. The lamentation of the people of God in their captivity in Babylon. A psalm of David, for Jeremias.",
+  "sumario": "Super flumina. <em>The lamentation of the people of God in their captivity in Babylon.</em> A psalm of David, for Jeremias.",
   "versiculos": [
     {
       "n": 1,
@@ -36,7 +36,7 @@
     },
     {
       "n": 9,
-      "texto": "Blessed be he that shall take and dash thy little ones against the rock. ​"
+      "texto": "Blessed be he that shall take and dash thy little ones against the rock."
     }
   ],
   "notas": {},

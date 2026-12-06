@@ -29,6 +29,12 @@ Em 2 Reis, os 25 capítulos têm transcrição conferida em 1950 e recorte confe
 
 Os 719 versículos de 2 Reis em inglês e os 719 em latim foram cotejados com as respectivas edições do Wikisource. Em 25:30 da Douay-Rheims, foram removidos dois títulos de navegação depois do ponto final de “his life.”. Texto, numeração, notas e âncoras dos 25 capítulos de cada edição coincidem com as fontes após a correção. [Douay-Rheims, revisão 14693588](https://en.wikisource.org/w/index.php?title=Bible_(Douay-Rheims,_Challoner)/4_Kings&oldid=14693588#Chapter_25) · [Vulgata, revisão 147296](https://la.wikisource.org/w/index.php?title=Vulgata_Clementina/Liber_IV_Regum&oldid=147296#Caput_25)
 
+Os 150 Salmos de 1950 foram cotejados com o volume V. A edição original ganhou a transcrição dos Salmos nos tomos IX e X e dos oito prolegômenos que abrem o tomo IX. Os relatórios dão as páginas, as correções e as fotografias das leituras que aguardam outro exemplar. [Revisão de 1950 por capítulo](pendencias/1950-salmos-livro-ocr.md) · [Transcrição da original](pendencias/original-salmos-livro-ocr.md)
+
+Na Douay-Rheims, a revisão restituiu 30 divisões de versículos nos Salmos 2, 9, 12, 14, 16, 17, 24, 75, 77, 97–99, 102, 105, 106, 115, 118 e 129. O livro tem 2.530 versículos. As 28 notas recuperaram a posição das chamadas, incluindo duas notas antes ausentes, em 16:14 e 22:1. Os inícios dos Salmos 105 e 106, os sumários de 115 e 129 e a prefação também foram conferidos. [Douay-Rheims, revisão 14470349](https://en.wikisource.org/w/index.php?oldid=14470349)
+
+Na Vulgata, os 2.527 versículos foram cotejados. A numeração foi corrigida nos Salmos 2, 4, 11, 15, 17–20, 43, 50, 81, 85 e 89. O Salmo 118 exibe os 22 nomes das letras hebraicas. No Salmo 147, as duas referências numeram os versículos de 1 a 9, enquanto os exemplares portugueses continuam de 12 a 20. O livro recuperou o versículo 2:13 e o «Alleluja.» que encerra 150:6. [Vulgata Clementina, revisão 146811](https://la.wikisource.org/w/index.php?title=Vulgata_Clementina/Liber_Psalmorum&oldid=146811)
+
 ## Recortes pendentes
 
 Os 12 volumes de 1950 e os 23 tomos da original estão disponíveis localmente. A tabela identifica os capítulos que precisam de um novo PDF. Cada cartão pede a conferência dos limites e das páginas no exemplar antes de aceitar o recorte.
@@ -69,7 +75,7 @@ Na original, a liberação é por capítulo. Com o recorte e o OCR integral de 1
 | 1 Macabeus | [1–16](pendencias/ocr-1-macabeus-duas-edicoes.md) | [1–16](pendencias/ocr-1-macabeus-duas-edicoes.md) |
 | 2 Macabeus | [1–15](pendencias/ocr-2-macabeus-duas-edicoes.md) | [1–15](pendencias/ocr-2-macabeus-duas-edicoes.md) |
 | Jó | [1–42](pendencias/ocr-jo-duas-edicoes.md) | [1–42](pendencias/ocr-jo-duas-edicoes.md) |
-| Salmos | — | [1–150](pendencias/original-salmos-livro-ocr.md) |
+| Salmos | [Concluído](pendencias/1950-salmos-livro-ocr.md) | [Concluído](pendencias/original-salmos-livro-ocr.md) |
 | Provérbios | — | [1–31](pendencias/original-proverbios-livro-ocr.md) |
 | Eclesiastes | [1–12](pendencias/ocr-eclesiastes-duas-edicoes.md) | [1–12](pendencias/ocr-eclesiastes-duas-edicoes.md) |
 | Cântico dos Cânticos | [1–8](pendencias/ocr-cantico-dos-canticos-duas-edicoes.md) | [1–8](pendencias/ocr-cantico-dos-canticos-duas-edicoes.md) |
@@ -123,9 +129,9 @@ Na original, a liberação é por capítulo. Com o recorte e o OCR integral de 1
 
 ### Conferência do texto já existente
 
-Em 1 Samuel, as duas edições têm fichas de recorte e OCR para os 31 capítulos. Em outros 16 livros de 1950, 536 capítulos têm JSON e ainda precisam de cotejo integral documentado antes de liberar a original. Essa etapa consta nos cartões da original. Gênesis 2 e 2 Samuel 2 já têm ficha de recorte em 1950. [Fichas de 1 Samuel em 1950](conferencias/1950/1-samuel/) · [Fichas da original](conferencias/original/1-samuel/) · [Gênesis 2](conferencias/1950/genesis/2.json) · [2 Samuel 2](conferencias/1950/2-samuel/2.json)
+Em 1 Samuel, as duas edições têm fichas de recorte e OCR para os 31 capítulos. Na data do levantamento, outros 16 livros de 1950 tinham 536 capítulos com JSON que aguardavam cotejo integral documentado. As revisões concluídas desde então constam na tabela por livro. Gênesis 2 e 2 Samuel 2 já têm ficha de recorte em 1950. [Fichas de 1 Samuel em 1950](conferencias/1950/1-samuel/) · [Fichas da original](conferencias/original/1-samuel/) · [Gênesis 2](conferencias/1950/genesis/2.json) · [2 Samuel 2](conferencias/1950/2-samuel/2.json)
 
-A pontuação da nota de Gênesis 1:1 aguarda decisão humana. Os vínculos de notas exigem cotejo em 22 capítulos de Números e cinco Salmos. Os cartões identificam os capítulos afetados. [Nota de Gênesis](pendencias/1950-genesis-1-nota-fn1-1.md) · [Notas de Números](pendencias/1950-numeros-livro-vinculos-de-notas.md) · [Notas dos Salmos](pendencias/1950-salmos-livro-vinculos-de-notas.md)
+A pontuação da nota de Gênesis 1:1 aguarda decisão humana. Os vínculos de notas exigem cotejo em 22 capítulos de Números. As sete notas dos cinco Salmos foram vinculadas às respectivas chamadas no volume V. [Nota de Gênesis](pendencias/1950-genesis-1-nota-fn1-1.md) · [Notas de Números](pendencias/1950-numeros-livro-vinculos-de-notas.md) · [Notas dos Salmos](pendencias/1950-salmos-livro-vinculos-de-notas.md)
 
 ## Vulgata Clementina e Douay-Rheims
 

@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-10.pdf",
+      "paginas": [
+        320,
+        322
+      ],
+      "sha256": "f1c5b577b51a01f23535e98f72c5c6d86c9f5b774fdc302d59dda0f6119ef0e9"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Cantico gradual."
+  },
+  "ultimo": {
+    "versiculo": 6,
+    "trecho": "trazendo os seus feixes."
+  },
+  "recorte_sha256": "4f6296bf7e4934f342f0f1bc021926971254d7ae8906b809a9e9cbcbd7b55181",
+  "observacao": "A página física 320 traz ainda o final do Salmo 124 e da nota (a) desse salmo.",
+  "ocr_sha256": "eff52956c970cf9aa439b5ec8bd8db2fefb29b2f0104e68f4d6b65e3e537edd4"
+}
