@@ -18,5 +18,6 @@
     "trecho": "até á santa morada do Ceo."
   },
   "recorte_sha256": "0cc3258286514f3febdae9b8f92f313fe89c1c14155b7444040299c205816be8",
-  "observacao": "A nota (a) do v. 1 começa na página física 368 e prossegue na seguinte. Na 376 terminam o v. 27 e a sua nota, antes do título de XXXI."
+  "observacao": "A nota (a) do v. 1 começa na página física 368 e prossegue na seguinte. Na 376 terminam o v. 27 e a sua nota, antes do título de XXXI. O impresso repete o fim do v. 16, a partir de «forme a ordenança», e o v. 17 inteiro nas páginas físicas 372 e 373 (impressas 346 e 347). A transcrição mantém uma entrada por versículo.",
+  "ocr_sha256": "260e6e5007ba88cbd9b83d0620cf9008dadb853c892d2a1234424d240bb103dd"
 }

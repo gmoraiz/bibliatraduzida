@@ -1,0 +1,61 @@
+{
+  "num": 27,
+  "sumario": "<em>Piedade de Joathão. Victoria que alcança dos Ammonitas. Succedeo-o Accaz.</em>",
+  "versiculos": [
+    {
+      "n": 1,
+      "texto": "Joathão era de vinte e sinco annos, quando começou a reinar, e reinou dezeseis annos em Jerusalem: sua mãi chamava-se Jerusa filha de Sadoc.",
+      "margem": "Anno do M. 3246. ant. de J. Chr. 758."
+    },
+    {
+      "n": 2,
+      "texto": "E elle fez o que era recto diante do Senhor, conforme tudo o que havia feito Ozias seu pai, <sup data-nota=\"fn27_1\"><em>(a)</em></sup> excepto que não entrou no Templo do Senhor, <sup data-nota=\"fn27_2\"><em>(b)</em></sup> e ainda o Povo proseguia a delinquir."
+    },
+    {
+      "n": 3,
+      "texto": "Elle edificou a porta grande da casa do Senhor, e mandou fazer muitas obras sobre o muro d’Ofel."
+    },
+    {
+      "n": 4,
+      "texto": "Mandou tambem fundar Cidades nos montes de Juda, e castellos, e torres nos bosques."
+    },
+    {
+      "n": 5,
+      "texto": "O mesmo fez guerra ao Rei dos Ammonitas, e os venceo, e por esse tempo lhe derão os filhos d’Ammon <sup data-nota=\"fn27_3\"><em>(c)</em></sup> cem talentos de prata, <sup data-nota=\"fn27_4\"><em>(d)</em></sup> e dez mil córos de trigo, e outros tantos de cevada: isto lhe derão os filhos de Ammon no segundo e terceiro anno."
+    },
+    {
+      "n": 6,
+      "texto": "E Joathão se fez pujante, porque tinha dirigido os seus caminhos na presença do Senhor seu Deos."
+    },
+    {
+      "n": 7,
+      "texto": "Mas o resto das acções de Joathão, e todas as suas guerras, e emprezas, estão escritas no Livro dos Reis d’Israel e de Juda."
+    },
+    {
+      "n": 8,
+      "texto": "E elle tinha vinte e sinco annos quando entrou a reinar, e reinou dezeseis annos em Jerusalem."
+    },
+    {
+      "n": 9,
+      "texto": "E adormeceo Joathão com seus pais, e enterrarão-no na Cidade de David: e em lugar delle reinou seu filho Accáz."
+    }
+  ],
+  "notas": {
+    "fn27_1": {
+      "rotulo": "<em>(a) Excepto que não entrou no Templo do Senhor.</em>",
+      "texto": "Entende-se, para offerecer elle mesmo incenso, como fizera Ozias seu pai, a quem nesta parte não imitou Joathão. Pereira."
+    },
+    "fn27_2": {
+      "rotulo": "<em>(b) E ainda o Povo proseguia a delinquir.</em>",
+      "texto": "Continuando a offerecer sacrificios nos Altos contra a prohibição da Lei. Pereira."
+    },
+    "fn27_3": {
+      "rotulo": "<em>(c) Cem talentos de prata.</em>",
+      "texto": "Que são mais de cento e setenta e dous mil cruzados, como fica dito na nota ao Capitulo XXV. 6. Pereira."
+    },
+    "fn27_4": {
+      "rotulo": "<em>(d) E dez mil córos, &amp;c.</em>",
+      "texto": "Cada córo, segundo os cálculos do P. Mariana, levavão trinta modios, ou trinta alqueires, como se disse na nota ao Capitulo XI. dos Numeros verso 32. Pereira."
+    }
+  }
+}

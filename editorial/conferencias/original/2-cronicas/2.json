@@ -18,5 +18,6 @@
     "trecho": "inspectores das obras do Povo."
   },
   "recorte_sha256": "3e4193974413c20d0012cd637575dd09eb34f772afb0fd2294df5a2e6a81644c",
-  "observacao": "O título e 2:1 estão abaixo do final do primeiro capítulo na página 215. A página 220 termina com 2:18. O capítulo III abre na página seguinte."
+  "observacao": "O título e 2:1 estão abaixo do final do primeiro capítulo na página 215. A página 220 termina com 2:18. O capítulo III abre na página seguinte.",
+  "ocr_sha256": "faefa5ae00f79fe4832fad68e516e216cce609e1c48654bfd55a175f3aadbca0"
 }

@@ -13,4 +13,4 @@ Em 35:27, o versículo termina na página 411. A nota (i) passa à página 412, 
 
 A “Prefação aos Livros dos Paralipomenos” pertence aos dois livros. Seu PDF conserva as seis páginas físicas 21–26 do tomo VII, numeradas de I a VI, entre o índice e a abertura do Livro I. A primeira linha começa por “Os Hebreos chamão estes Livros” e a última termina em “o entendimento descançado.”. [Prefação comum](../../edicoes/figueiredo-original/2-cronicas/introducao.pdf)
 
-A próxima tarefa editorial é a [transcrição da original](original-2-cronicas-livro-ocr.md).
+A transcrição dos 36 capítulos está disponível junto aos fac-símiles. [Registro da transcrição](original-2-cronicas-livro-ocr.md)

@@ -18,5 +18,6 @@
     "trecho": "elle o fez e foi bem succedido."
   },
   "recorte_sha256": "ea510859fe780685bda82d1be4f704030ec15ea3bfdf6fba4761455ff16e2812",
-  "observacao": "A página física 376 contém o fim de XXX e a abertura de XXXI. A 383 termina 31:21 e abre XXXII."
+  "observacao": "A página física 376 contém o fim de XXX e a abertura de XXXI. A 383 termina 31:21 e abre XXXII.",
+  "ocr_sha256": "180f98276a93402aacde0c42518a534ba3ca44c8e9f8e3c395bba90198fc8e8f"
 }

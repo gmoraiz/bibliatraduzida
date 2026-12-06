@@ -18,5 +18,6 @@
     "trecho": "dos Hetheos, e dos Reis da Syria."
   },
   "recorte_sha256": "04de27df4fb0d8cadaa012793f69d6f346a390acd2e10915e555feb7e2485559",
-  "observacao": "O primeiro livro termina na página 209. Seguem uma página em branco e a abertura de “PARALIPOMENOS LIVRO II.” na página 211, numerada 185. A página 215 fecha 1:17 e a nota (e) antes de abrir o capítulo II."
+  "observacao": "O primeiro livro termina na página 209. Seguem uma página em branco e a abertura de “PARALIPOMENOS LIVRO II.” na página 211, numerada 185. A página 215 fecha 1:17 e a nota (e) antes de abrir o capítulo II. Na página impressa 187, 1:8 traz «me constituisse Rei». O sinal depois de «constitui» é o mesmo s duplo de «disse» na mesma página.",
+  "ocr_sha256": "f343e025b722c4482ea1ea6d892fe10d6970c69d680edaa3e83dab861601c693"
 }

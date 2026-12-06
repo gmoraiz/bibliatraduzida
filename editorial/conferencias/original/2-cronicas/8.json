@@ -18,5 +18,6 @@
     "trecho": "quatrocentos e sincoenta talentos d’ouro."
   },
   "recorte_sha256": "721abde3692e7153943cccff4f8df2c8a3bb4d017cffcb2332f5ded546d8750a",
-  "observacao": "VIII ocupa as páginas impressas 223–226. A nota (a) de 8:6 termina na página física 250 e as notas (b) e (c) encerram-se na 252."
+  "observacao": "VIII ocupa as páginas impressas 223–226. A nota (a) de 8:6 termina na página física 250 e as notas (b) e (c) encerram-se na 252.",
+  "ocr_sha256": "a2c9636e3c4c8264950c739af12f43ef9ce1ce68a41e3f6b4059e2449825b03f"
 }
