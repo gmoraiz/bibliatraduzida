@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-12.pdf",
+      "paginas": [
+        394,
+        397
+      ],
+      "sha256": "c65ff1f969fba3477f9f1ce07cacb7ab5c6ea9f572775fd01166b5539422db45"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "E vi que o Cordeiro abriu"
+  },
+  "ultimo": {
+    "versiculo": 17,
+    "trecho": "E quem poderá subsistir?"
+  },
+  "recorte_sha256": "55a9697bf0dca707f7d07cbd8cb61f2c7f3a61aacd6c8811bc64a8f4475b4e10",
+  "observacao": "A nota (11) de Ap 6:16 continua no primeiro rodapé da página 398, antes da nota (1) de Ap 7:3. Páginas 394–397 comparadas em sequência com o volume XII.",
+  "ocr_sha256": "8fbf4ac78c35fd749cd355e8036f3449e33887da6076d383472d8634cb636791"
+}

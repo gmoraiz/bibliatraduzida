@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-12.pdf",
+      "paginas": [
+        446,
+        451
+      ],
+      "sha256": "c65ff1f969fba3477f9f1ce07cacb7ab5c6ea9f572775fd01166b5539422db45"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "E depois disto vi descer do Céu outro Anjo"
+  },
+  "ultimo": {
+    "versiculo": 24,
+    "trecho": "foram mortos sôbre a terra."
+  },
+  "recorte_sha256": "b6e3c97435f55dce6edb726f5ea8eec22ba7f2d45b8fc5e76aea0a2a862f8559",
+  "observacao": "A página 446 também contém o fim de Ap 17. A página 451 também contém o início de Ap 19. Páginas 446–451 comparadas em sequência com o volume XII.",
+  "ocr_sha256": "0abc3a25c8bce91e7a535a80817bb31e10cbaa07bfb8c0b24414131b6b506271"
+}

@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "nt-06.pdf",
+      "paginas": [
+        339,
+        347
+      ],
+      "sha256": "c447a0e07a90b74284f3a96587f0b817bcdc81753355e9e8c10968e02d999807"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "E depois disto vi descer do Ceo outro Anjo"
+  },
+  "ultimo": {
+    "versiculo": 24,
+    "trecho": "de todos os que forão mortos sobre a terra."
+  },
+  "recorte_sha256": "c34aa601159426417e594173b2e00a3b6dd7ae7bcb107ff0610ab8d1e6954ba9",
+  "observacao": "O capítulo ocupa as páginas impressas 313–321. A nota (g) termina na última página.",
+  "ocr_sha256": "4ef99a0bb085a600db897b4fd544043332c6d81ffd9a3314394dcf0992c6edfa"
+}

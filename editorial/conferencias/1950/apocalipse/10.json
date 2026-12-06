@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-12.pdf",
+      "paginas": [
+        410,
+        411
+      ],
+      "sha256": "c65ff1f969fba3477f9f1ce07cacb7ab5c6ea9f572775fd01166b5539422db45"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Então vi outro Anjo forte"
+  },
+  "ultimo": {
+    "versiculo": 11,
+    "trecho": "de diversas línguas, e reis."
+  },
+  "recorte_sha256": "3892b3f0f577e0db31454e1047448497261a7f94cf51065c894270677107a939",
+  "observacao": "A página 410 também contém o fim de Ap 9. Páginas 410–411 comparadas em sequência com o volume XII.",
+  "ocr_sha256": "c3da67c0c0004c7c271fc4b6c6a0123a6bd6f4ddef9777c006223ebb0792a931"
+}

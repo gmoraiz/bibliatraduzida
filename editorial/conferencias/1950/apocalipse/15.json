@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-12.pdf",
+      "paginas": [
+        432,
+        433
+      ],
+      "sha256": "c65ff1f969fba3477f9f1ce07cacb7ab5c6ea9f572775fd01166b5539422db45"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "E vi no Céu outro sinal grande"
+  },
+  "ultimo": {
+    "versiculo": 8,
+    "trecho": "as sete Pragas dos sete anjos."
+  },
+  "recorte_sha256": "0849ee0123a471a048d9263328e0182c2f4eb6d65440617f1752408650a38f02",
+  "observacao": "A página 432 também contém o fim de Ap 14. O rodapé da página 432 pertence a Ap 14:20. Páginas 432–433 comparadas em sequência com o volume XII.",
+  "ocr_sha256": "d44385bb994d0ed06e4e6295eb310716451d944015c63c76e1d49b2be889b25e"
+}

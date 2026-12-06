@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-12.pdf",
+      "paginas": [
+        458,
+        462
+      ],
+      "sha256": "c65ff1f969fba3477f9f1ce07cacb7ab5c6ea9f572775fd01166b5539422db45"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "E vi um Céu novo"
+  },
+  "ultimo": {
+    "versiculo": 27,
+    "trecho": "no livro da vida do Cordeiro."
+  },
+  "recorte_sha256": "ffb389af2dd8406e6bd6ef8bb866eb264ce573f296399584e33e3dfc6b93d0d0",
+  "observacao": "A página 458 também contém o fim de Ap 20. A página 462 também contém o início de Ap 22. Páginas 458–462 comparadas em sequência com o volume XII.",
+  "ocr_sha256": "cf9436cf0a3fb20ba38f292d7010b80868e122cdb0b4dd5252942a8a6ed13002"
+}

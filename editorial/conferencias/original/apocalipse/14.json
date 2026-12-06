@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "nt-06.pdf",
+      "paginas": [
+        302,
+        309
+      ],
+      "sha256": "c447a0e07a90b74284f3a96587f0b817bcdc81753355e9e8c10968e02d999807"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "E Olhei: e eis que o Cordeiro estava em pé sobre o Monte de Sião"
+  },
+  "ultimo": {
+    "versiculo": 20,
+    "trecho": "por espaço de mil e seiscentos estadios."
+  },
+  "recorte_sha256": "64988e653bc51b70f5157a6c019a1aab3b00dc033b5111dd8ac4119dcc7eaf07",
+  "observacao": "Tomo VI do Novo Testamento, páginas impressas 276–283. As primeiras páginas concluem a nota do cap. XIII. A folha 283 encerra o v. 20 e a nota (g) do XIV e inicia o XV.",
+  "ocr_sha256": "ce5c09b127ba3765583b26fd86cabc881e0a0fe15e0de53a16b0bfea801d0a58"
+}

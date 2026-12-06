@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "nt-06.pdf",
+      "paginas": [
+        365,
+        372
+      ],
+      "sha256": "c447a0e07a90b74284f3a96587f0b817bcdc81753355e9e8c10968e02d999807"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "E vi hum Ceo novo"
+  },
+  "ultimo": {
+    "versiculo": 27,
+    "trecho": "no Livro da vida do Cordeiro."
+  },
+  "recorte_sha256": "f128c023a5579d108feb131b193f8617bb99e0c34476b81930260a5263b98f5d",
+  "observacao": "Páginas impressas 339–346. Ap 20:15 e os rodapés de Ap 20 precedem o capítulo na página 365. O fim de Ap 21:27 ocupa as três primeiras linhas da página 372, antes do título de Ap 22. A nota (a) de 21:1 continua na 366.",
+  "ocr_sha256": "a84ab3b7b9596b055ae828a8c7e492e5e4d582e11f445541b8d065c530b82c02"
+}

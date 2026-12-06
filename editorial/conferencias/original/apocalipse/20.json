@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "nt-06.pdf",
+      "paginas": [
+        353,
+        365
+      ],
+      "sha256": "c447a0e07a90b74284f3a96587f0b817bcdc81753355e9e8c10968e02d999807"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "E vi descer do Ceo hum Anjo"
+  },
+  "ultimo": {
+    "versiculo": 15,
+    "trecho": "foi lançado no tanque de fogo."
+  },
+  "recorte_sha256": "8eedb842569a8c1c8cb614d12a9a1e8659a09ddc76a423ea7adb812306611ff0",
+  "observacao": "Páginas impressas 327–339. A primeira página contém também XIX,21. Na última terminam XX,15 e os rodapés (r) e (s), e começam o capítulo XXI e sua nota (a).",
+  "ocr_sha256": "ec0c61c0b1336221762c7e24fd41c8754c45fff2186591b0e4fe58ed9abd64a8"
+}

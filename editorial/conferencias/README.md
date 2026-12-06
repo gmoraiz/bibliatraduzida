@@ -12,6 +12,16 @@ Uma ficha por capítulo identifica o exemplar e os arquivos que alguém de fato 
 
 Acrescente `ocr_sha256` à ficha **somente depois** das duas leituras previstas no [AGENTS.md](../../AGENTS.md), do cotejo integral de versículos e notas e da resolução das dúvidas que bloqueiam a etapa. O comando `assinaturas` apenas informa os valores atuais. A assinatura do JSON identifica seu conteúdo e preserva a ordem dos versículos mesmo quando o Git muda os finais de linha. Uma revisão de trecho atesta apenas aquele trecho.
 
+## Trechos danificados
+
+Fotografe ou recorte a linha diretamente da página da edição afetada. Inclua as palavras imediatamente anteriores e posteriores, ainda que estejam na linha de cima ou de baixo. Guarde a imagem em PNG ou JPEG junto ao JSON do capítulo em `edicoes/`. Conserve os traços que sobreviveram ao dano.
+
+Use a lista `correcoes` da nota. Cada ocorrência tem `imagem` (caminho público), `descricao` (texto alternativo), `local` (edição, volume, página e passagem) e `explicacao` breve. Quando a página estiver em um PDF publicado, inclua `pdf` com a página do **recorte**, contando a partir de 1, por exemplo `22.pdf#page=2` no fim do caminho. O leitor abre **Ver linha ampliada** no próprio rodapé, tanto na leitura como na comparação.
+
+Se houver base para propor palavras, registre `sugestao` sem colchetes e `fonte.titulo` com a referência precisa. Acrescente `fonte.url` quando disponível. No ponto exato da lacuna, escreva a sugestão entre colchetes e preserve as palavras legíveis dos dois lados. Explique se outra edição confirma as palavras ou se um paralelo apenas sustenta o sentido. Quando o dano estiver num versículo, use uma chamada identificada como editorial junto aos colchetes e guarde a fotografia na nota correspondente. Sem sugestão fundamentada, indique `[trecho apagado]` e omita `sugestao`.
+
+Confira no leitor a imagem, os colchetes e a localização. Registre no cartão e na ficha que a fotografia comprova o dano e que a redação proposta permanece conjectural. [Exemplo em Ap 22:5, nota (3)](../../edicoes/figueiredo/apocalipse/22.json) · [Fotografia da página 463](../../edicoes/figueiredo/apocalipse/22-nota-3.png)
+
 ## Consultar a evidência
 
 ```sh

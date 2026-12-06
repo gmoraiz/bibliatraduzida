@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-12.pdf",
+      "paginas": [
+        388,
+        390
+      ],
+      "sha256": "c65ff1f969fba3477f9f1ce07cacb7ab5c6ea9f572775fd01166b5539422db45"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Depois disto, olhei"
+  },
+  "ultimo": {
+    "versiculo": 11,
+    "trecho": "elas eram, e foram criadas."
+  },
+  "recorte_sha256": "e4db9cf31426f15bc903cb924f18f286b80ee83b79c8e2d39d1d4dfc4a247652",
+  "observacao": "Páginas 388–390 comparadas em sequência com o volume XII.",
+  "ocr_sha256": "dc3d1d0ccdeaac3d13810fef8830cd096048d35c91c8ee4c2a17eddffb28b71d"
+}

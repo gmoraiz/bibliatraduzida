@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-12.pdf",
+      "paginas": [
+        412,
+        416
+      ],
+      "sha256": "c65ff1f969fba3477f9f1ce07cacb7ab5c6ea9f572775fd01166b5539422db45"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "E deu-se-me uma cana"
+  },
+  "ultimo": {
+    "versiculo": 19,
+    "trecho": "e uma grande chuva de pedra."
+  },
+  "recorte_sha256": "ed4d306e769bd20fb508d601db5ef0fe7e9ed52806b5131e3b6926ab5795b012",
+  "observacao": "A página 416 também contém o início de Ap 12. Páginas 412–416 comparadas em sequência com o volume XII.",
+  "ocr_sha256": "4efeb8f951a610a203ca51c858f9d4fb77210a8610f0548eb8983b00a6037e59"
+}

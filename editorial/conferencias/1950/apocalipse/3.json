@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-12.pdf",
+      "paginas": [
+        383,
+        387
+      ],
+      "sha256": "c65ff1f969fba3477f9f1ce07cacb7ab5c6ea9f572775fd01166b5539422db45"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Escreve também ao anjo da Igreja de Sardes"
+  },
+  "ultimo": {
+    "versiculo": 22,
+    "trecho": "o Espírito diz às Igrejas."
+  },
+  "recorte_sha256": "7238e6effa5f77720251681fb3571e4cc2393e09b1a9e29af7bbff0c05dd5d9e",
+  "observacao": "Páginas 383–387 comparadas em sequência com o volume XII.",
+  "ocr_sha256": "02403156802da339f38f0cb922a4a828a7ac001858a677d4b55d77ec9e89131b"
+}

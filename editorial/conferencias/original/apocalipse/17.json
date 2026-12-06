@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "nt-06.pdf",
+      "paginas": [
+        322,
+        338
+      ],
+      "sha256": "c447a0e07a90b74284f3a96587f0b817bcdc81753355e9e8c10968e02d999807"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Então veio hum dos sete Anjos"
+  },
+  "ultimo": {
+    "versiculo": 18,
+    "trecho": "que reina sobre os Reis da terra."
+  },
+  "recorte_sha256": "d20cd9d702ff4fffd0cf36831e31e41445c8d697624456c0cef02f064be9ca40",
+  "observacao": "Versículos e vinte chamadas cotejados nas páginas impressas 296–312. O rodapé (u) termina na própria página física 338.",
+  "ocr_sha256": "095310095089c21c4fd3c4e55dba57ae638ed0e9ce4c6aba2f76c512497325ee"
+}

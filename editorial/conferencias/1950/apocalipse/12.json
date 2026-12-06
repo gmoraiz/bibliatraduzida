@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-12.pdf",
+      "paginas": [
+        416,
+        421
+      ],
+      "sha256": "c65ff1f969fba3477f9f1ce07cacb7ab5c6ea9f572775fd01166b5539422db45"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Apareceu outrossim um grande sinal no Céu"
+  },
+  "ultimo": {
+    "versiculo": 18,
+    "trecho": "sôbre a areia do mar. (12)"
+  },
+  "recorte_sha256": "c207286a3244c96edf745e5aeed6bff5bcce9df320bd25451220de09a6decb2b",
+  "observacao": "A página 416 também contém o fim de Ap 11. Páginas 416–421 comparadas em sequência com o volume XII.",
+  "ocr_sha256": "8bbd2f9f6f90035ffb9e0ebbae9713fa1e6b9c55a0b191147be004ecf4050071"
+}

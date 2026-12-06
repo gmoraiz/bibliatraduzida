@@ -33,7 +33,7 @@ function serveEdicoesPlugin() {
         try {
           if (statSync(filePath).isFile()) {
             const ext = extname(filePath);
-            const ct = ext === '.json' ? 'application/json' : ext === '.pdf' ? 'application/pdf' : 'application/octet-stream';
+            const ct = { '.json': 'application/json', '.pdf': 'application/pdf', '.png': 'image/png', '.jpg': 'image/jpeg', '.jpeg': 'image/jpeg' }[ext] || 'application/octet-stream';
             res.setHeader('Content-Type', ct);
             createReadStream(filePath).pipe(res);
             return;

@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-12.pdf",
+      "paginas": [
+        391,
+        393
+      ],
+      "sha256": "c65ff1f969fba3477f9f1ce07cacb7ab5c6ea9f572775fd01166b5539422db45"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "E vi na mão direita"
+  },
+  "ultimo": {
+    "versiculo": 14,
+    "trecho": "ao que vive por séculos de séculos."
+  },
+  "recorte_sha256": "752ff8021a5b9ef505e7b11da277638e55498bb00f31607e242bbcd9eb22e611",
+  "observacao": "Páginas 391–393 comparadas em sequência com o volume XII.",
+  "ocr_sha256": "901cc7d17f3d58dcc0b93b338a856be8aa951c8476c70d654fd9ba63f21daee6"
+}

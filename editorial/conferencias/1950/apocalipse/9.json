@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-12.pdf",
+      "paginas": [
+        405,
+        410
+      ],
+      "sha256": "c65ff1f969fba3477f9f1ce07cacb7ab5c6ea9f572775fd01166b5539422db45"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "E o quinto Anjo tocou a trombeta"
+  },
+  "ultimo": {
+    "versiculo": 21,
+    "trecho": "nem das suas impurezas, nem dos seus furtos."
+  },
+  "recorte_sha256": "704e128ede832a6b552c3f0904d6a547e0a2ee49f26ebf55799ab692d84d8422",
+  "observacao": "A página 405 também contém o fim de Ap 8. A página 410 também contém o início de Ap 10. Páginas 405–410 comparadas em sequência com o volume XII.",
+  "ocr_sha256": "37fc690f78b2628f80d78b634e283e0a30b427bfe7733ad087f11aacbdc15d55"
+}

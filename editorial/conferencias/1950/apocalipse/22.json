@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-12.pdf",
+      "paginas": [
+        462,
+        466
+      ],
+      "sha256": "c65ff1f969fba3477f9f1ce07cacb7ab5c6ea9f572775fd01166b5539422db45"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "E êle me mostrou um rio"
+  },
+  "ultimo": {
+    "versiculo": 21,
+    "trecho": "todos vós. Amem."
+  },
+  "recorte_sha256": "d5955d155db65c48f6dbdd8d4ceae58b5ca9ee5cb96a19bd3e1d86c6176c22ad",
+  "observacao": "A página 462 também contém o fim de Ap 21. A página 463 contém o fim de Ap 22:5 e a nota (3). A página 466 encerra o livro com FINIS LAUS DEO, antes do índice na página 467. Páginas 462–466 comparadas em sequência com o volume XII. Foram cotejados os 21 versículos e oito rodapés. Na p. 463 a imagem comprova uma lacuna na nota (3) de 22:5. A assinatura inclui a sugestão editorial identificada no JSON e no cartão 1950-apocalipse-22-nota-3. A redação apagada permanece incerta.",
+  "ocr_sha256": "c4a7cca2e25237542b6c78457bd0b2c904534cb6a8f9492fd84e2ec70a9a03d9"
+}

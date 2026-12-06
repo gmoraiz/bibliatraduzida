@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "nt-06.pdf",
+      "paginas": [
+        251,
+        257
+      ],
+      "sha256": "c447a0e07a90b74284f3a96587f0b817bcdc81753355e9e8c10968e02d999807"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "E Quando elle abrio o setimo sello"
+  },
+  "ultimo": {
+    "versiculo": 13,
+    "trecho": "que havião de tocar a Trombeta."
+  },
+  "recorte_sha256": "35e1514b969ac59768de8e3deda35139fc3c6eeed84f905448159d5d2d4aa20f",
+  "observacao": "Páginas impressas 225–231. O capítulo VIII abre na física 251 e a nota (h) termina na 257. O capítulo IX começa na 258.",
+  "ocr_sha256": "f78258cd0f5783f14ea4a9e65283714775c2b84a5e028da15a323d07e0932cae"
+}

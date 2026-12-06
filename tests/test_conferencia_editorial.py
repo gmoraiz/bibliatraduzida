@@ -105,6 +105,33 @@ class ConferenciaEditorialTest(unittest.TestCase):
         with self.assertRaisesRegex(ValueError, "ilegível"):
             self.exigir()
 
+    def test_sugestao_editorial_exige_fotografia_e_fonte(self):
+        self.capitulo["versiculos"][0]["nota"] = "n"
+        correcao = {
+            "sugestao": "palavra", "local": "p. 2", "descricao": "Linha apagada",
+            "explicacao": "Leitura conjectural pelo paralelo.",
+            "fonte": {"titulo": "Comentário à passagem"},
+            "imagem": "/edicoes/figueiredo/amostra/linha.png",
+        }
+        self.capitulo["notas"] = {"n": {"rotulo": "(1)", "texto": "Uma [palavra].", "correcoes": [correcao]}}
+        self.gravar(self.json, self.capitulo)
+        self.registrar_ocr()
+        with self.assertRaisesRegex(ValueError, "imagem da linha ausente"):
+            self.exigir()
+        (self.json.parent / "linha.png").touch()
+        self.exigir()
+        del correcao["fonte"]
+        self.gravar(self.json, self.capitulo)
+        self.registrar_ocr()
+        with self.assertRaisesRegex(ValueError, "fonte identificada"):
+            self.exigir()
+        correcao["fonte"] = {"titulo": "Comentário à passagem"}
+        self.capitulo["notas"]["n"]["texto"] = "Uma palavra."
+        self.gravar(self.json, self.capitulo)
+        self.registrar_ocr()
+        with self.assertRaisesRegex(ValueError, "entre colchetes"):
+            self.exigir()
+
     def test_chamadas_no_texto_exigem_sinal_e_destino_proprios(self):
         verso = self.capitulo["versiculos"][0]
         verso["texto"] = 'Começo <sup data-nota="a"><em>(a)</em></sup> do <sup data-nota="b">(b)</sup> trecho.'

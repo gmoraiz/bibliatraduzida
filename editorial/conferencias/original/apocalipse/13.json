@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "nt-06.pdf",
+      "paginas": [
+        290,
+        301
+      ],
+      "sha256": "c447a0e07a90b74284f3a96587f0b817bcdc81753355e9e8c10968e02d999807"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "(a) E Vi levantar-se do mar"
+  },
+  "ultimo": {
+    "versiculo": 18,
+    "trecho": "e o número della he seiscentos e sessenta e seis."
+  },
+  "recorte_sha256": "bc73a05a7dcbc92389f50e61c23da95033d57b47cad2beaf0b1dd71a85732651",
+  "observacao": "Páginas impressas 264–275. A nota (y) de 13:18 continua nas páginas físicas 302–303, impressas 276–277, que incluem o cálculo por letras e o total.",
+  "ocr_sha256": "7121e1553467b3efb7d4962eba295719b8ef2a74055c44078848a9e0c41417a2"
+}

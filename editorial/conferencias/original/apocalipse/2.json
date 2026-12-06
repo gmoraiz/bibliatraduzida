@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "nt-06.pdf",
+      "paginas": [
+        207,
+        215
+      ],
+      "sha256": "c447a0e07a90b74284f3a96587f0b817bcdc81753355e9e8c10968e02d999807"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "(a) Escreve ao Anjo da Igreja de Efeso"
+  },
+  "ultimo": {
+    "versiculo": 29,
+    "trecho": "o Espirito diz ás Igrejas."
+  },
+  "recorte_sha256": "04578b3d2fb5ba98796215a197788f9f0e8a32ca11d3b9a1da0a284c768dca07",
+  "observacao": "Páginas impressas 181–189. O capítulo I termina na página física 206 e o III abre na 216. As notas (b), (f) e (h) continuam respectivamente nas páginas físicas 209, 212 e 213.",
+  "ocr_sha256": "90f4bfd3733fb5123f36ace8d43a13c5383510a43e343b2a99693f0af47653c7"
+}

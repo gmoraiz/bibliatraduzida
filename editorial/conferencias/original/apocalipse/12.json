@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "nt-06.pdf",
+      "paginas": [
+        280,
+        289
+      ],
+      "sha256": "c447a0e07a90b74284f3a96587f0b817bcdc81753355e9e8c10968e02d999807"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Appareceo outrosi hum grande sinal"
+  },
+  "ultimo": {
+    "versiculo": 18,
+    "trecho": "E deixou-se estar sobre a arêa do mar."
+  },
+  "recorte_sha256": "c7a308c088a5ba0edecad9d25a609132ba15887ec7cedf93e7daefab68be1d87",
+  "observacao": "Páginas impressas 254–263 do tomo VI. A última contém o versículo 18 e os rodapés (n) e (o) por inteiro.",
+  "ocr_sha256": "88e3748ce3393030e67476e0d73fe8f3d505fdb05dede3c813906e73d0225c26"
+}

@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "nt-06.pdf",
+      "paginas": [
+        312,
+        322
+      ],
+      "sha256": "c447a0e07a90b74284f3a96587f0b817bcdc81753355e9e8c10968e02d999807"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "E Ouvi huma grande voz"
+  },
+  "ultimo": {
+    "versiculo": 21,
+    "trecho": "porque foi grande em extremo."
+  },
+  "recorte_sha256": "5b3263eb832221949123fd6c0d01546dfa229aed6c21f2bf1cd9978451bd03e8",
+  "observacao": "A página física 312 abre Ap XVI. Na página 322 estão o fim de 16:21, os rodapés de Ap XVI e o início de Ap XVII. Nenhuma nota de Ap XVI prossegue na página 323.",
+  "ocr_sha256": "40b9ee8321bb9eead236c5a21cc41ac2967130a43c3a19e8906665a25c8b3267"
+}

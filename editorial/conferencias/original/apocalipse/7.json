@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "nt-06.pdf",
+      "paginas": [
+        243,
+        250
+      ],
+      "sha256": "c447a0e07a90b74284f3a96587f0b817bcdc81753355e9e8c10968e02d999807"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Depois disto vi quatro Anjos,"
+  },
+  "ultimo": {
+    "versiculo": 17,
+    "trecho": "e enxugará Deos toda a lagrima dos olhos delles."
+  },
+  "recorte_sha256": "beead4383078b03bc717d987fbe6efb89678bf97245722d586946fea9cd3d12d",
+  "observacao": "As últimas notas (f) e (g) estão na página física 250. O capítulo VIII começa na página 251.",
+  "ocr_sha256": "2b166d21c7e7d66609117763dc7da423f54ad440b464156c407826e09d618ca8"
+}

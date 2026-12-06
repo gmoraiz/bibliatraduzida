@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "nt-06.pdf",
+      "paginas": [
+        234,
+        242
+      ],
+      "sha256": "c447a0e07a90b74284f3a96587f0b817bcdc81753355e9e8c10968e02d999807"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "(a) E vi que o Cordeiro abrio hum dos sete sellos,"
+  },
+  "ultimo": {
+    "versiculo": 17,
+    "trecho": "e quem poderá subsistir?"
+  },
+  "recorte_sha256": "7ec971f3bc025c68aa4073d6cec5a11de4ce6b90aa50ad8d41f4e385a2dc0286",
+  "observacao": "O capítulo começa depois de V, 14, na página física 234. A nota (q) termina na página 242.",
+  "ocr_sha256": "cabbbfa6f31a949912868d700667a208c1c9bd2d9895e9c7144cd4763af4ea77"
+}

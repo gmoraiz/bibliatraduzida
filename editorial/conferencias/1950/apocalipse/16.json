@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-12.pdf",
+      "paginas": [
+        434,
+        439
+      ],
+      "sha256": "c65ff1f969fba3477f9f1ce07cacb7ab5c6ea9f572775fd01166b5539422db45"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "E ouvi uma grande voz"
+  },
+  "ultimo": {
+    "versiculo": 21,
+    "trecho": "Porque foi grande em extremo. (13)"
+  },
+  "recorte_sha256": "e9d45d0bea9f1d0fd0ca2e12dcaddb6666de209c271b3d110c3d0151478f8e05",
+  "observacao": "Páginas 434–439 comparadas em sequência com o volume XII.",
+  "ocr_sha256": "13e6d6ff58b24322b0d1ee7cb7446be36d9a7fe1bc4e05f630e0f3f9cfd98a3b"
+}

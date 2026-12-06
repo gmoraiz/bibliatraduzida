@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-12.pdf",
+      "paginas": [
+        454,
+        458
+      ],
+      "sha256": "c65ff1f969fba3477f9f1ce07cacb7ab5c6ea9f572775fd01166b5539422db45"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "E vi descer do Céu um anjo"
+  },
+  "ultimo": {
+    "versiculo": 15,
+    "trecho": "foi lançado no tanque de fogo."
+  },
+  "recorte_sha256": "2f8ebb4b869a032d3868c8e5df09efc85e08c6aed738a95c91e22c74111a2c0e",
+  "observacao": "A página 454 também contém o fim de Ap 19. A página 458 também contém o início de Ap 21. Páginas 454–458 comparadas em sequência com o volume XII.",
+  "ocr_sha256": "33de6bf399af0e8484a9b0b78f28c0ccdd0a810e345c2e8e1e1e282ae1b4eb99"
+}

@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "nt-06.pdf",
+      "paginas": [
+        229,
+        234
+      ],
+      "sha256": "c447a0e07a90b74284f3a96587f0b817bcdc81753355e9e8c10968e02d999807"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "E vi na mão direita do que estava assentado sobre o Throno"
+  },
+  "ultimo": {
+    "versiculo": 14,
+    "trecho": "e adorárão ao que vive por seculos de seculos."
+  },
+  "recorte_sha256": "68cf3ae7bffb258125b8b0a3bf129b67adae1792948d0ae39d77f9ac0ebfd104",
+  "observacao": "A página física 229 é compartilhada com o capítulo IV, e a 234 com o VI. O rodapé (a) da página 234 pertence ao capítulo VI.",
+  "ocr_sha256": "af52658e30480ed1a5444e443158d66f47b1a8a556a78048f772bad066830dad"
+}

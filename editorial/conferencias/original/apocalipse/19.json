@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "nt-06.pdf",
+      "paginas": [
+        348,
+        353
+      ],
+      "sha256": "c447a0e07a90b74284f3a96587f0b817bcdc81753355e9e8c10968e02d999807"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Depois disto ouvi huma como voz de muitas gentes"
+  },
+  "ultimo": {
+    "versiculo": 21,
+    "trecho": "e todas as aves se fartárão das carnes delles."
+  },
+  "recorte_sha256": "d435243f77ece651267d6859ada7c83946da05044bebfeb2477dfde16aa0d850",
+  "observacao": "Páginas impressas 322–327. Na página física 353 terminam os versículos do capítulo e começam o capítulo XX e as notas deste.",
+  "ocr_sha256": "e73d0800d3b10cb5310d1bbe065651d364934c6c4dadbd94c013a4ab075fb475"
+}

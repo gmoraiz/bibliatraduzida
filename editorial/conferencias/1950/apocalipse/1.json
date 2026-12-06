@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-12.pdf",
+      "paginas": [
+        373,
+        377
+      ],
+      "sha256": "c65ff1f969fba3477f9f1ce07cacb7ab5c6ea9f572775fd01166b5539422db45"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Revelação de Jesus Cristo"
+  },
+  "ultimo": {
+    "versiculo": 20,
+    "trecho": "os sete candieiros são as sete Igrejas. (9)"
+  },
+  "recorte_sha256": "47334bfdacd00fff01d092a9e355e60d25023b510dd3244852e6b5b92596ea7b",
+  "observacao": "A introdução termina na página 372. Páginas 373–377 comparadas em sequência com o volume XII.",
+  "ocr_sha256": "c31cea26b2ed71af97038590ea9870136a91c32b88523d734f2ab240359d3955"
+}

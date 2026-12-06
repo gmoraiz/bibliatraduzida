@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-12.pdf",
+      "paginas": [
+        398,
+        402
+      ],
+      "sha256": "c65ff1f969fba3477f9f1ce07cacb7ab5c6ea9f572775fd01166b5539422db45"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Depois disto vi quatro Anjos"
+  },
+  "ultimo": {
+    "versiculo": 17,
+    "trecho": "tôda a lágrima dos olhos deles."
+  },
+  "recorte_sha256": "116fa76619d8f66c3e17671fd6872eacdc54b5787c178cf9c6ce1de189122d46",
+  "observacao": "A página 402 também contém o início de Ap 8. O primeiro rodapé da página 398 conclui a nota (11) de Ap 6:16. Páginas 398–402 comparadas em sequência com o volume XII.",
+  "ocr_sha256": "b73f3d3fc8bc390368bab3017902ac833fdebc49779ea8d6f5dc0722de79f1ba"
+}

@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-12.pdf",
+      "paginas": [
+        422,
+        428
+      ],
+      "sha256": "c65ff1f969fba3477f9f1ce07cacb7ab5c6ea9f572775fd01166b5539422db45"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "E vi levantar-se do mar uma Bêsta"
+  },
+  "ultimo": {
+    "versiculo": 18,
+    "trecho": "seiscentos e sessenta e seis. (14)"
+  },
+  "recorte_sha256": "380c9343023a60f513ca95ead707f3cf14ffd92f04b9bdfce347024a16a10067",
+  "observacao": "A página 428 também contém o início de Ap 14. A nota (14) de Ap 13:18 continua na página 429, com o cálculo de 666 e o comentário que antecede a nota (1) de Ap 14:1. Páginas 422–428 comparadas em sequência com o volume XII.",
+  "ocr_sha256": "7ed934708e69877c47cbe1172038a1a3be7747eed84bcd440ab3b26a83b1e7e8"
+}

@@ -26,6 +26,49 @@ def texto(valor):
     return isinstance(valor, str) and bool(valor.strip())
 
 
+def verificar_correcoes(nota, chave, arquivo, blocos):
+    correcoes = nota.get("correcoes", [])
+    if not isinstance(correcoes, list):
+        yield f"correcoes precisa ser uma lista na nota {chave}"
+        return
+    pasta = arquivo.parent
+    prefixo = f"/edicoes/{pasta.parent.name}/{pasta.name}/"
+    passagens = [nota["texto"]]
+    for bloco in blocos:
+        if not isinstance(bloco, dict):
+            continue
+        if bloco.get("sumarioNota") == chave and texto(bloco.get("sumario")):
+            passagens.append(bloco["sumario"])
+        if not isinstance(bloco.get("versiculos"), list):
+            continue
+        for verso in bloco["versiculos"]:
+            if isinstance(verso, dict) and texto(verso.get("texto")):
+                if any(ref == chave for ref, _ in CHAMADA.findall(verso["texto"])):
+                    passagens.append(verso["texto"])
+    for i, item in enumerate(correcoes, 1):
+        onde = f"correção {i} da nota {chave}"
+        if not isinstance(item, dict) or not all(texto(item.get(c)) for c in ("local", "descricao", "explicacao")):
+            yield f"{onde}: informe localização, descrição da linha e explicação"
+            continue
+        imagem = item.get("imagem")
+        if not (texto(imagem) and imagem.startswith(prefixo)
+                and re.fullmatch(r"[\w-]+\.(?:png|jpe?g)", imagem[len(prefixo):])
+                and (pasta / imagem[len(prefixo):]).is_file()):
+            yield f"{onde}: imagem da linha ausente ou caminho inválido"
+        pdf = item.get("pdf")
+        if pdf is not None and not (texto(pdf) and pdf.startswith(prefixo)
+                and re.fullmatch(r"[\w-]+\.pdf#page=[1-9][0-9]*", pdf[len(prefixo):])
+                and (pasta / pdf[len(prefixo):].split("#")[0]).is_file()):
+            yield f"{onde}: referência de página do PDF inválida"
+        fonte = item.get("fonte")
+        if "sugestao" in item and not (texto(item["sugestao"]) and isinstance(fonte, dict) and texto(fonte.get("titulo"))):
+            yield f"{onde}: a sugestão precisa de texto e fonte identificada"
+        if texto(item.get("sugestao")) and not any(f"[{item['sugestao']}]" in p for p in passagens):
+            yield f"{onde}: sugestão ausente entre colchetes no trecho anotado"
+        if fonte is not None and (not isinstance(fonte, dict) or not texto(fonte.get("titulo"))):
+            yield f"{onde}: fonte sem referência bibliográfica"
+
+
 def ler_json(arquivo):
     def montar_objeto(pares):
         dados = {}
@@ -131,6 +174,8 @@ def verificar_json(arquivo, numero):
     for chave, nota in notas.items():
         if not isinstance(nota, dict) or not isinstance(nota.get("rotulo"), str) or not texto(nota.get("texto")):
             yield f"formato inválido da nota {chave}"
+        elif "correcoes" in nota:
+            yield from verificar_correcoes(nota, chave, arquivo, blocos)
     for chave in sorted(referencias - notas.keys()):
         yield f"nota referenciada e ausente: {chave}"
     for chave in sorted(notas.keys() - referencias):

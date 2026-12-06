@@ -1,6 +1,21 @@
+function renderCorrection(correction, id) {
+  const { sugestao, imagem, pdf, local, descricao, explicacao, fonte } = correction;
+  const imageUrl = escapeHtmlAttr(imagem);
+  const sourceTitle = escapeHtmlAttr(fonte?.titulo);
+  const source = /^https?:\/\//i.test(fonte?.url) ? `<a href="${escapeHtmlAttr(fonte.url)}" target="_blank" rel="noopener noreferrer">${sourceTitle}</a>` : sourceTitle;
+  const page = pdf ? ` <a href="${escapeHtmlAttr(pdf)}" target="_blank" rel="noopener">Ver página no PDF</a> ·` : '';
+  const suggestion = sugestao ? ` · Sugestão editorial <b>[${escapeHtmlAttr(sugestao)}]</b>` : '';
+  return `<span class="fn-editorial"><strong>Trecho danificado</strong>${suggestion}
+    <span class="fn-evidence"><button type="button" class="fn-scan-toggle" aria-expanded="false" aria-controls="${id}">Ver linha ampliada</button>
+    <span class="fn-scan" id="${id}" hidden><span class="fn-scan-scroll" tabindex="0" role="region" aria-label="Linha do exemplar ampliada"><img src="${imageUrl}" alt="${escapeHtmlAttr(descricao)}" loading="lazy"></span>
+    <span>${escapeHtmlAttr(local)}${page} <a href="${imageUrl}" target="_blank" rel="noopener">Abrir imagem em tamanho integral</a></span></span></span>
+    <span class="fn-explanation">${escapeHtmlAttr(explicacao)} ${source}</span></span>`;
+}
+
 export function renderFootnote(note, label, popupId, inline = false) {
   const id = escapeHtmlAttr(popupId);
-  return `<sup class="fnref${inline ? ' fn-inline' : ''}"><button type="button" class="fn-toggle" aria-expanded="false" aria-controls="${id}">${label}</button><span class="fn-popup" id="${id}"><button type="button" class="fn-close" aria-label="Fechar nota">✕</button><span class="fn-label">${note.rotulo}</span> — <span>${note.texto}</span></span></sup>`;
+  const corrections = (note.correcoes || []).map((item, index) => renderCorrection(item, `${id}_linha_${index + 1}`)).join('');
+  return `<sup class="fnref${inline ? ' fn-inline' : ''}"><button type="button" class="fn-toggle" aria-expanded="false" aria-controls="${id}">${label}</button><span class="fn-popup" id="${id}"><button type="button" class="fn-close" aria-label="Fechar nota">✕</button>${corrections}<span class="fn-label">${note.rotulo}</span> — <span>${note.texto}</span></span></sup>`;
 }
 
 function endnoteKeys(item) {
@@ -64,6 +79,14 @@ function positionFootnote(popup) {
 
 export function bindFootnotes() {
   document.addEventListener('click', event => {
+    const scan = event.target.closest('.fn-scan-toggle');
+    if (scan) {
+      const panel = document.getElementById(scan.getAttribute('aria-controls'));
+      panel.hidden = !panel.hidden;
+      scan.setAttribute('aria-expanded', String(!panel.hidden));
+      scan.textContent = panel.hidden ? 'Ver linha ampliada' : 'Recolher linha ampliada';
+      return;
+    }
     const trigger = event.target.closest('.fn-toggle');
     if (trigger) {
       const open = trigger.getAttribute('aria-expanded') === 'false';

@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "nt-06.pdf",
+      "paginas": [
+        216,
+        223
+      ],
+      "sha256": "c447a0e07a90b74284f3a96587f0b817bcdc81753355e9e8c10968e02d999807"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Escreve tambem ao Anjo da Igreja de Sardes:"
+  },
+  "ultimo": {
+    "versiculo": 22,
+    "trecho": "ouça o que o Espirito diz ás Igrejas."
+  },
+  "recorte_sha256": "f3679bad967265963de78913894d6d055aa8ad7b2a3c022d97123b70ba1c0fe7",
+  "observacao": "As notas (a) a (i) terminam dentro destas páginas.",
+  "ocr_sha256": "c4b64b2d11f87401ed6061532c7b1fbab0fcdc95364d90dfede92924de6216ed"
+}

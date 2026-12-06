@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-12.pdf",
+      "paginas": [
+        440,
+        446
+      ],
+      "sha256": "c65ff1f969fba3477f9f1ce07cacb7ab5c6ea9f572775fd01166b5539422db45"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Então veio um dos sete anjos"
+  },
+  "ultimo": {
+    "versiculo": 18,
+    "trecho": "reina sôbre os reis da terra. (11)"
+  },
+  "recorte_sha256": "c8e9e3f1dd774d4c9aac3da0b433fdb0fe3f4693232427e3df0cf3d728bce9f6",
+  "observacao": "A página 446 também contém o início de Ap 18. Páginas 440–446 comparadas em sequência com o volume XII.",
+  "ocr_sha256": "8a53b4b2d62a123e88a7e83ea08953e59fc1117b4cf921e8fb6b2cf70c537087"
+}

@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-12.pdf",
+      "paginas": [
+        378,
+        382
+      ],
+      "sha256": "c65ff1f969fba3477f9f1ce07cacb7ab5c6ea9f572775fd01166b5539422db45"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Escreve ao anjo da igreja de Éfeso"
+  },
+  "ultimo": {
+    "versiculo": 29,
+    "trecho": "o espírito diz às Igrejas."
+  },
+  "recorte_sha256": "65ba6687710ffe236aac46fdedc276811557970aa55ef89676468350b975965d",
+  "observacao": "Páginas 378–382 comparadas em sequência com o volume XII.",
+  "ocr_sha256": "03cea3a6db056e0a3284779f5ea8a917f074b41b52bf280f3f816eb8f3c87314"
+}

@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "nt-06.pdf",
+      "paginas": [
+        224,
+        229
+      ],
+      "sha256": "c447a0e07a90b74284f3a96587f0b817bcdc81753355e9e8c10968e02d999807"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Depois disto olhei:"
+  },
+  "ultimo": {
+    "versiculo": 11,
+    "trecho": "ellas erão, e forão creadas."
+  },
+  "recorte_sha256": "6c263b0a7a8efe47d00321891ad75aab903a639a17500c8f87e44406e943af7c",
+  "observacao": "O versículo 11 termina antes do capítulo V na página física 229. O rodapé (a) dessa página pertence ao capítulo V.",
+  "ocr_sha256": "e0dab502b6fd9a970dfbfa79dd40602199f44f9415b692c30f1563dada270dd1"
+}

@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-12.pdf",
+      "paginas": [
+        451,
+        454
+      ],
+      "sha256": "c65ff1f969fba3477f9f1ce07cacb7ab5c6ea9f572775fd01166b5539422db45"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Depois disto ouvi uma como voz"
+  },
+  "ultimo": {
+    "versiculo": 21,
+    "trecho": "se fartaram das carnes deles."
+  },
+  "recorte_sha256": "143e5d3580d2c4d1f902b500b3d0c8760d32890571e69bb36824bed396f00ef5",
+  "observacao": "A página 451 também contém o fim de Ap 18. A página 454 também contém o início de Ap 20. Páginas 451–454 comparadas em sequência com o volume XII.",
+  "ocr_sha256": "423dea01e7a8912a7fc6cd9b790cd43be14aff7c65da2075e38f60a85b234b0f"
+}

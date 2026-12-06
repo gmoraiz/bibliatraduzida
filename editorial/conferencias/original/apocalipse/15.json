@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "nt-06.pdf",
+      "paginas": [
+        309,
+        311
+      ],
+      "sha256": "c447a0e07a90b74284f3a96587f0b817bcdc81753355e9e8c10968e02d999807"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "(a) E vi no Ceo outro sinal"
+  },
+  "ultimo": {
+    "versiculo": 8,
+    "trecho": "as sete Pragas dos sete Anjos."
+  },
+  "recorte_sha256": "caedc14f16d1fce9818a14215cd38ddf2ac72fe39b746ddb4004d5e33ada96da",
+  "observacao": "Páginas impressas 283–285. Na física 309 terminam Ap 14:20 e seu rodapé. Ap 15:1 e a nota (a) continuam na 310. Ap 15:4 termina na 311. O capítulo XVI abre na página 312.",
+  "ocr_sha256": "ec5645b56a925eea60d81eef1408e91adda1bef4134f62516a0f4ff3d0a080bf"
+}

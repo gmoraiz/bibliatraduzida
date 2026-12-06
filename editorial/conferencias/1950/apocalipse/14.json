@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-12.pdf",
+      "paginas": [
+        428,
+        432
+      ],
+      "sha256": "c65ff1f969fba3477f9f1ce07cacb7ab5c6ea9f572775fd01166b5539422db45"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "E olhei: E eis que o Cordeiro"
+  },
+  "ultimo": {
+    "versiculo": 20,
+    "trecho": "por espaço de seis mil e seiscentos estádios. (7)"
+  },
+  "recorte_sha256": "8864bf37435a7d7e3cedb2252599e537a5eca55d8d74379be059c9d0d4334f6f",
+  "observacao": "A página 428 também contém o fim de Ap 13. A página 432 também contém o início de Ap 15. A nota (14) de Ap 13:18 ocupa parte dos rodapés das páginas 428 e 429. O rodapé de 432 pertence a Ap 14:20. Páginas 428–432 comparadas em sequência com o volume XII. Ap 14:20 traz “seis mil e seiscentos estádios”; o comentário da nota (7) traz “mil e seiscentos estádios”.",
+  "ocr_sha256": "267176603d633078fd794e7061af9c2283088b94b12628f1d336fdd1ea7eb1e1"
+}

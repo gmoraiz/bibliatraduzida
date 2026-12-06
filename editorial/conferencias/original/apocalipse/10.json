@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "nt-06.pdf",
+      "paginas": [
+        267,
+        270
+      ],
+      "sha256": "c447a0e07a90b74284f3a96587f0b817bcdc81753355e9e8c10968e02d999807"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Então vi outro Anjo forte"
+  },
+  "ultimo": {
+    "versiculo": 11,
+    "trecho": "e homens de diversas linguas, e Reis."
+  },
+  "recorte_sha256": "96488e2822984eb78edc678b215677b114a8c55b69105a4ba9ff5c8692fb8be3",
+  "observacao": "Páginas impressas 241–244. A primeira página também encerra Ap 9:21. A nota (i) de Ap 10:11 continua na página física 271, impressa 245, antes do rodapé (a) de Ap 11:1.",
+  "ocr_sha256": "347c183c1628cb7377827dec0d01e680aff479ea30fdb08da7bc7055d18b2131"
+}

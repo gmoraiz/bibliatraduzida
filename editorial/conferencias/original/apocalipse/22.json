@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "nt-06.pdf",
+      "paginas": [
+        372,
+        379
+      ],
+      "sha256": "c447a0e07a90b74284f3a96587f0b817bcdc81753355e9e8c10968e02d999807"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "E Elle me mostrou"
+  },
+  "ultimo": {
+    "versiculo": 21,
+    "trecho": "seja com todos vós. Amen."
+  },
+  "recorte_sha256": "9c39eb2447650892ca6d95de591b256aad06a3a2df957ef3e103e689e259fa6d",
+  "observacao": "Páginas impressas 346–353. A abertura na p. física 372 sucede ao final de Ap 21:27. A p. 379 traz 22:21 e o fecho “Fim do Apocalypse.” O recorte anterior continha ainda as páginas físicas 380–384, posteriores ao fim do livro, incluindo a encadernação. Duas leituras do sumário, dos 21 versículos e dos nove rodapés (a) a (i). As notas (b), (c), (g) e (i) continuam, respectivamente, nas páginas físicas 373, 374, 377 e 378. A nota (h) pertence à segunda chamada de Ap 22:17.",
+  "ocr_sha256": "1d98be3a22ae60617f71208bbba95c3fb1ac9810a7230d896e0f7712c44c2567"
+}

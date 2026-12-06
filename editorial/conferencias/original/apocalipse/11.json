@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "nt-06.pdf",
+      "paginas": [
+        271,
+        279
+      ],
+      "sha256": "c447a0e07a90b74284f3a96587f0b817bcdc81753355e9e8c10968e02d999807"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "E Deo-se-me huma cana"
+  },
+  "ultimo": {
+    "versiculo": 19,
+    "trecho": "e huma grande chuva de pedra."
+  },
+  "recorte_sha256": "2c398d6619bedd658eb053df3bc48ea1c36d1daf21f331a5ebc24e10a92fdd2d",
+  "observacao": "As páginas físicas 271–279 correspondem às impressas 245–253. A primeira página também termina a nota do capítulo X; a última contém o versículo 19 e o fim das notas de XI.",
+  "ocr_sha256": "d72b060883aba0fc18b6cef3c3b925500a28ecd71b83d9e3437c78008a10c9a8"
+}

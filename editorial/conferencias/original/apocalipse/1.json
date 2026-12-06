@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "nt-06.pdf",
+      "paginas": [
+        197,
+        206
+      ],
+      "sha256": "c447a0e07a90b74284f3a96587f0b817bcdc81753355e9e8c10968e02d999807"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "(b) O Apocalypse de Jesu Christo"
+  },
+  "ultimo": {
+    "versiculo": 20,
+    "trecho": "são as sete Igrejas."
+  },
+  "recorte_sha256": "dcbfe8703a8aacb24d854b0e63203aa7dd90593054b1847db2c38adbf4bc5dc8",
+  "observacao": "Páginas impressas 171–180. A prefação termina na física 196. O título do livro leva a nota (a), antes do sumário. O versículo 1 e a nota (c) atravessam várias páginas. Todas as notas terminam no recorte. O capítulo II abre na página 207.",
+  "ocr_sha256": "32880c0a11e64766d032ebfddbd6a0d0dd073a918c0d3318173355af87427bf5"
+}

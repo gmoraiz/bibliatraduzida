@@ -674,6 +674,32 @@ sup.fn-inline {
   padding: 2px 4px;
 }
 .fn-popup .fn-close:hover { color: #000; }
+.fn-editorial {
+  display: block;
+  margin: 0 0 .75em;
+  padding: .35em 1em .7em .7em;
+  border-inline-start: 3px solid currentColor;
+  border-block-end: 1px dotted currentColor;
+}
+.fn-evidence, .fn-explanation { display: block; margin-top: .4em; }
+.fn-scan-toggle {
+  color: inherit;
+  background: transparent;
+  border: 1px solid currentColor;
+  border-radius: .25em;
+  padding: .25em .65em;
+  font: inherit;
+  cursor: pointer;
+}
+.fn-editorial a { color: inherit; text-decoration: underline; }
+.fn-scan-scroll {
+  display: block;
+  margin: .45em 0 .25em;
+  overflow-x: auto;
+  background: white;
+}
+.fn-scan-scroll img { display: block; width: auto; max-width: none; height: auto; }
+
 
 /* ── Bio boxes ── */
 .bio {

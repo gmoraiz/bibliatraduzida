@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "nt-06.pdf",
+      "paginas": [
+        258,
+        267
+      ],
+      "sha256": "c447a0e07a90b74284f3a96587f0b817bcdc81753355e9e8c10968e02d999807"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "E O quinto Anjo tocou a Trombeta"
+  },
+  "ultimo": {
+    "versiculo": 21,
+    "trecho": "nem dos seus furtos."
+  },
+  "recorte_sha256": "7caa3ad423de8bb0d91d580c6594cf19e0071b3269c06cfd7291b64c56b43515",
+  "observacao": "Páginas impressas 232–241. O versículo 21 completa «empeçonhamentos» na física 267, que também traz o início do capítulo X. Os rodapés da 267 pertencem a Ap 10.",
+  "ocr_sha256": "88d3ac52156b871c2d112a74ab364a3322a6a3ad1f51756c55ef81bd5e57f001"
+}
