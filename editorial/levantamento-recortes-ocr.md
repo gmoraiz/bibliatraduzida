@@ -1,13 +1,13 @@
 # Levantamento de recortes e OCR por livro
 
-Em 5 de dezembro de 2026, o catálogo e os índices de 1950 previam 1.334 capítulos em 73 livros. Para contar os recortes, foram reunidos os PDFs numerados publicados e as cópias locais em `material/extracoes/`. Para contar o OCR, foram consultados os JSONs de capítulo com versículos em `edicoes/`. Introduções, índices e volumes inteiros ficam fora das contagens. [Catálogo](../src/data/catalog.js) · [Guia dos volumes](../material/README.md)
-
-Os totais gerais correspondem à data do levantamento. As tabelas por livro incorporam as revisões posteriores.
+Em 7 de dezembro de 2026, o catálogo e os índices de 1950 previam 1.334 capítulos em 73 livros. A contagem reúne, para cada edição, os PDFs numerados publicados e as cópias locais em `material/extracoes/`, contando cada capítulo uma vez. A última coluna conta as transcrições com versículos em `edicoes/`. Introduções, índices e volumes inteiros ficam fora dos totais. [Catálogo](../src/data/catalog.js) · [Guia dos volumes](../material/README.md)
 
 | Edição | PDFs de capítulo presentes | PDFs a recortar | PDFs com OCR a fazer | Capítulos com JSON |
 | --- | ---: | ---: | ---: | ---: |
-| 1950 | 1.334 | 0 | 745 | 589 |
-| Original | 1.147 | 187 | 1.094 | 53 |
+| 1950 | 1.334 | 0 | 500 | 834 |
+| Original | 1.334 | 0 | 682 | 652 |
+
+Os 27 livros do Novo Testamento têm 260 capítulos com transcrição e ficha de conferência em cada edição portuguesa. As leituras conjecturais permanecem identificadas nas respectivas fichas e nos cartões de cada livro. [Fichas de 1950](conferencias/1950/) · [Fichas da original](conferencias/original/)
 
 Em 1950, os 22 recortes de Apocalipse foram conferidos no volume XII. Foram corrigidos os capítulos 2–13 e acrescentados os capítulos 15–22. [Resultado da revisão](pendencias/1950-apocalipse-livro-recortes.md)
 
@@ -23,7 +23,7 @@ Em Esdras, os dez capítulos de cada edição portuguesa têm PDF e transcriçã
 
 Em Efésios, as duas edições portuguesas têm introdução, seis recortes e 155 versículos conferidos. Em 1950, foram recompostos os finais dos capítulos 1 e 4. Na original, foram preparados cinco recortes e recomposto o capítulo 4. Cinco rodapés da original trazem fotografias de letras danificadas. [1950](pendencias/1950-efesios-livro-ocr.md) · [Recortes da original](pendencias/original-efesios-livro-recortes.md) · [OCR da original](pendencias/original-efesios-livro-ocr.md)
 
-Os 155 versículos latinos de Efésios coincidem com o Wikisource, consideradas as marcações editoriais e o espaçamento. Na Douay-Rheims, o único desvio está depois de “Amen.” em 6:24, onde o JSON inclui dois rótulos de navegação. [Vulgata, revisão 147238](https://la.wikisource.org/w/index.php?title=Vulgata_Clementina/Pauli_Epistola_ad_Ephesios&oldid=147238) · [Pendência de 6:24 em inglês](pendencias/douay-rheims-efesios-6-24-navegacao.md)
+Os 155 versículos latinos de Efésios coincidem com o Wikisource, consideradas as marcações editoriais e o espaçamento. Na Douay-Rheims, a revisão de 6:24 retirou dois rótulos de navegação depois de “Amen.”. [Vulgata, revisão 147238](https://la.wikisource.org/w/index.php?title=Vulgata_Clementina/Pauli_Epistola_ad_Ephesios&oldid=147238) · [Correção de 6:24 em inglês](pendencias/douay-rheims-efesios-6-24-navegacao.md)
 
 Em Hebreus, as duas edições portuguesas têm introdução, 13 capítulos e 303 versículos conferidos. Na original, o capítulo 11 recuperou o título e os versículos iniciais. Em 1950, a continuação do rodapé de 11:39 nas pp. 254–255 está vinculada ao capítulo 11. A revisão humana confirmou as oito passagens com letras danificadas nas duas edições. Os cartões conservam as fotografias das linhas. [Edição de 1950](pendencias/1950-hebreus-livro-ocr.md) · [PDFs da original](pendencias/original-hebreus-livro-recortes.md) · [Revisão da original](pendencias/original-hebreus-livro-ocr.md) · [Correção do inglês em 13:25](pendencias/douay-rheims-hebreus-13-25-navegacao.md)
 
@@ -95,11 +95,11 @@ Na original, a liberação é por capítulo. Com o recorte e o OCR integral de 1
 | Ageu | [1–2](pendencias/ocr-ageu-duas-edicoes.md) | [1–2](pendencias/ocr-ageu-duas-edicoes.md) |
 | Zacarias | [1–14](pendencias/ocr-zacarias-duas-edicoes.md) | [1–14](pendencias/ocr-zacarias-duas-edicoes.md) |
 | Malaquias | [1–4](pendencias/ocr-malaquias-duas-edicoes.md) | [1–4](pendencias/ocr-malaquias-duas-edicoes.md) |
-| Mateus | — | [1–28](pendencias/original-mateus-livro-ocr.md) |
-| Marcos | — | [1–16](pendencias/original-marcos-livro-ocr.md) |
-| Lucas | — | [1–24](pendencias/original-lucas-livro-ocr.md) |
-| João | — | [1–21](pendencias/original-joao-livro-ocr.md) |
-| Atos dos Apóstolos | — | [1–28](pendencias/original-atos-dos-apostolos-livro-ocr.md) |
+| Mateus | [Concluído](conferencias/1950/mateus/) | [Concluído](pendencias/original-mateus-livro-ocr.md) |
+| Marcos | [Concluído](conferencias/1950/marcos/) | [Concluído](pendencias/original-marcos-livro-ocr.md) |
+| Lucas | [Concluído](conferencias/1950/lucas/) | [Concluído](pendencias/original-lucas-livro-ocr.md) |
+| João | [Concluído](pendencias/1950-joao-livro-ocr.md) | [Concluído](pendencias/original-joao-livro-ocr.md) |
+| Atos dos Apóstolos | [Concluído com leituras conjecturais em At 9](../docs/revisao-atos-dos-apostolos-1950.md) | [Concluído com leituras conjecturais em dez capítulos](pendencias/original-atos-dos-apostolos-livro-ocr.md) |
 | Romanos | [Concluído, com sugestões em cinco capítulos](pendencias/original-romanos-livro-ocr.md#edição-de-1950) | [Concluído, com leituras conjecturais em treze capítulos](pendencias/original-romanos-livro-ocr.md#leituras-conjecturais-da-original) |
 | 1 Coríntios | [Concluído, com duas passagens conjecturais](pendencias/original-1-corintios-livro-ocr.md#leituras-conjecturais) | [Concluído, com 12 passagens conjecturais](pendencias/original-1-corintios-livro-ocr.md#leituras-conjecturais) |
 | 2 Coríntios | [Concluído, com restituição em 13:5](pendencias/1950-2-corintios-13-5.md) | [Concluído, com oito leituras conjecturais](pendencias/original-2-corintios-livro-ocr.md) |
@@ -125,14 +125,14 @@ Na original, a liberação é por capítulo. Com o recorte e o OCR integral de 1
 
 ### Conferência do texto já existente
 
-Em 1 Samuel, as duas edições têm fichas de recorte e OCR para os 31 capítulos. Na data do levantamento, outros 16 livros de 1950 tinham 536 capítulos com JSON que aguardavam cotejo integral documentado. As revisões concluídas desde então constam na tabela por livro. Gênesis 2 e 2 Samuel 2 já têm ficha de recorte em 1950. [Fichas de 1 Samuel em 1950](conferencias/1950/1-samuel/) · [Fichas da original](conferencias/original/1-samuel/) · [Gênesis 2](conferencias/1950/genesis/2.json) · [2 Samuel 2](conferencias/1950/2-samuel/2.json)
+Em 1 Samuel, as duas edições têm fichas de recorte e OCR para os 31 capítulos. Em 5 de dezembro, outros 16 livros de 1950 tinham 536 capítulos com JSON que aguardavam cotejo integral documentado. As revisões concluídas desde então constam na tabela por livro. Gênesis 2 e 2 Samuel 2 já têm ficha de recorte em 1950. [Fichas de 1 Samuel em 1950](conferencias/1950/1-samuel/) · [Fichas da original](conferencias/original/1-samuel/) · [Gênesis 2](conferencias/1950/genesis/2.json) · [2 Samuel 2](conferencias/1950/2-samuel/2.json)
 
 A pontuação da nota de Gênesis 1:1 aguarda decisão humana. Em Números, foram resolvidas as 35 divergências nos vínculos de notas de 22 capítulos de 1950. As sete notas dos cinco Salmos foram vinculadas às respectivas chamadas no volume V. [Nota de Gênesis](pendencias/1950-genesis-1-nota-fn1-1.md) · [Notas de Números](pendencias/1950-numeros-livro-vinculos-de-notas.md) · [Notas dos Salmos](pendencias/1950-salmos-livro-vinculos-de-notas.md)
 
 ## Vulgata Clementina e Douay-Rheims
 
-Todos os 73 livros têm ao menos parte do texto nas duas referências. Nenhum livro exigiu um único cartão para começar do zero nas quatro edições. As seguintes pendências de referência podem avançar independentemente das edições portuguesas.
+Todos os 73 livros têm ao menos parte do texto nas duas referências. A conferência do inglês e do latim pode avançar independentemente das edições portuguesas.
 
 - **Vulgata Clementina.** Faltam os dez capítulos de Gênesis 21–30. [Preparar e cotejar Gênesis](pendencias/vulgata-genesis-livro-cotejo.md)
-- **Douay-Rheims.** Faltam os 22 capítulos de Lucas 3–24. [Preparar e cotejar Lucas](pendencias/douay-rheims-lucas-livro-cotejo.md)
+- **Douay-Rheims.** Os 27 livros do Novo Testamento têm texto nos 260 capítulos. Em Lucas 3–24, os 1.019 versículos foram cotejados com a revisão 14693728 do Wikisource. A revisão retirou rótulos de navegação do último versículo de Mateus, Marcos, João, Atos, 1 e 2 Coríntios, 1 e 2 Tessalonicenses, 1 e 2 Timóteo, Tiago, 1 e 2 Pedro, 1 a 3 João e Judas. [Índice de Lucas](../edicoes/douay-rheims/lucas/index.json) · [Lucas no Wikisource](https://en.wikisource.org/w/index.php?title=Bible_(Douay-Rheims,_Challoner)/Luke&oldid=14693728)
 - **Samuel em inglês.** Os arquivos publicados sob 1 e 2 Samuel contêm 1 e 2 Reis. As prévias locais de Samuel têm 31 e 24 capítulos, respectivamente, e já têm cartões de cotejo. [Conferir 1 Samuel](pendencias/douay-rheims-1-samuel-livro-cotejo.md) · [Conferir 2 Samuel](pendencias/douay-rheims-2-samuel-livro-cotejo.md)
