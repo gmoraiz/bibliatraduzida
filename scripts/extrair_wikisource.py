@@ -172,6 +172,10 @@ def extrair_livro(documento, url):
                 raise ValueError(f"Versículo vazio: {n},{verso['n']}")
         if "{{nota:" in capitulo["sumario"]:
             raise ValueError(f"Nota no sumário do capítulo {n}. Confira sua posição na fonte.")
+    if url.startswith(FONTES["douay-rheims"]):
+        ultimo = capitulos[len(capitulos)]["versiculos"][-1]
+        if "Old Testament New Testament" in ultimo["texto"]:
+            raise ValueError("Navegação do Wikisource incorporada ao último versículo.")
     titulo = limpar(pagina.xpath('string(//h1[@id="firstHeading"])')).rsplit("/", 1)[-1]
     return titulo, capitulos
 
