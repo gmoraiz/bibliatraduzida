@@ -1,5 +1,8 @@
-function correctionButton({ marker, id }) {
+function correctionButton({ marker, id, direct, item, note }) {
   const label = escapeHtmlAttr(marker);
+  if (direct) {
+    return `<span class="fn-direct"><button type="button" class="fn-toggle fn-direct-toggle" aria-label="Ver trecho danificado ${label}" aria-expanded="false" aria-controls="${id}">${label}</button>${renderCorrection(item, id, note)}</span>`;
+  }
   return `<button type="button" class="fn-correction" aria-label="Ver trecho danificado ${label}" aria-expanded="false" aria-controls="${id}">${label}</button>`;
 }
 
@@ -13,18 +16,38 @@ function linkCorrections(html, remaining) {
   });
 }
 
-function renderCorrection(correction, id) {
+function renderCorrection(correction, id, directNote) {
   const { sugestao, imagem, pdf, local, descricao, explicacao, fonte } = correction;
   const imageUrl = escapeHtmlAttr(imagem);
   const sourceTitle = escapeHtmlAttr(fonte?.titulo);
   const source = /^(?:https?:\/\/|\/edicoes\/)/i.test(fonte?.url) ? `<a href="${escapeHtmlAttr(fonte.url)}" target="_blank" rel="noopener noreferrer">${sourceTitle}</a>` : sourceTitle;
   const page = pdf ? `<a href="${escapeHtmlAttr(pdf)}" target="_blank" rel="noopener">Ver página no PDF</a> · ` : '';
   const title = sugestao ? `Sugestão editorial [${escapeHtmlAttr(sugestao)}]` : 'Trecho apagado';
-  return `<span class="fn-editorial" id="${id}" role="region" aria-labelledby="${id}_titulo" hidden>
-    <span class="fn-editorial-heading"><strong id="${id}_titulo">${title}</strong><button type="button" class="fn-editorial-close" aria-label="Fechar imagem do trecho danificado">✕</button></span>
-    <span class="fn-evidence"><img src="${imageUrl}" alt="${escapeHtmlAttr(descricao)}" loading="lazy">
+  const context = directNote?.texto && directNote.texto !== explicacao ? `<span>${directNote.texto}</span>` : '';
+  return `<span class="${directNote ? 'fn-popup' : 'fn-editorial'}" id="${id}" role="region" aria-labelledby="${id}_titulo" ${directNote ? '' : 'hidden'}>
+    <span class="fn-editorial-heading"><strong id="${id}_titulo">${title}</strong><button type="button" class="${directNote ? 'fn-close' : 'fn-editorial-close'}" aria-label="Fechar imagem do trecho danificado">✕</button></span>
+    <span class="fn-evidence${directNote ? ' fn-body' : ''}"><img src="${imageUrl}" alt="${escapeHtmlAttr(descricao)}" loading="lazy">
+    ${context}
     <span>${escapeHtmlAttr(local)}</span><span>${escapeHtmlAttr(explicacao)} ${source}</span>
     <span>${page}<a href="${imageUrl}" target="_blank" rel="noopener">Abrir imagem em tamanho integral</a></span></span></span>`;
+}
+
+function directRefs(note, popupId) {
+  return (note?.correcoes || []).map((item, index) => ({
+    item, note, direct: true, id: `${popupId}_linha_${index + 1}`,
+    marker: `[${item.sugestao || 'trecho apagado'}]`,
+  }));
+}
+
+function legacyEditorialCall(label, note, passage) {
+  if (!['[ed.]', '(ed.)'].includes(label) || !note?.correcoes?.length) return false;
+  // Keep the existing note accessible if even one photograph lacks a passage link.
+  for (const item of note.correcoes) {
+    const marker = `[${item.sugestao || 'trecho apagado'}]`;
+    if (!passage.includes(marker)) return false;
+    passage = passage.replace(marker, '');
+  }
+  return true;
 }
 
 export function renderFootnote(note, label, popupId, inline = false, passageRefs = []) {
@@ -83,12 +106,18 @@ export function renderVerseHtml(item, notes, numbered, prefix, comparison = fals
   const popupBase = `popup_${prefix}_${verseId}_`;
   let index = 0;
   const inlineKeys = new Set();
+  const editorialRefs = directRefs(notes[item.notaEditorial], popupBase + 'ed');
   const passageRefs = [];
   const source = item.texto || '';
   const calls = /<sup data-nota="([\w-]+)">([\s\S]*?)<\/sup>/g;
+  const passage = source.replace(calls, '') + (item.margem || '');
   const inlineNotes = Array.from(source.matchAll(calls), ([, key, label]) => {
     if (!notes[key]) return label;
     inlineKeys.add(key);
+    if (legacyEditorialCall(label, notes[key], passage)) {
+      editorialRefs.push(...directRefs(notes[key], popupBase + ++index));
+      return '';
+    }
     return renderFootnote(notes[key], label, popupBase + ++index, true, passageRefs);
   });
   const endnotes = endnoteKeys(item)
@@ -96,6 +125,7 @@ export function renderVerseHtml(item, notes, numbered, prefix, comparison = fals
     .map(key => renderFootnote(notes[key], `[${numbered.indexOf(key) + 1}]`, popupBase + ++index, false, passageRefs))
     .join('');
   let callIndex = 0;
+  passageRefs.unshift(...editorialRefs);
   const text = linkCorrections(source, passageRefs).replace(calls, () => inlineNotes[callIndex++]);
   if (item.tipo === 'estrofe') {
     const title = `<em>${escapeHtmlAttr(item.titulo)}</em>`;
@@ -161,6 +191,8 @@ function openFootnote(popup) {
   dismissFootnote();
   popup.previousElementSibling.setAttribute('aria-expanded', 'true');
   popup.classList.add('active');
+  const evidenceImage = popup.querySelector('.fn-body.fn-evidence img');
+  if (evidenceImage) evidenceImage.loading = 'eager';
   popup.querySelector('.fn-body').scrollTop = 0;
   positionFootnote(popup);
 }
@@ -217,9 +249,12 @@ export function bindFootnotes() {
   });
 }
 
-export function versePlainText(verse) {
+export function versePlainText(verse, notes = {}) {
   const template = document.createElement('template');
   template.innerHTML = verse?.texto || '';
+  for (const sup of template.content.querySelectorAll('sup[data-nota]')) {
+    if (legacyEditorialCall(sup.textContent, notes[sup.dataset.nota], verse.texto + (verse.margem || ''))) sup.remove();
+  }
   for (const br of template.content.querySelectorAll('br')) br.replaceWith(' ');
   return template.content.textContent.trim();
 }
@@ -236,6 +271,9 @@ export function renderChapterSummary(chapter, prefix) {
     .replace(/&lt;(\/?(?:em|strong|i|b))&gt;/g, '<$1>');
   const note = chapter.notas?.[chapter.sumarioNota];
   if (!note) return summaryHtml;
+  if (legacyEditorialCall(chapter.sumarioNotaSinal, note, chapter.sumario)) {
+    return linkCorrections(summaryHtml, directRefs(note, `popup_${prefix}_sumarioNota`));
+  }
   const refs = [];
   const footnote = renderFootnote(note, escapeHtmlAttr(chapter.sumarioNotaSinal || '(*)'), `popup_${prefix}_sumarioNota`, false, refs);
   return linkCorrections(summaryHtml, refs) + footnote;

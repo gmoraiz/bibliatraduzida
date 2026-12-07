@@ -4,19 +4,23 @@
   "versiculos": [
     {
       "n": 1,
-      "texto": "[Que diremos p]ois?<sup data-nota=\"ed6_1\">[ed.]</sup> Permane[ceremos no] peccado, para [que abunde] a graça?"
+      "texto": "[Que diremos p]ois? Permane[ceremos no] peccado, para [que abunde] a graça?",
+      "notaEditorial": "ed6_1"
     },
     {
       "n": 2,
-      "texto": "[Deos nos livre. Po]rque huma vez [que ficámos mortos ao p]eccado, como [viveremos ainda nelle?]<sup data-nota=\"ed6_2\">[ed.]</sup>"
+      "texto": "[Deos nos livre. Po]rque huma vez [que ficámos mortos ao p]eccado, como [viveremos ainda nelle?]",
+      "notaEditorial": "ed6_2"
     },
     {
       "n": 3,
-      "texto": "[Vós não sabeis,]<sup data-nota=\"ed6_3\">[ed.]</sup> que todos os [que fomos baptizados e]m Jesu Christo, [fomos baptizados na su]a morte?"
+      "texto": "[Vós não sabeis,] que todos os [que fomos baptizados e]m Jesu Christo, [fomos baptizados na su]a morte?",
+      "notaEditorial": "ed6_3"
     },
     {
       "n": 4,
-      "texto": "[Porque nós fo]mos<sup data-nota=\"ed6_4\">[ed.]</sup> sepultados [com elle para morrer a]o peccado pe[lo baptismo: para que] como Christo [resurgio dos mortos pe]la gloria do Padre, assim tambem nós andemos em novidade de vida."
+      "texto": "[Porque nós fo]mos sepultados [com elle para morrer a]o peccado pe[lo baptismo: para que] como Christo [resurgio dos mortos pe]la gloria do Padre, assim tambem nós andemos em novidade de vida.",
+      "notaEditorial": "ed6_4"
     },
     {
       "n": 5,

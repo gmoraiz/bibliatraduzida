@@ -43,6 +43,8 @@ def verificar_correcoes(nota, chave, arquivo, blocos):
             continue
         for verso in bloco["versiculos"]:
             if isinstance(verso, dict) and texto(verso.get("texto")):
+                if verso.get("notaEditorial") == chave:
+                    passagens.extend([verso["texto"], str(verso.get("margem", ""))])
                 if any(ref == chave for ref, _ in CHAMADA.findall(verso["texto"])):
                     passagens.append(verso["texto"])
     for i, item in enumerate(correcoes, 1):
@@ -85,7 +87,28 @@ def ler_json(arquivo):
                       object_pairs_hook=montar_objeto, parse_constant=constante_invalida)
 
 
-def verificar_versiculos(bloco, referencias):
+def verificar_nota_editorial(verso, notas, referencias):
+    chave = verso["notaEditorial"]
+    if not texto(chave):
+        yield "referência notaEditorial inválida"
+        return
+    referencias.add(chave)
+    nota = notas.get(chave)
+    if not isinstance(nota, dict) or not isinstance(nota.get("correcoes"), list) or not nota["correcoes"]:
+        yield f"notaEditorial sem correções: {chave}"
+        return
+    passagem = CHAMADA.sub("", str(verso.get("texto", ""))) + str(verso.get("margem", ""))
+    for correcao in nota["correcoes"]:
+        if isinstance(correcao, dict):
+            trecho = f"[{correcao.get('sugestao') or 'trecho apagado'}]"
+            _, encontrado, depois = passagem.partition(trecho)
+            if not encontrado:
+                yield f"notaEditorial {chave}: falta o trecho {trecho} na ordem indicada"
+            else:
+                passagem = depois
+
+
+def verificar_versiculos(bloco, referencias, notas):
     versiculos = bloco.get("versiculos")
     if not isinstance(versiculos, list) or not versiculos:
         yield "versiculos deve ser uma lista preenchida"
@@ -109,6 +132,8 @@ def verificar_versiculos(bloco, referencias):
             yield f"texto ausente no item {posicao}"
         if "margem" in item and not texto(item["margem"]):
             yield f"anotação marginal vazia no item {posicao}"
+        if "notaEditorial" in item:
+            yield from verificar_nota_editorial(item, notas, referencias)
 
         # Há referências múltiplas em listas e em strings com vírgula no acervo.
         referencias_item = item.get("notas", [])
@@ -151,6 +176,10 @@ def verificar_json(arquivo, numero):
         return
     if type(capitulo.get("num")) is not int or capitulo["num"] != numero:
         yield f"num precisa corresponder ao nome {arquivo.name}"
+    notas = capitulo.get("notas", {})
+    if not isinstance(notas, dict):
+        yield "notas precisa ser um objeto"
+        return
     referencias = set()
     blocos = [capitulo]
     if "bis" in capitulo:
@@ -166,11 +195,7 @@ def verificar_json(arquivo, numero):
                 referencias.add(bloco["sumarioNota"])
             else:
                 yield "referência sumarioNota inválida"
-        yield from verificar_versiculos(bloco, referencias)
-    notas = capitulo.get("notas", {})
-    if not isinstance(notas, dict):
-        yield "notas precisa ser um objeto"
-        return
+        yield from verificar_versiculos(bloco, referencias, notas)
     for chave, nota in notas.items():
         if not isinstance(nota, dict) or not isinstance(nota.get("rotulo"), str) or not texto(nota.get("texto")):
             yield f"formato inválido da nota {chave}"

@@ -683,7 +683,9 @@ body:has(.fn-popup.active) .theme-fab { z-index: 90; }
   top: 4px;
   right: 4px;
 }
-.fn-correction {
+.fn-direct { position: relative; }
+.fn-direct .fn-editorial-heading { padding-right: 36px; }
+.fn-correction, .fn-direct-toggle {
   display: inline;
   border: 0;
   padding: 0;
@@ -694,7 +696,7 @@ body:has(.fn-popup.active) .theme-fab { z-index: 90; }
   text-underline-offset: .12em;
   cursor: pointer;
 }
-body.dark-mode .fn-correction { color: #ffa09a; }
+body.dark-mode :is(.fn-correction, .fn-direct-toggle) { color: #ffa09a; }
 .fn-editorial:not([hidden]) {
   display: flex;
   flex-direction: column;

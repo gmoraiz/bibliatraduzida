@@ -262,8 +262,9 @@ async function onVerseNumberClick(e, verseNumber) {
 
   // Share
   const cell = e?.currentTarget?.closest('.cg-cell');
-  const verse = comparisonVerses.get(cell) || readingVerses(pageData.chapterData).find(v => v.n === n);
-  const text = versePlainText(verse);
+  const compared = comparisonVerses.get(cell);
+  const verse = compared?.item || readingVerses(pageData.chapterData).find(v => v.n === n);
+  const text = versePlainText(verse, compared?.notas || pageData.chapterData.notas);
   const bookTitle = pageData.bookTitulo || '';
   const section = verse?.secao ? ` (${verse.secao})` : '';
   const ref = `${bookTitle} ${pageData.chapter}${section}, ${verse?.numeroImpresso ?? n}`;
@@ -380,7 +381,7 @@ function renderCompareGrid(ch1, bookDir1, compareEntries) {
       const cell = document.createElement('div');
       cell.className = 'cg-cell';
       if (item) {
-        comparisonVerses.set(cell, item);
+        comparisonVerses.set(cell, { item, notas });
         cell.innerHTML = `<p class="verse compare-verse" data-v="${item.n}">${renderVerseHtml(item, notas, notaKeys, `cg${col + 1}`, true)}</p>`;
       }
       grid.appendChild(cell);
