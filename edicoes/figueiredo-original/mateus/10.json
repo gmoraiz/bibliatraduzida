@@ -148,7 +148,7 @@
     },
     {
       "n": 37,
-      "texto": "O que ama o pai, ou a mãi mais do que a mim, não he digno de mim: e o que ama [a filha]<sup data-nota=\"ed10_37\">[ed.]</sup>, ou a filha mais do que a mim, não he digno de mim."
+      "texto": "O que ama o pai, ou a mãi mais do que a mim, não he digno de mim: e o que ama [o filho]<sup data-nota=\"ed10_37\">[ed.]</sup>, ou a filha mais do que a mim, não he digno de mim."
     },
     {
       "n": 38,
@@ -218,14 +218,14 @@
     },
     "ed10_37": {
       "rotulo": "Nota editorial",
-      "texto": "Rasura na primeira ocorrência de «a filha».",
+      "texto": "Leitura editorial da passagem rasurada, confirmada em revisão humana.",
       "correcoes": [
         {
-          "sugestao": "a filha",
+          "sugestao": "o filho",
           "imagem": "/edicoes/figueiredo-original/mateus/10-37-p91.png",
-          "descricao": "Ampliação de Mateus 10:37, com rasuras na primeira ocorrência de “a filha”.",
+          "descricao": "Ampliação da passagem rasurada em Mateus 10:37.",
           "local": "Original, tomo I do Novo Testamento, p. impressa 91.",
-          "explicacao": "Sob as marcas manuscritas distinguem-se o artigo “a” e a terminação “a” de “filha”. Adotou-se a leitura tipográfica da primeira ocorrência. A segunda, sem rasura, também diz “a filha”. Há um pequeno “o” manuscrito na margem direita.",
+          "explicacao": "A revisão humana adotou «o filho» na primeira ocorrência. O exemplar tem intervenções manuscritas e um pequeno «o» à margem. A edição de 1950 traz «o filho ou a filha».",
           "fonte": {
             "titulo": "Original, tomo I, p. 91.",
             "url": "/edicoes/figueiredo-original/mateus/10.pdf#page=9"
