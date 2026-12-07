@@ -1,6 +1,6 @@
 {
   "num": 4,
-  "sumario": "Os Apóstolos deram a conhecer a todos o Evangelho. Êles o anunciaram com tôda a sinceridade. Só os reprovados o não conheceram. Por maiores que sejam as tribulações que os Apóstolos padecem, êles a nenhuma cedem. As penalidades dum momento produzem uma glória eterna.",
+  "sumario": "OS APÓSTOLOS DERAM A CONHECER A TODOS O EVANGELHO. ÊLES O ANUNCIARAM COM TÔDA A SINCERIDADE. SÓ OS REPROVADOS O NÃO CONHECERAM. POR MAIORES QUE SEJAM AS TRIBULAÇÕES QUE OS APÓSTOLOS PADECEM, ÊLES A NENHUMA CEDEM. AS PENALIDADES DUM MOMENTO PRODUZEM UMA GLÓRIA ETERNA.",
   "versiculos": [
     {
       "n": 1,
@@ -8,8 +8,7 @@
     },
     {
       "n": 2,
-      "texto": "Antes lançamos fora de nós as paixões, que por ignominiosas se ocultam, não nos conduzindo com artifício, nem adulterando a palavra de Deus, mas recomendando-nos a nós mesmos a tôda a consciência de homens diante de Deus na manifestação da verdade.",
-      "nota": "fn4_1"
+      "texto": "Antes lançamos fora de nós as paixões, que por ignominiosas se ocultam, não nos conduzindo com artifício, nem adulterando a palavra de Deus, mas recomendando-nos a nós mesmos a tôda a consciência de homens diante de Deus na manifestação da verdade. <sup data-nota=\"fn4_1\">(1)</sup>"
     },
     {
       "n": 3,
@@ -49,8 +48,7 @@
     },
     {
       "n": 12,
-      "texto": "Em nós logo obra-se a morte, e em vós a vida.",
-      "nota": "fn4_2"
+      "texto": "Em nós logo obra-se a morte, e em vós a vida. <sup data-nota=\"fn4_2\">(2)</sup>"
     },
     {
       "n": 13,
@@ -79,11 +77,11 @@
   ],
   "notas": {
     "fn4_1": {
-      "rotulo": "NÃO NOS CONDUZINDO COM ARTIFÍCIO",
+      "rotulo": "(1) NÃO NOS CONDUZINDO COM ARTIFÍCIO",
       "texto": "S. Paulo põe em relêvo o seu ministério divino a fim de combater com autoridade os falsos apóstolos, que pretendiam inutilizar a sua pregação."
     },
     "fn4_2": {
-      "rotulo": "E EM VÓS A VIDA",
+      "rotulo": "(2) E EM VÓS A VIDA",
       "texto": "Porque pelos nossos quotidianos perigos, e quotidiana morte, se gera, se aumenta, e se aperfeiçoa em vós a vida espiritual. — Éstio."
     }
   }

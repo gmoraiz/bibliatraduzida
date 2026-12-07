@@ -1,6 +1,6 @@
 {
   "num": 10,
-  "sumario": "Declara o Apóstolo qual seja a sua milícia, e quais as suas armas. Que ou ausente, ou presente, é igualmente forte. Que êle se não gloria, senão a medida do seu trabalho. Que se não intromete nos limites dos outros. Que a verdadeira glória só vem de Deus.",
+  "sumario": "DECLARA O APÓSTOLO QUAL SEJA A SUA MILÍCIA, E QUAIS AS SUAS ARMAS. QUE OU AUSENTE, OU PRESENTE, É IGUALMENTE FORTE. QUE ÊLE SE NÃO GLORIA, SENÃO À MEDIDA DO SEU TRABALHO. QUE SE NÃO INTROMETE NOS LIMITES DOS OUTROS. QUE A VERDADEIRA GLÓRIA SÓ VEM DE DEUS.",
   "versiculos": [
     {
       "n": 1,
@@ -16,17 +16,15 @@
     },
     {
       "n": 4,
-      "texto": "Porquanto as armas da nossa milícia não são carnais, mas são poderosas em Deus para destruição das fortificações, derribando os conselhos,",
-      "nota": "fn10_1"
+      "texto": "Porquanto as armas da nossa milícia não são carnais, mas são poderosas em Deus para destruição das fortificações, derribando os conselhos, <sup data-nota=\"fn10_1\">(1)</sup>"
     },
     {
       "n": 5,
-      "texto": "e tôda a altura que se levanta contra a ciência de Deus, e reduzindo a cativeiro todo o entendimento para que obedeça a Cristo."
+      "texto": "e tôda a altura que se levanta contra a ciência de Deus, e reduzindo a cativeiro todo o entendimento. para que obedeça a Cristo."
     },
     {
       "n": 6,
-      "texto": "E tendo em nossa mão o poder de castigar a todos os desobedientes, depois que fôr cumprida a vossa obediência.",
-      "nota": "fn10_2"
+      "texto": "E tendo em nossa mão o poder de castigar a todos os desobedientes, depois que fôr cumprida a vossa obediência. <sup data-nota=\"fn10_2\">(2)</sup>"
     },
     {
       "n": 7,
@@ -34,8 +32,7 @@
     },
     {
       "n": 8,
-      "texto": "Porque ainda que eu me glorie mais algum tanto do meu poder, que o Senhor me deu para vossa edificação, e não para vossa destruição: Não me envergonharei por isso.",
-      "nota": "fn10_3"
+      "texto": "Porque ainda que eu me glorie mais algum tanto do meu poder, que o Senhor me deu para vossa edificação, e não para vossa destruição: Não me envergonharei por isso. <sup data-nota=\"fn10_3\">(3)</sup>"
     },
     {
       "n": 9,
@@ -43,8 +40,7 @@
     },
     {
       "n": 10,
-      "texto": "Porque na verdade as cartas, dizem alguns, são graves e fortes: Mas a presença do corpo é fraca, e a palavra desprezível:",
-      "nota": "fn10_4"
+      "texto": "Porque na verdade as cartas, dizem alguns, são graves e fortes: Mas a presença do corpo é fraca, e a palavra desprezível: <sup data-nota=\"fn10_4\">(4)</sup>"
     },
     {
       "n": 11,
@@ -56,8 +52,7 @@
     },
     {
       "n": 13,
-      "texto": "Nós pois não nos gloriaremos fora de medida, mas segundo a medida da regra com que Deus nos mediu, medida de chegar até vós outros.",
-      "nota": "fn10_5"
+      "texto": "Nós pois não nos gloriaremos fora de medida, mas segundo a medida da regra com que Deus nos mediu, medida de chegar até vós outros. <sup data-nota=\"fn10_5\">(5)</sup>"
     },
     {
       "n": 14,
@@ -82,24 +77,24 @@
   ],
   "notas": {
     "fn10_1": {
-      "rotulo": "DERRIBANDO OS CONSELHOS",
-      "texto": "Isto é, os discursos da Filosofia humana, como se viu em tantos sábios da Gentilidade convertidos pelos Apóstolos e seus sucessores ao Cristianismo, como foram Dionísio Aeropagita, Aristides, Justino, Panteno e outros."
+      "rotulo": "(1) DERRIBANDO OS CONSELHOS",
+      "texto": "Isto é, os discursos da Filosofia humana, como se viu em tantos sábios da Gentilidade convertidos pelos Apóstolos e seus sucessores ao Cristianismo, como foram Dionisio Aeropagita, Aristides, Justino, Panteno e outros."
     },
     "fn10_2": {
-      "rotulo": "O PODER DE CASTIGAR A TODOS OS DESOBEDIENTES",
+      "rotulo": "(2) O PODER DE CASTIGAR A TODOS OS DÉSOBEDIENTES",
       "texto": "Êste lugar prova claramente o poder, que têm os Prelados Eclesiásticos, para castigar com penas espirituais os delinquentes, das quais penas a principal é a excomunhão contra os rebeldes e contumazes."
     },
     "fn10_3": {
-      "rotulo": "DO MEU PODER QUE O SENHOR ME DEU PARA VOSSA EDIFICAÇÃO",
+      "rotulo": "(3) DO MEU PODER QUE O SENHOR ME DEU PARA VOSSA EDIFICAÇÃO",
       "texto": "Eis aqui o fim do Poder Eclesiástico, edificar e não destruir. E por êste fim se deve regular o uso do mesmo poder, como ensina o Concílio de Trento na Sessão 25, da Reformação, cap. 3."
     },
     "fn10_4": {
-      "rotulo": "DIZEM ALGUNS",
+      "rotulo": "(4) DIZEM ALGUNS",
       "texto": "Êste homem, diziam, que escreve em um tom de autoridade tão alto, que faz tremer ainda aos mais esforçados, é muito diferente visto de perto, corpo pequeno, ar rústico, discurso trivial e bárbaro, apenas ousa apresentar-se diante das gentes, e assim não há para que temer a sua presença, como pretende persuadir-nos na sua carta. S. Paulo foi pequeno de estatura, e não mui favorecido nos dotes naturais do corpo. Ainda que a sua linguagem parecesse despojada da eloquência, adôrno, e graças da Acaia, isto não obstante estas cartas, em que parece lhe não devem nenhum cuidado o concerto, e a elegância do estilo, estão cheias dos mais nobres rasgos daquela grande e sublime eloquência, que era própria de um Apóstolo; e se atendermos em particular à presente que temos entre mãos, se vê claramente, que não ignorava as fontes da Eloquência."
     },
     "fn10_5": {
-      "rotulo": "DA REGRA COM QUE DEUS NOS MEDIU",
-      "texto": "Não quer dizer Paulo com isto, ter tido alguma ordem de Deus para não passar de Corinto com a pregação do Evangelho, porque pelo preceito, que Cristo dera a todos por S. Mateus, ide por todo o mundo, ensinai tôdas as gentes, tinha cada Apóstolo por Diocese o mundo todo. E quando o mesmo Senhor constituiu a Paulo Apóstolo, e doutor dos povos gentios, nenhuma exceção faz de lugares, ou nações. Mas quer dizer, que tudo o de que êle com verdade se podia gloriar, lhe fôra distribuído por Deus, e que assim se êle se gloriava sôbre os coríntios, era porque por ordem de Deus tinha fundado aquela Igreja, sendo o primeiro que ali pregara o Evangelho."
+      "rotulo": "(5) DA REGRA COM QUE DEUS NOS MEDIU",
+      "texto": "Não quer dizer Paulo com isto, ter tido alguma ordem de Deus para não passar de Corinto com a pregação do Evangelho, porque pelo preceito, que Cristo dera a todos por S. Mateus, ide por todo o mundo, ensinai tôdas as gentes, tinha cada Apóstolo por Diocese o mundo todo. E quando o mesmo Senhor constituiu a Paulo Apóstolo, e doutor dos povos gentios, nenhuma exceção faz de lugares, ou nações. Mas quer dizer, que tudo o de que êle com verdade se podia gloriar, lhe fôra distribuido por Deus, e que assim se êle se gloriava sôbre os coríntios, era porque por ordem de Deus tinha fundado aquela Igreja, sendo o primeiro que ali pregara o Evangelho."
     }
   }
 }

@@ -1,0 +1,90 @@
+{
+  "num": 7,
+  "sumario": "<em>Exhorta o Apostolo os Corinthios á pureza d'alma, e corpo. Testemunha-lhes o amor, que lhes tem. Adoça-lhes a severidade, com que elle se tinha havido com o incestuoso. Alegra-se da tristeza, que lhes causou, por ser huma tristeza em Deos. Consola-se pelo bom gazalhado que fizerão a Tito, e pelas boas novas, que lhe trouxera delles.</em>",
+  "versiculos": [
+    {
+      "n": 1,
+      "texto": "Tendo pois recebido estas promessas, meus carissimos, purifiquemo-nos de toda a immundicia da carne, e do espirito, aperfeiçoando a nossa santificação no temor de Deos."
+    },
+    {
+      "n": 2,
+      "texto": "Recebei-nos dentro do vosso coração. Nós a ninguem temos offendido, a ninguem temos corrompido, a ninguem temos enganado."
+    },
+    {
+      "n": 3,
+      "texto": "Não vos digo isto por vos condemnar; pois já vos declarámos, que vós estais nos nossos corações para a morte, e para a vida."
+    },
+    {
+      "n": 4,
+      "texto": "Tenho grande confiança de vós, e grande motivo de me gloriar por vós, cheio estou de consolação, exubéro de gozo em toda a nossa tribulação."
+    },
+    {
+      "n": 5,
+      "texto": "Porque ainda quando passámos á Macedonia, nenhum repouso teve a nossa carne, antes soffremos toda a tribulação: combates fóra, sustos dentro."
+    },
+    {
+      "n": 6,
+      "texto": "Porém Deos, que consola aos humildes, nos consolou a nós com a chegada de Tito."
+    },
+    {
+      "n": 7,
+      "texto": "E não sómente com a sua chegada, mas tambem com a consolação que elle recebeo de vós, tendo-me o mesmo referido as extremosas saudades, que vós tendes de me ver, as vossas lagrimas, o vosso zelo por mim, o que tudo fez crescer a minha alegria."
+    },
+    {
+      "n": 8,
+      "texto": "Porque ainda que eu vos entristeci com a minha carta, não me arrependo disso: se bem que ao principio me pezasse, vendo que a tal carta (ainda que por breve tempo) vos entristeceo,"
+    },
+    {
+      "n": 9,
+      "texto": "agora folgo: não de vos haver entristecido, mas de que a vossa tristeza vos trouxe á penitencia. A tristeza, que tivestes, foi segundo Deos, de sorte que nella nenhum detrimento recebestes de nós."
+    },
+    {
+      "n": 10,
+      "texto": "Porque a tristeza, que he segundo Deos, produz para a salvação huma penitencia estavel: e a tristeza do seculo produz a morte."
+    },
+    {
+      "n": 11,
+      "texto": "Considerai pois quanto esta mesma tristeza, que sentistes segundo Deos, produzio em vós não só de vigilante cuidado: <sup data-nota=\"fn7_a\"><em>(a)</em></sup> mas tambem de apologia, de indignação, de temor, de saudade, de zelo, de vingança. Vós mostrastes em tudo, que não tinheis culpa neste negocio."
+    },
+    {
+      "n": 12,
+      "texto": "Por tanto, ainda que vos escrevi, não no fiz por causa do que fez a injúria, nem por causa do que a padeceo: mas sim para vos manifestar o nosso cuidado, que de vós temos"
+    },
+    {
+      "n": 13,
+      "texto": "diante de Deos: por isso nos havemos consolado. Mas na nossa consolação ainda mais nos havemos alegrado, pela alegria de Tito, vendo que todos vós contribuistes a alliviar-lhe o espirito."
+    },
+    {
+      "n": 14,
+      "texto": "E se de vós em alguma cousa eu me tenho gloriado com elle, não me envergonho disso: antes, como tudo o que vos temos fallado foi com verdade, assim tambem a gloriosa abonação que de vós fizemos a Tito, se tem achado ser verdade,"
+    },
+    {
+      "n": 15,
+      "texto": "e por isso a sua ternura por vós he cada vez maior; quando elle se lembra da obediencia que vós todos lhe prestastes: de como o recebestes com temor, e tremor."
+    },
+    {
+      "n": 16,
+      "texto": "Eu me alegro, vendo que tudo me possa prometter de vós."
+    }
+  ],
+  "notas": {
+    "fn7_a": {
+      "rotulo": "<em>(a) Mas tembem de apologia, &c.</em>",
+      "texto": "<em>De apologia</em>, com que vos defendestes, e justificastes diante de Tito, de não terdes tido parte no crime alheio, antes o castigastes com severidade <em>De indignação</em>, contra o incestuo[s]o <em>De temor</em>, não tornasse a succeder entre vós semelhante maldade. <em>De saudade</em>, de me verdes. <em>De zelo</em>, em acudir pela minha pessoa; defendendo, e approvando o meu procedimento <em>De vingança</em>, em castigar o crime. E desta ultima palavra, <em>de vingança</em>, provão bem os Theologos Catholicos, ser a satisfação parte da penitencia, em quanto por ella castiga o peccador em si mesmo o mal que fez. Estio.",
+      "correcoes": [
+        {
+          "sugestao": "s",
+          "imagem": "/edicoes/figueiredo-original/2-corintios/7-nota-a-incestuoso.png",
+          "pdf": "/edicoes/figueiredo-original/2-corintios/7.pdf#page=3",
+          "local": "Original de Figueiredo, tomo IV, p. 175 impressa (física 203), 2 Coríntios 7:11, nota (a).",
+          "descricao": "Há um espaço em branco entre os dois últimos «o» de «incestuo…o».",
+          "explicacao": "O sumário deste capítulo imprime «com o incestuoso».",
+          "fonte": {
+            "titulo": "Sumário de 2 Coríntios 7, original, tomo IV, p. 173 impressa.",
+            "url": "/edicoes/figueiredo-original/2-corintios/7.pdf#page=1"
+          }
+        }
+      ]
+    }
+  }
+}

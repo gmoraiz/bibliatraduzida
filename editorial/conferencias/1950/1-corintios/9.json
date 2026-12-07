@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-11.pdf",
+      "paginas": [
+        417,
+        422
+      ],
+      "sha256": "e5df3481d8f4a65acb5ae136b424fdef0505395d7c046b94c5009c7094331bba"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Não sou eu livre? Não sou Apóstolo?"
+  },
+  "ultimo": {
+    "versiculo": 27,
+    "trecho": "venha eu mesmo a ser reprovado. (13)"
+  },
+  "recorte_sha256": "751d8ed5bc6813871ee73215956591876d4010fa80439bd698f4d010ecb61d28",
+  "observacao": "A página 417 traz o fim do capítulo 8. A página 422 traz também o começo do capítulo 10.",
+  "ocr_sha256": "0dcfd589b8e55527e2bf33b4e393bf9c7d323cc98d9e30dca940b3721bb8f698"
+}

@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "nt-04.pdf",
+      "paginas": [
+        183,
+        188
+      ],
+      "sha256": "5bafd42f94407ebccea498ea1758a3ec9f1fedfd91ba356475e3511d57734a5d"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Pelo que tendo nós esta administração"
+  },
+  "ultimo": {
+    "versiculo": 18,
+    "trecho": "e as invisiveis, são eternas."
+  },
+  "recorte_sha256": "7c08d1d93d22675099a90ccc0eec9ca9484dd66672b8968bc1c835ed6c1f2dc4",
+  "observacao": "P. 183 compartilhada com o capítulo 3. O primeiro rodapé da p. 184 conclui a nota (d) de 3:18. A p. 188 termina o capítulo 4.",
+  "ocr_sha256": "0581853fec3a59ec4d5fe0307858e93499d377ccdc7f8aed67039eb71b21fb3b"
+}

@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-11.pdf",
+      "paginas": [
+        403,
+        405
+      ],
+      "sha256": "e5df3481d8f4a65acb5ae136b424fdef0505395d7c046b94c5009c7094331bba"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "E' fama constante"
+  },
+  "ultimo": {
+    "versiculo": 13,
+    "trecho": "a êsse iníquo."
+  },
+  "recorte_sha256": "4f11646379c508348af2810d4f53bef56fb069b986cff126d4f73fcfed455335",
+  "observacao": "A abertura segue 4:21. A nota (1) continua em 404. A página 405 contém também 6:1 e o início de seu rodapé. Duas leituras do sumário, dos versículos e dos rodapés no volume XI.",
+  "ocr_sha256": "aad81c151efd6ca32e55f3e835ab7fbe64f98093440819864a00e218aed1ce64"
+}

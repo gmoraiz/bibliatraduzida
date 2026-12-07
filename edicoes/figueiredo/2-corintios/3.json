@@ -1,11 +1,10 @@
 {
   "num": 3,
-  "sumario": "Diz o Apóstolo que êle não necessita de que alguém o recomende, pois assaz recomendado está pela conversão dos Coríntios. O Novo Testamento é mais digno de honra do que o Velho. Êste causava morte, aquêle da vida. Os judeus lêem a Escritura com um véu sôbre os olhos. Êste véu é tirado pelos que anunciam o Evangelho. A luz, que êles têm, é maior que a de Moisés.",
+  "sumario": "DIZ O APÓSTOLO QUE ÊLE NÃO NECESSITA DE QUE ALGUÉM O RECOMENDE, POIS ASSAZ RECOMENDADO ESTÁ PELA CONVERSÃO DOS CORÍNTIOS. O NOVO TESTAMENTO É MAIS DIGNO DE HONRA DO QUE O VELHO. ÊSTE CAUSAVA MORTE, AQUELE DÁ VIDA. OS JUDEUS LÊEM A ESCRITURA COM UM VÉU SÔBRE OS OLHOS. ÊSTE VEU É TIRADO PELOS QUE ANUNCIAM O EVANGELHO. A LUZ, QUE ÊLES TÊM, É MAIOR QUE A DE MOISÉS.",
   "versiculos": [
     {
       "n": 1,
-      "texto": "Começamos de novo a louvar-nos a nós mesmos? ou temos acaso necessidade (como alguns) de cartas de recomendação para vós ou de vós?",
-      "nota": "fn3_1"
+      "texto": "Começamos de novo a louvar-nos a nós mesmos? ou temos acaso necessidade (como alguns) de cartas de recomendação para vós ou de vós? <sup data-nota=\"fn3_1\">(1)</sup>"
     },
     {
       "n": 2,
@@ -61,7 +60,7 @@
     },
     {
       "n": 15,
-      "texto": "pelo que até ao dia de hoje, quando lêem a Moisés, o véu está pôsto sôbre o coração dêles,"
+      "texto": "pelo que até ao dia de hoje, quando lêem a Moisés, o véu está pôsto sôbre o coração dêles."
     },
     {
       "n": 16,
@@ -69,8 +68,7 @@
     },
     {
       "n": 17,
-      "texto": "Ora, o Senhor é Espírito. E onde há o Espírito do Senhor: aí há liberdade.",
-      "nota": "fn3_2"
+      "texto": "Ora, o Senhor é Espírito. E onde há o Espírito do Senhor: aí há liberdade. <sup data-nota=\"fn3_2\">(2)</sup>"
     },
     {
       "n": 18,
@@ -79,12 +77,12 @@
   ],
   "notas": {
     "fn3_1": {
-      "rotulo": "DE NOVO A LOUVAR-NOS A NÓS MESMOS?",
+      "rotulo": "(1) DE NOVO A LOUVAR-NOS A NÓS MESMOS?",
       "texto": "O Apóstolo, com o fim de reprimir o orgulho dos seus êmulos, se viu necessitado na carta antecedente e no fim do capítulo que precede, a dizer muitas coisas que redundavam em louvor próprio; como a experiência lhe ensinava, que os seus contrários não deixariam de opor-lhe que dava sentença em causa própria, para prevenir a sua acusação, diz desta sorte: \"Farei eu agora o elogio de mim mesmo? ou será necessária uma carta de recomendação, para que saibais quem eu sou, ou que a deis vós, para que o saibam as outras Igrejas?\" — S. João Crisóstomo."
     },
     "fn3_2": {
-      "rotulo": "AÍ HÁ LIBERDADE",
-      "texto": "Da mesma sorte que o temor de Deus é o alicerçamento da sã ciência Initium sapientiae est timor Dei, o espírito divino é a melhor garantia de liberdade. O homem que pauta os atos da sua vida pelo espírito de Deus, exalta-se e não se escraviza às suas paixões, aos seus ruins instintos, e os povos que orientam os seus destinos por êsse mesmo, que é o da suprema justiça, inefavel retidão, logram a verdadeira liberdade, que é e será sempre a faculdade de praticar o bem, excluindo o mal. Era êste o espírito que ilustrava aqueles portuguêses que, ao fundarem a nação portuguêsa, exclamavam: Nos liberi sumus, rex noster liber est. Nós queremos ser livres e governados por um rei livre, e conseguintemente responsável perante Deus e perante o povo livre. Expressão que revela o mais alevantado conceito da soberania popular."
+      "rotulo": "(2) AI HÁ LIBERDADE",
+      "texto": "Da mesma sorte que o temor de Deus é o alicerçamento da sã ciência <strong>Initium sapientiae est timor Dei</strong>, o espírito divino é a melhor garantia de liberdade. O homem que pauta os atos da sua vida pelo espírito de Deus, exalta-se e não se escraviza às suas paiões, aos seus ruins instintos, e os povos que orientam os seus destinos por êsse mesmo, que é o da suprema justiça, inefavel retidão, logram a verdadeira liberdade, que é e será sempre a faculdade de praticar o bem, excluindo o mal. Era êste o espírito que ilustrava aqueles portuguêses que, ao fundarem a nação portuguêsa, exclamavam: <strong>Nos liberi sumus, rex noster liber est.</strong> Nós queremos ser livres e governados por um rei livre, e conseguintemente responsável perante Deus e perante o povo livre. Expressão que revela o mais alevantado conceito da soberania popular."
     }
   }
 }

@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-11.pdf",
+      "paginas": [
+        431,
+        435
+      ],
+      "sha256": "e5df3481d8f4a65acb5ae136b424fdef0505395d7c046b94c5009c7094331bba"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "E sôbre os dons espirituais"
+  },
+  "ultimo": {
+    "versiculo": 31,
+    "trecho": "outro caminho mais excelente."
+  },
+  "recorte_sha256": "3a6b395cacfef08a262dd9247da7cd62d7208d0245f3ec30354409afbbd475fe",
+  "observacao": "A página 431 traz o fim do capítulo 11. A página 435 traz também o começo do capítulo 13.",
+  "ocr_sha256": "ff60f622269ef71467c4936cfc8a0d163d8e94f0425c3395767f1f8f3fae8e0b"
+}

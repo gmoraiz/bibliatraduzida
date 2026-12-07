@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-11.pdf",
+      "paginas": [
+        409,
+        415
+      ],
+      "sha256": "e5df3481d8f4a65acb5ae136b424fdef0505395d7c046b94c5009c7094331bba"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Pelo que pertence porém"
+  },
+  "ultimo": {
+    "versiculo": 40,
+    "trecho": "o Espírito de Deus."
+  },
+  "recorte_sha256": "0727b448e65acb72f214466c59cfe0540764cc08a6e52913411d300e7dad1985",
+  "observacao": "Os rodapés (3) e (6) continuam em 410 e 412. A página 415 contém o fim de 7:39, todo o 7:40 e o início do capítulo 8. Duas leituras do sumário, dos versículos e dos rodapés no volume XI.",
+  "ocr_sha256": "09cb5aa08e05005c473725c252aca257d7fdc1483bee57efa0519c2984776e7e"
+}

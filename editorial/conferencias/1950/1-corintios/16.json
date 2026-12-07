@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-11.pdf",
+      "paginas": [
+        449,
+        452
+      ],
+      "sha256": "e5df3481d8f4a65acb5ae136b424fdef0505395d7c046b94c5009c7094331bba"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Quanto porém às coletas"
+  },
+  "ultimo": {
+    "versiculo": 24,
+    "trecho": "em Jesus Cristo. Amém."
+  },
+  "recorte_sha256": "2a9c6c443284bd828ab53f0ccda69874ed7235a43f2da0a031afecd872ab1be0",
+  "observacao": "A página 449 traz o fim do capítulo 15. A epístola termina na página 452, com os rodapés (4) a (6).",
+  "ocr_sha256": "4f3230d1be6577c8dd058da34419c962a04f6d925dc9fc967f4a146efae9eb8d"
+}

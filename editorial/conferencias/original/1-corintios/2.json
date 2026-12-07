@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "nt-04.pdf",
+      "paginas": [
+        36,
+        41
+      ],
+      "sha256": "5bafd42f94407ebccea498ea1758a3ec9f1fedfd91ba356475e3511d57734a5d"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "E eu, quando fui ter comvosco"
+  },
+  "ultimo": {
+    "versiculo": 16,
+    "trecho": "a mente de Christo."
+  },
+  "recorte_sha256": "2ffad6afc29f0952dc754ce47a6719d0f5ea77c351afe2c70716eda25c6af218",
+  "observacao": "A p. 41 traz o final de 2:15, o v. 16 e, sob o início do capítulo III, as notas finais do II. Duas leituras do sumário, dos versículos, das chamadas e dos rodapés no tomo IV. Em 2:15, as lacunas com leituras conjecturais estão documentadas no cartão original-1-corintios-2-15 e na fotografia da linha.",
+  "ocr_sha256": "488b60c48258433637f5f123973768d26ee7bba7226e552bc1128e299eeaf2a0"
+}

@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-12.pdf",
+      "paginas": [
+        34,
+        38
+      ],
+      "sha256": "c65ff1f969fba3477f9f1ce07cacb7ab5c6ea9f572775fd01166b5539422db45"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Oxalá que suportasseis"
+  },
+  "ultimo": {
+    "versiculo": 33,
+    "trecho": "e assim escapei das suas mãos."
+  },
+  "recorte_sha256": "e6a11232137e3a4c32fd3646fb03152eb2cddb43105fe6e94534d071cfac9211",
+  "observacao": "A p. 38 encerra 11:33 e as notas (9) e (10), e traz 12:1.",
+  "ocr_sha256": "57aec6762b68b6e04b5b1b7395f65714ca2edbaab537cf34c439835fcb33ab23"
+}

@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "nt-04.pdf",
+      "paginas": [
+        229,
+        235
+      ],
+      "sha256": "5bafd42f94407ebccea498ea1758a3ec9f1fedfd91ba356475e3511d57734a5d"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Se importa que alguem se glorie"
+  },
+  "ultimo": {
+    "versiculo": 21,
+    "trecho": "e deshonestidade, que commettêrão."
+  },
+  "recorte_sha256": "8e19a0ea488816e049ba327388246cab7c15b5a27f27691a45a107a358a501ff",
+  "observacao": "O sumário está na p. 229 e o primeiro versículo na p. 230. O capítulo XIII começa na p. 235. Restituições conjecturais com fotografia no rodapé: 12:7 (b), «valero[s]amente» (p. 232), 12:9 (c), «n[o]s» (p. 232).",
+  "ocr_sha256": "74f9820e53d5634a6e7f08531827138457474d60c730e15956375963af020f85"
+}

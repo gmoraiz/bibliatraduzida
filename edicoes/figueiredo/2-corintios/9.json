@@ -1,6 +1,6 @@
 {
   "num": 9,
-  "sumario": "Instruções sobre o modo de dar a esmola. Que ela se deve dar com alegria. Que não devemos recear que fiquemos pobres. Diversos frutos da esmola.",
+  "sumario": "INSTRUÇÕES SÔBRE O MODO DE DAR A ESMOLA. QUE ELA SE DEVE DAR COM ALEGRIA. QUE NÃO DEVEMOS RECEAR QUE FIQUEMOS POBRES. DIVERSOS FRUTOS DA ESMOLA.",
   "versiculos": [
     {
       "n": 1,
@@ -24,13 +24,11 @@
     },
     {
       "n": 6,
-      "texto": "E digo isto: Que aquêle que semeia pouco também segará pouco: E que aquêle que semeia em abundância, também segará em abundância.",
-      "nota": "fn9_1"
+      "texto": "E digo isto: Que aquêle que semeia pouco também segará pouco: E que aquêle que semeia em abundância, também segará em abundância. <sup data-nota=\"fn9_1\">(1)</sup>"
     },
     {
       "n": 7,
-      "texto": "Cada um como propôs o seu coração, não com tristeza, nem como por fôrça: Porque Deus ama ao que dá com alegria.",
-      "nota": "fn9_2"
+      "texto": "Cada um como propôs o seu coração, não com tristeza, nem como por fôrça: Porque Deus ama ao que dá com alegria. <sup data-nota=\"fn9_2\">(2)</sup>"
     },
     {
       "n": 8,
@@ -50,7 +48,7 @@
     },
     {
       "n": 12,
-      "texto": "Porque a administração desta oferenda não sòmente supre o que aos Santos falta, senão que abunda também em muitas ações de graças ao Senhor,"
+      "texto": "Porque a administração desta oferenda não sòmente supre o que aos Santos falta, senão que abunda também em muitas ações de graças ao Senhor;"
     },
     {
       "n": 13,
@@ -67,12 +65,12 @@
   ],
   "notas": {
     "fn9_1": {
-      "rotulo": "QUE AQUÊLE QUE SEMEIA POUCO",
+      "rotulo": "(1) QUE AQUÊLE QUE SEMEIA POUCO",
       "texto": "Êste texto destrói duas heresias: a de Joviniano, que ensinava que a glória dos Santos havia de ser igual para todos, e a dos modernos sectários, que negam as nossas boas obras à razão de merecimentos. — Éstio."
     },
     "fn9_2": {
-      "rotulo": "PORQUE DEUS AMA",
-      "texto": "Se deste o pão com tristeza, perdeste o pão e perdeste o merecimento. S. Agostinho sobre o Sl 42."
+      "rotulo": "(2) PORQUE DEUS AMA",
+      "texto": "Se deste o pão com tristeza, perdeste o pão e perdeste o merecimento. S. Agostinho sobre o <strong>Sl 42.</strong>"
     }
   }
 }

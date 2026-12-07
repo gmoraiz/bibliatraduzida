@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-12.pdf",
+      "paginas": [
+        7,
+        10
+      ],
+      "sha256": "c65ff1f969fba3477f9f1ce07cacb7ab5c6ea9f572775fd01166b5539422db45"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Paulo, Apóstolo de Jesus Cristo"
+  },
+  "ultimo": {
+    "versiculo": 23,
+    "trecho": "Pois pela fé estais em pé."
+  },
+  "recorte_sha256": "d0056bd83648053990772ceb456990d697586e6ea91109c8427996f988c0aa81",
+  "observacao": "A introdução termina na página 6. Na página 10 terminam 1:19 e o capítulo 1, começa o capítulo 2 e estão as notas (3) e (4) do capítulo 1.",
+  "ocr_sha256": "0239c1f15511e437a714ffbe7445e70b81f85f2689ace5eeed8dca088a9794e3"
+}

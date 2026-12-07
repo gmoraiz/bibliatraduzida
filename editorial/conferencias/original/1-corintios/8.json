@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "nt-04.pdf",
+      "paginas": [
+        91,
+        95
+      ],
+      "sha256": "5bafd42f94407ebccea498ea1758a3ec9f1fedfd91ba356475e3511d57734a5d"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "No tocante porém ás cousas"
+  },
+  "ultimo": {
+    "versiculo": 13,
+    "trecho": "a meu irmão."
+  },
+  "recorte_sha256": "19cf1648c80d66d2275f80687452a350726a069ee9959ce7f91b5b0fa02407a8",
+  "observacao": "A p. 91 contém ainda o fim do capítulo VII. A p. 95 contém os vv. 11–13, seus dois rodapés e o início do sumário do capítulo IX. Duas leituras do sumário, dos versículos, das chamadas e dos rodapés no tomo IV. O fecho da chamada (d) em 8:5 tem forma de vírgula na página 92.",
+  "ocr_sha256": "c0b519bd62bf0dc045fe8504f920c3b5ad8174aeb486c3a7fbe2578f8eb10e58"
+}

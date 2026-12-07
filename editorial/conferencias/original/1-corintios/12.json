@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "nt-04.pdf",
+      "paginas": [
+        125,
+        131
+      ],
+      "sha256": "5bafd42f94407ebccea498ea1758a3ec9f1fedfd91ba356475e3511d57734a5d"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "E Sobre os dons espirituaes"
+  },
+  "ultimo": {
+    "versiculo": 31,
+    "trecho": "outro caminho mais excellente."
+  },
+  "recorte_sha256": "886fb90fd31f4c1a482bc44ef4b877906120fd9db2a742ad228dd19cc7a417eb",
+  "observacao": "A página 131 traz o fim de 12:31, a continuação da nota do capítulo 12 e o sumário de 13.",
+  "ocr_sha256": "0744c582d44fd36760a619e81ee9af4253b2f2b360e86305703c1c5a33656aa1"
+}

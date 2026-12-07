@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "nt-04.pdf",
+      "paginas": [
+        113,
+        124
+      ],
+      "sha256": "5bafd42f94407ebccea498ea1758a3ec9f1fedfd91ba356475e3511d57734a5d"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Sede meus imitadores"
+  },
+  "ultimo": {
+    "versiculo": 34,
+    "trecho": "as ordenarei quando for."
+  },
+  "recorte_sha256": "2110a96bc75c325687c44581c9f4ae7ffb9520fe8986d119c15e12c761bfccb8",
+  "observacao": "A página 113 traz o final do capítulo 10 e a continuação do seu rodapé. O capítulo 11 termina, com a nota (n), na 124. Em 11:28, p. física 123, “Examin[e]-se” conserva uma letra conjectural; fotografia e fundamento em original-1-corintios-11-28.",
+  "ocr_sha256": "58a4e533567679b3a9599b77bfb50ff92c4e2eea6514a76a986a842178f8dbda"
+}

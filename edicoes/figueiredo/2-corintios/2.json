@@ -1,6 +1,6 @@
 {
   "num": 2,
-  "sumario": "Com receio de que não se afligissem os fiéis desta Igreja, não foi Paulo a Corinto. Perdoa ao incestuoso. Deseja que volte Tito, por saber novas dêles. Frutos que Paulo colheu. Alguns todavia mudaram o cheiro de vida em cheiro de morte. Êstes são os falsos doutores.",
+  "sumario": "COM RECEIO DE QUE NÃO SE AFLIGISSEM OS FIÉIS DESTA IGREJA, NÃO FOI PAULO A CORINTO. PERDOA AO INCESTUOSO. DESEJA QUE VOLTE TITO, POR SABER NOVAS DELES. FRUTOS QUE PAULO COLHEU. ALGUNS TODAVIA MUDARAM O CHEIRO DE VIDA EM CHEIRO DE MORTE. ÊSTES SÃO OS FALSOS DOUTORES.",
   "versiculos": [
     {
       "n": 1,
@@ -40,8 +40,7 @@
     },
     {
       "n": 10,
-      "texto": "E ao que perdoastes em alguma coisa, também eu: Pois eu também a indulgência de que usei, se de alguma tenho usado, foi por amor de vós em pessoa de Cristo.",
-      "nota": "fn2_1"
+      "texto": "E ao que perdoastes em alguma coisa, também eu: Pois eu também a indulgência de que usei, se de alguma tenho usado, foi por amor de vós em pessoa de Cristo. <sup data-nota=\"fn2_1\">(1)</sup>"
     },
     {
       "n": 11,
@@ -74,7 +73,7 @@
   ],
   "notas": {
     "fn2_1": {
-      "rotulo": "EM PESSOA DE CRISTO",
+      "rotulo": "(1) EM PESSOA DE CRISTO",
       "texto": "Quer dizer, em nome e pela autoridade de Jesus Cristo, cuja pessoa fazem os prelados eclesiásticos no infligir ou absolver das censuras, conforme o dito do mesmo Senhor por Mt 18, 18: \"Tudo o que vós atardes sôbre a terra, será também atado no Céu, e tudo o que vós desatardes sôbre a terra, será também desatado no Céu\"."
     }
   }

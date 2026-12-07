@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-12.pdf",
+      "paginas": [
+        41,
+        43
+      ],
+      "sha256": "c65ff1f969fba3477f9f1ce07cacb7ab5c6ea9f572775fd01166b5539422db45"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Eu me disponho a vos ir ver"
+  },
+  "ultimo": {
+    "versiculo": 13,
+    "trecho": "seja com todos vós. Amém."
+  },
+  "recorte_sha256": "49d08d060cd920815a42b1b80c2201af373b01a2feefafe18ca6135a94ed5855",
+  "observacao": "A p. 41 traz também 12:17–21. A nota (1) termina na p. 42. A doxologia encerra a epístola na p. 43. Em 13:5, «conhecei[s]» traz uma restituição conjectural documentada na nota editorial.",
+  "ocr_sha256": "17476d949640ca33a23f120557633cb8332d8b847f820780d6e76183ce0d0408"
+}

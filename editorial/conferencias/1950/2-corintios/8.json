@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-12.pdf",
+      "paginas": [
+        25,
+        28
+      ],
+      "sha256": "c65ff1f969fba3477f9f1ce07cacb7ab5c6ea9f572775fd01166b5539422db45"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Assim mesmo vos fazemos saber"
+  },
+  "ultimo": {
+    "versiculo": 24,
+    "trecho": "e de que sois a nossa glória."
+  },
+  "recorte_sha256": "4c469e066eec9c50c73bf60d460ec11b635ff1ddfea33f9ff941929fc907bba8",
+  "observacao": "A p. 25 encerra 7:16 e a nota do capítulo anterior. A nota (1) de 8:10 continua na p. 27. A p. 28 também traz 9:1.",
+  "ocr_sha256": "020e78af9b870ed035b7f0895a4d6d400523f0d70e523536b127114a616f8201"
+}

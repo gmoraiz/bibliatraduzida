@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "nt-04.pdf",
+      "paginas": [
+        205,
+        211
+      ],
+      "sha256": "5bafd42f94407ebccea498ea1758a3ec9f1fedfd91ba356475e3511d57734a5d"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Assim mesmo, vos fazemos"
+  },
+  "ultimo": {
+    "versiculo": 24,
+    "trecho": "e de que sois a nossa gloria."
+  },
+  "recorte_sha256": "452f2d45eeb91eccf6eb8e6a7c22b1f69b189ab268ab713c04018bcbd90e72be",
+  "observacao": "A p. 205 encerra o capítulo VII. A p. 211 traz 8:23–24, o fim da nota (f), a nota (g) e o início do capítulo IX. Restituições conjecturais com fotografia no rodapé: 8:14 (b), «se[c]ulo» (p. 208).",
+  "ocr_sha256": "93251566d1b32afbac5f7c5df909a4607778a2a631fcd65652ca92dd7d0f9540"
+}

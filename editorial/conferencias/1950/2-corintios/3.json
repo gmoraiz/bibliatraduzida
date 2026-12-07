@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-12.pdf",
+      "paginas": [
+        13,
+        15
+      ],
+      "sha256": "c65ff1f969fba3477f9f1ce07cacb7ab5c6ea9f572775fd01166b5539422db45"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Começamos de novo a louvar-nos"
+  },
+  "ultimo": {
+    "versiculo": 18,
+    "trecho": "como pelo Espírito do Senhor."
+  },
+  "recorte_sha256": "3d8e7592892185e6f2b71296fe1259e392d74f1e4a4822b0c24d8ef3c315840f",
+  "observacao": "A página 15 contém o começo do capítulo 4 e a nota (2) de 3:17.",
+  "ocr_sha256": "48d293a5ff7362b777a8e3af7d5ca4087f41f614f5537fad65d328931a9b2c51"
+}

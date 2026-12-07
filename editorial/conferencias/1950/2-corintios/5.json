@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-12.pdf",
+      "paginas": [
+        18,
+        20
+      ],
+      "sha256": "c65ff1f969fba3477f9f1ce07cacb7ab5c6ea9f572775fd01166b5539422db45"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Porque sabemos que se a nossa casa terrestre"
+  },
+  "ultimo": {
+    "versiculo": 21,
+    "trecho": "feitos justiça de Deus nele."
+  },
+  "recorte_sha256": "93c79fbd5694346331281caf197908d66283dedcce47da21d61091cb1f7c1afe",
+  "observacao": "Páginas exclusivas do capítulo 5. As notas (1)–(3) estão na página 18 e a (4) na 19. O início da nota (2), na página 18, traz «Ali' Gosa Interneal».",
+  "ocr_sha256": "0b4b375512879d20e65a159af5974d2ff7b936ef524fd557cd771d0870028bde"
+}

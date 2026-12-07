@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "nt-04.pdf",
+      "paginas": [
+        105,
+        113
+      ],
+      "sha256": "5bafd42f94407ebccea498ea1758a3ec9f1fedfd91ba356475e3511d57734a5d"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Porque não quero, irmãos"
+  },
+  "ultimo": {
+    "versiculo": 33,
+    "trecho": "para que sejão salvos."
+  },
+  "recorte_sha256": "a86cdce32a9fe3dfb18a086558223095388b4942241c13d6ede620efbde2b44b",
+  "observacao": "A página 105 traz a continuação da nota (r) de 9:27. Na 113 terminam 10:33 e a nota do capítulo 10, e começa o capítulo 11.",
+  "ocr_sha256": "b0d44ed61cb18e7b5f68620f61c58b84a2f282500848b7c38b98b78481e3ed07"
+}

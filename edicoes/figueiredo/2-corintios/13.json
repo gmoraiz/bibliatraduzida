@@ -1,11 +1,10 @@
 {
   "num": 13,
-  "sumario": "Ameaça Paulo os que pecaram. Diz que executará nêles o poder, que tem de Jesus Cristo. Exorta-os à paz, e sauda-os.",
+  "sumario": "AMEAÇA PAULO OS QUE PECARAM. DIZ QUE EXECUTARÁ NÊLES O PODER, QUE TEM DE JESUS CRISTO. EXORTA-OS À PAZ, E SAUDA-OS.",
   "versiculos": [
     {
       "n": 1,
-      "texto": "Eu me disponho a vos ir ver pela terceira vez. Na bôca de duas, ou três testemunhas estará tôda a palavra.",
-      "nota": "fn13_1"
+      "texto": "Eu me disponho a vos ir ver pela terceira vez. Na bôca de duas, ou três testemunhas estará tôda a palavra. <sup data-nota=\"fn13_1\">(1)</sup>"
     },
     {
       "n": 2,
@@ -13,8 +12,7 @@
     },
     {
       "n": 3,
-      "texto": "Porventura buscais prova daquele que fala em mim, Cristo, o qual não é fraco em vós, mas sim poderoso em vós?",
-      "nota": "fn13_2"
+      "texto": "Porventura buscais prova daquele que fala em mim, Cristo, o qual não é fraco em vós, mas sim poderoso em vós? <sup data-nota=\"fn13_2\">(2)</sup>"
     },
     {
       "n": 4,
@@ -22,7 +20,7 @@
     },
     {
       "n": 5,
-      "texto": "Examinai-vos a vós mesmos, se estais firmes na fé: Provai-vos a vós mesmos. Acaso não vos conheceis a vós mesmos, que Jesus Cristo está em vós? Se é que porventura não sois reprovados."
+      "texto": "Examinai-vos a vós mesmos, se estais firmes na fé: Provai-vos a vós mesmos. Acaso não vos conhecei[s]<sup data-nota=\"ed13_5\">[ed.]</sup> a vós mesmos, que Jesus Cristo está em vós? Se é que porventura não sois reprovados."
     },
     {
       "n": 6,
@@ -46,7 +44,7 @@
     },
     {
       "n": 11,
-      "texto": "Quanto ao mais, irmãos, alegrai-vos, sede perfeitos, admoestai-vos, senti uma e a mesma coisa, tende paz, e o Deus da paz e da dileção será convosco."
+      "texto": "Quanto ao mais, irmãos, alegrai-vos, sêde perfeitos, admoestai-vos, senti uma e a mesma coisa, tende paz, e o Deus da paz e da dileção será convosco."
     },
     {
       "n": 12,
@@ -59,12 +57,30 @@
   ],
   "notas": {
     "fn13_1": {
-      "rotulo": "NA BOCA",
-      "texto": "É um preceito judicial do Deuteronômio 19, 15. o qual alegou o Apóstolo, ou para significar aos Coríntios, que os havia de julgar, não precipitadamente, mas conforme o prescrevia a lei de Deus, que era valendo-se de duas, ou três testemunhas, ou porque debaixo da alusão das duas, ou três testemunhas, que a lei do Deuteronômio requeria nos juízos quis significar a sua segunda, ou terceira vinda a Corinto, como quem só falava de pecados notórios, que para se castigarem não necessitavam de mais depoimentos, que os da sua publicidade. Êste segundo sentido, que é o dos expositores gregos, parece o mais provável, e o mais conforme o contexto que se segue."
+      "rotulo": "(1) NA BÔCA",
+      "texto": "É um preceito judicial do <strong>Deuteronômio 19, 15.</strong> O qual alegou o Apóstolo, ou para significar aos Coríntios, que os havia de julgar, não precipitadamente, mas conforme o prescrevia a lei de Deus, que era valendo-se de duas, ou três testemunhas, ou porque debaixo da ilusão das duas, ou três testemunhas, que a lei do Deuteronômio requeria nos juízos quis significar a sua segunda, ou terceira vinda a Corinto, como quem só falava de pecados notórios, que para se castigarem não necessitavam de mais depoimentos, que os da sua publicidade. Êste segundo sentido, que é o dos expositores gregos, parece o mais provável, e o mais conforme o contexto que se segue."
     },
     "fn13_2": {
-      "rotulo": "MAS SIM PODEROSO EM VÓS",
+      "rotulo": "(2) MAS SIM PODEROSO EM VÓS",
       "texto": "Não só pelos seus estupendos milagres, mas também pelos seus espantosos castigos, quais constam da primeira Epístola. — Éstio."
+    },
+    "ed13_5": {
+      "rotulo": "Nota editorial",
+      "texto": "A letra final de «conhecei[s]» é conjectural.",
+      "correcoes": [
+        {
+          "imagem": "/edicoes/figueiredo/2-corintios/13-5-conheceis.png",
+          "descricao": "Linha do exemplar com a falha em «conhecei[s]» e as palavras vizinhas.",
+          "local": "Edição de 1950, volume XII, página física 42, 2 Coríntios 13:5.",
+          "pdf": "/edicoes/figueiredo/2-corintios/13.pdf#page=2",
+          "explicacao": "Depois de «conhecei» há um ponto de tinta antes de «a». A original traz «vos conheceis a vós mesmos» na mesma passagem.",
+          "sugestao": "s",
+          "fonte": {
+            "titulo": "Tomo IV da original, página física 237, 2 Coríntios 13:5.",
+            "url": "/edicoes/figueiredo-original/2-corintios/13.pdf#page=3"
+          }
+        }
+      ]
     }
   }
 }

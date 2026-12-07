@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "nt-04.pdf",
+      "paginas": [
+        179,
+        183
+      ],
+      "sha256": "5bafd42f94407ebccea498ea1758a3ec9f1fedfd91ba356475e3511d57734a5d"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Começâmos"
+  },
+  "ultimo": {
+    "versiculo": 18,
+    "trecho": "como pelo Espirito do Senhor."
+  },
+  "recorte_sha256": "5cfd8b3a872f4d79ac89ccac675db310e0f40141812336d97d99ec9a51362339",
+  "observacao": "A página 183 contém o fim de 3:18, o início de 4 e parte da nota (d) de 3:18. O restante dessa nota está na p. 184 do tomo IV.",
+  "ocr_sha256": "ca693bd41e8cb44b7d32be12863f8582b371f8c14172b1cec0dcc7f9d54b8506"
+}

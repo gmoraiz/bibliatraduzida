@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "nt-04.pdf",
+      "paginas": [
+        168,
+        174
+      ],
+      "sha256": "5bafd42f94407ebccea498ea1758a3ec9f1fedfd91ba356475e3511d57734a5d"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Paulo Apostolo de Jesu Christo"
+  },
+  "ultimo": {
+    "versiculo": 23,
+    "trecho": "pois pela fé estais em pé."
+  },
+  "recorte_sha256": "bb17e37ac859bd5323cbe806389fd033720316c72f093d084929a4345fcb0185",
+  "observacao": "O título da segunda Epístola aparece na p. 168 após o fim da primeira na p. 167. A nota (g) termina na 174. Em 1:1, a fotografia da p. 168 documenta a falha em «De[o]s»; a letra entre colchetes é conjectural. Em 1:8, nota (d), a fotografia da p. 171 documenta a falha em «prefe[r]e»; a letra entre colchetes é conjectural.",
+  "ocr_sha256": "b5adc0bdc015c1bd251f89cbd872988a8d82692e636d1729cd0386ba56c949d8"
+}

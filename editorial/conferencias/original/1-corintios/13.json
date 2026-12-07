@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "nt-04.pdf",
+      "paginas": [
+        131,
+        135
+      ],
+      "sha256": "5bafd42f94407ebccea498ea1758a3ec9f1fedfd91ba356475e3511d57734a5d"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Se eu fallar as linguas dos homens"
+  },
+  "ultimo": {
+    "versiculo": 13,
+    "trecho": "a maior dellas he a Caridade."
+  },
+  "recorte_sha256": "53f96e5f817fa101b0e9b4b4b31c398ff44d6ab992169c92e10c0a22f4ed9435",
+  "observacao": "Na página 131, após 12:31, começa o sumário de 13. O rodapé da 131 pertence ao capítulo 12. A nota (b) de 13:2 continua na 133. A página 135 traz ainda o sumário do capítulo 14.",
+  "ocr_sha256": "f0e6f6ced8eb9d43475c533df73ba8bd6c88e9135d1bc3300f876cc2c7f4ffd1"
+}

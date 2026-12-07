@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "nt-04.pdf",
+      "paginas": [
+        215,
+        221
+      ],
+      "sha256": "5bafd42f94407ebccea498ea1758a3ec9f1fedfd91ba356475e3511d57734a5d"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Mas eu mesmo Paulo vos rogo"
+  },
+  "ultimo": {
+    "versiculo": 18,
+    "trecho": "a quem Deos recommenda."
+  },
+  "recorte_sha256": "50f388788a8532063f74e353a5f835378680400293c90cf9aaef1df5ef45e05b",
+  "observacao": "Abertura compartilhada com 9:14–15. As últimas palavras de 10:18 estão na p. 221, antes do capítulo XI.",
+  "ocr_sha256": "217ff096d2f781f62e990b44e6784b0d75ff0ba56448f377199fd6c082ba2241"
+}

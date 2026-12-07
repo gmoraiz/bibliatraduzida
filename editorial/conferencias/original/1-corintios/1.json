@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "nt-04.pdf",
+      "paginas": [
+        29,
+        35
+      ],
+      "sha256": "5bafd42f94407ebccea498ea1758a3ec9f1fedfd91ba356475e3511d57734a5d"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Paulo chamado Apostolo"
+  },
+  "ultimo": {
+    "versiculo": 31,
+    "trecho": "glorie-se no Senhor."
+  },
+  "recorte_sha256": "08c516f819edde934b56a7992925aa569e8e64e77555e9524c2f22019306a39d",
+  "observacao": "O texto começa na primeira página numerada do tomo. A nota (a) de 1:1 continua na p. 30 e a nota (d) de 1:11 na p. 32. Duas leituras do sumário, dos versículos, das chamadas e dos rodapés no tomo IV.",
+  "ocr_sha256": "5b4cbf19952ec21bd94940a97002eb410ba065f685f2241b9a232553dd937243"
+}

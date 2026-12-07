@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "nt-04.pdf",
+      "paginas": [
+        54,
+        60
+      ],
+      "sha256": "5bafd42f94407ebccea498ea1758a3ec9f1fedfd91ba356475e3511d57734a5d"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "He fama constante, que entre vós"
+  },
+  "ultimo": {
+    "versiculo": 13,
+    "trecho": "a esse iniquo."
+  },
+  "recorte_sha256": "8e8643d00315e01dd28121e6cc775549b45eb6accfe0e07b3b3b6f319aa86273",
+  "observacao": "A p. 54, ausente do recorte anterior, contém o sumário e o começo de 5:1. A p. 60 contém 5:12–13 e o capítulo VI. Duas leituras do sumário, dos versículos, das chamadas e dos rodapés no tomo IV. Em 5:10, as lacunas com leituras conjecturais estão documentadas no cartão original-1-corintios-5-10 e na fotografia da linha. Em 5:12, as lacunas com leituras conjecturais estão documentadas no cartão original-1-corintios-5-12 e na fotografia da linha. A chamada (h) do versículo 11 aparece na página 58 com o fecho em forma de vírgula.",
+  "ocr_sha256": "f114039c8744e9e2ada7b8e5db4aaaf809b502d737e1c5cb414b2ca15da6e121"
+}

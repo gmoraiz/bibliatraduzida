@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "nt-04.pdf",
+      "paginas": [
+        73,
+        91
+      ],
+      "sha256": "5bafd42f94407ebccea498ea1758a3ec9f1fedfd91ba356475e3511d57734a5d"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Pelo que pertence porém ás cousas"
+  },
+  "ultimo": {
+    "versiculo": 40,
+    "trecho": "o espirito de Deos."
+  },
+  "recorte_sha256": "4c18d614cb31de2670f69914d14860bb1d305b91831dfda17fbed807575e6bf7",
+  "observacao": "A p. 91 traz 7:39–40 e a nota (r), seguida da nota (a) do capítulo VIII. Duas leituras do sumário, dos versículos, das chamadas e dos rodapés no tomo IV. Em 7:21, as lacunas com leituras conjecturais estão documentadas no cartão original-1-corintios-7-21 e na fotografia da linha. O rodapé (i) de 7:15 continua pelas páginas físicas 79 a 84.",
+  "ocr_sha256": "83b5275919a8cf12dee19aa9ec9453e57be5e4aaaeaf3dceb47df578f651b095"
+}

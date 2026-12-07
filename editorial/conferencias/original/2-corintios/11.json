@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "nt-04.pdf",
+      "paginas": [
+        221,
+        229
+      ],
+      "sha256": "5bafd42f94407ebccea498ea1758a3ec9f1fedfd91ba356475e3511d57734a5d"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Oxalá que supportasseis"
+  },
+  "ultimo": {
+    "versiculo": 33,
+    "trecho": "e assim escapei das suas mãos."
+  },
+  "recorte_sha256": "5fd7a27f451b700b71c32d1199a50cec9c0fa1dce113492e3269574109f825cc",
+  "observacao": "O início segue 10:18 na p. 221. O sumário do capítulo XII está na p. 229.",
+  "ocr_sha256": "032b26bd7e014d72c3038c59a67c52d11703f000c4dc07ede74394fb48829632"
+}

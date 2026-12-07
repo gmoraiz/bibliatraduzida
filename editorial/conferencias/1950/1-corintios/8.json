@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-11.pdf",
+      "paginas": [
+        415,
+        417
+      ],
+      "sha256": "e5df3481d8f4a65acb5ae136b424fdef0505395d7c046b94c5009c7094331bba"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "No tocante porém às coisas"
+  },
+  "ultimo": {
+    "versiculo": 13,
+    "trecho": "a meu irmão. (6)"
+  },
+  "recorte_sha256": "a814f9af3782bd353a485d0f2f4a90d839d9c9450870db65b125584e6c1a7eda",
+  "observacao": "As páginas 415 e 417 são compartilhadas com 7 e 9. O rodapé (6) em 417 acompanha 8:13. O rodapé (1) na mesma página é de 9:1. Duas leituras do sumário, dos versículos e dos rodapés no volume XI.",
+  "ocr_sha256": "28d6c004c13c1605928fbc149051909b0d6b999cba13279007adf9a38ac7a2d6"
+}

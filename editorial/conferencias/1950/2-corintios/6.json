@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-12.pdf",
+      "paginas": [
+        21,
+        23
+      ],
+      "sha256": "c65ff1f969fba3477f9f1ce07cacb7ab5c6ea9f572775fd01166b5539422db45"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "E assim nós como coadjutores"
+  },
+  "ultimo": {
+    "versiculo": 18,
+    "trecho": "diz o Senhor Todo Poderoso."
+  },
+  "recorte_sha256": "4bf6c642f2560f3a37c86dc896b163fcb24d33515d2ce50aac66b154dbca056e",
+  "observacao": "A página 23 completa 6:16 e contém o começo do capítulo 7.",
+  "ocr_sha256": "2f92aadf49f28103704cfa5e34921ee81e3d623b4c7698403383581bd6fa2ff7"
+}

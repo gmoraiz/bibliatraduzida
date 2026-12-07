@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-11.pdf",
+      "paginas": [
+        441,
+        449
+      ],
+      "sha256": "e5df3481d8f4a65acb5ae136b424fdef0505395d7c046b94c5009c7094331bba"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Ponho-vos pois presente, irmãos"
+  },
+  "ultimo": {
+    "versiculo": 58,
+    "trecho": "o vosso trabalho não é vão no Senhor."
+  },
+  "recorte_sha256": "e2b105ecd0dd37fba0852d86df447a1831c814181138178787a8b18121bd6d8f",
+  "observacao": "A página 441 traz o fim do capítulo 14. A página 449 traz também o começo do capítulo 16.",
+  "ocr_sha256": "bd04245ad10bfc1b6100d042e90951d85ffd60b4065d0cfca4d4321763248a82"
+}

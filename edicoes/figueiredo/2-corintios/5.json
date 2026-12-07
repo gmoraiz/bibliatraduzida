@@ -1,11 +1,10 @@
 {
   "num": 5,
-  "sumario": "A esperança da glória faz que os Apóstolos desejem ver-se livres das prisões do corpo. Entretanto êles se esforçam por agradar a Jesus Cristo, como a seu Juiz. Tudo por Jesus Cristo se fêz novo. Os Apóstolos são seus Embaixadores. Deus fala, exorta e perdoa por êles.",
+  "sumario": "A ESPERANÇA DA GLÓRIA FAZ QUE OS APÓSTOLOS DESEJEM VER-SE LIVRES DAS PRISÕES DO CORPO. ENTRETANTO ÊLES SE ESFORÇAM POR AGRADAR A JESUS CRISTO. COMO A SEU JUIZ. TUDO POR JESUS CRISTO SE FEZ NOVO. OS APÓSTOLOS SÃO SEUS EMBAIXADORES. DEUS FALA, EXORTA E PERDOA POR ÊLES.",
   "versiculos": [
     {
       "n": 1,
-      "texto": "Porque sabemos que se a nossa casa terrestre desta morada fôr desfeita, temos de Deus um edifício, casa não feita por mãos humanas, que durará sempre nos Céus.",
-      "nota": "fn5_1"
+      "texto": "Porque sabemos que se a nossa casa terrestre desta morada fôr desfeita, temos de Deus um edifício. casa não feita por mãos humanas. que durará sempre nos Céus. <sup data-nota=\"fn5_1\">(1)</sup>"
     },
     {
       "n": 2,
@@ -13,13 +12,11 @@
     },
     {
       "n": 3,
-      "texto": "se todavia formos achados vestidos e não nus.",
-      "nota": "fn5_2"
+      "texto": "se todavia formos achados vestidos e não nus. <sup data-nota=\"fn5_2\">(2)</sup>"
     },
     {
       "n": 4,
-      "texto": "Porque também os que estamos neste tabernáculo, gememos carregados. Não que desejemos ser despojados dêle, mas sim ser revestidos por cima, de sorte que o que há em nós de mortal, seja absorvido pela vida.",
-      "nota": "fn5_3"
+      "texto": "Porque também os que estamos neste tabernáculo, gememos carregados. Não que desejemos ser despojados dêle, mas sim ser revestidos por cima, de sorte que o que há em nós de mortal, seja absorvido pela vida. <sup data-nota=\"fn5_3\">(3)</sup>"
     },
     {
       "n": 5,
@@ -47,8 +44,7 @@
     },
     {
       "n": 11,
-      "texto": "Certos pois do temor que se deve ao Senhor, persuadimos aos homens, mas a Deus estamos descobertos. E espero que também nós estejamos descobertos nas vossas consciências.",
-      "nota": "fn5_4"
+      "texto": "Certos pois do temor que se deve ao Senhor, persuadimos aos homens, mas a Deus estamos descobertos. E espero que também nós estejamos descobertos nas vossas consciências. <sup data-nota=\"fn5_4\">(4)</sup>"
     },
     {
       "n": 12,
@@ -88,24 +84,24 @@
     },
     {
       "n": 21,
-      "texto": "Aquêle que não havia conhecido pecado o fêz pecado por nós, para que nós fôssemos feitos justiça de Deus nêle."
+      "texto": "Aquêle que não havia conhecido pecado o fêz pecado por nós, para que nós fôssemos feitos justiça de Deus nele."
     }
   ],
   "notas": {
     "fn5_1": {
-      "rotulo": "CASA NÃO FEITA",
-      "texto": "Esta casa no comum sentir dos santos Padres, será o corpo glorioso e imortal, que pela ressurreição será regenerado por Deus, e como criado de novo. - Éstio."
+      "rotulo": "(1) CASA NÃO FEITA",
+      "texto": "Esta casa no comum sentir dos santos Padres, será o corpo glorioso e imortal, que pela ressurreição será regenerado por Deus, e como criado de novo. — Éstio."
     },
     "fn5_2": {
-      "rotulo": "SE TODAVIA FORMOS ACHADOS VESTIDOS E NÃO NUS",
-      "texto": "[ilegível: possivelmente «Algum intérprete»] o expõe da vestidura, ou desnudez das obras. Porém Tertuliano no livro da Ressurreição da carne, entende falar o Apóstolo dos que na vinda do Senhor forem achados vestidos do seu corpo, isto é, vivos; e não forem achados nus do seu corpo, isto é, mortos. E isto é segundo o que o mesmo Apóstolo escrevera na primeira aos Coríntios, 15, 52, e mais claramente repete na segunda aos Tessalonicenses, 4, 16. Esta mesma inteligência abraçaram Caetano e Éstio, como mais provável. - Pereira."
+      "rotulo": "(2) SE TODAVIA FORMOS ACHADOS VESTIDOS E NÃO NUS",
+      "texto": "Ali' Gosa Interneal o expõe da vestidura, ou desnudez das obras. Porém Tertuliano no livro da Ressurreição da carne, entende falar o apóstolo dos que na vinda do Senhor forem achados vestidos do seu corpo, isto é, vivos; e não forem achados nus do seu corpo, isto é, mortos. E isto segundo o que o mesmo Apóstolo escrevera na primeira aos Coríntios, 15, 52, e mais claramente repete na segunda aos Tessalonicenses, 4, 16. Esta mesma inteligência abraçaram Caetano e Éstio, como mais provável. — Pereira."
     },
     "fn5_3": {
-      "rotulo": "SER DESPOJADOS DÊLE",
-      "texto": "Entende-se por impaciência, que tenhamos de lhe sofrer o pêso; (porque isso não seria de Santos) ou ser despojados dêle para sempre, porque isto seria desejar a destruição da natureza humana, que não pode subsistir sem um corpo. - Sacy."
+      "rotulo": "(3) SER DESPOJADOS DÊLE",
+      "texto": "Entende-se por impaciência, que tenhamos de lhe sofrer o pêso; (porque isso não seria de Santos) ou ser despojados dêle para sempre, porque isto seria desejar a destruição da natureza humana, que não pode subsistir sem um corpo. — Sacy."
     },
     "fn5_4": {
-      "rotulo": "CERTOS POIS DO TEMOR QUE SE DEVE AO SENHOR",
+      "rotulo": "(4) CERTOS POIS DO TEMOR QUE SE DEVE AO SENHOR",
       "texto": "Isto é, sabendo pois quanto o Senhor é para se temer, procurando persuadir aos homens a nossa inocência."
     }
   }

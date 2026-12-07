@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "nt-04.pdf",
+      "paginas": [
+        60,
+        72
+      ],
+      "sha256": "5bafd42f94407ebccea498ea1758a3ec9f1fedfd91ba356475e3511d57734a5d"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "(a) Atreve-se algum de vós"
+  },
+  "ultimo": {
+    "versiculo": 20,
+    "trecho": "no vosso corpo."
+  },
+  "recorte_sha256": "e19bdd90b2bb3e3e1744f7607f9e10355b3d7fd501cef06f39c8ed22e656140d",
+  "observacao": "A p. 60 contém também 5:12–13. A p. 72 termina o v. 15 e o seu rodapé e contém os vv. 16–20. Duas leituras do sumário, dos versículos, das chamadas e dos rodapés no tomo IV. Em 6:15, as lacunas com leituras conjecturais estão documentadas no cartão original-1-corintios-6-15 e na fotografia da linha.",
+  "ocr_sha256": "0eabd457ed15975bbe9b1950c0e7c7a5de6a746937159d3af6cba943bedbf339"
+}

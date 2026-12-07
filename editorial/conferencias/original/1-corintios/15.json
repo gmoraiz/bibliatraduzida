@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "nt-04.pdf",
+      "paginas": [
+        145,
+        162
+      ],
+      "sha256": "5bafd42f94407ebccea498ea1758a3ec9f1fedfd91ba356475e3511d57734a5d"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Ponho-vos pois presente"
+  },
+  "ultimo": {
+    "versiculo": 58,
+    "trecho": "o vosso trabalho não he vão no Senhor."
+  },
+  "recorte_sha256": "9a0a1a26b045b9de180188fab1e258b909d9136dfb678de0fbf214d4e3b1f5d9",
+  "observacao": "Na página 145 terminam o capítulo 14 e a sua nota (k). Na 162, seguem-se a 15:58 a abertura e a primeira nota do capítulo 16. Em 15:29, p. física 154, “b[a]ptismo” conserva uma letra conjectural; fotografia e fundamento em original-1-corintios-15-29.",
+  "ocr_sha256": "ed9103f5d2c0dfc9c93a2f00f8c89cbb6d3fe88ab75a749c20ac1e904b580b27"
+}

@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-11.pdf",
+      "paginas": [
+        426,
+        431
+      ],
+      "sha256": "e5df3481d8f4a65acb5ae136b424fdef0505395d7c046b94c5009c7094331bba"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Sêde meus imitadores"
+  },
+  "ultimo": {
+    "versiculo": 34,
+    "trecho": "eu as ordenarei quando fôr."
+  },
+  "recorte_sha256": "d9552c2d98419092b8cfe4d19e1455c8cd7c6ea55f4fd9a6186afa29c1ba0bc4",
+  "observacao": "A página 426 traz o fim do capítulo 10. A página 431 traz também o começo do capítulo 12. A nota do capítulo 11 iniciada na página 430 termina na 431.",
+  "ocr_sha256": "81d6ffba68879f33b732926891fd92003e98028b88498f860cb37f2e1b7ed704"
+}

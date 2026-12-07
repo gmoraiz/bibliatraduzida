@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-11.pdf",
+      "paginas": [
+        400,
+        403
+      ],
+      "sha256": "e5df3481d8f4a65acb5ae136b424fdef0505395d7c046b94c5009c7094331bba"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Os homens devem-nos considerar"
+  },
+  "ultimo": {
+    "versiculo": 21,
+    "trecho": "e espírito de mansidão?"
+  },
+  "recorte_sha256": "7ce2f5e3e9b8749d7b4d7184333156e3559d0eeb0fcd62627a1c835b603c86cd",
+  "observacao": "As duas páginas de extremidade são compartilhadas com os capítulos 3 e 5. O rodapé de 403 pertence a 5:4. Duas leituras do sumário, dos versículos e dos rodapés no volume XI.",
+  "ocr_sha256": "59ba10c0c2136233af934accc2e69198d339294aaed95335e1a8cb4f7b56692c"
+}

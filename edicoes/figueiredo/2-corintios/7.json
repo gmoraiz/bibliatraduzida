@@ -1,6 +1,6 @@
 {
   "num": 7,
-  "sumario": "Exorta o Apóstolo os Coríntios a pureza da alma e corpo. Testemunha-lhes o amor que lhes tem. Adoça-lhes a severidade com que êle se tinha havido com o incestuoso. Alegra-se da tristeza que lhes causou, por ser uma tristeza em Deus. Consola-se pelo bom gasalhado que fizeram a Tito e pelas boas novas que lhe trouxera dêles.",
+  "sumario": "EXORTA O APÓSTOLO OS CORÍNTIOS À PUREZA DA ALMA E CORPO. TESTEMUNHA-LHES O AMOR QUE LHES TÊM. ADOÇA-LHES A SEVERIDADE COM QUE ÊLE SE TINHA HAVIDO COM O INCESTUOSO. ALEGRA-SE DA TRISTEZA QUE LHES CAUSOU, POR SER UMA TRISTEZA EM DEUS. CONSOLA-SE PELO BOM GASALHADO QUE FIZERAM A TITO E PELAS BOAS NOVAS QUE LHE TROUXERA DÊLES.",
   "versiculos": [
     {
       "n": 1,
@@ -28,7 +28,7 @@
     },
     {
       "n": 7,
-      "texto": "E não somente com a sua chegada, mas também com a consolação que êle recebeu de vós, tendo-me o mesmo referido as extremosas saudades, que vós tendes de me ver, as vossas lágrimas, o vosso zêlo por mim, o que tudo fêz crescer a minha alegria."
+      "texto": "E não sòmente com a sua chegada, mas também com a consolação que êle recebeu de vós, tendo-me o mesmo referido as extremosas saudades, que vós tendes de me ver, as vossas lágrimas, o vosso zêlo por mim, o que tudo fêz crescer a minha alegria."
     },
     {
       "n": 8,
@@ -44,8 +44,7 @@
     },
     {
       "n": 11,
-      "texto": "Considerai pois quanto esta mesma tristeza, que sentistes segundo Deus, produziu em vós não só de vigilante cuidado: Mas também de apologia, de indignação, de temor, de saudade, de zêlo, de vingança; vós mostrastes em tudo que não tínheis culpa neste negócio.",
-      "nota": "fn7_1"
+      "texto": "Considerai pois quanto esta mesma tristeza, que sentistes segundo Deus, produziu em vós não só de vigilante cuidado: Mas também de apologia, de indignação, de temor, de saudade, de zêlo, de vingança; vós mostrastes em tudo que não tínheis culpa neste negócio. <sup data-nota=\"fn7_1\">(1)</sup>"
     },
     {
       "n": 12,
@@ -70,8 +69,8 @@
   ],
   "notas": {
     "fn7_1": {
-      "rotulo": "MAS TAMBÉM DE APOLOGIA",
-      "texto": "De apologia, com que vos defendestes e justificastes diante de Tito, de não terdes parte no crime alheio, antes o castigastes com severidade. De indignação, contra o Incestuoso. De temor, não tornasse a suceder entre vós semelhante maldade. De saudade, de me verdes. De zelo, em acudir pela minha pessoa, defendendo, e aprovando o meu procedimento. De vingança, em castigar o crime. E desta última palavra, de vingança, provam bem os teólogos católicos, ser a satisfação parte da penitência, enquanto por ela castiga o pecador em si mesmo o mal que fez. - Éstio."
+      "rotulo": "(1) MAS TAMBÉM DE APOLOGIA",
+      "texto": "De apologia, com que vos defendestes e justificastes diante de Tito, de não terdes parte no crime alheio, antes o castigastes com severidade. De indignação, contra o incestuoso. De temor, não tornasse a suceder entre vós semelhante maldade. De saudade, de me verdes. De zelo, em acudir pela minha pessoa, defendendo, e aprovando o meu procedimento. De vingança, em castigar o crime. E desta última palavra, de vingança, provam bem os teólogos católicos, ser a satisfação parte da penitência, enquanto por ela castiga o pecador em si mesmo o mal que fez. — Éstio."
     }
   }
 }

@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-12.pdf",
+      "paginas": [
+        10,
+        12
+      ],
+      "sha256": "c65ff1f969fba3477f9f1ce07cacb7ab5c6ea9f572775fd01166b5539422db45"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Eu porém assentei isto mesmo comigo"
+  },
+  "ultimo": {
+    "versiculo": 17,
+    "trecho": "e como da parte de Deus diante de Deus."
+  },
+  "recorte_sha256": "bb6b8e18afed275954e7df394d99c20498c5942408c6291c88874a0cfcfcf4e9",
+  "observacao": "A página 10 é compartilhada com o capítulo 1. A nota (1) começa na página 11 e termina na 12.",
+  "ocr_sha256": "e9cab2b2a16568ce1d42f8cf79c79ce5494e2bf14fd726aaad1e391eac65c262"
+}

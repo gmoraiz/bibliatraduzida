@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-12.pdf",
+      "paginas": [
+        30,
+        33
+      ],
+      "sha256": "c65ff1f969fba3477f9f1ce07cacb7ab5c6ea9f572775fd01166b5539422db45"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Mas eu mesmo Paulo vos rogo"
+  },
+  "ultimo": {
+    "versiculo": 18,
+    "trecho": "a quem Deus recomenda."
+  },
+  "recorte_sha256": "e30d2d65c3f5a8b21051f1d77c716987d3bc429ef02b67e9b3dc42d0150452c9",
+  "observacao": "10:1 atravessa as pp. 30–31. O capítulo 11 começa na p. 34.",
+  "ocr_sha256": "ac77be6aece848fb071b7b1743e7f8ed4ed4ce4c1207968f7fc4e3f48fdef165"
+}

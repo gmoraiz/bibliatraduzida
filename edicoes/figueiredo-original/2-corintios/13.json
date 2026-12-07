@@ -1,0 +1,90 @@
+{
+  "num": 13,
+  "sumario": "<em>Ameaça Paulo os que peccárão. Diz que executará nelles o poder, que tem de Jesu Christo. Exhorta-os á paz, e sauda-os.</em>",
+  "versiculos": [
+    {
+      "n": 1,
+      "texto": "Eu me disponho a vos ir ver pela terceira vez. <sup data-nota=\"fn13_a\"><em>(a)</em></sup> Na boca de duas, ou tres testemunhas estará toda a palavra."
+    },
+    {
+      "n": 2,
+      "texto": "Assim como já o disse d'antes achando-me presente, assim o digo tambem agora estando ausente, que se eu for outra vez, não perdoarei <sup data-nota=\"fn13_b\"><em>(b)</em></sup> aos que antes peccárão, nem a todos os demais."
+    },
+    {
+      "n": 3,
+      "texto": "Por ventura buscais prova daquelle, que falla em mim, Christo, o qual não he fr[a]co<sup data-nota=\"ed13_3\">[ed.]</sup> em vós, <sup data-nota=\"fn13_c\"><em>(c)</em></sup> mas sim poderoso em vós?"
+    },
+    {
+      "n": 4,
+      "texto": "Porque ainda que foi crucificado, por enfermidade: vive todavia pelo poder de Deos. Porque tambem nós somos enfermos nelle: mas viviremos com elle, pela virtude de Deos em vós."
+    },
+    {
+      "n": 5,
+      "texto": "Examinai-vos a vós mesmos, se estais firmes na fé: provai-vos a vós mesmos. Acaso não vos conheceis a vós mesmos, que Jesu Christo está em vós? se he que por ventura não sois reprovados."
+    },
+    {
+      "n": 6,
+      "texto": "Mas espero que conhecereis, que nós não somos reprovados."
+    },
+    {
+      "n": 7,
+      "texto": "E rogâmos a Deos, que não façais mal nenhum, não porque nós pareçamos approvados, mas a fim de que vós façais o que he bem: ainda que nós sejamos como reprovados."
+    },
+    {
+      "n": 8,
+      "texto": "Porque nada podemos contra a verdade, senão pela verdade."
+    },
+    {
+      "n": 9,
+      "texto": "Porque nos alegrâmos de ser fracos, em quanto vós sois fortes. E ainda rogamos pela vossa perfeição."
+    },
+    {
+      "n": 10,
+      "texto": "Por tanto, eu vos escrevo isto ausente, para que estando presente não empregue com rigor a authoridade, que Deos me deo para edificação, e não para destruição."
+    },
+    {
+      "n": 11,
+      "texto": "Quanto ao mais, irmãos, alegrai-vos, sêde perfeitos, admoestai-vos, senti huma e a mesma cousa, tende paz, e o Deos da paz, e da dilecção será comvosco."
+    },
+    {
+      "n": 12,
+      "texto": "Saudai-vos huns aos outros em osculo santo. Todos os Santos vos saûdão."
+    },
+    {
+      "n": 13,
+      "texto": "A graça de nosso Senhor Jesu Christo, e a caridade de Deos, e a communicação do Espirito Santo seja com todos vós. Amen."
+    }
+  ],
+  "notas": {
+    "fn13_a": {
+      "rotulo": "<em>(a) Na boca, &c.</em>",
+      "texto": "He hum Preceito Judicial do Deuteronomio, XIX. 15. O qual allegou o Apostolo, ou para significar aos Corinthios, que os havia de julgar, não precipitadamente, mas conforme o prescrevia a Lei de Deos, que era valendo-se de duas, ou tres testemunhas; ou porque debaixo da allusão das duas, ou tres testemunhas, que a Lei do Deuteronomio requeria nos Juizos, quiz significar a sua segunda, ou terceira vinda a Corintho: como quem só fallava de peccados notorios, que para se castigarem, não necessitavão de mais depoimentos, que os da sua publicidade. Este segundo sentido, que he o dos Expositores Gregos, parece o mais provavel, e o mais conforme ao contexto, que se segue. Estio."
+    },
+    "fn13_b": {
+      "rotulo": "<em>(b) Aos que antes peccárão, &c.</em>",
+      "texto": "Saci, e os de Mons, a quem segue Messengui, ajuntão esta oração de dativo ao verbo, que se segue, <em>não perdoarei</em>. A nós pareceo-nos mais conforme á ordem natural das palavras, e ainda ao sentido do Texto, referillo para o antecedente verbo <em>torno a dizer</em>, como o entendeo Estio, e verteo Amelote. Pereira."
+    },
+    "fn13_c": {
+      "rotulo": "<em>(c) Mas sim poderoso em vós.</em>",
+      "texto": "Não só pelos seus estupendos milagres, mas tambem pelos seus espantosos castigos, quaes constão da primeira Epistola. Estio."
+    },
+    "ed13_3": {
+      "rotulo": "Nota editorial",
+      "texto": "A letra entre colchetes em «fr[a]co» é conjectural.",
+      "correcoes": [
+        {
+          "imagem": "/edicoes/figueiredo-original/2-corintios/13-3-fraco.png",
+          "descricao": "Linha do exemplar com a falha em «fr[a]co» e as palavras vizinhas.",
+          "local": "Edição original, tomo IV, página física 237, 2 Coríntios 13:3.",
+          "pdf": "/edicoes/figueiredo-original/2-corintios/13.pdf#page=3",
+          "explicacao": "A letra entre «fr» e «co» perdeu a parte superior. No mesmo capítulo, o versículo 9 traz «de ser fracos». A edição de 1950 traz «não é fraco em vós» em 13:3.",
+          "sugestao": "a",
+          "fonte": {
+            "titulo": "Original, 2 Coríntios 13:9, tomo IV, página física 238. Edição de 1950, volume XII, página 42, 13:3.",
+            "url": "/edicoes/figueiredo/2-corintios/13.pdf#page=2"
+          }
+        }
+      ]
+    }
+  }
+}

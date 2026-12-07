@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-12.pdf",
+      "paginas": [
+        38,
+        41
+      ],
+      "sha256": "c65ff1f969fba3477f9f1ce07cacb7ab5c6ea9f572775fd01166b5539422db45"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Se importa que alguém se glorie"
+  },
+  "ultimo": {
+    "versiculo": 21,
+    "trecho": "e desonestidade, que cometeram."
+  },
+  "recorte_sha256": "4d69e8febd505b9d5f452021e912b16cacc9a8b3bc3a57f4979687e1418dd06b",
+  "observacao": "As duas notas da p. 38 são do capítulo anterior. A nota (1) de 12:9 prossegue na p. 40. A p. 41 contém também 13:1.",
+  "ocr_sha256": "8e3e5ebacde898aef5a31727212e041a028193f995218b5f80f740a1cce5b1bb"
+}

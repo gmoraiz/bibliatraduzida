@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-11.pdf",
+      "paginas": [
+        405,
+        408
+      ],
+      "sha256": "e5df3481d8f4a65acb5ae136b424fdef0505395d7c046b94c5009c7094331bba"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Atreve-se algum de vós"
+  },
+  "ultimo": {
+    "versiculo": 20,
+    "trecho": "no vosso corpo."
+  },
+  "recorte_sha256": "cb8c08feba7f316c0406055ee915db50c2dd14a7c1d7091f1a4a92fe5d3f8152",
+  "observacao": "A página 405 também encerra o capítulo 5. Os rodapés (1) e (4) continuam nas páginas 406 e 408. Duas leituras do sumário, dos versículos e dos rodapés no volume XI.",
+  "ocr_sha256": "aa40308594eb50b8a67e751cc1f3b04248addec92003af04a42eb31e399cb939"
+}

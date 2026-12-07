@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-11.pdf",
+      "paginas": [
+        394,
+        396
+      ],
+      "sha256": "e5df3481d8f4a65acb5ae136b424fdef0505395d7c046b94c5009c7094331bba"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "E eu, quando fui ter convosco"
+  },
+  "ultimo": {
+    "versiculo": 16,
+    "trecho": "a mente de Cristo. (6)"
+  },
+  "recorte_sha256": "78ee6372f816f0cfe5193d467bfe8dd411a532ba21d3601b9e8107cc76711138",
+  "observacao": "O capítulo ocupa três páginas inteiras. A nota (3) continua na página 395. Duas leituras do sumário, dos versículos e dos rodapés no volume XI. Em 2:9 o final apagado da linha tem fotografia e sugestão conjectural [o], com apoio da edição original (tomo IV, p. 11 impressa, «que o amão») e da Vulgata.",
+  "ocr_sha256": "6b02ec483b0277e16ba3669ff4abcc0ab086c46b77d5b1c663ecba6aa9a0736f"
+}

@@ -1,6 +1,6 @@
 {
   "num": 12,
-  "sumario": "Refere Paulo as revelações que teve. A necessidade de se defender o obriga a fazê-lo. Remédio, que Deus lhe ensinou, para se não ensoberbecer. O seu amor pelos Coríntios.",
+  "sumario": "REFERE PAULO AS REVELAÇÕES QUE TEVE. A NECESSIDADE DE SE DEFENDER O OBRIGA A FAZÊ-LO. REMÉDIO, QUE DEUS LHE ENSINOU, PARA SE NÃO ENSOBERBECER. O SEU AMOR PELOS CORÍNTIOS.",
   "versiculos": [
     {
       "n": 1,
@@ -16,7 +16,7 @@
     },
     {
       "n": 4,
-      "texto": "Que foi arrebatado ao Paraíso: E que ouviu lá palavras secretas, que não é permitido a um homem referir."
+      "texto": "Que foi arrebatado ao Paraiso: E que ouviu lá palavras secretas, que não é permitido a um homem referir."
     },
     {
       "n": 5,
@@ -36,8 +36,7 @@
     },
     {
       "n": 9,
-      "texto": "E então me disse: Basta-te a minha graça: Porque a virtude se aperfeiçoa na enfermidade. Portanto de boa vontade me gloriarei nas minhas enfermidades, para que habite em mim a virtude de Cristo.",
-      "nota": "fn12_1"
+      "texto": "E então me disse: Basta-te a minha graça: Porque a virtude se aperfeiçoa na enfermidade. Portanto de boa vontade me gloriarei nas minhas enfermidades, para que habite em mim a virtude de Cristo. <sup data-nota=\"fn12_1\">(1)</sup>"
     },
     {
       "n": 10,
@@ -90,8 +89,8 @@
   ],
   "notas": {
     "fn12_1": {
-      "rotulo": "BASTA-TE A MINHA GRAÇA",
-      "texto": "Não foi ouvido Paulo no que expressamente pedia, mas foi ouvido no que implicitamente queria e intentava, que era o seu bem espiritual. Louvado seja o nosso bom Deus, (diz S. Jerônimo na mesma Carta a Paulo) que muitas vêzes não concede o que queremos, para nos dar o que mais quiséramos. Donde se segue que aquela promessa, que Cristo nos fez no Evangelho: «Tudo o que pedirdes a meu Pai em meu Nome, êle vo-lo concederá» — se deve entender necessariamente com esta restrição: Tudo o que pedirdes, que seja conveniente para a vossa salvação. — Éstio."
+      "rotulo": "(1) BASTA-TE A MINHA GRAÇA",
+      "texto": "Não foi ouvido Paulo no que expressamente pedia, mas foi ouvido no que implicitamente queria, e intentava, que era o seu bem espiritual. \"Louvado seja o nosso bom Deus, (diz S. Jerônimo na mesma Carta a Paulo) que muitas vêzes não concede o que queremos, para nos dar o que mais quiséramos\". Donde se segue que aquela promessa, que Cristo nos fez no Evangelho: \"Tudo o que pedirdes a meu Pai em meu Nome, êle vo-lo concederá\"; se deve entender necessariamente com esta restrição: Tudo o que pedirdes, que seja conveniente para a vossa salvação. — Éstio."
     }
   }
 }

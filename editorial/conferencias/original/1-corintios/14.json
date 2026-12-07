@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "nt-04.pdf",
+      "paginas": [
+        135,
+        145
+      ],
+      "sha256": "5bafd42f94407ebccea498ea1758a3ec9f1fedfd91ba356475e3511d57734a5d"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Segui a caridade, anhelai"
+  },
+  "ultimo": {
+    "versiculo": 40,
+    "trecho": "com decencia, e com ordem."
+  },
+  "recorte_sha256": "403779b103d8f54c866f3777e8cfac2b4cf67e469bfd40d94311bff29c7ab9e5",
+  "observacao": "O sumário começa na página 135, compartilhada com 13:13. A página 145 traz 14:40 e a nota (k), seguidos da abertura do capítulo 15 e da sua primeira nota. Em 14:30, p. física 142, “núme[r]o” conserva uma letra conjectural; fotografia e fundamento em original-1-corintios-14-30. Em 14:30, p. física 142, “d[o]s” conserva uma letra conjectural; fotografia e fundamento em original-1-corintios-14-30.",
+  "ocr_sha256": "de42c20cd47c7bd883c71cec6239d6ddf5761d0f9c6d7c63274773ca58efd1e5"
+}

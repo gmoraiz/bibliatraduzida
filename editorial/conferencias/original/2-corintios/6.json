@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "nt-04.pdf",
+      "paginas": [
+        197,
+        200
+      ],
+      "sha256": "5bafd42f94407ebccea498ea1758a3ec9f1fedfd91ba356475e3511d57734a5d"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "E Assim nós como coadjutores"
+  },
+  "ultimo": {
+    "versiculo": 18,
+    "trecho": "diz o Senhor Todo Poderoso."
+  },
+  "recorte_sha256": "31bac4687836283407ea7068dcf8af35834e0656971fed74a35697c8389ca847",
+  "observacao": "O v. 14 e a nota (c) continuam da p. 199 para a p. 200.",
+  "ocr_sha256": "d2003c4781e73ff151b8d84c4bfcac280252f8b31a9dbfc6e42fdd3d5f6f2f94"
+}

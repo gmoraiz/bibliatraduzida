@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-12.pdf",
+      "paginas": [
+        23,
+        25
+      ],
+      "sha256": "c65ff1f969fba3477f9f1ce07cacb7ab5c6ea9f572775fd01166b5539422db45"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Tendo pois recebido estas promessas"
+  },
+  "ultimo": {
+    "versiculo": 16,
+    "trecho": "que tudo me possa prometer de vós."
+  },
+  "recorte_sha256": "14b93748c66e804efac3ec6be860a016390c2d988a67334f5446fba0b3e91ee3",
+  "observacao": "A primeira página ainda contém o fim do capítulo 6. A última inclui 8:1 e conclui a nota (1) de 7:11, começada na página 24.",
+  "ocr_sha256": "928082c1b3bf801c96a33644bb73f82eefb51c1a8a6853d9eb2375dca5276958"
+}

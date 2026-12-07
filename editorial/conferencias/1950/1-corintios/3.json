@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-11.pdf",
+      "paginas": [
+        397,
+        400
+      ],
+      "sha256": "e5df3481d8f4a65acb5ae136b424fdef0505395d7c046b94c5009c7094331bba"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "E eu, irmãos, não vos pude falar"
+  },
+  "ultimo": {
+    "versiculo": 23,
+    "trecho": "E Cristo de Deus."
+  },
+  "recorte_sha256": "1a52c1bcd8058e28ceccc1c0e007b653543a20ad551fbf6a50a92055ce9ab4ae",
+  "observacao": "As notas (2) e (5) continuam nas páginas 398 e 399. A página 400 também abre o capítulo 4. Duas leituras do sumário, dos versículos e dos rodapés no volume XI.",
+  "ocr_sha256": "f5fa44c79739ce1b7a4729d7553f94f3231c8647f7831ec505a86c505fcf1065"
+}

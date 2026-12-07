@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "nt-04.pdf",
+      "paginas": [
+        211,
+        215
+      ],
+      "sha256": "5bafd42f94407ebccea498ea1758a3ec9f1fedfd91ba356475e3511d57734a5d"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Já quanto á administração"
+  },
+  "ultimo": {
+    "versiculo": 15,
+    "trecho": "pelo seu dom ineffavel."
+  },
+  "recorte_sha256": "312a12dd5cf208e2712628f4f46320989d7503347a281d9ae00e9281b8e994d9",
+  "observacao": "A p. 211 inicia o capítulo IX depois de 8:24. A p. 215 encerra a nota de 9:14 e contém 10:1–2.",
+  "ocr_sha256": "ed696eee41e5904bd0d35cddba919fcdf082ddf729c26d81bf6bd18b36c2d3a2"
+}

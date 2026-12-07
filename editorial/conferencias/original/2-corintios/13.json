@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "nt-04.pdf",
+      "paginas": [
+        235,
+        238
+      ],
+      "sha256": "5bafd42f94407ebccea498ea1758a3ec9f1fedfd91ba356475e3511d57734a5d"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Eu me disponho a vos ir ver"
+  },
+  "ultimo": {
+    "versiculo": 13,
+    "trecho": "com todos vós. Amen."
+  },
+  "recorte_sha256": "cfe0f0ce1c0f2c7876bdecbf30701e33c6fb1a7ce0b9bef5905b00793ab189aa",
+  "observacao": "Na p. 235 a nota (a) começa na última linha e prossegue na p. 236. A epístola termina na p. 238. Restituições conjecturais com fotografia no rodapé: 13:3, «fr[a]co» (p. 237).",
+  "ocr_sha256": "d34e0fa6c0bd56f3d563b4c2fbef990f2af80a7f798068e010353a4e083bd6c9"
+}

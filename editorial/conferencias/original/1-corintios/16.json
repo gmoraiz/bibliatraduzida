@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "nt-04.pdf",
+      "paginas": [
+        162,
+        167
+      ],
+      "sha256": "5bafd42f94407ebccea498ea1758a3ec9f1fedfd91ba356475e3511d57734a5d"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Quanto porém ás Collectas"
+  },
+  "ultimo": {
+    "versiculo": 24,
+    "trecho": "em Jesu Christo. Amen."
+  },
+  "recorte_sha256": "bc2a4b6df6924680304f305235cfcbebff275579096c2217df6ee833a805a50a",
+  "observacao": "Na página 162 termina 15:58. O fim da epístola e os rodapés de 16:22–23 encontram-se na página 167. A Segunda Epístola começa na página seguinte.",
+  "ocr_sha256": "f2a8c7cdd535ec39e78d7fc0ab2eed764b84876feec359a94fba0b9ae84a11d6"
+}

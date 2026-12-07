@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "nt-04.pdf",
+      "paginas": [
+        189,
+        196
+      ],
+      "sha256": "5bafd42f94407ebccea498ea1758a3ec9f1fedfd91ba356475e3511d57734a5d"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Porque sabemos que se a nossa casa terrestre"
+  },
+  "ultimo": {
+    "versiculo": 21,
+    "trecho": "justiça de Deos nelle."
+  },
+  "recorte_sha256": "182b1bf0bb8ce54791e49ffa68ba9a30e1cb53ebbc738385d6ea7cceadb5942c",
+  "observacao": "O v. 4 e a nota (d) atravessam as pp. 190–191 e a nota (i) continua na p. 195. O capítulo termina com as notas (k) e (l) na p. 196. Em 5:16, nota (i), a fotografia da p. 195 documenta a falha em «Minis[t]ros»; a letra entre colchetes é conjectural.",
+  "ocr_sha256": "057a34c927c863a2e3f880627b4fa69f68551f8d77f447318a08d2e6e64865b8"
+}

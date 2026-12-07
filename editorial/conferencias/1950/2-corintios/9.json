@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-12.pdf",
+      "paginas": [
+        28,
+        30
+      ],
+      "sha256": "c65ff1f969fba3477f9f1ce07cacb7ab5c6ea9f572775fd01166b5539422db45"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Já quanto à administração"
+  },
+  "ultimo": {
+    "versiculo": 15,
+    "trecho": "pelo seu dom inefável."
+  },
+  "recorte_sha256": "8e7ac5ab8f0d5f39d21d538319a2559525feb7ab8b3d12c99033e46391342634",
+  "observacao": "Na p. 28 há também o fim do capítulo 8 e a sua nota (2). A p. 30 traz o início de 10:1.",
+  "ocr_sha256": "c98c6c9c187b798484ca519d16f13b5ba6817dc602bd277dfd477fc6da61e367"
+}

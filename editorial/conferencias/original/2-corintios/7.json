@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "nt-04.pdf",
+      "paginas": [
+        201,
+        205
+      ],
+      "sha256": "5bafd42f94407ebccea498ea1758a3ec9f1fedfd91ba356475e3511d57734a5d"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Tendo pois recebido estas promessas"
+  },
+  "ultimo": {
+    "versiculo": 16,
+    "trecho": "que tudo me possa prometter de vós."
+  },
+  "recorte_sha256": "131a25045bd8de6d956958faffdb113feef3efebf656beeebdbf427192750936",
+  "observacao": "O v. 15 continua na p. 205, compartilhada com o cap. 8. A nota (a) está na p. 203. Em 7:11, nota (a), a fotografia da p. 203 documenta a falha em «incestuo[s]o»; a letra entre colchetes é conjectural.",
+  "ocr_sha256": "34fad82e802bf7efdd917938d7fcae863dce1043e27f097948e595ee796ff9ca"
+}
