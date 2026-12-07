@@ -1,0 +1,80 @@
+{
+  "num": 2,
+  "sumario": "Ensina como deve Tito instruir os velhos, as velhas, os moços, as moças, os servos. O que tudo confirma do fim, porque Deos veio ao Mundo.",
+  "versiculos": [
+    {
+      "n": 1,
+      "texto": "Tu porém falla o que convem á sã doutrina:"
+    },
+    {
+      "n": 2,
+      "texto": "ensina aos velhos, que sejão sóbrios, honestos, prudentes, sãos na fé, na caridade, na paciencia:"
+    },
+    {
+      "n": 3,
+      "texto": "semelhantemente ás anciãs que mostrem <sup data-nota=\"fn2_a\"><em>(a)</em></sup> no seu exterior huma compostura santa, que não sejão calumniadoras, não dadas a muito vinho, que ensinem o bem:"
+    },
+    {
+      "n": 4,
+      "texto": "que instruão na prudencia ás mulheres moças, que amem a seus maridos, queirão bem a seus filhos,"
+    },
+    {
+      "n": 5,
+      "texto": "que sejão prudentes, castas, sóbrias, cuidadosas da casa, benignas, sujeitas a seus maridos, para que a palavra de Deos não seja blasfemada:"
+    },
+    {
+      "n": 6,
+      "texto": "Exhorta tambem os mancebos a que sejão regrados."
+    },
+    {
+      "n": 7,
+      "texto": "Faze-te a ti mesmo hum exemplar de boas obras em tudo, na doutrina, na integridade, na gravidade,"
+    },
+    {
+      "n": 8,
+      "texto": "as tuas palavras sejão sãs, irreprehensiveis: para que os nossos adversarios se envergonhem, não tendo que dizer de nós mal algum:"
+    },
+    {
+      "n": 9,
+      "texto": "Exhorta aos servos, a que sejão submissos a seus senhores, que em tudo os comprazão, que os não contradigão,"
+    },
+    {
+      "n": 10,
+      "texto": "<sup data-nota=\"fn2_b\"><em>(b)</em></sup> que os não fraudem em nada, mas que em tudo lhes testemunhem inteira fidelidade: para que assim fação respeitar a todos a doutrina de Deos nosso Salvador."
+    },
+    {
+      "n": 11,
+      "texto": "Porque a graça de Deos nosso Salvador appareceo a todos os homens,"
+    },
+    {
+      "n": 12,
+      "texto": "ensinando-nos, que renunciando a impiedade, e as paixões mundanas: vivamos neste seculo sóbria, e justa, e piamente,"
+    },
+    {
+      "n": 13,
+      "texto": "aguardando a esperança bem-aventurada, e a vinda gloriosa do grande Deos, <sup data-nota=\"fn2_c\"><em>(c)</em></sup> e Salvador nosso Jesu Christo:"
+    },
+    {
+      "n": 14,
+      "texto": "que se deo a si mesmo por nós-outros, para nos remir de toda a iniquidade, e para nos purificar para si, como povo agradavel, seguidor de boas obras."
+    },
+    {
+      "n": 15,
+      "texto": "Préga estas cousas, e exhorta, e reprehende com toda a authoridade. Ninguem te despreze."
+    }
+  ],
+  "notas": {
+    "fn2_a": {
+      "rotulo": "<em>(a) No seu exterior, &c.</em>",
+      "texto": "Isso quer dizer em toda a propriedade a palavra Grega <em>catastema</em>, que o Interprete Latino verteo <em>habito</em>. Estio"
+    },
+    "fn2_b": {
+      "rotulo": "<em>(b) Que os não fraudem.</em>",
+      "texto": "O Grego explica ainda mais claramente o sentido do Apostolo: porque onde a Vulgata diz, <em>non fraudantes</em>, tem elle, <em>non suffurantes</em>, que quer dizer, <em>que lhes não furtem nada subrepticiamente</em>. No que o Apostolo sem dúvida condemna, e prohibe tambem as compensações occultas. Pereira."
+    },
+    "fn2_c": {
+      "rotulo": "<em>(c) E Salvador nosso, &c.</em>",
+      "texto": "Com reflexão verti sem articulo, <em>e nosso Salvador</em>, e não com articulo, (como entendia Caetano) <em>e do nosso Salvador</em>. Porque posto aqui o articulo denotaria, que hum era o <em>grande Deos</em>, outro o <em>nosso Salvador</em>: quando pelo contrario todos os Santos Padres, e entrelles S. João Chrysostomo, e S. Jeronymo, por isso mesmo que no Original Grego só vem articulo na primeira parte, e não na segunda, provárão daqui contra os Arianos ser Jesu Christo o <em>grande Deos</em>, e consequentemente verdadeiro Deos, e hum mesmo Deos com o Padre. A que accresce, que sendo todos estes genitivos regidos do nome <em>Vinda</em>, todos se devem entender do Filho. Pereira."
+    }
+  }
+}

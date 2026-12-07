@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-12.pdf",
+      "paginas": [
+        193,
+        195
+      ],
+      "sha256": "c65ff1f969fba3477f9f1ce07cacb7ab5c6ea9f572775fd01166b5539422db45"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Tu porém fala"
+  },
+  "ultimo": {
+    "versiculo": 15,
+    "trecho": "Ninguém te despreze."
+  },
+  "recorte_sha256": "58b0e800de68934a75df37571259514923f5ca24350c76bfc8a596732fed7183",
+  "observacao": "A p. 193 traz também o fim do capítulo 1 e de sua nota (2). A p. 195 abre o capítulo 3.",
+  "ocr_sha256": "084fcf68cf3955c3549ed81e3a915dfdc981941c2d7b64697fec701ae7d44c71"
+}

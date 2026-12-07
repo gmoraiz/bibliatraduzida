@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "nt-05.pdf",
+      "paginas": [
+        214,
+        219
+      ],
+      "sha256": "79a6eba02b4935cc796aaa1b900e73980d33c643ddfadc129f6d92f54fa53b9b"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Paulo prezo de Jesu Christo,"
+  },
+  "ultimo": {
+    "versiculo": 25,
+    "trecho": "com o vosso espirito. Amen."
+  },
+  "recorte_sha256": "465899ae5ddb4079f39cfb3e3dd0ee85ece23504953d2b752ed80f9bed434cbb",
+  "observacao": "A prefação ocupa as pp. 212–213. O v. 2 e a nota (a) passam à p. 215, a nota (b) à p. 216 e o v. 18 à p. 218. A p. 219 traz os vv. 24–25. Na nota (e) de Filêmon 1:21, a fotografia da p. 218 documenta a perda de uma letra. A leitura «Padr[e]s» é conjectural.",
+  "ocr_sha256": "e6d1f14addd73f04c4cc1637850473ddd1c0b74ea2766a7145f2d86bf651cde0"
+}

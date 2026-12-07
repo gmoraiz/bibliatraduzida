@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "nt-05.pdf",
+      "paginas": [
+        204,
+        207
+      ],
+      "sha256": "79a6eba02b4935cc796aaa1b900e73980d33c643ddfadc129f6d92f54fa53b9b"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Tu porém falla"
+  },
+  "ultimo": {
+    "versiculo": 15,
+    "trecho": "Ninguem te despreze."
+  },
+  "recorte_sha256": "8b0434973c58a44b29de2590f1f6a736b993cb79b65ce9851098b2f31eb4c3d4",
+  "observacao": "O capítulo começa abaixo de 1:16. O v. 3 e sua nota (a) passam à p. 205. O v. 10 e a nota (b) seguem na p. 206. A nota (c) termina na p. 207.",
+  "ocr_sha256": "48f4b41f5f4bd2b7b9fd889b29ae938701ae74358acfba404ff3b4eacb3411d6"
+}

@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "nt-05.pdf",
+      "paginas": [
+        208,
+        211
+      ],
+      "sha256": "79a6eba02b4935cc796aaa1b900e73980d33c643ddfadc129f6d92f54fa53b9b"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Adverte-os, que sejão sujeitos"
+  },
+  "ultimo": {
+    "versiculo": 15,
+    "trecho": "com todos vós. Amen."
+  },
+  "recorte_sha256": "2e4e6f70537b7210668b217061346c161e0376a196b2de5edc22191f53b226f7",
+  "observacao": "O v. 3 passa à p. 209, e o v. 6 e sua chamada (c) à p. 210. O v. 15 e o fim da nota (d) estão na p. 211.",
+  "ocr_sha256": "a7adfca97dec34b76f8b426309ccf93dcf8ec5e4f9f2872e65b47d4214582020"
+}

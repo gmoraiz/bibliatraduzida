@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-12.pdf",
+      "paginas": [
+        191,
+        193
+      ],
+      "sha256": "c65ff1f969fba3477f9f1ce07cacb7ab5c6ea9f572775fd01166b5539422db45"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Paulo, servo de Deus,"
+  },
+  "ultimo": {
+    "versiculo": 16,
+    "trecho": "para tôda a obra boa."
+  },
+  "recorte_sha256": "29bcf9778d64cdcec2f9d8063ce42791b1aa969375a472b781dfb7eee9115738",
+  "observacao": "A nota (2) passa da p. 192 à 193. A p. 193 também abre o capítulo 2.",
+  "ocr_sha256": "a8e979aef7dd1af89e375c3975f59b7b85742c65b3461d9a78fc47fd3c93eff7"
+}

@@ -111,8 +111,8 @@ Na original, a liberação é por capítulo. Com o recorte e o OCR integral de 1
 | 2 Tessalonicenses | [1–3](pendencias/ocr-2-tessalonicenses-duas-edicoes.md) | [1–3](pendencias/ocr-2-tessalonicenses-duas-edicoes.md) |
 | 1 Timóteo | [1–6](pendencias/ocr-1-timoteo-duas-edicoes.md) | [1–6](pendencias/ocr-1-timoteo-duas-edicoes.md) |
 | 2 Timóteo | [1–4](pendencias/ocr-2-timoteo-duas-edicoes.md) | [1–4](pendencias/ocr-2-timoteo-duas-edicoes.md) |
-| Tito | [1–3](pendencias/ocr-tito-duas-edicoes.md) | [1–3](pendencias/ocr-tito-duas-edicoes.md) |
-| Filêmon | [1](pendencias/ocr-filemon-duas-edicoes.md) | [1](pendencias/ocr-filemon-duas-edicoes.md) |
+| Tito | [Concluído](pendencias/ocr-tito-duas-edicoes.md) | [Concluído](pendencias/ocr-tito-duas-edicoes.md) |
+| Filêmon | [Concluído](pendencias/ocr-filemon-duas-edicoes.md) | [Concluído](pendencias/ocr-filemon-duas-edicoes.md) |
 | Hebreus | [Concluído](pendencias/1950-hebreus-livro-ocr.md) | [Concluído](pendencias/original-hebreus-livro-ocr.md) |
 | Tiago | [1–5](pendencias/ocr-tiago-duas-edicoes.md) | [1–5](pendencias/ocr-tiago-duas-edicoes.md) |
 | 1 Pedro | [1–5](pendencias/ocr-1-pedro-duas-edicoes.md) | [1–5](pendencias/ocr-1-pedro-duas-edicoes.md) |

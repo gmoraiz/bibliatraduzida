@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "nt-05.pdf",
+      "paginas": [
+        199,
+        204
+      ],
+      "sha256": "79a6eba02b4935cc796aaa1b900e73980d33c643ddfadc129f6d92f54fa53b9b"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Paulo, servo de Deos,"
+  },
+  "ultimo": {
+    "versiculo": 16,
+    "trecho": "para toda a obra boa."
+  },
+  "recorte_sha256": "f4176ffa67d6a291c04197290ea45577e5b242afc59053499093463b1524faf8",
+  "observacao": "O v. 2 passa à p. 200, o v. 6 atravessa as pp. 200–202 e o v. 15 termina na p. 204, compartilhada com o capítulo II. As notas (b) e (d) continuam nas pp. 201 e 202. Na nota (d) de Tito 1:6, a fotografia da p. 201 documenta a perda de uma letra. A leitura «asó[t]ia» é conjectural.",
+  "ocr_sha256": "b81823bb7766d968c8840311c074e840afd3cf5edf63d1d35b67f95ad9802a0a"
+}

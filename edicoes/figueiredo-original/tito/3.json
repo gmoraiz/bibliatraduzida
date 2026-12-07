@@ -1,0 +1,84 @@
+{
+  "num": 3,
+  "sumario": "Que advirta Tito aos fieis, que sejão sujeitos aos Principes, e aos Magistrados, e que se abstenhão de toda a obra má, visto que pela graça de Deos se achão renovados, e justificados. Que fuja de contendas, e disputas vãs. Que evite o herege, que já foi advertido. Por ultimo roga a Tito, que o venha ver.",
+  "versiculos": [
+    {
+      "n": 1,
+      "texto": "Adverte-os, que sejão sujeitos aos Principes, e aos Magistrados, que lhes obedeção, que estejão promptos para toda a boa obra:"
+    },
+    {
+      "n": 2,
+      "texto": "que não digão mal de ninguem, nem sejão questionadores, mas socegados, mostrando toda a mansidão para com todos os homens."
+    },
+    {
+      "n": 3,
+      "texto": "Porque tambem nós algum tempo eramos insensatos, incredulos, mettidos no erro, escravos de varias paixões, e deleites, vivendo em malicia, e em inveja, dignos de odio, aborrecendo-nos huns aos outros."
+    },
+    {
+      "n": 4,
+      "texto": "Mas quando appareceo a bondade do Salvador nosso Deos, <sup data-nota=\"fn3_a\"><em>(a)</em></sup> e o seu amor para com os homens:"
+    },
+    {
+      "n": 5,
+      "texto": "não por obras de justiça que tivessemos feito nós-outros, <sup data-nota=\"fn3_b\"><em>(b)</em></sup> mas segundo a sua misericordia nos salvou pelo baptismo de regeneração, e renovação do Espirito Santo,"
+    },
+    {
+      "n": 6,
+      "texto": "o qual elle diffundio sobre nós <sup data-nota=\"fn3_c\"><em>(c)</em></sup> abundantemente por Jesu Christo nosso Salvador:"
+    },
+    {
+      "n": 7,
+      "texto": "para que justificados pela sua graça, sejamos herdeiros segundo a esperança da vida eterna."
+    },
+    {
+      "n": 8,
+      "texto": "Esta he huma verdade infallivel: e quero que isto affirmes: para que procurem avantajar-se em boas obras os que crêm em Deos. Estas são cousas boas, e uteis aos homens."
+    },
+    {
+      "n": 9,
+      "texto": "Mas foge de questões impertinentes, e de genealogias, e de disputas, e de contestações sobre a Lei: porque são inuteis, e vãs."
+    },
+    {
+      "n": 10,
+      "texto": "Foge do homem herege <sup data-nota=\"fn3_d\"><em>(d)</em></sup> depois da primeira, e segunda correcção:"
+    },
+    {
+      "n": 11,
+      "texto": "sabendo que o que he tal, está pervertido, e pecca, sendo condemnado pelo seu proprio juizo."
+    },
+    {
+      "n": 12,
+      "texto": "Quando eu te enviar a Artemas, ou a Tyquico, apressa-te a vir ter comigo a Nicópolis: porque tenho determinado passar alli o Inverno."
+    },
+    {
+      "n": 13,
+      "texto": "Envia adiante a Zenas Doutor da Lei, e a Apollo, procurando que nada lhes falte."
+    },
+    {
+      "n": 14,
+      "texto": "E aprendão tambem os nossos a serem os primeiros em boas obras, para as cousas que são necessarias: para que não sejão infrutuosos."
+    },
+    {
+      "n": 15,
+      "texto": "Todos os que estão comigo te saûdão: saûda aos que nos amão na fé. A graça de Deos seja com todos vós. Amen."
+    }
+  ],
+  "notas": {
+    "fn3_a": {
+      "rotulo": "<em>(a) E o seu amor, &c.</em>",
+      "texto": "He como todos os bons Interpretes vertem, o que na Vulgata se diz <em>humanitas</em>, a humanidade. Porque além de que assim o persuade a voz Grega, que vem no Original; o contexto mostra que a <em>humanidade</em>, de que aqui se falla, se refere ao Pai, e não ao Filho. Logo <em>humanitas</em> aqui não se deve tomar por humanidade, que signifique a natureza humana, ou a Encarnação; mas por humanidade, que signifique <em>amor</em>. Pereira."
+    },
+    "fn3_b": {
+      "rotulo": "<em>(b) Mas segundo a sua misericordia.</em>",
+      "texto": "Deos assim nos predestinou para a salvação, como nos salvou. Ora elle, segundo o Apostolo, salvou-nos não por causa das obras, que nós tivessemos feito; mas por sua pura misericordia: logo deste mesmo modo nos predestinou. S. Thoma’s, Parte I. Questão XXIII. Articulo 5."
+    },
+    "fn3_c": {
+      "rotulo": "<em>(c) Abundantemente.</em>",
+      "texto": "He o que diz a Vulgata, <em>abundanter</em>. Mas o Grego ainda he mais expressivo, porque diz, <em>opulenter</em>, isto he, com huma abundancia de riqueza. E Santo Agostinho lia na sua Biblia, <em>ditissimè</em>, isto he, riquissimamente Pereira."
+    },
+    "fn3_d": {
+      "rotulo": "<em>(d) Depois da primeira, e segunda, &c.</em>",
+      "texto": "Só depois da primeira, e segunda reprehensão, ou admoestação, he que o Apostolo manda que se evite o herege: porque o não obedecer elle a outra, e outra reprehensão, prova bem a sua contumacia no erro; e só a contumacia he a que faz o herege formal. Pereira."
+    }
+  }
+}

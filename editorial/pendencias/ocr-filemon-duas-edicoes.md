@@ -1,13 +1,19 @@
-# Transcrever Filêmon em 1950 e na original
+# Revisão de Filêmon
 
-- Estado: backlog
+- Estado: concluido
 - Prioridade: normal
 - Livro: filemon
 - Capítulos: 1
 
-O capítulo 1 tem PDF nas duas edições. Falta o JSON nas duas pastas. [PDFs de 1950](../../edicoes/figueiredo/filemon/) · [PDFs da original](../../edicoes/figueiredo-original/filemon/)
+O capítulo único tem 25 versículos em cada edição. As páginas abaixo são físicas, contadas desde o início de cada PDF.
 
-1. **1950.** Conferir o recorte no exemplar, registrar as páginas na ficha do capítulo e transcrever os versículos, o sumário e os rodapés. Fonte de 1950 em [volume-12.pdf](../../material/biblia-figueiredo-1950/volume-12.pdf).
-2. **Original.** Para cada capítulo N, consultar `python scripts/conferencia.py ocr 1950 filemon N`. Com a base aceita, conferir o PDF da original na própria fonte, registrar a ficha e transcrever o texto e as notas conforme o impresso. Fonte da original em [nt-05.pdf](../../material/biblia-figueiredo-original/nt-05.pdf).
+| Edição | Introdução | Capítulo 1 | Rodapés |
+| --- | --- | --- | ---: |
+| 1950, volume XII | 199–200 | 201–204 | 6 |
+| Original, tomo V do Novo Testamento | 212–213 | 214–219 | 5 |
 
-Concluir quando o capítulo 1 tiver JSON nas duas edições, com segunda leitura e evidência integral por capítulo. Validar com `python scripts/conferir_ocr.py 1950 filemon` e `python scripts/conferir_ocr.py original filemon`. Ao publicar o primeiro texto da original, cadastrar o livro no índice da edição. [rotina editorial](../../AGENTS.md) · [ficha de conferência](../conferencias/README.md)
+Os versículos, os sumários e os rodapés passaram por duas leituras da própria edição. Em 1950, a nota (4) de 1:12 atravessa as pp. 202–203. Na original, a prefação ganhou PDF próprio e o recorte do capítulo começa na p. 214. A nota (a) termina na p. 215 e a (b), na p. 216. Foram conferidos o sinal, a posição e o destino das 11 chamadas na leitura e na comparação. [Ficha de 1950](../conferencias/1950/filemon/1.json) · [Ficha da original](../conferencias/original/filemon/1.json)
+
+Na p. impressa 196 (física 218) da original, o v. 21 traz «estes cousas» e «obendiencia». No rodapé (e) do mesmo versículo, há uma letra apagada em «Os Padr[e]s Gregos». A prefação a Tito, no mesmo tomo, conserva «os Padres Gregos» e fundamenta a restituição entre colchetes. A fotografia fica acessível no rodapé para futuro confronto com outro exemplar. [Fotografia](../../edicoes/figueiredo-original/filemon/1-nota-e.png) · [Fac-símile](../../edicoes/figueiredo-original/filemon/1.pdf#page=5) · [Prefação a Tito](../../edicoes/figueiredo-original/tito/introducao.pdf#page=2)
+
+Os 25 versículos em inglês e os 25 em latim foram cotejados com o Wikisource. Em 1:25 da Douay-Rheims, foram retirados os títulos de navegação que seguiam «Amen.». Na Vulgata foi acrescentado o link para o capítulo único. [Douay-Rheims, revisão 14693751](https://en.wikisource.org/w/index.php?title=Bible_(Douay-Rheims,_Challoner)/Philemon&oldid=14693751#Chapter_1) · [Vulgata, revisão 147247](https://la.wikisource.org/w/index.php?title=Vulgata_Clementina/Pauli_Epistola_ad_Philemonem&oldid=147247#Caput_1)
