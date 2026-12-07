@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "nt-05.pdf",
+      "paginas": [
+        72,
+        78
+      ],
+      "sha256": "79a6eba02b4935cc796aaa1b900e73980d33c643ddfadc129f6d92f54fa53b9b"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Vós, senhores, fazei"
+  },
+  "ultimo": {
+    "versiculo": 18,
+    "trecho": "A graça seja comvosco. Amen."
+  },
+  "observacao": "Tomo V, pp. impressas 50–56. As notas (c), (f), (i) e (k) continuam na página seguinte à chamada. A p. física 78 encerra o texto e as notas. O prefácio da epístola seguinte começa na 79.",
+  "recorte_sha256": "a87db3be247065094e27451d684d70c2c91734c15e17377a96b8025c6e940144",
+  "ocr_sha256": "8175d21919dd857abdf27f8c669f97b278c782f21163c49aa66fad8a866a49c4"
+}

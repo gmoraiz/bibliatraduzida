@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "nt-05.pdf",
+      "paginas": [
+        66,
+        71
+      ],
+      "sha256": "79a6eba02b4935cc796aaa1b900e73980d33c643ddfadc129f6d92f54fa53b9b"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Pelo que se resuscitastes com Christo"
+  },
+  "ultimo": {
+    "versiculo": 25,
+    "trecho": "porque não ha accepção de pessoas em Deos."
+  },
+  "observacao": "Tomo V, pp. impressas 44–49. A p. física 66 também contém o fim do capítulo II. A nota (c) de 3:17 continua na p. física 70.",
+  "recorte_sha256": "7563cc9a88f1a91280ef44c4608cc689a174f006ab0d668182d39fe2d70bfe42",
+  "ocr_sha256": "aebe87c05be7f705983a1220f0b305d3b036b7d60f5367f3420bd9954902ed9b"
+}

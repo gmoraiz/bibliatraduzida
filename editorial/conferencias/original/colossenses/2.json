@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "nt-05.pdf",
+      "paginas": [
+        58,
+        66
+      ],
+      "sha256": "79a6eba02b4935cc796aaa1b900e73980d33c643ddfadc129f6d92f54fa53b9b"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Quero pois que saibais"
+  },
+  "ultimo": {
+    "versiculo": 23,
+    "trecho": "para sustentar a carne."
+  },
+  "observacao": "Tomo V, pp. impressas 36–44. A p. física 66 contém 2:23, o fim da nota (h) de 2:22 e o início do capítulo III.",
+  "recorte_sha256": "bb8e622277a9a905d0dd1988a92f7192d42af199814e703c7f33c8cce77f2aad",
+  "ocr_sha256": "5b566dce6de91fd24cc2cc3814a35b4d106eb05433786a0250a9685c1e3077dc"
+}

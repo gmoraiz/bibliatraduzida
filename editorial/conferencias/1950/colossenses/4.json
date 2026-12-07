@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-12.pdf",
+      "paginas": [
+        120,
+        123
+      ],
+      "sha256": "c65ff1f969fba3477f9f1ce07cacb7ab5c6ea9f572775fd01166b5539422db45"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Vós, senhores, fazei"
+  },
+  "ultimo": {
+    "versiculo": 18,
+    "trecho": "A graça seja convosco. Amém. (7)"
+  },
+  "observacao": "O capítulo 3 termina na p. 120. A nota (2) continua na p. 122 e a (5) na p. 123. A p. 123 contém a saudação final e o fim dos rodapés.",
+  "recorte_sha256": "ba729895d250db17388565cce3b2a6d40908b9a722a837d37f05df208487bd6b",
+  "ocr_sha256": "6dac54a798423fb31e451b66b451b869a4ab565d250b749cf75ec292951fb88e"
+}

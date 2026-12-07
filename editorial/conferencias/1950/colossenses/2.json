@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-12.pdf",
+      "paginas": [
+        114,
+        117
+      ],
+      "sha256": "c65ff1f969fba3477f9f1ce07cacb7ab5c6ea9f572775fd01166b5539422db45"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Quero pois que saibais"
+  },
+  "ultimo": {
+    "versiculo": 23,
+    "trecho": "para sustentar a carne."
+  },
+  "observacao": "As pp. 114 e 117 são compartilhadas com os capítulos 1 e 3. O rodapé de 2:18 começa na p. 116 e termina na p. 117.",
+  "recorte_sha256": "ebfb5cb48dc0ae4d2bade4f248d7f3897d72caf13c0f15a99bd74ab52c7dcdb3",
+  "ocr_sha256": "d05594928cbc2c0fdc43074872705306f12043dd89c2453cfab6676e84cd816e"
+}

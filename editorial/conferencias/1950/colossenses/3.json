@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-12.pdf",
+      "paginas": [
+        117,
+        120
+      ],
+      "sha256": "c65ff1f969fba3477f9f1ce07cacb7ab5c6ea9f572775fd01166b5539422db45"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Pelo que, se ressuscitastes"
+  },
+  "ultimo": {
+    "versiculo": 25,
+    "trecho": "porque não há acepção de pessoas em Deus."
+  },
+  "observacao": "As pp. 117 e 120 são compartilhadas com os capítulos 2 e 4. O rodapé da p. 117 pertence a 2:18.",
+  "recorte_sha256": "847778206b3ccaacf1174e7953b42b336dd86f84d189447de28ffe37185a7560",
+  "ocr_sha256": "b7baf967c9460f24c57d390350b683901a19a3e0f6f12c7a8170b18cbbd8d551"
+}

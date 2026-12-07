@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-12.pdf",
+      "paginas": [
+        111,
+        114
+      ],
+      "sha256": "c65ff1f969fba3477f9f1ce07cacb7ab5c6ea9f572775fd01166b5539422db45"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Paulo Apóstolo de Jesus Cristo"
+  },
+  "ultimo": {
+    "versiculo": 29,
+    "trecho": "que obra em mim por seu poder."
+  },
+  "observacao": "A p. 114 contém também o início do capítulo 2. Os dois rodapés terminam nas pp. 112 e 113.",
+  "recorte_sha256": "e9c0447171f26aa2fb28555989298ff03b7a9d77ffcb53121f7a05e8dbeacec1",
+  "ocr_sha256": "692cdb771def36f937b517e65ff1cf218e987cefd54cb23b8837bbd8168ef74b"
+}

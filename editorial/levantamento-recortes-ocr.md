@@ -106,7 +106,7 @@ Na original, a liberação é por capítulo. Com o recorte e o OCR integral de 1
 | Gálatas | — | [1–6](pendencias/original-galatas-livro-ocr.md) |
 | Efésios | [Concluído](pendencias/1950-efesios-livro-ocr.md) | [Concluído com restituições em cinco rodapés](pendencias/original-efesios-livro-ocr.md) |
 | Filipenses | [Concluído](pendencias/ocr-filipenses-duas-edicoes.md) | [Concluído com três letras conjecturais em dois rodapés](pendencias/ocr-filipenses-duas-edicoes.md) |
-| Colossenses | [1–4](pendencias/ocr-colossenses-duas-edicoes.md) | [1–4](pendencias/ocr-colossenses-duas-edicoes.md) |
+| Colossenses | [Concluído](pendencias/ocr-colossenses-duas-edicoes.md) | [Concluído](pendencias/ocr-colossenses-duas-edicoes.md) |
 | 1 Tessalonicenses | [1–5](pendencias/ocr-1-tessalonicenses-duas-edicoes.md) | [1–5](pendencias/ocr-1-tessalonicenses-duas-edicoes.md) |
 | 2 Tessalonicenses | [1–3](pendencias/ocr-2-tessalonicenses-duas-edicoes.md) | [1–3](pendencias/ocr-2-tessalonicenses-duas-edicoes.md) |
 | 1 Timóteo | [1–6](pendencias/ocr-1-timoteo-duas-edicoes.md) | [1–6](pendencias/ocr-1-timoteo-duas-edicoes.md) |

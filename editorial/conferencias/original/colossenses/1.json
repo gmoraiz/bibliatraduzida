@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "nt-05.pdf",
+      "paginas": [
+        50,
+        57
+      ],
+      "sha256": "79a6eba02b4935cc796aaa1b900e73980d33c643ddfadc129f6d92f54fa53b9b"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Paulo Apostolo de Jesu Christo"
+  },
+  "ultimo": {
+    "versiculo": 29,
+    "trecho": "que obra em mim por seu poder."
+  },
+  "observacao": "Tomo V, pp. impressas 28–35. O rodapé (f) de 1:24 passa da p. física 55 à 56. O capítulo II começa na p. física 58.",
+  "recorte_sha256": "5a71c1c199bc85e893112a7f4ee738be50fe4a51caa0dbb28d24f71cdced8269",
+  "ocr_sha256": "28f202451b2190f1a5d92c77025a24fd5ba163e1475a95e2b45263f0374d0077"
+}
