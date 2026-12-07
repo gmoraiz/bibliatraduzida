@@ -1,6 +1,6 @@
 {
   "num": 14,
-  "sumario": "O POVO AMOTINADO QUER VOLTAR AO EGITO. MOISÉS E AARÃO SÃO APEDREJADOS. CASTIGO DOS QUE MURMURARAM.",
+  "sumario": "DISCURSO SEDICIOSO DOS ISRAELITAS. DEUS OS CONDENA A MORREREM NO DESERTO. BATALHA CONTRA OS CANANEUS E AMALECITAS.",
   "versiculos": [
     {
       "n": 1,
@@ -12,7 +12,7 @@
     },
     {
       "n": 3,
-      "texto": "Oxalá que nós tivéssemos falecido no Egito: e oxalá que pereçamos nesta vasta solidão, e que o Senhor nos não introduza nessa terra, por não sermos passados à espada, e nossas mulheres e filhos levados cativos. Aca so não nos é melhor voltar para o Egito?"
+      "texto": "Oxalá que nós tivéssemos falecido no Egito: e oxalá que pereçamos nesta vasta solidão, e que o Senhor nos não introduza nessa terra, por não sermos passados à espada, e nossas mulheres e filhos levados cativos. Acaso não nos é melhor voltar para o Egito?"
     },
     {
       "n": 4,
@@ -36,29 +36,27 @@
     },
     {
       "n": 9,
-      "texto": "Não sejais rebeldes contra o Senhor: Nem temais a gente desta terra, porque como pão assim os podemos — 60 — v Números 14, 10-16 tragar. Êles se acham destituídos de lôda a defesa: o Se nhor está conosco: Não temais.",
-      "nota": "fn14_1"
+      "texto": "Não sejais rebeldes contra o Senhor: Nem temais a gente desta terra, porque como pão assim os podemos tragar. Êles se acham destituídos de tôda a defesa: o Senhor está conosco: Não temais. <sup data-nota=\"fn14_1\">(1)</sup>"
     },
     {
       "n": 10,
-      "texto": "E como tôda a multidão levantasse o gritò, e quisesse apedrejá-los, apareceu a glória do Senhor a to dos os filhos de Israel sóbre o tabernáculo do concêrto."
+      "texto": "E como tôda a multidão levantasse o grito, e quisesse apedrejá-los, apareceu a glória do Senhor a todos os filhos de Israel sôbre o tabernáculo do concêrto."
     },
     {
       "n": 11,
-      "texto": "E o Senhor disse a Moisés: até quando murmu rará de mim êste povo? Até quando não me acreditará depois de todos os prodígios que tenho feito diante dêle?"
+      "texto": "E o Senhor disse a Moisés: até quando murmurará de mim êste povo? Até quando não me acreditará depois de todos os prodígios que tenho feito diante dêle?"
     },
     {
       "n": 12,
-      "texto": "Eu pois os ferirei com peste, e os consumirei: E a ti far-te-ei príncipe duma gente grande, e-mais forl c do que esta é."
+      "texto": "Eu pois os ferirei com peste, e os consumirei: E a ti far-te-ei príncipe duma gente grande, e mais forte do que esta é."
     },
     {
       "n": 13,
-      "texto": "E Moisés respondeu ao Senhor: Sim, para que ouçam os egípcios, do meio dos quais tiraste a êste po vo,",
-      "nota": "fn14_2"
+      "texto": "E Moisés respondeu ao Senhor: Sim, para que ouçam os egípcios, do meio dos quais tiraste a êste povo, <sup data-nota=\"fn14_2\">(2)</sup>"
     },
     {
       "n": 14,
-      "texto": "e os habitantes desta terra, que ouviram dizei , que tu, Senhor, habitas no meio deste povo, que és visto face a face; e que a tua nuvem os cobre, e que vás diante dêle de dia numa coluna de nuvem, e de noite, numa co luna de fogo:"
+      "texto": "e os habitantes desta terra, que ouviram dizer, que tu, Senhor, habitas no meio dêste povo, que és visto face a face; e que a tua nuvem os cobre, e que vás diante dêle de dia numa coluna de nuvem, e de noite numa coluna de fogo:"
     },
     {
       "n": 15,
@@ -66,7 +64,7 @@
     },
     {
       "n": 16,
-      "texto": "Êle não pode introduzir o povo no país, que lhe"
+      "texto": "Êle não pode introduzir o povo no país, que lhe tinha prometido com juramento: Por isso os matou no deserto."
     },
     {
       "n": 17,
@@ -74,11 +72,11 @@
     },
     {
       "n": 18,
-      "texto": "O Senhor é paciente c de muita misericórdia, que tira a iniquidade e as maldades, e que a nenhum cul pado deixa sem castigo, tu que visitas os pecados dos pais nos filhos até a terceira e quarta geração:"
+      "texto": "O Senhor é paciente e de muita misericórdia, que tira a iniqüidade e as maldades, e que a nenhum culpado deixa sem castigo, tu que visitas os pecados dos pais nos filhos até a terceira e quarta geração:"
     },
     {
       "n": 19,
-      "texto": "Perdoa, te suplico, o pecado a este povo segun do a grandezá da tua misericórdia, assim ‘ como tu lhe fôste propício desde a sua saída do Egito até êste lugar."
+      "texto": "Perdoa, te suplico, o pecado a êste povo segundo a grandeza da tua misericórdia, assim como tu lhe fôste propício desde a sua saída do Egito até êste lugar."
     },
     {
       "n": 20,
@@ -90,15 +88,15 @@
     },
     {
       "n": 22,
-      "texto": "Mas entretanto todos os homens que viram o resplendor da minha majestade, e as maravilhas que fiz no Egito e no deserto; e que me tentaram já dez vezes, e que não obedeceram à minha voz,"
+      "texto": "Mas entretanto todos os homens que viram o resplendor da minha majestade, e as maravilhas que fiz no Egito e no deserto; e que me tentaram já dez vêzes. e que não obedeceram à minha voz,"
     },
     {
       "n": 23,
-      "texto": "não verão a terra que eu prometi a seus pais com juramento; nenhum dos quedetrairam de mim, a verá."
+      "texto": "não verão a terra que eu prometi a seus pais com juramento; nenhum dos que detraíram de mim, a verá."
     },
     {
       "n": 24,
-      "texto": "Mas quanto a meu servo Caleb, que cheio de ou tro espírito me seguiu, eu o introduzirei nesta terra que jodeou tôda: e a sua posteridade a possuirá."
+      "texto": "Mas quanto a meu servo Caleb, que cheio de outro espírito me seguiu, eu o introduzirei nesta terra que rodeou tôda: e a sua posteridade a possuirá."
     },
     {
       "n": 25,
@@ -106,11 +104,11 @@
     },
     {
       "n": 26,
-      "texto": "Falou mais o Senhor a Moisés e a Aarão, di zendo:"
+      "texto": "Falou mais o Senhor a Moisés e a Aarão, dizendo:"
     },
     {
       "n": 27,
-      "texto": "Até quando m urm urará. contra mim esta péssi ma multidão? Eu ouvi os queixumes dos filhos de Israel."
+      "texto": "Até quando murmurará contra mim esta péssima multidão? Eu ouvi os queixumes dos filhos de Israel."
     },
     {
       "n": 28,
@@ -118,16 +116,15 @@
     },
     {
       "n": 29,
-      "texto": "Neste deserto ficarão estendidos os vossos ca dáveres. Todos vós, os que fostes contados desde vinte anos e daí para cima, e que murmurastes contra mim,"
+      "texto": "Neste deserto ficarão estendidos os vossos cadáveres. Todos vós, os que fôstes contados desde vinte anos e daí para cima, e que murmurastes contra mim,"
     },
     {
       "n": 30,
-      "texto": "não entrareis na terra, na qual eu levantando a minha mão tinha jurado que vos faria habitar, exceto Caleb filho de Jefone, e Josué filho de Nun.",
-      "nota": "fn14_3"
+      "texto": "não entrareis na terra, na qual eu levantando a minha mão tinha jurado que vos faria habitar, exceto Caleb filho de Jefone, e Josué filho de Nun. <sup data-nota=\"fn14_3\">(3)</sup>"
     },
     {
       "n": 31,
-      "texto": "Mas eu introduzirei os vossos pequenos, que dis sestes que serviriam de despojo para vossos inimigos: para que vejam a têrra, que vos desagradou."
+      "texto": "Mas eu introduzirei os vossos pequenos, que dissestes que serviriam de despôjo para vossos inimigos: para que vejam a terra, que vos desagradou."
     },
     {
       "n": 32,
@@ -139,21 +136,19 @@
     },
     {
       "n": 34,
-      "texto": "conforme o número dos quarenta dias, em que reconhecestes a terra: Contar-se-á um ano por cada dia. E por espaço de quarenta anos pagareis a pena das vos sas iniquidades, e experimentareis a minha vingança:",
-      "nota": "fn14_4"
+      "texto": "conforme o número dos quarenta dias, em que reconhecestes a terra: Contar-se-á um ano por cada dia. E por espaço de quarenta anos pagareis a pena das vossas iniqüidades, e experimentareis a minha vingança: <sup data-nota=\"fn14_4\">(4)</sup>"
     },
     {
       "n": 35,
-      "texto": "Porque assim como o disse, assim o farei a to da esta péssima multidão, que se sublevou contra mim: Nesta solidão será consumida, e morrerá."
+      "texto": "Porque assim como o disse, assim o farei a tôda esta péssima multidão, que se sublevou contra mim: Nesta solidão será consumida, e morrerá."
     },
     {
       "n": 36,
-      "texto": "E assim todos os homens que Moisés tinha en viado a reconhecer a terra, e que depois de terem voltado tinham feito murmurar contra êle todo o povo, infaman do a terra de má,"
+      "texto": "E assim todos os homens que Moisés tinha enviado a reconhecer a terra, e que depois de terem voltado tinham feito murmurar contra êle todo o povo, infamando a terra de má,"
     },
     {
       "n": 37,
-      "texto": "morreram e foram feridos diante do Senhor.",
-      "nota": "fn14_5"
+      "texto": "morreram e foram feridos diante do Senhor. <sup data-nota=\"fn14_5\">(5)</sup>"
     },
     {
       "n": 38,
@@ -165,21 +160,19 @@
     },
     {
       "n": 40,
-      "texto": "Mas ao outro dia levantando-se de madrugada subiram ao cume do monte, e disseram: Estamos prestes para ir ao lugar, de que o Senhor falou: Porque nós pecamos.",
-      "nota": "fn14_6"
+      "texto": "Mas ao outro dia levantando-se de madrugada subiram ao cume do monte, e disseram: Estamos prestes para ir ao lugar, de que o Senhor falou: Porque nós pecamos. <sup data-nota=\"fn14_6\">(6)</sup>"
     },
     {
       "n": 41,
-      "texto": "Aos quais Moisés disse: Por que quereis vós transgredir a palavra do Senhor, o que não vos redun dará em bem?.",
-      "nota": "fn14_7"
+      "texto": "Aos quais Moisés disse: Por que quereis vós transgredir a palavra do Senhor, o que não vos redundará em bem? <sup data-nota=\"fn14_7\">(7)</sup>."
     },
     {
       "n": 42,
-      "texto": "Não queirais subir: porque não é o Senhor con vosco: Não suceda serdes destruídos diante de vossos inimigos."
+      "texto": "Não queirais subir: porque não é o Senhor convosco: Não suceda serdes destruídos diante de vossos inimigos."
     },
     {
       "n": 43,
-      "texto": "Os amalecitas e os cananeus estão à vossa vista, e vós cairéis debaixo da sua espada, porque não quises tes obedecer ao Senhor, e o Senhor não será convosco."
+      "texto": "Os amalecitas e os cananeus estão à vossa vista, e vós caireis debaixo da sua espada, porque não quisestes obedecer ao Senhor, e o Senhor não será convosco."
     },
     {
       "n": 44,
@@ -187,22 +180,21 @@
     },
     {
       "n": 45,
-      "texto": "E desceram os amalecitas e cananeus , que habi tavam no monte: e tendo-os batido e retalhado, foram- -nos perseguindo até Horma.",
-      "nota": "fn14_8"
+      "texto": "E desceram os amalecitas e cananeus; que habitavam no monte: e tendo-os batido e retalhado, foram-nos perseguindo até Horma. <sup data-nota=\"fn14_8\">(8)</sup>"
     }
   ],
   "notas": {
     "fn14_1": {
-      "rotulo": "j VÁO SEJAIS REBEDDES",
-      "texto": "Josué é um dos ràros per sonagens do Antigo Testamento, que se mostrou sempre cótno um modêlo de piedade, de té e de confiança em Deus. Bem se pode^ dizer que a sua divisa íoi sempre O Senhor está convosco, não íe* mais, e o seu livro parece escrito para demonstrar como é bem fundada a confiança que temos no Senhor."
+      "rotulo": "NÃO SEJAIS REBELDES",
+      "texto": "Josué é um dos raros personagens do Antigo Testamento, que se mostrou sempre como um modêlo de piedade, de fé e de confiança em Deus. Bem se pode dizer que a sua divisa foi sempre O Senhor está convosco, não temais, e o seu livro parece escrito para demonstrar como é bem fundada a confiança que temos no Senhor."
     },
     "fn14_2": {
       "rotulo": "PARA QUE OUÇAM OS EGÍPCIOS",
-      "texto": "E' notável esta prece de Moisés; nota-se uma .viva eloqiiéncia e ao mesmo tempo a santa audácia com que Moisés discute a ameaça divina, procuran do demonstrar ao Senhor a impossibilidade da execução, invocando a honra de Deus e a Misericórdia Infinita, respectivamente nos vv. 13-17 • 18-19. 61 — tinha prometido com juramento: Por isso os matou no deserto."
+      "texto": "E’ notável esta prece de Moisés; nota-se uma viva eloqüência e ao mesmo tempo a santa audácia com que Moisés discute a ameaça divina, procurando demonstrar ao Senhor a impossibilidade da execução, invocando a honra de Deus e a Misericórdia Infinita, respectivamente nos vv. 13-17 e 18-19."
     },
     "fn14_3": {
-      "rotulo": "LEVANTANDO. A MINHA MAO",
-      "texto": "*A Bíblia acomoda-ae & linguagem popular, e por isso ' emprega esta expressão e outra6 semelhantes; ex. a face de Deus fix 33, 23. Os .olhos de Deus, 1 RS 16, 19, etc., nunca ensinando o antropomorfismo, mas declarando sempre que Deus ó puro espírito."
+      "rotulo": "LEVANTANDO A MINHA MÃO",
+      "texto": "A Bíblia acomoda-se à linguagem popular, e por isso emprega esta expressão e outras semelhantes; ex. a face de Deus Ex 33, 23. Os olhos de Deus, 1 Rs 15, 19, etc., nunca ensinando o antropomorfismo, mas declarando sempre que Deus é puro espírito."
     },
     "fn14_4": {
       "rotulo": "POR ESPAÇO DE QUARENTA ANOS",
@@ -210,15 +202,19 @@
     },
     "fn14_5": {
       "rotulo": "MORRERAM",
-      "texto": "Imediatumente. porque foram os cliefes da revolta."
+      "texto": "Imediatamente, porque foram os chefes da revolta."
     },
     "fn14_6": {
-      "rotulo": "ESTAMOS PRESTES PARA IR AO LÚCIAK",
-      "texto": "Isto para entrár em Canaã."
+      "rotulo": "ESTAMOS PRESTES PARA IR AO LUGAR",
+      "texto": "Isto é, para entrar em Canaã."
     },
     "fn14_7": {
       "rotulo": "POR QUE QUEREIS TRANSGREDIR",
-      "texto": "O Senhor proi bira os hebreus de ir avante, e obrigara-os ao regresso; ou melhor, Deus reservou-se dar-llies o sinal das marchas por meio da coluna de nuvens."
+      "texto": "O Senhor proibira os hebreus de ir avante, e obrigara-os ao regresso; ou melhor, Deus reservou-se dar-lhes o sinal das marchas por meio da coluna de nuvens."
+    },
+    "fn14_8": {
+      "rotulo": "HORMA",
+      "texto": "(Sefaalte) ao sul de Bersabee, no deserto."
     }
   }
 }

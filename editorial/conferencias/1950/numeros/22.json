@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-02.pdf",
+      "paginas": [
+        90,
+        96
+      ],
+      "sha256": "f13458ab608159cda4947bc31c77505c5aeaf2c3a6594516b953d3376c5c858b"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "E tendo partido dali"
+  },
+  "ultimo": {
+    "versiculo": 41,
+    "trecho": "e viu a última parte do povo. (8)"
+  },
+  "recorte_sha256": "f3a5e88752ec54b29c71702325f4355d593c889b96ba37bfa9fb5cbaeac9b566",
+  "observacao": "A página 90 também contém o fim do capítulo 21.",
+  "ocr_sha256": "7fcd49b76e619a02a886cecae333104f0ed898cdc0c815daa190c82f60e11191"
+}

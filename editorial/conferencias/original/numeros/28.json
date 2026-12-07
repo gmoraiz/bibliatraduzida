@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-03.pdf",
+      "paginas": [
+        213,
+        218
+      ],
+      "sha256": "288ab6a68f48276d62d5eb3824a601e5726f19dc8a43e9ac36f41aeb547470b2"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Disse tambem o Senhor a Moysés:"
+  },
+  "ultimo": {
+    "versiculo": 31,
+    "trecho": "serão sem defeito."
+  },
+  "recorte_sha256": "e789d8b055df0a15cc7394a12eb5e73fee3179329e760c1b63f869a355205916",
+  "observacao": "Páginas impressas 195–200. O fim de XXVIII divide a p. 200 com o começo de XXIX.",
+  "ocr_sha256": "484ce8592559164474f5d62e7089c33e28f6168df7fc51c514713b9db202cdc9"
+}

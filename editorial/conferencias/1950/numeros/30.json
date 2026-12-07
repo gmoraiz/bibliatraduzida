@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-02.pdf",
+      "paginas": [
+        121,
+        123
+      ],
+      "sha256": "f13458ab608159cda4947bc31c77505c5aeaf2c3a6594516b953d3376c5c858b"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Referiu pois Moisés aos filhos de Israel"
+  },
+  "ultimo": {
+    "versiculo": 17,
+    "trecho": "em casa de seu pai."
+  },
+  "recorte_sha256": "71782a8cfa08e8a4260526d02a2bf900f27d99ee5b191e363a1251440e709dcb",
+  "observacao": "A página 121 também contém o fim do capítulo 29. A página 123 também contém o início do capítulo 31.",
+  "ocr_sha256": "714578eb94e1080071869c0cc59edee43a50ccb4e403c7e54e49aa639b47f97f"
+}

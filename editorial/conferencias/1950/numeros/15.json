@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-02.pdf",
+      "paginas": [
+        65,
+        68
+      ],
+      "sha256": "f13458ab608159cda4947bc31c77505c5aeaf2c3a6594516b953d3376c5c858b"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Falou o Senhor a Moisés"
+  },
+  "ultimo": {
+    "versiculo": 41,
+    "trecho": "para ser vosso Deus."
+  },
+  "recorte_sha256": "a791d6231c09dd93ef44d5e0433c9226e1e3bbc2068f923fd4fff491e92838b2",
+  "observacao": "A página 65 também contém o fim do capítulo 14. A página 68 também contém o início do capítulo 16.",
+  "ocr_sha256": "89e511dd2eef94a864792a3889196fe2d42bc913fed3eae08f5647274dadf02c"
+}

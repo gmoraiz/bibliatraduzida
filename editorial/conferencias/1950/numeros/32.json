@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-02.pdf",
+      "paginas": [
+        128,
+        132
+      ],
+      "sha256": "f13458ab608159cda4947bc31c77505c5aeaf2c3a6594516b953d3376c5c858b"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Ora os filhos de Rúben e de Gad"
+  },
+  "ultimo": {
+    "versiculo": 42,
+    "trecho": "chamando-a Nobe. (8)"
+  },
+  "recorte_sha256": "8ff02724a98ff4c513a383e1ac7aa39ae90ff84d76f8b91b4c07b008f28cbb2b",
+  "observacao": "A página 128 também contém o fim do capítulo 31.",
+  "ocr_sha256": "a9c5d1fb3f6e43316f026c10a7e317d08d35c5acc66a2bf0b1c9c2ef0b04468e"
+}

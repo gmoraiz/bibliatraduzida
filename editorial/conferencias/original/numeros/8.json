@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-03.pdf",
+      "paginas": [
+        76,
+        81
+      ],
+      "sha256": "288ab6a68f48276d62d5eb3824a601e5726f19dc8a43e9ac36f41aeb547470b2"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Tornou o Senhor a fallar a Moysés"
+  },
+  "ultimo": {
+    "versiculo": 26,
+    "trecho": "ás funções dos seus cargos."
+  },
+  "recorte_sha256": "dae728d73ff848c91abc7d4ce71b2887c925b2875865dc8fc2459d5013ee9364",
+  "observacao": "Páginas impressas 58–63. O início compartilha a p. 58 com VII e IX começa na p. 64.",
+  "ocr_sha256": "3a8a9538debdd51f4aeedaa74016ae6ea00c227982555f6bd4ded993b8f281b3"
+}

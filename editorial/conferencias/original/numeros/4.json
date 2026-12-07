@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-03.pdf",
+      "paginas": [
+        42,
+        51
+      ],
+      "sha256": "288ab6a68f48276d62d5eb3824a601e5726f19dc8a43e9ac36f41aeb547470b2"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Fallou mais o Senhor a Moysés"
+  },
+  "ultimo": {
+    "versiculo": 49,
+    "trecho": "como o Senhor lho tinha ordenado."
+  },
+  "recorte_sha256": "52fdd74f5155d4f36c3a888f670793f19e03bb672533a384d881d4cd8540f111",
+  "observacao": "Páginas impressas 24–33. As extremidades são compartilhadas com III e V.",
+  "ocr_sha256": "5a929e818eacd45ef0f9c5e4ad471cd5fc5a6089e90211fff1b2df92aef7b147"
+}

@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-02.pdf",
+      "paginas": [
+        73,
+        75
+      ],
+      "sha256": "f13458ab608159cda4947bc31c77505c5aeaf2c3a6594516b953d3376c5c858b"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Depois falou o Senhor a Moisés"
+  },
+  "ultimo": {
+    "versiculo": 13,
+    "trecho": "até não ficar nenhum?"
+  },
+  "recorte_sha256": "6609f31648b75248b7cac722c38139685a3fdfb23443d6202a08d71d01555d85",
+  "observacao": "A página 73 também contém o fim do capítulo 16. A página 75 também contém o início do capítulo 18. A nota (1) continua da página física 73 na 74, e a nota (3), da 74 na 75.",
+  "ocr_sha256": "3f5d725071917acdfeace7d685f9b0d3da38ca254efa8f003dabfd7ee75c7ee7"
+}

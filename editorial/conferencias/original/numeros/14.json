@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-03.pdf",
+      "paginas": [
+        110,
+        118
+      ],
+      "sha256": "288ab6a68f48276d62d5eb3824a601e5726f19dc8a43e9ac36f41aeb547470b2"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Todo o Povo pois se poz"
+  },
+  "ultimo": {
+    "versiculo": 45,
+    "trecho": "forão-nos perseguindo até Horma."
+  },
+  "recorte_sha256": "eaa1d918f305fef903df60cad85b950633199134be1132141332fec2a2a28464",
+  "observacao": "Páginas impressas 92–100. Notas nas físicas 113, 114 e 116. O capítulo XV começa na 119.",
+  "ocr_sha256": "8a17c29292eeb29f93c9b9f92700c557066a9e2865d8772cef65724559633866"
+}

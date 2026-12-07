@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-03.pdf",
+      "paginas": [
+        208,
+        212
+      ],
+      "sha256": "288ab6a68f48276d62d5eb3824a601e5726f19dc8a43e9ac36f41aeb547470b2"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Ora as filhas de Salfaad"
+  },
+  "ultimo": {
+    "versiculo": 23,
+    "trecho": "o que o Senhor lhe havia mandado."
+  },
+  "recorte_sha256": "31b84a8d5cc7568589c4f56a5abcb9ec97a4def41d6455b33598e93236592a70",
+  "observacao": "Páginas impressas 190–194. A data de 27:1 está à margem. A p. 190 inclui o fim de XXVI. A nota (b) continua da p. 191 à p. 192.",
+  "ocr_sha256": "0dc9217b0c76434bd69bbf5f38adf3054a36f8c3d3d141718187702ed16db7e1"
+}

@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-03.pdf",
+      "paginas": [
+        252,
+        256
+      ],
+      "sha256": "288ab6a68f48276d62d5eb3824a601e5726f19dc8a43e9ac36f41aeb547470b2"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Fallou mais o Senhor a Moysés"
+  },
+  "ultimo": {
+    "versiculo": 29,
+    "trecho": "a terra de Canaan."
+  },
+  "recorte_sha256": "35243cc1b3e3db24683c697261075f18ab8cbc42610fa7973a60c3c5d1beccd1",
+  "observacao": "Páginas impressas 234–238. A p. 234 traz também o fim de XXXIII.",
+  "ocr_sha256": "e9d80c326cd639edc01e64ad5afe440fab15a673f5ef6208b66a131b5e35b0c7"
+}

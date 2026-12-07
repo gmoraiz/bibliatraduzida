@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-02.pdf",
+      "paginas": [
+        101,
+        104
+      ],
+      "sha256": "f13458ab608159cda4947bc31c77505c5aeaf2c3a6594516b953d3376c5c858b"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Balaam vendo que era do agrado do Senhor"
+  },
+  "ultimo": {
+    "versiculo": 25,
+    "trecho": "por onde tinha vindo."
+  },
+  "recorte_sha256": "8d021c2370c1de095fce8d9de363e33584aa5e4a6a7116da24cfbdbae774e942",
+  "observacao": "A página 101 também contém o fim do capítulo 23. A página 104 também contém o início do capítulo 25.",
+  "ocr_sha256": "118537c30b7e688b4d7f5cdff678666d7b7a4b973ba4315544e37592196e0f42"
+}

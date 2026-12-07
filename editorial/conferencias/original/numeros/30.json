@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-03.pdf",
+      "paginas": [
+        225,
+        229
+      ],
+      "sha256": "288ab6a68f48276d62d5eb3824a601e5726f19dc8a43e9ac36f41aeb547470b2"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Referio Moysés aos filhos d’Israel"
+  },
+  "ultimo": {
+    "versiculo": 17,
+    "trecho": "em casa de seu pai."
+  },
+  "recorte_sha256": "75e86da73617d4117dc1b08a460a44db54955d62081355469a27b643b735fdb2",
+  "observacao": "Páginas impressas 207–211. Páginas compartilhadas com XXIX e XXXI. A nota (a) continua da p. 208 à p. 209.",
+  "ocr_sha256": "4def6ef44a0a6834cf8a9366762e9b08dec3c810f0fcf21435f45b5548458581"
+}

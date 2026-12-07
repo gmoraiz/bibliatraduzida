@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-03.pdf",
+      "paginas": [
+        104,
+        110
+      ],
+      "sha256": "288ab6a68f48276d62d5eb3824a601e5726f19dc8a43e9ac36f41aeb547470b2"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Depois disto partio o Povo"
+  },
+  "ultimo": {
+    "versiculo": 34,
+    "trecho": "pareciamos nós como huns gafanhotos."
+  },
+  "recorte_sha256": "9f91beb5ede31b26c38284f53b94fe73e9951b6adb45cd7f7bf10ef45cb2d02c",
+  "observacao": "Páginas impressas 86–92. A nota (f) continua da física 107 na 108. A nota (h) termina antes do capítulo XIV na física 110.",
+  "ocr_sha256": "f85ff06c68de2e759c12823a2358e543d8833f4a33983720f3aa438698500193"
+}

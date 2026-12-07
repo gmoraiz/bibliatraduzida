@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-03.pdf",
+      "paginas": [
+        138,
+        145
+      ],
+      "sha256": "288ab6a68f48276d62d5eb3824a601e5726f19dc8a43e9ac36f41aeb547470b2"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Disse o Senhor a Arão"
+  },
+  "ultimo": {
+    "versiculo": 32,
+    "trecho": "e não morrais."
+  },
+  "recorte_sha256": "5bf02d9e462b79628a8e86a71aca2fec2d944a0a2a76f8cd956f5c13ed4f826c",
+  "observacao": "Páginas impressas 120–127. O começo partilha a página 120 com o fim de XVII. A nota (a) segue na página 121. XIX começa na página 128.",
+  "ocr_sha256": "0d23c44e6021010f245bd2f1300d069732f1c501db7a9f60de1fae390a938e41"
+}

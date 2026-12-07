@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-03.pdf",
+      "paginas": [
+        82,
+        86
+      ],
+      "sha256": "288ab6a68f48276d62d5eb3824a601e5726f19dc8a43e9ac36f41aeb547470b2"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "No segundo anno"
+  },
+  "ultimo": {
+    "versiculo": 23,
+    "trecho": "que o Senhor lhes tinha dado por meio de Moysés."
+  },
+  "recorte_sha256": "0d88d6100a0d231d054449ae6ab8870001963412c21da52676dbc5d7903192eb",
+  "observacao": "Páginas impressas 64–68. Notas (a) e (b) na física 84. O capítulo X começa na 86.",
+  "ocr_sha256": "32ac355a94e4d32ea746496d15a76fd66a34cbf0e157feba6ac52a5589641062"
+}

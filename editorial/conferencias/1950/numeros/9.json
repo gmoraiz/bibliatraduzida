@@ -1,0 +1,22 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-02.pdf",
+      "paginas": [
+        44,
+        46
+      ],
+      "sha256": "f13458ab608159cda4947bc31c77505c5aeaf2c3a6594516b953d3376c5c858b"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Falou o Senhor a Moisés no deserto de Sinai"
+  },
+  "ultimo": {
+    "versiculo": 23,
+    "trecho": "dada por meio de Moisés."
+  },
+  "recorte_sha256": "0fae32c57922ae9721646f78c1131bc8479cafb1fbde6bc6b0d3257e73772f52",
+  "ocr_sha256": "8081a5697921aa5ce54d225bad8919abb706b0ce35bfcd8626b2a61d914acff6"
+}

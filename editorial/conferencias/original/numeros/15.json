@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-03.pdf",
+      "paginas": [
+        119,
+        125
+      ],
+      "sha256": "288ab6a68f48276d62d5eb3824a601e5726f19dc8a43e9ac36f41aeb547470b2"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Fallou o Senhor a Moysés"
+  },
+  "ultimo": {
+    "versiculo": 41,
+    "trecho": "que vos tirei do Egypto para ser vosso Deos."
+  },
+  "recorte_sha256": "3509b17bf9823860732477e980a963293f774025109287bd707594d0f846074b",
+  "observacao": "Páginas impressas 101–107. Notas (a) e (b) na física 119, (c) na 122 e (d) na 125.",
+  "ocr_sha256": "ae6d4371fc0b553f6da4e263738a9dea78fe3ab5cec6ae11ee0e821f6002c284"
+}

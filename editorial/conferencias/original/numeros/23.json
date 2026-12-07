@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-03.pdf",
+      "paginas": [
+        177,
+        182
+      ],
+      "sha256": "288ab6a68f48276d62d5eb3824a601e5726f19dc8a43e9ac36f41aeb547470b2"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Então disse Balaão a Balac"
+  },
+  "ultimo": {
+    "versiculo": 30,
+    "trecho": "hum novilho, e hum carneiro."
+  },
+  "recorte_sha256": "ececa6a1ff1c2f5b4cd511919e11079cd6564ea63bfc17a2f6ef7f49cb9a19c8",
+  "observacao": "Páginas impressas 159–164. XXII termina na página 159. Data à margem de 23:1. A nota (c) atravessa as páginas 161 e 162. XXIV começa na página 165.",
+  "ocr_sha256": "66fd7dba40c1bbb5104c0bdaf79e98834b5cb9c532e23d696f3032ee1230ed9d"
+}

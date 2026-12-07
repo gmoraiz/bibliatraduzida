@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-03.pdf",
+      "paginas": [
+        167,
+        177
+      ],
+      "sha256": "288ab6a68f48276d62d5eb3824a601e5726f19dc8a43e9ac36f41aeb547470b2"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Partidos daquelle lugar"
+  },
+  "ultimo": {
+    "versiculo": 41,
+    "trecho": "a ultima parte do Povo."
+  },
+  "recorte_sha256": "72f7a7339da075746f95e7ab477cb811068a46bbbb017e1650030510eb167b8e",
+  "observacao": "Páginas impressas 149–159. Data à margem de 22:1. A nota (a) atravessa as páginas 149 e 150, a (g) as páginas 155 e 156, e a (h) as páginas 158 e 159. XXIII inicia na página 159.",
+  "ocr_sha256": "6b858ccb7a5195d7a2038a18f10448f096587c4f34fb8a6f58c8a92ac4ea38cc"
+}

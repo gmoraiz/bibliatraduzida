@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-02.pdf",
+      "paginas": [
+        106,
+        111
+      ],
+      "sha256": "f13458ab608159cda4947bc31c77505c5aeaf2c3a6594516b953d3376c5c858b"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Depois que foi derramado o sangue dos culpados"
+  },
+  "ultimo": {
+    "versiculo": 65,
+    "trecho": "e Josué filho de Nun."
+  },
+  "recorte_sha256": "7ce946d108d72f16bdf4c50194fd5a03f0cefb9162e1f949c370bd6978191df7",
+  "observacao": "A página 106 também contém o fim do capítulo 25.",
+  "ocr_sha256": "03bab2bc7d08564d8d981feaa260eaa9182067cdd0ef0f087491e969804fa6e3"
+}

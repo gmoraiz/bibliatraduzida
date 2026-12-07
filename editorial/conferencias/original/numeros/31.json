@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-03.pdf",
+      "paginas": [
+        229,
+        237
+      ],
+      "sha256": "288ab6a68f48276d62d5eb3824a601e5726f19dc8a43e9ac36f41aeb547470b2"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Depois fallou o Senhor a Moysés"
+  },
+  "ultimo": {
+    "versiculo": 54,
+    "trecho": "dos filhos d’Israel diante do Senhor."
+  },
+  "recorte_sha256": "be6a9f0375154df56ec9a843d9c56d0f07fc918d95453a0dc545157d9041ad48",
+  "observacao": "Páginas impressas 211–219. Extremos compartilhados com XXX e XXXII.",
+  "ocr_sha256": "895b69b9cdec5dc94f532f0dc49b68b239e243f79073373671169150ad5c0a92"
+}

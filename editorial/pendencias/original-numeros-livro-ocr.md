@@ -1,17 +1,15 @@
 # Transcrever Números na edição original
 
-- Estado: backlog
+- Estado: concluido
 - Prioridade: normal
 - Edição: original
 - Livro: numeros
 - Capítulos: 1-36
 
-Os capítulos 1–36 têm PDFs individuais na original e aguardam transcrição. A edição de 1950 já tem os 36 capítulos em JSON. [PDFs da original](../../edicoes/figueiredo-original/numeros/) · [Textos de 1950](../../edicoes/figueiredo/numeros/) · [Volume da original](../../material/biblia-figueiredo-original/at-03.pdf)
+Os 36 capítulos estão no índice, com 1.288 versículos, 152 rodapés e nove datas marginais. A prefação está na página física 19 do tomo III. Os capítulos vão da página física 21 à 266, impressas 3–248. Na referência à burra de Balaão, a prefação traz um X mais claro imediatamente antes de XII. A transcrição conserva XXII. [Índice e prefação](../../edicoes/figueiredo-original/numeros/index.json) · [Fac-símile da prefação](../../edicoes/figueiredo-original/numeros/introducao.pdf) · [Tomo III](../../material/biblia-figueiredo-original/at-03.pdf)
 
-Em 1950, há vínculos de notas a resolver nos capítulos 1–2, 4–7, 10–12, 14–15, 21–26, 28, 31–33 e 35. Retomar o cartão existente ao conferir cada um desses capítulos. [Vínculos de notas de Números](1950-numeros-livro-vinculos-de-notas.md)
+Cada capítulo passou pelas duas leituras e pela conferência dos versículos, chamadas e rodapés. A edição de 1950 foi cotejada antes da original em cada capítulo. As 72 fichas passaram na validação de OCR e os 72 JSONs na verificação estrutural. No leitor e na comparação, foram conferidos o texto e a numeração de todos os versículos, as nove datas e o destino das 328 chamadas das duas edições. [Fichas da original](../conferencias/original/numeros/) · [Fichas de 1950](../conferencias/1950/numeros/)
 
-Para cada capítulo, conferir o recorte de 1950 no volume e cotejar integralmente o JSON existente, dos versículos aos rodapés. Registrar a evidência e verificar `python scripts/conferencia.py ocr 1950 numeros N`, substituindo `N` pelo capítulo. [Fichas de conferência](../conferencias/README.md)
+Em 1:37, a original traz «trinta e dous mil e duzentos» para Benjamim. A edição de 1950 traz «trinta e cinco mil e quatrocentos». Em 17:12, a original imprime 42. Em 21:9 e 21:12, imprime respectivamente 6 e 11. Esses três números ficam visíveis na leitura e na comparação, com a sequência de referências preservada. [Original, capítulo 1](../../edicoes/figueiredo-original/numeros/1.json) · [1950, capítulo 1](../../edicoes/figueiredo/numeros/1.json) · [Ficha do capítulo 17](../conferencias/original/numeros/17.json) · [Ficha do capítulo 21](../conferencias/original/numeros/21.json)
 
-Com o capítulo de 1950 aceito, conferir no tomo da original as páginas do PDF correspondente e registrar a ficha do recorte. Transcrever o sumário, os versículos e as notas da original, incluindo as continuações em páginas suplementares. Fazer a segunda leitura e validar o JSON antes de registrar o OCR. [Rotina de transcrição e publicação](../../AGENTS.md)
-
-Concluir quando os 36 capítulos constarem no índice da original e cada um passar em `python scripts/conferencia.py ocr original numeros N`.
+Em 35:6, as duas chamadas aparecem entre palavras e abrem rodapés distintos. A leitura das notas abrange as páginas impressas 240–242. [Capítulo 35](../../edicoes/figueiredo-original/numeros/35.json) · [Ficha do capítulo 35](../conferencias/original/numeros/35.json)

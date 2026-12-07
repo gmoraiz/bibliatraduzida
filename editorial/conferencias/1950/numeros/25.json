@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-02.pdf",
+      "paginas": [
+        104,
+        106
+      ],
+      "sha256": "f13458ab608159cda4947bc31c77505c5aeaf2c3a6594516b953d3376c5c858b"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Neste tempo estava Israel em Cetim"
+  },
+  "ultimo": {
+    "versiculo": 18,
+    "trecho": "por causa do sacrilégio de Fogor."
+  },
+  "recorte_sha256": "f91fa81fffc9e858b93a8850a3142ec2b147447028d5a57c0f22699e7de71aa4",
+  "observacao": "A página 104 também contém o fim do capítulo 24. A página 106 também contém o início do capítulo 26.",
+  "ocr_sha256": "e29878f4397b8b58bcdac53fd39191a348ec852152160897607af9db681617ce"
+}

@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-03.pdf",
+      "paginas": [
+        93,
+        100
+      ],
+      "sha256": "288ab6a68f48276d62d5eb3824a601e5726f19dc8a43e9ac36f41aeb547470b2"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Entretanto levantou-se no Povo"
+  },
+  "ultimo": {
+    "versiculo": 34,
+    "trecho": "vierão a Haseroth, onde ficárão."
+  },
+  "recorte_sha256": "b4efbcc6a4eac3d388077fc159c018bf13d04e28b2b4c9e3f82bcf3f3998da24",
+  "observacao": "Páginas impressas 75–82. Notas nas físicas 94, 98 e 99. O capítulo XII começa na física 100.",
+  "ocr_sha256": "ef7aae2e651d383b39f183f4c49a8958ab1d18000978b7bb212d7fea84ab2d96"
+}

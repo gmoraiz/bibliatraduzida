@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-03.pdf",
+      "paginas": [
+        146,
+        150
+      ],
+      "sha256": "288ab6a68f48276d62d5eb3824a601e5726f19dc8a43e9ac36f41aeb547470b2"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Tornou a fallar o Senhor a Moysés"
+  },
+  "ultimo": {
+    "versiculo": 22,
+    "trecho": "estará immundo até á tarde."
+  },
+  "recorte_sha256": "5254746fb19be9590eecaa59abe1995e02ccd0568e32641213362911117f1b61",
+  "observacao": "Páginas impressas 128–132. XVIII termina na página 127 e XX começa na página 133. As três notas de XIX se completam no mesmo recorte.",
+  "ocr_sha256": "2a9745076a7be98553fcd0172ba36d2ec233c50ddec37ba3f144a4dc45f11919"
+}

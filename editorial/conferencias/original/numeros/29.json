@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-03.pdf",
+      "paginas": [
+        218,
+        225
+      ],
+      "sha256": "288ab6a68f48276d62d5eb3824a601e5726f19dc8a43e9ac36f41aeb547470b2"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "O primeiro dia do setimo mez"
+  },
+  "ultimo": {
+    "versiculo": 39,
+    "trecho": "ou por devoção voluntaria."
+  },
+  "recorte_sha256": "084f7099727d5a065be108947318092a7a86bbed11a5554f1ea6841f42640e39",
+  "observacao": "Páginas impressas 200–207. Páginas compartilhadas com XXVIII e XXX.",
+  "ocr_sha256": "0d9ec12a5d116338246c5525b99b8b5b98936518a5bfc40e65b990ad15cec2f5"
+}

@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-03.pdf",
+      "paginas": [
+        58,
+        63
+      ],
+      "sha256": "288ab6a68f48276d62d5eb3824a601e5726f19dc8a43e9ac36f41aeb547470b2"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Fallou mais o Senhor a Moysés"
+  },
+  "ultimo": {
+    "versiculo": 27,
+    "trecho": "e eu os abençoarei."
+  },
+  "recorte_sha256": "ace8ebcaa54d157f4911d8df199f2636585e1ae69fffdc902c023127e3e5868f",
+  "observacao": "Páginas impressas 40–45. A nota (d) de 6:26 termina na p. 45, e o capítulo VII começa na página seguinte.",
+  "ocr_sha256": "1aa052b1f23289624d88d1767abda26d1b2230137a5db6326a60400e3d9b224a"
+}

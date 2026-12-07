@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-03.pdf",
+      "paginas": [
+        257,
+        264
+      ],
+      "sha256": "288ab6a68f48276d62d5eb3824a601e5726f19dc8a43e9ac36f41aeb547470b2"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Disse mais o Senhor a Moysés"
+  },
+  "ultimo": {
+    "versiculo": 34,
+    "trecho": "entre os filhos d’Israel."
+  },
+  "recorte_sha256": "6e6349858c94a9e07bfb7cdbd6c85e4cc261732af81331e6a54452d0bf3e4c6e",
+  "observacao": "Páginas impressas 239–246. A p. 246 traz também o início de XXXVI. Em 35,6, a nota (a) ocupa as pp. 240–241 e a nota (b), as pp. 241–242.",
+  "ocr_sha256": "5bf12f4be653d807f35c250879329766fa1e5aaa74a495c4391654c212241116"
+}

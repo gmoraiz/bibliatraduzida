@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-03.pdf",
+      "paginas": [
+        158,
+        166
+      ],
+      "sha256": "288ab6a68f48276d62d5eb3824a601e5726f19dc8a43e9ac36f41aeb547470b2"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Arad, Rei Cananeo"
+  },
+  "ultimo": {
+    "versiculo": 35,
+    "trecho": "e fizerão-se senhores do seu paiz."
+  },
+  "recorte_sha256": "a9ea3c6aea3b67526fee1e0bc4d434e1ce2b5af6ef37ebdf1131b9fafd68e811",
+  "observacao": "Páginas impressas 140–148. XX termina na página 140. XXI traz data marginal em 21:1, com notas (a) e (b) continuadas nas páginas 141 e 142. Na sequência dos versículos, a página 143 traz 6 entre 8 e 10, e a página 144 abre com 11 entre 11 e 13. XXII começa na página 149.",
+  "ocr_sha256": "5570de5aa4169e157bfd3f20f1f3512e4d4214f338cddaf25955ec23e2f71a07"
+}

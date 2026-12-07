@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-02.pdf",
+      "paginas": [
+        97,
+        101
+      ],
+      "sha256": "f13458ab608159cda4947bc31c77505c5aeaf2c3a6594516b953d3376c5c858b"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Então disse Balaam a Balac"
+  },
+  "ultimo": {
+    "versiculo": 30,
+    "trecho": "e os carneiros sôbre o altar."
+  },
+  "recorte_sha256": "87ae38a0591fecbc06582425195d168d926ad0f3a68268a3f63a3248bd676829",
+  "observacao": "A página 101 também contém o início do capítulo 24.",
+  "ocr_sha256": "89829b51fb9af134efc0e99015bada22dc9a9e49dc8bec59b3c5db3be73b9815"
+}

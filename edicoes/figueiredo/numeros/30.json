@@ -1,6 +1,6 @@
 {
   "num": 30,
-  "sumario": "LEIS SOBRE OS VOTOS, E PROMESSAS DAS MULHERES.",
+  "sumario": "LEIS SÔBRE OS VOTOS, E PROMESSAS DAS MULHERES.",
   "versiculos": [
     {
       "n": 1,
@@ -8,17 +8,15 @@
     },
     {
       "n": 2,
-      "texto": "e disse aos príncipes das tribos dos filhos de Israel: Eis-aqui a palavra que o Senhor ordenou:.",
-      "nota": "fn30_1"
+      "texto": "e disse aos príncipes das tribos dos filhos de Israel: Eis-aqui a palavra que o Senhor ordenou: <sup data-nota=\"fn30_1\">(1)</sup>."
     },
     {
       "n": 3,
-      "texto": "Se algum homem fizer um voto ao Senhor, ou se obrigar com juramento: deve não faltar à sua palavra, mas cumprir tudo o que prometeu.",
-      "nota": "fn30_2"
+      "texto": "Se algum homem fizer um voto ao Senhor, ou se obrigar com juramento: deve não faltar à sua palavra, mas cumprir tudo o que prometeu. <sup data-nota=\"fn30_2\">(2)</sup>"
     },
     {
       "n": 4,
-      "texto": "Se alguma mulher fizer um voto, e se obrigar, com juramento, estando em casa de seu pai, e ainda em idade de menina: se o pai sabendo do voto que ela.fêz, e do ju ramento com que obrigou a sua alma, não disse nada está ela obrigada ao seu voto:"
+      "texto": "Se alguma mulher fizer um voto, e se obrigar com juramento, estando em casa de seu pai, e ainda em idade de menina: se o pai sabendo do voto que ela fêz, e do juramento com que obrigou a sua alma, não disse nada, está ela obrigada ao seu voto:"
     },
     {
       "n": 5,
@@ -26,23 +24,23 @@
     },
     {
       "n": 6,
-      "texto": "Porém se o pai logo que o ouviu, o contradisser"
+      "texto": "Porém se o pai logo que o ouviu, o contradisse: tanto os votos como os juramentos dela serão nulos, e ela não ficará obrigada ao que prometeu, porque o contradisse o pai."
     },
     {
       "n": 7,
-      "texto": "Se já tiver marido, e fizer algum voto, e saindo uma vez a palavra da sua bôca obrigar a sua alma com juram ento:"
+      "texto": "Se já tiver marido, e fizer algum voto, e saindo uma vez a palavra da sua bôca obrigar a sua alma com juramento:"
     },
     {
       "n": 8,
-      "texto": "No mesmo dia que seu marido o ouvir, e não con tradisser, ficará ela obrigada ao voto, e cumprirá tudo o que prometera:"
+      "texto": "No mesmo dia que seu marido o ouvir, e não contradisser, ficará ela obrigada ao voto, e cumprirá tudo o que prometera:"
     },
     {
       "n": 9,
-      "texto": "Mas se tendoro ouvido o contradisser, e tornar nulas as suas promessas, e as palavras com que ela tinha obrigado a sua alm a: o Senhor lhe perdoará."
+      "texto": "Mas se tendo-o ouvido o contradisser, e tornar nulas as suas promessas, e as palavras com que ela tinha obrigado a sua alma: o Senhor lhe perdoará."
     },
     {
       "n": 10,
-      "texto": "A viúva e a repudiada cumprirão todos os vo tos que fizerem."
+      "texto": "A viúva e a repudiada cumprirão todos os votos que fizerem."
     },
     {
       "n": 11,
@@ -50,7 +48,7 @@
     },
     {
       "n": 12,
-      "texto": "se o ouvir o marido, e não disser nada, nem se opuser à promessa, cumprirá ela tudo o que tinha prome tido."
+      "texto": "se o ouvir o marido, e não disser nada, nem se opuser à promessa, cumprirá ela tudo o que tinha prometido."
     },
     {
       "n": 13,
@@ -58,29 +56,29 @@
     },
     {
       "n": 14,
-      "texto": "Se fizer voto, e se obrigar com juramento a afli g ir a sua alma com jejum ou com outro gênero de absti nência, ficará no arbítrio do marido fazê-lo ela, ou não o fazer: '"
+      "texto": "Se fizer voto, e se obrigar com juramento a afligir a sua alma com jejum ou com outro gênero de abstinência, ficará no arbítrio do marido fazê-lo ela, ou não o fazer:"
     },
     {
       "n": 15,
-      "texto": "Mas se ouvindo-o o marido não disser nada, e deferir para outro dia a resolução: Cumprirá ela tudo o que.tiver votado, ou prometido: Visto que o marido não disse nada, logo que o ouviu."
+      "texto": "Mas se ouvindo-o o marido não disser nada, e deferir para outro dia a resolução: Cumprirá ela tudo o que tiver votado, ou prometido: Visto que o marido não disse nada, logo que o ouviu."
     },
     {
       "n": 16,
-      "texto": "Se porém contradisser depois que o soube, le vará êle sôbre si o pecado dela."
+      "texto": "Se porém contradisser depois que o soube, levará êle sôbre si o pecado dela."
     },
     {
       "n": 17,
-      "texto": "Estas são as leis, que o Senhor intimou a Moi sés, entre o marido e a mulher, entre o pai e a filha, que ainda está em idade de menina, ou que mora em casa de seu pai."
+      "texto": "Estas são as leis, que o Senhor intimou a Moisés, entre o marido e a mulher, entre o pai e a filha, que ainda está em idade de menina, ou que mora em casa de seu pai."
     }
   ],
   "notas": {
     "fn30_1": {
       "rotulo": "EIS-AQUI A PALAVRA",
-      "texto": "Nova lei relativa aos votos* Examina sucessivamente os votos do homem, v. 3, e da mulher, vv- 4-16: a respeito desta notam-se quatro hipóteses, se se tratar duma donzela, vv. 4-6, duma mulher casada, liga'da por voto anterior ao casamento, vv. 7-9, de mulher ruim ou repudiada, v. 10, ou duma. espósa que fôz voto depois do casamento, vv. 11-16."
+      "texto": "Nova lei relativa aos votos. Examina sucessivamente os votos do homem, v. 3, e da mulher, vv. 4-16: a respeito desta notam-se quatro hipóteses, se se tratar duma donzela, vv. 4-6, duma mulher casada, ligada por voto anterior ao casamento, vv. 7-9, de mulher ruim ou repudiada, v. 10, ou duma espôsa que fêz voto depois do casamento, vv. 11-16."
     },
     "fn30_2": {
       "rotulo": "UM VOTO",
-      "texto": "No hebreu há dois têrmos, ambos empre gados, nesta passagem: issar, voto negativo ou promessa de absten ção, de não fazer isto ou aquilo e neder, voto positivo de praticar alguma coisa. — 1 2 1 ' — tanto os votos como os juramentos dela serão nulos, e ela não ficará obrigada ao que prometeu, porque o contra disse o pai."
+      "texto": "No hebreu há dois têrmos, ambos empregados, nesta passagem: issar, voto negativo ou promessa de abstenção, de não fazer isto ou aquilo e neder, voto positivo de praticar alguma coisa."
     }
   }
 }

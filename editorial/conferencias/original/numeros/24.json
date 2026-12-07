@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-03.pdf",
+      "paginas": [
+        183,
+        190
+      ],
+      "sha256": "288ab6a68f48276d62d5eb3824a601e5726f19dc8a43e9ac36f41aeb547470b2"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Balaão tendo visto que era do"
+  },
+  "ultimo": {
+    "versiculo": 25,
+    "trecho": "por onde tinha vindo."
+  },
+  "recorte_sha256": "3231d4e533a2dc1c5122b3d673eb96a1c0d55f2e43669b56daf947c8e4b22e29",
+  "observacao": "Data marginal no v. 1. As notas (d), (f) e (l) atravessam respectivamente as páginas impressas 168–169, 169–170 e 171–172.",
+  "ocr_sha256": "2193baddfe49ac00b8af73affcf453331069abf7df02b24c10759dc62ddc6bc7"
+}

@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-02.pdf",
+      "paginas": [
+        139,
+        142
+      ],
+      "sha256": "f13458ab608159cda4947bc31c77505c5aeaf2c3a6594516b953d3376c5c858b"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Disse também o Senhor estas coisas a Moisés"
+  },
+  "ultimo": {
+    "versiculo": 34,
+    "trecho": "entre os filhos de Israel."
+  },
+  "recorte_sha256": "8d0db2d85a7c25f853725a7ce69a9455da9cbfd531548d509481da5755e9ee84",
+  "observacao": "A página 139 também contém o fim do capítulo 34. A página 142 também contém o início do capítulo 36.",
+  "ocr_sha256": "13dd7fbc8749692489559b464e5172b5611ba89977f677ffa133f3acad9e267a"
+}

@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-02.pdf",
+      "paginas": [
+        123,
+        128
+      ],
+      "sha256": "f13458ab608159cda4947bc31c77505c5aeaf2c3a6594516b953d3376c5c858b"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Depois falou o Senhor a Moisés"
+  },
+  "ultimo": {
+    "versiculo": 54,
+    "trecho": "diante do Senhor."
+  },
+  "recorte_sha256": "7e451cbaee30008d73a3b7867c8ad62906e81f926aa205f5203d42329f462569",
+  "observacao": "A página 123 também contém o fim do capítulo 30. A página 128 também contém o início do capítulo 32.",
+  "ocr_sha256": "e5508a90a23843bd1721da50065f735f613c0d3a70230c3552f0dc59ad6db4e3"
+}

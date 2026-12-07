@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-03.pdf",
+      "paginas": [
+        100,
+        103
+      ],
+      "sha256": "288ab6a68f48276d62d5eb3824a601e5726f19dc8a43e9ac36f41aeb547470b2"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Então fallárão Maria"
+  },
+  "ultimo": {
+    "versiculo": 15,
+    "trecho": "em quanto Maria não foi outra vez chamada."
+  },
+  "recorte_sha256": "6cc9f693ad782acb316bed80733ddab94e4f90dcf335694fc129175c04ee06c6",
+  "observacao": "Páginas impressas 82–85. Notas (a) na 100, (b) na 101, (c) e (d) na 102.",
+  "ocr_sha256": "144e225d6be5a26d5988fbcf0c42816240edfd2e17834b7a0171ade22505d293"
+}

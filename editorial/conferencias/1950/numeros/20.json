@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-02.pdf",
+      "paginas": [
+        81,
+        85
+      ],
+      "sha256": "f13458ab608159cda4947bc31c77505c5aeaf2c3a6594516b953d3376c5c858b"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "E vieram os filhos de Israel"
+  },
+  "ultimo": {
+    "versiculo": 30,
+    "trecho": "com tôdas as suas famílias trinta dias."
+  },
+  "recorte_sha256": "b08e620144532405c9b377d4083f5b7a8daaca8893a04ffe23378f38b4b97100",
+  "observacao": "A página 81 também contém o fim do capítulo 19. A página 85 também contém o início do capítulo 21.",
+  "ocr_sha256": "34635aaaa21d13583105ff7a848439a4c0c3d4ddea7bd9412e40d0f668bc8fef"
+}

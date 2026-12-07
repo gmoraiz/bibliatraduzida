@@ -1,0 +1,73 @@
+{
+  "num": 17,
+  "sumario": "<em>O Sacerdocio confirmado a Arão pelo milagre de florecer a sua vara.</em>",
+  "versiculos": [
+    {
+      "n": 1,
+      "texto": "Depois fallou o Senhor a Moysés, dizendo:"
+    },
+    {
+      "n": 2,
+      "texto": "Falla aos filhos d’Israel, e recebe delles huma vara por cada Tribu, doze varas de todos os Principes das Tribus; e escreverás o nome de cada Principe sobre a sua vara."
+    },
+    {
+      "n": 3,
+      "texto": "Mas o nome d’Arão <sup data-nota=\"fn17_1\"><em>(a)</em></sup> estará na Tribu de Levi: e todas as Tribus estarão escritas cada huma separadamente na sua vara."
+    },
+    {
+      "n": 4,
+      "texto": "Porás estas varas no Tabernaculo do concerto diante do testemunho, onde eu te fallarei."
+    },
+    {
+      "n": 5,
+      "texto": "A vara daquelle d’entrelles, que eu tiver escolhido, florecerá: e deste modo tolherei eu os queixumes dos filhos d’Israel, e as murmurações, que elles excitão contra vós."
+    },
+    {
+      "n": 6,
+      "texto": "Fallou pois Moysés aos filhos d’Israel: e tendo-lhe todos os Principes de cada Tribu dado cada hum sua vara, <sup data-nota=\"fn17_2\"><em>(b)</em></sup> achárão-se doze varas sem a vara d’Arão."
+    },
+    {
+      "n": 7,
+      "texto": "Tendo-as posto Moysés diante do Senhor no Tabernaculo do testemunho,"
+    },
+    {
+      "n": 8,
+      "texto": "achou no dia seguinte, quando tornou, que a vara d’Arão, que era pela familia de Levi, tinha florecido: <sup data-nota=\"fn17_3\"><em>(c)</em></sup> e que tendo lançado botões, tinha rompido em flores, donde depois d’abertas as folhas, se tinhão formado amendoas."
+    },
+    {
+      "n": 9,
+      "texto": "Moysés pois tendo tirado todas as varas de diante do Senhor, trouxe-as a todos os filhos d’Israel: e cada Tribu vio, e recebeo a sua vara."
+    },
+    {
+      "n": 10,
+      "texto": "E o Senhor disse a Moysés: Torna a levar a vara d’Arão para o Tabernaculo do testemunho, para se guardar alli para memoria da rebellião dos filhos d’Israel: e para que elles cessem de formar queixas contra mim, e não succeda morrerem."
+    },
+    {
+      "n": 11,
+      "texto": "E fez Moysés o que o Senhor lhe tinha mandado."
+    },
+    {
+      "n": 12,
+      "texto": "Os filhos d’Israel porém disserão a Moysés: Tu bem vês que nós somos todos consumidos, e que perecemos todos.",
+      "numeroImpresso": 42
+    },
+    {
+      "n": 13,
+      "texto": "Todo o que se chega ao Tabernaculo do Senhor, morre. Acaso pois seremos nós todos extinctos até não ficar nenhum?"
+    }
+  ],
+  "notas": {
+    "fn17_1": {
+      "rotulo": "<em>(a) Estará na Tribu de Levi.</em>",
+      "texto": "Pergunta-se: porque razão na vara da Tribu de Levi não foi escrito o nome de Levi, mas o d’Arão? Responde-se: porque depois de castigada a revolta de Coré, só restava por decidir a contenda, que Arão tinha com as outras Tribus, sobre a qual dellas competia o Sacerdocio; e esta foi terminada pelo grande milagre de florecer só a vara d’Arão. Estio."
+    },
+    "fn17_2": {
+      "rotulo": "<em>(b) Achárão-se doze varas afóra a vara d’Arão.</em>",
+      "texto": "Erão logo treze as varas. Este he o sentimento mais commum, e mais seguido, ainda que do Texto Original se não póde isto provar ineluctavelmente. Porque o Hebreo só diz: <em>achárão-se doze varas, e a d’Arão no meio dellas</em>. Com tudo, como a Vulgata expressamente diz aqui, que se achárão doze varas, afóra a d’Arão; e pelo Capitulo I. deste mesmo Livro, verso 47., e 49., consta que as Tribus erão treze, porque a de José se contava por duas: com razão devemos julgar, que a vara d’Arão era a decima terceira. Pereira."
+    },
+    "fn17_3": {
+      "rotulo": "<em>(c) E que tendo lançado botões, &amp;c.</em>",
+      "texto": "Quando pelo modo de se explicar da Vulgata parece, que todas estas mudanças as recebêra a vara d’Arão successivamente pelo espaço d’huma noite: o Texto Hebreo representa a cousa de modo, como se tudo se tivesse feito num instante. Porque diz assim: <em>E eis-que a vara d’Arão floreceo pela Tribu de Levi: ella deitou seus botões, produzio a sua flor, e mostrou suas amendoas</em>. Pereira."
+    }
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-02.pdf",
+      "paginas": [
+        136,
+        139
+      ],
+      "sha256": "f13458ab608159cda4947bc31c77505c5aeaf2c3a6594516b953d3376c5c858b"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Falou mais o Senhor a Moisés"
+  },
+  "ultimo": {
+    "versiculo": 29,
+    "trecho": "a terra de Canaã."
+  },
+  "recorte_sha256": "9e8b725b6b91378054aa8983e4bd3551e88de972a29500fea1be162f8c9f6d8e",
+  "observacao": "A página 136 também contém o fim do capítulo 33. A página 139 também contém o início do capítulo 35.",
+  "ocr_sha256": "7352306222c9d4a6ba80792ec3feb3a031070222006af11d6bc6ada63f18350b"
+}

@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-02.pdf",
+      "paginas": [
+        114,
+        117
+      ],
+      "sha256": "f13458ab608159cda4947bc31c77505c5aeaf2c3a6594516b953d3376c5c858b"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Disse também o Senhor a Moisés"
+  },
+  "ultimo": {
+    "versiculo": 31,
+    "trecho": "com as suas libações."
+  },
+  "recorte_sha256": "dec3e0dbaaec69b3fd9e2c3b203a6c152b0da354d79d52ed4c9af4c6190f122e",
+  "observacao": "A página 114 também contém o fim do capítulo 27. A página 117 também contém o início do capítulo 29.",
+  "ocr_sha256": "0071c0f8ccb33ac4d4e47abb2a8aff1f05d4f3da0013bd85d51632376e91562f"
+}

@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-02.pdf",
+      "paginas": [
+        55,
+        57
+      ],
+      "sha256": "f13458ab608159cda4947bc31c77505c5aeaf2c3a6594516b953d3376c5c858b"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Então falaram Maria e Aarão"
+  },
+  "ultimo": {
+    "versiculo": 15,
+    "trecho": "Maria não foi tornada a chamar."
+  },
+  "recorte_sha256": "29fd304147e4fec32e06b725314bc3e79d4c0005cc239d2b2c103d4dc0b12ea8",
+  "observacao": "A página 55 também contém o fim do capítulo 11. A página 57 também contém o início do capítulo 13.",
+  "ocr_sha256": "d711f6da79453d4da3fcdec06b08a320c43f513d5df1120f58fed31b491de4e1"
+}

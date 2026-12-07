@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-02.pdf",
+      "paginas": [
+        13,
+        17
+      ],
+      "sha256": "f13458ab608159cda4947bc31c77505c5aeaf2c3a6594516b953d3376c5c858b"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Falou mais o Senhor a Moisés"
+  },
+  "ultimo": {
+    "versiculo": 34,
+    "trecho": "das casas de seus pais."
+  },
+  "recorte_sha256": "214dd61ec0a24afa34ce8dd3c9e27d2f6d883f1c8695f07fbc1118072b154191",
+  "observacao": "A página 13 também contém o fim do capítulo 1. A página 17 também contém o início do capítulo 3.",
+  "ocr_sha256": "6e9cd08d97786515cf12d04e71bb6fce1a811f90fd01f428e405fd445664c6c6"
+}

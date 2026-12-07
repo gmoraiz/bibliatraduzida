@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-03.pdf",
+      "paginas": [
+        35,
+        42
+      ],
+      "sha256": "288ab6a68f48276d62d5eb3824a601e5726f19dc8a43e9ac36f41aeb547470b2"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Eis-aqui a posteridade d’Arão"
+  },
+  "ultimo": {
+    "versiculo": 51,
+    "trecho": "conforme lhe tinha mandado o Senhor."
+  },
+  "recorte_sha256": "6872384e434a26efc28dfb3c03a44e0b142c1714be8d2a26141e2a2b001d0c41",
+  "observacao": "Páginas impressas 17–24. As extremidades são compartilhadas com II e IV.",
+  "ocr_sha256": "4be9d18949f446bd9d6de7ae9514fbff2d18f7907cc6397ae710a8908cc93770"
+}

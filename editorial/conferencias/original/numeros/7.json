@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-03.pdf",
+      "paginas": [
+        64,
+        76
+      ],
+      "sha256": "288ab6a68f48276d62d5eb3824a601e5726f19dc8a43e9ac36f41aeb547470b2"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Depois que Moysés acabou o Tabernaculo"
+  },
+  "ultimo": {
+    "versiculo": 89,
+    "trecho": "donde elle fallava a Moysés."
+  },
+  "recorte_sha256": "9be2e9c67dadd0741cc18b444a7a96f124a528d9b606a2dc8d0b01caf29ae7a2",
+  "observacao": "Páginas impressas 46–58. O capítulo VI termina na p. 45. A p. 58 contém também o começo de VIII. Data marginal em 7:1 na p. 46. As três notas de 7:13–14 estão na p. 48 e as duas de 7:85–86, na p. 57. Na oferta do décimo dia, 7:67 traz «trinta siclos» para a redoma na p. 55.",
+  "ocr_sha256": "364a96da4426102b520818dcc0cda72cfec26513a992d270558fa0408ae41b76"
+}

@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-03.pdf",
+      "paginas": [
+        151,
+        158
+      ],
+      "sha256": "288ab6a68f48276d62d5eb3824a601e5726f19dc8a43e9ac36f41aeb547470b2"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "(a) No primeiro mez toda a multidão"
+  },
+  "ultimo": {
+    "versiculo": 30,
+    "trecho": "em todas as suas familias trinta dias."
+  },
+  "recorte_sha256": "bb35bd779050d71a3f951534136f0a16218ddf3472b7e70a05af40ecf2f7171b",
+  "observacao": "Páginas impressas 133–140. Data na margem de 20:1. A nota (e) segue da página 137 à 138. A página 140 encerra XX e abre XXI.",
+  "ocr_sha256": "016aab2805c4381c95253451ed27f0060a6516b4103df2e2be3d588fe4316149"
+}

@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-02.pdf",
+      "paginas": [
+        60,
+        65
+      ],
+      "sha256": "f13458ab608159cda4947bc31c77505c5aeaf2c3a6594516b953d3376c5c858b"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Tôda a multidão pois gritando"
+  },
+  "ultimo": {
+    "versiculo": 45,
+    "trecho": "foram-nos perseguindo até Horma. (8)"
+  },
+  "recorte_sha256": "bd4900a7b54b32fbfffcbce96050f299df84a95a0f6637a4af5bad8da5a99827",
+  "observacao": "A página 60 também contém o fim do capítulo 13. A página 65 também contém o início do capítulo 15.",
+  "ocr_sha256": "5799bca456f06b7ea8576b01088ff578401d8795704ae229d896595c413d01fa"
+}

@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-03.pdf",
+      "paginas": [
+        51,
+        57
+      ],
+      "sha256": "288ab6a68f48276d62d5eb3824a601e5726f19dc8a43e9ac36f41aeb547470b2"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Fallou mais o Senhor a Moysés"
+  },
+  "ultimo": {
+    "versiculo": 31,
+    "trecho": "a mulher receberá a pena do seu crime."
+  },
+  "recorte_sha256": "6a962f9d7ea7d03edd11d26cc46c8d910f673a1bc4ab12d44c3055ec18eabb84",
+  "observacao": "Páginas impressas 33–39. O início compartilha a p. 33 com IV e o capítulo VI começa na p. 40.",
+  "ocr_sha256": "5a55c8b19444ea3811836ab11ce29ab2aa894b10d5f5e7f662c8da4b412ed8ff"
+}

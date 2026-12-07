@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-02.pdf",
+      "paginas": [
+        17,
+        21
+      ],
+      "sha256": "f13458ab608159cda4947bc31c77505c5aeaf2c3a6594516b953d3376c5c858b"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Eis-aqui a posteridade de Aarão"
+  },
+  "ultimo": {
+    "versiculo": 51,
+    "trecho": "lhe tinha mandado o Senhor."
+  },
+  "recorte_sha256": "4533d84a1037184b12db0199551fe1c614f3cfa6b3d761e4fa3f4c97f4e23d6e",
+  "observacao": "A página 17 também contém o fim do capítulo 2. A página 21 também contém o início do capítulo 4.",
+  "ocr_sha256": "1f7164cb9d59607b087c7615587534a295336375ee627531fc319928a5a308bd"
+}

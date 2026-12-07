@@ -1,11 +1,10 @@
 {
   "num": 15,
-  "sumario": "LEIS SÔBRE OS SACRIFÍCIOS. O QUE VIOLOU O SÁBADO É APEDREJADO. FRANJAS NOS VESTIDOS.",
+  "sumario": "LEIS SÔBRE OS SACRIFÍCIOS. PRIMÍCIAS DO PÃO DEVIDAS AOS LEVITAS. EXPIAÇÃO DOS PECADOS DE OMISSÃO. VIOLADOR DOS SÁBADOS. ORLAS NOS VESTIDOS.",
   "versiculos": [
     {
       "n": 1,
-      "texto": "Falou o Senhor a Moisés, dizendo:",
-      "nota": "fn15_1"
+      "texto": "Falou o Senhor a Moisés, dizendo: <sup data-nota=\"fn15_1\">(1)</sup>"
     },
     {
       "n": 2,
@@ -13,7 +12,7 @@
     },
     {
       "n": 3,
-      "texto": "e oferecerdes ao Senhor algum holocausto, ou ví tima em cumprimento dos vossos votos, ou oferecendo dons voluntários, ou fazendo queimar nas vossas soleni dades cheiro de suavidade para o Senhor, assim de bois como de ovelhas:"
+      "texto": "e oferecerdes ao Senhor algum holocausto, ou vítima em cumprimento dos vossos votos, ou oferecendo dons voluntários, ou fazendo queimar nas vossas solenidades cheiro de suavidade para o Senhor, assim de bois como de ovelhas:"
     },
     {
       "n": 4,
@@ -25,7 +24,7 @@
     },
     {
       "n": 6,
-      "texto": "e por cada carneiro oferecerá em sacrifício duas dizimas de flor de farinha, misturada com azeite, qué seja a terça parte dum hin:"
+      "texto": "e por cada carneiro oferecerá em sacrifício duas dízimas de flor de farinha, misturada com azeite, que seja a têrça parte dum hin:"
     },
     {
       "n": 7,
@@ -37,11 +36,11 @@
     },
     {
       "n": 9,
-      "texto": "darás por cada boi três dizimas de flor de farinha, misturada com meio hin de azeite:"
+      "texto": "darás por cada boi três dízimas de flor de farinha, misturada com meio hin de azeite:"
     },
     {
       "n": 10,
-      "texto": "E de vinho para fazer as libações uma igual me dida em oferenda de suavíssimo cheiro para o Senhor."
+      "texto": "E de vinho para fazer as libações uma igual medida em oferenda de suavíssimo cheiro para o Senhor."
     },
     {
       "n": 11,
@@ -57,7 +56,7 @@
     },
     {
       "n": 14,
-      "texto": "oferecerão os sacrifícios com estas mesmas ceri mónias."
+      "texto": "oferecerão os sacrifícios com estas mesmas cerimônias."
     },
     {
       "n": 15,
@@ -81,7 +80,7 @@
     },
     {
       "n": 20,
-      "texto": "de vossas comidas. Assim como separais as pri mícias das eiras,"
+      "texto": "de vossas comidas. Assim como separais as primícias das eiras,"
     },
     {
       "n": 21,
@@ -97,11 +96,11 @@
     },
     {
       "n": 24,
-      "texto": "e se a multidão vier a cair em qualquer falta por esquecimento: Oferecerá um bezerro da manada em ho locausto de suavíssimo cheiro para o Senhor, com a sua oferenda e libações, como o pede o cerimonial, e um bode pelo pecado:"
+      "texto": "e se a multidão vier a cair em qualquer falta por esquecimento: Oferecerá um bezerro da manada em holocausto de suavíssimo cheiro para o Senhor, com a sua oferenda e libações, como o pede o cerimonial, e um bode pelo pecado:"
     },
     {
       "n": 25,
-      "texto": "E o Sacerdote rogará por tôda a multidão dos filhos de Israel e se lhes perdoará, porque não pescaram voluntariamente: Oferecerão contudo êste holocausto ao Senhor por si e pelo seu pecado c pelo seu êrro:"
+      "texto": "E o Sacerdote rogará por tôda a multidão dos filhos de Israel e se lhes perdoará, porque não pecaram voluntàriamente: Oferecerão contudo êste holocausto ao Senhor por si e pelo seu pecado e pelo seu êrro:"
     },
     {
       "n": 26,
@@ -113,7 +112,7 @@
     },
     {
       "n": 28,
-      "texto": "E o sacerdote rogará por ela, porque pecou dian te do Senhor sem o saber: e lhe alcançará o perdão, e se lhe perdoará."
+      "texto": "E o sacerdote rogará por ela, porque pecou diante do Senhor sem o saber: e lhe alcançará o perdão, e se lhe perdoará."
     },
     {
       "n": 29,
@@ -125,7 +124,7 @@
     },
     {
       "n": 31,
-      "texto": "Pois que desprezou a palavra do Senhor, e tor nou vão o seu preceito: por isso mesmo será extermina do, c levará sôbre si a sua iniquidade."
+      "texto": "Pois que desprezou a palavra do Senhor, e tornou vão o seu preceito: por isso mesmo será exterminado, e levará sôbre si a sua iniqüidade."
     },
     {
       "n": 32,
@@ -137,8 +136,7 @@
     },
     {
       "n": 34,
-      "texto": "Os quais o meteram em prisão, não sabendo o que deviam fazer dêle.",
-      "nota": "fn15_2"
+      "texto": "Os quais o meteram em prisão, não sabendo o que deviam fazer dêle. <sup data-nota=\"fn15_2\">(2)</sup>"
     },
     {
       "n": 35,
@@ -154,15 +152,15 @@
     },
     {
       "n": 38,
-      "texto": "Fala aos filhos de Israel, e lhes dirás que se fa çam umas guarnições nos remates das suas capas, pondo nelas fitas de côr de jacinto,"
+      "texto": "Fala aos filhos de Israel, e lhes dirás que se façam umas guarnições nos remates das suas capas, pondo nelas fitas de côr de jacinto,"
     },
     {
       "n": 39,
-      "texto": "para que, vendo-as, se çecordem de todos os man damentos do Senhor, e não sigam os seus pensamentos, nem os seus olhos se prostituam a vários objetos;"
+      "texto": "para que, vendo-as, se recordem de todos os mandamentos do Senhor, e não sigam os seus pensamentos, nem os seus olhos se prostituam a vários objetos;"
     },
     {
       "n": 40,
-      "texto": "mas antes mais lembrados dos preceitos do Se nhor, os cumpram, e sejam santos para com o seu Deus."
+      "texto": "mas antes mais lembrados dos preceitos do Senhor, os cumpram, e sejam santos para com o seu Deus."
     },
     {
       "n": 41,
@@ -172,15 +170,11 @@
   "notas": {
     "fn15_1": {
       "rotulo": "FALOU O SENHOR",
-      "texto": "Os cc. 15-19 contêm as leis pro mulgadas e os acontecimentos que se deram durante trinta e sete. anos no deserto, desde o terceiro ano da salda do Egito ao qua dragésimo. O presente capítulo compreende seis leis diferentes."
+      "texto": "Os cc. 15-19 contêm as leis promulgadas e os acontecimentos que se deram durante trinta e sete anos no deserto, desde o terceiro ano da saída do Egito ao quadragésimo. O presente capítulo compreende seis leis diferentes."
     },
     "fn15_2": {
-      "rotulo": "Ê O METERAM EM PRISÃO",
-      "texto": "Era assim que se pro cedia com os acusados antes do julgamento, e com os condenados antes da execução. Lev 24, 12. No deserto não devia existir prisão pròprlamente dita. O sentido do texto é que o delinquente era guar dado à vista na sua própria bàrraca, ou numa tenda separada."
-    },
-    "fn15_8": {
-      "rotulo": "HORMA",
-      "texto": "(Sefaalte) ao sul de Bersabee, no deserto."
+      "rotulo": "E O METERAM EM PRISÃO",
+      "texto": "Era assim que se procedia com os acusados antes do julgamento, e com os condenados antes da execução. Lev 24, 12. No deserto não devia existir prisão pròpriamente dita. O sentido do texto é que o delinqüente era guardado à vista na sua própria barraca, ou numa tenda separada."
     }
   }
 }

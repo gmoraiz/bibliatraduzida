@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-03.pdf",
+      "paginas": [
+        196,
+        208
+      ],
+      "sha256": "288ab6a68f48276d62d5eb3824a601e5726f19dc8a43e9ac36f41aeb547470b2"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Depois de derramado o sangue"
+  },
+  "ultimo": {
+    "versiculo": 65,
+    "trecho": "e Josué filho de Nun."
+  },
+  "recorte_sha256": "d68fa0a7a50a08aaea3f6fff80455ddbd62b74421ad79463452e1a766e0a3c10",
+  "observacao": "Páginas de início e fim compartilhadas com XXV e XXVII. As notas (a), (c) e (i) seguem nas pp. 179, 181 e 186. A data marginal pertence ao v. 1.",
+  "ocr_sha256": "f6e9e475e32dd7c9fbc5cb4b2619c02717aeee21ad1516bede6440f90f0e9258"
+}

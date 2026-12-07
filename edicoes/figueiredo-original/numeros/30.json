@@ -1,0 +1,84 @@
+{
+  "num": 30,
+  "sumario": "<em>Leis sobre os votos, e promessas das mulheres.</em>",
+  "versiculos": [
+    {
+      "n": 1,
+      "texto": "Referio Moysés aos filhos d’Israel tudo o que o Senhor lhe tinha mandado,"
+    },
+    {
+      "n": 2,
+      "texto": "e disse aos Principes das Tribus dos filhos d’Israel: Eis-aqui o que o Senhor ordenou:"
+    },
+    {
+      "n": 3,
+      "texto": "Se hum homem fez hum voto ao Senhor, ou se obrigou com juramento, deve não faltar á sua palavra, mas cumprir o que prometteo."
+    },
+    {
+      "n": 4,
+      "texto": "Quando huma mulher fez hum voto, e se ligou com juramento, se ella he rapariga, que viva ainda em casa de seu pai, e o pai sabendo do voto, que ella fez, e do juramento, com que se ligou, não disse nada; está ella obrigada ao seu voto,"
+    },
+    {
+      "n": 5,
+      "texto": "e cumprirá effectivamente tudo o que prometteo, e jurou."
+    },
+    {
+      "n": 6,
+      "texto": "Porém se o pai se oppoz ao voto, logo que o soube, tanto os votos, como os juramentos serão nullos; e ella não estará obrigada ao que prometteo; porque o pai se lhe oppoz."
+    },
+    {
+      "n": 7,
+      "texto": "<sup data-nota=\"fn30_1\"><em>(a)</em></sup> Se ella he mulher casada, que fez o voto, e pela palavra, que huma vez sahio da sua boca, se ligou com juramento,"
+    },
+    {
+      "n": 8,
+      "texto": "e seu marido o não contradisse no mesmo dia, que o soube; estará ella obrigada ao voto, e cumprirá tudo o que prometteo."
+    },
+    {
+      "n": 9,
+      "texto": "Se tendo-o sabido seu marido, este o reclamou logo, e tornou com isto nullas as suas promessas, e as palavras, com que ella se tinha obrigado; o Senhor lhe perdoará o não cumprir o voto."
+    },
+    {
+      "n": 10,
+      "texto": "A viuva, e a repudiada cumprirão todos os seus votos."
+    },
+    {
+      "n": 11,
+      "texto": "Se huma mulher, estando em casa de seu marido, se ligou por voto, e por juramento,"
+    },
+    {
+      "n": 12,
+      "texto": "e seu marido tendo-o sabido, não disse nada, e não desapprovou a promessa feita, deve ella cumprir tudo o que prometteo."
+    },
+    {
+      "n": 13,
+      "texto": "Mas se o marido o contradisse logo, não estará obrigada á promessa, visto que seu marido a desapprovou; e o Senhor lhe perdoará."
+    },
+    {
+      "n": 14,
+      "texto": "Se ella fez voto, e se obrigou com juramento a affligir a sua alma, ou com jejum, ou com outro genero d’abstinencia; dependerá da vontade de seu marido fazel-lo ella, ou não o fazer."
+    },
+    {
+      "n": 15,
+      "texto": "Se seu marido, tendo-o ouvido, não disse nada, <sup data-nota=\"fn30_2\"><em>(b)</em></sup> e esteve até o outro dia sem declarar o seu sentimento; ella cumprirá todos os seus votos, e todas as suas promessas: porque o marido não disse nada, logo que o ouvio."
+    },
+    {
+      "n": 16,
+      "texto": "Se depois que elle soube do voto de sua mulher, o desapprovou, elle será o que fique encarregado da sua iniquidade."
+    },
+    {
+      "n": 17,
+      "texto": "Estas são as Leis, que o Senhor deo a Moysés, para serem guardadas entre o marido, e sua mulher, entre o pai, e sua filha, que ainda he rapariga, ou que mora em casa de seu pai."
+    }
+  ],
+  "notas": {
+    "fn30_1": {
+      "rotulo": "<em>(a) Se ella he mulher casada, &amp;c.</em>",
+      "texto": "Isto se diz por opposição ao verso 11. onde se falla daquella, que está já em casa de seu marido. Entre os Hebreos não era raro que huma mulher casada estivesse por algum tempo em casa de seu pai. Assim succedeo a Raquel, e a Lia. Este verso 7. he huma continuação do verso 4. onde Moysés considera o voto d’huma rapariga, que vive em casa de seu pai antes de ser casada. Aqui a considera elle como já casada, mas vivendo ainda em casa de seu pai. De Carrieres. Mas Calmet com outros Interpretes entendem aqui por marido não o que já o he para o direito do thalamo, mas o que está para o ser, isto he, o futuro esposo: e consequentemente por casada entendem elles a desposada, ou concertada para casar. A qual neste modo de entender o Texto não podia fazer voto, ou promessa alguma, sem consentimento daquelle, com quem estava ajustada pelos esponsaes. Pereira."
+    },
+    "fn30_2": {
+      "rotulo": "<em>(b) E esteve até o outro dia, &amp;c.</em>",
+      "texto": "Tanto os pais, como os maridos não tinhão senão hum dia para deliberar sobre os votos de suas filhas, ou mulheres. A este respeito não se attendia ao tempo, em que fora feito o voto; mas ao tempo, que havia, que o pai, ou marido tinha sido informado delle. Calmet."
+    }
+  }
+}

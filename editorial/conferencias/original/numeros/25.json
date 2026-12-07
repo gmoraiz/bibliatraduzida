@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-03.pdf",
+      "paginas": [
+        191,
+        196
+      ],
+      "sha256": "288ab6a68f48276d62d5eb3824a601e5726f19dc8a43e9ac36f41aeb547470b2"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "(a) Neste tempo estava Israel"
+  },
+  "ultimo": {
+    "versiculo": 18,
+    "trecho": "do sacrilegio de Fogor."
+  },
+  "recorte_sha256": "d74136ade2469822c9d15ca532c58a756a5476b474b3c464397a6aea3a9215b2",
+  "observacao": "As notas (f) e (g) continuam, respectivamente, nas pp. 176 e 177. A p. 178 contém o fim de XXV e o início de XXVI.",
+  "ocr_sha256": "7637702dc420e5824d8e12b3063208ce8f5a27e90d06d839c9a2c55f55fa5ee5"
+}

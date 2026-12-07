@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-02.pdf",
+      "paginas": [
+        33,
+        40
+      ],
+      "sha256": "f13458ab608159cda4947bc31c77505c5aeaf2c3a6594516b953d3376c5c858b"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Aconteceu porém que no dia"
+  },
+  "ultimo": {
+    "versiculo": 89,
+    "trecho": "donde também lhe falava."
+  },
+  "recorte_sha256": "92af77f935316211e431c160db64b7e6a6cad96edd888d3f165d88b21c145bad",
+  "observacao": "A página 33 também contém o fim do capítulo 6.",
+  "ocr_sha256": "41bb1746eeba1317a44fc2a3870ce2124fa75a9bd12929ab62319ce3f849d384"
+}

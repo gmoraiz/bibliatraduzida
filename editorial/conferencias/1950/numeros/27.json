@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-02.pdf",
+      "paginas": [
+        112,
+        114
+      ],
+      "sha256": "f13458ab608159cda4947bc31c77505c5aeaf2c3a6594516b953d3376c5c858b"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Vieram porém as filhas de Salfaad"
+  },
+  "ultimo": {
+    "versiculo": 23,
+    "trecho": "o que o Senhor lhe havia mandado."
+  },
+  "recorte_sha256": "3e568e312d6ee5f352ec3df014737db8c5d35e7adc0f32e43f94b7cb386ff3fa",
+  "observacao": "A página 114 também contém o início do capítulo 28.",
+  "ocr_sha256": "1d615a3ab31314de6ac1a386bfeccb846b996e61fe2ec28611032f454ff7aaff"
+}

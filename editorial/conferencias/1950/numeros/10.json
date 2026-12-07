@@ -1,0 +1,22 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-02.pdf",
+      "paginas": [
+        47,
+        50
+      ],
+      "sha256": "f13458ab608159cda4947bc31c77505c5aeaf2c3a6594516b953d3376c5c858b"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Falou mais o Senhor a Moisés"
+  },
+  "ultimo": {
+    "versiculo": 36,
+    "trecho": "para a multidão do exército de Israel."
+  },
+  "recorte_sha256": "f79f1af592c4e0805c5044ab4d7dff0943e71e27025bacfdf2d6b4b04eb3642c",
+  "ocr_sha256": "d7e29ca29dcd7371d57d990c0668ae5dc4f8ac9e1f64ad9a60f18b0c6e0efee5"
+}

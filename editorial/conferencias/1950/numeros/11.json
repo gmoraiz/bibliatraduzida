@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-02.pdf",
+      "paginas": [
+        51,
+        55
+      ],
+      "sha256": "f13458ab608159cda4947bc31c77505c5aeaf2c3a6594516b953d3376c5c858b"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Entretanto se levantou uma murmuração"
+  },
+  "ultimo": {
+    "versiculo": 34,
+    "trecho": "vieram a Haserot, e ali ficaram (9)"
+  },
+  "recorte_sha256": "01049e40a884c087e4f99df730e0b3c493b26779fdbc97863e963296b5a68073",
+  "observacao": "A página 55 também contém o início do capítulo 12. A nota (8) continua da página física 54 na 55, onde termina antes de (9).",
+  "ocr_sha256": "cc2c20f295e98bbed511da58bf99de80ac85fc4ae752d46e2e61597b3304fed1"
+}

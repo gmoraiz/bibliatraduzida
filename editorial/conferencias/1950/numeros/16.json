@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-02.pdf",
+      "paginas": [
+        68,
+        73
+      ],
+      "sha256": "f13458ab608159cda4947bc31c77505c5aeaf2c3a6594516b953d3376c5c858b"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Por êste tempo Coré filho de Isaar"
+  },
+  "ultimo": {
+    "versiculo": 50,
+    "trecho": "depois que cessou a mortandade."
+  },
+  "recorte_sha256": "db33133e5b5c59c3b679a4998c197b64b46b660ca32be83838f92bde3debc08d",
+  "observacao": "A página 68 também contém o fim do capítulo 15. A página 73 também contém o início do capítulo 17. A nota (1) continua da página física 68 na 69.",
+  "ocr_sha256": "f19ea694c2f360ffacc24c2f7d9c5f8ade039e2f784cbbd60a60e257102523bd"
+}

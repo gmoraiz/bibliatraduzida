@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-02.pdf",
+      "paginas": [
+        133,
+        136
+      ],
+      "sha256": "f13458ab608159cda4947bc31c77505c5aeaf2c3a6594516b953d3376c5c858b"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Estas são as mansões dos filhos de Israel"
+  },
+  "ultimo": {
+    "versiculo": 56,
+    "trecho": "o farei a vós outros."
+  },
+  "recorte_sha256": "1cffd5ad29978151b62e8a54e67e3bb975938a0ad02e6103372ee136beb6389b",
+  "observacao": "A página 136 também contém o início do capítulo 34. A nota (4) de 33:49 prossegue e termina na página suplementar 137, acima da nota (1) de 34:3.",
+  "ocr_sha256": "ee1b454625aad9d8add81bbc065818095c0d3979e899104eaf490248079831b6"
+}

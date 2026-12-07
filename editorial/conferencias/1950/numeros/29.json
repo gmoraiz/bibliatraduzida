@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-02.pdf",
+      "paginas": [
+        117,
+        121
+      ],
+      "sha256": "f13458ab608159cda4947bc31c77505c5aeaf2c3a6594516b953d3376c5c858b"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "O primeiro dia do sétimo mês"
+  },
+  "ultimo": {
+    "versiculo": 39,
+    "trecho": "e em hóstias pacíficas."
+  },
+  "recorte_sha256": "57d75e27ea05e33519dfa56ba8db8d0415ca2a157ba9d52aba6d6d5eb61ed1fb",
+  "observacao": "A página 117 também contém o fim do capítulo 28. A página 121 também contém o início do capítulo 30.",
+  "ocr_sha256": "af235cf38d6dc8f029139c0a291159c4264ff35225dd76034492b8176eb26aed"
+}

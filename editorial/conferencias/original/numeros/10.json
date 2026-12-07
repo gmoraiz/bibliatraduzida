@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-03.pdf",
+      "paginas": [
+        86,
+        92
+      ],
+      "sha256": "288ab6a68f48276d62d5eb3824a601e5726f19dc8a43e9ac36f41aeb547470b2"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Fallou mais o Senhor a Moysés"
+  },
+  "ultimo": {
+    "versiculo": 36,
+    "trecho": "para o exercito do teu Povo d’Israel."
+  },
+  "recorte_sha256": "de4a68504313974466df852ba72fb1252ef7d4262e601f80e3c54db7b688899c",
+  "observacao": "Páginas impressas 68–74. A nota (b) começa na física 88 e termina na 89. A nota (d) encerra a física 92.",
+  "ocr_sha256": "79381dc1700904eb922cbd569e7afbcf253fe4d875479eef3b74474fd64a4824"
+}

@@ -17,6 +17,8 @@ Em 6 de dezembro, Eclesiástico ficou completo nas duas edições portuguesas. C
 
 Os 51 capítulos de Eclesiástico em inglês e em latim foram comparados com os textos do Wikisource. Em 51:38, a edição inglesa terminava com dois rótulos de navegação incorporados ao versículo. Em 19:17, a edição latina omitia a oração “Corripe proximum antequam commineris,”. Ambas as passagens foram corrigidas. [Douay-Rheims, capítulo 51](https://en.wikisource.org/wiki/Bible_(Douay-Rheims,_Challoner)/Ecclesiasticus#Chapter_51) · [Vulgata, capítulo 19](https://la.wikisource.org/wiki/Vulgata_Clementina/Liber_Ecclesiasticus#Caput_19)
 
+Em Números, os 36 capítulos de cada edição portuguesa têm recorte e transcrição conferidos, com 1.288 versículos em cada edição. A de 1950 tem 176 rodapés e a original, 152. A revisão do inglês identificou dois títulos de navegação em 36:13. Na Vulgata, há diferenças de redação e seis capítulos com outra contagem de versículos. [1950](pendencias/1950-numeros-livro-vinculos-de-notas.md) · [Original](pendencias/original-numeros-livro-ocr.md) · [Inglês](pendencias/douay-rheims-numeros-36-13-navegacao.md) · [Latim](pendencias/vulgata-numeros-livro-cotejo.md)
+
 Em Esdras, os dez capítulos de cada edição portuguesa têm PDF e transcrição conferidos. Na original, foram feitos os nove recortes que faltavam e corrigido o limite final do capítulo 4. [OCR de 1950](pendencias/1950-esdras-livro-ocr.md) · [Recortes da original](pendencias/original-esdras-livro-recortes.md) · [OCR da original](pendencias/original-esdras-livro-ocr.md)
 
 Em Efésios, as duas edições portuguesas têm introdução, seis recortes e 155 versículos conferidos. Em 1950, foram recompostos os finais dos capítulos 1 e 4. Na original, foram preparados cinco recortes e recomposto o capítulo 4. Cinco rodapés da original trazem fotografias de letras danificadas. [1950](pendencias/1950-efesios-livro-ocr.md) · [Recortes da original](pendencias/original-efesios-livro-recortes.md) · [OCR da original](pendencias/original-efesios-livro-ocr.md)
@@ -50,7 +52,7 @@ Na original, a liberação é por capítulo. Com o recorte e o OCR integral de 1
 | Gênesis | — | [1–50](pendencias/original-genesis-livro-ocr.md) |
 | Êxodo | — | [1–40](pendencias/original-exodo-livro-ocr.md) |
 | Levítico | — | [1–27](pendencias/original-levitico-livro-ocr.md) |
-| Números | — | [1–36](pendencias/original-numeros-livro-ocr.md) |
+| Números | [Concluído](pendencias/1950-numeros-livro-vinculos-de-notas.md) | [Concluído](pendencias/original-numeros-livro-ocr.md) |
 | Deuteronômio | — | [1–34](pendencias/original-deuteronomio-livro-ocr.md) |
 | Josué | [1–24](pendencias/ocr-josue-duas-edicoes.md) | [1–24](pendencias/ocr-josue-duas-edicoes.md) |
 | Juízes | [1–21](pendencias/ocr-juizes-duas-edicoes.md) | [1–21](pendencias/ocr-juizes-duas-edicoes.md) |
@@ -125,7 +127,7 @@ Na original, a liberação é por capítulo. Com o recorte e o OCR integral de 1
 
 Em 1 Samuel, as duas edições têm fichas de recorte e OCR para os 31 capítulos. Na data do levantamento, outros 16 livros de 1950 tinham 536 capítulos com JSON que aguardavam cotejo integral documentado. As revisões concluídas desde então constam na tabela por livro. Gênesis 2 e 2 Samuel 2 já têm ficha de recorte em 1950. [Fichas de 1 Samuel em 1950](conferencias/1950/1-samuel/) · [Fichas da original](conferencias/original/1-samuel/) · [Gênesis 2](conferencias/1950/genesis/2.json) · [2 Samuel 2](conferencias/1950/2-samuel/2.json)
 
-A pontuação da nota de Gênesis 1:1 aguarda decisão humana. Os vínculos de notas exigem cotejo em 22 capítulos de Números. As sete notas dos cinco Salmos foram vinculadas às respectivas chamadas no volume V. [Nota de Gênesis](pendencias/1950-genesis-1-nota-fn1-1.md) · [Notas de Números](pendencias/1950-numeros-livro-vinculos-de-notas.md) · [Notas dos Salmos](pendencias/1950-salmos-livro-vinculos-de-notas.md)
+A pontuação da nota de Gênesis 1:1 aguarda decisão humana. Em Números, foram resolvidas as 35 divergências nos vínculos de notas de 22 capítulos de 1950. As sete notas dos cinco Salmos foram vinculadas às respectivas chamadas no volume V. [Nota de Gênesis](pendencias/1950-genesis-1-nota-fn1-1.md) · [Notas de Números](pendencias/1950-numeros-livro-vinculos-de-notas.md) · [Notas dos Salmos](pendencias/1950-salmos-livro-vinculos-de-notas.md)
 
 ## Vulgata Clementina e Douay-Rheims
 

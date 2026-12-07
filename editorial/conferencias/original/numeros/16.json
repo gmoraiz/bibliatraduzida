@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-03.pdf",
+      "paginas": [
+        126,
+        135
+      ],
+      "sha256": "288ab6a68f48276d62d5eb3824a601e5726f19dc8a43e9ac36f41aeb547470b2"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Por este tempo"
+  },
+  "ultimo": {
+    "versiculo": 50,
+    "trecho": "depois que cessou a mortandade."
+  },
+  "recorte_sha256": "7ad7800b7663788f54e9be47af302ef40035685e2db62c5654f7f8df2afaf520",
+  "observacao": "Páginas impressas 108–117. Notas (a) na 126, (b) na 128 e (c) nas 131–132. O capítulo XVII começa na 135.",
+  "ocr_sha256": "19dc422a9a810e20a0639eb3c3d33ad6e5de19cd3e95d4942a9da51da1fb389a"
+}

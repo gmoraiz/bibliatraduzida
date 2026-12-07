@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-02.pdf",
+      "paginas": [
+        9,
+        13
+      ],
+      "sha256": "f13458ab608159cda4947bc31c77505c5aeaf2c3a6594516b953d3376c5c858b"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "E falou o Senhor a Moisés"
+  },
+  "ultimo": {
+    "versiculo": 54,
+    "trecho": "o Senhor tinha ordenado a Moisés."
+  },
+  "recorte_sha256": "f388d2b1bc3f7ee49c2d36c0c792f9d749dbb291b4e4322a9453e977ee407e92",
+  "observacao": "A página 13 também contém o início do capítulo 2.",
+  "ocr_sha256": "bc67944eb23561f0c86ebf29b97a671da860142c40b4c1c101a5d1df576784e7"
+}

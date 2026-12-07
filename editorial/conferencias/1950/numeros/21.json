@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-02.pdf",
+      "paginas": [
+        85,
+        90
+      ],
+      "sha256": "f13458ab608159cda4947bc31c77505c5aeaf2c3a6594516b953d3376c5c858b"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "O que ouvindo Arad, rei cananeu"
+  },
+  "ultimo": {
+    "versiculo": 35,
+    "trecho": "e fizeram-se senhores do seu país."
+  },
+  "recorte_sha256": "f6a112bc3821be985bf3ed620c4b721efb367804b0dfaf96d8c0d5902c1091fb",
+  "observacao": "A página 85 também contém o fim do capítulo 20. A página 90 também contém o início do capítulo 22.",
+  "ocr_sha256": "edacec572b74fd6aad05277f17fd1d2760d3b445fe388478b2290397b65d8561"
+}

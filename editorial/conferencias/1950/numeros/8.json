@@ -1,0 +1,22 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-02.pdf",
+      "paginas": [
+        41,
+        43
+      ],
+      "sha256": "f13458ab608159cda4947bc31c77505c5aeaf2c3a6594516b953d3376c5c858b"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Tornou o Senhor a falar a Moisés"
+  },
+  "ultimo": {
+    "versiculo": 26,
+    "trecho": "os levitas nos seus empregos."
+  },
+  "recorte_sha256": "82851f94254ff4622f481cb4773dfb9f75bd09d1da93a7f59004afc8d37ce886",
+  "ocr_sha256": "6e25b1370ffcee813f813baad6e15b8632bd8fa6d2861c9edd151738654ee513"
+}

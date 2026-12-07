@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-03.pdf",
+      "paginas": [
+        237,
+        245
+      ],
+      "sha256": "288ab6a68f48276d62d5eb3824a601e5726f19dc8a43e9ac36f41aeb547470b2"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "(a) Ora os filhos de Ruben"
+  },
+  "ultimo": {
+    "versiculo": 42,
+    "trecho": "chamando-a Nobe."
+  },
+  "recorte_sha256": "bca4cdf278dbd3b157d9f3748ea71e970c34027199418268c162d8de27129cc2",
+  "observacao": "Páginas impressas 219–227. Extremos compartilhados com XXXI e XXXIII. A p. 227 contém duas notas de XXXII. A nota (b) continua da p. 224 à p. 225 e a nota (e), da p. 226 à p. 227.",
+  "ocr_sha256": "247cda2f1d5741cd40e0aee1f2461482b66b3bc3700639c5e6c52c89b06f1906"
+}

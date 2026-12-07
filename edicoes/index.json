@@ -84,6 +84,7 @@
     "edicao": "Pe. Figueiredo (original)",
     "idioma": "pt",
     "livros": [
+      "edicoes/figueiredo-original/numeros/index.json",
       "edicoes/figueiredo-original/1-samuel/index.json",
       "edicoes/figueiredo-original/2-samuel/index.json",
       "edicoes/figueiredo-original/2-reis/index.json",

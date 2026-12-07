@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-03.pdf",
+      "paginas": [
+        21,
+        29
+      ],
+      "sha256": "288ab6a68f48276d62d5eb3824a601e5726f19dc8a43e9ac36f41aeb547470b2"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "No segundo anno depois da sahida"
+  },
+  "ultimo": {
+    "versiculo": 54,
+    "trecho": "que o Senhor tinha ordenado a Moysés."
+  },
+  "recorte_sha256": "5dd85f9bddd31c5b53a3f2aa4b66ae5391d26869d0fc9c97b8172a2d1ea95c88",
+  "observacao": "A página 29, impressa 11, contém também o início do capítulo II. A data está à margem de 1:1.",
+  "ocr_sha256": "da71b2fdf5a5ad3a729e722140fba95bbbc623d29e4b4c14d4f65ce9a872016a"
+}

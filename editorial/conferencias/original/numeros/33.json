@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-03.pdf",
+      "paginas": [
+        245,
+        252
+      ],
+      "sha256": "288ab6a68f48276d62d5eb3824a601e5726f19dc8a43e9ac36f41aeb547470b2"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Eis-aqui as mansões dos filhos"
+  },
+  "ultimo": {
+    "versiculo": 56,
+    "trecho": "fal-lo-hei a vós-outros."
+  },
+  "recorte_sha256": "d8fd437169f0e1339885524882d634339d5ff4cfccea3ed9ce478a05c6008d85",
+  "observacao": "Páginas impressas 227–234. Extremos compartilhados com XXXII e XXXIV.",
+  "ocr_sha256": "d28734282b19584dfeededdf4cbcec23b714be401886c4af26464a3028216344"
+}

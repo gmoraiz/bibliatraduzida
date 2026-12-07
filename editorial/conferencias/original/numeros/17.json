@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-03.pdf",
+      "paginas": [
+        135,
+        138
+      ],
+      "sha256": "288ab6a68f48276d62d5eb3824a601e5726f19dc8a43e9ac36f41aeb547470b2"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Depois fallou o Senhor a Moysés"
+  },
+  "ultimo": {
+    "versiculo": 13,
+    "trecho": "até não ficar nenhum?"
+  },
+  "recorte_sha256": "c6f5043769695ea8d3b2c1615c9aecf321db0d40867f1082437215cfddc0c7b1",
+  "observacao": "Páginas impressas 117–120. A nota (a) continua da física 135 na 136. A página impressa 120 traz 42 entre 11 e 13. O campo numeroImpresso preserva 42 na referência 17:12. O capítulo XVIII começa na mesma página.",
+  "ocr_sha256": "895a2037b89616f06a82343cd9454946011e8aa1ca1390f23542555c85d351f9"
+}

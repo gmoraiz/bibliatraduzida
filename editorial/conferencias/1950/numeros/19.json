@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-02.pdf",
+      "paginas": [
+        79,
+        81
+      ],
+      "sha256": "f13458ab608159cda4947bc31c77505c5aeaf2c3a6594516b953d3376c5c858b"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Tornou a falar o Senhor a Moisés"
+  },
+  "ultimo": {
+    "versiculo": 22,
+    "trecho": "estará imunda até à tarde."
+  },
+  "recorte_sha256": "0ba843a9111bc0b78ec6d88350c50c8793096f70635ec2a4295e942fd7615d66",
+  "observacao": "A página 81 também contém o início do capítulo 20.",
+  "ocr_sha256": "03d17a12e03ab31a56723fc04daac5df2cb8352b2fdc96e680f63b216aba0bf7"
+}

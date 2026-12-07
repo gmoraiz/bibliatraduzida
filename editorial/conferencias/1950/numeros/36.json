@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-02.pdf",
+      "paginas": [
+        142,
+        143
+      ],
+      "sha256": "f13458ab608159cda4947bc31c77505c5aeaf2c3a6594516b953d3376c5c858b"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Então se chegaram os príncipes das famílias"
+  },
+  "ultimo": {
+    "versiculo": 13,
+    "trecho": "sôbre o Jordão defronte de Jericó."
+  },
+  "recorte_sha256": "5b75fd043425df7d311da799703f8fe6e91638aaf30d4c0a3dcbea806bdb984a",
+  "observacao": "A página 142 também contém o fim do capítulo 35.",
+  "ocr_sha256": "c8b5c6a2b591c4c1f6a2547b8b1e1e220a354a25a08f06ffd7491a69b9da42cd"
+}

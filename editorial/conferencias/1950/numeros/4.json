@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-02.pdf",
+      "paginas": [
+        21,
+        26
+      ],
+      "sha256": "f13458ab608159cda4947bc31c77505c5aeaf2c3a6594516b953d3376c5c858b"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Falou mais o Senhor a Moisés"
+  },
+  "ultimo": {
+    "versiculo": 49,
+    "trecho": "como o Senhor lho tinha ordenado."
+  },
+  "recorte_sha256": "e033f48a5f77c1f2102612e757871a032990db9567db3ffd9ee71a027ad3b9af",
+  "observacao": "A página 21 também contém o fim do capítulo 3.",
+  "ocr_sha256": "7401d57e070994ae06f93e145f93fd105abae3b69f1980ea91c216e877a3c5b8"
+}

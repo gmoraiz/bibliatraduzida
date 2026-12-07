@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-03.pdf",
+      "paginas": [
+        264,
+        266
+      ],
+      "sha256": "288ab6a68f48276d62d5eb3824a601e5726f19dc8a43e9ac36f41aeb547470b2"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Então os Principes das familias"
+  },
+  "ultimo": {
+    "versiculo": 13,
+    "trecho": "ao longo do Jordão, defronte de Jericó."
+  },
+  "recorte_sha256": "2098f3806bffdda7910cc99e2b8e032767f29520b9f8b408c7d092319d781e09",
+  "observacao": "Páginas impressas 246–248. A p. 246 contém o fim de XXXV. À p. 249 começa a prefação ao Deuteronômio.",
+  "ocr_sha256": "bfd73c8eaa15fb7132ff670bd6506a1ee424a08b30ee59b8ccc48a807a7923fb"
+}
