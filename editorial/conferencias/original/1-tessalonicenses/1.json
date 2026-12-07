@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "nt-05.pdf",
+      "paginas": [
+        82,
+        84
+      ],
+      "sha256": "79a6eba02b4935cc796aaa1b900e73980d33c643ddfadc129f6d92f54fa53b9b"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Paulo, e Silvano, e Timotheo"
+  },
+  "ultimo": {
+    "versiculo": 10,
+    "trecho": "o qual nos livrou da ira, que ha de vir."
+  },
+  "recorte_sha256": "3049069a597ac78dbc9b5fea1f4796e525d96ea49c2e20d2ce83aaffba03a975",
+  "observacao": "A p. 82 segue a prefação comum às duas cartas. O v. 3 continua na p. 83. O v. 8 e a nota (a) continuam na p. 84. No rodapé (b) de 1:9, a última letra de «morto[s]» apresenta perda de tinta. A fotografia e a conjectura estão vinculadas ao rodapé.",
+  "ocr_sha256": "0154f30f932d682a55d1d7f1ce3e64cdc2ef9fa08a7ea646749ea8851ba832e1"
+}

@@ -1,0 +1,70 @@
+{
+  "num": 1,
+  "sumario": "Louva Paulo os Thessalonicenses da promptidão, com que recebêrão a fé, e da firmeza, com que perseveravão nella.",
+  "versiculos": [
+    {
+      "n": 1,
+      "texto": "Paulo, e Silvano, e Timotheo, á Igreja dos Thessalonicenses, em Deos Padre, e no Senhor Jesu Christo."
+    },
+    {
+      "n": 2,
+      "texto": "Graça, e paz a vós. Sempre damos graças a Deos por todos vós, fazendo memoria de vós nas nossas orações sem cessar,"
+    },
+    {
+      "n": 3,
+      "texto": "lembrando-nos diante de Deos, e nosso Pai, da obra da vossa fé, e do trabalho, e caridade, e da firmeza da esperança em nosso Senhor Jesu Christo:"
+    },
+    {
+      "n": 4,
+      "texto": "porque sabemos, amados irmãos, que a vossa eleição he de Deos:"
+    },
+    {
+      "n": 5,
+      "texto": "por quanto o nosso Evangelho não foi prégado a vós-outros sómente de palavra, mas tambem com efficacia, e em virtude do Espirito Santo, e em grande plenitude, como sabeis quaes nós fomos entre vós por amor de vós."
+    },
+    {
+      "n": 6,
+      "texto": "E vós vos fizestes imitadores nossos, e do Senhor, recebendo a palavra com muita tribulação, com gozo do Espirito Santo:"
+    },
+    {
+      "n": 7,
+      "texto": "de tal sorte que vos haveis feito modélo a todos os que abraçárão a fé na Macedonia, e na Acaia."
+    },
+    {
+      "n": 8,
+      "texto": "Porque por vós-outros foi divulgada a palavra do Senhor, não só na Macedonia, e na Acaia, mas tambem <sup data-nota=\"fn1_a\"><em>(a)</em></sup> se propagou com grande boato por todas as partes a fé que tendes em Deos, de sorte que nós-outros não temos necessidade de dizer cousa alguma."
+    },
+    {
+      "n": 9,
+      "texto": "Porque elles mesmos publicão de nós qual entrada tivemos a vós-outros: e como vos convertestes dos idolos a Deos, <sup data-nota=\"fn1_b\"><em>(b)</em></sup> para servirdes ao Deos vivo, e verdadeiro,"
+    },
+    {
+      "n": 10,
+      "texto": "e para esperardes do Ceo a Jesu seu Filho (a quem elle resuscitou dos mortos) o qual nos livrou da ira, que ha de vir."
+    }
+  ],
+  "notas": {
+    "fn1_a": {
+      "rotulo": "<em>(a) Se propagou com grande boato, &amp;c.</em>",
+      "texto": "Usei desta perifrase, para exprimir toda a força do verbo Grego, a que a Vulgata substituio o verbo <em>diffamatus est</em>; o qual verbo Grego, como adverte Estio, significa não simplesmente divulgar-se, ou diffundir-se, mas divulgar-se, e diffundir-se soando muito. E isto he o mesmo que Saci com os de Mons tinhão na intenção, quando traduzirão, <em>répandue avec éclat</em>; e o que Messengui chama, <em>progrés eclatant.</em> Pereira."
+    },
+    "fn1_b": {
+      "rotulo": "<em>(b) Para servirdes ao Deos vivo, &amp;c.</em>",
+      "texto": "Isto diz o Apostolo, para contrapôr o Deos vivo, e verdadeiro, que adorâmos, aos idolos, que adorão os Gentios, que são huns Deoses falsos, e morto[s]. Pereira.",
+      "correcoes": [
+        {
+          "sugestao": "s",
+          "imagem": "/edicoes/figueiredo-original/1-tessalonicenses/1-nota-b.png",
+          "local": "Figueiredo original, tomo V do Novo Testamento, p. 62 (página física 84), nota (b) de 1 Ts 1:9.",
+          "descricao": "Na última linha, a impressão depois de «morto» está apagada. Restam traços curvos da última letra.",
+          "explicacao": "A concordância com «huns Deoses falsos» no próprio rodapé e a forma «mortos» por extenso em 1:10 na mesma página sustentam a leitura «s».",
+          "fonte": {
+            "titulo": "Figueiredo, tomo V, p. 62, versículo 10 e nota (b) do versículo 9.",
+            "url": "/edicoes/figueiredo-original/1-tessalonicenses/1.pdf#page=3"
+          },
+          "pdf": "/edicoes/figueiredo-original/1-tessalonicenses/1.pdf#page=3"
+        }
+      ]
+    }
+  }
+}

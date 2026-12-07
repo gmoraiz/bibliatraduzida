@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "nt-05.pdf",
+      "paginas": [
+        190,
+        196
+      ],
+      "sha256": "79a6eba02b4935cc796aaa1b900e73980d33c643ddfadc129f6d92f54fa53b9b"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Eu te esconjuro diante de Deos"
+  },
+  "ultimo": {
+    "versiculo": 22,
+    "trecho": "A graça seja comvosco. Amen."
+  },
+  "recorte_sha256": "250376ca9f69d47c288bcf4ce671653f6bff0a2cedef5f9615a3abfc16446857",
+  "observacao": "O título IV abre a p. 190. As notas (c) e (g) continuam nas pp. 192 e 195. O v. 22 ocupa a p. 196 e a página seguinte abre a prefação a Tito.",
+  "ocr_sha256": "6abe5e944582e874e385c69fcdbceee64905d8e0c1256c9a864aeba368512fe0"
+}

@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "nt-05.pdf",
+      "paginas": [
+        89,
+        92
+      ],
+      "sha256": "79a6eba02b4935cc796aaa1b900e73980d33c643ddfadc129f6d92f54fa53b9b"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Pelo que não podendo mais"
+  },
+  "ultimo": {
+    "versiculo": 13,
+    "trecho": "com todos os seus Santos. Amen."
+  },
+  "recorte_sha256": "40b70ce0404156a6a1fb845e42c1da1a6d50170ba30e2fa98b683bd99c7f8b54",
+  "observacao": "Compartilha a p. 89 com II e a p. 92 com IV. O v. 7 atravessa as pp. 90–91 e o v. 12 as pp. 91–92.",
+  "ocr_sha256": "0e2c7fdf296ed1bf938cd3af54009c5bcf225fffdc224738fcd8004cfeba45a4"
+}

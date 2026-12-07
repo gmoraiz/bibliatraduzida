@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "nt-05.pdf",
+      "paginas": [
+        133,
+        141
+      ],
+      "sha256": "79a6eba02b4935cc796aaa1b900e73980d33c643ddfadc129f6d92f54fa53b9b"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Eu te rogo pois antes de tudo"
+  },
+  "ultimo": {
+    "versiculo": 15,
+    "trecho": "em santidade junta com modestia."
+  },
+  "recorte_sha256": "6599eae230150b839479dd85a7493e17ae4ee9dc7204a11f47f8d27cc3d27ff0",
+  "observacao": "A p. 133 contém o fim de I. A nota (a) atravessa as pp. 134–138, a (b) as pp. 138–139 e a (f) as pp. 140–141.",
+  "ocr_sha256": "28e5f98b9d3f8e684791c67b6bed9d5b8298632d36221e24d9c0f695064463d4"
+}

@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "nt-05.pdf",
+      "paginas": [
+        92,
+        97
+      ],
+      "sha256": "79a6eba02b4935cc796aaa1b900e73980d33c643ddfadc129f6d92f54fa53b9b"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Quanto porém ao mais, nós, irmãos"
+  },
+  "ultimo": {
+    "versiculo": 17,
+    "trecho": "consolai-vos huns aos outros com estas palavras."
+  },
+  "recorte_sha256": "8e637695368a1d0f92bd130c977c0b775b6dca35b69771ff7e61ad07c430f32a",
+  "observacao": "Compartilha a p. 92 com III e a p. 97 com V. As notas (c), (d) e (e) continuam nas pp. 95, 96 e 97, respectivamente.",
+  "ocr_sha256": "3a99772b968aca7c8a2dda3352ae041fb4837d5ad997a7229328a46e3f71c57e"
+}

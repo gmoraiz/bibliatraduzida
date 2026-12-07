@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "nt-05.pdf",
+      "paginas": [
+        170,
+        176
+      ],
+      "sha256": "79a6eba02b4935cc796aaa1b900e73980d33c643ddfadc129f6d92f54fa53b9b"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Paulo, Apostolo de Jesu Christo"
+  },
+  "ultimo": {
+    "versiculo": 18,
+    "trecho": "melhor o sabes tu."
+  },
+  "recorte_sha256": "0f7035af3c2584cc415239ee4d314f51d137cbed11fd3203b0527641ba6464bb",
+  "observacao": "A p. 170 abre a segunda epístola, depois de 1 Tm 6. A p. 176 contém os vv. 17–18 e o início de II. A nota (d) atravessa as pp. 172–174. As fotografias documentam as falhas de tinta. Permanecem conjecturais as letras entre colchetes em «e[s]tavão» em 2 Timóteo 1:15, nota (f) (p. 175 do PDF).",
+  "ocr_sha256": "59f744774fd6ece39c565d27f3eaf3a342ad7d315add4fe975b41c48369ed555"
+}

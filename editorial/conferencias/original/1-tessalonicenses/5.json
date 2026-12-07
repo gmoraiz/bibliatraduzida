@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "nt-05.pdf",
+      "paginas": [
+        97,
+        102
+      ],
+      "sha256": "79a6eba02b4935cc796aaa1b900e73980d33c643ddfadc129f6d92f54fa53b9b"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "A’Cerca porém dos tempos"
+  },
+  "ultimo": {
+    "versiculo": 28,
+    "trecho": "seja comvosco. Amen."
+  },
+  "recorte_sha256": "8f0d87091f37992d2aa5bc54e3932f4f610fc8e29ebd85d10036b2715212a6c4",
+  "observacao": "A p. 97 contém o fim de IV e seu último rodapé. A nota (b) de 5:21 continua na p. 101 e a nota (c) de 5:25 na p. 102. A p. 103 abre a segunda epístola.",
+  "ocr_sha256": "adbec23280583512aefd854147f70a321b880fc47fcf4cab37b638217a9c8e8f"
+}

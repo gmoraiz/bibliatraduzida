@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "nt-05.pdf",
+      "paginas": [
+        85,
+        89
+      ],
+      "sha256": "79a6eba02b4935cc796aaa1b900e73980d33c643ddfadc129f6d92f54fa53b9b"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Porque vós mesmos não ignorais, irmãos"
+  },
+  "ultimo": {
+    "versiculo": 20,
+    "trecho": "a nossa gloria, e o nosso contentamento."
+  },
+  "recorte_sha256": "a0c07d09ffbe3c950cf24f9ba7385dfb51021639824df4fc6f61f42ddb6e48c4",
+  "observacao": "A p. 89 reúne o final do v. 17, os vv. 18–20 e o começo de III. A nota (b) de 2:16 termina na p. 88.",
+  "ocr_sha256": "f96832565df421c449c95acdec9e91488ac2cb612c5d741a501c2434c366242f"
+}

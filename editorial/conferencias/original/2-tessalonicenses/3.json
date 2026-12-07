@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "nt-05.pdf",
+      "paginas": [
+        117,
+        121
+      ],
+      "sha256": "79a6eba02b4935cc796aaa1b900e73980d33c643ddfadc129f6d92f54fa53b9b"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Quanto ao mais, irmãos, orai por nós"
+  },
+  "ultimo": {
+    "versiculo": 18,
+    "trecho": "seja com todos vós. Amen."
+  },
+  "recorte_sha256": "e42f716f3f9f7a61d3b7aa9ba48780470af7f56df6c35e27efb27bd009fa11c2",
+  "observacao": "O capítulo começa sob 2:16 na p. impressa 95. As notas (c) e (d) atravessam páginas. O último versículo e a nota (f) terminam na p. 99. A página seguinte abre a prefação a Timóteo.",
+  "ocr_sha256": "f23fc11b3417dd1679f31ec9a50a477a3329691970c36ac807d72f82582f0368"
+}

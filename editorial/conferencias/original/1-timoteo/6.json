@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "nt-05.pdf",
+      "paginas": [
+        163,
+        169
+      ],
+      "sha256": "79a6eba02b4935cc796aaa1b900e73980d33c643ddfadc129f6d92f54fa53b9b"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Todos os servos que estão debaixo do jugo"
+  },
+  "ultimo": {
+    "versiculo": 21,
+    "trecho": "A graça seja comtigo. Amen."
+  },
+  "recorte_sha256": "baa999457c0a7bfc64fcb877b78ec89544ed42189e315cfa7b07711f0221402a",
+  "observacao": "As notas (h) e (k) continuam nas pp. 168 e 169. A p. 170 abre a segunda epístola.",
+  "ocr_sha256": "1aa07cfefcb05058d9fd7d9142c8a465d258b12396af7434112bd38cc00968a4"
+}

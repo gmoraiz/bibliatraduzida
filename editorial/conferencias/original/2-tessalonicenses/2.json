@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "nt-05.pdf",
+      "paginas": [
+        107,
+        117
+      ],
+      "sha256": "79a6eba02b4935cc796aaa1b900e73980d33c643ddfadc129f6d92f54fa53b9b"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Ora nós vos rogâmos, irmãos"
+  },
+  "ultimo": {
+    "versiculo": 16,
+    "trecho": "em toda a boa obra, e palavra."
+  },
+  "recorte_sha256": "bb6038bbdce9432e60f08907c8d7f8fd4c129a5478df7aa34aa715d79dc4800d",
+  "observacao": "As pp. impressas 85 e 95 são compartilhadas. Os rodapés (a), (c), (e), (f) e (g) continuam nas páginas seguintes. O versículo 7 atravessa as pp. 89–91 e o v. 8, as pp. 92–93.",
+  "ocr_sha256": "1abed9c33ed7f8407407f39fd90869698f7c87401571be1c32a4e0910637a050"
+}

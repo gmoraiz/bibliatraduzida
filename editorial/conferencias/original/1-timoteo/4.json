@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "nt-05.pdf",
+      "paginas": [
+        149,
+        155
+      ],
+      "sha256": "79a6eba02b4935cc796aaa1b900e73980d33c643ddfadc129f6d92f54fa53b9b"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Ora o espirito manifestamente diz"
+  },
+  "ultimo": {
+    "versiculo": 16,
+    "trecho": "aos que te ouvem."
+  },
+  "recorte_sha256": "ec7e402ed036fcbafa04298b56bb97c71201ea1d6ae740ebc0ac5ffa54fb9f1f",
+  "observacao": "As notas (b), (d) e (e) continuam nas pp. 150–151, 152–153 e 154. A p. 155 abre também V.",
+  "ocr_sha256": "89bc0f4127967e1e7c89d3cc95e4b00b961146ec145189c466c85ba4fb2db595"
+}

@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "nt-05.pdf",
+      "paginas": [
+        176,
+        183
+      ],
+      "sha256": "79a6eba02b4935cc796aaa1b900e73980d33c643ddfadc129f6d92f54fa53b9b"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Tu pois, filho meu"
+  },
+  "ultimo": {
+    "versiculo": 26,
+    "trecho": "em que estão cativos á vontade delle."
+  },
+  "recorte_sha256": "eada4295c2f0f598518dff30851cf8eea2dfe4167661619b3c79f522f66a0c2a",
+  "observacao": "O título e os primeiros versos seguem 1:18 na p. 176. A nota (a) vai das pp. 176 a 178. O v. 26 e a nota (i) terminam na p. 183. As fotografias documentam as falhas de tinta. Permanecem conjecturais as letras entre colchetes em «O nos[s]o» em 2 Timóteo 2:4, nota (b) (p. 178 do PDF) e «de pá[o]» em 2 Timóteo 2:20 (p. 182 do PDF).",
+  "ocr_sha256": "6cdc88e7133a56e577e883fedec614dff5ef67242ad68e8abe3ef2f5ebda213f"
+}

@@ -1,6 +1,6 @@
 # Transcrever 1 Tessalonicenses em 1950 e na original
 
-- Estado: backlog
+- Estado: concluido
 - Prioridade: normal
 - Livro: 1-tessalonicenses
 - Capítulos: 1-5
@@ -23,6 +23,18 @@ No site compilado, as 11 chamadas abriram os respectivos rodapés na leitura e n
 
 ## Edição original
 
-Os capítulos 1–5 têm PDF e aguardam a conferência dos recortes e a transcrição. Para cada capítulo N, consultar `python scripts/conferencia.py ocr 1950 1-tessalonicenses N`, conferir o PDF da original no tomo V, registrar a ficha e transcrever o texto e as notas. [PDFs da original](../../edicoes/figueiredo-original/1-tessalonicenses/) · [Tomo V](../../material/biblia-figueiredo-original/nt-05.pdf)
+A prefação às duas cartas ocupa as pp. físicas 79–81 do tomo V do Novo Testamento (pp. impressas 57–59). A transcrição reúne os cinco sumários, os 88 versículos e as 13 notas. A primeira e a segunda leitura abrangeram o texto, as chamadas e os rodapés nas páginas abaixo. [Prefação](../../edicoes/figueiredo-original/1-tessalonicenses/introducao.pdf) · [Texto e recortes](../../edicoes/figueiredo-original/1-tessalonicenses/) · [Fichas](../conferencias/original/1-tessalonicenses/)
 
-Concluir quando os capítulos 1–5 tiverem JSON nas duas edições, com segunda leitura e evidência integral por capítulo. Validar com `python scripts/conferir_ocr.py 1950 1-tessalonicenses` e `python scripts/conferir_ocr.py original 1-tessalonicenses`. Ao publicar o primeiro texto da original, cadastrar o livro no índice da edição. [rotina editorial](../../AGENTS.md) · [ficha de conferência](../conferencias/README.md)
+| Capítulo | Páginas físicas | Páginas impressas | Versículos | Notas |
+|---|---|---|---:|---:|
+| 1 | 82–84 | 60–62 | 10 | 2 |
+| 2 | 85–89 | 63–67 | 20 | 2 |
+| 3 | 89–92 | 67–70 | 13 | 1 |
+| 4 | 92–97 | 70–75 | 17 | 5 |
+| 5 | 97–102 | 75–80 | 28 | 3 |
+
+A nota (e) de 4:15 continua na p. 75, abaixo do início do capítulo 5. A nota (c) de 5:25 termina na p. 80. Em 5:28 conservou-se «A graças», como no impresso.
+
+Na nota (b) de 1:9, a letra final de «morto[s]» está apagada. O rodapé apresenta a conjectura e a fotografia. [Cartão da leitura](original-1-tessalonicenses-1-nota-b.md)
+
+As 13 chamadas abriram os respectivos rodapés na leitura e na comparação com 1950. Nos dois modos, os colchetes em «morto[s]» abriram a fotografia da linha.

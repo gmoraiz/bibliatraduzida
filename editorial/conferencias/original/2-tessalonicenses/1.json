@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "nt-05.pdf",
+      "paginas": [
+        103,
+        107
+      ],
+      "sha256": "79a6eba02b4935cc796aaa1b900e73980d33c643ddfadc129f6d92f54fa53b9b"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Paulo, e Silvano, e Timotheo"
+  },
+  "ultimo": {
+    "versiculo": 12,
+    "trecho": "e do Senhor Jesu Christo."
+  },
+  "recorte_sha256": "cb01dc2b476c5f69bd3dfc0bf92cc5a02fe85307a09634689f619bc3d78bb82c",
+  "observacao": "O título abre a p. impressa 81. A nota (c) continua na p. 84. Na p. 85, depois de 1:12, começam o capítulo II e a nota (a) de 2:1.",
+  "ocr_sha256": "8a92aad0daa9b2f707b09c4cd2985c32af113c1dfc8ef1cad0b54a45b37040d7"
+}

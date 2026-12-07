@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "nt-05.pdf",
+      "paginas": [
+        142,
+        148
+      ],
+      "sha256": "79a6eba02b4935cc796aaa1b900e73980d33c643ddfadc129f6d92f54fa53b9b"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Isto he huma verdade certa"
+  },
+  "ultimo": {
+    "versiculo": 16,
+    "trecho": "recebido na gloria."
+  },
+  "recorte_sha256": "e31a5e6824b4c56536e9a0b4609d14448ae8319b5db72736ac619b6cb3bf5c6a",
+  "observacao": "A nota (c) atravessa as pp. 143–145, a (f) chega à p. 147 e a (g) termina na p. 148.",
+  "ocr_sha256": "afd9a745be30eb20bb2d0573a0c325adb6d9180c363a1fbaf6a97e9c98992e93"
+}

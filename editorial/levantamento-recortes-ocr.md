@@ -107,10 +107,10 @@ Na original, a liberação é por capítulo. Com o recorte e o OCR integral de 1
 | Efésios | [Concluído](pendencias/1950-efesios-livro-ocr.md) | [Concluído com restituições em cinco rodapés](pendencias/original-efesios-livro-ocr.md) |
 | Filipenses | [Concluído](pendencias/ocr-filipenses-duas-edicoes.md) | [Concluído com três letras conjecturais em dois rodapés](pendencias/ocr-filipenses-duas-edicoes.md) |
 | Colossenses | [Concluído](pendencias/ocr-colossenses-duas-edicoes.md) | [Concluído](pendencias/ocr-colossenses-duas-edicoes.md) |
-| 1 Tessalonicenses | [Concluído](pendencias/ocr-1-tessalonicenses-duas-edicoes.md) | [1–5](pendencias/ocr-1-tessalonicenses-duas-edicoes.md) |
-| 2 Tessalonicenses | [Concluído](pendencias/ocr-2-tessalonicenses-duas-edicoes.md) | [1–3](pendencias/ocr-2-tessalonicenses-duas-edicoes.md) |
-| 1 Timóteo | [Concluído](pendencias/ocr-1-timoteo-duas-edicoes.md) | [1–6](pendencias/ocr-1-timoteo-duas-edicoes.md) |
-| 2 Timóteo | [Concluído](pendencias/ocr-2-timoteo-duas-edicoes.md) · [Letra a confirmar no rodapé de 3:3](pendencias/1950-2-timoteo-3-nota-2.md) | [1–4](pendencias/ocr-2-timoteo-duas-edicoes.md) |
+| 1 Tessalonicenses | [Concluído](pendencias/ocr-1-tessalonicenses-duas-edicoes.md) | [Concluído](pendencias/ocr-1-tessalonicenses-duas-edicoes.md) · [Letra a confirmar em 1:9, nota (b)](pendencias/original-1-tessalonicenses-1-nota-b.md) |
+| 2 Tessalonicenses | [Concluído](pendencias/ocr-2-tessalonicenses-duas-edicoes.md) | [Concluído](pendencias/ocr-2-tessalonicenses-duas-edicoes.md) |
+| 1 Timóteo | [Concluído](pendencias/ocr-1-timoteo-duas-edicoes.md) | [Concluído](pendencias/ocr-1-timoteo-duas-edicoes.md) · [Duas letras a confirmar em 5:17, nota (g)](pendencias/original-1-timoteo-5-nota-g.md) |
+| 2 Timóteo | [Concluído](pendencias/ocr-2-timoteo-duas-edicoes.md) · [Letra a confirmar no rodapé de 3:3](pendencias/1950-2-timoteo-3-nota-2.md) | [Concluído](pendencias/ocr-2-timoteo-duas-edicoes.md) · [Cinco letras a confirmar](pendencias/ocr-2-timoteo-duas-edicoes.md#edição-original) |
 | Tito | [Concluído](pendencias/ocr-tito-duas-edicoes.md) | [Concluído](pendencias/ocr-tito-duas-edicoes.md) |
 | Filêmon | [Concluído](pendencias/ocr-filemon-duas-edicoes.md) | [Concluído](pendencias/ocr-filemon-duas-edicoes.md) |
 | Hebreus | [Concluído](pendencias/1950-hebreus-livro-ocr.md) | [Concluído](pendencias/original-hebreus-livro-ocr.md) |

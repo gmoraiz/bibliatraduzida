@@ -1,6 +1,6 @@
 # Transcrever 1 Timóteo em 1950 e na original
 
-- Estado: backlog
+- Estado: concluido
 - Prioridade: normal
 - Livro: 1-timoteo
 - Capítulos: 1-6
@@ -20,8 +20,21 @@ O preâmbulo às Epístolas Pastorais e a introdução a Timóteo ocupam as pp. 
 
 As 22 chamadas foram abertas na leitura e na comparação do site compilado. Em ambas, foram verificados o sinal impresso, a posição e o texto do rodapé.
 
-## Edição original pendente
+## Edição original conferida
 
-Restam os capítulos 1–6 da original. Para cada capítulo N, consultar `python scripts/conferencia.py ocr 1950 1-timoteo N`. Com a base aceita, conferir o PDF da original na própria fonte, registrar a ficha e transcrever o texto e as notas conforme o impresso. [PDFs da original](../../edicoes/figueiredo-original/1-timoteo/) · [Tomo V](../../material/biblia-figueiredo-original/nt-05.pdf)
+A prefação comum às duas epístolas a Timóteo ocupa as pp. físicas 122–125 (impressas 100–103) do tomo V. A transcrição foi cotejada em duas leituras com o exemplar, incluindo os seis sumários, 113 versículos, 52 rodapés e as duas referências à margem de 5:18. [Prefação](../../edicoes/figueiredo-original/1-timoteo/index.json) · [Fac-símile da prefação](../../edicoes/figueiredo-original/1-timoteo/introducao.pdf) · [Fichas por capítulo](../conferencias/original/1-timoteo/)
 
-Concluir quando os capítulos 1–6 tiverem JSON nas duas edições, com segunda leitura e evidência integral por capítulo. Validar com `python scripts/conferir_ocr.py 1950 1-timoteo` e `python scripts/conferir_ocr.py original 1-timoteo`. Ao publicar o primeiro texto da original, cadastrar o livro no índice da edição. [rotina editorial](../../AGENTS.md) · [ficha de conferência](../conferencias/README.md)
+| Capítulo | Páginas físicas | Páginas impressas | Versículos | Rodapés |
+|---|---|---|---|---|
+| 1 | 126–133 | 104–111 | 1–20 | 10 |
+| 2 | 133–141 | 111–119 | 1–15 | 7 |
+| 3 | 142–148 | 120–126 | 1–16 | 7 |
+| 4 | 149–155 | 127–133 | 1–16 | 8 |
+| 5 | 155–163 | 133–141 | 1–25 | 9 |
+| 6 | 163–169 | 141–147 | 1–21 | 11 |
+
+Em 5:17, na nota (g) da p. 139 impressa, a digitalização perdeu o início da palavra que se lê «abalho». A repetição de «trabalho» nas linhas vizinhas fundamenta a restituição conjectural «[tr]abalho». A fotografia acompanha a nota para novo cotejo se surgir exemplar mais nítido. [Cartão da leitura](original-1-timoteo-5-nota-g.md) · [Rodapé transcrito](../../edicoes/figueiredo-original/1-timoteo/5.json) · [Fotografia do trecho](../../edicoes/figueiredo-original/1-timoteo/5-nota-g.png) · [Página no fac-símile](../../edicoes/figueiredo-original/1-timoteo/5.pdf#page=7)
+
+Em 6:3 e 6:5, o impresso traz «Chrito» e «pidade», respectivamente. O primeiro termo ocupa duas linhas («Chri-» e «to»). A transcrição conserva as duas formas. [Capítulo 6, páginas 2 e 3 do recorte](../../edicoes/figueiredo-original/1-timoteo/6.pdf#page=2)
+
+Na leitura e na comparação com 1950, as 52 chamadas abriram os respectivos rodapés. A fotografia abriu pelos colchetes em «[tr]abalho», e as referências à margem de 5:18 apareceram nos dois modos.

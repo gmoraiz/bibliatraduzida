@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "nt-05.pdf",
+      "paginas": [
+        126,
+        133
+      ],
+      "sha256": "79a6eba02b4935cc796aaa1b900e73980d33c643ddfadc129f6d92f54fa53b9b"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Paulo Apostolo de Jesu Christo"
+  },
+  "ultimo": {
+    "versiculo": 20,
+    "trecho": "para que aprendão a não blasfemar."
+  },
+  "recorte_sha256": "5f68f74e18a479430183207eb2de5dc9c8a6e523ecca0b8e8cf8d710e7e793a3",
+  "observacao": "A p. 133 abre também o capítulo II. As notas (d) e (h) continuam nas pp. 129 e 131.",
+  "ocr_sha256": "f38c958f236c8a8a569ac9453e87839d9346622d4c0516b3b478f2dd4f45871a"
+}

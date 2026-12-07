@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "nt-05.pdf",
+      "paginas": [
+        155,
+        163
+      ],
+      "sha256": "79a6eba02b4935cc796aaa1b900e73980d33c643ddfadc129f6d92f54fa53b9b"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Não reprehendas com aspereza ao velho"
+  },
+  "ultimo": {
+    "versiculo": 25,
+    "trecho": "por muito tempo estar occultas."
+  },
+  "recorte_sha256": "9cb7f3c6847015eab49987254cc45e25a2307eec968cdbad99748e834ba86a50",
+  "observacao": "A nota (a) atravessa as pp. 155–156, (d) as pp. 158–159, (e) as pp. 159–160 e (f) as pp. 160–161. A p. 163 abre VI. Na nota (g) de 5:17, p. 161 física (139 impressa), o início de «abalho» está apagado. A fotografia 5-nota-g.png documenta a perda. A repetição de «trabalho» nas linhas adjacentes fundamenta a restituição conjectural «[tr]abalho».",
+  "ocr_sha256": "5ff3f121aa50c6315cb5c6e7aafa65a697f9c84b7a61083b07b2c08241c8b6ee"
+}

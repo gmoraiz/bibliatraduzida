@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "nt-05.pdf",
+      "paginas": [
+        184,
+        189
+      ],
+      "sha256": "79a6eba02b4935cc796aaa1b900e73980d33c643ddfadc129f6d92f54fa53b9b"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Sabe pois isto,"
+  },
+  "ultimo": {
+    "versiculo": 17,
+    "trecho": "para toda a boa obra."
+  },
+  "recorte_sha256": "680687182d62947b212e319fefd1be5f1c76f4d16ddf1b3fb055d4bb91e2c1d7",
+  "observacao": "A p. 184 abre o capítulo III. O v. 3 e a nota (c) passam à p. 185. O v. 16 e a nota (g) atravessam as pp. 188–189. As notas terminam dentro do recorte. As fotografias documentam as falhas de tinta. Permanecem conjecturais as letras entre colchetes em «b[o]ns» em 2 Timóteo 3:3 (p. 185 do PDF) e «ac[o]ntecêrão» em 2 Timóteo 3:11 (p. 187 do PDF).",
+  "ocr_sha256": "a407cbe47a945ca92daf3e11d89bafb72ab2108d96697c7f0f7a24716bab5e80"
+}
