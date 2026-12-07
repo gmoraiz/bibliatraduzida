@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "nt-06.pdf",
+      "paginas": [
+        35,
+        44
+      ],
+      "sha256": "c447a0e07a90b74284f3a96587f0b817bcdc81753355e9e8c10968e02d999807"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Meus Irmãos, não queirais"
+  },
+  "ultimo": {
+    "versiculo": 26,
+    "trecho": "a fé sem obras he morta."
+  },
+  "recorte_sha256": "a24a0a3be1429a19df4c975ce242ec1308a06c6d9c650f4d9d0c854137f322dd",
+  "observacao": "Páginas impressas 9–18. A p. física 44 contém também o começo de Tg 3.",
+  "ocr_sha256": "164f8ebf7080c308b414c7d8109b2cbbab48446f776024fc988b607babf5928d"
+}

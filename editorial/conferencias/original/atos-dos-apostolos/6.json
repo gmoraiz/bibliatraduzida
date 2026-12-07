@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "nt-03.pdf",
+      "paginas": [
+        74,
+        78
+      ],
+      "sha256": "318a988777049017a59f6016a01a016dcd874e9aa5bfca77769bb8b3c47ba7c0"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Naquelles dias porém, crescendo"
+  },
+  "ultimo": {
+    "versiculo": 15,
+    "trecho": "como o rosto d’hum Anjo."
+  },
+  "recorte_sha256": "564cc1db40e47cdf1f0c37409b18ece88286584c66d4cf61f8a3e9f89d0ccce0",
+  "observacao": "Tomo III, pp. impressas 44–48. A última página contém também o início do capítulo seguinte. A primeira página é compartilhada com o capítulo anterior. Duas leituras do capítulo e das cinco notas. Em 6:1 a chamada (a) está na p. 44; a chamada (b), no começo da p. 45. A p. 48 conclui 6:13–15.",
+  "ocr_sha256": "e1d873e77c57a0cbc760ab06df62d58195e83b7edde4f753b653752953739b92"
+}

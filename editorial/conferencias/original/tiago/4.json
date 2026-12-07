@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "nt-06.pdf",
+      "paginas": [
+        49,
+        52
+      ],
+      "sha256": "c447a0e07a90b74284f3a96587f0b817bcdc81753355e9e8c10968e02d999807"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Donde vem as guerras"
+  },
+  "ultimo": {
+    "versiculo": 17,
+    "trecho": "e não no faz, pecca."
+  },
+  "recorte_sha256": "c79440ad7e462c414c415611135b9de46bc98c31197e4b7e46b3017fcc99a93e",
+  "observacao": "Páginas impressas 23–26. A nota (c) de 4:12 aparece na p. 51, onde começa o versículo.",
+  "ocr_sha256": "b6a91232fb19827d4f3c08e4611343a3998914a608356c8e93bbb051721c56db"
+}

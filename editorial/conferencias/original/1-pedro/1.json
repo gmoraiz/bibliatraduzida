@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "nt-06.pdf",
+      "paginas": [
+        66,
+        73
+      ],
+      "sha256": "c447a0e07a90b74284f3a96587f0b817bcdc81753355e9e8c10968e02d999807"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Pedro Apostolo de Jesu Christo"
+  },
+  "ultimo": {
+    "versiculo": 25,
+    "trecho": "vos foi annunciada pelo Evangelho."
+  },
+  "recorte_sha256": "0a1c7b5ac20cf7a430f24aae9d072899f527ff72d44914eb98e0765f34827fb9",
+  "observacao": "Páginas impressas 40–47. O recorte anterior acabava na primeira página do capítulo. A página 73 contém o início de 2:1. A nota (e) de 1:22 perde o início de duas linhas. A fotografia documenta o dano e as letras entre colchetes são conjecturais.",
+  "ocr_sha256": "b96e2bf6fb83c1d064ff078dff9d1401ea41b03ce9176239618ce05392ff967f"
+}

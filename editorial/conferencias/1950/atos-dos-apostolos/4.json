@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-11.pdf",
+      "paginas": [
+        175,
+        179
+      ],
+      "sha256": "e5df3481d8f4a65acb5ae136b424fdef0505395d7c046b94c5009c7094331bba"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Estando êles falando ao povo"
+  },
+  "ultimo": {
+    "versiculo": 37,
+    "trecho": "ante os pés dos Apóstolos."
+  },
+  "recorte_sha256": "d9099741c7c6e377555a12b466349fdee818db8d3f25a186284be6985de3cde5",
+  "observacao": "O capítulo começa e termina em páginas distintas das dos capítulos vizinhos.",
+  "ocr_sha256": "b8632338a7fc0c7deea0d086dc6bfe43aec6f976b3f55931bc2dc5aed60e694c"
+}

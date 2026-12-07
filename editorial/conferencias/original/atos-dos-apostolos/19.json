@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "nt-03.pdf",
+      "paginas": [
+        192,
+        203
+      ],
+      "sha256": "318a988777049017a59f6016a01a016dcd874e9aa5bfca77769bb8b3c47ba7c0"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "E Aconteceo que, estando Apóllo"
+  },
+  "ultimo": {
+    "versiculo": 40,
+    "trecho": "despedio o congresso."
+  },
+  "recorte_sha256": "729aecb08a0eed5378217adcf8c9bf740daaf2d1fdf9e751a22f2953499b5869",
+  "observacao": "Tomo III do Novo Testamento, páginas impressas 162–173. O título e o sumário aparecem na p. 162, o versículo 1 na p. 163 e o fim de 19:40 no alto da p. 173, antes do capítulo XX. At 19:20, p. 168: a fotografia documenta a perda de tinta e a sugestão «n[o]vas» permanece conjectural. At 19:26, p. 170: a fotografia documenta a perda de tinta e a sugestão «Q[u]e não são» permanece conjectural.",
+  "ocr_sha256": "d16f3cd05075f1229a2ac2f91de361775b01ed4e57b260af72030b1f27530af0"
+}

@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "nt-03.pdf",
+      "paginas": [
+        167,
+        177
+      ],
+      "sha256": "318a988777049017a59f6016a01a016dcd874e9aa5bfca77769bb8b3c47ba7c0"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "E Chegou a Derbe, e a Lystra."
+  },
+  "ultimo": {
+    "versiculo": 40,
+    "trecho": "os consolárão, e logo partírão."
+  },
+  "recorte_sha256": "1edb9489cc49fbf11de7c8cb4933d3e36c7be9d8f26f247dcca3483165127dea",
+  "observacao": "Tomo III, páginas impressas 137–147. O fim do capítulo está na página compartilhada com o início do capítulo seguinte. A fotografia da nota (q) em 16:37 documenta perda parcial do tipo em duas palavras latinas; as duas restituições da letra t são conjecturais.",
+  "ocr_sha256": "26f1e1be3f1ae42d70c844b407cb3f0e496d76f173ac3502e82002208dec7c16"
+}

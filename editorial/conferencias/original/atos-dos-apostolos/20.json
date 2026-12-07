@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "nt-03.pdf",
+      "paginas": [
+        203,
+        214
+      ],
+      "sha256": "318a988777049017a59f6016a01a016dcd874e9aa5bfca77769bb8b3c47ba7c0"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "E Depois que cessou o tumulto"
+  },
+  "ultimo": {
+    "versiculo": 38,
+    "trecho": "o conduzírão a bordo."
+  },
+  "recorte_sha256": "40d1560f732a7a995f964a626d8d070a37994fcb1d1ef37d45784ede19ef9e42",
+  "observacao": "Tomo III do Novo Testamento, páginas impressas 173–184. O capítulo abre na p. 173 após 19:40; a p. 184 encerra 20:35–38 e inicia o capítulo XXI. At 20:17, nota (c), p. 178: a fotografia documenta a perda de tinta e a sugestão «qua[n]to ao nome» permanece conjectural.",
+  "ocr_sha256": "a4fa08a6ce1c97d8aeaa9d697e31e0e39259f4557a2303a1db799abf7353a9d8"
+}

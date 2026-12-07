@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-12.pdf",
+      "paginas": [
+        311,
+        313
+      ],
+      "sha256": "c65ff1f969fba3477f9f1ce07cacb7ab5c6ea9f572775fd01166b5539422db45"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Esta é pois a rogativa"
+  },
+  "ultimo": {
+    "versiculo": 14,
+    "trecho": "que estais em Jesus Cristo. Amém."
+  },
+  "recorte_sha256": "8d4a4872d6e403fafe0c3a22421414d69a968a1d6dace3639d7d891f690f9f5c",
+  "observacao": "A nota (1) continua até a página 313. Retirada do recorte a página branca 314.",
+  "ocr_sha256": "ea1a7162aa37a23cf107f0ccb96e144320de9413d62c6a5be1c185b23948fb96"
+}

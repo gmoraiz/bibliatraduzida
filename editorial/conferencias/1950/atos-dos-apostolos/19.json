@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-11.pdf",
+      "paginas": [
+        257,
+        263
+      ],
+      "sha256": "e5df3481d8f4a65acb5ae136b424fdef0505395d7c046b94c5009c7094331bba"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "E aconteceu que, estando Apolo em Corinto"
+  },
+  "ultimo": {
+    "versiculo": 40,
+    "trecho": "despediu o congresso."
+  },
+  "recorte_sha256": "ef18e76a126df7845fc718c09387647241c5471ced289e459346fad3ab9f58da",
+  "observacao": "A página 257 contém também o fim do capítulo 18. A página 263 contém também o início do capítulo 20.",
+  "ocr_sha256": "3a67daeecceb180a5b506fdd0a0d49879167a5f2708b78da171e31885a423efb"
+}

@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-12.pdf",
+      "paginas": [
+        303,
+        307
+      ],
+      "sha256": "c65ff1f969fba3477f9f1ce07cacb7ab5c6ea9f572775fd01166b5539422db45"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Igualmente as mulheres sejam também sujeitas"
+  },
+  "ultimo": {
+    "versiculo": 22,
+    "trecho": "e as potestades, e as virtudes. (9)"
+  },
+  "recorte_sha256": "216024fc842f482d89f646cae34e7bcf92481c85b9d47d0372797521de209769",
+  "observacao": "Página 303 compartilhada com o cap. 2. A nota (8) passa de 306 a 307.",
+  "ocr_sha256": "2f332105a38b4112cee8f05fb5c5965ee229e4c53de62aff2a3944134c7ef12d"
+}

@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "nt-06.pdf",
+      "paginas": [
+        101,
+        107
+      ],
+      "sha256": "c447a0e07a90b74284f3a96587f0b817bcdc81753355e9e8c10968e02d999807"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Simão Pedro, servo"
+  },
+  "ultimo": {
+    "versiculo": 21,
+    "trecho": "pelo Espirito Santo."
+  },
+  "recorte_sha256": "23c54c554109e711dda155ea9d5df2102f670f8b3461d325004e829eb146f428",
+  "observacao": "Recorte refeito para terminar na página impressa 81, antes do título do capítulo II.",
+  "ocr_sha256": "13e08be33337668075db006c5c4274fa21049e3e2e88d4f03b101105c039ece8"
+}

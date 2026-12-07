@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-12.pdf",
+      "paginas": [
+        279,
+        282
+      ],
+      "sha256": "c65ff1f969fba3477f9f1ce07cacb7ab5c6ea9f572775fd01166b5539422db45"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Não queirais, irmãos meus"
+  },
+  "ultimo": {
+    "versiculo": 18,
+    "trecho": "aquêles que fazem obras de paz. (5)"
+  },
+  "recorte_sha256": "68fd79df5e15dddc809b014135f4d2c4186fc263f0b0418cca77adcf26ec28f1",
+  "observacao": "Incluída a p. 282, que completa 3:17 e contém 3:18, a nota (5) e o começo de Tg 4.",
+  "ocr_sha256": "9fdcb7b7e6b8325711fa53b4423b1eea50b66b6d755c75467a63c9d3f0530be8"
+}

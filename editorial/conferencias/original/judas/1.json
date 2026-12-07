@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "nt-06.pdf",
+      "paginas": [
+        183,
+        193
+      ],
+      "sha256": "c447a0e07a90b74284f3a96587f0b817bcdc81753355e9e8c10968e02d999807"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Judas, servo de Jesu Christo"
+  },
+  "ultimo": {
+    "versiculo": 25,
+    "trecho": "seculos dos seculos. Amen."
+  },
+  "recorte_sha256": "46c9df0666131cd529c720dc639f5cfb2dfca4876fa82f33af36acd4a83a8e7d",
+  "observacao": "Recorte refeito. A prefação ocupa as páginas físicas 181–182 e o capítulo começa na 183.",
+  "ocr_sha256": "2aaa716b8d313cb04dc75d2c05f1a417168f7bdbf259a1ff646e1342994cf22f"
+}

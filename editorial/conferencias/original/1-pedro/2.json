@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "nt-06.pdf",
+      "paginas": [
+        73,
+        79
+      ],
+      "sha256": "c447a0e07a90b74284f3a96587f0b817bcdc81753355e9e8c10968e02d999807"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Deixando pois toda a malicia"
+  },
+  "ultimo": {
+    "versiculo": 25,
+    "trecho": "e Bispo das vossas almas."
+  },
+  "recorte_sha256": "124f48275c20f4ef339f84bd12e300908d66985df88edd9231559403c1a7550c",
+  "observacao": "Páginas impressas 47–53. A primeira e a última são compartilhadas com os capítulos vizinhos.",
+  "ocr_sha256": "2b9996d63974c3092f526e08be8f442a5b31f189a6fcdc0f013ff2d75cbcc162"
+}

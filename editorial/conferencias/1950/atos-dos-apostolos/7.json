@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-11.pdf",
+      "paginas": [
+        189,
+        197
+      ],
+      "sha256": "e5df3481d8f4a65acb5ae136b424fdef0505395d7c046b94c5009c7094331bba"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Então o sumo sacerdote disse"
+  },
+  "ultimo": {
+    "versiculo": 59,
+    "trecho": "consentidor na sua morte. (11)"
+  },
+  "recorte_sha256": "fb9ee5a6b7982b77b067c996dc6a757e6fb8941766df1ca8475fa1df74d3b4b9",
+  "observacao": "A página 189 contém também o fim do capítulo 6. A página 197 contém também o início do capítulo 8.",
+  "ocr_sha256": "814c3b34397f5babce732e1ec7914aadf02d502d4abc98e8b13cc92d050b3340"
+}

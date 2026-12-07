@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "nt-03.pdf",
+      "paginas": [
+        156,
+        167
+      ],
+      "sha256": "318a988777049017a59f6016a01a016dcd874e9aa5bfca77769bb8b3c47ba7c0"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "E Vindo alguns da Judéa"
+  },
+  "ultimo": {
+    "versiculo": 41,
+    "trecho": "dos Apostolos, e dos Presbyteros."
+  },
+  "recorte_sha256": "bfb22646f84ae788f217a31b1f5ce27d8d90da4fe4591f548fd7e993a4bbf238",
+  "observacao": "Tomo III, páginas impressas 126–137. O fim do capítulo está na página compartilhada com o início do capítulo seguinte.",
+  "ocr_sha256": "ff6aa2f38187f688e281b619e67ccde505ca2d6499c64afe475bd5eddeac8af4"
+}

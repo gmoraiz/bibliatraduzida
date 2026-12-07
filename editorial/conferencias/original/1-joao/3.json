@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "nt-06.pdf",
+      "paginas": [
+        144,
+        152
+      ],
+      "sha256": "c447a0e07a90b74284f3a96587f0b817bcdc81753355e9e8c10968e02d999807"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Considerai qual foi o amor"
+  },
+  "ultimo": {
+    "versiculo": 24,
+    "trecho": "pelo Espirito que nos deo."
+  },
+  "recorte_sha256": "d6da42b29e89fc793b750e901d4f3202ee05938e094a14f309eba3de8adb9887",
+  "observacao": "Na p. 144 o primeiro rodapé continua a nota (f) de 2:29. As notas (a), (c), (e) e (g) prosseguem na p. seguinte, e 3:10 e 3:22 também atravessam páginas. A fotografia documenta a falha de tinta no rodapé (h). Leitura conjectural «Bracaren[s]e», acompanhada de evidência e fonte no rodapé.",
+  "ocr_sha256": "263a44267c25bf0f984ba3560766df5bff9974b47192830dd7e6b8492f626167"
+}

@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-12.pdf",
+      "paginas": [
+        361,
+        366
+      ],
+      "sha256": "c65ff1f969fba3477f9f1ce07cacb7ab5c6ea9f572775fd01166b5539422db45"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Judas, servo de Jesus Cristo"
+  },
+  "ultimo": {
+    "versiculo": 25,
+    "trecho": "séculos dos séculos. Amem."
+  },
+  "recorte_sha256": "a548aae63a296c0653dcda3a0f6a197b00c0fcb6b5099047199c9cc82c4d187c",
+  "observacao": "Recorte comparado com as páginas consecutivas do volume.",
+  "ocr_sha256": "b2b59ff37416fe3f101e186439e0afe09fa934f86f4bd10459585cf4c4031f7f"
+}

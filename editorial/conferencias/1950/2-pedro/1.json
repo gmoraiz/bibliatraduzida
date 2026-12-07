@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-12.pdf",
+      "paginas": [
+        319,
+        322
+      ],
+      "sha256": "c65ff1f969fba3477f9f1ce07cacb7ab5c6ea9f572775fd01166b5539422db45"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Simão Pedro, Apóstolo"
+  },
+  "ultimo": {
+    "versiculo": 21,
+    "trecho": "pelo Espírito Santo."
+  },
+  "recorte_sha256": "9d76024a043b86d855fa8323f2139fb1b3fe2acbbddf0bcf10fc5f0534fb2434",
+  "observacao": "A página 322 contém também o início do capítulo 2.",
+  "ocr_sha256": "d777d8ceb9138174c4568443956926c4c08a76f5a824341fc2b0c8364687adf3"
+}

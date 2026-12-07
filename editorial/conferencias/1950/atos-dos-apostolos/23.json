@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-11.pdf",
+      "paginas": [
+        279,
+        285
+      ],
+      "sha256": "e5df3481d8f4a65acb5ae136b424fdef0505395d7c046b94c5009c7094331bba"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Paulo pois, pondo os olhos no conselho"
+  },
+  "ultimo": {
+    "versiculo": 35,
+    "trecho": "em custodia no pretório de Herodes."
+  },
+  "recorte_sha256": "c1c091e7bd0b8f25478945f517c6b653f922b73736d33698e39b978485273839",
+  "observacao": "A página 279 contém também o fim do capítulo 22. A página 285 contém também o início do capítulo 24.",
+  "ocr_sha256": "775d079e3fc2fa9ed3beb74d6bec0f370dad5d7f2797c485a6e851eb8cece92e"
+}

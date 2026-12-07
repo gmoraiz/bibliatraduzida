@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-11.pdf",
+      "paginas": [
+        248,
+        253
+      ],
+      "sha256": "e5df3481d8f4a65acb5ae136b424fdef0505395d7c046b94c5009c7094331bba"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "E tendo passado por Anfípolis e Apolônia"
+  },
+  "ultimo": {
+    "versiculo": 34,
+    "trecho": "e com êles outros. (9)"
+  },
+  "recorte_sha256": "2dc571ca9a32c5a7c517d7ac9dc518fe63de512686d440d54e2a8c25a03a4635",
+  "observacao": "A página 248 contém também o fim do capítulo 16. A página 253 contém também o início do capítulo 18.",
+  "ocr_sha256": "d6dbda4813c2d2ef81f3ad6dfcd195e68b1ae4c02375a740bc46a3cc4cf21e8e"
+}

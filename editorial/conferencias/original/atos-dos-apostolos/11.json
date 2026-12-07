@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "nt-03.pdf",
+      "paginas": [
+        122,
+        129
+      ],
+      "sha256": "318a988777049017a59f6016a01a016dcd874e9aa5bfca77769bb8b3c47ba7c0"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "E Ouvírão os Apostolos"
+  },
+  "ultimo": {
+    "versiculo": 30,
+    "trecho": "por mãos de Barnabé, e de Saulo."
+  },
+  "recorte_sha256": "31cc64b4156875eb5a77f1809100c8d0120c3a32e38e4bf04a89b4aada3e2537",
+  "observacao": "Tomo III, páginas impressas 92–99. Duas leituras dos trinta versículos e das sete notas. A nota (c), que começa na página 93, termina no pé da página 94.",
+  "ocr_sha256": "d70d5f9931251ab7223760d57e868f564700c0d21d0fae3abda7a51f53e4eebf"
+}

@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-11.pdf",
+      "paginas": [
+        288,
+        292
+      ],
+      "sha256": "e5df3481d8f4a65acb5ae136b424fdef0505395d7c046b94c5009c7094331bba"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Tendo pois chegado Festo à província"
+  },
+  "ultimo": {
+    "versiculo": 27,
+    "trecho": "das acusações que lhe fazem."
+  },
+  "recorte_sha256": "a23d5b5d1d00448eb052d821fde24ad810f0d191373d419b2abf1ec58c228939",
+  "observacao": "A página 288 contém também o fim do capítulo 24. A página 292 contém também o início do capítulo 26.",
+  "ocr_sha256": "06d4ee64aafc774d4e4d1e5fba962ee4187c3442ac442dfeaefc062fd68223c3"
+}

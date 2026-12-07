@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-11.pdf",
+      "paginas": [
+        216,
+        221
+      ],
+      "sha256": "e5df3481d8f4a65acb5ae136b424fdef0505395d7c046b94c5009c7094331bba"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "E ouviram os apóstolos e os irmãos"
+  },
+  "ultimo": {
+    "versiculo": 30,
+    "trecho": "por mãos de Barnabé e de Saulo. (8)"
+  },
+  "recorte_sha256": "2d57b4b2c4f65f893cf58ccdd88996d262db9c8ffd852ba5211923b0b792b302",
+  "observacao": "A página 216 contém também o fim do capítulo 10. A página 221 contém também o início do capítulo 12.",
+  "ocr_sha256": "fed58b6cb387ac7522eaa4a47847a9d74743f79be5bbe676002890a61a47705f"
+}

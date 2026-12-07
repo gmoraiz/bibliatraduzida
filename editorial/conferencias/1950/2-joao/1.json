@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-12.pdf",
+      "paginas": [
+        355,
+        356
+      ],
+      "sha256": "c65ff1f969fba3477f9f1ce07cacb7ab5c6ea9f572775fd01166b5539422db45"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "O presbítero à senhora Electa"
+  },
+  "ultimo": {
+    "versiculo": 13,
+    "trecho": "Electa te saudam."
+  },
+  "recorte_sha256": "18d43d0d57b827654c0e2f50006792c64c5ff7cff45ef86b1997ce3b4da151c0",
+  "observacao": "Recorte comparado com as páginas consecutivas do volume.",
+  "ocr_sha256": "785367066d135c80c737a9f421b340465b89fc51b19bc261dc08ae2284d329cb"
+}

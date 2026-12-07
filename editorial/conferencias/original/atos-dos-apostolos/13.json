@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "nt-03.pdf",
+      "paginas": [
+        135,
+        149
+      ],
+      "sha256": "318a988777049017a59f6016a01a016dcd874e9aa5bfca77769bb8b3c47ba7c0"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Havia pois na Igreja"
+  },
+  "ultimo": {
+    "versiculo": 52,
+    "trecho": "cheios de gozo, e do Espirito Santo."
+  },
+  "recorte_sha256": "5b5e82be04377d1b094173f3902e4e5930ee5fbeec3b5fa0137ba09632651509",
+  "observacao": "Tomo III, páginas impressas 105–119. O fim do capítulo está na página compartilhada com o início do capítulo seguinte. O rodapé (a) atravessa as pp. 106–108 impressas. A nota (b) termina na p. 109 e (k) na p. 116. O r de «achá[r]ão» em 13:6 tem foto e cotejo no título de (c) da mesma página.",
+  "ocr_sha256": "a5580c578ef532e2c23213cbe79e68dbc6511bfef737d849c01f790deeda32d1"
+}

@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "nt-03.pdf",
+      "paginas": [
+        186,
+        192
+      ],
+      "sha256": "318a988777049017a59f6016a01a016dcd874e9aa5bfca77769bb8b3c47ba7c0"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Depois disto havendo sahido"
+  },
+  "ultimo": {
+    "versiculo": 28,
+    "trecho": "que Jesus era o Christo."
+  },
+  "recorte_sha256": "1dcaca01a9f0f8a691435f7bc7e16d1e3ec71180b7645cad2ad7a3a7dff24563",
+  "observacao": "Tomo III, páginas impressas 156–162. O fim do capítulo está na página compartilhada com o início do capítulo seguinte.",
+  "ocr_sha256": "0786077edb06d73ec0f849ef21d548da25b629ffeab420258a6a0f675a34306a"
+}

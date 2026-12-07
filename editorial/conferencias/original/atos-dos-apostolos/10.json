@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "nt-03.pdf",
+      "paginas": [
+        112,
+        122
+      ],
+      "sha256": "318a988777049017a59f6016a01a016dcd874e9aa5bfca77769bb8b3c47ba7c0"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Havia pois (a) em Cesaréa"
+  },
+  "ultimo": {
+    "versiculo": 48,
+    "trecho": "que ficasse com elles por alguns dias."
+  },
+  "recorte_sha256": "d139a6a6abdb9e79523cf9f3b27bdfd3972cb1a13a669b79f8cc3f72b312dff7",
+  "observacao": "Tomo III, pp. impressas 82–92. A última página contém também o início do capítulo seguinte. A primeira página é compartilhada com o capítulo anterior. A nota (a) continua na p. 83 e a nota (g) na p. 88. Em 10:1 (a), 10:4 (e), 10:22 (g) e 10:30, as letras entre colchetes têm fotografias e fontes no rodapé.",
+  "ocr_sha256": "65b431ab3a67d5a4a4e17a85ddb9b1ffe992d666a96dd740b4ee8593bc5a368b"
+}

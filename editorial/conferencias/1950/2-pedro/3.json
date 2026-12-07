@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-12.pdf",
+      "paginas": [
+        325,
+        328
+      ],
+      "sha256": "c65ff1f969fba3477f9f1ce07cacb7ab5c6ea9f572775fd01166b5539422db45"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Esta é já, caríssimos"
+  },
+  "ultimo": {
+    "versiculo": 18,
+    "trecho": "dia da Eternidade. Amém."
+  },
+  "recorte_sha256": "ee9baaf259a36ae3fee2a686196286813e959ea07f8b9bb46baa878180830776",
+  "observacao": "A página 325 contém também o final do capítulo 2.",
+  "ocr_sha256": "275f5d66f81bd256ab63d11f3de1920a8a58984c1a4bf3aa1eb8b946058d0bf4"
+}

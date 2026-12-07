@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-11.pdf",
+      "paginas": [
+        197,
+        203
+      ],
+      "sha256": "e5df3481d8f4a65acb5ae136b424fdef0505395d7c046b94c5009c7094331bba"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Naquele dia pois se moveu"
+  },
+  "ultimo": {
+    "versiculo": 40,
+    "trecho": "até que veio a Cesaréia."
+  },
+  "recorte_sha256": "afe076e9593e40c8879e8cfd26334d733aa05a6354417a03d24fa291397c89fc",
+  "observacao": "A página 197 contém também o fim do capítulo 7. A página 203 contém também o início do capítulo 9.",
+  "ocr_sha256": "f307ba8b4829eb0814425ff7d9adba49b178a20fd48f254063c9cd68c2b2f7c0"
+}

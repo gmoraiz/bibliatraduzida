@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-12.pdf",
+      "paginas": [
+        297,
+        300
+      ],
+      "sha256": "c65ff1f969fba3477f9f1ce07cacb7ab5c6ea9f572775fd01166b5539422db45"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Pedro, Apóstolo de Jesus Cristo"
+  },
+  "ultimo": {
+    "versiculo": 25,
+    "trecho": "vos foi anunciada pelo Evangelho."
+  },
+  "recorte_sha256": "c30dc2230a2ad3a9f7a6f820985e7f07abad6426bdb7aed7edac93cafac57cdb",
+  "observacao": "A página 300 começa com 1:21 e contém também o início do cap. 2.",
+  "ocr_sha256": "26eb21dedf33eac8a914ed2a4b20037edf1bf46eb4b1a0789ec4efc2efe65d8a"
+}

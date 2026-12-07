@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-11.pdf",
+      "paginas": [
+        285,
+        288
+      ],
+      "sha256": "e5df3481d8f4a65acb5ae136b424fdef0505395d7c046b94c5009c7094331bba"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "E dali a cinco dias veio"
+  },
+  "ultimo": {
+    "versiculo": 27,
+    "trecho": "deixou à Paulo na prisão. (5)"
+  },
+  "recorte_sha256": "b0f7e288e8388b21d114792b435a5c4c54388c6f68454a29fd2b9e30d240fdbf",
+  "observacao": "A página 285 contém também o fim do capítulo 23. A página 288 contém também o início do capítulo 25.",
+  "ocr_sha256": "70478cd556ae7f9e10261d70b6c7616fb9de165ff5ab92bb954716dcde2f5026"
+}

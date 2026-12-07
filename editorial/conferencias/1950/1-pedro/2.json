@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-12.pdf",
+      "paginas": [
+        300,
+        303
+      ],
+      "sha256": "c65ff1f969fba3477f9f1ce07cacb7ab5c6ea9f572775fd01166b5539422db45"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Deixando pois tôda a malícia"
+  },
+  "ultimo": {
+    "versiculo": 25,
+    "trecho": "Bispo das vossas almas."
+  },
+  "recorte_sha256": "43844147ebd96bf0b5e940f9d76ef3c8653285fd8b7f3d0759dc0101852d8f0a",
+  "observacao": "Páginas 300 e 303 compartilhadas, respectivamente, com os caps. 1 e 3.",
+  "ocr_sha256": "051903c7121316801d8e0f9a3296f7e8a4bc845d171a135383afb4e2ade58f0b"
+}

@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-11.pdf",
+      "paginas": [
+        243,
+        248
+      ],
+      "sha256": "e5df3481d8f4a65acb5ae136b424fdef0505395d7c046b94c5009c7094331bba"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "E chegou a Derbe e a Listra."
+  },
+  "ultimo": {
+    "versiculo": 40,
+    "trecho": "os consolaram e logo partiram."
+  },
+  "recorte_sha256": "6dbea9d354e81f2296e138cc58f90000f0180316d60c53a801fe0939d1259ecc",
+  "observacao": "A página 243 contém também o fim do capítulo 15. A página 248 contém também o início do capítulo 17.",
+  "ocr_sha256": "7b74d2bdc89d105eaad6e7028ffb0c1dab22f0e1a0006ee904e7097dcdebe822"
+}

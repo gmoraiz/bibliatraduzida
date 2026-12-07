@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "nt-06.pdf",
+      "paginas": [
+        27,
+        34
+      ],
+      "sha256": "c447a0e07a90b74284f3a96587f0b817bcdc81753355e9e8c10968e02d999807"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Tiago, servo de Deos"
+  },
+  "ultimo": {
+    "versiculo": 27,
+    "trecho": "isento da corrupção deste seculo."
+  },
+  "recorte_sha256": "95edbe0fa6530cdb3b603d42c6a1ef0a473716a10f8daa542167f84b90a2b3c3",
+  "observacao": "Páginas impressas 1–8. As notas (d) e (e) atravessam páginas.",
+  "ocr_sha256": "c8538c01789bd77a6c5d1b0561d8c318a318b22adb147d5b157db75fab0ab9cf"
+}

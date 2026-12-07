@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "nt-06.pdf",
+      "paginas": [
+        79,
+        89
+      ],
+      "sha256": "c447a0e07a90b74284f3a96587f0b817bcdc81753355e9e8c10968e02d999807"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Igualmente as mulheres sejão"
+  },
+  "ultimo": {
+    "versiculo": 22,
+    "trecho": "e as Potestades, e as Virtudes."
+  },
+  "recorte_sha256": "641fc6be9bd1f95623ffd9de9d5742ec22329cb8e7f5a2b46d5bd890a9cdd33e",
+  "observacao": "Páginas impressas 53–63. Início compartilhado com 2:25. Retirada a página inicial do capítulo 4, posterior ao fim do 3.",
+  "ocr_sha256": "d6aff1d99dc003c41af36cb2af58f084567c218d6a7fac0d4a0233b6b339416a"
+}

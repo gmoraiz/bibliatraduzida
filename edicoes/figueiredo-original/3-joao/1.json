@@ -1,0 +1,80 @@
+{
+  "num": 1,
+  "sumario": "<em>Louva o Apostolo a fé, e a hospitalidade de Gaio. Adverte-o dos vicios de Diótrefes. Dá honrado testemunho de Demetrio.</em>",
+  "versiculos": [
+    {
+      "n": 1,
+      "texto": "O Presbytero <sup data-nota=\"fn1_a\"><em>(a)</em></sup> ao carissimo Gaio, a quem eu amo na verdade."
+    },
+    {
+      "n": 2,
+      "texto": "Carissimo, eu peço a Deos nas minhas orações que te prospere em tudo, e que te conserve em saude, assim como a tua alma se acha em bom estado."
+    },
+    {
+      "n": 3,
+      "texto": "Eu me alegrei muito pela vinda dos irmãos, e pelo testemunho que derão da tua verdade, assim como tu andas na verdade."
+    },
+    {
+      "n": 4,
+      "texto": "<sup data-nota=\"fn1_b\"><em>(b)</em></sup> Eu não tenho maior gosto de outra cousa, que de ouvir que os meus filhos andão no caminho da verdade."
+    },
+    {
+      "n": 5,
+      "texto": "Carissimo, tu te portas com fidelidade em tudo o que fazes com os irmãos, e particularmente com os peregrinos,"
+    },
+    {
+      "n": 6,
+      "texto": "os quaes derão testemunho da tua caridade na face da Igreja: aos quaes <sup data-nota=\"fn1_c\"><em>(c)</em></sup> se encaminhares como convem <sup data-nota=\"fn1_d\"><em>(d)</em></sup> segundo Deos, farás bem."
+    },
+    {
+      "n": 7,
+      "texto": "Porque pelo seu nome he que elles partírão, não recebendo nada dos Gentios."
+    },
+    {
+      "n": 8,
+      "texto": "Nós pois devemos receber a estes taes, para trabalharmos com elles no adiantamento da verdade."
+    },
+    {
+      "n": 9,
+      "texto": "Eu talvez tivera escrito á Igreja: mas aquelle Diótrefes, que ama ter entrelles a primazia, não nos recebe:"
+    },
+    {
+      "n": 10,
+      "texto": "por isso se eu lá for, darei a entender as obras, que elle faz: chilrando com palavras malignas contra nós: e como se isto não lhe bastasse: nem ainda quer receber a nossos irmãos: e veda aos que os recebem que o não fação, e os lança fóra da Igreja."
+    },
+    {
+      "n": 11,
+      "texto": "Carissimo, não imites o mal, mas o bem. Aquelle, que faz bem, he de Deos: o que faz mal, não vio a Deos."
+    },
+    {
+      "n": 12,
+      "texto": "De Demetrio todos dão testemunho, e a mesma verdade lho dá, e nós lho damos tambem: e tu sabes que o nosso testemunho he verdadeiro."
+    },
+    {
+      "n": 13,
+      "texto": "Eu tinha mais cousas que te escrever: mas não quiz fazello por tinta, e penna."
+    },
+    {
+      "n": 14,
+      "texto": "Porque espero ver-te cedo, e então fallaremos cara á cara. A paz seja contigo. Os nossos amigos te saudão. Tu sauda tambem os nossos amigos cada hum em particular."
+    }
+  ],
+  "notas": {
+    "fn1_a": {
+      "rotulo": "<em>(a) Ao carissimo Gaio.</em>",
+      "texto": "Ou <em>Caio</em>, que se julga ser algum dos Discipulos do Evangelista. Pereira."
+    },
+    "fn1_b": {
+      "rotulo": "<em>(b) Eu não tenho maior gosto, &c.</em>",
+      "texto": "A Vulgata hoje traz aqui, <em>Maiorem horum non habeo gratiam</em>: o que Amelote verte assim: <em>Não ha cousa, de que eu me sinta mais obrigado, &c.</em> Porém o Grego tem, <em>Maius his gaudium non habeo.</em> E que assim mesmo o trouxessem as antigas Biblias Latinas, prova o Continuador de Estio das Concordancias primitivas do Cardeal Hugo, das Polyglottas d'Alcalá, e d'Anvers, e dos Codices, que vio Isidoro Claro. Esta pois he a lição, que segui, a exemplo dos de Mons, de Saci, e de Mesengui. Lição, que quanto ao sentido, como observa Amelote, não differe huma da outra. Porque se o Apostolo se sentia obrigado de ouvir, que os seus filhos andavão no caminho da verdade, he sem duvida que nisso mesmo havia de sentir gosto. Pereira."
+    },
+    "fn1_c": {
+      "rotulo": "<em>(c) Se encaminhares, &c.</em>",
+      "texto": "Esta conducção era provellos de viatico, isto he, provellos do que lhes fosse necessario para o caminho. Pereira."
+    },
+    "fn1_d": {
+      "rotulo": "<em>(d) Segundo Deos, &c.</em>",
+      "texto": "Quer dizer, que os faça conduzir, como a decencia pede que pratique hum servo de Deos com os servos de Deos. Pereira."
+    }
+  }
+}

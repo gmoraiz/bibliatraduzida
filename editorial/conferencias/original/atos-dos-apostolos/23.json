@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "nt-03.pdf",
+      "paginas": [
+        231,
+        240
+      ],
+      "sha256": "318a988777049017a59f6016a01a016dcd874e9aa5bfca77769bb8b3c47ba7c0"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Paulo pois, pondo os olhos"
+  },
+  "ultimo": {
+    "versiculo": 35,
+    "trecho": "posto em custodia no Pretorio d’Herodes."
+  },
+  "recorte_sha256": "01a4cdb05116335df067848a11277c16227600288e00165b237f93ca2a0049d7",
+  "observacao": "Tomo III do Novo Testamento, páginas impressas 201–210. Logo após o final de 22:30, a p. 201 inicia o capítulo XXIII. A p. 210 contém 23:31–35 e termina os rodapés (i) e (k).",
+  "ocr_sha256": "a6f72492d937d5684f567f2c272f215aade093b2e42399d21a405da51099cd2f"
+}

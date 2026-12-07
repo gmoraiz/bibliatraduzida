@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-12.pdf",
+      "paginas": [
+        348,
+        351
+      ],
+      "sha256": "c65ff1f969fba3477f9f1ce07cacb7ab5c6ea9f572775fd01166b5539422db45"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Todo o que crê que Jesus é o Cristo"
+  },
+  "ultimo": {
+    "versiculo": 21,
+    "trecho": "guardai-vos dos ídolos. Amem."
+  },
+  "recorte_sha256": "4aabc8f091ae80ccd6f7f151884c6c7a1f06742c455694f78f1199c0137d811b",
+  "observacao": "A nota (2) continua na p. 350, a (3) na p. 351. Retirada a p. 352, em branco após o capítulo.",
+  "ocr_sha256": "65f15f7b24ec38c766b1601efad720dc7d7d917b27ad777941ad1411b173e6a6"
+}

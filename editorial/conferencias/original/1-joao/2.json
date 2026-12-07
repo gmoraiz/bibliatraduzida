@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "nt-06.pdf",
+      "paginas": [
+        137,
+        143
+      ],
+      "sha256": "c447a0e07a90b74284f3a96587f0b817bcdc81753355e9e8c10968e02d999807"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Filhinhos meus"
+  },
+  "ultimo": {
+    "versiculo": 29,
+    "trecho": "he nascido delle."
+  },
+  "recorte_sha256": "85e442039337d1a77366aa87a138e58bb162eb1e2df93815b1d3345646842a3c",
+  "observacao": "Os rodapés (b), (c) e (e) continuam nas pp. 139, 141 e 142. O rodapé (f) de 2:29 continua fora do recorte, na p. 144 do tomo VI antes do comentário de 3:1.",
+  "ocr_sha256": "1e7961a99baa2f4409fd00fbe106856effca19c31b6d97946db16015e4003265"
+}

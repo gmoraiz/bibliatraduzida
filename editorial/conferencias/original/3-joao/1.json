@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "nt-06.pdf",
+      "paginas": [
+        177,
+        180
+      ],
+      "sha256": "c447a0e07a90b74284f3a96587f0b817bcdc81753355e9e8c10968e02d999807"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "O Presbytero"
+  },
+  "ultimo": {
+    "versiculo": 14,
+    "trecho": "cada hum em particular."
+  },
+  "recorte_sha256": "7db36b28c00eff46f9f891891f99e97cc7df0ac93b05163eea27da20815ea7c0",
+  "observacao": "Páginas impressas 151–154, entre a conclusão de 2 João e o prefácio de Judas.",
+  "ocr_sha256": "5c52948817bab84ebedba5e5e8118908a4236e9db5ff0ef7bde2597afb813016"
+}

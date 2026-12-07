@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "nt-06.pdf",
+      "paginas": [
+        131,
+        136
+      ],
+      "sha256": "c447a0e07a90b74284f3a96587f0b817bcdc81753355e9e8c10968e02d999807"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "O que foi des do princípio"
+  },
+  "ultimo": {
+    "versiculo": 10,
+    "trecho": "a sua palavra não está em nós."
+  },
+  "recorte_sha256": "94167b0d0afc85528afdfe7067ffe736fa7ef4fd91ea1f68c705b4cf8836c874",
+  "observacao": "A prefação às três epístolas ocupa as pp. 127–130, anteriormente anexadas a este recorte; está agora em introducao.pdf. Os rodapés (a), (c), (f) e (g) atravessam as pp. 131–132, 133–134, 134–135 e 135–136. A fotografia documenta a falha de tinta no rodapé (a). Leitura conjectural «con[h]ecer os conceitos», acompanhada de evidência e fonte no rodapé.",
+  "ocr_sha256": "303d3b6a6ac566ac05e2dc3cf27705d2aa98f5c271f908faeeab838d1e64730b"
+}

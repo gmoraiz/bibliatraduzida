@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "nt-06.pdf",
+      "paginas": [
+        95,
+        100
+      ],
+      "sha256": "c447a0e07a90b74284f3a96587f0b817bcdc81753355e9e8c10968e02d999807"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Esta he pois a rogativa"
+  },
+  "ultimo": {
+    "versiculo": 14,
+    "trecho": "que estais em Jesu Christo. Amen."
+  },
+  "recorte_sha256": "05ccdfa3a9ee5b5b8ad2472b4df50a8c6727bd0a308cd2ca994019d6c4359319",
+  "observacao": "O capítulo começa na página física 95, numerada 96 no impresso, e prossegue nas páginas impressas 70–74.",
+  "ocr_sha256": "2a801ec1ea30c9cf276fab1b032e8bf0222b873de44c0e03963fb467e87a4088"
+}

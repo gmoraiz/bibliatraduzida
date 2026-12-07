@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "nt-06.pdf",
+      "paginas": [
+        118,
+        126
+      ],
+      "sha256": "c447a0e07a90b74284f3a96587f0b817bcdc81753355e9e8c10968e02d999807"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Esta he já, carissimos"
+  },
+  "ultimo": {
+    "versiculo": 18,
+    "trecho": "dia da Eternidade. Amen."
+  },
+  "recorte_sha256": "ab914737e4a5dbff9e33b21f203e45d31ede1f06577a198485b35431e223e9b2",
+  "observacao": "Página física 118 compartilhada com o capítulo II. A nota (n) termina na 126.",
+  "ocr_sha256": "69cef31a4a5889adc7f186e3865dbbe06dfd1e6266066c6a75541661950a653c"
+}

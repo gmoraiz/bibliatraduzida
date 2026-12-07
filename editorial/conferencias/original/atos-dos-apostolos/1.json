@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "nt-03.pdf",
+      "paginas": [
+        31,
+        37
+      ],
+      "sha256": "318a988777049017a59f6016a01a016dcd874e9aa5bfca77769bb8b3c47ba7c0"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "(a) No meu primeiro discurso"
+  },
+  "ultimo": {
+    "versiculo": 26,
+    "trecho": "foi contado com os onze Apostolos."
+  },
+  "recorte_sha256": "040dfb09ade50a8c8a23a88e84f05432a058e26fbd4264f3458c2d3bd67a65d9",
+  "observacao": "Páginas físicas 31–37, impressas 1–7. A nota (i) termina na p. 37. A p. 38 começa com o capítulo II. At 1:14 (g) e 1:15 têm perdas de tinta na p. 5 impressa. As fotografias e as conjecturas «seg[u]ndo» e «levantand[o]-se» acompanham o texto.",
+  "ocr_sha256": "caa03b63bfba44b2ab780ba23dbc70ba993f60f48c07b4e2b4950e4ab8d6ee4b"
+}

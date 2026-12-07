@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-11.pdf",
+      "paginas": [
+        296,
+        302
+      ],
+      "sha256": "e5df3481d8f4a65acb5ae136b424fdef0505395d7c046b94c5009c7094331bba"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Mas como se determinou enviá-lo"
+  },
+  "ultimo": {
+    "versiculo": 44,
+    "trecho": "tôdas as pessoas saissem em terra."
+  },
+  "recorte_sha256": "a838af8ea5246c1e434abf1235bb364419fdd8c873d02141e542b3008760881c",
+  "observacao": "A página 296 contém também o fim do capítulo 26. A página 302 contém também o início do capítulo 28.",
+  "ocr_sha256": "1bbde64d4357d43aff82d404a63bc27329dc4c567883268f6ebe84cc65ca3819"
+}

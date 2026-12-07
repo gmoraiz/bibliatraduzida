@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-11.pdf",
+      "paginas": [
+        275,
+        279
+      ],
+      "sha256": "e5df3481d8f4a65acb5ae136b424fdef0505395d7c046b94c5009c7094331bba"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Varões irmãos, e padres, ouvi"
+  },
+  "ultimo": {
+    "versiculo": 30,
+    "trecho": "o apresentou diante dêles."
+  },
+  "recorte_sha256": "ba820f98505c830a009aa7e9f63befbcffb08d6a84649be5ee9753980232491a",
+  "observacao": "A página 279 contém também o início do capítulo 23.",
+  "ocr_sha256": "aa2178a37660288ad0c0cb3948297917157745bd67c8231816e5ab72ba3dcd31"
+}

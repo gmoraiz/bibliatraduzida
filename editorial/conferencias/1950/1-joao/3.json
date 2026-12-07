@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-12.pdf",
+      "paginas": [
+        340,
+        344
+      ],
+      "sha256": "c65ff1f969fba3477f9f1ce07cacb7ab5c6ea9f572775fd01166b5539422db45"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Considerai qual foi o amor"
+  },
+  "ultimo": {
+    "versiculo": 24,
+    "trecho": "pelo Espírito que nos deu. (6)"
+  },
+  "recorte_sha256": "f6392eec959f228d1ddf2395ccb5065078641e965f08ba73f655cf67c6ffe9df",
+  "observacao": "O recorte legado terminava na p. 343, em 3:23. A p. 344 contém 3:24 e o rodapé (6) antes das notas do capítulo 4.",
+  "ocr_sha256": "5cc01126fe878b9279387f7bce4e74b5da9aa04c9cec026b41496950b7188a85"
+}

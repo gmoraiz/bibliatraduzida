@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "nt-03.pdf",
+      "paginas": [
+        91,
+        103
+      ],
+      "sha256": "318a988777049017a59f6016a01a016dcd874e9aa5bfca77769bb8b3c47ba7c0"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Naquelle dia pois se moveo"
+  },
+  "ultimo": {
+    "versiculo": 40,
+    "trecho": "até que veio a Cesaréa."
+  },
+  "recorte_sha256": "7de7ddc536ed8ae6035d45adfefff6036627dad89ee1b58d1a6b7f0608661e8c",
+  "observacao": "Tomo III, pp. impressas 61–73. A última página contém também o início do capítulo seguinte. A primeira página é compartilhada com o capítulo anterior. A nota (d) corre pelas pp. 65–68 e a nota (a) pelas pp. 62–63. Falhas de uma letra nas notas (d), p. 66, e (g), p. 72. As fotos documentam a falha e as leituras “San[t]o” e “baptiza[d]o” são conjecturais. Duas leituras dos 40 versículos, das sete notas e da referência de Isaías à margem de 8:32. A nota (a) distingue a ilha de Menorca e a de número (d) percorre quatro páginas.",
+  "ocr_sha256": "7c931c0ede17c854ef27dc44cb568337b8e5c95111c44d6c5e8bd06ea4640f16"
+}

@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-11.pdf",
+      "paginas": [
+        263,
+        268
+      ],
+      "sha256": "e5df3481d8f4a65acb5ae136b424fdef0505395d7c046b94c5009c7094331bba"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "E depois que cessou o tumulto"
+  },
+  "ultimo": {
+    "versiculo": 38,
+    "trecho": "E êles o conduziram a bordo."
+  },
+  "recorte_sha256": "05da384cfac5a455dff3367bcbe0125a30fa7ee4d8cf7dca77cd55ff1ee86501",
+  "observacao": "A página 263 contém também o fim do capítulo 19. A página 268 contém também o início do capítulo 21.",
+  "ocr_sha256": "29ae2605a6fd5021b9a4d16084a8ea2922e52008969db1eff38b955c7bee6d20"
+}

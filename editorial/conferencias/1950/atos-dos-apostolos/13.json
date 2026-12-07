@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-11.pdf",
+      "paginas": [
+        225,
+        233
+      ],
+      "sha256": "e5df3481d8f4a65acb5ae136b424fdef0505395d7c046b94c5009c7094331bba"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Havia pois na Igreja, que era de Antioquia"
+  },
+  "ultimo": {
+    "versiculo": 52,
+    "trecho": "cheios de gôzo e do Espírito Santo."
+  },
+  "recorte_sha256": "936d98fbc84820095e0cd2d907dc71c1eab5c89412426fcaf888591dd8da08a4",
+  "observacao": "A página 225 contém também o fim do capítulo 12. A página 233 contém também o início do capítulo 14.",
+  "ocr_sha256": "47a50357fdee7a005394b1c73dcd978b205cfc4114335dbc84917ce6275dbace"
+}

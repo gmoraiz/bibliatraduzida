@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-12.pdf",
+      "paginas": [
+        333,
+        336
+      ],
+      "sha256": "c65ff1f969fba3477f9f1ce07cacb7ab5c6ea9f572775fd01166b5539422db45"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "O que foi desde o princípio"
+  },
+  "ultimo": {
+    "versiculo": 10,
+    "trecho": "não está em nós. (7)"
+  },
+  "recorte_sha256": "c75a1b87827a2d77a2c51a116508f1240c22a341042747a99d294e4593c1ddd7",
+  "observacao": "A nota (1) continua na p. 334, e a (2) na p. 335. A p. 336 contém também 2:1.",
+  "ocr_sha256": "dfe9d57a28c8b1ed5df5403356368cc7abd66ee20081de0ef727604fb263e47c"
+}

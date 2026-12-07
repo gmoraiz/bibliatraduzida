@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "nt-06.pdf",
+      "paginas": [
+        53,
+        61
+      ],
+      "sha256": "c447a0e07a90b74284f3a96587f0b817bcdc81753355e9e8c10968e02d999807"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Eia vós agora, ó ricos"
+  },
+  "ultimo": {
+    "versiculo": 20,
+    "trecho": "(i) dos peccados."
+  },
+  "recorte_sha256": "092d159ded4a7d88824a9a8398fd237f4628d6b62c683d48b468d93fbfc5e6f4",
+  "observacao": "Páginas impressas 27–35. O rodapé (h) chamado na p. 60 está na p. 61 ao lado de (i).",
+  "ocr_sha256": "6d861dc526d3490bf0be0caa2e7255c26a967d8f59ce1677285fd0de4bf45ed6"
+}

@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-11.pdf",
+      "paginas": [
+        210,
+        216
+      ],
+      "sha256": "e5df3481d8f4a65acb5ae136b424fdef0505395d7c046b94c5009c7094331bba"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Havia pois em Cesaréia um homem"
+  },
+  "ultimo": {
+    "versiculo": 48,
+    "trecho": "com êles por alguns dias."
+  },
+  "recorte_sha256": "25c9af15f895cf242c7b57d4ee309e9b707eb6e7dc1d2e509a0824d82a6ce605",
+  "observacao": "A página 210 contém também o fim do capítulo 9. A página 216 contém também o início do capítulo 11.",
+  "ocr_sha256": "a63d8c9318d62a4a4d0fd59ed1d46d9e2eb3472b3bc032622b3378a5bfcb0da4"
+}

@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "nt-03.pdf",
+      "paginas": [
+        177,
+        186
+      ],
+      "sha256": "318a988777049017a59f6016a01a016dcd874e9aa5bfca77769bb8b3c47ba7c0"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "E Tendo passado por Amfipolis"
+  },
+  "ultimo": {
+    "versiculo": 34,
+    "trecho": "por nome Damaris, e com elles outros."
+  },
+  "recorte_sha256": "63136f076d41e698650e64a42377f80d9adca58e74d378fef132fc976b6471c6",
+  "observacao": "Tomo III, páginas impressas 147–156. O fim do capítulo está na página compartilhada com o início do capítulo seguinte.",
+  "ocr_sha256": "dff534b9ea104775a70c24ec1d422265e489e56f41fabc7d6e36498318508ca5"
+}

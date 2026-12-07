@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-12.pdf",
+      "paginas": [
+        282,
+        284
+      ],
+      "sha256": "c65ff1f969fba3477f9f1ce07cacb7ab5c6ea9f572775fd01166b5539422db45"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Donde vêm as guerras"
+  },
+  "ultimo": {
+    "versiculo": 17,
+    "trecho": "e não o faz, peca."
+  },
+  "recorte_sha256": "1ce3fda82bcb0123ec4b2973d0479abbeb1b6e59af8432349dc6992d55744093",
+  "observacao": "A p. 282 contém o fim de Tg 3 e a p. 284 também traz 5:1. A nota (4) de Tg 4 termina no rodapé da p. 285.",
+  "ocr_sha256": "994f6b6df4c13f729e15a79c2b230089a0cdce995e2605f922f5e09ec784a54c"
+}

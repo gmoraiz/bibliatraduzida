@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-12.pdf",
+      "paginas": [
+        284,
+        289
+      ],
+      "sha256": "c65ff1f969fba3477f9f1ce07cacb7ab5c6ea9f572775fd01166b5539422db45"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Eia vós agora"
+  },
+  "ultimo": {
+    "versiculo": 20,
+    "trecho": "e cobrirá a multidão dos pecados. (8)"
+  },
+  "recorte_sha256": "343e0bc7e9f510f7a77fea62dc214982ea12b6e053444da1bb8304152c64ac2b",
+  "observacao": "A p. 284 contém o fim de Tg 4. Na p. 285 a primeira parte do rodapé pertence a 4:12. A p. 289 encerra os versículos e as notas. Retirada a página 290, em branco.",
+  "ocr_sha256": "a372b44ff1f18b4fe53a27e081fdc7f5a24341c3327c79f341facd9281e3e5f5"
+}

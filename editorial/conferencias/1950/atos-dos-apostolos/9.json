@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-11.pdf",
+      "paginas": [
+        203,
+        210
+      ],
+      "sha256": "e5df3481d8f4a65acb5ae136b424fdef0505395d7c046b94c5009c7094331bba"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Saulo, pois, respirando ainda ameaças"
+  },
+  "ultimo": {
+    "versiculo": 43,
+    "trecho": "de peles, chamado Simão."
+  },
+  "recorte_sha256": "26df42d8102aef5c1f0a86f514267c246dbd76558b665b948431fb454e675300",
+  "observacao": "A página 203 contém também o fim do capítulo 8. A página 210 contém também o início do capítulo 10. Perdas parciais de uma letra em 9:19, p. 207, e 9:31, p. 208. As fotografias mostram as falhas; as restituições entre colchetes são conjecturais.",
+  "ocr_sha256": "2418595b3a35a4cb8b800b31b3c9305186a1fd0fe2db41e7fd0108ecd5c7a6b0"
+}

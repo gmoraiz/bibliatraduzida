@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "nt-03.pdf",
+      "paginas": [
+        247,
+        254
+      ],
+      "sha256": "318a988777049017a59f6016a01a016dcd874e9aa5bfca77769bb8b3c47ba7c0"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Tendo pois chegado Festo á Provincia"
+  },
+  "ultimo": {
+    "versiculo": 27,
+    "trecho": "das accusações que lhe fazem."
+  },
+  "recorte_sha256": "e7dd7cb546d0688c9d55618b0bbec7cd8fa42026df47b34eeeae097167db8f18",
+  "observacao": "Tomo III, pp. impressas 217–224. A nota (a) prossegue na p. 220, (c) na p. 221 e (d) na p. 223. A p. 224 inicia também o cap. XXVI.",
+  "ocr_sha256": "b57d65011941eca30394b4c66fab0216a0a9e53e534dcee909e58d2235910be3"
+}

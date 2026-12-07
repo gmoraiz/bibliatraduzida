@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "nt-06.pdf",
+      "paginas": [
+        171,
+        176
+      ],
+      "sha256": "c447a0e07a90b74284f3a96587f0b817bcdc81753355e9e8c10968e02d999807"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "(a) O Presbytero"
+  },
+  "ultimo": {
+    "versiculo": 13,
+    "trecho": "te saudão."
+  },
+  "recorte_sha256": "35d32786cc19f9ececa33a03ef97c94cace13cc58169b9984eebe104bb30e352",
+  "observacao": "Recorte refeito. As páginas 171–173 contêm 1–4 e os rodapés (a) a (c).",
+  "ocr_sha256": "91d803d51306952603e90edb1ac943ca56c91fd014dd0c2f0f28347d436224eb"
+}

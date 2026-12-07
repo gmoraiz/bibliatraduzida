@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "nt-06.pdf",
+      "paginas": [
+        153,
+        162
+      ],
+      "sha256": "c447a0e07a90b74284f3a96587f0b817bcdc81753355e9e8c10968e02d999807"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Carissimos, não creais"
+  },
+  "ultimo": {
+    "versiculo": 21,
+    "trecho": "ame tambem a seu irmão."
+  },
+  "recorte_sha256": "e496b90e1b14299a2df3d7461e0365fa69269dabc56fa2ac0e15988b8dbe0fca",
+  "observacao": "O tomo VI traz continuações das notas (a), (b), (d) e (g). As notas (g) e (h) de 4:18 ocupam as pp. 160–162. A fotografia documenta a falha de tinta no rodapé (a). Leitura conjectural «nov[i]dade opposta», acompanhada de evidência e fonte no rodapé.",
+  "ocr_sha256": "d1f62bf461b9773c943d3d81eddcf39702036a0fe615becdea561d60dea6a1bd"
+}

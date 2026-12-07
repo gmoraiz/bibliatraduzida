@@ -1,13 +1,24 @@
 # Transcrever Tiago em 1950 e na original
 
-- Estado: backlog
+- Estado: concluido
 - Prioridade: normal
 - Livro: tiago
 - Capítulos: 1-5
 
-Os capítulos 1–5 têm PDF nas duas edições. Falta o JSON de cada capítulo nas duas pastas. [PDFs de 1950](../../edicoes/figueiredo/tiago/) · [PDFs da original](../../edicoes/figueiredo-original/tiago/)
+## Resolução
 
-1. **1950.** Conferir o recorte no exemplar, registrar as páginas na ficha do capítulo e transcrever os versículos, o sumário e os rodapés. Fonte de 1950 em [volume-12.pdf](../../material/biblia-figueiredo-1950/volume-12.pdf).
-2. **Original.** Para cada capítulo N, consultar `python scripts/conferencia.py ocr 1950 tiago N`. Com a base aceita, conferir o PDF da original na própria fonte, registrar a ficha e transcrever o texto e as notas conforme o impresso. Fonte da original em [nt-06.pdf](../../material/biblia-figueiredo-original/nt-06.pdf).
+As duas edições têm os cinco capítulos completos, com 108 versículos em cada uma. Foram cotejados os sumários, os versículos, as chamadas e os rodapés em duas leituras, além das introduções.
 
-Concluir quando os capítulos 1–5 tiverem JSON nas duas edições, com segunda leitura e evidência integral por capítulo. Validar com `python scripts/conferir_ocr.py 1950 tiago` e `python scripts/conferir_ocr.py original tiago`. Ao publicar o primeiro texto da original, cadastrar o livro no índice da edição. [rotina editorial](../../AGENTS.md) · [ficha de conferência](../conferencias/README.md)
+| Capítulo | Volume XII de 1950, página física | Tomo VI do Novo Testamento original, página física |
+| --- | --- | --- |
+| 1 | 271–274 | 27–34 |
+| 2 | 275–279 | 35–44 |
+| 3 | 279–282 | 44–48 |
+| 4 | 282–284, com o fim da nota (4) na p. 285 | 49–52 |
+| 5 | 284–289 | 53–61 |
+
+Em 1950, o recorte do capítulo 3 passou a incluir o fim de 3:17, o versículo 18 e a nota (5). O recorte do capítulo 5 termina agora na p. 289. A introdução geral das Epístolas Católicas e a introdução a Tiago ocupam as pp. 263–269 do volume XII. As 33 chamadas numéricas remetem aos rodapés correspondentes. [Texto e PDFs](../../edicoes/figueiredo/tiago/) · [Fichas](../conferencias/1950/tiago/)
+
+A prefação da original ocupa as pp. físicas 21–25 do tomo VI, antes da primeira página impressa do capítulo 1. Os capítulos conservam as 40 chamadas alfabéticas e as referências impressas à margem em 2:8, 2:23 e 2:25. O rodapé (h) de 5:18 aparece na última página, junto de (i). [Texto e PDFs](../../edicoes/figueiredo-original/tiago/) · [Fichas](../conferencias/original/tiago/)
+
+Na leitura e na comparação, foram conferidas as 33 chamadas de 1950 e as 40 da original, com seus sinais, posições e rodapés.

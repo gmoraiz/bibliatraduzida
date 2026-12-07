@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-11.pdf",
+      "paginas": [
+        268,
+        274
+      ],
+      "sha256": "e5df3481d8f4a65acb5ae136b424fdef0505395d7c046b94c5009c7094331bba"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "E tendo-nos feito"
+  },
+  "ultimo": {
+    "versiculo": 40,
+    "trecho": "em língua hebraica, dizendo: (12)"
+  },
+  "recorte_sha256": "fec3ac2686e75d42f5630a8bd5df0d2e1b69252f425d80cbbfafa11470edf52a",
+  "observacao": "A página 268 contém também o fim do capítulo 20.",
+  "ocr_sha256": "0a7f0d039da335512e944ac679db6038730557ccd38113c007cac19de4c71240"
+}

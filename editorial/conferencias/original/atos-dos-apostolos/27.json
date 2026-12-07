@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "nt-03.pdf",
+      "paginas": [
+        261,
+        271
+      ],
+      "sha256": "318a988777049017a59f6016a01a016dcd874e9aa5bfca77769bb8b3c47ba7c0"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Mas como se determinou enviallo por mar á Italia"
+  },
+  "ultimo": {
+    "versiculo": 44,
+    "trecho": "todas as pessoas sahissem em terra."
+  },
+  "recorte_sha256": "7936bc3e4d2828544dbe9ccbe99b2f3e6004983cf0eeebcd6e0ae6cf7e09d4cc",
+  "observacao": "Tomo III, pp. impressas 231–241. Nove notas de (a) a (i). A p. 241 contém o fim de 27:43, o versículo 44 e o início de XXVIII. Em 27:41 a terminação de «derã[o]» está danificada. A leitura traz uma fotografia e a justificativa da conjectura.",
+  "ocr_sha256": "c36e6e2f409b169ac3c0ebb098d02d03138bbefe8bcad51952301a4d2717929d"
+}

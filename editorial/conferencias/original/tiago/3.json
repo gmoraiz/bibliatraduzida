@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "nt-06.pdf",
+      "paginas": [
+        44,
+        48
+      ],
+      "sha256": "c447a0e07a90b74284f3a96587f0b817bcdc81753355e9e8c10968e02d999807"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Não queirais, irmãos meus"
+  },
+  "ultimo": {
+    "versiculo": 18,
+    "trecho": "fazem obras de paz."
+  },
+  "recorte_sha256": "5ac33f6130b74baf74ad035b5c691d597ee9ec4540b1bee911bb991bbd155c17",
+  "observacao": "Páginas impressas 18–22. Tg 2 termina na p. 44.",
+  "ocr_sha256": "a226718bd88ae2c984cc5ad6aa0f0f6ca84c4d2bd2a8e331ba599a0715092ef4"
+}

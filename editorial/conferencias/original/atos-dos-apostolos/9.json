@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "nt-03.pdf",
+      "paginas": [
+        103,
+        112
+      ],
+      "sha256": "318a988777049017a59f6016a01a016dcd874e9aa5bfca77769bb8b3c47ba7c0"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Saulo pois respirando ainda ameaças"
+  },
+  "ultimo": {
+    "versiculo": 43,
+    "trecho": "em casa d’hum curtidor de pelles, chamado Simão."
+  },
+  "recorte_sha256": "87a7357d95a1721a608244384030a8eea7c263350d318a8537ea8bbb2cc1ebfc",
+  "observacao": "Tomo III, pp. impressas 73–82. A última página contém também o início do capítulo seguinte. A primeira página é compartilhada com o capítulo anterior. Duas leituras dos 43 versículos e das cinco notas. A nota (b) a 9:6 começa na p. 74 e termina na p. 75. A p. 82 traz 9:43 completo antes de começar o capítulo X.",
+  "ocr_sha256": "302d193333d73810deb069065f8237649bcc2ad94c6947a8695526ea7e854a5d"
+}

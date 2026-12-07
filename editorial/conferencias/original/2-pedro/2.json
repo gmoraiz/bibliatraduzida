@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "nt-06.pdf",
+      "paginas": [
+        108,
+        118
+      ],
+      "sha256": "c447a0e07a90b74284f3a96587f0b817bcdc81753355e9e8c10968e02d999807"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Houve porém no Povo"
+  },
+  "ultimo": {
+    "versiculo": 22,
+    "trecho": "revolver-se no lamaçal."
+  },
+  "recorte_sha256": "a017fb65a04f3b7e326362344b1bff0f3aa3977b00b23c7d04563e5573ff15df",
+  "observacao": "Página física 118 compartilhada com o capítulo III.",
+  "ocr_sha256": "8c4e8e945b940f55a8a770a4ddfaf85a7e28cb89d122916e113cedf4266e55b0"
+}

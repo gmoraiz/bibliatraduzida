@@ -1,12 +1,12 @@
 {
   "num": 24,
-  "sumario": "Tértulo Advogado dos Judeus Acusa a Paulo Diante de Félix. Paulo Se Defende, e Refuta o Seu Adversário. Fala da Justiça, da Castidade, do Juízo Final, e Faz Tremer o Governador. Pórcio Festo Sucede a Félix.",
+  "sumario": "TERTULO ADVOGADO DOS JUDEUS ACUSA A PAULO DIANTE DE FÉLIX. PAULO SE DEFENDE, E REFUTA O SEU ADVERSÁRIO. FALA DA JUSTIÇA, DA CASTIDADE, DO JUIZO FINAL, E FAZ TREMER O GOVERNADOR. PORCIO FESTO SUCEDE A FÉLIX.",
   "versiculos": [
-    { "n": 1, "texto": "E dali a cinco dias veio o príncipe dos sacerdotes, Ananias, com alguns anciãos, e com um certo Tértulo orador, todos os quais compareceram ante o presidente contra Paulo.", "nota": "fn24_1" },
-    { "n": 2, "texto": "E citado Paulo, começou Tértulo a acusá-lo nêstes têrmos: Como pela tua autoridade é que nós gozamos de uma profunda paz, e pela tua sábia providência se têm emendado muitos abusos:" },
-    { "n": 3, "texto": "Nós o reconhecemos em todo o tempo e lugar, ótimo Félix, com a devida ação de graças." },
+    { "n": 1, "texto": "E dali a cinco dias veio o príncipe dos sacerdotes, Ananias, com alguns anciãos, e com um certo Tertulo orador, todos os quais compareceram ante o presidente contra Paulo. <sup data-nota=\"fn24_1\">(1)</sup>" },
+    { "n": 2, "texto": "E citado Paulo, começou Tertulo a acusá-lo nestes têrmos: Como pela tua autoridade é que nós gozamos de uma profunda paz, e pela tua sábia providência se têm emendado muitos abusos:" },
+    { "n": 3, "texto": "Nós o reconhecemos em todo o tempo e lugar, ótimo Felix, com a devida ação de graças." },
     { "n": 4, "texto": "Mas por te não ter suspenso muito tempo, rogo-te que oiças com a tua equidade ordinária, o que te vamos a dizer em breves palavras." },
-    { "n": 5, "texto": "Nós temos achado que êste homem é pestífero, e que em todo o mundo excita sedições entre todos os judeus, e que é da sediciosa seita dos Nazarenos:", "nota": "fn24_2" },
+    { "n": 5, "texto": "Nós temos achado que êste homem é pestífero, e que em todo o mundo excita sedições entre todos os judeus, e que é da sediciosa seita dos Nazarenos: <sup data-nota=\"fn24_2\">(2)</sup>" },
     { "n": 6, "texto": "Que também intentou profanar o templo, de maneira que depois de prêso o quisemos julgar segundo a nossa lei." },
     { "n": 7, "texto": "Mas sobrevindo o tribuno Lísias, êle no-lo tirou das mãos com grande violência," },
     { "n": 8, "texto": "ordenando que os seus acusadores viessem comparecer diante de ti: Dêle poderás tu mesmo, julgando, tomar conhecimento de tôdas estas coisas, de que nos o acusamos." },
@@ -21,19 +21,19 @@
     { "n": 17, "texto": "E depois de muitos anos vim à minha gente a fazer esmolas, e oferendas, e votos:" },
     { "n": 18, "texto": "Nisto me acharam purificado no templo: Não com turba, nem com tumulto." },
     { "n": 19, "texto": "E êstes foram uns judeus da Ásia, que deviam comparecer diante de ti, e acusar-me se tivessem alguma coisa contra mim:" },
-    { "n": 20, "texto": "Ou êstes mesmos digam se acharam em mim alguma maldade, quando eu compareci em conselho," },
+    { "n": 20, "texto": "Ou estes mesmos digam se acharam em mim alguma maldade, quando eu compareci em conselho," },
     { "n": 21, "texto": "senão só destas palavras, que proferi em alta voz, estando no meio deles: Eu hoje pois sou julgado por vós acerca da ressurreição dos mortos." },
-    { "n": 22, "texto": "Félix, porém, que sabia perfeitíssimamente as coisas dêste caminho, os remeteu para outro tempo, dizendo: Quando vier o tribuno Lísias, então vos ouvirei." },
+    { "n": 22, "texto": "Félix, porém, que sabia perfeitissimamente as coisas dêste caminho, os remeteu para outro tempo, dizendo: Quando vier o tribuno Lísias, então vos ouvirei." },
     { "n": 23, "texto": "E mandou a um centurião que o tivesse em custódia, mas sem tanto apêrto, e sem proibir que os seus o servissem." },
-    { "n": 24, "texto": "E passados alguns dias, vindo Félix com sua mulher Drusila, que era judia, chamou a Paulo, e o esteve ouvindo falar da fé que há em Jesus Cristo.", "nota": "fn24_3" },
-    { "n": 25, "texto": "Mas como Paulo lhe falou em tom de disputa da justiça, e da castidade, e do Juízo futuro, Félix todo atemorizado lhe disse: Por ora basta, vai-te: E quando tiver vagar eu te chamarei." },
-    { "n": 26, "texto": "Esperando também ao mesmo tempo que Paulo lhe desse algum dinheiro, por cuja causa, mandando-o chamar ainda repetidas vezes, se entretinha com êle.", "nota": "fn24_4" },
-    { "n": 27, "texto": "Completos porém dois anos, teve Félix por sucessor a Pórcio Festo. E querendo Félix ganhar a graça dos judeus, deixou a Paulo na prisão.", "nota": "fn24_5" }
+    { "n": 24, "texto": "E passados alguns dias, vindo Félix com sua mulher Drusila, que era judia, chamou a Paulo, e o esteve ouvindo falar da fé que há em Jesus Cristo. <sup data-nota=\"fn24_3\">(3)</sup>" },
+    { "n": 25, "texto": "Mas como Paulo lhe falou em tom de disputa da justiça, e da castidade, e do Juizo futuro, Felix todo atemorizado lhe disse: Por ora basta, vai-te: E quando tiver vagar eu te chamarei." },
+    { "n": 26, "texto": "Esperando também ao mesmo tempo que Paulo lhe desse algum dinheiro, por cuja causa, mandando-o chamar ainda repetidas vezes, se entretinha com êle. <sup data-nota=\"fn24_4\">(4</sup>" },
+    { "n": 27, "texto": "Completos porém dois anos, teve Felix por sucessor a Pórcio Festo. E querendo Felix ganhar a graça dos judeus, deixou à Paulo na prisão. <sup data-nota=\"fn24_5\">(5)</sup>" }
   ],
   "notas": {
-    "fn24_1": { "rotulo": "TÉRTULO ORADOR", "texto": "Tértulo (diminutivo de Tertus) era um causídico romano, que entendia melhor as fórmulas do fôro que os judeus." },
-    "fn24_2": { "rotulo": "NÓS TEMOS ACHADO", "texto": "Todo êste arrazoamento de Tértulo foi um tecido de mentiras e de calúnias. Porque entendendo por Nazarenos os Cristãos, nem S. Paulo era, ou se ostentava sua cabeça, nem esta seita (como os judeus a chamavam) era sediciosa. E dar a S. Paulo o nome de peste pública, e de homem turbulento, era outra injúria, tão falsa como atroz. Pois nenhum dos Apóstolos foi mais pacífico, nenhum mais atento aos Príncipes, nenhum que mais inculcasse a sujeição e obediência que se lhes devia. - Calmet." },
-    "fn24_3": { "rotulo": "VINDO FÉLIX", "texto": "Tendo voltado a Cesaréia, talvez dalguma casa de campo, aonde fôra. - Calmet. COM SUA MULHER DRUSILA - Princesa infame, filha do rei Herodes Agripa, que, depois de casar com Aziz, rei de Emessa, o deixou por casar com um liberto do Imperador Cláudio, qual era o Governador Félix. - Calmet." },
+    "fn24_1": { "rotulo": "TERTULO ORADOR", "texto": "Tertulo (diminutivo de Tertus) era um causídico romano, que entendia melhor as fórmulas do fôro que os judeus." },
+    "fn24_2": { "rotulo": "NÓS TEMOS ACHADO", "texto": "Todo êste arrazoamento de Tertulo foi um tecido de mentiras e de calúnias. Porque entendendo por Nazarenos os Cristãos, nem S. Paulo era, ou se ostentava sua cabeça, nem esta seita (como os judeus a chamavam) era sediciosa. E dar a S. Paulo o nome de peste pública, e de homem turbulento, era outra injuria, tão falsa como atrós. Pois nenhum dos Apóstolos foi mais pacífico, nenhum mais atento aos Príncipes, nenhum que mais inculcasse a sujeição e obediência que se lhes devia. — Calmet." },
+    "fn24_3": { "rotulo": "VINDO FÉLIX", "texto": "Tendo voltado a Cesaréia, talvez dalguma casa de campo, aonde fôra. — Calmet. COM SUA MULHER DRUSILA — Princesa infame, filha do rei Herodes Agripa, que, depois de casar com Aziz, rei de Emessa, o deixou por casar com um liberto do Imperador Cláudio, qual era o Governador Félix. — Calmet." },
     "fn24_4": { "rotulo": "LHE DESSE ALGUM DINHEIRO", "texto": "A venalidade era moeda corrente na administração romana." },
     "fn24_5": { "rotulo": "FESTO", "texto": "Sucedeu a Félix como procurador; era um liberto como o seu antecessor. Veio à Judéia no ano 59, o quinto ano de Nero." }
   }

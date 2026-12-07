@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "nt-03.pdf",
+      "paginas": [
+        225,
+        231
+      ],
+      "sha256": "318a988777049017a59f6016a01a016dcd874e9aa5bfca77769bb8b3c47ba7c0"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Varões irmãos, e Padres"
+  },
+  "ultimo": {
+    "versiculo": 30,
+    "trecho": "o apresentou diante delles."
+  },
+  "recorte_sha256": "e708b38f853fddcfc9a08b81010a3d78f31aba5c9609f2c5981d42073089d25a",
+  "observacao": "Tomo III do Novo Testamento, páginas impressas 195–201. A p. 201 termina 22:29–30 antes de XXIII. A nota na base da p. 201 é de 23:2.",
+  "ocr_sha256": "6720f1eb53926b9188be10394577057e303df07972db5ac98250acaf23626372"
+}

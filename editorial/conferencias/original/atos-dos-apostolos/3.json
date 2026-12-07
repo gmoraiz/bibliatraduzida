@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "nt-03.pdf",
+      "paginas": [
+        49,
+        53
+      ],
+      "sha256": "318a988777049017a59f6016a01a016dcd874e9aa5bfca77769bb8b3c47ba7c0"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Pedro pois, e João hião ao Templo"
+  },
+  "ultimo": {
+    "versiculo": 26,
+    "trecho": "cada hum se aparte da sua maldade."
+  },
+  "recorte_sha256": "dc92e3c8dcdda34b2576a37fd9f8bac3e5e313feabf3b069f0d8063fabcbbf75",
+  "observacao": "No tomo III, pp. impressas 19–23. As notas (a) e (b) estão na p. 19, a (c) na p. 22. A referência de 3:22 está à margem na p. 23. Duas leituras; verificadas as três chamadas e a referência marginal em 3:22. A nota (c) imprime “al-” e “ma cousa” na linha seguinte.",
+  "ocr_sha256": "d4cb5c4d47b14e84d5230924f3cf4436249c60ed3d049c923f7ff0a7a6532bad"
+}

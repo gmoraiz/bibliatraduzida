@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-12.pdf",
+      "paginas": [
+        336,
+        340
+      ],
+      "sha256": "c65ff1f969fba3477f9f1ce07cacb7ab5c6ea9f572775fd01166b5539422db45"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Filhinhos meus"
+  },
+  "ultimo": {
+    "versiculo": 29,
+    "trecho": "também é nascido dele. (7)"
+  },
+  "recorte_sha256": "a2be7dbd7983121b3cfd240dc26014fe93cd7d48ac3a5c7e86c6be69534d5fed",
+  "observacao": "A p. 336 começa por 1:9–10. Em 2:1 a chamada traz (2) e o rodapé (1). A nota (3) continua na p. 339. A p. 340 contém também 3:1.",
+  "ocr_sha256": "0f002ad93d56e63bd8322a9b9e5fc609aa5feb0c685e4de3c62cdab2279d6f61"
+}

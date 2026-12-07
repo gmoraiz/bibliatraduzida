@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "nt-03.pdf",
+      "paginas": [
+        78,
+        91
+      ],
+      "sha256": "318a988777049017a59f6016a01a016dcd874e9aa5bfca77769bb8b3c47ba7c0"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Então o Summo Sacerdote disse"
+  },
+  "ultimo": {
+    "versiculo": 59,
+    "trecho": "Saulo era consentidor na sua morte."
+  },
+  "recorte_sha256": "4ee7b19efcdb8bc11552e421de35435de01f592569df740f0082f9b3940af083",
+  "observacao": "Tomo III, pp. impressas 48–61. A última página contém também o início do capítulo seguinte. A primeira página é compartilhada com o capítulo anterior. Duas leituras do texto e das notas (a)–(h). A nota (c) sobre a compra do campo por Abrahão ocupa as pp. 52–53; a nota (h) e a conclusão de 7:59 estão na p. 61. Preservadas as referências marginais em 7:42 e 7:49.",
+  "ocr_sha256": "e196c1f962ac2a87ebe0ec8ca835c105fd48ba7e8ca4dc3ee908162430114f88"
+}

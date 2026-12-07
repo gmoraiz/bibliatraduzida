@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-12.pdf",
+      "paginas": [
+        275,
+        279
+      ],
+      "sha256": "c65ff1f969fba3477f9f1ce07cacb7ab5c6ea9f572775fd01166b5539422db45"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Meus irmãos, não queirais"
+  },
+  "ultimo": {
+    "versiculo": 26,
+    "trecho": "a fé sem obras é morta."
+  },
+  "recorte_sha256": "c8a3b7a45cd5e54c7545b452fa4a4c5cc53dfdee1788c834fbe4a63c9ad376c5",
+  "observacao": "A p. 279 inclui 3:1 e os rodapés (9) e (10) de Tg 2.",
+  "ocr_sha256": "8a85ed73efcd0161bb2c8bdaef03b821fe87d1cd350ef581b0f66dbc6283395b"
+}

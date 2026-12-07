@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "nt-03.pdf",
+      "paginas": [
+        38,
+        48
+      ],
+      "sha256": "318a988777049017a59f6016a01a016dcd874e9aa5bfca77769bb8b3c47ba7c0"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "E quando se completavão os dias"
+  },
+  "ultimo": {
+    "versiculo": 47,
+    "trecho": "á unidade da sua mesma corporação."
+  },
+  "recorte_sha256": "c111f1ccac109520e29e5de31b6d9075189660dd2cea25d61bb80cc24d66f8c1",
+  "observacao": "Páginas impressas 8–18. A nota (a) atravessa as pp. 10–11 e a nota (c), as pp. 13–14. O capítulo III começa na p. física 49.",
+  "ocr_sha256": "705d348c9e87b621a475b4c34c14374ab08fe807d692180b6c64e119d7614b69"
+}

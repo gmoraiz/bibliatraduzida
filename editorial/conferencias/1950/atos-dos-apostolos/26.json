@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-11.pdf",
+      "paginas": [
+        292,
+        296
+      ],
+      "sha256": "e5df3481d8f4a65acb5ae136b424fdef0505395d7c046b94c5009c7094331bba"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Disse depois Agripa a Paulo"
+  },
+  "ultimo": {
+    "versiculo": 32,
+    "trecho": "apelado para o César."
+  },
+  "recorte_sha256": "5d4d0537361adb415c4d0db48a1873e8970b88d58da415cc0685d8c249d41a3f",
+  "observacao": "A página 292 contém também o fim do capítulo 25. A página 296 contém também o início do capítulo 27.",
+  "ocr_sha256": "f896a09023be2bac2b9985b3248208446ae1bd0f2954ee5c3f79c083ede86ef0"
+}

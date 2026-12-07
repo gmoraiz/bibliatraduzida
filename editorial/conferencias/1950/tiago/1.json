@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-12.pdf",
+      "paginas": [
+        271,
+        274
+      ],
+      "sha256": "c65ff1f969fba3477f9f1ce07cacb7ab5c6ea9f572775fd01166b5539422db45"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Tiago, servo de Deus"
+  },
+  "ultimo": {
+    "versiculo": 27,
+    "trecho": "isento da corrupção dêste século."
+  },
+  "recorte_sha256": "ed21173e9c71b1e4094abe31a8d6aa61ca66b7c210180cfda673e2cef9b37011",
+  "observacao": "A nota (6) passa da p. 273 para a p. 274.",
+  "ocr_sha256": "64b917b89a0a73b9154dddcff53d5e8c6164a25a19eb27e49b19a8750df72fa4"
+}

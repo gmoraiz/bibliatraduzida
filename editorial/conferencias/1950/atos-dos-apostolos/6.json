@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-11.pdf",
+      "paginas": [
+        187,
+        189
+      ],
+      "sha256": "e5df3481d8f4a65acb5ae136b424fdef0505395d7c046b94c5009c7094331bba"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Naqueles dias porém, crescendo o número"
+  },
+  "ultimo": {
+    "versiculo": 15,
+    "trecho": "como o rosto dum anjo."
+  },
+  "recorte_sha256": "1ae846b398a38ad650ba05e0416e692ff5cadb6f8cfeb22de6b6e39ae081b290",
+  "observacao": "A página 187 contém também o fim do capítulo 5. A página 189 contém também o início do capítulo 7.",
+  "ocr_sha256": "9ad467c71b5807bb2dd09a1a04e0be9aa52850d58c3aa715eca6c3c4750db7b4"
+}

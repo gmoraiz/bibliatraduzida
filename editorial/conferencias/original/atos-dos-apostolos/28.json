@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "nt-03.pdf",
+      "paginas": [
+        271,
+        278
+      ],
+      "sha256": "318a988777049017a59f6016a01a016dcd874e9aa5bfca77769bb8b3c47ba7c0"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Estando nós já em salvo"
+  },
+  "ultimo": {
+    "versiculo": 31,
+    "trecho": "com toda a liberdade, sem prohibição."
+  },
+  "recorte_sha256": "1190b6dee38cf9b0cfc725114324f11c7ebfb13a0ff858df8b80ed82ff507fdc",
+  "observacao": "Tomo III, pp. impressas 241–248. As notas (a) e (b) continuam nas pp. 244 e 245. Na p. 247 há remissão marginal em 28:26.",
+  "ocr_sha256": "4b95a7268e0d6676d0a8c6439df266da56c852ba226dddd98c9bbaaa6685b312"
+}

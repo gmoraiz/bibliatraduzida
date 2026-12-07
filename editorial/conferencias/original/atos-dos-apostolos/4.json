@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "nt-03.pdf",
+      "paginas": [
+        54,
+        61
+      ],
+      "sha256": "318a988777049017a59f6016a01a016dcd874e9aa5bfca77769bb8b3c47ba7c0"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Estando elles fallando ao Povo"
+  },
+  "ultimo": {
+    "versiculo": 37,
+    "trecho": "ante os pés dos Apostolos."
+  },
+  "recorte_sha256": "f7245330d656770817364203dded9e76f09bd441dd4e30121ad8540c8901f88b",
+  "observacao": "Tomo III, pp. impressas 24–31. A última página contém também o início do capítulo seguinte. Mancha na penúltima letra de «Principaes» (4:5), p. 25: a foto está na nota editorial e a restituição é conjectural. Duas leituras; quatro chamadas do impresso, uma referência marginal (4:25) e uma nota editorial sobre a mancha em 4:5.",
+  "ocr_sha256": "7e538a5aeae7a8bf0a36ef3c4ba8c3a8f99b1d2e640fae1335d7b0c3b2f85239"
+}

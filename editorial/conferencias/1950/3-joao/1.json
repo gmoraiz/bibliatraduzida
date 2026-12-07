@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-12.pdf",
+      "paginas": [
+        357,
+        358
+      ],
+      "sha256": "c65ff1f969fba3477f9f1ce07cacb7ab5c6ea9f572775fd01166b5539422db45"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "O Presbítero ao caríssimo Gaio"
+  },
+  "ultimo": {
+    "versiculo": 14,
+    "trecho": "cada um em particular."
+  },
+  "recorte_sha256": "12c1167960cf7caaabe95fa7404977d6120a9984d73fab74cb00ff4f147a82b4",
+  "observacao": "Recorte comparado com as páginas consecutivas do volume.",
+  "ocr_sha256": "429030ae1c6f996c60c6b2c28354b376dcf061812c5d888ddcea6df846ae54cb"
+}

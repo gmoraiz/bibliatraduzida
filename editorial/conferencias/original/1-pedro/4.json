@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "nt-06.pdf",
+      "paginas": [
+        90,
+        94
+      ],
+      "sha256": "c447a0e07a90b74284f3a96587f0b817bcdc81753355e9e8c10968e02d999807"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Havendo pois Christo"
+  },
+  "ultimo": {
+    "versiculo": 19,
+    "trecho": "ao seu fiel Creador, fazendo boas obras."
+  },
+  "recorte_sha256": "59ee2ba106faa71db0e4526c354f850c4c9ecb88ea5fdb26d148ec4d539d99d8",
+  "observacao": "Páginas impressas 64–68. A nota (f) atravessa as páginas físicas 93–94.",
+  "ocr_sha256": "2c69058338fa0f9dfb2c41b269be608608b03eacc03ee1ed886329939800c799"
+}

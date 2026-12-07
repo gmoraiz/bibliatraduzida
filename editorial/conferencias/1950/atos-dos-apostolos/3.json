@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-11.pdf",
+      "paginas": [
+        171,
+        174
+      ],
+      "sha256": "e5df3481d8f4a65acb5ae136b424fdef0505395d7c046b94c5009c7094331bba"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Pedro, pois, e João iam ao Templo"
+  },
+  "ultimo": {
+    "versiculo": 26,
+    "trecho": "cada um se aparte da sua maldade."
+  },
+  "recorte_sha256": "a02d5de825e087eb48bac72ebfdefcf835025a1f1516de21b95119a4de1e9b47",
+  "observacao": "A página 171 contém também o fim do capítulo 2.",
+  "ocr_sha256": "9fb3c9deb149ac7bb434be817263722f4420c879bee789c25d7f45ca3f687d46"
+}

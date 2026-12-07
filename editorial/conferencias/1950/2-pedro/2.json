@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-12.pdf",
+      "paginas": [
+        322,
+        325
+      ],
+      "sha256": "c65ff1f969fba3477f9f1ce07cacb7ab5c6ea9f572775fd01166b5539422db45"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Houve porém no povo"
+  },
+  "ultimo": {
+    "versiculo": 22,
+    "trecho": "revolver-se no lamaçal."
+  },
+  "recorte_sha256": "999cb457390ca087abf1f2d426aeb60a43c979d3feb15363d3d2f8510526c673",
+  "observacao": "As páginas 322 e 325 são compartilhadas com os capítulos 1 e 3.",
+  "ocr_sha256": "3dd4d6e12db0f0c9cca63160b1c6372382d4961148dfe891cba7c0fa3dc9b4f3"
+}

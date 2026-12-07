@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "nt-06.pdf",
+      "paginas": [
+        163,
+        170
+      ],
+      "sha256": "c447a0e07a90b74284f3a96587f0b817bcdc81753355e9e8c10968e02d999807"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Todo o que crê que Jesus"
+  },
+  "ultimo": {
+    "versiculo": 21,
+    "trecho": "guardai-vos dos idolos. Amen."
+  },
+  "recorte_sha256": "d546d8cf6753776ae827a0373a32077f41545f4cbdf73d67a6f1ffad684b1e3f",
+  "observacao": "As notas (a), (c) e (e) continuam nas pp. 164, 166 e 169. O versículo 18 termina na p. 170, onde 5:21 encerra o capítulo.",
+  "ocr_sha256": "85e8fca8f4136082c44b180f6423a3897570f11bec664aaf5792f023a70adff8"
+}

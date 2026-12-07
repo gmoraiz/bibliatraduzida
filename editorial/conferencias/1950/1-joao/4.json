@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-12.pdf",
+      "paginas": [
+        344,
+        347
+      ],
+      "sha256": "c65ff1f969fba3477f9f1ce07cacb7ab5c6ea9f572775fd01166b5539422db45"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Caríssimos, não creiais"
+  },
+  "ultimo": {
+    "versiculo": 21,
+    "trecho": "ame também a seu irmão."
+  },
+  "recorte_sha256": "1e62ba24dd2e9e6e8ce7924db8d1edb2a3a735f5e48adf3d5ea3e02f296d81f1",
+  "observacao": "A p. 344 começa por 3:24. A nota (2) continua na p. 345, o versículo 10 na p. 346 e o 18 na p. 347.",
+  "ocr_sha256": "874ac8350523b41d916c6d511f38b624fe52e6d8fa4b10e089b5ef430ae545c4"
+}

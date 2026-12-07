@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-11.pdf",
+      "paginas": [
+        221,
+        225
+      ],
+      "sha256": "e5df3481d8f4a65acb5ae136b424fdef0505395d7c046b94c5009c7094331bba"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "E neste mesmo tempo enviou"
+  },
+  "ultimo": {
+    "versiculo": 25,
+    "trecho": "que tem por sobrenome Marcos."
+  },
+  "recorte_sha256": "815c5862e8d954eb075f8be6597510172c9550de36d5de88dd6ed6249701cbeb",
+  "observacao": "A página 221 contém também o fim do capítulo 11. A página 225 contém também o início do capítulo 13.",
+  "ocr_sha256": "123250c576570cbbb5613658716af92aad25464bf638a7811ecdcd3bbe2dbc0d"
+}

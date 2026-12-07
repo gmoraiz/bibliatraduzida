@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "nt-03.pdf",
+      "paginas": [
+        130,
+        135
+      ],
+      "sha256": "318a988777049017a59f6016a01a016dcd874e9aa5bfca77769bb8b3c47ba7c0"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "E Neste mesmo tempo"
+  },
+  "ultimo": {
+    "versiculo": 25,
+    "trecho": "que tem por sobrenome Marcos."
+  },
+  "recorte_sha256": "7df45cffc768f8cd46381718c37689209f40b36aa569f61fcd4bb53d1b399b8f",
+  "observacao": "Tomo III, páginas impressas 100–105. Acrescentada a última página com 12:23–25 e o fim da nota (e), compartilhada com o início do capítulo XIII.",
+  "ocr_sha256": "dc0fa1e51345a2bf546230fb523a7936d7cf5ac78cb749ea4d8ef5e248fe7fbc"
+}

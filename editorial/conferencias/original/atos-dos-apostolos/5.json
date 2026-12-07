@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "nt-03.pdf",
+      "paginas": [
+        61,
+        74
+      ],
+      "sha256": "318a988777049017a59f6016a01a016dcd874e9aa5bfca77769bb8b3c47ba7c0"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Hum varão pois por nome Ananias"
+  },
+  "ultimo": {
+    "versiculo": 42,
+    "trecho": "no templo, e pelas casas."
+  },
+  "recorte_sha256": "32c8014d6b925278f9f08241b64d211d00e339fd36c4711762f6c1e7de606326",
+  "observacao": "Tomo III, pp. impressas 31–44. A última página contém também o início do capítulo seguinte. A primeira página é compartilhada com o capítulo anterior. Duas leituras do texto e dos rodapés (a)–(i), (k) e (l). A nota (k), sobre Gamaliel, ocupa as pp. impressas 41–43. A página 44 traz o final de 5:42.",
+  "ocr_sha256": "608e669ba5e85ae8420682a5d167aed02fa5cd84d04686ad4ed580d3ccdd2593"
+}

@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-12.pdf",
+      "paginas": [
+        308,
+        310
+      ],
+      "sha256": "c65ff1f969fba3477f9f1ce07cacb7ab5c6ea9f572775fd01166b5539422db45"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Havendo pois Cristo padecido na carne"
+  },
+  "ultimo": {
+    "versiculo": 19,
+    "trecho": "ao seu fiel Criador, fazendo boas obras."
+  },
+  "recorte_sha256": "ffb93d947751978231be486e1bbb97a85ba76971c65c58326370c6e485e7080e",
+  "observacao": "O versículo 6 continua na página 309 e o 14 na página 310.",
+  "ocr_sha256": "e9568586c613081f37069b881d3d83749c6574c2ee8015962dcff8f52b258a6e"
+}

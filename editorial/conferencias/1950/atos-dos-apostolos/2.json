@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-11.pdf",
+      "paginas": [
+        165,
+        171
+      ],
+      "sha256": "e5df3481d8f4a65acb5ae136b424fdef0505395d7c046b94c5009c7094331bba"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "E quando se completavam os dias"
+  },
+  "ultimo": {
+    "versiculo": 47,
+    "trecho": "à unidade da sua mesma corporação."
+  },
+  "recorte_sha256": "3ccd4822a1958b2a9cca993a33ce95e4209925e9ec1289e9754b42fac09fe2da",
+  "observacao": "A página 165 contém também o fim do capítulo 1. A página 171 contém também o início do capítulo 3.",
+  "ocr_sha256": "ea253ae26ed43bdd5156dbaf680136a4ae15fa40c5d3a255ebdbf9fbe89202d0"
+}
