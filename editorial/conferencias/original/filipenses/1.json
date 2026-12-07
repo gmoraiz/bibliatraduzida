@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "nt-05.pdf",
+      "paginas": [
+        23,
+        29
+      ],
+      "sha256": "79a6eba02b4935cc796aaa1b900e73980d33c643ddfadc129f6d92f54fa53b9b"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Paulo, e Timotheo servos de Jesu Christo"
+  },
+  "ultimo": {
+    "versiculo": 30,
+    "trecho": "e agora tendes ouvido de mim."
+  },
+  "recorte_sha256": "8fe2593ceb7edc5a78bf95c1f002c7d51f2dea91da2de8f1cfbcbd1cf3b26227",
+  "observacao": "Páginas impressas 1–7. A nota (a) começa com «Duas difficuldades» na p. 23 e termina na p. 25, antes da nota (b). O v. 12 passa das pp. 26 a 27. Na nota (a), as leituras E[s]ta e [E]stio, pp. físicas 24 e 25, são conjecturais. O rodapé conserva a fotografia de cada linha.",
+  "ocr_sha256": "d5a01b172492052ddb1a739a9937930eb2b79580176bd62568150cbe6aaa7ca4"
+}

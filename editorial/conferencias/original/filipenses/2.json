@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "nt-05.pdf",
+      "paginas": [
+        30,
+        35
+      ],
+      "sha256": "79a6eba02b4935cc796aaa1b900e73980d33c643ddfadc129f6d92f54fa53b9b"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Por tanto, se ha alguma consolação em Christo"
+  },
+  "ultimo": {
+    "versiculo": 30,
+    "trecho": "fazer no meu serviço."
+  },
+  "recorte_sha256": "3556a5aaf401f2d87ab4a346ba42f75f190c9d4572ed8566b30c2b6caa3b9d22",
+  "observacao": "Páginas impressas 8–13. Os vv. 4, 13, 19 e 26 continuam na página seguinte. A nota (c) passa da p. 32 à 33. A p. 36 abre o cap. III.",
+  "ocr_sha256": "2088d493dbe653046117c6f8d4f2b37024fa339cf62ec7bdedddfe66a0d0d3f9"
+}

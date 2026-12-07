@@ -105,7 +105,7 @@ Na original, a liberação é por capítulo. Com o recorte e o OCR integral de 1
 | 2 Coríntios | [Concluído, com restituição em 13:5](pendencias/1950-2-corintios-13-5.md) | [Concluído, com oito leituras conjecturais](pendencias/original-2-corintios-livro-ocr.md) |
 | Gálatas | — | [1–6](pendencias/original-galatas-livro-ocr.md) |
 | Efésios | [Concluído](pendencias/1950-efesios-livro-ocr.md) | [Concluído com restituições em cinco rodapés](pendencias/original-efesios-livro-ocr.md) |
-| Filipenses | [1–4](pendencias/ocr-filipenses-duas-edicoes.md) | [1–4](pendencias/ocr-filipenses-duas-edicoes.md) |
+| Filipenses | [Concluído](pendencias/ocr-filipenses-duas-edicoes.md) | [Concluído com três letras conjecturais em dois rodapés](pendencias/ocr-filipenses-duas-edicoes.md) |
 | Colossenses | [1–4](pendencias/ocr-colossenses-duas-edicoes.md) | [1–4](pendencias/ocr-colossenses-duas-edicoes.md) |
 | 1 Tessalonicenses | [1–5](pendencias/ocr-1-tessalonicenses-duas-edicoes.md) | [1–5](pendencias/ocr-1-tessalonicenses-duas-edicoes.md) |
 | 2 Tessalonicenses | [1–3](pendencias/ocr-2-tessalonicenses-duas-edicoes.md) | [1–3](pendencias/ocr-2-tessalonicenses-duas-edicoes.md) |

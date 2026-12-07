@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "nt-05.pdf",
+      "paginas": [
+        42,
+        47
+      ],
+      "sha256": "79a6eba02b4935cc796aaa1b900e73980d33c643ddfadc129f6d92f54fa53b9b"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Por tanto, meus muito amados, e desejados irmãos"
+  },
+  "ultimo": {
+    "versiculo": 23,
+    "trecho": "com o vosso espirito. Amen."
+  },
+  "recorte_sha256": "48defd6fe24b94ed15cdb538cfd01d42b9ddc02bd4a756744a434278c8493563",
+  "observacao": "Páginas impressas 20–25. O v. 3 continua na p. 44 depois do rodapé (b) da p. 43. A nota (c) continua na p. 45. A p. 47 encerra o livro com a nota (f), antes da prefação a Colossenses na p. 48. Na nota (b), a leitura S[a]ci na p. física 43 é conjectural. O rodapé conserva a fotografia de cada linha.",
+  "ocr_sha256": "9d3e1d5e8a9fcbb7414657829cd6f33f06be311c605907016389db2ed11d5294"
+}

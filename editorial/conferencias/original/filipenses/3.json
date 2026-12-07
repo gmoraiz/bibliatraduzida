@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "nt-05.pdf",
+      "paginas": [
+        36,
+        41
+      ],
+      "sha256": "79a6eba02b4935cc796aaa1b900e73980d33c643ddfadc129f6d92f54fa53b9b"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "No mais, irmãos meus, alegrai-vos no Senhor."
+  },
+  "ultimo": {
+    "versiculo": 21,
+    "trecho": "sujeitar a si todas as cousas."
+  },
+  "recorte_sha256": "853e9f40ed316d56f1893f1b44a420c7e32c776bf7f1f23ae3a723fc8458b4f5",
+  "observacao": "Páginas impressas 14–19. Em 3:2 há duas chamadas. As notas (b), (d) e (f) continuam, respectivamente, nas pp. 37, 39 e 40. A p. 41 encerra o capítulo com os rodapés (h) e (i).",
+  "ocr_sha256": "7ed8f9cc44cfe2a7f376083b32b33298b4e6a34d8862fa30b1907462dfd0d832"
+}

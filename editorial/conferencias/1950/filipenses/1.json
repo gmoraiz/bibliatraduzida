@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-12.pdf",
+      "paginas": [
+        95,
+        98
+      ],
+      "sha256": "c65ff1f969fba3477f9f1ce07cacb7ab5c6ea9f572775fd01166b5539422db45"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Paulo, e Timóteo, servos de Jesus Cristo"
+  },
+  "ultimo": {
+    "versiculo": 30,
+    "trecho": "e agora tendes ouvido de mim."
+  },
+  "recorte_sha256": "03122f93fb4005b000784634d8ce92d1ca0c4768cecb29348d4a0c53b6ee7749",
+  "observacao": "A p. 98 encerra 1:30 e abre o capítulo 2. As três notas do capítulo 1 estão nas pp. 96–97.",
+  "ocr_sha256": "730f015355a919610551840f258f4a7e44005c1f58bbf0793c6657098d4fa3c5"
+}

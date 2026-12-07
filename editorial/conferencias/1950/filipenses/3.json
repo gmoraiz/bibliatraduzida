@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-12.pdf",
+      "paginas": [
+        102,
+        104
+      ],
+      "sha256": "c65ff1f969fba3477f9f1ce07cacb7ab5c6ea9f572775fd01166b5539422db45"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "No mais, irmãos meus, alegrai-vos no Senhor."
+  },
+  "ultimo": {
+    "versiculo": 21,
+    "trecho": "a si tôdas as coisas. (5)"
+  },
+  "recorte_sha256": "1b525d605d28a410a4d4ff85fd692cc71c878b09e116801ad08680c32fb561be",
+  "observacao": "A nota (1) de 3:2 passa da p. 102 para a 103. A nota (5) de 3:21 termina na p. 104.",
+  "ocr_sha256": "2e56c34ecfe78c8b6640bcf838e31db30408c3eff7f1945100d3f5e35a4eaf94"
+}

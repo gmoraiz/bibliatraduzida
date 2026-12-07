@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-12.pdf",
+      "paginas": [
+        105,
+        108
+      ],
+      "sha256": "c65ff1f969fba3477f9f1ce07cacb7ab5c6ea9f572775fd01166b5539422db45"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Portanto, meus muito amados e desejados irmãos"
+  },
+  "ultimo": {
+    "versiculo": 23,
+    "trecho": "com o vosso espírito. Amém."
+  },
+  "recorte_sha256": "51d961d7502f59b4de753fcbe4e30d10927131be95e9eae36b5adc7ed6029897",
+  "observacao": "A nota (2) de 4:3 continua na p. 106. A p. 108 contém 4:21–23 e a nota (5). A p. 109 abre Colossenses.",
+  "ocr_sha256": "53008ee573bc8d1b084f106bec8de8f76b28c102b71a2fc32b1904e45308326d"
+}

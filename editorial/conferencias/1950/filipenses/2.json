@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-12.pdf",
+      "paginas": [
+        98,
+        101
+      ],
+      "sha256": "c65ff1f969fba3477f9f1ce07cacb7ab5c6ea9f572775fd01166b5539422db45"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Portanto, se há alguma consolação em Cristo"
+  },
+  "ultimo": {
+    "versiculo": 30,
+    "trecho": "fazer no meu serviço."
+  },
+  "recorte_sha256": "622e1a8c5492c3add087290b3056f4574755a47f0f01e14fb56ac553b6ccba83",
+  "observacao": "A p. 98 contém 1:23–30 antes do sumário e de 2:1. As duas notas de 2:6 e 2:10 estão na p. 99.",
+  "ocr_sha256": "470115e23191bcf580f7e796c99d6c605a43b4e832ed9b588c4557ce22062ad9"
+}
