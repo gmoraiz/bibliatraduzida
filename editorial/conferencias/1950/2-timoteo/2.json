@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-12.pdf",
+      "paginas": [
+        179,
+        183
+      ],
+      "sha256": "c65ff1f969fba3477f9f1ce07cacb7ab5c6ea9f572775fd01166b5539422db45"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Tu pois, filho meu,"
+  },
+  "ultimo": {
+    "versiculo": 26,
+    "trecho": "cativos à vontade dêle."
+  },
+  "recorte_sha256": "810df854ecb814cb3552fa62e3dbd025e5cfeb6f0f8c534d015b76998974e399",
+  "observacao": "A p. 179 contém também o fim do capítulo 1. A nota (6) passa da p. 182 à 183. A p. 183 também abre o capítulo 3.",
+  "ocr_sha256": "35f2656ebe40e0fd94e817670d96af0ab67cce843317fc7ae37e12f9d23eb580"
+}

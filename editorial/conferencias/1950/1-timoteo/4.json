@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-12.pdf",
+      "paginas": [
+        164,
+        166
+      ],
+      "sha256": "c65ff1f969fba3477f9f1ce07cacb7ab5c6ea9f572775fd01166b5539422db45"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Ora, o Espírito manifestamente diz"
+  },
+  "ultimo": {
+    "versiculo": 16,
+    "trecho": "como aos que te ouvem."
+  },
+  "recorte_sha256": "27b4f47fffa52d6695be11a380295b2a4e72a8875d1400ed77276cd4a9445bcb",
+  "observacao": "A nota (2) prossegue na p. 165. Na p. 166 começa também o capítulo 5.",
+  "ocr_sha256": "f10fe5238b949ed9ba7cdd1a8d654c4dbbad57c89ff0b0cf13d2c4afa1f78e95"
+}

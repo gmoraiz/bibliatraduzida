@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-12.pdf",
+      "paginas": [
+        141,
+        143
+      ],
+      "sha256": "c65ff1f969fba3477f9f1ce07cacb7ab5c6ea9f572775fd01166b5539422db45"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Paulo, e Silvano, e Timóteo"
+  },
+  "ultimo": {
+    "versiculo": 12,
+    "trecho": "nosso Deus, e do Senhor Jesus Cristo."
+  },
+  "recorte_sha256": "b9ad525929211e5a8b1202c4b55f1f3bee74d74962a0805aa6a2c8137141dd72",
+  "observacao": "A página 141 abre o capítulo após a introdução das pp. 139–140. O v. 4 continua na p. 142. Na p. 143, depois de 1:12, começam o capítulo 2 e seu primeiro rodapé.",
+  "ocr_sha256": "441e4dafefa720f5b0a8ba5152d7766f921fce26126ff5a82dcf1ffe862de8a2"
+}

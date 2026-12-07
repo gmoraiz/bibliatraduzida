@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-12.pdf",
+      "paginas": [
+        155,
+        158
+      ],
+      "sha256": "c65ff1f969fba3477f9f1ce07cacb7ab5c6ea9f572775fd01166b5539422db45"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Paulo, Apóstolo de Jesus Cristo"
+  },
+  "ultimo": {
+    "versiculo": 20,
+    "trecho": "para que aprendam a não blasfemar."
+  },
+  "recorte_sha256": "54bb489eb9c737772e2b3c880144342f6e01a5b9e2cd4a470fad7e3d094a7b8a",
+  "observacao": "A nota (3) prossegue da p. 156 à p. 157. O v. 16 prossegue na p. 158, onde também começa o capítulo 2.",
+  "ocr_sha256": "7009e903d037b446dfba43a9de9b9db719c9a1f0386e3323278c1016b65a4e13"
+}

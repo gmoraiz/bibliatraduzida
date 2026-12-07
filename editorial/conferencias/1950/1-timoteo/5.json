@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-12.pdf",
+      "paginas": [
+        166,
+        170
+      ],
+      "sha256": "c65ff1f969fba3477f9f1ce07cacb7ab5c6ea9f572775fd01166b5539422db45"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Não repreendas com aspereza ao velho"
+  },
+  "ultimo": {
+    "versiculo": 25,
+    "trecho": "não podem por muito tempo estar ocultas."
+  },
+  "recorte_sha256": "4467bc96e057f24b2f6b1b2d36644717b8fab4817450a628b9c51d647377e219",
+  "observacao": "Começa na página final do capítulo 4. As notas (2), (3) e (5) continuam, respectivamente, nas pp. 167, 168 e 169. Na p. 170 começa também o capítulo 6.",
+  "ocr_sha256": "b1a15fb0a97bfec43a6900d590beb708f1dabeb661a5379270c263c45d740506"
+}

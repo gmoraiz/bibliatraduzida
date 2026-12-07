@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-12.pdf",
+      "paginas": [
+        143,
+        147
+      ],
+      "sha256": "c65ff1f969fba3477f9f1ce07cacb7ab5c6ea9f572775fd01166b5539422db45"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Ora nós vos rogamos, irmãos"
+  },
+  "ultimo": {
+    "versiculo": 16,
+    "trecho": "tôda a boa obra, e palavra."
+  },
+  "recorte_sha256": "18082421f8cd60c713966e786bd034db22e411d743732039f9bb03b4724ea744",
+  "observacao": "O capítulo compartilha a p. 143 com o fim de 1:12 e a p. 147 com o início do capítulo 3. A p. 147, ausente no recorte anterior, contém os vv. 11–16. As notas (1), (2) e (3) continuam nas pp. 144, 145 e 146, respectivamente. O rodapé da p. 147 já pertence a 3:2.",
+  "ocr_sha256": "514f6c012221b56b3c5a20d869ef7d1a23b03f126043d0a80e7fb9f9da5a288b"
+}

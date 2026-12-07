@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-12.pdf",
+      "paginas": [
+        183,
+        185
+      ],
+      "sha256": "c65ff1f969fba3477f9f1ce07cacb7ab5c6ea9f572775fd01166b5539422db45"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Sabe pois isto,"
+  },
+  "ultimo": {
+    "versiculo": 17,
+    "trecho": "para tôda a boa obra."
+  },
+  "recorte_sha256": "5710ddfe090c24ee80bc54a6a1d8cf3afffb1e5cb92090a98f6f898d99096061",
+  "observacao": "A p. 183 contém também o fim do capítulo 2. A nota (1) continua na p. 184 sob o lema UNS TEMPOS PERIGOSOS. A nota (2) comenta dois lemas. O final da nota (3) de 3:8 está na p. 186 do volume XII, depois do limite do recorte. Na p. 184 a fotografia documenta a perda parcial de uma letra na nota (2) de 3:3. A restituição «s[a]ns» é conjectural. Ver o cartão 1950-2-timoteo-3-nota-2.",
+  "ocr_sha256": "5cf03e2deb62131159a6674e1f1ed160cacab3627d9ab9439a2f879174e7efc9"
+}

@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-12.pdf",
+      "paginas": [
+        158,
+        160
+      ],
+      "sha256": "c65ff1f969fba3477f9f1ce07cacb7ab5c6ea9f572775fd01166b5539422db45"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Eu te rogo pois, antes de tudo"
+  },
+  "ultimo": {
+    "versiculo": 15,
+    "trecho": "e em santidade junta com modéstia."
+  },
+  "recorte_sha256": "f51b5c2114c26cbbb2332aac015fec53233b784565322e6b67192c756f0ccc6a",
+  "observacao": "Começa na página final do capítulo 1. O v. 9 prossegue da p. 159 à p. 160.",
+  "ocr_sha256": "e55d7b2ae52380a77a4da559132ffa9021d2bd37d089d6362952d8c1b46e107a"
+}

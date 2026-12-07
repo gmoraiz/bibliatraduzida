@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-12.pdf",
+      "paginas": [
+        136,
+        138
+      ],
+      "sha256": "c65ff1f969fba3477f9f1ce07cacb7ab5c6ea9f572775fd01166b5539422db45"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Acêrca porém dos tempos"
+  },
+  "ultimo": {
+    "versiculo": 28,
+    "trecho": "seja convosco. Amém."
+  },
+  "recorte_sha256": "61e4c69f2f8fd859a84aa960e0c360583839a74d8a6ecb434ff09b82a0158862",
+  "observacao": "A nota (3) de 5:25 termina na p. 138. A introdução da segunda Epístola começa na p. 139.",
+  "ocr_sha256": "d8df5b691e9c052236adcc0599dd9854e50510266bba1007224acf204fa8e87d"
+}

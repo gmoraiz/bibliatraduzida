@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-12.pdf",
+      "paginas": [
+        127,
+        128
+      ],
+      "sha256": "c65ff1f969fba3477f9f1ce07cacb7ab5c6ea9f572775fd01166b5539422db45"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Paulo, Silvano e Timóteo,"
+  },
+  "ultimo": {
+    "versiculo": 10,
+    "trecho": "da ira, que há de vir."
+  },
+  "recorte_sha256": "1caf35ba89d0b1d9d96a53e0f9cc35ac9b2b6b127710c31462c82fc24d8100c9",
+  "observacao": "A p. 128 contém 1:6–10 e o início do capítulo 2.",
+  "ocr_sha256": "5947b539c30d40e4e47b3b5f6338adaad13dc0bbc7c332d69f8f69cc580ffcab"
+}

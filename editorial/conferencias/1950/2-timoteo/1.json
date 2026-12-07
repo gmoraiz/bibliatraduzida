@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-12.pdf",
+      "paginas": [
+        177,
+        179
+      ],
+      "sha256": "c65ff1f969fba3477f9f1ce07cacb7ab5c6ea9f572775fd01166b5539422db45"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Paulo, Apóstolo de Jesus Cristo"
+  },
+  "ultimo": {
+    "versiculo": 18,
+    "trecho": "em Éfeso melhor o sabes tu."
+  },
+  "recorte_sha256": "6bdd18958aae64f92e2bc175c22fa912c56eac0db2738c2aacdf7f6fb2a7e7aa",
+  "observacao": "O versículo 5 passa da p. 177 à 178. A p. 179 contém também o início do capítulo 2 e o rodapé de 1:16.",
+  "ocr_sha256": "a58e545f2ec390694386cc7aed39454928d919ea0255bd57d40cbab181e299d6"
+}

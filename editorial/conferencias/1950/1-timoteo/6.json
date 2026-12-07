@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-12.pdf",
+      "paginas": [
+        170,
+        173
+      ],
+      "sha256": "c65ff1f969fba3477f9f1ce07cacb7ab5c6ea9f572775fd01166b5539422db45"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Todos os servos que estão debaixo do jugo"
+  },
+  "ultimo": {
+    "versiculo": 21,
+    "trecho": "A graça seja contigo. Amém."
+  },
+  "recorte_sha256": "a042b051c9a4ab92c4b0d38c30e4381c42131288483e7adf09530859c1408e99",
+  "observacao": "Começa na página final do capítulo 5. O v. 9 continua na p. 172. O v. 21 termina na p. 173. A p. 174 está em branco.",
+  "ocr_sha256": "d3cda05e5832e4411e7ee1fb3122bc450454608f287608a70fc8df26431040a0"
+}

@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-12.pdf",
+      "paginas": [
+        186,
+        188
+      ],
+      "sha256": "c65ff1f969fba3477f9f1ce07cacb7ab5c6ea9f572775fd01166b5539422db45"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Eu te esconjuro diante de Deus"
+  },
+  "ultimo": {
+    "versiculo": 22,
+    "trecho": "A graça seja convosco. Amém."
+  },
+  "recorte_sha256": "4d9e9005e72f9073f8d5b7fd06cfb33a0257737cafd935c41cec07ec65a90884",
+  "observacao": "O primeiro parágrafo do rodapé da p. 186 conclui a nota (3) de 3:8. A p. 188 encerra a epístola antes da introdução a Tito na p. 189.",
+  "ocr_sha256": "57bed2358b0cb3f723fad28f1640f8500d980cd4b8de4d528692bfb2aa31f8b3"
+}

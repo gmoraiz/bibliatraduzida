@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-12.pdf",
+      "paginas": [
+        128,
+        131
+      ],
+      "sha256": "c65ff1f969fba3477f9f1ce07cacb7ab5c6ea9f572775fd01166b5539422db45"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Porque vós mesmos não ignorais,"
+  },
+  "ultimo": {
+    "versiculo": 20,
+    "trecho": "a nossa glória, e o nosso contentamento."
+  },
+  "recorte_sha256": "1df9a44fd868265bc52d4cc73f78e03ebf3d537c34fc9e6940287a6ab52aecfd",
+  "observacao": "Na p. 128 termina 1:10 e na p. 131 segue-se 3:1. O rodapé de 2:16 está completo na p. 130.",
+  "ocr_sha256": "41ff5460f0bd21907c139dae9135996afa5b9b872d84f38a79b3176e0092aa77"
+}

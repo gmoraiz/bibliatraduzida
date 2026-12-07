@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-12.pdf",
+      "paginas": [
+        133,
+        135
+      ],
+      "sha256": "c65ff1f969fba3477f9f1ce07cacb7ab5c6ea9f572775fd01166b5539422db45"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Quanto porém ao mais,"
+  },
+  "ultimo": {
+    "versiculo": 17,
+    "trecho": "uns aos outros com estas palavras."
+  },
+  "recorte_sha256": "2e6395a34592d8e3b1377628a646af33ca2f36103cbce1c193a352e295c55204",
+  "observacao": "A p. 133 traz também o fim de 3:13. A nota (3), iniciada na p. 134, termina na p. 135. A edição numera 17 versículos.",
+  "ocr_sha256": "e3b2cd836eaaa142baf363df34e75a429bf4147339d01e68deb4e8b4cfd82cd4"
+}

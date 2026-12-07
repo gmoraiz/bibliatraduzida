@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-12.pdf",
+      "paginas": [
+        161,
+        163
+      ],
+      "sha256": "c65ff1f969fba3477f9f1ce07cacb7ab5c6ea9f572775fd01166b5539422db45"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Isto é uma verdade certa"
+  },
+  "ultimo": {
+    "versiculo": 16,
+    "trecho": "crido no mundo, recebido na glória."
+  },
+  "recorte_sha256": "36c35b4410993cf97997ec5aea3da000c7183b96a77aa6a5e95669c81e043af7",
+  "observacao": "A nota (2) prossegue na p. 162.",
+  "ocr_sha256": "24b6584f457607a7cfc23045b7c29c1f180dfe41502e2dfbaa733093aeaff72f"
+}

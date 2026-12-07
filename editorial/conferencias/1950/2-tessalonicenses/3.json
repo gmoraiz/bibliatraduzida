@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-12.pdf",
+      "paginas": [
+        147,
+        149
+      ],
+      "sha256": "c65ff1f969fba3477f9f1ce07cacb7ab5c6ea9f572775fd01166b5539422db45"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Quanto ao mais, irmãos, orai por nós"
+  },
+  "ultimo": {
+    "versiculo": 18,
+    "trecho": "seja com todos vós. Amém."
+  },
+  "recorte_sha256": "86a705760668f1621665a2d11c44821638839aeb10d68c6a9500e22b015ba330",
+  "observacao": "O capítulo começa abaixo de 2:16 na p. 147. A nota (3) atravessa as pp. 148–149. A p. 149 termina com 3:18 e os rodapés (3) e (4). Retirada do recorte a página branca 150.",
+  "ocr_sha256": "515fdfa4b5258564e9e96994c866549c5bcf20adefd3a419097d7e505cca4c33"
+}

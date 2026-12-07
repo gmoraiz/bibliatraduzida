@@ -107,20 +107,20 @@ Na original, a liberação é por capítulo. Com o recorte e o OCR integral de 1
 | Efésios | [Concluído](pendencias/1950-efesios-livro-ocr.md) | [Concluído com restituições em cinco rodapés](pendencias/original-efesios-livro-ocr.md) |
 | Filipenses | [Concluído](pendencias/ocr-filipenses-duas-edicoes.md) | [Concluído com três letras conjecturais em dois rodapés](pendencias/ocr-filipenses-duas-edicoes.md) |
 | Colossenses | [Concluído](pendencias/ocr-colossenses-duas-edicoes.md) | [Concluído](pendencias/ocr-colossenses-duas-edicoes.md) |
-| 1 Tessalonicenses | [1–5](pendencias/ocr-1-tessalonicenses-duas-edicoes.md) | [1–5](pendencias/ocr-1-tessalonicenses-duas-edicoes.md) |
-| 2 Tessalonicenses | [1–3](pendencias/ocr-2-tessalonicenses-duas-edicoes.md) | [1–3](pendencias/ocr-2-tessalonicenses-duas-edicoes.md) |
-| 1 Timóteo | [1–6](pendencias/ocr-1-timoteo-duas-edicoes.md) | [1–6](pendencias/ocr-1-timoteo-duas-edicoes.md) |
-| 2 Timóteo | [1–4](pendencias/ocr-2-timoteo-duas-edicoes.md) | [1–4](pendencias/ocr-2-timoteo-duas-edicoes.md) |
+| 1 Tessalonicenses | [Concluído](pendencias/ocr-1-tessalonicenses-duas-edicoes.md) | [1–5](pendencias/ocr-1-tessalonicenses-duas-edicoes.md) |
+| 2 Tessalonicenses | [Concluído](pendencias/ocr-2-tessalonicenses-duas-edicoes.md) | [1–3](pendencias/ocr-2-tessalonicenses-duas-edicoes.md) |
+| 1 Timóteo | [Concluído](pendencias/ocr-1-timoteo-duas-edicoes.md) | [1–6](pendencias/ocr-1-timoteo-duas-edicoes.md) |
+| 2 Timóteo | [Concluído](pendencias/ocr-2-timoteo-duas-edicoes.md) · [Letra a confirmar no rodapé de 3:3](pendencias/1950-2-timoteo-3-nota-2.md) | [1–4](pendencias/ocr-2-timoteo-duas-edicoes.md) |
 | Tito | [Concluído](pendencias/ocr-tito-duas-edicoes.md) | [Concluído](pendencias/ocr-tito-duas-edicoes.md) |
 | Filêmon | [Concluído](pendencias/ocr-filemon-duas-edicoes.md) | [Concluído](pendencias/ocr-filemon-duas-edicoes.md) |
 | Hebreus | [Concluído](pendencias/1950-hebreus-livro-ocr.md) | [Concluído](pendencias/original-hebreus-livro-ocr.md) |
-| Tiago | [1–5](pendencias/ocr-tiago-duas-edicoes.md) | [1–5](pendencias/ocr-tiago-duas-edicoes.md) |
-| 1 Pedro | [1–5](pendencias/ocr-1-pedro-duas-edicoes.md) | [1–5](pendencias/ocr-1-pedro-duas-edicoes.md) |
-| 2 Pedro | [1–3](pendencias/ocr-2-pedro-duas-edicoes.md) | [1–3](pendencias/ocr-2-pedro-duas-edicoes.md) |
-| 1 João | [1–5](pendencias/ocr-1-joao-duas-edicoes.md) | [1–5](pendencias/ocr-1-joao-duas-edicoes.md) |
-| 2 João | [1](pendencias/ocr-2-joao-duas-edicoes.md) | [1](pendencias/ocr-2-joao-duas-edicoes.md) |
-| 3 João | [1](pendencias/ocr-3-joao-duas-edicoes.md) | [1](pendencias/ocr-3-joao-duas-edicoes.md) |
-| Judas | [1](pendencias/ocr-judas-duas-edicoes.md) | [1](pendencias/ocr-judas-duas-edicoes.md) |
+| Tiago | [Concluído](pendencias/ocr-tiago-duas-edicoes.md) | [Concluído](pendencias/ocr-tiago-duas-edicoes.md) |
+| 1 Pedro | [Concluído](pendencias/ocr-1-pedro-duas-edicoes.md) | [Concluído com duas letras conjecturais em um rodapé](pendencias/ocr-1-pedro-duas-edicoes.md) |
+| 2 Pedro | [Concluído](pendencias/ocr-2-pedro-duas-edicoes.md) | [Concluído](pendencias/ocr-2-pedro-duas-edicoes.md) |
+| 1 João | [Concluído](pendencias/ocr-1-joao-duas-edicoes.md) | [Concluído com três letras conjecturais em três rodapés](pendencias/ocr-1-joao-duas-edicoes.md) |
+| 2 João | [Concluído](pendencias/ocr-2-joao-duas-edicoes.md) | [Concluído](pendencias/ocr-2-joao-duas-edicoes.md) |
+| 3 João | [Concluído](pendencias/ocr-3-joao-duas-edicoes.md) | [Concluído](pendencias/ocr-3-joao-duas-edicoes.md) |
+| Judas | [Concluído](pendencias/ocr-judas-duas-edicoes.md) | [Concluído](pendencias/ocr-judas-duas-edicoes.md) |
 | Apocalipse | [Concluído com uma leitura conjectural](pendencias/1950-apocalipse-livro-ocr.md) | [Concluído](pendencias/original-apocalipse-livro-ocr.md) |
 
 ### Conferência do texto já existente
