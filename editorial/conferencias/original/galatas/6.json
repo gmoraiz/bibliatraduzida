@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "nt-04.pdf",
+      "paginas": [
+        279,
+        282
+      ],
+      "sha256": "5bafd42f94407ebccea498ea1758a3ec9f1fedfd91ba356475e3511d57734a5d"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Irmãos, se algum como homem"
+  },
+  "ultimo": {
+    "versiculo": 18,
+    "trecho": "assista no vosso espirito. Amen."
+  },
+  "recorte_sha256": "43f57892458761b6e2368bd84a32bb0df9c38b8a274ecd3a39e6c741c0abb651",
+  "observacao": "Páginas impressas 251–254. A nota (d) está no pé da última página. A prefação a Efésios começa na página física 283.",
+  "ocr_sha256": "2676e134243067b59a7575415fcf05d1605de6a18afb5dc09e4c007539157726"
+}

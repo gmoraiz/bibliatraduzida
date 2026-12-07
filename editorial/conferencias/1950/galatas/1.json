@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-12.pdf",
+      "paginas": [
+        49,
+        52
+      ],
+      "sha256": "c65ff1f969fba3477f9f1ce07cacb7ab5c6ea9f572775fd01166b5539422db45"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Paulo Apóstolo"
+  },
+  "ultimo": {
+    "versiculo": 24,
+    "trecho": "a respeito de mim."
+  },
+  "recorte_sha256": "639eb030ba77171c5b81225bba6deadf7999cf79593516c2bf62151b4de98090",
+  "observacao": "A epístola começa após a introdução (pp. 45–47) e a página branca 48. A p. 52 contém 1:22–24 e o início de 2.",
+  "ocr_sha256": "4957ba40a635db7075940dbfb3c1b586ea7e1c187c435db0f6d41ddd9d41463f"
+}

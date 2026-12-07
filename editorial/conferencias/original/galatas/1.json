@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "nt-04.pdf",
+      "paginas": [
+        242,
+        248
+      ],
+      "sha256": "5bafd42f94407ebccea498ea1758a3ec9f1fedfd91ba356475e3511d57734a5d"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Paulo Apostolo,"
+  },
+  "ultimo": {
+    "versiculo": 24,
+    "trecho": "a respeito de mim."
+  },
+  "recorte_sha256": "5d985b9ee58d46e5231cd10bb43cd7452d3d866e41b0f011a7d098199ebeee4b",
+  "observacao": "Páginas impressas 214–220. A prefação ocupa as físicas 239–241. A primeira nota (b) continua na física 243 e a (e) na 245. A última página é compartilhada com 2:1.",
+  "ocr_sha256": "ad91b6c265810f64f90bf10a844fa9d1dc363ca4c2f7d60f890c1df2581b5b92"
+}

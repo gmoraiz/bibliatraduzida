@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-12.pdf",
+      "paginas": [
+        60,
+        63
+      ],
+      "sha256": "c65ff1f969fba3477f9f1ce07cacb7ab5c6ea9f572775fd01166b5539422db45"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Digo pois"
+  },
+  "ultimo": {
+    "versiculo": 31,
+    "trecho": "Cristo nos fêz livres."
+  },
+  "recorte_sha256": "1409f3bd5e9ba985d6a8aaf4d5f2cfd175008e5dcce41ff78ce89c593eff832e",
+  "observacao": "4:1 segue 3:29 na p. 60. A p. 63 contém 4:26–31 e 5:1–2.",
+  "ocr_sha256": "f335205daec32f72bf259b7f54b1a13addfa9e21c05f5d2c6829db3854326097"
+}

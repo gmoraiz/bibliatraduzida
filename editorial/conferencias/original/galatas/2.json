@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "nt-04.pdf",
+      "paginas": [
+        248,
+        257
+      ],
+      "sha256": "5bafd42f94407ebccea498ea1758a3ec9f1fedfd91ba356475e3511d57734a5d"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Quatorze annos depois"
+  },
+  "ultimo": {
+    "versiculo": 21,
+    "trecho": "morreo Christo em vão."
+  },
+  "recorte_sha256": "fcdc0a491c4265531280dcdcd89efe12b0c3f317898cf48f87be6f3ad7fba51d",
+  "observacao": "Páginas impressas 220–229. As notas (a), (d), (e) e (f) atravessam páginas. A nota (i) de 2:21 continua fora do recorte, nas páginas físicas 258–259 (impressas 230–231), até «Pereira.».",
+  "ocr_sha256": "3d8dc51f0de0a8c97c647a597ede75c7a4e41a3c08a2f86ba59b28b1f80d4c0a"
+}

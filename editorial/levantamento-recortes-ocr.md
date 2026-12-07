@@ -103,7 +103,7 @@ Na original, a liberação é por capítulo. Com o recorte e o OCR integral de 1
 | Romanos | — | [1–16](pendencias/original-romanos-livro-ocr.md) |
 | 1 Coríntios | [Concluído, com duas passagens conjecturais](pendencias/original-1-corintios-livro-ocr.md#leituras-conjecturais) | [Concluído, com 12 passagens conjecturais](pendencias/original-1-corintios-livro-ocr.md#leituras-conjecturais) |
 | 2 Coríntios | [Concluído, com restituição em 13:5](pendencias/1950-2-corintios-13-5.md) | [Concluído, com oito leituras conjecturais](pendencias/original-2-corintios-livro-ocr.md) |
-| Gálatas | — | [1–6](pendencias/original-galatas-livro-ocr.md) |
+| Gálatas | [Concluído com restituição em 2:11](pendencias/1950-galatas-2-11-nota-4.md) | [Concluído](pendencias/original-galatas-livro-ocr.md) |
 | Efésios | [Concluído](pendencias/1950-efesios-livro-ocr.md) | [Concluído com restituições em cinco rodapés](pendencias/original-efesios-livro-ocr.md) |
 | Filipenses | [Concluído](pendencias/ocr-filipenses-duas-edicoes.md) | [Concluído com três letras conjecturais em dois rodapés](pendencias/ocr-filipenses-duas-edicoes.md) |
 | Colossenses | [Concluído](pendencias/ocr-colossenses-duas-edicoes.md) | [Concluído](pendencias/ocr-colossenses-duas-edicoes.md) |

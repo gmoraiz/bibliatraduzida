@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "nt-04.pdf",
+      "paginas": [
+        272,
+        278
+      ],
+      "sha256": "5bafd42f94407ebccea498ea1758a3ec9f1fedfd91ba356475e3511d57734a5d"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Tende-vos firmes,"
+  },
+  "ultimo": {
+    "versiculo": 26,
+    "trecho": "tendo inveja huns dos outros."
+  },
+  "recorte_sha256": "625cd10e8be6d56b7ba7772710001af9e7e5330798cb00e784f8d005196dc75f",
+  "observacao": "Páginas impressas 244–250. A primeira é compartilhada com o fim de 4. A nota (f) de 5:22 termina na física 278.",
+  "ocr_sha256": "120c160988fb80da31726315712572f2a392dd3109faded000d4eee1f5a5f736"
+}

@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-12.pdf",
+      "paginas": [
+        63,
+        66
+      ],
+      "sha256": "c65ff1f969fba3477f9f1ce07cacb7ab5c6ea9f572775fd01166b5539422db45"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Tende-vos firmes"
+  },
+  "ultimo": {
+    "versiculo": 26,
+    "trecho": "tendo inveja uns dos outros."
+  },
+  "recorte_sha256": "9b87dc4bb7ecaf305fdb9b30e558aebbfc65268526b3858b8dee675b106a20c5",
+  "observacao": "A p. 63 é compartilhada com 4. A última nota (4) termina na p. 66.",
+  "ocr_sha256": "ae0ca5ea41a6699449a34c235dbe2b558218cdc2d3bf6b7444dba14736b8bde8"
+}

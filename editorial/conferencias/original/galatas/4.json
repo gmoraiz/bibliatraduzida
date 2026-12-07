@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "nt-04.pdf",
+      "paginas": [
+        265,
+        272
+      ],
+      "sha256": "5bafd42f94407ebccea498ea1758a3ec9f1fedfd91ba356475e3511d57734a5d"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Digo pois:"
+  },
+  "ultimo": {
+    "versiculo": 31,
+    "trecho": "Christo nos fez livres."
+  },
+  "recorte_sha256": "aebb92ecc52f69cbdb7cc80379a9f02b6bdcc8684b7f6be14effdd3c0fffd7a5",
+  "observacao": "Páginas impressas 237–244. As notas (f) e (h) prosseguem nas físicas 269 e 271. A física 272 completa 4:30 e traz 4:31 e 5:1–2.",
+  "ocr_sha256": "b76f068f3b77230f83408dc30257845047604b348c136664ccb660e799f210e6"
+}

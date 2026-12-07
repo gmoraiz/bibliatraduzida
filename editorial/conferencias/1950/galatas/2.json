@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-12.pdf",
+      "paginas": [
+        52,
+        56
+      ],
+      "sha256": "c65ff1f969fba3477f9f1ce07cacb7ab5c6ea9f572775fd01166b5539422db45"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Catorze anos depois"
+  },
+  "ultimo": {
+    "versiculo": 21,
+    "trecho": "morreu Cristo em vão."
+  },
+  "recorte_sha256": "3c812d9510c2f2fdeb98695276a3b99590aba3311295988ea0124dd1d8eb4d34",
+  "observacao": "Páginas 52 e 56 compartilhadas com 1 e 3. A nota (1) continua na p. 53 e a (4) na p. 55. Na nota (4), a foto da linha conserva a falha de impressão. A leitura [hum]ildade é conjectural, apoiada pelo fecho da própria nota e pela nota (e) do tomo IV original, p. 226.",
+  "ocr_sha256": "29f5326a5dca5d3fae00ad0a9fff75c258aaac68d676321d16758878c2553ea2"
+}

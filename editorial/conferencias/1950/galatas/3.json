@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-12.pdf",
+      "paginas": [
+        56,
+        60
+      ],
+      "sha256": "c65ff1f969fba3477f9f1ce07cacb7ab5c6ea9f572775fd01166b5539422db45"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "O’ insensatos Gálatas"
+  },
+  "ultimo": {
+    "versiculo": 29,
+    "trecho": "os herdeiros segundo a promessa."
+  },
+  "recorte_sha256": "77e5f95f1cf772ae60bc8fbc64ecb1be0474ed28837ccbcc1a1791ae2260809c",
+  "observacao": "3:1 atravessa as pp. 56–57. A nota (2) termina na p. 59. A p. 60 contém também 4:1–6.",
+  "ocr_sha256": "d76dd642ddb3fa5650440fb7f10629d97b0d0dc7cb191b4cdcf2da8dcfd44049"
+}

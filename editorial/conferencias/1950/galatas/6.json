@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-12.pdf",
+      "paginas": [
+        67,
+        68
+      ],
+      "sha256": "c65ff1f969fba3477f9f1ce07cacb7ab5c6ea9f572775fd01166b5539422db45"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Irmãos, se algum como homem"
+  },
+  "ultimo": {
+    "versiculo": 18,
+    "trecho": "assista no vosso espírito. Amém."
+  },
+  "recorte_sha256": "1f56fd236791691f27969ca4285043b49066b82787c2a790a7479842b42d4b15",
+  "observacao": "A nota (3) termina na p. 68. A introdução a Efésios começa na p. 69.",
+  "ocr_sha256": "dd6f93c8055a146a694e88da7b99ec45cb13d868010dd08bc043521de7571760"
+}
