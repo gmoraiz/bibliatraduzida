@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-11.pdf",
+      "paginas": [
+        321,
+        324
+      ],
+      "sha256": "e5df3481d8f4a65acb5ae136b424fdef0505395d7c046b94c5009c7094331bba"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Pelo que és inescusável"
+  },
+  "ultimo": {
+    "versiculo": 29,
+    "trecho": "senão de Deus."
+  },
+  "recorte_sha256": "b1797c2fc17d4f03f38b115134a9b618deb20b1b656552872724f22a118a9d25",
+  "observacao": "A p. 321 contém também o fim do capítulo 1. Em 2:29, [C] assinala a inicial parcialmente apagada de «Cujo». Fotografia no rodapé editorial.",
+  "ocr_sha256": "d20cbb794f295fa23087c13905445f8008b76350577430b3ec7aa0484276b5b1"
+}

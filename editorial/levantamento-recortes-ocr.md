@@ -100,7 +100,7 @@ Na original, a liberação é por capítulo. Com o recorte e o OCR integral de 1
 | Lucas | — | [1–24](pendencias/original-lucas-livro-ocr.md) |
 | João | — | [1–21](pendencias/original-joao-livro-ocr.md) |
 | Atos dos Apóstolos | — | [1–28](pendencias/original-atos-dos-apostolos-livro-ocr.md) |
-| Romanos | — | [1–16](pendencias/original-romanos-livro-ocr.md) |
+| Romanos | [Concluído, com sugestões em cinco capítulos](pendencias/original-romanos-livro-ocr.md#edição-de-1950) | [Concluído, com leituras conjecturais em treze capítulos](pendencias/original-romanos-livro-ocr.md#leituras-conjecturais-da-original) |
 | 1 Coríntios | [Concluído, com duas passagens conjecturais](pendencias/original-1-corintios-livro-ocr.md#leituras-conjecturais) | [Concluído, com 12 passagens conjecturais](pendencias/original-1-corintios-livro-ocr.md#leituras-conjecturais) |
 | 2 Coríntios | [Concluído, com restituição em 13:5](pendencias/1950-2-corintios-13-5.md) | [Concluído, com oito leituras conjecturais](pendencias/original-2-corintios-livro-ocr.md) |
 | Gálatas | [Concluído com restituição em 2:11](pendencias/1950-galatas-2-11-nota-4.md) | [Concluído](pendencias/original-galatas-livro-ocr.md) |

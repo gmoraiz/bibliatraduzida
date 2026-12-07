@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "nt-03.pdf",
+      "paginas": [
+        419,
+        427
+      ],
+      "sha256": "318a988777049017a59f6016a01a016dcd874e9aa5bfca77769bb8b3c47ba7c0"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Ao que he pois ainda fraco na fé"
+  },
+  "ultimo": {
+    "versiculo": 23,
+    "trecho": "segundo a fé, he peccado."
+  },
+  "recorte_sha256": "a6f110341b5483ba90e2605354961187ec2d6cf01f6645e30e7b0ced6e9e22cd",
+  "observacao": "Tomo III (Lisboa, 1801), pp. impressas 393–401. Duas leituras, incluindo os onze rodapés (a)–(l), sem (j). No sumário da p. 393, as letras entre colchetes permanecem conjecturais. O índice do tomo, p. xvii, repete os vocábulos.",
+  "ocr_sha256": "7dd7be50a781c92ed0e3598d1155ae5c4abbfc9a808449e5a01da7cf032ecf3f"
+}

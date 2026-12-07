@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "nt-03.pdf",
+      "paginas": [
+        328,
+        338
+      ],
+      "sha256": "318a988777049017a59f6016a01a016dcd874e9aa5bfca77769bb8b3c47ba7c0"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "(a) Justificados pois pela fé"
+  },
+  "ultimo": {
+    "versiculo": 21,
+    "trecho": "por meio de Jesu Christo nosso Senhor."
+  },
+  "recorte_sha256": "5bdb83e0048a3b11c21cfa3eb7c51e1586f3e8ff6252e104de3a55842cee7b3b",
+  "observacao": "Tomo III (Lisboa, 1801), pp. impressas 298–308. A primeira página também encerra o capítulo anterior. A p. 298 contém o título e o sumário. O versículo 1 começa na p. 299. As nove notas foram cotejadas, inclusive as duas chamadas de 5:12 e as duas de 5:14. A nota (a) passa pelas pp. 299–301. A impressão da nota (g), a dobra que atravessa a nota (h) e uma perda de tinta na nota (i) deixaram letras parcialmente encobertas nas pp. 305, 306 e 308. As fotografias preservam o dano e as letras propostas permanecem entre colchetes. Ver os cartões de 5:14 e 5:20.",
+  "ocr_sha256": "84c8c53e779c176f9b2e8a4ebfb8eb4a904dcbe7691baa43550c2ef71dcbeb50"
+}

@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-11.pdf",
+      "paginas": [
+        367,
+        369
+      ],
+      "sha256": "e5df3481d8f4a65acb5ae136b424fdef0505395d7c046b94c5009c7094331bba"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Todo o homem esteja sujeito"
+  },
+  "ultimo": {
+    "versiculo": 14,
+    "trecho": "em seus apetites."
+  },
+  "recorte_sha256": "17339c90042fb7f7a709a96f7ee8fdb8647ebb14563be3c212b56a8749e2a0bf",
+  "observacao": "A p. 369 contém também o início do capítulo 14.",
+  "ocr_sha256": "61e058b3c7ea023855b86dde234674b4e29c2b522d6a2e650e17b7d48002f019"
+}

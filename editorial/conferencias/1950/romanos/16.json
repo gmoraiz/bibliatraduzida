@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-11.pdf",
+      "paginas": [
+        377,
+        381
+      ],
+      "sha256": "e5df3481d8f4a65acb5ae136b424fdef0505395d7c046b94c5009c7094331bba"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Recomendo-vos pois a nossa irmã Febe"
+  },
+  "ultimo": {
+    "versiculo": 27,
+    "trecho": "dos séculos. Amem."
+  },
+  "recorte_sha256": "343fc2ef4e3d9b31b2b507635e5af773609dc0a6086b3023931dff45e4b37928",
+  "observacao": "A p. 377 contém também o fim do capítulo 15. Na nota (5) a 16:13, p. 379, «[m]ãe» perdeu parte da inicial. A palavra está íntegra na mesma linha.",
+  "ocr_sha256": "a12f6aeda2f822cc2ec1a72dcd7f16bd926b46e6468e3ff1683971d2a8b68f78"
+}

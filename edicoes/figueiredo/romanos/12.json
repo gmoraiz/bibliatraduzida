@@ -16,11 +16,11 @@
     },
     {
       "n": 4,
-      "texto": "Porque da maneira que em um corpo temos muitos membros, mas todos os membros não têm uma mesma função:"
+      "texto": "Porque da maneira que em um corpo temos muitos membros, mas todos os memb[r]os<sup data-nota=\"ed12_4\">[ed.]</sup> não têm uma mesma função:"
     },
     {
       "n": 5,
-      "texto": "Assim ainda que muitos, somos um só corpo em Cristo, e cada um de nós membros uns dos outros."
+      "texto": "Assim ainda que mui[to]s<sup data-nota=\"ed12_5\">[ed.]</sup>, somos um só corpo em Cristo, e cada um de nós mem[bro]s uns dos outros."
     },
     {
       "n": 6,
@@ -80,23 +80,69 @@
     },
     {
       "n": 20,
-      "texto": "Antes pelo contrário, se o teu inimigo tiver fome, dá-lhe de comer: Se tem sêde dá-lhe de beber: Porque se isto fizeres amontoarás brasas vivas sôbre a sua cabeça.",
-      "nota": "fn12_1"
+      "texto": "Antes pelo contrário, se o teu inimigo tiver fome, dá-lhe de comer: Se tem sêde dá-lhe de beber: Porque se isto fizeres amontoarás brasas vivas sôbre a sua cabeça. <sup data-nota=\"fn12_1\">(1)</sup>"
     },
     {
       "n": 21,
-      "texto": "Não te deixes vencer do mal, mas vence o mal com o bem.",
-      "nota": "fn12_2"
+      "texto": "Não te deixes vencer do mal, mas vence o mal com o bem. <sup data-nota=\"fn12_2\">(2)</sup>"
     }
   ],
   "notas": {
     "fn12_1": {
       "rotulo": "PORQUE SE ISTO FIZERES",
-      "texto": "Não para dano e condenação, mas para correção e arrependimento, porque vencido dos benefícios que lhe fazes e amolecido no favor da tua caridade, deixará de ser teu inimigo. S. Jerônimo, no diálogo contra os Pelagianos. BRASAS VIVAS - Parece ser uma locução proverbial, S. Jerônimo e Santo Agostinho entendem esta frase acêrca do fogo da caridade e do amor que fazem que um inimigo se envergonhe da sua própria malícia e procure alfim a reconciliação."
+      "texto": "Não para dano e condenação, mas para correção e arrependimento, porque vencido dos benefícios que lhe fazes e amolecido no favor da tua caridade, deixará de ser teu inimigo. S. Jerônimo, no diálogo contra os Pelagianos.<br>BRASAS VIVAS — Parece ser uma locução proverbial, S. Jerônimo e Santo Agostinho entendem esta frase acerca do fogo da caridade e do amor que fazem que um inimigo se envergonhe da sua própria malícia e procure alfim a reconciliação."
     },
     "fn12_2": {
       "rotulo": "NÃO TE DEIXES VENCER DO MAL",
-      "texto": "O vingar-se não é ação de ânimo forte, mas de ânimo baixo e tímido. O que se vinga não vence ao inimigo mas é por êle vencido. Assim no livro 1 Dos Offícios, cap. 36. - Santo Ambrósio."
+      "texto": "O vingar-se não é ação de ânimo forte, mas de ânimo baixo e tímido. O que se vinga não vence ao inimigo mas é por êle vencido. Assim no livro 1 Dos officios, cap. 36. — Santo Ambrósio."
+    },
+    "ed12_4": {
+      "rotulo": "Nota editorial",
+      "texto": "O segundo «membros» do versículo 4 tem uma letra apagada.",
+      "correcoes": [
+        {
+          "imagem": "/edicoes/figueiredo/romanos/12-4-membros.png",
+          "descricao": "O segundo «membros» do versículo 4 tem uma letra apagada.",
+          "local": "Figueiredo 1950, volume XI, página 364, Romanos 12:4.",
+          "explicacao": "A primeira ocorrência de «membros» está íntegra no início da mesma linha.",
+          "sugestao": "r",
+          "fonte": {
+            "titulo": "Volume XI, p. 364, Rm 12:4, primeira ocorrência de «membros».",
+            "url": "/edicoes/figueiredo/romanos/12.pdf#page=1"
+          },
+          "pdf": "/edicoes/figueiredo/romanos/12.pdf#page=1"
+        }
+      ]
+    },
+    "ed12_5": {
+      "rotulo": "Nota editorial",
+      "texto": "As duas linhas do versículo 5 têm falhas nas palavras «muitos» e «membros».",
+      "correcoes": [
+        {
+          "imagem": "/edicoes/figueiredo/romanos/12-5-muitos-membros.png",
+          "descricao": "As duas linhas do versículo 5 têm falhas nas palavras «muitos» e «membros».",
+          "local": "Figueiredo 1950, volume XI, página 365, Romanos 12:5.",
+          "explicacao": "O fim de «muitos» e parte das letras centrais de «membros» têm traços interrompidos. Ambas as palavras aparecem juntas no versículo anterior.",
+          "sugestao": "to",
+          "fonte": {
+            "titulo": "Volume XI, p. 364, Rm 12:4, «temos muitos membros».",
+            "url": "/edicoes/figueiredo/romanos/12.pdf#page=1"
+          },
+          "pdf": "/edicoes/figueiredo/romanos/12.pdf#page=2"
+        },
+        {
+          "imagem": "/edicoes/figueiredo/romanos/12-5-muitos-membros.png",
+          "descricao": "As duas linhas do versículo 5 têm falhas nas palavras «muitos» e «membros».",
+          "local": "Figueiredo 1950, volume XI, página 365, Romanos 12:5.",
+          "explicacao": "O fim de «muitos» e parte das letras centrais de «membros» têm traços interrompidos. Ambas as palavras aparecem juntas no versículo anterior.",
+          "sugestao": "bro",
+          "fonte": {
+            "titulo": "Volume XI, p. 364, Rm 12:4, «temos muitos membros».",
+            "url": "/edicoes/figueiredo/romanos/12.pdf#page=1"
+          },
+          "pdf": "/edicoes/figueiredo/romanos/12.pdf#page=2"
+        }
+      ]
     }
   }
 }

@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-11.pdf",
+      "paginas": [
+        338,
+        341
+      ],
+      "sha256": "e5df3481d8f4a65acb5ae136b424fdef0505395d7c046b94c5009c7094331bba"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Que diremos pois?"
+  },
+  "ultimo": {
+    "versiculo": 23,
+    "trecho": "em nosso Senhor Jesus Cristo."
+  },
+  "recorte_sha256": "3a1246900348758c37f0a8feaedc05f3cc39c09852e77699387ff863e79c30e5",
+  "observacao": "A p. 341 contém também o início do capítulo 7. A última nota continua na p. 342 do mesmo volume. Na p. 341, a nota (3) a 6:14 traz «Mois[és]». A mesma expressão ocorre por extenso na p. 340.",
+  "ocr_sha256": "b4c6f5d76a938f56adbd0d935d250af5a83d1766a9a81fe322ef7e35a55eb31c"
+}

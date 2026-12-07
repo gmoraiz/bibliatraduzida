@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "nt-03.pdf",
+      "paginas": [
+        394,
+        399
+      ],
+      "sha256": "318a988777049017a59f6016a01a016dcd874e9aa5bfca77769bb8b3c47ba7c0"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Irmãos, por certo que o bom desejo"
+  },
+  "ultimo": {
+    "versiculo": 21,
+    "trecho": "a hum Povo incredulo, e rebelde."
+  },
+  "recorte_sha256": "4edaf9b02a51394245d76af22a5df751a5ac9a078db4d3f4e9f526f30843fe69",
+  "observacao": "Tomo III (Lisboa, 1801), pp. impressas 368–373. A primeira página também encerra o capítulo anterior. A última página também inicia o capítulo seguinte. As duas leituras abrangeram as cinco notas e as onze remissões marginais. Na p. 372, a vogal nasal da última sílaba de «indignaç[ã]o» está quase apagada na nota (e) a 10:19. A p. 269 do mesmo tomo traz «indignação» por extenso em 2:8.",
+  "ocr_sha256": "a280faa08ca491d4b3865d6f082d6597dea64148ec13a1c0f0919837fcf207ca"
+}

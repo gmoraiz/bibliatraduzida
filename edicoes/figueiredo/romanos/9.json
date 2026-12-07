@@ -12,8 +12,7 @@
     },
     {
       "n": 3,
-      "texto": "Porque eu mesmo desejara ser anátema por Cristo, por amor de meus irmãos, que são do mesmo sangue que eu segundo a carne.",
-      "nota": "fn9_1"
+      "texto": "Porque eu mesmo desejara ser anátema por Cristo, por amor de meus irmãos, que são do mesmo sangue que eu segundo a carne. <sup data-nota=\"fn9_1\">(1)</sup>"
     },
     {
       "n": 4,
@@ -57,7 +56,7 @@
     },
     {
       "n": 14,
-      "texto": "Pois que diremos? Há porventura em Deus injustiça? É certo que não."
+      "texto": "Pois que diremos? Há porventura em Deus injustiça? E’ certo que não."
     },
     {
       "n": 15,
@@ -73,18 +72,15 @@
     },
     {
       "n": 18,
-      "texto": "Logo êle tem misericórdia de quem quer, e ao que quer endurece.",
-      "nota": "fn9_2"
+      "texto": "Logo êle tem misericórdia de quem quer, e ao que quer endurece. <sup data-nota=\"fn9_2\">(2)</sup>"
     },
     {
       "n": 19,
-      "texto": "Nêstes têrmos dir-me-ás tu agora. De que se queixa êle ainda? Porquanto, quem é o que resiste à sua vontade?",
-      "nota": "fn9_3"
+      "texto": "Nêstes têrmos dir-me-ás tu agora. De que se queixa êle ainda? Porquanto, quem é o que resiste à sua vontade? <sup data-nota=\"fn9_3\">(3)</sup>"
     },
     {
       "n": 20,
-      "texto": "Mas, ó homem, quem és tu, para replicares a Deus? Porventura o vaso de barro diz a quem o fez: Por que me fizeste assim?",
-      "nota": "fn9_4"
+      "texto": "Mas, ó homem, quem és tu, para replicares a Deus? Porventura o vaso de barro diz a quem o fez: Por que me fizeste assim? <sup data-nota=\"fn9_4\">(4)</sup>"
     },
     {
       "n": 21,
@@ -116,8 +112,7 @@
     },
     {
       "n": 28,
-      "texto": "Porquanto a palavra será consumadora e abreviadora em justiça: Porque o Senhor fará abreviada a palavra sôbre a terra:",
-      "nota": "fn9_5"
+      "texto": "Porquanto a palavra será consumadora e abreviadora em justiça: Porque o Senhor fará abreviada a palavra sôbre a terra: <sup data-nota=\"fn9_5\">(5)</sup>"
     },
     {
       "n": 29,
@@ -137,29 +132,29 @@
     },
     {
       "n": 33,
-      "texto": "conforme o que está escrito: Eis aí ponho eu em Sião o que é a pedra do tropêço, e a pedra de escândalo, e todo aquêle que crê nêle não será confundido."
+      "texto": "conforme o que está escrito: Eis aí ponho eu em Sião o que é a pedra do tropêço, e a pedra de escândalo, e todo aquele que crê nele não será confundido."
     }
   ],
   "notas": {
     "fn9_1": {
       "rotulo": "SER ANÁTEMA POR CRISTO",
-      "texto": "O Latim e o Grego diz anátema esse: que vertido à letra soaria ser excomungado. Porque isso significa em ambas as línguas o nome anátema, o qual nas Escrituras se costuma tomar pela pessoa ou coisa apartada do uso e trato dos homens, não como sagrada mas como execrável e digna de exterminar. (Num 21, 3; Jos 6, 17). E assim na frase dos Cânones da Igreja o mesmo é dizer, seja anátema, que seja separado da sociedade dos Fiéis, separado dos Sacramentos, que é o que por uma só palavra chamamos excomungado. Como pois o ser separado de Jesus Cristo soa ser separado do amor, da companhia, da glória de Jesus Cristo, e ficar réu de pena eterna, e êste desejo, sendo absoluto, parece que pugna com as regras da Fé e da Moral Cristã, quanto mais com as luzes e santidade de um Paulo; tem Éstio e Duhamel por mais provável, que as palavras do Apóstolo se devem considerar uma hipérbole, com que êle quis exagerar quanto sentia no seu coração, e quão deveras desejava poder evitar a perdição de seus irmãos."
+      "texto": "O Latim e o Grego diz anátema êsse: que vertido à letra soaria ser excomungado. Porque isso significa em ambas as línguas o nome anátema. O qual nas Escrituras se costuma tomar pela pessoa ou coisa apartada do uso e trato dos homens, não como sagrada mas como execrável e digna de exterminar. (Num 21, 3; Jos 6, 17. E assim na frase dos Cânones da Igreja o mesmo é dizer, seja anátema, que seja separado da sociedade dos Fieis, separados dos Sacramentos, que é o que por uma só palavra chamamos excomungado. Como pois o ser separado de Jesus Cristo soa ser separado do amor, da companhia, da glória de Jesus Cristo, e ficar réu de pena eterna, e êste desejo, sendo absoluto, parece que pugna com as regras da Fé e da Moral Cristã, quanto mais com as luzes e santidade de um Paulo; tem Éstio e Duhamel por mais provavel, que as palavras do Apóstolo se devem considerar uma hipérbole, com que êle quis exagerar quanto sentia no seu coração, e quão deveras desejava poder evitar a perdição de seus irmãos."
     },
     "fn9_2": {
       "rotulo": "LOGO ÊLE TEM MISERICÓRDIA",
-      "texto": "Santo Agostinho na Epístola a Xisto, num. 3. Buscamos o merecimento da obduração e achamo-lo, porque pelo merecimento do pecado incorreu na condenação tôda a massa do gênero humano, nem Deus endurece, inspirando a malícia, mas não dando a graça. Buscamos o merecimento da misericórdia, e não achamos nenhum, porque não há nenhum. E isto para que se não evacue a graça, se a misericórdia se não dá gratuitamente, mas como prêmio dos merecimentos."
+      "texto": "Santo Agostinho na Epístola a Xisto, num. 3. Buscamos o merecimento da obduração e achamo-lo, porque pelo merecimento do pecado incorreu na condenação tôda a massa do gênero humano, nem Deus endurece, inspirando a malicia, mas não dando a graça. Buscamos o merecimento da misericórdia, e não achamos nenhum, porque não há nenhum. E isto para que se não evacue à graça, se a misericórdia se não dá gratuitamente, mas como prêmio dos merecimentos."
     },
     "fn9_3": {
       "rotulo": "NÊSTES TÊRMOS",
-      "texto": "Propõe o Apóstolo esta objeção em nome de um judeu obstinado. Se é verdade que Deus tem abandonado a nossa Nação à incredulidade, e que êle a não quis chamar eficazmente à fé de Jesus Cristo, por que se queixa êle de nós sermos incrédulos, como se dependesse de nós não o sermos? Porque quem há que resista à sua vontade? Como poderemos nós não ser incrédulos, pois que êle resolveu não nos dar a fé, e ninguém pode resistir ao que êle uma vez decretou? - Sacy."
+      "texto": "Propõe o Apóstolo esta objeção em nome de um judeu obstinado. Se é verdade que Deus tem abandonado a nossa Nação à incredulidade, e que êle a não quis chamar eficazmente à fé de Jesus Cristo, por que se queixa êle de nós sermos incrédulos, como se dependesse de nós não o sermos? Porque quem há que resista à sua vontade? Como poderemos nós não ser incrédulos, pois que êle resolveu não nos dar a fé, e ninguém pode resistir ao que êle uma vez decretou? — Sacy."
     },
     "fn9_4": {
-      "rotulo": "MAS Ó HOMEM, QUEM ÉS TU, PARA REPLICARES A DEUS?",
-      "texto": "Porventura o vaso de barro, etc. Santo Tomás na lição 4, diz assim: Duas questões se podem fazer sôbre a eleição dos Santos, e reprovação dos ímpios. Uma geral e absoluta. Donde vem querer Deus endurecer a uns e usar de misericórdia com outros. Outra especial e comparativa. Porque quer Deus usar de misericórdia com êste e endurecer aquêle. Da primeira questão pode-se dar razão, mas da segunda não se pode dar outra senão únicamente ser assim vontade de Deus. Ora S. Paulo não responde à segunda questão senão nos versos 22 e 23. Mas à primeira responde êle logo no verso 20, com um texto de Isaías no capítulo 45, verso 9, que diz assim: Porventura o vaso de barro diz a quem o fez: Por que me fizeste tu assim? Sôbre o que se deve considerar: Que se um artífice faz um vaso formoso e próprio a empregar-se em usos nobres, de uma matéria vil, tudo o que êste vaso tem de excelente, se atribui à bondade do artífice. Porém se de uma matéria vil, como é a terra, faz êle um vaso para servir em usos vis, se êste vaso tivesse inteligência, não poderia queixar-se de quem o fizera, mas poderia queixar-se de alguma sorte, se a matéria, em que trabalhou o artífice, fôsse uma matéria de grande preço, como é o ouro e as pedras preciosas. Ora a natureza humana é vil pela sua matéria, pois o homem foi formado por Deus do limo da terra, e ainda é muito mais vil pela corrupção do pecado, que de um se transfundiu por todos. Por esta razão tudo o que tem de bom, deve o homem atribuir à bondade divina como à habilidade do artífice. E assim ou Deus exalte o homem ou o deixe na sua baixeza e o destine a usos vis, a nenhum faz Deus injustiça, e nenhum tem direito para se queixar dêle. Da mesma sorte pois que o oleiro, que trabalha numa matéria vil, pode, sem que haja lugar para a queixa, formar da mesma massa desta vil matéria um vaso de honra, isto é, destinado a usos nobres, e outro de ignomínia, isto é, destinado a usos vis; assim também é livre a Deus formar da mesma matéria do gênero humano, corrompida pelo pecado, como de uma vil matéria, uns homens preparados para a glória, outros deixados na sua miséria, sem que alguém se possa queixar, que êle lhe faz injúria."
+      "rotulo": "MAS O’ HOMEM, QUEM ÉS TU, PARA REPLICARES A DEUS?",
+      "texto": "Porventura o vaso de barro, etc. Santo Tomás na lição 4, diz assim: Duas questões se podem fazer sobre a eleição dos Santos, e reprovação dos impios. Uma geral e absoluta. Donde vem querer Deus endurecer a uns e usar de misericórdia com outros. Outra especial e comparativa. Porque quer Deus usar de misericórdia com êste e endurecer aquele. Da primeira questão pode-se dar razão, mas da segunda não se pode dar outra senão ùnicamente ser assim vontade de Deus. Ora S. Paulo não responde à segunda questão senão nos versos 22 e 23. Mas à primeira responde êle logo no verso 20, com um texto de Isaias no capítulo 45, verso 9, que diz assim: Porventura o vaso de barro diz a quem o fez: Por que me fizeste tu assim? Sôbre o que se deve considerar: Que se um artífice faz um vaso formoso e próprio a empregar-se em usos nobres, de uma materia vil, tudo o que êste vaso tem de excelente, se atribui à bondade do artífice. Porém se de uma materia vil, como é a terra, faz êle um vaso para servir em usos vis, se êste vaso tivesse inteligência, não poderia queixar-se de quem o fizera, mas poderia queixar-se de alguma sorte, se a materia, em que trabalhou o artífice, fôsse uma materia de grande preço, como é o ouro e as pedras preciosas. Ora a natureza humana é vil pela sua materia, pois o homem foi formado por Deus do limo da terra, e ainda é muito mais vil pela corrupção do pecado, que de um se transfundiu por todos. Por esta razão tudo o que tem de bom, deve o homem atribuir à bondade divina como à habilidade do artífice. E assim ou Deus exalte o homem ou o deixe na sua baixeza e o destine a usos vis, a nenhum faz Deus injustiça, e nenhum tem direito para se queixar dele. Da mesma sorte pois que o oleiro, que trabalha numa materia vil, pode, sem que haja lugar para a queixa, formar da mesma massa desta vil materia um vaso de honra, isto é, destinado a usos nobres, e outro de ignomínia, isto é, destinado a usos vis; assim também é livre a Deus formar da mesma materia do gênero humano, corrompida pelo pecado, como de uma vil materia, uns homens preparados para a glória, outros deixados na sua miseria, sem que alguém se possa queixar, que êle lhe faz injúria."
     },
     "fn9_5": {
       "rotulo": "PORQUANTO A PALAVRA SERÁ CONSUMADORA",
-      "texto": "Como se dissera: Deus consumará e abreviará a palavra, isto é, o negócio; convém a saber, fará breve, isto é, pequeno o número dos fiéis de Israel. - Menóchio."
+      "texto": "Como se dissera: Deus consumará e abreviará a palavra, isto é, o negócio, convém a saber, fará breve, isto é, pequeno o número dos fieis de Israel. — Menóchio."
     }
   }
 }

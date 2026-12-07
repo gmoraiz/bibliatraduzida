@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "nt-03.pdf",
+      "paginas": [
+        414,
+        418
+      ],
+      "sha256": "318a988777049017a59f6016a01a016dcd874e9aa5bfca77769bb8b3c47ba7c0"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "(a) Todo o homem esteja sujeito"
+  },
+  "ultimo": {
+    "versiculo": 14,
+    "trecho": "em seus appetites."
+  },
+  "recorte_sha256": "f980140d97b42b3613d0ef14c51b830c945ca79d4ef3207cb0295f4e38b4e449",
+  "observacao": "Tomo III (Lisboa, 1801), pp. impressas 388–392. A primeira página também encerra o capítulo anterior. O título e o sumário ocupam a p. 388. O versículo 1 começa na p. 389. As duas leituras incluíram o sumário, os 14 versículos e as quatro notas, inclusive a continuação da nota (c) de 13:5 na p. 391. O rótulo do rodapé (b) da p. 389 traz «Protestade», enquanto o versículo traz «Potestade».",
+  "ocr_sha256": "e4d51e78be381b2517185ba5d02ac81a1d3295acf9d1cc05b80d3c1c330af64a"
+}

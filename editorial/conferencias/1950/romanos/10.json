@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-11.pdf",
+      "paginas": [
+        357,
+        359
+      ],
+      "sha256": "e5df3481d8f4a65acb5ae136b424fdef0505395d7c046b94c5009c7094331bba"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Irmãos, por certo que o bom desejo"
+  },
+  "ultimo": {
+    "versiculo": 21,
+    "trecho": "a um povo incrédulo, e rebelde."
+  },
+  "recorte_sha256": "641e42441a0d37237d2929457cdc659abdcb16e70b6fddc1931a65047f7f85f6",
+  "observacao": "A p. 359 contém também o início do capítulo 11.",
+  "ocr_sha256": "e77ee158040760050cf1e0a50461674139b4ed21f693e8851c66ec7cc56dc511"
+}

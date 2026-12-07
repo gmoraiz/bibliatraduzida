@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "nt-03.pdf",
+      "paginas": [
+        435,
+        442
+      ],
+      "sha256": "318a988777049017a59f6016a01a016dcd874e9aa5bfca77769bb8b3c47ba7c0"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Recommendo-vos pois (a)"
+  },
+  "ultimo": {
+    "versiculo": 27,
+    "trecho": "por todos os seculos dos seculos. Amen."
+  },
+  "recorte_sha256": "d2fd3e39a5dfe98b114db776724bf7a0d2c6263ea4dd74f0dacc24bf15e3c42e",
+  "observacao": "Tomo III (Lisboa, 1801), pp. impressas 409–416. A primeira página também encerra o capítulo anterior. A p. 416 traz 16:27 e a fórmula de encerramento. As quatro imagens seguintes são guardas e capa. As duas leituras incluíram os 27 versículos, as oito notas e a fórmula de encerramento. As pp. 411, 413 e 415 conservam «Cap. XV.» no cabeçalho. A nota (h) de 16:26 ocupa as pp. 414–415. Na sua última linha de texto lê-se «Religiã Christão». No fecho da p. 416 a abreviatura «S,» traz vírgula. A assinatura da nota (h) de 16:26, p. 415, está falhada em «Pere[i]ra». A nota (f) a 16:13, p. 412, conserva a mesma assinatura por extenso.",
+  "ocr_sha256": "d448ce56c2018ecf9dea20db51e9be8a99718873caa188659644cac4050b93fc"
+}

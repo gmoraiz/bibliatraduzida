@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-11.pdf",
+      "paginas": [
+        359,
+        364
+      ],
+      "sha256": "e5df3481d8f4a65acb5ae136b424fdef0505395d7c046b94c5009c7094331bba"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Digo pois agora"
+  },
+  "ultimo": {
+    "versiculo": 36,
+    "trecho": "por todos os séculos. Amem."
+  },
+  "recorte_sha256": "3017c90aab2171f98c5ed001ce386b17af37b6621b2366e0fee5d0eed1707b12",
+  "observacao": "A p. 359 contém também o fim do capítulo 10. A p. 364 contém também o início do capítulo 12.",
+  "ocr_sha256": "3169ebe1ac6d5937984f7f833875dceb94a4b2323c7929d75b55b85c2aabcf49"
+}

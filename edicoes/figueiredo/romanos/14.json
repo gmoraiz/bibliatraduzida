@@ -1,15 +1,14 @@
 {
   "num": 14,
-  "sumario": "Os valentes devem suportar os fracos, e os fracos não devem condenar os valentes. Não devemos julgar a nossos irmãos. Jesus Cristo é o juiz de nós todos. Importa não escandalizar aquêles por quem Jesus Cristo morreu. O reino de Deus consiste na caridade. É melhor abster-se um das coisas permitidas, do que usar delas com perigo de outrem. O que obra contra a sua consciência perde-se.",
+  "sumario": "Os valentes devem suportar os fracos, e os fracos não devem condenar os valentes. Não devemos julgar a nossos irmãos. Jesus Cristo é o juiz de nós todos. Importa não escandalizar aqueles por quem Jesus Cristo morreu. O reino de Deus consiste na caridade. É melhor abster-se um das coisas permitidas, do que usar delas com perigo de outrem. O que obra contra a sua consciência perde-se.",
   "versiculos": [
     {
       "n": 1,
-      "texto": "Ao que é pois ainda fraco na fé, ajudai-o, não com debates de opiniões;"
+      "texto": "Ao que é pois ainda fraco na fé, ajudai-o, não com debates de opiniões."
     },
     {
       "n": 2,
-      "texto": "Porque um crê que pode comer de tudo: Outro porém que é fraco não come senão legumes.",
-      "nota": "fn14_1"
+      "texto": "Porque um crê que pode comer de tudo: Outro porém que é fraco não come senão legumes. <sup data-nota=\"fn14_1\">(1)</sup>"
     },
     {
       "n": 3,
@@ -17,13 +16,11 @@
     },
     {
       "n": 4,
-      "texto": "Quem és tu, que julgas o servo alheio? Para seu Senhor está em pé, ou cai: Mas êle estará firme: Porque poderoso é Deus para o segurar.",
-      "nota": "fn14_2"
+      "texto": "Quem és tu, que julgas o servo alheio? Para seu Senhor está em pé, ou cai: Mas êle estará firme: Porque poderoso é Deus para o segurar. <sup data-nota=\"fn14_2\">(2)</sup>"
     },
     {
       "n": 5,
-      "texto": "Porque um faz diferença entre dia e dia: Outro porém considera iguais todos os dias: Cada um abunde em seu sentido.",
-      "nota": "fn14_3"
+      "texto": "Porque um faz diferença entre dia e dia: Outro porém considera iguais todos os dias: Cada um abunde em seu sentido. <sup data-nota=\"fn14_3\">(3)</sup>"
     },
     {
       "n": 6,
@@ -43,8 +40,7 @@
     },
     {
       "n": 10,
-      "texto": "E tu por que julgas a teu irmão? Ou por que desprezas tu a teu irmão? Pois todos compareceremos ante o tribunal de Cristo:",
-      "nota": "fn14_4"
+      "texto": "E tu por que julgas a teu irmão? Ou por que desprezas tu a teu irmão? Pois todos compareceremos ante o tribunal de Cristo: <sup data-nota=\"fn14_4\">(4)</sup>"
     },
     {
       "n": 11,
@@ -56,7 +52,7 @@
     },
     {
       "n": 13,
-      "texto": "Não nos julguemos pois mais uns aos outros: Antes cuidai bem nisto; em não pordes tropêço, ou escândalo ao vosso irmão."
+      "texto": "Não nos julguemos pois mais uns ao outros: Antes cuidai bem nisto; em não pordes tropêço, ou escândalo ao vosso irmão."
     },
     {
       "n": 14,
@@ -92,27 +88,25 @@
     },
     {
       "n": 22,
-      "texto": "Tu tens fé? pois tem-na em ti mesmo diante de Deus. Bem-aventurado o que não se condena a si mesmo naquilo que aprova.",
-      "nota": "fn14_5"
+      "texto": "Tu tens fé? pois tem-na em ti mesmo diante de Deus. Bem-aventurado o que não se condena a si mesmo naquilo que aprova. <sup data-nota=\"fn14_5\">(5)</sup>"
     },
     {
       "n": 23,
-      "texto": "Mas o que faz distinção, se comer, é condenado: Porque não come por fé. E tudo o que não é segundo a fé, é pecado.",
-      "nota": "fn14_6"
+      "texto": "Mas o que faz distinção, se comer, é condenado: Porque não come por fé. E tudo o que não é segundo a fé, é pecado. <sup data-nota=\"fn14_6\">(6)</sup>"
     }
   ],
   "notas": {
     "fn14_1": {
       "rotulo": "PORQUE UM CRÊ",
-      "texto": "Éste era um dos pontos controvertidos, não entre os fiéis judeus e os fiéis gentios, como supõe Martini, mas entre os convertidos do Judaísmo uns com outros, como bem prova Éstio. Os que, pois dentre os judeus estavam plenamente capacitados, pela Redenção feita por Jesus Cristo, ficara de todo abrogada a Lei de Moisés naqueles Preceitos, que não eram da Lei natural, comiam de tudo sem escrúpulo, não fazendo diferença alguma de vianda a vianda. Outros, que não eram tão bem instruídos na plena liberdade que a morte do Redentor trouxera ao mundo, abstinham-se ainda de comer carne e só comiam legumes. Daqui nasciam que os segundos consideravam os primeiros como violadores da Lei e tradição de seus Maiores, e os primeiros tratavam os segundos com desprêzo, reputando-os uns homens ignorantes e materiais. E não só os desprezavam, mas ainda lhes davam ocasião de escândalo, enquanto com o seu exemplo os provocam a comer talvez contra o ditame da própria consciência. Para evitar o dano espiritual que de parte a parte se seguia, é que S. Paulo dirige o presente capítulo."
+      "texto": "Êste era um dos pontos controvertidos, não entre os fieis judeus e os fieis gentios, como supõe Martini, mas entre os convertidos do Judaismo uns com outros, como bem prova Éstio. Os que pois dentre os judeus estavam plenamente capacitados, pela Redenção feita por Jesus Cristo, ficara de todo abrogada a Lei de Moisés naqueles Preceitos, que não eram da Lei natural, comiam de tudo sem escrúpulo, não fazendo diferença alguma de vianda a vianda. Outros, que não eram tão bem instruidos na plena liberdade que a morte do Redentor trouxera ao mundo, abstinham-se ainda de comer carne e só comiam legumes. Daqui nasciam que os segundos consideravam os primeiros como violadores da Lei e tradição de seus Maiores, e os primeiros tratavam os segundos com desprêzo, reputando-os uns homens ignorantes e materiais. E não só os desprezavam, mas ainda lhes davam ocasião de escândalo, enquanto com o seu exemplo os provocam a comer talvez contra o ditame da própria consciência. Para evitar o dano espiritual que de parte a parte se seguia, é que S. Paulo dirige o presente capítulo."
     },
     "fn14_2": {
       "rotulo": "PORQUE PODEROSO É DEUS PARA O SEGURAR",
-      "texto": "Éste texto está consagrado por todos os Padres e pelo Concílio de Trento, sessão 6, cap. 13, para estabelecer o dom da perseverança."
+      "texto": "Êste texto está consagrado por todos os Padres e pelo Concílio de Trento, sessão 6, cap. 13, para estabelecer o dom da perseverança"
     },
     "fn14_3": {
       "rotulo": "CADA UM ABUNDE EM SEU SENTIDO",
-      "texto": "O abuso que desta sentença do Apóstolo fazem os Protestantes, quando dela concluem, que sem razão proíbe a Igreja em certos dias a comida de carne e de laticínios, é um abuso tão grosseiro e de tão má fé que basta qualquer simples reflexão do intento do Apóstolo, para logo o convencer, porque é mais que evidente que S. Paulo não fala senão das abstinências legais, e a Igreja, mui longe de induzir os fiéis a estas observâncias da lei de Moisés, lhes tem absolutamente proibido tôda a prática delas. Nem ela tem outro objeto nas abstinências que lhes impõe, que o de elevar os seus espíritos a Deus e dar-lhes ocasião de merecerem e impetrarem o perdão de seus pecados por meio dêste exercício de penitência, que tão recomendado se acha pelo exemplo dos Varões santos do Velho e Novo Testamento. E assim a liberdade que o Apóstolo aqui dá de comer de tudo ou de se abster de certas viandas, por isso mesmo que é contrária à observância ou não observância de uma lei que já por si não obrigava os fiéis, só se pode trazer em conseqüência nos casos semelhantes, isto é, naqueles casos em que a matéria da ação humana é indiferente ou de sua natureza ou por falta de lei que determine o que se deve fazer. Nos quais casos a regra de obrar com prudência e segurança, é seguir cada um a sua consciência e permitir aos outros que façam o mesmo. - Pereira."
+      "texto": "O abuso que desta sentença do Apóstolo fazem os Protestantes, quando dela concluem, que sem razão proibe a Igreja em certos dias a comida de carne e de laticínios; é um abuso tão grosseiro e de tão má fé que basta qualquer simples reflexão do intento do Apóstolo, para logo o convencer, porque é mais que evidente que S. Paulo não fala senão das abstinências legais, e a Igreja, mui longe de induzir os fieis a estas observâncias da lei de Moisés, lhes tem absolutamente proibido tôda a prática delas. Nem ela tem outro objeto nas abstinências que lhes impõe, que o de elevar os seus espíritos a Deus e dar-lhes ocasião de merecerem e impetrarem o perdão de seus pecados por meio dêste exercício de penitência, que tão recomendado se acha pelo exemplo dos Varões santos do Velho e Novo Testamento. E assim a liberdade que o Apóstolo aqui dá de comer de tudo ou de se abster de certas viandas, por isso mesmo que é contraria à observância ou não observância de uma lei que já por si não obrigava os fieis só se pode trazer em conseqüência nos casos semelhantes, isto é, naqueles casos em que a materia da ação humana é indiferente ou de sua natureza ou por falta de lei que determine o que se deve fazer. Nos quais casos a regra de obrar com prudência e segurança, é seguir cada um a sua consciência e permitir aos outros que façam o mesmo — Pereira."
     },
     "fn14_4": {
       "rotulo": "E TU",
@@ -120,7 +114,7 @@
     },
     "fn14_5": {
       "rotulo": "POIS TEM-NA EM TI MESMO DIANTE DE DEUS",
-      "texto": "Quer dizer o Apóstolo que se um está plenamente persuadido que os cristãos estão desonerados pelo Evangelho das observâncias da lei de Moisés, e que tôdas as viandas são igualmente puras e permitidas aos fiéis, mas ao mesmo tempo vê que obrando segundo esta persuasão em comer de tudo, escandaliza a outro irmão que é mais fraco por menos ilustrado. Deve contentar-se de ter a Deus por testemunha da sua fé e suprimi-la aos olhos do próximo. Não que alguma vez seja lícito negar a fé por palavra ou obra, mas porque nalguns casos pede a prudência e a caridade que a ocultemos."
+      "texto": "Quer dizer o Apóstolo que se um está plenamente persuadido que os cristãos estão desonerados pelo Evangelho das observâncias da lei de Moisés, e que todas as viandas são igualmente puras e permitidas aos fieis, mas ao mesmo tempo vê que obrando segundo esta persuasão em comer de tudo, escandaliza a outro irmão que é mais fraco por menos ilustrado. Deve contentar-se de ter a Deus por testemunha da sua fé e suprimi-la aos olhos do próximo. Não que alguma vez seja lícito negar a fé por palavra ou obra, mas porque nalguns casos pede a prudência e a caridade que a ocultemos."
     },
     "fn14_6": {
       "rotulo": "E TUDO O QUE NÃO É SEGUNDO A FÉ",

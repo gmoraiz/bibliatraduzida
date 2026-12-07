@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "nt-03.pdf",
+      "paginas": [
+        408,
+        414
+      ],
+      "sha256": "318a988777049017a59f6016a01a016dcd874e9aa5bfca77769bb8b3c47ba7c0"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Assim que pela misericordia de Deos"
+  },
+  "ultimo": {
+    "versiculo": 21,
+    "trecho": "mas vence o mal com o bem."
+  },
+  "recorte_sha256": "6368abb0a02a858f3d7e75969cd961a1abf04c2f86b7778d5f1ba143db9f630e",
+  "observacao": "Tomo III (Lisboa, 1801), pp. impressas 328 [382]–388. A primeira página também encerra o capítulo anterior. A última página também inicia o capítulo seguinte. A página física 408 traz o número impresso 328 na posição de 382. O sumário continua na p. 383. As duas leituras incluíram as seis notas. A remissão a Deuteronômio está junto ao fim de 12:19, no alto da p. 387. As notas (e) e (f) terminam na p. 388, sob o sumário do capítulo XIII. A impressão da nota (e) a 12:20 perdeu a primeira vogal de «D[i]alogo». A nota (1) de 1950 conserva a referência à obra de Jerônimo. Na nota (f) a 12:21 lê-se «f[o]rte», «b[a]ixo» e «n[o] Livro». A nota (2) de 1950 permite propor as letras atingidas.",
+  "ocr_sha256": "57bc83844e12b3176186d15627b88acb006741b2feafb841e7c7c0a6edeb0b20"
+}

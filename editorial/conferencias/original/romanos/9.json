@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "nt-03.pdf",
+      "paginas": [
+        377,
+        394
+      ],
+      "sha256": "318a988777049017a59f6016a01a016dcd874e9aa5bfca77769bb8b3c47ba7c0"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Eu digo a verdade em Christo"
+  },
+  "ultimo": {
+    "versiculo": 33,
+    "trecho": "não será confundido,"
+  },
+  "recorte_sha256": "80552f55b51c0d7bd30f8807053ecbf91654b3a59f0af531fa8ac2fb70e558a5",
+  "observacao": "Tomo III (Lisboa, 1801), pp. impressas 351–368. A última página também inicia o capítulo seguinte. Conferidos os 33 versículos, 15 notas impressas e as referências marginais. A p. 355 imprime «aida» em 9:11 e a p. 360 traz «popõe» no rodapé (g). O último versículo termina com vírgula; o rodapé (p) continua abaixo do começo do capítulo X na p. 368. Fotografados os danos nos rodapés (a), (e), (k), (m) e (p); os caracteres entre colchetes permanecem conjecturais.",
+  "ocr_sha256": "911e3583d916033532c82cc0508f479d7b78c7e45412f564f959b8f9d7866e31"
+}

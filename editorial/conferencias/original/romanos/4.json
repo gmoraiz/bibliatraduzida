@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "nt-03.pdf",
+      "paginas": [
+        318,
+        328
+      ],
+      "sha256": "318a988777049017a59f6016a01a016dcd874e9aa5bfca77769bb8b3c47ba7c0"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Que vantajem diremos pois"
+  },
+  "ultimo": {
+    "versiculo": 25,
+    "trecho": "para nossa justificação."
+  },
+  "recorte_sha256": "f2fdf744978aaf52750ae8ae4be2603207b82a4a150e0501d227645f2777ad29",
+  "observacao": "Tomo III (Lisboa, 1801), pp. impressas 288–298. A última página também inicia o capítulo seguinte. Conferidos os 25 versículos, os quatro apontamentos à margem e os onze rodapés. A nota (d) continua nas pp. 291–293. O versículo 17 passa da p. 296 à 297 e tem duas chamadas, (k) e (l). A sequência impressa das notas passa de (i) a (k).",
+  "ocr_sha256": "1ac24e96281e3da9f68b5d05e3db9a0618ffa17b7ce637a3381299fec7bd8dab"
+}

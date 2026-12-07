@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-11.pdf",
+      "paginas": [
+        369,
+        373
+      ],
+      "sha256": "e5df3481d8f4a65acb5ae136b424fdef0505395d7c046b94c5009c7094331bba"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Ao que é pois ainda fraco na fé"
+  },
+  "ultimo": {
+    "versiculo": 23,
+    "trecho": "é pecado. (6)"
+  },
+  "recorte_sha256": "6e845d173fc072aa8677481e98cba29d8815cc47b8383089239ea4a1cc9321dd",
+  "observacao": "A p. 369 contém também o fim do capítulo 13. A p. 373 contém também o início do capítulo 15.",
+  "ocr_sha256": "1050abd207ad30522882d30adaea4ef31a54861e3d23d3e598722a49ae46886f"
+}

@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-11.pdf",
+      "paginas": [
+        341,
+        345
+      ],
+      "sha256": "e5df3481d8f4a65acb5ae136b424fdef0505395d7c046b94c5009c7094331bba"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Porventura ignorais vós, irmãos"
+  },
+  "ultimo": {
+    "versiculo": 25,
+    "trecho": "segundo a carne."
+  },
+  "recorte_sha256": "2562939a41a1fda88d716799c51f8791106d83a4186eff136585165d7918910c",
+  "observacao": "A p. 341 contém também o fim do capítulo 6. A p. 345 contém também o início do capítulo 8. Na p. 343, uma faixa interrompe a citação francesa da nota (1) a 7:15. As propostas «même Grâce», «laisse» e «contraire» se apoiam nos traços conservados na linha.",
+  "ocr_sha256": "e3ad8c6da42baca957ef473af6abacd07fa89da59b0fb0f47d879e527f706954"
+}

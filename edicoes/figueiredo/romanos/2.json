@@ -4,16 +4,15 @@
   "versiculos": [
     {
       "n": 1,
-      "texto": "Pelo que és inescusável, tu, ó homem, qualquer que julgas. Porque no mesmo em que julgas a outro, a ti mesmo te condenas: Porque fazes essas mesmas coisas que julgas.",
-      "nota": "fn2_1"
+      "texto": "Pelo que és inescusável, tu, ó homem, qualquer que julgas. Porque no mesmo em que julgas a outro, a ti mesmo te condenas: Porque fazes essas mesmas coisas que julgas. <sup data-nota=\"fn2_1\">(1)</sup>"
     },
     {
       "n": 2,
-      "texto": "Porque nós sabemos que o juízo de Deus é segundo a verdade contra aquêles que tais coisas fazem."
+      "texto": "Porque nós sabemos que o juizo de Deus é segundo a verdade contra aqueles que tais coisas fazem."
     },
     {
       "n": 3,
-      "texto": "E tu, ó homem, que julgas aquêles que fazem tais coisas, e executas as mesmas, entendes que escaparás do juízo de Deus?"
+      "texto": "E tu, ó homem, que julgas aqueles que fazem tais coisas, e executas as mesmas, entendes que escaparás do juizo de Deus?"
     },
     {
       "n": 4,
@@ -21,11 +20,11 @@
     },
     {
       "n": 5,
-      "texto": "Mas pela tua dureza, e coração impenitente, entesouras para ti ira no dia da ira, e da revelação do justo juízo de Deus,"
+      "texto": "Mas pela tua dureza, e coração impenitente, entesouras para ti ira no dia da ira, e da revelação do justo juizo de Deus,"
     },
     {
       "n": 6,
-      "texto": "que há de retribuir a cada um segundo as suas obras."
+      "texto": "que ha de retribuir a cada um segundo as suas obras."
     },
     {
       "n": 7,
@@ -61,12 +60,11 @@
     },
     {
       "n": 15,
-      "texto": "Os quais mostram a obra da lei escrita nos seus corações, dando testemunho a êles a sua mesma consciência, e os pensamentos de dentro, que umas vêzes os acusam, e outras os defendem,"
+      "texto": "Os quais mostram a obra da lei escrita nos seus corações, dando testemunho a êles a sua mesma consciência, e os pensamentos de dentro, que umas vezes os acusam, e outras os defendem,"
     },
     {
       "n": 16,
-      "texto": "no dia em que Deus, segundo o meu evangelho, há de julgar as coisas ocultas dos homens, por Jesus Cristo.",
-      "nota": "fn2_2"
+      "texto": "no dia em que Deus, segundo o meu evangelho, há de julgar as coisas ocultas dos homens, por Jesus Cristo. <sup data-nota=\"fn2_2\">(2)</sup>"
     },
     {
       "n": 17,
@@ -74,11 +72,11 @@
     },
     {
       "n": 18,
-      "texto": "E sabes a sua vontade, e distingues o que é mais proveitoso, instruído pela lei."
+      "texto": "E sabes a sua vontade, e distingues o que é mais proveitoso, instruido pela lei."
     },
     {
       "n": 19,
-      "texto": "Tu mesmo que presumes ser o guia dos cegos, o farol daquêles que estão em trevas."
+      "texto": "Tu mesmo que presumes ser o guia dos cegos, o farol daqueles que estão em trevas."
     },
     {
       "n": 20,
@@ -102,7 +100,7 @@
     },
     {
       "n": 25,
-      "texto": "A circuncisão na verdade aproveita, se guardares a lei: Mas se fôres transgressor da lei, a tua circuncisão se converteu em prepúcio."
+      "texto": "A circuncisão na verdade aproveita, se guardares a lei: Mas se fores transgressor da lei, a tua circuncisão se converteu em prepúcio."
     },
     {
       "n": 26,
@@ -110,7 +108,7 @@
     },
     {
       "n": 27,
-      "texto": "E se o que naturalmente é incircunciso cumpre de todo o ponto a lei, te julgará êle a ti, que com a letra e com a circuncisão és transgressor da lei?"
+      "texto": "E se o que naturalmente é incircunciso cumpre de todo o ponto a lei, te julgará êle a ti, que com a letra, e com a circuncisão és transgressor da lei?"
     },
     {
       "n": 28,
@@ -118,17 +116,35 @@
     },
     {
       "n": 29,
-      "texto": "Mas é judeu o que o é no interior: E a circuncisão do coração é no espírito, não segundo a letra: cujo louvor não vem dos homens, senão de Deus."
+      "texto": "Mas é judeu o que o é no interior: E a circuncisão do coração é no espírito, não segundo a letra: [C]ujo<sup data-nota=\"ed2_29\">[ed.]</sup> louvor não vem dos homens, senão de Deus."
     }
   ],
   "notas": {
     "fn2_1": {
       "rotulo": "PELO QUE ÉS INESCUSÁVEL",
-      "texto": "Depois de mostrar aos judeus os erros e abominação em que caíram os seus filósofos; e isto para os desenganar, de que não foram as virtudes e ciências de seus Maiores, as por que Deus os chamou à fé, e à graça do Evangelho, passa o Apóstolo a convencer os judeus, de que por serem o Povo escolhido de Deus, e terem recebido dêle a Lei, se não deviam êles ter por mais dignos da vocação divina do que o eram os gentios; e de que nem a Lei nem a circuncisão os justificará, nem salvará, se as obras não concordarem com a profissão."
+      "texto": "Depois de mostrar aos judeus os erros e abominação em que cairam os seus filósofos; e isto para os desenganar, de que não foram as virtudes e ciências de seus Maiores, as por que Deus os chamou à fé, e à graça do Evangelho, passa o Apóstolo a convencer os judeus, de que por serem o Povo escolhido de Deus, e terem recebido dele a Lei, se não deviam êles ter por mais dignos da vocação divina do que o eram os gentios; e de que nem a Lei nem a circuncisão os justificará, nem salvará, se as obras não concordarem com a profissão."
     },
     "fn2_2": {
       "rotulo": "NO DIA",
-      "texto": "Êste versículo parece ser a continuação do décimo segundo, sendo os três precedentes um parêntesis. Meu evangelho - O Evangelho que eu prego."
+      "texto": "Êste versículo parece ser a continuação do décimo segundo, sendo os três precedentes um parêntesis.<br>MEU EVANGELHO — O Evangelho que eu prego."
+    },
+    "ed2_29": {
+      "rotulo": "Nota editorial",
+      "texto": "A inicial de «Cujo» está parcialmente apagada.",
+      "correcoes": [
+        {
+          "imagem": "/edicoes/figueiredo/romanos/2-29-cujo.png",
+          "descricao": "Três linhas de Romanos 2:29. A inicial depois de «segundo a letra» perdeu parte do traço.",
+          "local": "Figueiredo 1950, volume XI, página 324, Romanos 2:29.",
+          "explicacao": "Sobrevivem traços curvos da inicial e as letras seguintes. A palavra já figurava no texto legado. A maiúscula proposta segue o vestígio no exemplar.",
+          "sugestao": "C",
+          "fonte": {
+            "titulo": "Figueiredo, 1950, vol. XI, p. 324, Rm 2:29, e transcrição legada da mesma passagem.",
+            "url": "/edicoes/figueiredo/romanos/2.pdf#page=4"
+          },
+          "pdf": "/edicoes/figueiredo/romanos/2.pdf#page=4"
+        }
+      ]
     }
   }
 }

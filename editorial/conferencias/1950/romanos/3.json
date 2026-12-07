@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-11.pdf",
+      "paginas": [
+        325,
+        329
+      ],
+      "sha256": "e5df3481d8f4a65acb5ae136b424fdef0505395d7c046b94c5009c7094331bba"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Que tem pois de mais o judeu?"
+  },
+  "ultimo": {
+    "versiculo": 31,
+    "trecho": "Antes estabelecemos a mesma lei."
+  },
+  "recorte_sha256": "91214efbad8a7c9ae062689e7207401c53d59764242ae18691f0293e4711b585",
+  "observacao": "A p. 329 contém também o início do capítulo 4.",
+  "ocr_sha256": "85c525ed761ddadd4bb3138745d8fd977dbc5e2b95c0dcf5d80d4e0bfa27c7c3"
+}

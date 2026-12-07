@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "nt-03.pdf",
+      "paginas": [
+        347,
+        359
+      ],
+      "sha256": "318a988777049017a59f6016a01a016dcd874e9aa5bfca77769bb8b3c47ba7c0"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Por ventura ignorais vós"
+  },
+  "ultimo": {
+    "versiculo": 25,
+    "trecho": "segundo a carne."
+  },
+  "recorte_sha256": "44bb91748d29d610cc59e82313dbd55d9804e625ecd57c1a9b515c46dfe5180d",
+  "observacao": "Tomo III (Lisboa, 1801), pp. impressas 317–329. A primeira página também encerra o capítulo anterior. A última página também inicia o capítulo seguinte. As letras entre colchetes nas notas (c), (d) e em 7:25 têm fotografias e permanecem conjecturais. Na p. 327, os títulos das notas (i) e (k) trazem «bom», «acabo» e «fazeo». A nota (m) de 7:24 termina no rodapé da p. 329.",
+  "ocr_sha256": "344eeb64454fd1f128308ad14b537520e3e9251c94713ce0912869fe9ba087cc"
+}

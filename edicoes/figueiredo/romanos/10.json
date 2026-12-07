@@ -1,6 +1,6 @@
 {
   "num": 10,
-  "sumario": "Ora Paulo pela salvação dos judeus. O zêlo dêstes não é segundo a ciência. Êles ignoram o fim da lei, que é Jesus Cristo. A justiça não consiste nas obras, mas na fé viva. A fé é para todos, mas é necessário que haja missionários que a preguem. Todos ouviram a fé, mas só os gentios a receberam.",
+  "sumario": "Ora Paulo pela salvação dos judeus. O zêlo dêste não é segundo a ciência. Êles ignoram o fim da lei, que é Jesus Cristo. A justiça não consiste nas obras, mas na fé viva. A fé é para todos, mas é necessário que haja missionários que a preguem. Todos ouviram a fé, mas só os gentios a receberam.",
   "versiculos": [
     {
       "n": 1,
@@ -16,8 +16,7 @@
     },
     {
       "n": 4,
-      "texto": "Porque o fim da lei é Cristo, para justificar a todo o que crê.",
-      "nota": "fn10_1"
+      "texto": "Porque o fim da lei é Cristo, para justificar a todo o que crê. <sup data-nota=\"fn10_1\">(1)</sup>"
     },
     {
       "n": 5,
@@ -29,7 +28,7 @@
     },
     {
       "n": 7,
-      "texto": "Ou quem descerá ao abismo? isto é, para tornar a trazer a Cristo de entre os mortos."
+      "texto": "Ou quem descerá ao abismo? isto é, para tornar trazer a Cristo de entre os mortos."
     },
     {
       "n": 8,
@@ -45,7 +44,7 @@
     },
     {
       "n": 11,
-      "texto": "Porque, diz a Escritura: Todo o que crê nêle, não será confundido."
+      "texto": "Porque, diz a Escritura: Todo o que crê nele, não será confundido."
     },
     {
       "n": 12,
@@ -53,11 +52,11 @@
     },
     {
       "n": 13,
-      "texto": "Porque todo aquêle, quem quer que fôr, o que invocar o nome do Senhor, será salvo."
+      "texto": "Porque todo aquele, quem quer que fôr, o que invocar o nome do Senhor, será salvo."
     },
     {
       "n": 14,
-      "texto": "Como invocarão pois aquêle em quem não creram? Ou como crerão àquêle que não ouviram? E como ouvirão sem pregador?"
+      "texto": "Como invocarão pois aquele em quem não creram? Ou como crerão àquele que não ouviram? E como ouvirão sem pregador?"
     },
     {
       "n": 15,
@@ -69,16 +68,15 @@
     },
     {
       "n": 17,
-      "texto": "Logo a Fé é pelo ouvido, e o ouvido pela Palavra de Cristo.",
-      "nota": "fn10_2"
+      "texto": "Logo a Fé é pelo ouvido, e o ouvido pela Palavra de Cristo. <sup data-nota=\"fn10_2\">(2)</sup>"
     },
     {
       "n": 18,
-      "texto": "Mas pergunto: Acaso êles não têm ouvido? Sim por certo, pois por tôda a terra saiu o som dêles e até aos limites da redondeza da terra, as palavras dêles."
+      "texto": "Mas pergunto: Acaso êles não têm ouvido? Sim, por certo, pois por tôda a terra saiu o som dêles, e até aos limites da redondeza da terra, as palavras dêles."
     },
     {
       "n": 19,
-      "texto": "Pergunto mais: Acaso Israel não o soube? Moisés é o primeiro que lhes diz: Eu vos meterei em ciúme com uma, que não é gente; eu vos provocarei a ira contra uma gente ignorante."
+      "texto": "Pergunto mais: Acaso Israel não o soube? Moisés é o primeiro que lhes diz: Eu vos meterei em ciume com uma, que não é gente; eu vos provocarei a ira contra uma gente ignorante."
     },
     {
       "n": 20,
@@ -92,7 +90,7 @@
   "notas": {
     "fn10_1": {
       "rotulo": "PARA JUSTIFICAR A TODO O QUE CRÊ",
-      "texto": "Não porque só a fé os justifique, mas porque a justificação começa pela fé e a fé lhes ensina o que devem fazer para se justificarem. - Éstio."
+      "texto": "Não porque so a fé os justifique, mas porque a justificação começa pela fé e a fé lhes ensina o que devem fazer para se justificarem. — Éstio."
     },
     "fn10_2": {
       "rotulo": "PELA PALAVRA DE CRISTO",

@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "nt-03.pdf",
+      "paginas": [
+        359,
+        376
+      ],
+      "sha256": "318a988777049017a59f6016a01a016dcd874e9aa5bfca77769bb8b3c47ba7c0"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Agora pois (a) nada de condemnação"
+  },
+  "ultimo": {
+    "versiculo": 39,
+    "trecho": "que está em Jesu Christo Senhor nosso."
+  },
+  "recorte_sha256": "50d6fa16c40f822cb6499f038c8ba9f23b7ffd3cc20005cb38f50e090cf0805f",
+  "observacao": "Tomo III (Lisboa, 1801), pp. impressas 329–350. A primeira página também encerra o capítulo anterior. O impresso passa de 330 a 335 entre as páginas físicas 360 e 361. O versículo 3 termina na primeira e o 4 começa na segunda. A nota (b) prossegue de «a dar» para «a morte a Jesu Christo». Conferidos os 39 versículos, a referência marginal em 8:36 e os 19 rodapés (a)–(t). Fotografados os danos em 8:34, 8:39, no sinal do rodapé (t) e nos rodapés (a), (e), (p) e (q). As letras entre colchetes permanecem conjecturais.",
+  "ocr_sha256": "d0d3df9bb0145f54302470a7091ba13c94f677f5a2de1f733d02faeeb4bd9874"
+}

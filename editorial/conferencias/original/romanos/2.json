@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "nt-03.pdf",
+      "paginas": [
+        297,
+        304
+      ],
+      "sha256": "318a988777049017a59f6016a01a016dcd874e9aa5bfca77769bb8b3c47ba7c0"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "(a) Pelo que és inexcusavel"
+  },
+  "ultimo": {
+    "versiculo": 29,
+    "trecho": "senão de Deos."
+  },
+  "recorte_sha256": "d504fa0388d04ee841692c341449f2f2c1b34961e0dfd5142e921ec3b395d11a",
+  "observacao": "Tomo III (Lisboa, 1801), pp. impressas 267–274. A última página também inicia o capítulo seguinte. As cinco chamadas (a) a (e) foram cotejadas na sua posição. A nota (a) prossegue na p. 268, e a (d), nas pp. 271–272. As duas referências na margem da p. 273 acompanham 2:24.",
+  "ocr_sha256": "cdd8232db32fa4134f52d218d922caa0bbfc7481f2dc7f31564d0b4bba64eef1"
+}

@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-11.pdf",
+      "paginas": [
+        329,
+        332
+      ],
+      "sha256": "e5df3481d8f4a65acb5ae136b424fdef0505395d7c046b94c5009c7094331bba"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Que vantagem diremos pois ter achado Abraão"
+  },
+  "ultimo": {
+    "versiculo": 25,
+    "trecho": "para nossa justificação. (5)"
+  },
+  "recorte_sha256": "3511278290be8f7cb1316b44b65563a39bc232d01562ecb6d74cce36d1158296",
+  "observacao": "A p. 329 contém também o fim do capítulo 3.",
+  "ocr_sha256": "54b6de49c72afc9311c7bf3ef3be2fa98518c945010fc4ad3d4feef6a1147187"
+}

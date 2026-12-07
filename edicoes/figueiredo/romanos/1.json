@@ -1,11 +1,10 @@
 {
   "num": 1,
-  "sumario": "Recomenda Paulo a excelência do seu apostolado. Deseja exercitá-lo em Roma. Os infiéis são inescusáveis, porque, conhecendo a Deus, não o glorificaram como deviam. Por isso permitiu Deus que êles caíssem em abomináveis torpezas de pecados contra a natureza.",
+  "sumario": "Recomenda Paulo a excelência do seu apostolado. Deseja exercitá-lo em Roma. Os infieis são inescusáveis, porque, conhecendo a Deus, não o glorificaram como deviam. Por isso permitiu Deus que êles caissem em abomináveis torpezas de pecados contra a natureza.",
   "versiculos": [
     {
       "n": 1,
-      "texto": "Paulo, servo de Jesus Cristo, chamado Apóstolo, escolhido para o Evangelho de Deus.",
-      "nota": "fn1_1"
+      "texto": "Paulo, servo de Jesus Cristo, chamado Apóstolo, escolhido para o Evangelho de Deus. <sup data-nota=\"fn1_1\">(1)</sup>"
     },
     {
       "n": 2,
@@ -13,12 +12,11 @@
     },
     {
       "n": 3,
-      "texto": "sôbre seu Filho Jesus Cristo Senhor nosso, que lhe foi feito da linhagem de David, segundo a carne."
+      "texto": "sôbre seu Filho Jesus Cristo Senhor nosso, que lhe foi feito da linhagem de Davi, segundo a carne."
     },
     {
       "n": 4,
-      "texto": "Que foi predestinado Filho de Deus com poder, segundo o Espírito de santificação, pela ressurreição dentre os mortos:",
-      "nota": "fn1_2"
+      "texto": "Que foi predestinado Filho de Deus com poder, segundo o Espírito de santificação, pela ressurreição dentre os mortos: <sup data-nota=\"fn1_2\">(2)</sup>"
     },
     {
       "n": 5,
@@ -30,8 +28,7 @@
     },
     {
       "n": 7,
-      "texto": "A todos os que estão em Roma; queridos de Deus, chamados Santos, graça vos seja dada, e paz da parte de Deus nosso Pai, e da de Jesus Cristo nosso Senhor.",
-      "nota": "fn1_3"
+      "texto": "A todos os que estão em Roma; queridos de Deus, chamados Santos, graça vos seja dada, e paz da parte de Deus nosso Pai, e da de Jesus Cristo nosso Senhor. <sup data-nota=\"fn1_3\">(3)</sup>"
     },
     {
       "n": 8,
@@ -55,7 +52,7 @@
     },
     {
       "n": 13,
-      "texto": "Mas não quero que vós, irmãos, ignoreis isto: Que muitas vêzes tenho proposto ir ver-vos, (e tenho sido impedido até agora) para lograr também algum fruto entre vós como ainda entre as outras nações."
+      "texto": "Mas não quero que vós, irmãos, ignoreis isto: Que muitas vezes tenho proposto ir ver-vos, (e tenho sido impedido até agora) para lograr também algum fruto entre vós como ainda entre as outras nações."
     },
     {
       "n": 14,
@@ -71,7 +68,7 @@
     },
     {
       "n": 17,
-      "texto": "Porque a Justiça de Deus se descobre nêle de fé em fé, como está escrito: O justo porém vive da fé."
+      "texto": "Porque a Justiça de Deus se descobre nele de fé em fé, como está escrito: O justo porém vive da fé."
     },
     {
       "n": 18,
@@ -87,8 +84,7 @@
     },
     {
       "n": 21,
-      "texto": "Porquanto depois de terem reconhecido a Deus, não o glorificaram como a Deus, ou deram graças: Antes se desvaneceram nos seus pensamentos, e se obscureceu o seu coração insensato.",
-      "nota": "fn1_4"
+      "texto": "Porquanto depois de terem reconhecido a Deus, não o glorificaram como a Deus, ou deram graças: Antes se desvaneceram nos seus pensamentos, e se obscureceu o seu coração insensato. <sup data-nota=\"fn1_4\">(4)</sup>"
     },
     {
       "n": 22,
@@ -104,7 +100,7 @@
     },
     {
       "n": 25,
-      "texto": "Os quais mudaram a verdade de Deus em mentira, e adoraram, e serviram à criatura antes que ao Criador, que é bendito por todos os séculos. Amém."
+      "texto": "Os quais mudaram a verdade de Deus em mentira; e adoraram, e serviram à criatura antes que ao Criador, que é bendito por todos os séculos. Amém."
     },
     {
       "n": 26,
@@ -120,7 +116,7 @@
     },
     {
       "n": 29,
-      "texto": "cheios de tôda a iniquidade, de malícia, de desonestidade, de avareza, de maldade, cheios de inveja, de homicídios, de contendas, de engano, de malignidade, mexeriqueiros,"
+      "texto": "cheios de toda a iniqüidade, de malícia, de desonestidade, de avareza, de maldade, cheios de inveja, de homicídios, de contendas, de engano, de malignidade, mexeriqueiros,"
     },
     {
       "n": 30,
@@ -132,13 +128,13 @@
     },
     {
       "n": 32,
-      "texto": "Os quais tendo conhecido a justiça de Deus, não compreenderam que os que fazem semelhantes coisas, são dignos de morte: Não somente os que estas coisas fazem, senão também os que consentem aos que as fazem."
+      "texto": "Os quais tendo conhecido a justiça de Deus, não compreenderam que os que fazem semelhantes coisas, são dignos de morte: Não sòmente os que estas coisas fazem, senão também os que consentem aos que as fazem."
     }
   ],
   "notas": {
     "fn1_1": {
       "rotulo": "CHAMADO APÓSTOLO",
-      "texto": "Entende-se por Deus, segundo o que já vimos nos At 9, 15, e 13, 2. - Pereira."
+      "texto": "Entende-se por Deus, segundo o que já vimos nos At 9, 15, e 13, 2. — Pereira."
     },
     "fn1_2": {
       "rotulo": "QUE FOI PREDESTINADO FILHO DE DEUS",
@@ -146,11 +142,11 @@
     },
     "fn1_3": {
       "rotulo": "CHAMADOS SANTOS",
-      "texto": "Já vimos nos Atos dos Apóstolos, 9, 13. 32. 41, e 26, 10. 18, e o tornaremos a ver nos capítulos oitavo, duodécimo e décimo quinto desta mesma Epístola, que êste nome de Santos era, na primitiva Igreja, um nome comum a todos os fiéis. E isto não porque todos fôssem Santos, mas porque tanto na igreja Universal, como na igreja Particular, são os Santos os melhores e mais principais membros dela, até para a sua abonação. - Éstio."
+      "texto": "Já vimos nos Atos dos Apóstolos, 9, 13. 32, 41, e 26, 10. 18, e o tornaremos a ver nos capítulos oitavo, duodécimo e décimo quinto desta mesma Epístola, que êste nome de Santos era, na primitiva Igreja, um nome comum a todos os fieis. E isto não porque todos fossem Santos, mas porque tanto na igreja Universal, como na igreja Particular, são os Santos os melhores e mais principais membros dela, até para a sua abominação. — Éstio."
     },
     "fn1_4": {
       "rotulo": "PORQUANTO DEPOIS DE TEREM RECONHECIDO A DEUS",
-      "texto": "Dá o Apóstolo a razão de serem inescusáveis os filósofos gentios. E a razão é, porque tendo conhecido pelo lume do entendimento, que um só Deus era o Criador conservador do mundo, não o glorificaram, nem lhe deram graças, como o Criador e conservador, antes o culto de reconhecimento, e de sujeição, que deviam tributar a êste Deus, e que deviam ensinar ao povo ignorante, êles o tributaram aos ídolos, e ensinaram o povo a que lho tributasse. Erradamente se pretende concluir daqui contra as imagens, pois o Apóstolo refere-se aos ídolos do paganismo."
+      "texto": "Dá o Apóstolo a razão de serem inescusáveis os filosofos gentios. E a razão é, porque tendo conhecido pelo lume do entendimento, que um só Deus era o Criador conservador do mundo, não o glorificaram, nem lhe deram graças, como o Criador e conservador, antes o culto de reconhecimento, e de sujeição, que deviam tributar a êste Deus, e que deviam ensinar ao povo ignorante, êles o tributaram aos ídolos, e ensinaram o povo a que lho tributasse. Erradamente se pretende concluir daqui contra as imagens, pois o Apóstolo refere-se aos ídolos do paganismo."
     }
   }
 }

@@ -1,11 +1,10 @@
 {
   "num": 16,
-  "sumario": "Recomenda o Apóstolo aos romanos algumas pessoas, que têm servido bem a Igreja. Éle os manda saudar da sua parte. Exorta-os a fugirem dos autores do cisma e do êrro. Diz que êstes são uns homens interesseiros, hipócritas, enganadores. Quer que os fiéis sejam símplices e prudentes. Manda-lhes recados da parte dos que estão com êle. Acaba louvando a Deus.",
+  "sumario": "Recomenda o Apóstolo aos romanos algumas pessoas, que têm servido bem a Igreja. Êle os manda saudar da sua parte. Exorta-os a fugirem dos autores do cisma e do êrro. Diz que êstes são uns homens interesseiros, hipócritas, enganadores. Quer que os fieis sejam símplices e prudentes. Manda-lhes recados da parte dos que estão com êle. Acaba louvando a Deus.",
   "versiculos": [
     {
       "n": 1,
-      "texto": "Recomendo-vos pois a nossa irmã Febe, que está no serviço da Igreja de Cencris.",
-      "nota": "fn16_1"
+      "texto": "Recomendo-vos pois a nossa irmã Febe, que está no serviço da Igreja de Cencris. <sup data-nota=\"fn16_1\">(1)</sup>"
     },
     {
       "n": 2,
@@ -13,8 +12,7 @@
     },
     {
       "n": 3,
-      "texto": "Saudai a Prisca, e a Áquila, que trabalharam comigo em Jesus Cristo.",
-      "nota": "fn16_2"
+      "texto": "Saudai a Prisca, e a Áquila, que trabalharam comigo em Jesus Cristo. <sup data-nota=\"fn16_2\">(2)</sup>"
     },
     {
       "n": 4,
@@ -22,8 +20,7 @@
     },
     {
       "n": 5,
-      "texto": "E do mesmo modo a Igreja que está em sua casa. Saudai ao meu querido Epéneto, que é as primícias da Ásia em Cristo.",
-      "nota": "fn16_3"
+      "texto": "E do mesmo modo a Igreja que está em sua casa. Saudai ao meu querido Epéneto, que é as primícias da Ásia em Cristo. <sup data-nota=\"fn16_3\">(3)</sup>"
     },
     {
       "n": 6,
@@ -47,17 +44,15 @@
     },
     {
       "n": 11,
-      "texto": "Saudai aquêles que são da casa de Aristóbulo. Saudai a Herodião, meu parente. Saudai aos que são da família de Narciso, que estão no Senhor.",
-      "nota": "fn16_4"
+      "texto": "Saudai aqueles que são da casa de Aristóbulo. Saudai a Herodião, meu parente. Saudai aos que são da família de Narciso, que estão no Senhor. <sup data-nota=\"fn16_4\">(4)</sup>"
     },
     {
       "n": 12,
-      "texto": "Saudai a Trifena, e a Trifosa, que trabalham no Senhor. Saudai a nossa muito amada Pérsida, que trabalhou muito no Senhor."
+      "texto": "Saudai a Trifena, e a Trifosa, que trabalham no Senhor. Saudai a nossa muito amada Persida, que trabalhou muito no Senhor."
     },
     {
       "n": 13,
-      "texto": "Saudai a Rufo, escolhido no Senhor, e a sua mãe, e minha.",
-      "nota": "fn16_5"
+      "texto": "Saudai a Rufo, escolhido no Senhor, e a sua mãe, e minha. <sup data-nota=\"fn16_5\">(5)</sup>"
     },
     {
       "n": 14,
@@ -69,11 +64,11 @@
     },
     {
       "n": 16,
-      "texto": "Saudai-vos uns aos outros em ósculo santo. Tôdas as Igrejas de Cristo vos saúdam."
+      "texto": "Saudai-vos uns aos outros em ósculo santo. Tôdas as Igrejas de Cristo vos saudam."
     },
     {
       "n": 17,
-      "texto": "Rogo-vos, porém, irmãos, que não percais de vista aquêles que causam dissensões, e escândalos contra a doutrina que vós tendes aprendido, e apartai-vos dêles."
+      "texto": "Rogo-vos, porém, irmãos, que não percais de vista aqueles que causam dissensões, e escândalos contra a doutrina que vós tendes aprendido, e apartai-vos dêles."
     },
     {
       "n": 18,
@@ -81,28 +76,27 @@
     },
     {
       "n": 19,
-      "texto": "Porquanto a vossa obediência tem-se feito por tôda a parte notória. Pelo que eu me alegro em vós. Mas quero que vós sejais sábios no bem: e símplices no mal."
+      "texto": "Porquanto a vossa obediência tem-se feito por tôda a parte notória. Pelo que eu me alegro em vós. Mas quero que vós sejais sábios no bem e símplices no mal."
     },
     {
       "n": 20,
-      "texto": "E o Deus de paz esmague logo a Satanaz debaixo de vossos pés. A graça de nosso Senhor Jesus Cristo seja convosco."
+      "texto": "E o Deus de paz esmague logo a satanaz debaixo de vossos pés. A graça de nosso Senhor Jesus Cristo seja convosco."
     },
     {
       "n": 21,
-      "texto": "Saúda-vos Timóteo, meu coadjutor, e Lúcio, e Jason, e Sosípatro, meus parentes."
+      "texto": "Sauda-vos Timóteo, meu coadjutor, e Lúcio, e Jason, e Sosípatro, meus parentes."
     },
     {
       "n": 22,
-      "texto": "Eu, Tércio, que escrevi esta carta vos saúdo no Senhor.",
-      "nota": "fn16_6"
+      "texto": "Eu, Tércio, que escrevi esta carta vos saudo no Senhor. <sup data-nota=\"fn16_6\">(6)</sup>"
     },
     {
       "n": 23,
-      "texto": "Saúda-vos Caio, meu hospedeiro, e tôda a Igreja. Como também Erasto, tesoureiro da cidade, e Quarto, irmão."
+      "texto": "Sauda-vos Caio, meu hospedeiro, e tôda a Igreja. Como também Erasto, tesoureiro da cidade, e Quarto, irmão."
     },
     {
       "n": 24,
-      "texto": "A graça de nosso Senhor Jesus Cristo seja com todos vós. Amém."
+      "texto": "A graça de nosso Senhor Jesus Cristo seja com todos vós, Amem."
     },
     {
       "n": 25,
@@ -110,12 +104,11 @@
     },
     {
       "n": 26,
-      "texto": "(O qual agora foi patenteado pelas Escrituras dos profetas segundo o mandamento do eterno Deus, para se dar obediência à fé) entre tôdas as gentes já sabido.",
-      "nota": "fn16_7"
+      "texto": "(O qual agora foi patenteado pelas Escrituras dos profetas segundo o mandamento do eterno Deus, para se dar obediência à fé) entre tôdas as gentes já sabido. <sup data-nota=\"fn16_7\">(7)</sup>"
     },
     {
       "n": 27,
-      "texto": "A Deus que só é sábio, a êle por meio de Jesus Cristo seja tributada honra e glória por todos os séculos dos séculos. Amém."
+      "texto": "A Deus que só é sábio, a êle por meio de Jesus Cristo seja tributada honra e glória por todos os séculos dos séculos. Amem."
     }
   ],
   "notas": {
@@ -125,27 +118,41 @@
     },
     "fn16_2": {
       "rotulo": "A PRISCA E A ÁQUILA",
-      "texto": "São os dois consortes de que se fêz menção no capítulo dezoito dos Atos dos Apóstolos, onde à mulher se chama por nome diminutivo Priscila, como aqui também a nomeia S. João Crisóstomo."
+      "texto": "São os dois consortes de que se fez menção no capítulo dezoito dos Atos dos Apóstolos, onde à mulher se chama por nome diminutivo Priscila, como aqui também a nomeia S. João Crisóstomo."
     },
     "fn16_3": {
       "rotulo": "QUE É AS PRIMÍCIAS",
-      "texto": "Isto é, que foi o primeiro que abraçou a Fé de Jesus Cristo. - Sacy."
+      "texto": "Isto é, que foi o primeiro que abraçou a Fé de Jesus Cristo. — Sacy."
     },
     "fn16_4": {
       "rotulo": "QUE ESTÃO NO SENHOR",
-      "texto": "Isto é, que crêem no Senhor como Cristãos. Porque talvez nem todos o eram na família de Narciso. - Éstio."
+      "texto": "Isto é, que crêem no Senhor como Cristãos. Porque talvez nem todos o eram na família de Narciso. — Estio."
     },
     "fn16_5": {
       "rotulo": "E MINHA",
-      "texto": "A quem respeito e amo como a minha mesma mãe ou como se fôra minha mãe. Rufo era naturalmente filho do irmão Cireneu."
+      "texto": "A quem respeito e amo como a minha mesma mãe ou como se fôra minha [m]ãe. Rufo era naturalmente filho do irmão Cireneu.",
+      "correcoes": [
+        {
+          "imagem": "/edicoes/figueiredo/romanos/16-13-nota-mae.png",
+          "descricao": "As três linhas da nota (5) mostram as duas ocorrências de «mãe».",
+          "local": "Figueiredo 1950, volume XI, página 379, Romanos 16:13.",
+          "explicacao": "A primeira ocorrência de «mãe» está íntegra na mesma linha.",
+          "sugestao": "m",
+          "fonte": {
+            "titulo": "Volume XI, p. 379, nota (5) a Rm 16:13.",
+            "url": "/edicoes/figueiredo/romanos/16.pdf#page=3"
+          },
+          "pdf": "/edicoes/figueiredo/romanos/16.pdf#page=3"
+        }
+      ]
     },
     "fn16_6": {
       "rotulo": "EU TÉRCIO QUE ESCREVI ESTA CARTA",
-      "texto": "Entende-se ditando-a Paulo, por cuja vontade também é que Tércio se meteu a saudar os romanos. Pelo que não são menos divinas estas palavras do que as outras do Apóstolo. - Éstio. Tércio era um secretário."
+      "texto": "Entende-se ditando-a Paulo, por cuja vontade também é que Tércio se meteu a saudar os romanos. Pelo que não são menos divinas estas palavras do que as outras do Apóstolo. — Éstio. Tércio era um secretário."
     },
     "fn16_7": {
       "rotulo": "PELAS ESCRITURAS DOS PROFETAS",
-      "texto": "Éste meio era confrontar com as profecias do Velho Testamento o que sucedia na Igreja, e por esta confrontação fazer patente, que em Jesus Cristo se verificava palpàvelmente o que do futuro Messias tinham vaticinado tantos séculos antes um Moisés, um Davi, um Jeremias, e assim os demais profetas. Esta demonstração da divindade de Jesus Cristo, da verdade da lei evangélica pelos profetas, mais ainda que a dos milagres, era a demonstração de que ordinàriamente se valiam os Apóstolos quando pregavam aos judeus, como da mais concludente para os convencer. Isto se mostra: 1.º dos Sermões, que de S. Pedro e S. Paulo, descreve S. Lucas nos Atos dos Apóstolos, cap. 2, cap. 3 e cap. 13, e do que êle no capítulo 28, versículo 23, afirma do mesmo S. Paulo, pregando em Roma de Jesus pela lei de Moisés e pelos profetas, desde manhã até à tarde. Mostra-se 2.º do que no presente lugar escreve S. Paulo, quando aos oráculos dos profetas, explicados por êle e pelos demais Apóstolos, atribui principalmente a revelação do mistério até ali oculto. Mostra-se 3.º de que S. Pedro na sua segunda epístola, cap. 1, alegando o insigne milagre da transfiguração e da voz ouvida do Céu, não deixa de produzir, como mais firme, a palavra dos profetas."
+      "texto": "Êste meio era confrontar com as profecias do Velho Testamento o que sucedia na Igreja, e por esta confrontação fazer patente, que em Jesus Cristo se verificava palpàvelmente o que do futuro Messias tinham vaticinado tantos séculos antes um Moisés, um Davi, um Jeremias, e assim os demais profetas. Esta demonstração da divindade de Jesus Cristo, da verdade da lei evangélica pelos profetas, mais ainda que a dos milagres, era a demonstração de que ordinàriamente se valiam os Apóstolos quando pregavam aos judeus, como da mais concludente para os convencer. Isto se mostra: 1.º dos Sermões, que de S. Pedro e S. Paulo, descreve S. Lucas nos Atos dos Apostolos, cap. 2, cap. 3 e cap. 13, e do que êle no capítulo 28, versículo 23, afirma do mesmo S. Paulo, pregando em Roma de Jesus pela lei de Moisés e pelos profetas, desde manhã até à tarde. Mostra-se 2.º do que no presente lugar escreve S. Paulo, quando aos oráculos dos profetas, explicados por êle e pelos demais Apóstolos, atribui principalmente a revelação do misterio até ali oculto. Mostra-se 3.º de que S. Pedro na sua segunda epístola, cap. 1, alegando o insigne milagre da transfiguração e da voz ouvida do Céu, não deixa de produzir, como mais firme, a palavra dos profetas."
     }
   }
 }

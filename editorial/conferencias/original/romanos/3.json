@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "nt-03.pdf",
+      "paginas": [
+        304,
+        317
+      ],
+      "sha256": "318a988777049017a59f6016a01a016dcd874e9aa5bfca77769bb8b3c47ba7c0"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Que tem pois de mais o Judeo?"
+  },
+  "ultimo": {
+    "versiculo": 31,
+    "trecho": "antes estabelecemos a mesma Lei."
+  },
+  "recorte_sha256": "64e51e86215269c4b133d07a765003d3126de47ecf3357cd32e1fab8da98af0e",
+  "observacao": "Tomo III (Lisboa, 1801), pp. impressas 274–287. A primeira página também encerra o capítulo anterior. O sumário está no verso da folha do fim de II, antes do início do versículo 1 na p. 275. Nove chamadas e dois textos à margem conferidos. Na p. 274, duas letras do sumário têm falhas de tinta. A fotografia registra a perda e a p. XIII do índice fundamenta as leituras conjecturais «peccad[o]res» e «ning[u]em». A nota (g) ocupa as pp. 282–284 e a (h) as pp. 285–287.",
+  "ocr_sha256": "30fc8aff0028ec2944e1649ea4e7c0d3b911e94d2cd32714216ab98552f48107"
+}

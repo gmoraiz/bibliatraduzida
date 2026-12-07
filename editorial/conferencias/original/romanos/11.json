@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "nt-03.pdf",
+      "paginas": [
+        399,
+        408
+      ],
+      "sha256": "318a988777049017a59f6016a01a016dcd874e9aa5bfca77769bb8b3c47ba7c0"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Digo pois agora"
+  },
+  "ultimo": {
+    "versiculo": 36,
+    "trecho": "por todos os seculos. Amen."
+  },
+  "recorte_sha256": "43a1afeb7716bd8472e94f54f7abaa2f14668c5f5fc5a0d2249196e828d6a4cd",
+  "observacao": "Tomo III (Lisboa, 1801), pp. impressas 373–328 [382]. A primeira página também encerra o capítulo anterior. A última página também inicia o capítulo seguinte. As duas leituras abrangeram as doze notas e as quatro remissões marginais. Em 11:16 o texto traz «riz», e a nota (d), «raz o Grego». Na p. 373 falta parte da primeira vogal de «P[o]vo» em 11:1. Na página seguinte, 11:2 repete «Não rejeitou Deos o seu Povo».",
+  "ocr_sha256": "92a6e44cf422dfa66bf4f388f7ec2d8353a8ccbeed2da0d5ec5270dd7f25e244"
+}

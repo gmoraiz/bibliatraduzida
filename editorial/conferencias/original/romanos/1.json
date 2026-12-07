@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "nt-03.pdf",
+      "paginas": [
+        282,
+        296
+      ],
+      "sha256": "318a988777049017a59f6016a01a016dcd874e9aa5bfca77769bb8b3c47ba7c0"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Paulo, servo de Jesu Christo"
+  },
+  "ultimo": {
+    "versiculo": 32,
+    "trecho": "os que consentem aos que as fazem."
+  },
+  "recorte_sha256": "322db8e05b8144576de1b89f66be93875ac41fc20ab00bf88e6a4dfdc6f55c1f",
+  "observacao": "Tomo III (Lisboa, 1801), pp. impressas 252–266. A nota (t) de 1:32 acaba no alto do espaço dos rodapés da p. 267, física 297, com «Santo Thomas». A letra de «peccad[o]s» no sumário é conjectural. A fotografia do impresso está na nota editorial. A referência a Habacuc pertence à margem de 1:17.",
+  "ocr_sha256": "59454878b74453bab417fa7d5c0b8a265dd47c70647be315764cd6e8e09cb835"
+}

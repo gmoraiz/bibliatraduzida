@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-11.pdf",
+      "paginas": [
+        351,
+        356
+      ],
+      "sha256": "e5df3481d8f4a65acb5ae136b424fdef0505395d7c046b94c5009c7094331bba"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Eu digo a verdade em Cristo"
+  },
+  "ultimo": {
+    "versiculo": 33,
+    "trecho": "não será confundido."
+  },
+  "recorte_sha256": "310d5b8f0aabe5be1a7f26fe6bf433c664bf9a91e0584766083d1258f62b08c7",
+  "observacao": "A p. 351 contém também o fim do capítulo 8.",
+  "ocr_sha256": "1900d87d100bb558706ffd01de00420335bf2f434fcbdfb740ae31a3533a1362"
+}

@@ -1,6 +1,6 @@
 {
   "num": 15,
-  "sumario": "Devemos a exemplo de Jesus Cristo comprazer ao próximo, e não a nós mesmos. Tôda a Escritura é para nossa instrução. Exorta Paulo os romanos à unidade do espírito. Jesus Cristo dado aos judeus, como prometido, e descoberto aos gentios por graça. Progresso do Evangelho por meio de Paulo. Éle espera ir a Roma e vir depois a Espanha. Encomenda a sua viagem às orações dos romanos.",
+  "sumario": "Devemos a exemplo de Jesus Cristo comprazer ao próximo, e não a nós mesmos. Tôda a Escritura é para nossa instrução. Exorta Paulo os romanos à unidade do espírito. Jesus Cristo dado aos judeus, como prometido, e descoberto aos gentios por graça. Progresso do Evangelho por meio de Paulo. Êle espera ir a Roma e vir depois a Espanha. Encomenda a sua viagem às orações dos romanos.",
   "versiculos": [
     {
       "n": 1,
@@ -12,7 +12,7 @@
     },
     {
       "n": 3,
-      "texto": "Porque Cristo nenhum respeito se guardou a si mesmo, antes como está escrito: Os impropérios dos que te ultrajavam, caíram sôbre mim."
+      "texto": "Porque Cristo nenhum respeito se guardou a si mesmo, antes como está escrito: Os impropérios dos que se ultrajavam, cairam sôbre mim."
     },
     {
       "n": 4,
@@ -32,8 +32,7 @@
     },
     {
       "n": 8,
-      "texto": "Digo pois que Jesus Cristo foi ministro da circuncisão, pela verdade de Deus, para confirmar as promessas dos pais:",
-      "nota": "fn15_1"
+      "texto": "Digo pois que Jesus Cristo foi ministro da circuncisão, pela verdade de Deus, para confirmar as promessas dos pais: <sup data-nota=\"fn15_1\">(1)</sup>"
     },
     {
       "n": 9,
@@ -81,15 +80,15 @@
     },
     {
       "n": 20,
-      "texto": "E assim tenho anunciado êste Evangelho não onde se havia feito já menção de Cristo, por não edificar sôbre fundamento de outro: Mas como está escrito."
+      "texto": "E assim tenho anunciado êste Evangelho, não onde se havia feito já menção de Cristo, por não edificar sôbre fundamento de outro: Mas como está escrito."
     },
     {
       "n": 21,
-      "texto": "Aquêles a quem não foi pregado dêle, verão: E os que não ouviram, entenderão."
+      "texto": "Aqueles a quem não foi pregado dêle, verão: E os que não ouviram, entenderão."
     },
     {
       "n": 22,
-      "texto": "Por cuja causa eu até me havia embaraçado muitas vêzes para vos ir ver, e tenho sido embaraçado até aqui."
+      "texto": "Por cuja causa eu até me havia embargado muitas vezes para vos ir ver, e tenho sido embaraçado até aqui."
     },
     {
       "n": 23,
@@ -97,13 +96,11 @@
     },
     {
       "n": 24,
-      "texto": "Quando me puser a caminho para Espanha, espero que de passagem vos verei, e que por vós seja encaminhado lá, depois de haver gozado primeiro algum tanto da vossa companhia.",
-      "nota": "fn15_2"
+      "texto": "Quando me puser a caminho para Espanha, espero que de passagem vos verei, e que por vós seja encaminhado lá, depois de haver gozado primeiro algum tanto da vossa companhia. <sup data-nota=\"fn15_2\">(2)</sup>"
     },
     {
       "n": 25,
-      "texto": "Mas agora estou de partida para Jerusalém em serviço dos santos.",
-      "nota": "fn15_3"
+      "texto": "Mas agora estou de partida para Jerusalém em serviço dos santos. <sup data-nota=\"fn15_3\">(3)</sup>"
     },
     {
       "n": 26,
@@ -115,7 +112,7 @@
     },
     {
       "n": 28,
-      "texto": "Quando houver eu pois cumprido isto e lhes tiver feito entrega dêste fruto: Irei a Espanha passando por onde vós aí estais."
+      "texto": "Quando houver eu pois cumprido isto, e lhes tiver feito entrega dêste fruto: Irei a Espanha passando por onde vós aí estais."
     },
     {
       "n": 29,
@@ -135,7 +132,7 @@
     },
     {
       "n": 33,
-      "texto": "Enfim o Deus de paz seja com todos vós. Amém."
+      "texto": "Enfim o Deus de paz seja com todos vós. Amem."
     }
   ],
   "notas": {
@@ -145,7 +142,7 @@
     },
     "fn15_2": {
       "rotulo": "QUANDO ME PUSER A CAMINHO PARA ESPANHA",
-      "texto": "Grande glória para esta nossa península, ter sido o principal objeto da viagem que o grande Paulo, Doutor das Gentes, determinava fazer a estas partes, quando de Corinto escrevia esta carta aos Romanos. Se Deus lhe cumpriu os desejos que tinha de nos aproveitar, se com efeito veio o grande Apóstolo a Espanha, é ponto que, falando ingènuamente, se não pode decidir, nem por êste nem pelo outro lugar do verso 28."
+      "texto": "Grande glória para esta nossa península, ter sido o principal objeto da viagem que o grande Paulo, Doutor das Gentes, determinava fazer a estas partes, quando de Corinto escrevia esta carta aos Romanos. Se Deus lhe cumpriu os desejos que tinha de nos aproveitar, se com efeito veio o grande Apóstolo a Espanha, é ponto que, falando ingenuamente, se não pode decidir, nem por êste nem pelo outro lugar do verso 28."
     },
     "fn15_3": {
       "rotulo": "DOS SANTOS",

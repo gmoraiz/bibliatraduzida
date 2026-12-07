@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-11.pdf",
+      "paginas": [
+        364,
+        366
+      ],
+      "sha256": "e5df3481d8f4a65acb5ae136b424fdef0505395d7c046b94c5009c7094331bba"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Assim que pela misericórdia de Deus"
+  },
+  "ultimo": {
+    "versiculo": 21,
+    "trecho": "com o bem. (2)"
+  },
+  "recorte_sha256": "b741bdbf0137fe0c0633d0a73c975e8f5bb93ef06d3f828971c0e9173202c0f6",
+  "observacao": "A p. 364 contém também o fim do capítulo 11. Na p. 364, a segunda ocorrência de «memb[r]os» em 12:4 perdeu parte de uma letra. A primeira está íntegra na mesma linha. Na p. 365, 12:5 traz «mui[to]s» e «mem[bro]s». O versículo anterior preserva as duas palavras completas.",
+  "ocr_sha256": "c48b3b701d2197f243699b60fd8b5afe09f3ac73813a5820feecc7d66258495e"
+}

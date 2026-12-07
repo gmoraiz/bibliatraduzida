@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "nt-03.pdf",
+      "paginas": [
+        428,
+        435
+      ],
+      "sha256": "318a988777049017a59f6016a01a016dcd874e9aa5bfca77769bb8b3c47ba7c0"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Por tanto nós"
+  },
+  "ultimo": {
+    "versiculo": 33,
+    "trecho": "com todos vós. Amen."
+  },
+  "recorte_sha256": "3e20f28161e81193ba22d98a7d41ab9a09f41612002e74e1d91ce9862eab07ac",
+  "observacao": "Tomo III (Lisboa, 1801), pp. impressas 402–409. A última página também inicia o capítulo seguinte. Duas leituras dos 33 versículos, dos dois rodapés (a) e (b) e das quatro referências marginais. A p. 407 traz a continuação do rodapé (b) de 15:24. Em 15:26, o tipo de «C[o]llecta» deixou apenas parte do contorno. A fotografia acompanha a conjectura.",
+  "ocr_sha256": "dea193cf974567cca19f111cea0109a175a1878ab42b5d033af70dbe5326dbc0"
+}
