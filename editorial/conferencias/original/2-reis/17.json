@@ -11,12 +11,13 @@
   ],
   "primeiro": {
     "versiculo": 1,
-    "trecho": "No anno duodecimo"
+    "trecho": "(a) No anno duodecimo"
   },
   "ultimo": {
     "versiculo": 41,
     "trecho": "o que fizerão seus pais."
   },
   "recorte_sha256": "e03392bc3486c4bd993bd84d19fa26352ea1cd0897807aa47bcd85c484d95db3",
-  "observacao": "A abertura tem chamada (a) e data marginal. A página 357 encerra o v. 41 e também abre o capítulo 18."
+  "observacao": "A abertura tem chamada (a) e data marginal. A página 357 encerra o v. 41 e também abre o capítulo 18.",
+  "ocr_sha256": "e0b27ca8b036ff7b4f6ca987757634f647b3bcd07ed50b553fe78df4757b7742"
 }

@@ -25,7 +25,7 @@ Os 155 versículos latinos de Efésios coincidem com o Wikisource, consideradas 
 
 Em Hebreus, as duas edições portuguesas têm introdução, 13 capítulos e 303 versículos conferidos. Na original, o capítulo 11 recuperou o título e os versículos iniciais. Em 1950, a continuação do rodapé de 11:39 nas pp. 254–255 está vinculada ao capítulo 11. A revisão humana confirmou as oito passagens com letras danificadas nas duas edições. Os cartões conservam as fotografias das linhas. [Edição de 1950](pendencias/1950-hebreus-livro-ocr.md) · [PDFs da original](pendencias/original-hebreus-livro-recortes.md) · [Revisão da original](pendencias/original-hebreus-livro-ocr.md) · [Divergência no inglês em 13:25](pendencias/douay-rheims-hebreus-13-25-navegacao.md)
 
-Em 2 Reis, os 25 capítulos têm transcrição conferida em 1950 e recorte conferido na original. O PDF original do capítulo 4, antes de 2 Samuel, foi substituído. Os quatro primeiros capítulos da original também têm transcrição conferida. Em 1950, o final de 14 segue o exemplar digital e a nota de 3:4 apresenta uma vírgula conjectural. [Recortes da original](pendencias/original-2-reis-livro-recortes.md) · [OCR da original](pendencias/original-2-reis-livro-ocr.md) · [Sinal na nota de 3:4](pendencias/1950-2-reis-3-nota-1-linha-27.md) · [Final do capítulo 14](pendencias/1950-2-reis-14-final.md)
+Em 2 Reis, os 25 capítulos têm recorte e transcrição conferidos nas duas edições portuguesas. A original tem 719 versículos e 179 rodapés. O PDF original do capítulo 4, antes de 2 Samuel, foi substituído. O capítulo 14 termina no v. 29 na original e no v. 28 no exemplar digital de 1950. A nota de 3:4 de 1950 apresenta uma vírgula conjectural. [Recortes da original](pendencias/original-2-reis-livro-recortes.md) · [OCR da original](pendencias/original-2-reis-livro-ocr.md) · [Sinal na nota de 3:4](pendencias/1950-2-reis-3-nota-1-linha-27.md) · [Final do capítulo 14](pendencias/1950-2-reis-14-final.md)
 
 Os 719 versículos de 2 Reis em inglês e os 719 em latim foram cotejados com as respectivas edições do Wikisource. Em 25:30 da Douay-Rheims, foram removidos dois títulos de navegação depois do ponto final de “his life.”. Texto, numeração, notas e âncoras dos 25 capítulos de cada edição coincidem com as fontes após a correção. [Douay-Rheims, revisão 14693588](https://en.wikisource.org/w/index.php?title=Bible_(Douay-Rheims,_Challoner)/4_Kings&oldid=14693588#Chapter_25) · [Vulgata, revisão 147296](https://la.wikisource.org/w/index.php?title=Vulgata_Clementina/Liber_IV_Regum&oldid=147296#Caput_25)
 
@@ -37,13 +37,7 @@ Na Vulgata, os 2.527 versículos foram cotejados. A numeração foi corrigida no
 
 ## Recortes pendentes
 
-Os 12 volumes de 1950 e os 23 tomos da original estão disponíveis localmente. A tabela identifica os capítulos que precisam de um novo PDF. Cada cartão pede a conferência dos limites e das páginas no exemplar antes de aceitar o recorte.
-
-| Edição | Livro | Capítulos a recortar | Quantidade |
-| --- | --- | --- | ---: |
-| Original | 2 Samuel | [1–24](pendencias/original-2-samuel-livro-ocr.md) | 24 |
-| Original | 1 Crônicas | [1–29](pendencias/original-1-cronicas-livro-recortes.md) | 29 |
-| Original | 2 Crônicas | [1–36](pendencias/original-2-cronicas-livro-recortes.md) | 36 |
+Os 1.334 capítulos previstos nos 73 livros têm PDF nas duas edições portuguesas, contando os fac-símiles publicados e os recortes em `material/extracoes/`. Os três livros que ainda constavam nesta lista já têm os recortes conferidos. [2 Samuel](pendencias/original-2-samuel-livro-ocr.md) · [1 Crônicas](pendencias/original-1-cronicas-livro-recortes.md) · [2 Crônicas](pendencias/original-2-cronicas-livro-recortes.md)
 
 ## OCR pendente nos PDFs existentes
 
@@ -62,11 +56,11 @@ Na original, a liberação é por capítulo. Com o recorte e o OCR integral de 1
 | Juízes | [1–21](pendencias/ocr-juizes-duas-edicoes.md) | [1–21](pendencias/ocr-juizes-duas-edicoes.md) |
 | Rute | [1–4](pendencias/ocr-rute-duas-edicoes.md) | [1–4](pendencias/ocr-rute-duas-edicoes.md) |
 | 1 Samuel | [Concluído](pendencias/1950-1-samuel-livro-ocr.md) | [Concluído](pendencias/original-1-samuel-livro-ocr.md) |
-| 2 Samuel | [1–24](pendencias/1950-2-samuel-livro-ocr.md) | [Após o recorte](pendencias/original-2-samuel-livro-ocr.md) |
+| 2 Samuel | [Concluído](pendencias/1950-2-samuel-livro-ocr.md) | [Concluído](pendencias/original-2-samuel-livro-ocr.md) |
 | 1 Reis | [1–22](pendencias/ocr-1-reis-duas-edicoes.md) | [1–22](pendencias/ocr-1-reis-duas-edicoes.md) |
-| 2 Reis | [Concluído](pendencias/1950-2-reis-livro-ocr.md) | [5–25](pendencias/original-2-reis-livro-ocr.md) |
-| 1 Crônicas | [1–29](pendencias/1950-1-cronicas-livro-ocr.md) | [Após o recorte](pendencias/original-1-cronicas-livro-ocr.md) |
-| 2 Crônicas | [1–36](pendencias/1950-2-cronicas-livro-ocr.md) | [Após o recorte](pendencias/original-2-cronicas-livro-ocr.md) |
+| 2 Reis | [Concluído](pendencias/1950-2-reis-livro-ocr.md) | [Concluído](pendencias/original-2-reis-livro-ocr.md) |
+| 1 Crônicas | [Concluído](pendencias/1950-1-cronicas-livro-ocr.md) | [Concluído](pendencias/original-1-cronicas-livro-ocr.md) |
+| 2 Crônicas | [Concluído](pendencias/1950-2-cronicas-livro-ocr.md) | [Concluído](pendencias/original-2-cronicas-livro-ocr.md) |
 | Esdras | [Concluído](pendencias/1950-esdras-livro-ocr.md) | [Concluído](pendencias/original-esdras-livro-ocr.md) |
 | Neemias | [1–13](pendencias/ocr-neemias-duas-edicoes.md) | [1–13](pendencias/ocr-neemias-duas-edicoes.md) |
 | Tobias | [1–14](pendencias/ocr-tobias-duas-edicoes.md) | [1–14](pendencias/ocr-tobias-duas-edicoes.md) |

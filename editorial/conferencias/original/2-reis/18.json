@@ -15,8 +15,9 @@
   },
   "ultimo": {
     "versiculo": 37,
-    "trecho": "lhe referirão as palavras de Rábsaces."
+    "trecho": "lhe referírão as palavras de Rábsaces."
   },
   "recorte_sha256": "71f62c75b8c1b290336ba38c340161d085f45880ad744ab08883aed01ddf6866",
-  "observacao": "A página 357 é compartilhada com o capítulo 17. A nota (h) de 18:37 está no pé da última página."
+  "observacao": "A página 357 é compartilhada com o capítulo 17. A nota (h) de 18:37 está no pé da última página.",
+  "ocr_sha256": "57a9ba0918da78bfc4639412cf79d1e5e52d29cfadb806a6173218b874f57842"
 }

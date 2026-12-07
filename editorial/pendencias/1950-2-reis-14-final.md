@@ -14,3 +14,5 @@ O sumário de 14 anuncia a morte de Jeroboão e a sucessão de Zacarias. Na Vulg
 ## Resolução
 
 O responsável editorial aceitou as páginas 358–361 como o capítulo completo na edição digital disponível. Preservam-se os 28 versículos e a nota (6) até a última vírgula. O PDF omite a sucessão anunciada no sumário e a continuação do rodapé. Só o cotejo das páginas 361–362 de um volume físico poderá estabelecer se a omissão também ocorre no impresso.
+
+Na original, a página impressa 309 do tomo VI traz o v. 29 e o final da nota (k) de 14:28. O rodapé trata de Damasco e Emath. Em 1950, a nota (6) está em 14:27 e trata de Jeroboão. A original documenta a diferença entre as edições. A confirmação material das páginas 361–362 de 1950 continua em aberto. [Fac-símile da original](../../edicoes/figueiredo-original/2-reis/14.pdf#page=8) · [Transcrição](../../edicoes/figueiredo-original/2-reis/14.json)
