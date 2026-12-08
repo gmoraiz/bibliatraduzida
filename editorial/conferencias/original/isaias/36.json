@@ -18,5 +18,6 @@
     "trecho": "as palavras de Rabsaces."
   },
   "recorte_sha256": "b0a3c5d7568652fc04712e616da2646cf07aebe013d8a9d171c33f90878c22ca",
-  "observacao": "Páginas físicas 297–303 do tomo XIII. Numeração impressa inicial 259, final 265. Recorte refeito a partir do título impresso e do último versículo completo."
+  "observacao": "Páginas físicas 297–303 do tomo XIII. Numeração impressa inicial 259, final 265. A página física 302, entre as impressas 263 e 265, traz o número 164. O texto continua de 36:17 a 36:22 nessa folha. A data de 36:1 está na margem da p. 259. Recorte refeito a partir do título impresso e do último versículo completo.",
+  "ocr_sha256": "0f96471459abf7284aed0eb3695e597043b2001a597aaba3269ab5ac8d2950ec"
 }

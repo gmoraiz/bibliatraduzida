@@ -15,8 +15,9 @@
   },
   "ultimo": {
     "versiculo": 17,
-    "trecho": "de geração em geração habitarão nella."
+    "trecho": "de geração em geração habitaráõ nella."
   },
   "recorte_sha256": "0373f66aa469f753feb52db3df54709982bc0e7a15af86f1ac2274d8c0a6811c",
-  "observacao": "Páginas físicas 284–292 do tomo XIII. Numeração impressa inicial 246, final 254. Recorte refeito a partir do título impresso e do último versículo completo."
+  "observacao": "Páginas físicas 284–292 do tomo XIII. Numeração impressa inicial 246, final 254. Recorte refeito a partir do título impresso e do último versículo completo.",
+  "ocr_sha256": "2299d147fc0c55669af1dbce8660030ce9309a2a430ab7a67b2184d15d3318db"
 }

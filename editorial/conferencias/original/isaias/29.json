@@ -15,8 +15,9 @@
   },
   "ultimo": {
     "versiculo": 24,
-    "trecho": "aprenderão a Lei."
+    "trecho": "aprenderáõ a Lei."
   },
   "recorte_sha256": "aa4047a4c7a9f043c2962c87e45b64d29b4414e63e6ac745ba4d9ec1c837f2d2",
-  "observacao": "Páginas físicas 245–253 do tomo XIII. Numeração impressa inicial 207, final 215."
+  "observacao": "Páginas físicas 245–253 do tomo XIII. Numeração impressa inicial 207, final 215.",
+  "ocr_sha256": "18989e52fa7f745ebcca5785e92f720a9e781e6f6ce6943eca477ded0379b90e"
 }
