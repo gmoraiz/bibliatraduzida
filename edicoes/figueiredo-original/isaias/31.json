@@ -1,0 +1,68 @@
+{
+  "num": 31,
+  "sumario": "<em>Continua o mesmo assumpto do Capitulo passado.</em>",
+  "versiculos": [
+    {
+      "n": 1,
+      "texto": "Ai dos que descem ao Egypto a buscar soccorro, esperando nos cavallos, e tendo confiança nas quadrigas, porque são muitas: e nos cavalleiros, porque são mui valentes em extremo: e não confiárão no Santo d’Israel, nem buscárão ao Senhor."
+    },
+    {
+      "n": 2,
+      "texto": "Elle mesmo porém sendo sabio <sup data-nota=\"fn31_a\"><em>(a)</em></sup> fez vir o mal, e não deixou de cumprir as suas palavras: e levantar-se-ha contra a casa dos pessimos, e contra o auxilio dos que obrão a iniquidade."
+    },
+    {
+      "n": 3,
+      "texto": "<sup data-nota=\"fn31_b\"><em>(b)</em></sup> O Egypto he hum homem, e não hum Deos: e os seus cavallos são carne, e não espirito: e o Senhor estenderá a sua mão, e dará comsigo em terra o auxiliador, e cahirá aquelle a quem se dá o auxilio, e todos juntamente serão consumidos."
+    },
+    {
+      "n": 4,
+      "texto": "Porque isto me diz o Senhor: Assim como o leão, e o cachorro do leão ruge sobre a sua preza, e quando se lhe pozer diante hum tropel de pastores, não se aterrará ao seu alarido, nem se espantará da sua multidão: assim descerá o Senhor dos exercitos para pelejar sobre o monte Sião, e sobre o seu oiteiro."
+    },
+    {
+      "n": 5,
+      "texto": "Como as aves <sup data-nota=\"fn31_c\"><em>(c)</em></sup> que voão, assim protegerá a Jerusalem o Senhor dos exercitos, protegendo e livrando, passando e salvando."
+    },
+    {
+      "n": 6,
+      "texto": "<sup data-nota=\"fn31_d\"><em>(d)</em></sup> Convertei-vos, filhos d’Israel, assim como até o profundo vos tinheis rebellado."
+    },
+    {
+      "n": 7,
+      "texto": "Porque naquelle dia <sup data-nota=\"fn31_e\"><em>(e)</em></sup> cada hum lançará fóra os seus idolos de prata, e os seus idolos d’ouro, que vos fabricárão as vossas mãos para peccardes."
+    },
+    {
+      "n": 8,
+      "texto": "E Assur cahirá morto á espada não de varão, e devorallo-ha huma espada não de homem, e elle fugirá não do fio da espada: e os seus mancebos ficarão sendo tributarios:"
+    },
+    {
+      "n": 9,
+      "texto": "e esvaecer-se-ha de terror a sua fortaleza, e os seus Principes fugirão espavoridos, disse o Senhor: <sup data-nota=\"fn31_f\"><em>(f)</em></sup> cujo fogo está em Sião, e a sua fornalha em Jerusalem."
+    }
+  ],
+  "notas": {
+    "fn31_a": {
+      "rotulo": "<em>(a) Fez vir o mal.</em>",
+      "texto": "Na hypothese de Calmet este mal, que Deos fez vir sobre os Judeos que se tinhão valido da alliança do Egypto, foi a vinda de Sennaquerib sobre a Judéa, depois de ter devastado o Egypto. Na hypothese de S. Jeronymo foi a guerra que Nabucodonosor fez ao Egypto, na qual ficárão involvidos os Judeos, que para lá tinhão ido acolher-se. Pereira."
+    },
+    "fn31_b": {
+      "rotulo": "<em>(b) O Egypto he hum homem, &c.</em>",
+      "texto": "Em lugar de <em>Egypto</em> vertêrão os Setenta o <em>Egypcio.</em> E he sentença mui repetida nas Escrituras, que he maldito o homem, que confia noutro homem como elle. Pereira."
+    },
+    "fn31_c": {
+      "rotulo": "<em>(c) Que vôão.</em>",
+      "texto": "Ao redor dos seus ninhos para os defenderem das aves de rapina. Pereira."
+    },
+    "fn31_d": {
+      "rotulo": "<em>(d) Convertei-vos, &c.</em>",
+      "texto": "Symmaco diz aqui: <em>Fazei penitencia, filhos d’Israel, que com huma profunda determinação e hum profundo peccado vos apartastes delle.</em> Pereira."
+    },
+    "fn31_e": {
+      "rotulo": "<em>(e) Cada hum lançará fóra os seus idolos, &c.</em>",
+      "texto": "Depois da desfeita do exercito de Sennaquerib, fez Ezequias desterrar da Judéa todo o culto dos idolos. Outros dizem que isto se verificou, em quanto des da tornada de Babylonia para Jerusalem até o tempo de Christo, não consta que os Judeos tornassem a adorar idolos. S. Jeronymo."
+    },
+    "fn31_f": {
+      "rotulo": "<em>(f) Cujo fogo, &c.</em>",
+      "texto": "No sentido literal este fogo são os sacrificios e holocaustos; no mystico he a caridade, ou principiada a atear na terra, ou a ardentissima no Ceo. Pereira."
+    }
+  }
+}

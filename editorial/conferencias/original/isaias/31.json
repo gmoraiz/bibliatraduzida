@@ -18,5 +18,6 @@
     "trecho": "e a sua fornalha em Jerusalem."
   },
   "recorte_sha256": "40351500c223dd20f66f846fa62235c6d0f38faa0da40576beaf650bf02ed976",
-  "observacao": "Páginas físicas 265–268 do tomo XIII. Numeração impressa inicial 227, final 230. Recorte refeito a partir do título impresso e do último versículo completo."
+  "observacao": "Páginas físicas 265–268 do tomo XIII. Numeração impressa inicial 227, final 230. Recorte refeito a partir do título impresso e do último versículo completo.",
+  "ocr_sha256": "c6824a47aa382089bd7fc57c504a27d0d35ecb2b87430b9cc4ff3f6c7e579a63"
 }

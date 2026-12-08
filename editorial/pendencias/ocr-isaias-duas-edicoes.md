@@ -45,7 +45,7 @@ A tabela registra as páginas físicas do volume e os rodapés impressos dos cap
 | 28 | [VII, 55–62](../conferencias/1950/isaias/28.json) · 29 versículos, 12 rodapés | Pendente |
 | 29 | [VII, 63–66](../conferencias/1950/isaias/29.json) · 24 versículos, 6 rodapés | Pendente |
 | 30 | [VII, 67–73](../conferencias/1950/isaias/30.json) · 33 versículos, 10 rodapés | Pendente |
-| 31 | [VII, 73–74](../conferencias/1950/isaias/31.json) · 9 versículos, 0 rodapés | Pendente |
+| 31 | [VII, 73–74](../conferencias/1950/isaias/31.json) · 9 versículos, 0 rodapés | [XIII, 265–268](../conferencias/original/isaias/31.json) · 9 versículos, 6 rodapés |
 | 32 | [VII, 74–76](../conferencias/1950/isaias/32.json) · 20 versículos, 0 rodapés | Pendente |
 | 33 | [VII, 76–80](../conferencias/1950/isaias/33.json) · 24 versículos, 11 rodapés | Pendente |
 | 34 | [VII, 81–85](../conferencias/1950/isaias/34.json) · 17 versículos, 9 rodapés | Pendente |
@@ -82,7 +82,7 @@ A tabela registra as páginas físicas do volume e os rodapés impressos dos cap
 | 65 | [VII, 187–191](../conferencias/1950/isaias/65.json) · 25 versículos, 6 rodapés | Pendente |
 | 66 | [VII, 191–197](../conferencias/1950/isaias/66.json) · 24 versículos, 12 rodapés | Pendente |
 
-Os 66 capítulos de 1950 têm duas leituras registradas, com 1.293 versículos e 453 rodapés impressos. Na original, faltam os capítulos 18–19, 21–34, 36–38, 40–60, 62–66 e a prefação do tomo XIII. O cotejo da original começa após o aceite integral do capítulo correspondente de 1950. [Volume VI](../../material/biblia-figueiredo-1950/volume-06.pdf) · [Volume VII](../../material/biblia-figueiredo-1950/volume-07.pdf) · [Tomo XIII](../../material/biblia-figueiredo-original/at-13.pdf)
+Os 66 capítulos de 1950 têm duas leituras registradas, com 1.293 versículos e 453 rodapés impressos. Na original, faltam os capítulos 18–19, 21–30, 32–34, 36–38, 40–60, 62–66. A prefação da original foi conferida nas páginas impressas i–xvi do tomo XIII (páginas físicas 23–38). [Prefação](../../edicoes/figueiredo-original/isaias/introducao.pdf) O cotejo da original começa após o aceite integral do capítulo correspondente de 1950. [Volume VI](../../material/biblia-figueiredo-1950/volume-06.pdf) · [Volume VII](../../material/biblia-figueiredo-1950/volume-07.pdf) · [Tomo XIII](../../material/biblia-figueiredo-original/at-13.pdf)
 
 Na original, em 2:20, a impressão perdeu o início de «[si]mulacros». No rodapé (h) de 4:5, a palavra aparece como «to[d]os». [Is 2:20](original-isaias-2-20.md) · [Is 4:5, nota (h)](original-isaias-4-5-nota-h.md)
 
