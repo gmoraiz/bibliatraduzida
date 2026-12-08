@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-06.pdf",
+      "paginas": [
+        87,
+        102
+      ],
+      "sha256": "57a1a9d4dbd2af6d377c1dd2f6d95f700e4c8256cb69775213a13c89d36873d0"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Então se congregárão todos os Anciãos"
+  },
+  "ultimo": {
+    "versiculo": 66,
+    "trecho": "e ao seu Povo de Israel."
+  },
+  "recorte_sha256": "543159a8f2f11458154e2376c0dd7440a8bb72fd2a70c07a91576ce00795acde",
+  "observacao": "Tomo VI, páginas impressas 67–82. A abertura do capítulo IX vem na página impressa 83.",
+  "ocr_sha256": "84d4996020b3a86cab1c38df3bcb195ec7b9f8a2172d39db5c9a81a35c7fd268"
+}

@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-06.pdf",
+      "paginas": [
+        111,
+        119
+      ],
+      "sha256": "57a1a9d4dbd2af6d377c1dd2f6d95f700e4c8256cb69775213a13c89d36873d0"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "(a) A Rainha mesma de Sabá"
+  },
+  "ultimo": {
+    "versiculo": 29,
+    "trecho": "dos Hetheos, e da Syria."
+  },
+  "recorte_sha256": "0eda15fbf2ff9de5ec3110b08bb9052af20f486548da1ed0e1e786ad1970e7bd",
+  "observacao": "Tomo VI, páginas impressas 91–99. A página 91 encerra o capítulo IX e a página 99 também abre o capítulo XI.",
+  "ocr_sha256": "41194f777e44429049e50bec56fd309a99d47847ef46e96ad304239e2ee70412"
+}

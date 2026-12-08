@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-06.pdf",
+      "paginas": [
+        52,
+        59
+      ],
+      "sha256": "57a1a9d4dbd2af6d377c1dd2f6d95f700e4c8256cb69775213a13c89d36873d0"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Ora o Rei Salamão reinava"
+  },
+  "ultimo": {
+    "versiculo": 34,
+    "trecho": "para serem instruidos pela sua sabedoria."
+  },
+  "recorte_sha256": "48b8fdd40a1d97f54b254fa264accf019282a1868e5f9941f0aeae884fa62f07",
+  "observacao": "Na página física 59 acaba o capítulo IV e começa o V.",
+  "ocr_sha256": "a897c3f37125c59fa4ade91156e70d4e709d16cbbdea24fdb370e009df9cbe3d"
+}

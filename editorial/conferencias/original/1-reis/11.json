@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-06.pdf",
+      "paginas": [
+        119,
+        131
+      ],
+      "sha256": "57a1a9d4dbd2af6d377c1dd2f6d95f700e4c8256cb69775213a13c89d36873d0"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Entretanto o Rei Salamão amou"
+  },
+  "ultimo": {
+    "versiculo": 43,
+    "trecho": "reinou em seu lugar."
+  },
+  "recorte_sha256": "3d3f4ba1ada212dba4d44b1d2df4e575499b7f7f68afa29f112ade6ca059180d",
+  "observacao": "Tomo VI, páginas impressas 99–111. A nota final acompanha os versículos 42–43 nas páginas 109–111.",
+  "ocr_sha256": "c6c713da83977b99c738825cb5458a18e2002b7ce1a84f9b33a509c09ac572dc"
+}

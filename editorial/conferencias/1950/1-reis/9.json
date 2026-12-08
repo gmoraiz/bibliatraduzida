@@ -15,8 +15,9 @@
   },
   "ultimo": {
     "versiculo": 28,
-    "trecho": "talentos de ouro, dali conduzido."
+    "trecho": "talentos de ouro, dali conduzido. (7)"
   },
   "recorte_sha256": "2c8899f4782c0168517346b0f0af30b96fe9685caeac1c0622430ae3486f0dd1",
-  "observacao": "Volume III, páginas físicas 247–250."
+  "observacao": "Volume III, páginas físicas 247–250.",
+  "ocr_sha256": "c8aec919abd4ac49f8e774c4b231f18e2b94ab5a3b8edf2120a2e65a71b0319d"
 }

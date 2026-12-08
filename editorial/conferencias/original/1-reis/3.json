@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-06.pdf",
+      "paginas": [
+        44,
+        51
+      ],
+      "sha256": "57a1a9d4dbd2af6d377c1dd2f6d95f700e4c8256cb69775213a13c89d36873d0"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Tendo-se assim confirmado o Reino"
+  },
+  "ultimo": {
+    "versiculo": 28,
+    "trecho": "a sabedoria de Deos para fazer justiça."
+  },
+  "recorte_sha256": "84ecea09e49b2e691f053607cfd3139cef01024996dbe8e9c76a1858e7d15eed",
+  "observacao": "A página 44 termina o capítulo II e abre o III. A última nota termina na página 51.",
+  "ocr_sha256": "8b9102e480b5b914bfbb063a850823be465bd41ca4a4195a9e8577503c192acb"
+}
