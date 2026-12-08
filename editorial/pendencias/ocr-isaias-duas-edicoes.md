@@ -54,10 +54,10 @@ A tabela registra as páginas físicas do volume e os rodapés impressos dos cap
 | 37 | [VII, 90–95](../conferencias/1950/isaias/37.json) · 38 versículos, 7 rodapés | [XIII, 303–311](../conferencias/original/isaias/37.json) · 38 versículos, 6 rodapés |
 | 38 | [VII, 95–99](../conferencias/1950/isaias/38.json) · 22 versículos, 7 rodapés | [XIII, 311–317](../conferencias/original/isaias/38.json) · 22 versículos, 8 rodapés |
 | 39 | [VII, 99–101](../conferencias/1950/isaias/39.json) · 8 versículos, 3 rodapés | [XIII, 317–320](../conferencias/original/isaias/39.json) · 8 versículos, 3 rodapés |
-| 40 | [VII, 101–106](../conferencias/1950/isaias/40.json) · 31 versículos, 5 rodapés | Pendente |
-| 41 | [VII, 106–110](../conferencias/1950/isaias/41.json) · 29 versículos, 8 rodapés | Pendente |
-| 42 | [VII, 110–114](../conferencias/1950/isaias/42.json) · 25 versículos, 6 rodapés | Pendente |
-| 43 | [VII, 114–118](../conferencias/1950/isaias/43.json) · 28 versículos, 8 rodapés | Pendente |
+| 40 | [VII, 101–106](../conferencias/1950/isaias/40.json) · 31 versículos, 5 rodapés | [XIII, 320–330](../conferencias/original/isaias/40.json) · 31 versículos, 13 rodapés |
+| 41 | [VII, 106–110](../conferencias/1950/isaias/41.json) · 29 versículos, 8 rodapés | [XIII, 330–338](../conferencias/original/isaias/41.json) · 29 versículos, 14 rodapés |
+| 42 | [VII, 110–114](../conferencias/1950/isaias/42.json) · 25 versículos, 6 rodapés | [XIII, 338–344](../conferencias/original/isaias/42.json) · 25 versículos, 11 rodapés |
+| 43 | [VII, 114–118](../conferencias/1950/isaias/43.json) · 28 versículos, 8 rodapés | [XIII, 344–352](../conferencias/original/isaias/43.json) · 28 versículos, 13 rodapés |
 | 44 | [VII, 118–122](../conferencias/1950/isaias/44.json) · 28 versículos, 4 rodapés | Pendente |
 | 45 | [VII, 122–127](../conferencias/1950/isaias/45.json) · 26 versículos, 13 rodapés | Pendente |
 | 46 | [VII, 128–130](../conferencias/1950/isaias/46.json) · 13 versículos, 4 rodapés | Pendente |
@@ -82,7 +82,7 @@ A tabela registra as páginas físicas do volume e os rodapés impressos dos cap
 | 65 | [VII, 187–191](../conferencias/1950/isaias/65.json) · 25 versículos, 6 rodapés | Pendente |
 | 66 | [VII, 191–197](../conferencias/1950/isaias/66.json) · 24 versículos, 12 rodapés | Pendente |
 
-Os 66 capítulos de 1950 têm duas leituras registradas, com 1.293 versículos e 453 rodapés impressos. Na original, faltam os capítulos 40–60, 62–66. A prefação da original foi conferida nas páginas impressas i–xvi do tomo XIII (páginas físicas 23–38). [Prefação](../../edicoes/figueiredo-original/isaias/introducao.pdf) O cotejo da original começa após o aceite integral do capítulo correspondente de 1950. [Volume VI](../../material/biblia-figueiredo-1950/volume-06.pdf) · [Volume VII](../../material/biblia-figueiredo-1950/volume-07.pdf) · [Tomo XIII](../../material/biblia-figueiredo-original/at-13.pdf)
+Os 66 capítulos de 1950 têm duas leituras registradas, com 1.293 versículos e 453 rodapés impressos. Na original, faltam os capítulos 44–60, 62–66. A prefação da original foi conferida nas páginas impressas i–xvi do tomo XIII (páginas físicas 23–38). [Prefação](../../edicoes/figueiredo-original/isaias/introducao.pdf) O cotejo da original começa após o aceite integral do capítulo correspondente de 1950. [Volume VI](../../material/biblia-figueiredo-1950/volume-06.pdf) · [Volume VII](../../material/biblia-figueiredo-1950/volume-07.pdf) · [Tomo XIII](../../material/biblia-figueiredo-original/at-13.pdf)
 
 Na original, em 2:20, a impressão perdeu o início de «[si]mulacros». No rodapé (h) de 4:5, a palavra aparece como «to[d]os». [Is 2:20](original-isaias-2-20.md) · [Is 4:5, nota (h)](original-isaias-4-5-nota-h.md)
 
@@ -97,6 +97,8 @@ Em Is 53 de 1950, duas manchas atingem palavras nos rodapés (4) e (7). [Fotogra
 Na original, o título de Is 32 está na página impressa 230. A partir daí, os recortes antigos de Is 32–38 começavam no capítulo seguinte, e o de Is 39 continha apenas o último versículo. Os capítulos 31–39 foram recortados de novo. As páginas impressas 323 e 339 completam 44:28 e 46:13. O capítulo 66 termina na página impressa 478, com as notas (aa) e (bb). [Fichas da original](../conferencias/original/isaias/)
 
 Em Is 16:13, a nota (p) da original traz um algarismo apagado na referência ao nascimento de Moab. [Fotografia e leitura «3[7]»](original-isaias-16-13-nota-p.md)
+
+Em Is 42:1, uma palavra da nota (a) perdeu tinta. A mesma nota repete «fórma» na linha seguinte. [Fotografia e leitura conjectural](original-isaias-42-1-nota-a.md)
 
 ## Inglês e latim
 

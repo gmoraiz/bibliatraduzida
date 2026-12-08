@@ -11,12 +11,13 @@
   ],
   "primeiro": {
     "versiculo": 1,
-    "trecho": "E entretanto eis-aqui o que diz o Senhor que te criou"
+    "trecho": "E Entretanto eis-aqui o que diz o Senhor que te criou"
   },
   "ultimo": {
     "versiculo": 28,
     "trecho": "e Israel á blasfemia."
   },
   "recorte_sha256": "585cbd15ea55149c4798692e3e46d6bff67d87ae7cc25745bddd5aef37bf094f",
-  "observacao": "Páginas físicas 344–352 do tomo XIII. Numeração impressa inicial 306, final 314."
+  "observacao": "Páginas físicas 344–352 do tomo XIII. Numeração impressa inicial 306, final 314.",
+  "ocr_sha256": "a1ddcb17c022ef2cffb41ad69095517bedc777418c828cdbe9ee5a4ceb952cc7"
 }

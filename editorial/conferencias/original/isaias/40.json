@@ -15,8 +15,9 @@
   },
   "ultimo": {
     "versiculo": 31,
-    "trecho": "andarão, e não desfalecerão."
+    "trecho": "andaráõ, e não desfaleceráõ."
   },
   "recorte_sha256": "6674c6150c8107df2de11f126d76edcc80414b1e09c70670ba707e84233ef30f",
-  "observacao": "Páginas físicas 320–330 do tomo XIII. Numeração impressa inicial 282, final 292."
+  "observacao": "Páginas físicas 320–330 do tomo XIII. Numeração impressa inicial 282, final 292.",
+  "ocr_sha256": "76c8e8a6c1b4e3cc2ce8d9dcf9f1ae62f03978e5660bb4d545a4d6774fb0f1a9"
 }

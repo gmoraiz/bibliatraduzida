@@ -18,5 +18,6 @@
     "trecho": "e elle não o entendeo."
   },
   "recorte_sha256": "6844bb7a7d44969b8a1bb0e526b747716503ec606e366e44e5927fe445e33f01",
-  "observacao": "Páginas físicas 338–344 do tomo XIII. Numeração impressa inicial 300, final 306."
+  "observacao": "Páginas físicas 338–344 do tomo XIII. Numeração impressa inicial 300, final 306. A p. 300 perdeu tinta em uma palavra da nota (a). A leitura conserva «sendo na [fórma] de Deos», com fotografia e conjectura fundada na linha seguinte do mesmo rodapé.",
+  "ocr_sha256": "aae93e5a2ea64a3fadb8f4f96933a25e20d04acbdb611f381089ecda8985ae69"
 }
