@@ -15,8 +15,9 @@
   },
   "ultimo": {
     "versiculo": 15,
-    "trecho": "e os que o não ouvirão, o contemplárão."
+    "trecho": "e os que o não ouvírão, o contemplárão."
   },
   "recorte_sha256": "1c6407a07fd7ffa437321a75b9064778f09f8d54f74821a9a47f4ceddb1aedad",
-  "observacao": "Páginas físicas 413–419 do tomo XIII. Numeração impressa inicial 375, final 381."
+  "observacao": "Páginas físicas 413–419 do tomo XIII. Numeração impressa inicial 375, final 381.",
+  "ocr_sha256": "1ddc9833c0932a9d116ea3dbe41669cfb33ab96305d1b71467cb2230772a515f"
 }

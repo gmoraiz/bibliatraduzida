@@ -18,5 +18,6 @@
     "trecho": "a Cidade Buscada, e não a Desamparada."
   },
   "recorte_sha256": "5b7f00c0c9a0fbbc4dd103e08c387a2648d843dacf9c55492efc750f5c2a6e66",
-  "observacao": "Páginas físicas 474–478 do tomo XIII. Numeração impressa inicial 436, final 440."
+  "observacao": "Páginas físicas 474–478 do tomo XIII. Numeração impressa inicial 436, final 440.",
+  "ocr_sha256": "d675fa5ed738acf68b2b15915ffb7e0867f37b4013c7af806e155ba3055fe028"
 }
