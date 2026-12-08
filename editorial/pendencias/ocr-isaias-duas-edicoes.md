@@ -58,12 +58,12 @@ A tabela registra as páginas físicas do volume e os rodapés impressos dos cap
 | 41 | [VII, 106–110](../conferencias/1950/isaias/41.json) · 29 versículos, 8 rodapés | [XIII, 330–338](../conferencias/original/isaias/41.json) · 29 versículos, 14 rodapés |
 | 42 | [VII, 110–114](../conferencias/1950/isaias/42.json) · 25 versículos, 6 rodapés | [XIII, 338–344](../conferencias/original/isaias/42.json) · 25 versículos, 11 rodapés |
 | 43 | [VII, 114–118](../conferencias/1950/isaias/43.json) · 28 versículos, 8 rodapés | [XIII, 344–352](../conferencias/original/isaias/43.json) · 28 versículos, 13 rodapés |
-| 44 | [VII, 118–122](../conferencias/1950/isaias/44.json) · 28 versículos, 4 rodapés | Pendente |
-| 45 | [VII, 122–127](../conferencias/1950/isaias/45.json) · 26 versículos, 13 rodapés | Pendente |
-| 46 | [VII, 128–130](../conferencias/1950/isaias/46.json) · 13 versículos, 4 rodapés | Pendente |
-| 47 | [VII, 130–133](../conferencias/1950/isaias/47.json) · 15 versículos, 6 rodapés | Pendente |
-| 48 | [VII, 133–137](../conferencias/1950/isaias/48.json) · 22 versículos, 6 rodapés | Pendente |
-| 49 | [VII, 137–142](../conferencias/1950/isaias/49.json) · 26 versículos, 9 rodapés | Pendente |
+| 44 | [VII, 118–122](../conferencias/1950/isaias/44.json) · 28 versículos, 4 rodapés | [XIII, 352–361](../conferencias/original/isaias/44.json) · 28 versículos, 14 rodapés |
+| 45 | [VII, 122–127](../conferencias/1950/isaias/45.json) · 26 versículos, 13 rodapés | [XIII, 361–371](../conferencias/original/isaias/45.json) · 26 versículos, 23 rodapés |
+| 46 | [VII, 128–130](../conferencias/1950/isaias/46.json) · 13 versículos, 4 rodapés | [XIII, 372–377](../conferencias/original/isaias/46.json) · 13 versículos, 7 rodapés |
+| 47 | [VII, 130–133](../conferencias/1950/isaias/47.json) · 15 versículos, 6 rodapés | [XIII, 377–383](../conferencias/original/isaias/47.json) · 15 versículos, 13 rodapés |
+| 48 | [VII, 133–137](../conferencias/1950/isaias/48.json) · 22 versículos, 6 rodapés | [XIII, 384–389](../conferencias/original/isaias/48.json) · 22 versículos, 10 rodapés |
+| 49 | [VII, 137–142](../conferencias/1950/isaias/49.json) · 26 versículos, 9 rodapés | [XIII, 390–400](../conferencias/original/isaias/49.json) · 26 versículos, 27 rodapés |
 | 50 | [VII, 142–144](../conferencias/1950/isaias/50.json) · 11 versículos, 4 rodapés | Pendente |
 | 51 | [VII, 144–148](../conferencias/1950/isaias/51.json) · 23 versículos, 8 rodapés | Pendente |
 | 52 | [VII, 148–152](../conferencias/1950/isaias/52.json) · 15 versículos, 9 rodapés | Pendente |
@@ -82,7 +82,7 @@ A tabela registra as páginas físicas do volume e os rodapés impressos dos cap
 | 65 | [VII, 187–191](../conferencias/1950/isaias/65.json) · 25 versículos, 6 rodapés | Pendente |
 | 66 | [VII, 191–197](../conferencias/1950/isaias/66.json) · 24 versículos, 12 rodapés | Pendente |
 
-Os 66 capítulos de 1950 têm duas leituras registradas, com 1.293 versículos e 453 rodapés impressos. Na original, faltam os capítulos 44–60, 62–66. A prefação da original foi conferida nas páginas impressas i–xvi do tomo XIII (páginas físicas 23–38). [Prefação](../../edicoes/figueiredo-original/isaias/introducao.pdf) O cotejo da original começa após o aceite integral do capítulo correspondente de 1950. [Volume VI](../../material/biblia-figueiredo-1950/volume-06.pdf) · [Volume VII](../../material/biblia-figueiredo-1950/volume-07.pdf) · [Tomo XIII](../../material/biblia-figueiredo-original/at-13.pdf)
+Os 66 capítulos de 1950 têm duas leituras registradas, com 1.293 versículos e 453 rodapés impressos. Na original, faltam os capítulos 50–60, 62–66. A prefação da original foi conferida nas páginas impressas i–xvi do tomo XIII (páginas físicas 23–38). [Prefação](../../edicoes/figueiredo-original/isaias/introducao.pdf) O cotejo da original começa após o aceite integral do capítulo correspondente de 1950. [Volume VI](../../material/biblia-figueiredo-1950/volume-06.pdf) · [Volume VII](../../material/biblia-figueiredo-1950/volume-07.pdf) · [Tomo XIII](../../material/biblia-figueiredo-original/at-13.pdf)
 
 Na original, em 2:20, a impressão perdeu o início de «[si]mulacros». No rodapé (h) de 4:5, a palavra aparece como «to[d]os». [Is 2:20](original-isaias-2-20.md) · [Is 4:5, nota (h)](original-isaias-4-5-nota-h.md)
 

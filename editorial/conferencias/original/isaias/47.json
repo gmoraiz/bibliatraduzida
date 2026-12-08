@@ -18,5 +18,6 @@
     "trecho": "não ha quem te salve."
   },
   "recorte_sha256": "209b7f7cd9edf72a17442ab5596592db39fae0054c52ea98943e0bbf08525dd3",
-  "observacao": "Páginas físicas 377–383 do tomo XIII. Numeração impressa inicial 339, final 345."
+  "observacao": "Páginas físicas 377–383 do tomo XIII. Numeração impressa inicial 339, final 345.",
+  "ocr_sha256": "aaa24064a66cb603f1fa07a2145ce349018f673f0f3d0a155d79be2fdb698609"
 }
