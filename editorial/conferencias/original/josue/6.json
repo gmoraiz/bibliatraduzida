@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-04.pdf",
+      "paginas": [
+        45,
+        52
+      ],
+      "sha256": "020e8202d54ce05e37266724765da096cb5139ede583a57655e9423197752c82"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Jericó porém estava fechada,"
+  },
+  "ultimo": {
+    "versiculo": 27,
+    "trecho": "se fez célebre por toda a terra."
+  },
+  "recorte_sha256": "bb2bce58bd911022e174b5e95ed8edf4a94bd4d34edf215b6d376b898343f1ae",
+  "observacao": "Páginas impressas 27–34. A nota do capítulo anterior termina na página física 44; o último versículo e o fim dos rodapés de Josué 6 estão na 52.",
+  "ocr_sha256": "4f35095ffacda51ae96a5da738efff4bfa7618fdf1d52325b0b45bdddf6596cf"
+}

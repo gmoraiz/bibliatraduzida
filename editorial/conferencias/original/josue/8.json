@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-04.pdf",
+      "paginas": [
+        60,
+        68
+      ],
+      "sha256": "020e8202d54ce05e37266724765da096cb5139ede583a57655e9423197752c82"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Então disse o Senhor a Josué:"
+  },
+  "ultimo": {
+    "versiculo": 35,
+    "trecho": "que moravão entrelles."
+  },
+  "recorte_sha256": "5786272a98df4b69db99eddd2acb9976af59854b027f178fd644780be7f6dc8f",
+  "observacao": "Páginas impressas 42–50. A página física 60 contém 8:1 e o início de 8:2. O recorte anterior começava pela continuação de 8:2 na 61. A nota final (f) está na 68.",
+  "ocr_sha256": "5f6666cec4c78171fa2b12239f463252e68980d970636085788e3ea06e368ba5"
+}

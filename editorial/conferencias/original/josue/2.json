@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-04.pdf",
+      "paginas": [
+        25,
+        30
+      ],
+      "sha256": "020e8202d54ce05e37266724765da096cb5139ede583a57655e9423197752c82"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Josué pois, filho de Nun"
+  },
+  "ultimo": {
+    "versiculo": 24,
+    "trecho": "estão consternados de medo."
+  },
+  "recorte_sha256": "46167053d8325d4c4f6e93834ea3e3b568ec5ea163e5dfef6b45ff8cb2e85144",
+  "observacao": "A página física 25 começa com o fim de 1:18 e contém o título e 2:1–2. Na página física 30 termina 2:24.",
+  "ocr_sha256": "564c8552791b1c1ec73651cdb3658c7bd1e42532958f2bc6c9d88e76b21921c5"
+}

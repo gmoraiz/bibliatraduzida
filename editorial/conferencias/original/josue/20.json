@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-04.pdf",
+      "paginas": [
+        141,
+        143
+      ],
+      "sha256": "020e8202d54ce05e37266724765da096cb5139ede583a57655e9423197752c82"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Depois disto fallou o Senhor a Josué"
+  },
+  "ultimo": {
+    "versiculo": 9,
+    "trecho": "e defender a sua causa."
+  },
+  "recorte_sha256": "f8a4ef37ab5b3f4d24ba23e2f7ec327fbd96b1602719d1becc59bbffdce92c38",
+  "observacao": "Páginas impressas 123–125. O versículo 9 atravessa as pp. 142–143 antes de começar Josué 21. O rodapé na p. 143 pertence ao capítulo 21.",
+  "ocr_sha256": "e9d86c08b16d01a83a95febf50b0cb8958505c3a969409f454ad9bf1bcd3ba8b"
+}

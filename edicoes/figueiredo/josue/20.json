@@ -1,0 +1,48 @@
+{
+  "num": 20,
+  "sumario": "Cidades de refúgio estabelecidas por ordem do Senhor.",
+  "versiculos": [
+    {
+      "n": 1,
+      "texto": "E falou o Senhor a Josué, dizendo: Fala aos filhos de Israel, e dize-lhes:"
+    },
+    {
+      "n": 2,
+      "texto": "Separai as cidades dos que se refugiam, das quais eu vos falei por meio de Moisés:"
+    },
+    {
+      "n": 3,
+      "texto": "a fim de que todo o que matar um homem sem querer, se retire a elas: e possa evitar a ira do mais próximo parente do morto, que quiser vingar o seu sangue:"
+    },
+    {
+      "n": 4,
+      "texto": "quando êle se refugiar a uma destas cidades, apresentar-se-á à porta da cidade, exporá aos anciãos dela tudo o que possa comprovar a sua inocência: e dêste modo o receberão, e dar-lhe-ão onde habite. <sup data-nota=\"fn20_1\">(1)</sup>."
+    },
+    {
+      "n": 5,
+      "texto": "E se aquêle que quer vingar o morto o perseguir, não lho entregarão às suas mãos: porque matou por ignorância a seu próximo, nem se prova, que dois, ou três dias antes fôsse seu inimigo."
+    },
+    {
+      "n": 6,
+      "texto": "E habitará nesta cidade, até que compareça em juízo, para dar conta do que fêz, e até que morra o sumo sacerdote, que fôr naquele tempo: então voltará o homicida, e entrará na sua cidade e na sua casa donde tinha fugido."
+    },
+    {
+      "n": 7,
+      "texto": "E decretaram que fôssem cidades de refúgio Cedes na Galiléia sôbre o monte de Neftali, e Siquem, sôbre o monte de Efraim, e Cariatarbe, que é Hebron no monte de Judá."
+    },
+    {
+      "n": 8,
+      "texto": "E na outra banda do Jordão para o nascente de Jericó destinaram a Bosor, que está situada na planície do deserto da tribo de Rúben, e a Ramot em Galaad da tribo de Gad, e a Gaulon em Basan da tribo de Manassés."
+    },
+    {
+      "n": 9,
+      "texto": "Estas foram as cidades constituídas para todos os filhos de Israel, e para os estrangeiros que habitavam entre êles: para que aquêle que tivesse morto a alguém sem querer, se pudesse refugiar nelas, e não morresse às mãos do parente, que quisesse vingar o sangue derramado, até se apresentar ante o povo, e defender a sua causa."
+    }
+  ],
+  "notas": {
+    "fn20_1": {
+      "rotulo": "(1) AOS ANCIÃOS",
+      "texto": "Os anciãos, nas cidades israelitas, como na época patriarcal, desempenhavam as funções de Juízes e chefes da cidade."
+    }
+  }
+}

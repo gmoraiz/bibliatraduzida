@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-04.pdf",
+      "paginas": [
+        31,
+        35
+      ],
+      "sha256": "020e8202d54ce05e37266724765da096cb5139ede583a57655e9423197752c82"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Josué pois tendo-se levantado de noite"
+  },
+  "ultimo": {
+    "versiculo": 17,
+    "trecho": "ao través do rio a pé enxuto."
+  },
+  "recorte_sha256": "e456020f4ff1ab32e14a9ad9ba8514279908a853d7f79c9595798ced5ac618e5",
+  "observacao": "A página física 34 termina no meio de 3:16. A página 35 contém sua continuação, a nota (e) e 3:17.",
+  "ocr_sha256": "21a9a75fb473f4138e2372174b9c3b935ad183ff3941f781e587eff275c08b16"
+}

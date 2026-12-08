@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-02.pdf",
+      "paginas": [
+        302,
+        306
+      ],
+      "sha256": "f13458ab608159cda4947bc31c77505c5aeaf2c3a6594516b953d3376c5c858b"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Tanto que estas coisas soaram,"
+  },
+  "ultimo": {
+    "versiculo": 27,
+    "trecho": "como até o presente fazem."
+  },
+  "recorte_sha256": "9a66e154cbe9593fbe91a636cc26ba1989851350bd4a4aa75f7a57dc945a2f97",
+  "observacao": "A primeira página contém o fim de Josué 8. A última traz 9:27 antes de Josué 10. O rodapé dessa página pertence a Josué 10.",
+  "ocr_sha256": "6d138e74ef3268cc37ccf472d1484f31dbf86c53676d4c7ae33994358e209d16"
+}

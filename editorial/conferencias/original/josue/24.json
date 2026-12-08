@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-04.pdf",
+      "paginas": [
+        163,
+        172
+      ],
+      "sha256": "020e8202d54ce05e37266724765da096cb5139ede583a57655e9423197752c82"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Josué tendo feito ajuntar todas as Tribus"
+  },
+  "ultimo": {
+    "versiculo": 33,
+    "trecho": "lhe foi dada no monte d’Efraim."
+  },
+  "recorte_sha256": "e520072bc3b4e882c11a45630d8824d771c004d3441362e539cbcd1c599c6f49",
+  "observacao": "A nota (g) prossegue da página 167 para a 168. Depois de 24:33 lê-se «Fim do Livro de Josue.» na página 172. A página 173 abre a prefação de Juízes.",
+  "ocr_sha256": "500a572f621daa3e1127b048d515202e5e78d12e1dc73428c48e847368c2eb40"
+}

@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-04.pdf",
+      "paginas": [
+        19,
+        25
+      ],
+      "sha256": "020e8202d54ce05e37266724765da096cb5139ede583a57655e9423197752c82"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "(a) Depois da morte de Moysés"
+  },
+  "ultimo": {
+    "versiculo": 18,
+    "trecho": "e obres varonilmente."
+  },
+  "recorte_sha256": "88f819652c72b8e0606767c9f9b347c48c31f9b608aa8ee0f7fbd2d36d169528",
+  "observacao": "Páginas impressas 1–7. O capítulo II começa na física 25, após 1:18.",
+  "ocr_sha256": "409af9e666de1032925f2a8d097a28537258102618f5092a75d704fe39b451cf"
+}

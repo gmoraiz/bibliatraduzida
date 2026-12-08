@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-02.pdf",
+      "paginas": [
+        298,
+        302
+      ],
+      "sha256": "f13458ab608159cda4947bc31c77505c5aeaf2c3a6594516b953d3376c5c858b"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "E disse o Senhor a Josué:"
+  },
+  "ultimo": {
+    "versiculo": 35,
+    "trecho": "que moravam entre êles."
+  },
+  "recorte_sha256": "6534a48600e8b9372cbc4326c064ee5c3ea7c3957068c7b9356761f7675fec73",
+  "observacao": "O capítulo abre no topo da página 298. A página 302 contém os versículos finais, a nota (5) e o início de Josué 9.",
+  "ocr_sha256": "636a0c7da13417bbb27c4a595ce62423d67f2287e2f31d5e4a87ebb60249592e"
+}

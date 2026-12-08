@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-02.pdf",
+      "paginas": [
+        321,
+        323
+      ],
+      "sha256": "f13458ab608159cda4947bc31c77505c5aeaf2c3a6594516b953d3376c5c858b"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Isto é o que os filhos de Israel"
+  },
+  "ultimo": {
+    "versiculo": 15,
+    "trecho": "e descansou a terra de guerras. (3)"
+  },
+  "recorte_sha256": "0df5d7e647c4cd56e029839dcd2bcaa8a372c439791e65a953622abcfb6dc9c7",
+  "observacao": "O capítulo começa depois de 13:33 na p. 321. Na p. 323 estão o fim de 14:11, as notas (2) e (3) de Josué 14 e o início de Josué 15.",
+  "ocr_sha256": "0f4a6c5c031c83245fb30cd95504a35ab2c3428be8fb919f4008e1f8693237df"
+}

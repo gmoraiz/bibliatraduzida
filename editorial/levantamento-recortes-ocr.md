@@ -4,8 +4,8 @@ Em 8 de dezembro de 2026, o catálogo e os índices de 1950 previam 1.334 capít
 
 | Edição | PDFs de capítulo presentes | PDFs a recortar | PDFs com OCR a fazer | Capítulos com JSON |
 | --- | ---: | ---: | ---: | ---: |
-| 1950 | 1.334 | 0 | 478 | 856 |
-| Original | 1.334 | 0 | 509 | 825 |
+| 1950 | 1.334 | 0 | 454 | 880 |
+| Original | 1.334 | 0 | 485 | 849 |
 
 Os 27 livros do Novo Testamento têm 260 capítulos com transcrição e ficha de conferência em cada edição portuguesa. As leituras conjecturais permanecem identificadas nas respectivas fichas e nos cartões de cada livro. [Fichas de 1950](conferencias/1950/) · [Fichas da original](conferencias/original/)
 
@@ -60,7 +60,7 @@ Na original, a liberação é por capítulo. Com o recorte e o OCR integral de 1
 | Levítico | [Concluído](conferencias/1950/levitico/) | [Concluído](pendencias/original-levitico-livro-ocr.md) |
 | Números | [Concluído](pendencias/1950-numeros-livro-vinculos-de-notas.md) | [Concluído](pendencias/original-numeros-livro-ocr.md) |
 | Deuteronômio | [Concluído](conferencias/1950/deuteronomio/) | [Concluído](pendencias/original-deuteronomio-livro-ocr.md) |
-| Josué | [1–24](pendencias/ocr-josue-duas-edicoes.md) | [1–24](pendencias/ocr-josue-duas-edicoes.md) |
+| Josué | [Concluído](conferencias/1950/josue/) | [Concluído](pendencias/ocr-josue-duas-edicoes.md) |
 | Juízes | [1–21](pendencias/ocr-juizes-duas-edicoes.md) | [1–21](pendencias/ocr-juizes-duas-edicoes.md) |
 | Rute | [1–4](pendencias/ocr-rute-duas-edicoes.md) | [1–4](pendencias/ocr-rute-duas-edicoes.md) |
 | 1 Samuel | [Concluído](pendencias/1950-1-samuel-livro-ocr.md) | [Concluído](pendencias/original-1-samuel-livro-ocr.md) |

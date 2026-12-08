@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-02.pdf",
+      "paginas": [
+        275,
+        277
+      ],
+      "sha256": "f13458ab608159cda4947bc31c77505c5aeaf2c3a6594516b953d3376c5c858b"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Foi assim, que depois da morte de Moisés"
+  },
+  "ultimo": {
+    "versiculo": 18,
+    "trecho": "e obres com valor."
+  },
+  "recorte_sha256": "7ba60302311210031c70f7b9fcb4a226bfd6da7bfc60f260d648b3fb1da0b2e8",
+  "observacao": "A página 277 traz o capítulo 2 após 1:18. A nota (5) de 1:14 prossegue no volume II, página física 278, até «para a conquista de Canaã:».",
+  "ocr_sha256": "3112d7380f982dffd9c2c47c07399ed769931ec2892f32d31cfe5d785b287d6c"
+}

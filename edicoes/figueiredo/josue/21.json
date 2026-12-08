@@ -1,0 +1,204 @@
+{
+  "num": 21,
+  "sumario": "Cidades que se deram aos levitas para sua habitação.",
+  "versiculos": [
+    {
+      "n": 1,
+      "texto": "E os príncipes das famílias de Levi vieram ter com o sacerdote Eleazar e com Josué filho de Nun, e com os chefes das famílias de cada tribo dos filhos de Israel: <sup data-nota=\"fn21_1\">(1)</sup>"
+    },
+    {
+      "n": 2,
+      "texto": "E lhes falaram em Silo da terra de Canaã, e disseram: O Senhor mandou por meio de Moisés, que se nos dessem cidades em que habitássemos, e os arrabaldes delas para manter os nossos animais."
+    },
+    {
+      "n": 3,
+      "texto": "E deram os filhos de Israel das suas heranças cidades com os seus arrabaldes, conforme o mandamento do Senhor."
+    },
+    {
+      "n": 4,
+      "texto": "E saíram por sorte à família de Caat dos filhos do sacerdote Aarão, treze cidades das tribos de Judá, e de Simeão, e dé Benjamim:"
+    },
+    {
+      "n": 5,
+      "texto": "e aos outros filhos de Caat, isto é, aos levitas que ficavam, dez cidades das tribos de Efraim, e de Dan, e da meia tribo de Manassés."
+    },
+    {
+      "n": 6,
+      "texto": "Aos filhos porém de Gérson saiu a sorte de receberem treze cidades das tribos de Issacar e de Aser e de Neftali, e da meia tribo de Manassés em Basan."
+    },
+    {
+      "n": 7,
+      "texto": "E aos filhos de Merari pelas suas famílias doze cidades das tribos de Rúben e de Gad e de Zabulon. <sup data-nota=\"fn21_2\">(2)</sup>"
+    },
+    {
+      "n": 8,
+      "texto": "E deram os filhos de Israel estas cidades e os seus arrabaldes aos levitas, como o Senhor o tinha mandado por meio de Moisés, repartindo-as a cada um por sorte."
+    },
+    {
+      "n": 9,
+      "texto": "Deu pois Josué das tribos dos filhos de Judá e de Simeão as cidades, cujos nomes são êstes:"
+    },
+    {
+      "n": 10,
+      "texto": "Aos filhos de Aarão das famílias de Caat da linhagem de Levi (pois que a êles saiu a primeira sorte)"
+    },
+    {
+      "n": 11,
+      "texto": "Cariatarbe do pai de Enac, que se chama Hebron, no monte de Judá, com os seus arrabaldes em roda."
+    },
+    {
+      "n": 12,
+      "texto": "Porque tinha dado os seus campos, e aldeias a Caleb filho de Jefone para os possuir."
+    },
+    {
+      "n": 13,
+      "texto": "Deu pois aos filhos do sacerdote Aarão Hebron cidade de refúgio com os seus arrabaldes, e Lobna com os seus arrabaldes:"
+    },
+    {
+      "n": 14,
+      "texto": "e Jeter, e Estemo,"
+    },
+    {
+      "n": 15,
+      "texto": "e Helon, e Dabir,"
+    },
+    {
+      "n": 16,
+      "texto": "e Ain, e Jeta, e Betsames, com os seus arrabaldes: nove cidades de duas tribos como fica dito."
+    },
+    {
+      "n": 17,
+      "texto": "Da tribo pois dos filhos de Benjamim, Gabaon, e Gabae,"
+    },
+    {
+      "n": 18,
+      "texto": "e Anatot e Almon, com os seus arrabaldes: quatro cidades. <sup data-nota=\"fn21_3\">(3)</sup>"
+    },
+    {
+      "n": 19,
+      "texto": "Assim pelo todo foram dadas treze cidades com os seus arrabaldes, aos filhos do sacerdote Aarão."
+    },
+    {
+      "n": 20,
+      "texto": "E às outras famílias dos filhos de Caat da linhagem de Levi, foi dada a possessão que se segue:"
+    },
+    {
+      "n": 21,
+      "texto": "Da tribo de Efraim as cidades de refúgio, Siquem com os seus arrabaldes sôbre o monte de Efraim, e Gazer,"
+    },
+    {
+      "n": 22,
+      "texto": "e Cibsaim e Bet-horon, com os seus arrabaldes, quatro cidades."
+    },
+    {
+      "n": 23,
+      "texto": "E da tribo de Dan, Elteco e Gabaton, <sup data-nota=\"fn21_4\">(4)</sup>"
+    },
+    {
+      "n": 24,
+      "texto": "e Ajalon, e Getremon, com os seus arrabaldes, quatro cidades."
+    },
+    {
+      "n": 25,
+      "texto": "E da meia tribo de Manassés, Tanac, e Getremon, com os seus arrabaldes, duas cidades."
+    },
+    {
+      "n": 26,
+      "texto": "Ao todo foram dadas aos filhos de Caat, que eram de inferior grau, dez cidades, com os seus arrabaldes."
+    },
+    {
+      "n": 27,
+      "texto": "Deu também da meia tribo de Manassés aos filhos de Gérson da linhagem de Levi as cidades de refúgio, Gaulon em Basan, e Bosram, com os seus arrabaldes, duas cidades."
+    },
+    {
+      "n": 28,
+      "texto": "E da tribo de Issacar, Cesion, e Daberet,"
+    },
+    {
+      "n": 29,
+      "texto": "e Jaramot, e Enganim com os seus arrabaldes, quatro cidades."
+    },
+    {
+      "n": 30,
+      "texto": "E da tribo de Aser, Masal e Abdon,"
+    },
+    {
+      "n": 31,
+      "texto": "e Helcat, e Roob, com os seus arrabaldes, quatro cidades."
+    },
+    {
+      "n": 32,
+      "texto": "E da tribo de Neftali as cidades de refúgio, Cedes em Galiléia, e Hamot-Dor, e Cartan, com os seus arrabaldes, três cidades."
+    },
+    {
+      "n": 33,
+      "texto": "Tôdas as cidades das famílias de Gérson foram treze, com os seus arrabaldes."
+    },
+    {
+      "n": 34,
+      "texto": "Aos filhos porém de Merari, levitas de inferior ordem, segundo as suas famílias foram dadas da tribo de Zabulon, Jecnam e Carta, <sup data-nota=\"fn21_5\">(5)</sup>"
+    },
+    {
+      "n": 35,
+      "texto": "e Damna, e Naalol, quatro cidades com os seus arrabaldes."
+    },
+    {
+      "n": 36,
+      "texto": "Da tribo de Rúben na banda de além do Jordão, defronte de Jericó, as cidades de refúgio, Bosor no deserto, Misor e Jaser e Jetson e Mefaat, quatro cidades com os seus arrabaldes."
+    },
+    {
+      "n": 37,
+      "texto": "Da tribo de Gad as cidades de refúgio, Ramot em Galaad, e Manaim e Hesebon e Jazer, quatro cidades com os seus arrabaldes."
+    },
+    {
+      "n": 38,
+      "texto": "Tôdas as cidades dos filhos de Merari, segundo as suas famílias e casas, foram doze."
+    },
+    {
+      "n": 39,
+      "texto": "Pelo que tôdas as cidades dos levitas no meio das heranças dos filhos de Israel foram quarenta e oito,"
+    },
+    {
+      "n": 40,
+      "texto": "com os seus arrabaldes, distribuídas cada uma segundo a ordem das famílias."
+    },
+    {
+      "n": 41,
+      "texto": "E o Senhor Deus deu a Israel tôda a terra, que tinha prometido com juramento que daria a seus pais: e êles a possuíram, e povoaram."
+    },
+    {
+      "n": 42,
+      "texto": "E lhes deu paz com tôdas as nações do contôrno: e nenhum dos seus inimigos ousou resistir-lhes, mas todos ficaram sujeitos ao seu domínio. <sup data-nota=\"fn21_6\">(6)</sup>"
+    },
+    {
+      "n": 43,
+      "texto": "Nem uma só palavra do que tinha prometido dar-lhes, ficou sem efeito, mas tudo se cumpriu por obra."
+    }
+  ],
+  "notas": {
+    "fn21_1": {
+      "rotulo": "(1) LEVI",
+      "texto": "A tribo de Levi era a única que não tinha território, nem lhe tinham sido dadas as cidades que lhe foram prometidas."
+    },
+    "fn21_2": {
+      "rotulo": "(2) AOS FILHOS DE MERARI",
+      "texto": "As suas doze cidades estão designadas nos vv. 34 e 38. A maior parte já foi indicada nos capítulos precedentes, a propósito da divisão da Palestina entre as doze tribos."
+    },
+    "fn21_3": {
+      "rotulo": "(3) ANATOT",
+      "texto": "Pátria de Jeremias, hoje Anata, perto de Jerusalém, para o norte."
+    },
+    "fn21_4": {
+      "rotulo": "(4) ELTECO",
+      "texto": "Acha-se numa inscrição de Senaquerib, sob a forma Alta-ku, como tendo sido teatro duma grande batalha entre o exército dêste príncipe e o dos egípcios. Não se descobriu o seu local."
+    },
+    "fn21_5": {
+      "rotulo": "(5) DE INFERIOR ORDEM",
+      "texto": "No original está o resto dos Levitas, isto é, o grupo formando a heróica e última família dos levitas."
+    },
+    "fn21_6": {
+      "rotulo": "(6) NENHUM DOS SEUS INIMIGOS OUSOU RESISTIR-LHES",
+      "texto": "Estas palavras resumem as relações dos israelitas com os cananeus durante os primeiros anos que seguiram à conquista, enquanto que os hebreus ficaram fiéis às suas promessas."
+    }
+  }
+}

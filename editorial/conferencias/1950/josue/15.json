@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-02.pdf",
+      "paginas": [
+        323,
+        327
+      ],
+      "sha256": "f13458ab608159cda4947bc31c77505c5aeaf2c3a6594516b953d3376c5c858b"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "A sorte pois dos filhos de Judá"
+  },
+  "ultimo": {
+    "versiculo": 63,
+    "trecho": "com os filhos de Judá até o dia de hoje."
+  },
+  "recorte_sha256": "91ff6fe3d67b97d0d96493a9a9e7774fcef805eee3d44e9a738911c7b1134779",
+  "observacao": "A p. 323 também contém o fim de Josué 14. As notas de 15:1, 15:2 e 15:32 estão nas pp. 323, 324 e 326. O capítulo 16 começa na p. 328.",
+  "ocr_sha256": "5465ae7d9c665c4d661d09f938ceb0c11f1f975ff6bdfd48b2a26329abd8359f"
+}

@@ -1,0 +1,117 @@
+{
+  "num": 12,
+  "sumario": "<em>Recapitulação dos Reis vencidos pelos Israelitas.</em>",
+  "versiculos": [
+    {
+      "n": 1,
+      "texto": "Eis-aqui os Reis, <sup data-nota=\"a\"><em>(a)</em></sup> que os filhos d’Israel desbaratárão, e cujas terras possuírão da banda d’além do Jordão para o Nascente, des da torrente d’Arnon até o monte Hermon, e todo o paiz oriental, que olha para o deserto.",
+      "margem": "Anno ant. de Chr. 1451."
+    },
+    {
+      "n": 2,
+      "texto": "Sehon, Rei dos Amorrheos, que habitava em Hesebon, dominou des de Aroer, situada sobre a ribanceira da torrente d’Arnon, des do meio do valle, e ametade de Galaad até a torrente de Jacob, que he termo dos filhos d’Ammon;"
+    },
+    {
+      "n": 3,
+      "texto": "e des do deserto até o mar de Ceneroth para o Nascente, e até o mar do deserto, que he o mar salgadissimo, para o lado oriental, pelo caminho, que vai a Bethsimoth; e des da parte do Meiodia, que está abaixo d’Asedoth até Fasga."
+    },
+    {
+      "n": 4,
+      "texto": "Os termos d’Og, Rei de Basan, <sup data-nota=\"b\"><em>(b)</em></sup> que tinha ficado dos Rafains, e habitava em Astaroth, e em Edrai, se estendia des do monte Hermon, e des de Saléca, e todo o territorio de Basan até aos confins"
+    },
+    {
+      "n": 5,
+      "texto": "de Gessuri, de Macati, e d’ametade de Galaad, que erão os limites de Sehon, Rei d’Hesebon."
+    },
+    {
+      "n": 6,
+      "texto": "Moysés, servo do Senhor, e os filhos d’Israel os destruírão; e Moysés deo as suas terras em possessão aos da Tribu de Ruben, e aos da Tribu de Gad, e aos da meia Tribu de Manassés, para elles a habitarem."
+    },
+    {
+      "n": 7,
+      "texto": "Eis-aqui agora os Reis, que Josué, e os filhos d’Israel derrotárão <sup data-nota=\"c\"><em>(c)</em></sup> da banda dáquem do Jordão para o Poente, des de Baalgad no campo do Libano até o monte, huma parte do qual se eleva para a banda de Seir, a qual parte deo Josué em possessão ás Tribus d’Israel, a cada huma seu quinhão,"
+    },
+    {
+      "n": 8,
+      "texto": "tanto nas montanhas, como nas planices, e campinas. Em Asedoth, e no deserto, e ao Meiodia, habitava o Hetheo, o Amorrheo, o Cananeo, o Ferezeo, o Heveo, e o Jebuseo."
+    },
+    {
+      "n": 9,
+      "texto": "Hum Rei de Jericó; hum Rei d’Hai, que está ao lado de Bethel;"
+    },
+    {
+      "n": 10,
+      "texto": "hum Rei de Jerusalem; hum Rei d’Hebron;"
+    },
+    {
+      "n": 11,
+      "texto": "hum Rei de Jerimoth; hum Rei de Laquis;"
+    },
+    {
+      "n": 12,
+      "texto": "hum Rei d’Eglon; hum Rei de Gazer;"
+    },
+    {
+      "n": 13,
+      "texto": "hum Rei de Dabir; hum Rei de Gader;"
+    },
+    {
+      "n": 14,
+      "texto": "hum Rei d’Herma; hum Rei d’Hered;"
+    },
+    {
+      "n": 15,
+      "texto": "hum Rei de Lebna; hum Rei d’Odullam;"
+    },
+    {
+      "n": 16,
+      "texto": "hum Rei de Maceda; hum Rei de Bethel;"
+    },
+    {
+      "n": 17,
+      "texto": "hum Rei de Tafua; hum Rei d’Ofer;"
+    },
+    {
+      "n": 18,
+      "texto": "hum Rei d’Afec; hum Rei de Saron;"
+    },
+    {
+      "n": 19,
+      "texto": "hum Rei de Medon; hum Rei d’Asor;"
+    },
+    {
+      "n": 20,
+      "texto": "hum Rei de Semeron; hum Rei d’Acsafh;"
+    },
+    {
+      "n": 21,
+      "texto": "hum Rei de Thenac; hum Rei de Mageddo;"
+    },
+    {
+      "n": 22,
+      "texto": "hum Rei de Cades; hum Rei de Jacanan do Carmelo;"
+    },
+    {
+      "n": 23,
+      "texto": "hum Rei de Dor, e da Provincia de Dor; hum Rei das Nações de Galgal;"
+    },
+    {
+      "n": 24,
+      "texto": "hum Rei de Thersa. Fazem por todos trinta e hum Reis."
+    }
+  ],
+  "notas": {
+    "a": {
+      "rotulo": "<em>(a) Que os filhos d’Israel desbaratárão.</em>",
+      "texto": "Em tempo, e debaixo do commando de Moysés, segundo o verso 6. Pereira."
+    },
+    "b": {
+      "rotulo": "<em>(b) Que tinha ficado dos Rafains.</em>",
+      "texto": "Isto he, da raça dos gigantes. Que assim verteo o nosso Interprete o termo Hebreo <em>Raphaim</em> no Cap. III. do Deuteronomio, verso 11. Pereira."
+    },
+    "c": {
+      "rotulo": "<em>(c) Da banda dáquem do Jordão.</em>",
+      "texto": "Todas as conquistas de Moysés na terra de Canaan forão sem passar o Jordão. Todas as de Josué forão passado elle. Por isso, fallando das conquistas de Moysés, vertemos no verso 1. <em>trans Jordanem</em>, da banda dalém: fallando aqui no verso 7. das conquistas de Josué, vertemos <em>trans Jordanem</em>, da banda dáquem: porque como já notámos noutras partes, de hum e outro sentido he susceptivel a preposição <em>trans</em>, segundo os diversos respeitos do lugar. Pereira."
+    }
+  }
+}

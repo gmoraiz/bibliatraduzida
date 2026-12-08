@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-04.pdf",
+      "paginas": [
+        151,
+        159
+      ],
+      "sha256": "020e8202d54ce05e37266724765da096cb5139ede583a57655e9423197752c82"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Neste mesmo tempo chamou Josué"
+  },
+  "ultimo": {
+    "versiculo": 34,
+    "trecho": "que o Senhor mesmo he Deos."
+  },
+  "recorte_sha256": "150780a084547c7bc3ee16bcf79cabfa5cbba820a8803a37b59357f4bb858f35",
+  "observacao": "A página 151 contém o título e 22:1. Na página 159 termina 22:34 e começa o capítulo XXIII. As notas (a) e (b) prosseguem nas páginas 152 e 154, respectivamente.",
+  "ocr_sha256": "b8f16ac8b480243ed624906c78881f86eadf187b55eb06dd43566589a4a17c33"
+}

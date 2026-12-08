@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-04.pdf",
+      "paginas": [
+        104,
+        108
+      ],
+      "sha256": "020e8202d54ce05e37266724765da096cb5139ede583a57655e9423197752c82"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Isto he o que os filhos d’Israel"
+  },
+  "ultimo": {
+    "versiculo": 15,
+    "trecho": "E descançou a terra de guerras."
+  },
+  "recorte_sha256": "20441a37c5dc6b68278ec118ba8ddb67895d512a29bfa1ba02c937ffef077dd0",
+  "observacao": "Páginas impressas 86–90. O número 14 repete-se no último versículo, que começa na p. 107 e termina na p. 108. A nota (d) acompanha a mesma passagem nas duas páginas.",
+  "ocr_sha256": "d3125c3cfe238c30a047c98c72926b88ec3d8835c65b0130639bf1fb87d9ce95"
+}

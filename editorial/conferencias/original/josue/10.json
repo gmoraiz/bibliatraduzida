@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-04.pdf",
+      "paginas": [
+        76,
+        86
+      ],
+      "sha256": "020e8202d54ce05e37266724765da096cb5139ede583a57655e9423197752c82"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Adonisedec, (a) Rei de Jerusalem,"
+  },
+  "ultimo": {
+    "versiculo": 43,
+    "trecho": "para o acampamento de Galgala."
+  },
+  "recorte_sha256": "69afbbfceff67e98f6f5ac72845d58c579efc988f5610338259f05ebdeb121db",
+  "observacao": "Páginas impressas 58–68, da página compartilhada com 9:27 até o final do versículo 43. A página seguinte abre o capítulo XI.",
+  "ocr_sha256": "e070c93c8eca9500dd096ba22342d0595237a44d8274e1dff66f56c0b95b5c85"
+}

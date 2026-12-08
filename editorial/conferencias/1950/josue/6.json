@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-02.pdf",
+      "paginas": [
+        289,
+        293
+      ],
+      "sha256": "f13458ab608159cda4947bc31c77505c5aeaf2c3a6594516b953d3376c5c858b"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Jericó porém estava fechada e bem fortificada,"
+  },
+  "ultimo": {
+    "versiculo": 27,
+    "trecho": "se divulgou por tôda a terra."
+  },
+  "recorte_sha256": "32120ecd4b86147afc8f23e39b68d1fc095b5290d40f74eaece7b00b083e6f0d",
+  "observacao": "O capítulo começa abaixo de 5:16 e termina antes de 7:1. A nota (1) começa no rodapé da página 289.",
+  "ocr_sha256": "0b387b9c6a27ec2cf5e52500a131c7e6372a0d34ca2e9f3c2440685fa267aa1d"
+}

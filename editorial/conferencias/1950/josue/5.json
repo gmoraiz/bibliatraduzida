@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-02.pdf",
+      "paginas": [
+        287,
+        289
+      ],
+      "sha256": "f13458ab608159cda4947bc31c77505c5aeaf2c3a6594516b953d3376c5c858b"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Depois que todos os reis dos amorreus"
+  },
+  "ultimo": {
+    "versiculo": 16,
+    "trecho": "como se lhe havia mandado."
+  },
+  "recorte_sha256": "34f92062b438c078edde206ba2439ef311086dbec6928572f6790875b06a6c5d",
+  "observacao": "As páginas extremas são compartilhadas com os capítulos 4 e 6. As três notas de Josué 5 terminam no recorte.",
+  "ocr_sha256": "25f2abe02a9d0bc7c1a302d0e0455c2c5bc2b573f0022c736f39083f7179d615"
+}

@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-04.pdf",
+      "paginas": [
+        127,
+        132
+      ],
+      "sha256": "020e8202d54ce05e37266724765da096cb5139ede583a57655e9423197752c82"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Todos os filhos d’Israel se ajuntárão"
+  },
+  "ultimo": {
+    "versiculo": 28,
+    "trecho": "segundo as suas familias."
+  },
+  "recorte_sha256": "a9be2d77c916424e150ed6467cbcd67ab37c584ca8c25f0ac632b39ea2f5ad4f",
+  "observacao": "Páginas impressas 109–114. A primeira página traz também o fim de Josué 17. A última encerra o versículo 28 e sua nota (d) e abre o capítulo 19.",
+  "ocr_sha256": "1544e2f887e72bf025f4f722c77fac816c8c19d873f9fa5325200ead79440175"
+}

@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-04.pdf",
+      "paginas": [
+        36,
+        40
+      ],
+      "sha256": "020e8202d54ce05e37266724765da096cb5139ede583a57655e9423197752c82"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Depois que elles passárão"
+  },
+  "ultimo": {
+    "versiculo": 25,
+    "trecho": "temais o Senhor vosso Deos."
+  },
+  "recorte_sha256": "b0725d3f1b42a3cc826d7d8a360b6a067202f422235e2e6095a8d694fa96a8a2",
+  "observacao": "A página física 36 abre com o título e contém 4:1–6. A nota (a) continua na página 37. O capítulo V começa depois de 4:25, em nova página.",
+  "ocr_sha256": "62111cb61cd9209b147209a43ea86b4ca74708e6fe95c24dcfda27d449da25c6"
+}

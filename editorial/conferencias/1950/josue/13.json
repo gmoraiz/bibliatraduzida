@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-02.pdf",
+      "paginas": [
+        318,
+        321
+      ],
+      "sha256": "f13458ab608159cda4947bc31c77505c5aeaf2c3a6594516b953d3376c5c858b"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Achando-se Josué velho"
+  },
+  "ultimo": {
+    "versiculo": 33,
+    "trecho": "como êle lho tinha dito."
+  },
+  "recorte_sha256": "dc567f699ba2283b889b8e4c8ef664d9f7bd7eaa10a40420a5a5e58c98bb8295",
+  "observacao": "A p. 318 começa no capítulo 12 e a p. 321 contém o começo do capítulo 14. A nota (1) de 13:3 está na p. 318.",
+  "ocr_sha256": "3ac092949d69e58eae3b843c22a27dddf94d010fae5628cb24b8be7c942749f8"
+}

@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-02.pdf",
+      "paginas": [
+        293,
+        297
+      ],
+      "sha256": "f13458ab608159cda4947bc31c77505c5aeaf2c3a6594516b953d3376c5c858b"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Mas os filhos de Israel violaram o mandamento,"
+  },
+  "ultimo": {
+    "versiculo": 26,
+    "trecho": "aquêle lugar o vale de Acor. (8)"
+  },
+  "recorte_sha256": "151b35de67c9eca141b38e28568e3a98cf73a1e3aa66461d0dff63537f1bed44",
+  "observacao": "O capítulo começa abaixo de 6:27. Oito chamadas, com o final das notas na página 297. O capítulo 8 começa na página seguinte.",
+  "ocr_sha256": "61046c0e45122c8e02e7ca41ff7cd084b0c5fd67128712c517748dbdf1981e33"
+}

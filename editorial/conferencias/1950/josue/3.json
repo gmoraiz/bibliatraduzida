@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-02.pdf",
+      "paginas": [
+        281,
+        284
+      ],
+      "sha256": "f13458ab608159cda4947bc31c77505c5aeaf2c3a6594516b953d3376c5c858b"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Josué pois, levantando-se de noite"
+  },
+  "ultimo": {
+    "versiculo": 17,
+    "trecho": "através do rio a pé enxuto."
+  },
+  "recorte_sha256": "0be078f147a68081293a7228cfb925933ccfa24ea5366537ad7c4f0579176f6c",
+  "observacao": "3:1 começa após 2:24. A nota (2) continua na página 282 e a (6) na 284. A página 285 começa com o capítulo 4.",
+  "ocr_sha256": "5a55b6c1483a029d4d1718bd7e93a5a7702aac598c29b3e189be20701e04d63c"
+}

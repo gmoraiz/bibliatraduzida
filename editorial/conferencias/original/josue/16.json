@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-04.pdf",
+      "paginas": [
+        119,
+        121
+      ],
+      "sha256": "020e8202d54ce05e37266724765da096cb5139ede583a57655e9423197752c82"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "A sorte, que cahio aos filhos de José"
+  },
+  "ultimo": {
+    "versiculo": 10,
+    "trecho": "pagando-lhes tributo."
+  },
+  "recorte_sha256": "790affe1df55b5ae5337f7bad8c3d65a733a5114b0ce6941d90acbbcaf3cc34c",
+  "observacao": "Páginas impressas 101–103. O início fica na p. 119 após o fim de Josué 15. O rodapé (a) de 16:2 continua na p. 120. A p. 121 também traz a abertura de Josué 17.",
+  "ocr_sha256": "5aff575d68a387d2811b34f5684e518925db817caa4f25c1165e23413967803c"
+}

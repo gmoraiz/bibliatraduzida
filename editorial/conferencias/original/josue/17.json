@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-04.pdf",
+      "paginas": [
+        121,
+        127
+      ],
+      "sha256": "020e8202d54ce05e37266724765da096cb5139ede583a57655e9423197752c82"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Cahio tambem a sorte á Tribu de Manassés"
+  },
+  "ultimo": {
+    "versiculo": 18,
+    "trecho": "e que he huma gente fortissima."
+  },
+  "recorte_sha256": "33bf8cedcabad255b616465305b1abad70477f1922136b3ea4378306c4246e78",
+  "observacao": "Páginas impressas 103–109. A nota (a) de 17:1 continua na p. 122. A nota (d) atravessa as pp. 123–124. O versículo final continua na p. 127 antes do título de Josué 18.",
+  "ocr_sha256": "27ddaf28d71a23e1e056d9272aee0396050bfcd94ba2311b6aff6a63762aee19"
+}

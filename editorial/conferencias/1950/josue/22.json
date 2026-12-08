@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-02.pdf",
+      "paginas": [
+        344,
+        349
+      ],
+      "sha256": "f13458ab608159cda4947bc31c77505c5aeaf2c3a6594516b953d3376c5c858b"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Neste mesmo tempo chamou Josué os rubenitas"
+  },
+  "ultimo": {
+    "versiculo": 34,
+    "trecho": "que o Senhor mesmo é Deus."
+  },
+  "recorte_sha256": "8b4eb3f828c3594473f3b798e692a49ce9e9823663db7ec46801e3fb34d39441",
+  "observacao": "A p. 344 contém 21:39–43 e as notas (1) e (2) de Josué 22. A p. 349 começa com a continuação de 22:32, segue até 22:34 e abre o capítulo 23.",
+  "ocr_sha256": "86614822f40ee17e98265e141f1b8c530dea773263b1e12b5fb483041a4fa16f"
+}
