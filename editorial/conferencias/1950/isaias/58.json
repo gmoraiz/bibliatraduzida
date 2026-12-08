@@ -1,0 +1,22 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-07.pdf",
+      "paginas": [
+        168,
+        170
+      ],
+      "sha256": "4aae758c79c7dc1d33b60eaafe744bb8e812f811c6ca10e4fb49d5455b0bad4f"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Clama, não cesse, levanta como trombeta"
+  },
+  "ultimo": {
+    "versiculo": 14,
+    "trecho": "Porque a bôca do Senhor falou."
+  },
+  "recorte_sha256": "de55720cb109c6e39710d6098fb2d74370841a3699e320ccec96969f36652471",
+  "observacao": "A página 170 também contém o início de Is 59."
+}

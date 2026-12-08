@@ -1,0 +1,22 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-07.pdf",
+      "paginas": [
+        47,
+        49
+      ],
+      "sha256": "4aae758c79c7dc1d33b60eaafe744bb8e812f811c6ca10e4fb49d5455b0bad4f"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Senhor, tu és o meu Deus:"
+  },
+  "ultimo": {
+    "versiculo": 12,
+    "trecho": "e virão a terra até se reduzirem a pó."
+  },
+  "recorte_sha256": "08ed0f18907fc2992a7ada2a64d20518da8fb9bd525b155b95be3dd1fd36d0b8",
+  "observacao": "O capítulo ocupa as páginas físicas 47 a 49."
+}

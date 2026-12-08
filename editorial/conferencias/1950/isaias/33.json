@@ -1,0 +1,22 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-07.pdf",
+      "paginas": [
+        76,
+        80
+      ],
+      "sha256": "4aae758c79c7dc1d33b60eaafe744bb8e812f811c6ca10e4fb49d5455b0bad4f"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Ai de ti, que roubas,"
+  },
+  "ultimo": {
+    "versiculo": 24,
+    "trecho": "será dêle tirada a iniqüidade. (11)"
+  },
+  "recorte_sha256": "3230ac215c8d7ee434b7cfc71b937a487233eb82ea2bdd1085a73d2d6fe73dc3",
+  "observacao": "A página 76 também contém o final de Is 32. O rodapé (11) de 33:24 termina no volume VII, página física 81, com «executou a vontade de Deus. — Pereira»."
+}

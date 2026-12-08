@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-07.pdf",
+      "paginas": [
+        30,
+        31
+      ],
+      "sha256": "4aae758c79c7dc1d33b60eaafe744bb8e812f811c6ca10e4fb49d5455b0bad4f"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "No ano em que Tartan entrou em Azot,"
+  },
+  "ultimo": {
+    "versiculo": 6,
+    "trecho": "E como poderemos nós escapar? (3)"
+  },
+  "recorte_sha256": "c96506f31cf4730a6e84323d92ee364c9cdbbaf1ee9321300fd81c8b707c49db",
+  "observacao": "A página 31 também contém o início de Is 21.",
+  "ocr_sha256": "685cb44713467c9909b6f75e345e017bf707e46377693ca3d39ec6f34f3a4f11"
+}

@@ -1,0 +1,22 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-07.pdf",
+      "paginas": [
+        180,
+        185
+      ],
+      "sha256": "4aae758c79c7dc1d33b60eaafe744bb8e812f811c6ca10e4fb49d5455b0bad4f"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Quem é êste, que vem de Edom,"
+  },
+  "ultimo": {
+    "versiculo": 19,
+    "trecho": "nem o teu nome se invocava sôbre nós. (7)"
+  },
+  "recorte_sha256": "22789b173abe46e182bd782f92becae6d048666e26ad17c1200f16f6aa7f263e",
+  "observacao": "A página 180 também contém o final de Is 62. A página 185 também contém o início de Is 64."
+}

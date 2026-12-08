@@ -1,0 +1,22 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-07.pdf",
+      "paginas": [
+        110,
+        114
+      ],
+      "sha256": "4aae758c79c7dc1d33b60eaafe744bb8e812f811c6ca10e4fb49d5455b0bad4f"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Eis-aqui o meu servo, eu o ampararei:"
+  },
+  "ultimo": {
+    "versiculo": 25,
+    "trecho": "E incendiou-o e êle não o entendeu. (6)"
+  },
+  "recorte_sha256": "85b507309057c1d0048713a7e35f1b5a9348a2661639a550170bd5a8de19fa2a",
+  "observacao": "A página 110 também contém o final de Is 41. A página 114 também contém o início de Is 43."
+}

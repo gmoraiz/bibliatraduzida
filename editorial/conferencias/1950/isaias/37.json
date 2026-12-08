@@ -1,0 +1,22 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-07.pdf",
+      "paginas": [
+        90,
+        95
+      ],
+      "sha256": "4aae758c79c7dc1d33b60eaafe744bb8e812f811c6ca10e4fb49d5455b0bad4f"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "E aconteceu que tendo ouvido a tal notícia"
+  },
+  "ultimo": {
+    "versiculo": 38,
+    "trecho": "seu filho, em seu lugar. (7)"
+  },
+  "recorte_sha256": "0a155b69293fd635f17890271271e505051d897336a61131492718a352a8c23b",
+  "observacao": "A página 90 também contém o final de Is 36. A página 95 também contém o início de Is 38."
+}

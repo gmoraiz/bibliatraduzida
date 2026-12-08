@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-13.pdf",
+      "paginas": [
+        54,
+        61
+      ],
+      "sha256": "32e120be0d0c86d90ec67afa1efac582b7d4b44e2e5c21ff5851e6e6450b4033"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "(a) Visão que teve Isaias,"
+  },
+  "ultimo": {
+    "versiculo": 22,
+    "trecho": "elle mesmo he reputado pelo Excelso."
+  },
+  "recorte_sha256": "e70452af9b33f7a2168734e4247aab21ddf5fee64fbd15b8bec692209824bc25",
+  "observacao": "Páginas impressas 16–23. O rodapé (y) começa na página 22 e termina na 23. Leitura conjectural documentada com a fotografia da linha em 2:20, «[si]mulacros».",
+  "ocr_sha256": "efd2ee46d7cc692c445f4304bfff69f2d697b35c8d4239d7232ed3e99ae8a94f"
+}

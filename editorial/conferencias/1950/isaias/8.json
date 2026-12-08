@@ -1,0 +1,22 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-06.pdf",
+      "paginas": [
+        427,
+        430
+      ],
+      "sha256": "addd7af5bd175a522cceb9108079c389b561a0ae4d7f024a30174e1556179486"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "E o Senhor me disse: Toma um livro grande,"
+  },
+  "ultimo": {
+    "versiculo": 22,
+    "trecho": "não poderá escapar do apêrto em que se acha."
+  },
+  "recorte_sha256": "c1b982a9526530d5f8454dac9d3bd7c27247c560b441897ec23c78c362cf7488",
+  "observacao": "A página 427 também contém o final de Is 7. A página 430 também contém o início de Is 9."
+}

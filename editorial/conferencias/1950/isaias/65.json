@@ -1,0 +1,22 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-07.pdf",
+      "paginas": [
+        187,
+        191
+      ],
+      "sha256": "4aae758c79c7dc1d33b60eaafe744bb8e812f811c6ca10e4fb49d5455b0bad4f"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Buscaram-me os que antes não perguntavam por mim,"
+  },
+  "ultimo": {
+    "versiculo": 25,
+    "trecho": "meu santo monte, diz o Senhor."
+  },
+  "recorte_sha256": "d1fd173b1bd3566cd3785f52b4495a4a6c7929a9afd3e3de6646eef771d52992",
+  "observacao": "A página 187 também contém o final de Is 64. A página 191 também contém o início de Is 66."
+}

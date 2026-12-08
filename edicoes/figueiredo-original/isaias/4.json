@@ -1,0 +1,78 @@
+{
+  "num": 4,
+  "sumario": "<em>Continuação das calamidades de Judá. Germe do Senhor em gloria. Reliquias d’Israel que ficárão salvas.</em>",
+  "versiculos": [
+    {
+      "n": 1,
+      "texto": "E Naquelle dia lançarão mão d’hum só homem sete mulheres, dizendo: Nós do nosso pão nos sustentaremos, e dos nossos vestidos nos cobriremos: o nosso unico intento he <sup data-nota=\"fn4_a\"><em>(a)</em></sup> que sejamos nós chamadas do teu nome, <sup data-nota=\"fn4_b\"><em>(b)</em></sup> tira o nosso opprobrio."
+    },
+    {
+      "n": 2,
+      "texto": "Naquelle dia se achará <sup data-nota=\"fn4_c\"><em>(c)</em></sup> o germe do Senhor em magnificencia e gloria, e o fruto da terra elevado, e exultação para aquelles d’Israel, que forem salvos."
+    },
+    {
+      "n": 3,
+      "texto": "E eis-aqui o que ha de acontecer: <sup data-nota=\"fn4_d\"><em>(d)</em></sup> Todo o que for deixado em Sião, e ficar em Jerusalem, santo será chamado, todo o que está escrito <sup data-nota=\"fn4_e\"><em>(e)</em></sup> na vida em Jerusalem."
+    },
+    {
+      "n": 4,
+      "texto": "Quando o Senhor alimpar as manchas das filhas de Sião, <sup data-nota=\"fn4_f\"><em>(f)</em></sup> e lavar o sangue do meio de Jerusalem com espirito de justiça, e com espirito d’ardor."
+    },
+    {
+      "n": 5,
+      "texto": "<sup data-nota=\"fn4_g\"><em>(g)</em></sup> E creará o Senhor sobre todo o lugar do monte de Sião, e onde elle foi invocado, huma nuvem de dia, e fumo e resplandor de fogo chammejante de noite: porque <sup data-nota=\"fn4_h\"><em>(h)</em></sup> sobre toda a gloria será a protecção."
+    },
+    {
+      "n": 6,
+      "texto": "E o tabernaculo será para fazer sombra de dia contra a calma, e para segurança, e guarida contra o torvelinho, e a chuva."
+    }
+  ],
+  "notas": {
+    "fn4_a": {
+      "rotulo": "<em>(a) Que sejamos nós chamadas do teu nome.</em>",
+      "texto": "Isto he, que nós sejamos tuas esposas; porque as mulheres tomavão os nomes dos maridos, e se denominavão por exemplo Maria de Cleofas, Maria de Jacob. Pereira."
+    },
+    "fn4_b": {
+      "rotulo": "<em>(b) Tira o nosso opprobrio.</em>",
+      "texto": "Que nos livres da esterilidade, dando-nos filhos: a qual esterilidade entre os Hebreos era hum opprobrio das mulheres. Pereira."
+    },
+    "fn4_c": {
+      "rotulo": "<em>(c) O germe do Senhor em magnificencia, &c.</em>",
+      "texto": "O renovo do Senhor em figura he Zorobabel sobrevivendo ás miserias do cativeiro de Babylonia para restaurar a Jerusalem: na realidade he Jesu Christo na magnificencia e gloria do seu Reino, que he a Igreja. Pereira."
+    },
+    "fn4_d": {
+      "rotulo": "<em>(d) Todo o que for deixado em Sião, &c.</em>",
+      "texto": "Todo o que da Synagoga passar para a Igreja de Christo, e nella for alistado, <em>será chamado santo</em>; porque todos os Christãos pelo Apostolo, e outros, são denominados santos, em razão de serem chamados á santidade, e porque pelo Baptismo e graça de Christo são santificados. Menoquio."
+    },
+    "fn4_e": {
+      "rotulo": "<em>(e) Na vida.</em>",
+      "texto": "No Livro da Vida. Menoquio."
+    },
+    "fn4_f": {
+      "rotulo": "<em>(f) E lavar, &c.</em>",
+      "texto": "Isto he, e castigar os Judeos pelo sangue dos Profetas, e sobre tudo pelo de Christo que derramárão nas ruas de Jerusalem. Pereira."
+    },
+    "fn4_g": {
+      "rotulo": "<em>(g) E creará, &c.</em>",
+      "texto": "Isto he, e fará nascer, ou vir sobre os membros da Igreja, que invocarem o seu Nome, huma nuvem de protecção para os defender e dirigir, e de luz para os alumear, á maneira da que guiava pelo deserto aos Israelitas, a que allude. Pereira."
+    },
+    "fn4_h": {
+      "rotulo": "<em>(h) Sobre toda a gloria, &c.</em>",
+      "texto": "Isto he, sobre to[d]os os homens insignes em santidade se estenderá a protecção do Senhor. He allusão ao Tabernaculo de Moysés, e Arca do Testamento, que era a gloria d’Israel. Pereira.",
+      "correcoes": [
+        {
+          "sugestao": "d",
+          "imagem": "/edicoes/figueiredo-original/isaias/4-nota-h.png",
+          "descricao": "Entre «to» e «os» resta um pequeno traço. São legíveis «os homens insignes em santidade» e o início «Isto he, sobre».",
+          "local": "Figueiredo original, tomo XIII, p. 36 (página física 74), nota (h) de Isaías 4:5.",
+          "explicacao": "A construção «to…os os homens» no rodapé e «todos os Christãos» no rodapé (d) da página anterior sustentam a restituição de «d».",
+          "fonte": {
+            "titulo": "Figueiredo, tomo XIII, pp. 35–36, notas (d) e (h).",
+            "url": "/edicoes/figueiredo-original/isaias/4.pdf#page=2"
+          },
+          "pdf": "/edicoes/figueiredo-original/isaias/4.pdf#page=3"
+        }
+      ]
+    }
+  }
+}

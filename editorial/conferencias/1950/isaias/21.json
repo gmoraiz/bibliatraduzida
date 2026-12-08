@@ -1,0 +1,22 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-07.pdf",
+      "paginas": [
+        31,
+        35
+      ],
+      "sha256": "4aae758c79c7dc1d33b60eaafe744bb8e812f811c6ca10e4fb49d5455b0bad4f"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Desgraça do deserto do mar."
+  },
+  "ultimo": {
+    "versiculo": 17,
+    "trecho": "Porque o Senhor Deus de Israel falou."
+  },
+  "recorte_sha256": "60d30f75e4c62c397cb133f1fe1e5309cc18979becf87019f90fe97533cda922",
+  "observacao": "A página 31 também contém o final de Is 20. A página 35 também contém o início de Is 22."
+}

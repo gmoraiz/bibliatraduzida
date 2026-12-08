@@ -1,0 +1,22 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-07.pdf",
+      "paginas": [
+        130,
+        133
+      ],
+      "sha256": "4aae758c79c7dc1d33b60eaafe744bb8e812f811c6ca10e4fb49d5455b0bad4f"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Desce, assenta-te no pó,"
+  },
+  "ultimo": {
+    "versiculo": 15,
+    "trecho": "Não há quem te salve."
+  },
+  "recorte_sha256": "80d27bb7a19ac0531a7b6611f74ecb11943eab1deb6b5720242c32a44ea53a87",
+  "observacao": "A página 130 também contém o final de Is 46. A página 133 também contém o início de Is 48."
+}

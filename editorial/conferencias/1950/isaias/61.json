@@ -1,0 +1,22 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-07.pdf",
+      "paginas": [
+        176,
+        178
+      ],
+      "sha256": "4aae758c79c7dc1d33b60eaafe744bb8e812f811c6ca10e4fb49d5455b0bad4f"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "O Espírito do Senhor repousou sôbre mim,"
+  },
+  "ultimo": {
+    "versiculo": 11,
+    "trecho": "o louvor diante de tôdas as gentes."
+  },
+  "recorte_sha256": "c938867f976cf38213833d281b81ae742c45c20d2b671f2b830d006cb151bb16",
+  "observacao": "A página 176 também contém o final de Is 60. A página 178 também contém o início de Is 62."
+}

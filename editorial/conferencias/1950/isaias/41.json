@@ -1,0 +1,22 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-07.pdf",
+      "paginas": [
+        106,
+        110
+      ],
+      "sha256": "4aae758c79c7dc1d33b60eaafe744bb8e812f811c6ca10e4fb49d5455b0bad4f"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Calem-se diante de mim as ilhas,"
+  },
+  "ultimo": {
+    "versiculo": 29,
+    "trecho": "Vento e vaidade os seus simulacros."
+  },
+  "recorte_sha256": "b1bc31526abd1a7b63241d29b9c2b636790eed26b5791c920da36e24c2b7e3d7",
+  "observacao": "A página 106 também contém o final de Is 40. A página 110 também contém o início de Is 42."
+}

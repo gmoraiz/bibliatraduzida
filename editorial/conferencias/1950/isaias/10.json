@@ -1,0 +1,22 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-06.pdf",
+      "paginas": [
+        435,
+        439
+      ],
+      "sha256": "addd7af5bd175a522cceb9108079c389b561a0ae4d7f024a30174e1556179486"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Ai dos que estabelecem leis iníquas:"
+  },
+  "ultimo": {
+    "versiculo": 34,
+    "trecho": "E o Líbano cairá com os seus altos. (13)"
+  },
+  "recorte_sha256": "49745f5e220f80271b60d0c02f4688c17778c8c96675d2fea47227c672c41389",
+  "observacao": "A página 435 também contém o final de Is 9. O rodapé (13) de 10:34 continua no volume VI, página física 440, até «Veja-se acima o versículo 18»."
+}

@@ -1,0 +1,22 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-07.pdf",
+      "paginas": [
+        137,
+        142
+      ],
+      "sha256": "4aae758c79c7dc1d33b60eaafe744bb8e812f811c6ca10e4fb49d5455b0bad4f"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Ouvi, ilhas, e atendei,"
+  },
+  "ultimo": {
+    "versiculo": 26,
+    "trecho": "o Redentor é o forte de Jacó. (9)"
+  },
+  "recorte_sha256": "ec94729df82e2886180844e4666f69e0cf8116f59ca31f265dd03e2c98f14476",
+  "observacao": "A página 137 também contém o final de Is 48. A página 142 também contém o início de Is 50."
+}

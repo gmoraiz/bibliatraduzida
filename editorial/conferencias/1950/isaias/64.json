@@ -1,0 +1,22 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-07.pdf",
+      "paginas": [
+        185,
+        187
+      ],
+      "sha256": "4aae758c79c7dc1d33b60eaafe744bb8e812f811c6ca10e4fb49d5455b0bad4f"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Oxalá romperas tu os céus e desceras de lá:"
+  },
+  "ultimo": {
+    "versiculo": 12,
+    "trecho": "e afligir-nos-ás até às últimas?"
+  },
+  "recorte_sha256": "c1a39aafe831c1cfb51bee5971bfc57ec68d6129d565c56b346ee7ccfa7f3e71",
+  "observacao": "A página 185 também contém o final de Is 63. A página 187 também contém o início de Is 65."
+}

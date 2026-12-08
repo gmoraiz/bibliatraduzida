@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-06.pdf",
+      "paginas": [
+        391,
+        399
+      ],
+      "sha256": "addd7af5bd175a522cceb9108079c389b561a0ae4d7f024a30174e1556179486"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Visão de Isaías, filho de Amós,"
+  },
+  "ultimo": {
+    "versiculo": 31,
+    "trecho": "e não haverá quem a apague. (24)"
+  },
+  "recorte_sha256": "933f3cefe2adb967c728ea1ed9d05a13b84a54e07deac58c5f440fb7105a7d7a",
+  "observacao": "A página 390 encerra a introdução. A página 399 contém 1:31 e seu rodapé (24), seguidos respectivamente pelo início do capítulo 2 e pelas notas (1) e (2) de 2:1–2.",
+  "ocr_sha256": "d73a3b276a00ac26d2f058e85224a37732ceb38ba8835b7ea4c1d088ece4ca17"
+}

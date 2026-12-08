@@ -1,0 +1,22 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-07.pdf",
+      "paginas": [
+        144,
+        148
+      ],
+      "sha256": "4aae758c79c7dc1d33b60eaafe744bb8e812f811c6ca10e4fb49d5455b0bad4f"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Ouvi-me todos os que seguis o que é justo,"
+  },
+  "ultimo": {
+    "versiculo": 23,
+    "trecho": "e como caminho aos viandantes."
+  },
+  "recorte_sha256": "2e40e0a61d8d57174a61174a531e9c872a610da648b7d72f63de34dace4c6149",
+  "observacao": "A página 144 também contém o final de Is 50. A página 148 também contém o início de Is 52."
+}

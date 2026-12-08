@@ -1,0 +1,22 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-07.pdf",
+      "paginas": [
+        50,
+        52
+      ],
+      "sha256": "4aae758c79c7dc1d33b60eaafe744bb8e812f811c6ca10e4fb49d5455b0bad4f"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Naquele dia se cantará êste cântico"
+  },
+  "ultimo": {
+    "versiculo": 21,
+    "trecho": "os seus violentamente mortos."
+  },
+  "recorte_sha256": "4c9aa5ae5bca23beb473fb9ed455f26c32c4ac5e1018051a139b31260bec6d19",
+  "observacao": "A página 52 também contém o início de Is 27."
+}

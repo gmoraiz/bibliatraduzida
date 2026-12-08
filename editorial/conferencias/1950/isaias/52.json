@@ -1,0 +1,22 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-07.pdf",
+      "paginas": [
+        148,
+        152
+      ],
+      "sha256": "4aae758c79c7dc1d33b60eaafe744bb8e812f811c6ca10e4fb49d5455b0bad4f"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Levanta-te, ó Sião, levanta-te,"
+  },
+  "ultimo": {
+    "versiculo": 15,
+    "trecho": "o contemplaram. (9)"
+  },
+  "recorte_sha256": "5318877eaa9374305dd9fcf2c914a07b71f135c00dc8f608422bf744ffe731cb",
+  "observacao": "A página 148 também contém o final de Is 51. A página 152 também contém o início de Is 53."
+}

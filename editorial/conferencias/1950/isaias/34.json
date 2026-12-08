@@ -1,0 +1,22 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-07.pdf",
+      "paginas": [
+        81,
+        85
+      ],
+      "sha256": "4aae758c79c7dc1d33b60eaafe744bb8e812f811c6ca10e4fb49d5455b0bad4f"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Chegai, gentes, e ouvi,"
+  },
+  "ultimo": {
+    "versiculo": 17,
+    "trecho": "de geração em geração habitarão nela. (9)"
+  },
+  "recorte_sha256": "26ccd7bd31e634fa93f22cb03e529d1339309e744a56f90ab234331b2d9c07d6",
+  "observacao": "A página 85 também contém o início de Is 35."
+}

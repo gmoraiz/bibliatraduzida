@@ -1,0 +1,22 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-07.pdf",
+      "paginas": [
+        164,
+        167
+      ],
+      "sha256": "4aae758c79c7dc1d33b60eaafe744bb8e812f811c6ca10e4fb49d5455b0bad4f"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "O Justo perece, e não há quem considere"
+  },
+  "ultimo": {
+    "versiculo": 21,
+    "trecho": "Não há paz para os ímpios, diz o Senhor Deus."
+  },
+  "recorte_sha256": "427526ec232bf216285a8f12daaa95823fc6155a24b67047c0fbea12d318b23e",
+  "observacao": "O capítulo ocupa as páginas físicas 164 a 167."
+}

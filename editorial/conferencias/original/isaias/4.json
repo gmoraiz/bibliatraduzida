@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-13.pdf",
+      "paginas": [
+        72,
+        74
+      ],
+      "sha256": "32e120be0d0c86d90ec67afa1efac582b7d4b44e2e5c21ff5851e6e6450b4033"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "E Naquelle dia lançarão mão"
+  },
+  "ultimo": {
+    "versiculo": 6,
+    "trecho": "e guarida contra o torvelinho, e a chuva."
+  },
+  "recorte_sha256": "43317051fe7726fd1966e452617f37952a15241bfca84fecb539ac8600396cac",
+  "observacao": "Páginas impressas 34–36. O rodapé (c) continua na página 35. Leitura conjectural documentada com a fotografia da linha em 4:5, nota (h), «to[d]os».",
+  "ocr_sha256": "4f0fcac075e0bfd18918bfceb9358fd1300f4b03f2057ebd690adc5b4e2ef685"
+}

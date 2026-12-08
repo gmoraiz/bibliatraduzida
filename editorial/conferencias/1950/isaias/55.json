@@ -1,0 +1,22 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-07.pdf",
+      "paginas": [
+        159,
+        161
+      ],
+      "sha256": "4aae758c79c7dc1d33b60eaafe744bb8e812f811c6ca10e4fb49d5455b0bad4f"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Todos vós os que tendes sêde,"
+  },
+  "ultimo": {
+    "versiculo": 13,
+    "trecho": "para ser um sinal eterno, que não será tirado."
+  },
+  "recorte_sha256": "56b826252dd3bafaf97e6adac825d396162e488cc919a1015bbe7181ee2ef13a",
+  "observacao": "A página 159 também contém o final de Is 54. A página 161 também contém o início de Is 56."
+}

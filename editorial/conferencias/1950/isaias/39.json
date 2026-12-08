@@ -1,0 +1,22 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-07.pdf",
+      "paginas": [
+        99,
+        101
+      ],
+      "sha256": "4aae758c79c7dc1d33b60eaafe744bb8e812f811c6ca10e4fb49d5455b0bad4f"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Naquele tempo enviou Merodac Baladan,"
+  },
+  "ultimo": {
+    "versiculo": 8,
+    "trecho": "e verdade em meus dias."
+  },
+  "recorte_sha256": "a95a817bb9be3a4718059ffee71cf08bc1601added812b946df3e376d15681ef",
+  "observacao": "A página 99 também contém o final de Is 38. A página 101 também contém o início de Is 40."
+}

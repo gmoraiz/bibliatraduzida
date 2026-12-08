@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-13.pdf",
+      "paginas": [
+        160,
+        164
+      ],
+      "sha256": "32e120be0d0c86d90ec67afa1efac582b7d4b44e2e5c21ff5851e6e6450b4033"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "(a) Pezo de Damasco."
+  },
+  "ultimo": {
+    "versiculo": 14,
+    "trecho": "e a sorte dos que nos saqueão."
+  },
+  "recorte_sha256": "8795ed0e96e1a6ed6baed2b79ac713cd170c55096b5273259ab7a23fcd97cfb2",
+  "observacao": "Páginas impressas 122–126. A página inicial contém o final de Is 16. Os rodapés (a) e (h) prosseguem na página seguinte.",
+  "ocr_sha256": "81bc13621f9482c6001fc83c314a0ce4ff75c080f6d01e3eceb8b570ba57564a"
+}

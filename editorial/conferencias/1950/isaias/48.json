@@ -1,0 +1,22 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-07.pdf",
+      "paginas": [
+        133,
+        137
+      ],
+      "sha256": "4aae758c79c7dc1d33b60eaafe744bb8e812f811c6ca10e4fb49d5455b0bad4f"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Ouvi estas coisas, casa de Jacó,"
+  },
+  "ultimo": {
+    "versiculo": 22,
+    "trecho": "Para os ímpios não há paz, diz o Senhor."
+  },
+  "recorte_sha256": "41a673c857adb82eaccf035b0edae7c801f40d99e858d0a82f10d8c72a6c16fa",
+  "observacao": "A página 133 também contém o final de Is 47. A página 137 também contém o início de Is 49."
+}

@@ -1,0 +1,22 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-07.pdf",
+      "paginas": [
+        170,
+        172
+      ],
+      "sha256": "4aae758c79c7dc1d33b60eaafe744bb8e812f811c6ca10e4fb49d5455b0bad4f"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Eis-aí está que a mão do Senhor não é abreviada"
+  },
+  "ultimo": {
+    "versiculo": 21,
+    "trecho": "desde agora e até para tôda a eternidade."
+  },
+  "recorte_sha256": "4ec599799080658c7ee1bb8b0b082f9a4d893439066fa60ee4600bf638252dd4",
+  "observacao": "A página 170 também contém o final de Is 58."
+}

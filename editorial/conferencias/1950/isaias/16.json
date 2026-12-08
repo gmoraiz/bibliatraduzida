@@ -1,0 +1,22 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-07.pdf",
+      "paginas": [
+        16,
+        18
+      ],
+      "sha256": "4aae758c79c7dc1d33b60eaafe744bb8e812f811c6ca10e4fb49d5455b0bad4f"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Envia, Senhor, o cordeiro dominador da terra,"
+  },
+  "ultimo": {
+    "versiculo": 14,
+    "trecho": "e diminuído, de nenhum modo grande. (6)."
+  },
+  "recorte_sha256": "c35cb98466d2aafff2c077277a609cd9cee9943bede30788b8d7039b74ba770f",
+  "observacao": "A página 18 também contém o início de Is 17."
+}

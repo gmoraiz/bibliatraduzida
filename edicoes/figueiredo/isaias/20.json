@@ -1,0 +1,44 @@
+{
+  "num": 20,
+  "sumario": "CATIVEIRO DOS EGÍPCIOS E DOS ETÍOPES.",
+  "versiculos": [
+    {
+      "n": 1,
+      "texto": "No ano em que Tartan entrou em Azot, depois de o ter enviado Sargon, rei dos assírios, e pelejado contra Azot, e havendo-a já tomado: <sup data-nota=\"fn20_1\">(1)</sup>"
+    },
+    {
+      "n": 2,
+      "texto": "Naquele tempo falou o Senhor por mão de Isaías, filho de Amós, dizendo: Vai, desata de teus lombos o saco, e tira o próprio calçado dos teus pés. E fê-lo assim indo nu, e descalço. <sup data-nota=\"fn20_2\">(2)</sup>"
+    },
+    {
+      "n": 3,
+      "texto": "E disse o Senhor: Assim como meu servo Isaías andou nu, e descalço, para ser um sinal e um prognóstico de três anos sôbre o Egito, e sôbre a Etiópia,"
+    },
+    {
+      "n": 4,
+      "texto": "assim levará diante de si o rei dos assírios o cativeiro do Egito e a transmigração da Etiópia, de moços e velhos, nus, descalços e descompostos para ignomínia do Egito."
+    },
+    {
+      "n": 5,
+      "texto": "E temerão os israelitas, e se envergonharão de ter pôsto a sua esperança na Etiópia e a sua glória no Egito."
+    },
+    {
+      "n": 6,
+      "texto": "E dirá o habitador desta ilha naquele dia: Eis-aqui tendes qual era a nossa esperança, a que homens recorremos nós implorando socorro, para nos livrarem da violência do rei dos assírios: E como poderemos nós escapar? <sup data-nota=\"fn20_3\">(3)</sup>"
+    }
+  ],
+  "notas": {
+    "fn20_1": {
+      "rotulo": "NO ANO EM QUE TARTAN",
+      "texto": "Calmet julga que Tartan não é nome próprio de homem, mas apelativo de ofício, que êle tivesse e exercesse na côrte de Sargon. AZOT — Uma das cinco cidades dos filisteus. SARGON — Foi o fundador da última dinastia que reinou em Nínive. Sucedeu a Salmanasar em 722, acabou o cêrco de Samaria, cuja queda arruinou por completo o reino de Israel. Em 720, tinha batido o rei do Egito e a Etiópia Schabak, que veio muito tarde em socorro dos israelitas, mas que ao menos queria salvar Hamon, rei de Gaza, seu aliado. Foi porém vencido pelo exército assírio, e teve de se fazer reconhecer tributário a Sargon. A campanha contra Azot teve lugar em 711. Sargon morreu seis anos depois, em 705, deixando o reino da Assíria a seu filho Senaquerib."
+    },
+    "fn20_2": {
+      "rotulo": "POR MÃO",
+      "texto": "Hebraísmo, por por meio de, servindo Isaías de intermediário. NU — Segundo o usus loquendi; não quer designar a nudez completa, mas sim o hábito ligeiro; no caso presente indica que estava despojado do manto do luto que o cobria e descalço."
+    },
+    "fn20_3": {
+      "rotulo": "ILHA",
+      "texto": "O têrmo original significa região afastada, longínqua e próxima do mar. Refere-se o texto aos habitantes das regiões marítimas da Palestina."
+    }
+  }
+}

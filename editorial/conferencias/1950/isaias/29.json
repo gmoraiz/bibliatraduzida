@@ -1,0 +1,22 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-07.pdf",
+      "paginas": [
+        63,
+        66
+      ],
+      "sha256": "4aae758c79c7dc1d33b60eaafe744bb8e812f811c6ca10e4fb49d5455b0bad4f"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Ai Ariel, Ariel cidade,"
+  },
+  "ultimo": {
+    "versiculo": 24,
+    "trecho": "e os murmuradores aprenderão a lei. (6)"
+  },
+  "recorte_sha256": "49c681c4ca952051fb2c58f79c16076ce0651b4ca6c12284c9ed9c480a9c397f",
+  "observacao": "O capítulo ocupa as páginas físicas 63 a 66."
+}

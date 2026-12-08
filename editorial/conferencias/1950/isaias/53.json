@@ -1,0 +1,22 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-07.pdf",
+      "paginas": [
+        152,
+        156
+      ],
+      "sha256": "4aae758c79c7dc1d33b60eaafe744bb8e812f811c6ca10e4fb49d5455b0bad4f"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Quem deu crédito ao que nos ouviu?"
+  },
+  "ultimo": {
+    "versiculo": 12,
+    "trecho": "e rogou pelos transgressores da lei. (8)"
+  },
+  "recorte_sha256": "618e051db4130bf262e40b268c28842caca341e00129325c611230c36845db2c",
+  "observacao": "A página 152 também contém o final de Is 52. A página 156 também contém o início de Is 54."
+}

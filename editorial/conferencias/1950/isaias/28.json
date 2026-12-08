@@ -1,0 +1,22 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-07.pdf",
+      "paginas": [
+        55,
+        62
+      ],
+      "sha256": "4aae758c79c7dc1d33b60eaafe744bb8e812f811c6ca10e4fb49d5455b0bad4f"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Ai da coroa de soberba,"
+  },
+  "ultimo": {
+    "versiculo": 29,
+    "trecho": "e engrandecer a sua justiça."
+  },
+  "recorte_sha256": "a4d872484ad655fef9265d6fae0b9d1514d30a82db1b5d2f8a4e8e79091d8478",
+  "observacao": "A página 55 também contém o final de Is 27."
+}

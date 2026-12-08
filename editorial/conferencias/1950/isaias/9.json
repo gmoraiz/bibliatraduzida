@@ -1,0 +1,22 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-06.pdf",
+      "paginas": [
+        430,
+        435
+      ],
+      "sha256": "addd7af5bd175a522cceb9108079c389b561a0ae4d7f024a30174e1556179486"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "No primeiro tempo foi levemente combatida"
+  },
+  "ultimo": {
+    "versiculo": 21,
+    "trecho": "mas ainda está alçada a sua mão."
+  },
+  "recorte_sha256": "b4182fabb5a9e2f19e43f8ab438c8c528c364464630d6e5306d7c22310bacd7d",
+  "observacao": "A página 430 também contém o final de Is 8. A página 435 também contém o início de Is 10."
+}

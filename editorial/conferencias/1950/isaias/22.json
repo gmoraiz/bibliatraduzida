@@ -1,0 +1,22 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-07.pdf",
+      "paginas": [
+        35,
+        39
+      ],
+      "sha256": "4aae758c79c7dc1d33b60eaafe744bb8e812f811c6ca10e4fb49d5455b0bad4f"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Opróbrio do Vale da Visão."
+  },
+  "ultimo": {
+    "versiculo": 25,
+    "trecho": "porque o Senhor falou."
+  },
+  "recorte_sha256": "1947d587b2b68331de7ad83d9897219e3ad13a049e8d917f4298e49eb57a95c7",
+  "observacao": "A página 35 também contém o final de Is 21. A página 39 também contém o início de Is 23."
+}

@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-06.pdf",
+      "paginas": [
+        403,
+        408
+      ],
+      "sha256": "addd7af5bd175a522cceb9108079c389b561a0ae4d7f024a30174e1556179486"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Eis-aqui pois que o Soberano Senhor"
+  },
+  "ultimo": {
+    "versiculo": 26,
+    "trecho": "desolada se assentará em terra."
+  },
+  "recorte_sha256": "3a5e02425fc46d860ebead1ed0a6e823d5f394864ad16ba3aeaeab1218d397fa",
+  "observacao": "A página 403 também contém o final de Is 2. Em 3:22, o fim da última linha da página 407 está cortado. A fotografia do rodapé (11) documenta a palavra apagada. A leitura conjectural «[seu]» apoia-se na nota (s) da original, tomo XIII, p. 31.",
+  "ocr_sha256": "99cc7c060393b267376b54e4c17073a3dcd38407d5f0921e51ccc5ec7e36921a"
+}

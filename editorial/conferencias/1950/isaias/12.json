@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-07.pdf",
+      "paginas": [
+        5,
+        5
+      ],
+      "sha256": "4aae758c79c7dc1d33b60eaafe744bb8e812f811c6ca10e4fb49d5455b0bad4f"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "E dirás naquele dia: Eu te rendo, Senhor,"
+  },
+  "ultimo": {
+    "versiculo": 6,
+    "trecho": "o Santo de Israel está no meio de ti."
+  },
+  "recorte_sha256": "7042d6a3e8b191081f50ca507787c8e8fd94d962694e366555008d6b7c4e673b",
+  "observacao": "O capítulo abre o texto bíblico do volume VII após o imprimátur. O último versículo e o rodapé (1) terminam na página 5. A página 6 abre o capítulo 13.",
+  "ocr_sha256": "b3629e76e9d4ff9cfb0a1d7c3afdc2477ccc51a920377af65a084bb8735d1fc5"
+}

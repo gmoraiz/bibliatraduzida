@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-13.pdf",
+      "paginas": [
+        82,
+        89
+      ],
+      "sha256": "32e120be0d0c86d90ec67afa1efac582b7d4b44e2e5c21ff5851e6e6450b4033"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "No anno, em que o Rei Ozías"
+  },
+  "ultimo": {
+    "versiculo": 13,
+    "trecho": "que ficar nella, (r) será santa."
+  },
+  "recorte_sha256": "40e0ca646a691e468033ba685752e55e9323d8395c7a5b9bc6fa3e68448929da",
+  "observacao": "Páginas impressas 44–51. Faltava a página 51, que completa o versículo 13, a nota (q) e a nota (r). As páginas 44 e 51 também contêm partes dos capítulos 5 e 7.",
+  "ocr_sha256": "eb7f4dba619d31dffd97ed204ae2288544d59aeaaa24cdd0c5e4eefb16166e6c"
+}

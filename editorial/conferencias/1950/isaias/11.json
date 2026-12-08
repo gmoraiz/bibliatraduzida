@@ -1,0 +1,22 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-06.pdf",
+      "paginas": [
+        440,
+        444
+      ],
+      "sha256": "addd7af5bd175a522cceb9108079c389b561a0ae4d7f024a30174e1556179486"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "E sairá uma vara do tronco de Jessé,"
+  },
+  "ultimo": {
+    "versiculo": 16,
+    "trecho": "em que saiu da Terra do Egito."
+  },
+  "recorte_sha256": "ca8ab8ba789e1cd7c84abad91093f82077ba2fb850905859ae4be7f44bf0a5ab",
+  "observacao": "Fim do volume VI. O capítulo 12 abre o texto bíblico do volume VII na página física 5."
+}

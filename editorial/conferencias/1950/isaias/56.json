@@ -1,0 +1,22 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-07.pdf",
+      "paginas": [
+        161,
+        163
+      ],
+      "sha256": "4aae758c79c7dc1d33b60eaafe744bb8e812f811c6ca10e4fb49d5455b0bad4f"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Eis-aqui o que diz o Senhor: Guardai o direito,"
+  },
+  "ultimo": {
+    "versiculo": 12,
+    "trecho": "assim também amanhã, e ainda muito mais."
+  },
+  "recorte_sha256": "4c0264b2f04d90e6f3a697c72889249d8d7614de3bcaa1067ad3cdafa395fccf",
+  "observacao": "A página 161 também contém o final de Is 55."
+}

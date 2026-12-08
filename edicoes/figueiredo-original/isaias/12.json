@@ -1,0 +1,56 @@
+{
+  "num": 12,
+  "sumario": "<em>Cantico d’acção de graças pelo livramento das duas casas de Israel e de Judá.</em>",
+  "versiculos": [
+    {
+      "n": 1,
+      "texto": "E Dirás naquelle dia: Eu te rendo, Senhor, as graças, <sup data-nota=\"fn12_a\"><em>(a)</em></sup> porque te iraste contra mim: o teu furor se aplacou, e tu me consolaste."
+    },
+    {
+      "n": 2,
+      "texto": "<sup data-nota=\"fn12_b\"><em>(b)</em></sup> Eis-aqui está Deos Salvador meu, resolutamente obrarei, e não temerei: porque o Senhor he a minha fortaleza, e a minha gloria, e elle se tornou para mim em salvação."
+    },
+    {
+      "n": 3,
+      "texto": "<sup data-nota=\"fn12_c\"><em>(c)</em></sup> Vós tirareis com gosto aguas das fontes do Salvador:"
+    },
+    {
+      "n": 4,
+      "texto": "<sup data-nota=\"fn12_d\"><em>(d)</em></sup> e direis naquelle dia: Louvai ao Senhor, e invocai o seu Nome: fazei notorios entre os Póvos os seus designios: lembrai-vos que o seu Nome he excelso."
+    },
+    {
+      "n": 5,
+      "texto": "Cantai ao Senhor, porque elle fez cousas magnificas: annunciai isto em toda a terra."
+    },
+    {
+      "n": 6,
+      "texto": "Exulta, <sup data-nota=\"fn12_e\"><em>(e)</em></sup> e louva morada de Sião: <sup data-nota=\"fn12_f\"><em>(f)</em></sup> porque o Grande, o Santo d’Israel está no meio de ti."
+    }
+  ],
+  "notas": {
+    "fn12_a": {
+      "rotulo": "<em>(a) Porque te iraste contra mim.</em>",
+      "texto": "Já se vê que o Povo, ao qual introduz aqui o Profeta entoando este Cantico, de nenhum modo rende a Deos as graças por se ter irado contra elle; porque isto seria, como adverte Calmet, insultar a sua Justiça, e approvar o peccado; mas engrandece a sua Bondade por ter deposto a ira, lembrando-se para com elle da sua Misericordia. Pereira."
+    },
+    "fn12_b": {
+      "rotulo": "<em>(b) Eis-aqui está Deos Salvador meu.</em>",
+      "texto": "A Igreja no uso que faz deste Cantico, reconhece aqui a Jesu Christo por este seu Salvador. Pereira."
+    },
+    "fn12_c": {
+      "rotulo": "<em>(c) Vós tirareis com gosto aguas das fontes do Salvador.</em>",
+      "texto": "Por estas aguas se deve entender a doutrina Evangelica. S. Jeronymo."
+    },
+    "fn12_d": {
+      "rotulo": "<em>(d) E direis naquelle dia:</em>",
+      "texto": "Estas palavras referem-se aos Apostolos, a quem se manda, que fação cantar os louvores de Deos aos Povos convertidos do Gentilismo. S. Jeronymo."
+    },
+    "fn12_e": {
+      "rotulo": "<em>(e) E louva.</em>",
+      "texto": "Isto he, ao Senhor. Pereira."
+    },
+    "fn12_f": {
+      "rotulo": "<em>(f) Porque o Grande, &c.</em>",
+      "texto": "Ou tambem: <em>porque grande he no meio de ti o Santo d’Israel.</em> Aqui parece haver, segundo Calmet, huma allusão ao nome de <em>Emmanuel</em>, que significa <em>Deos comnosco.</em> Pereira."
+    }
+  }
+}

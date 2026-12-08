@@ -1,0 +1,22 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-07.pdf",
+      "paginas": [
+        118,
+        122
+      ],
+      "sha256": "4aae758c79c7dc1d33b60eaafe744bb8e812f811c6ca10e4fb49d5455b0bad4f"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Agora pois ouve-me tu, ó Jacó servo meu,"
+  },
+  "ultimo": {
+    "versiculo": 28,
+    "trecho": "e ao Templo: Tu serás fundado. (4)"
+  },
+  "recorte_sha256": "95c51417c94abe2cef60182fb061cec246fc9112e2b2af64635bcca4832f80a1",
+  "observacao": "A página 118 também contém o final de Is 43. A página 122 também contém o início de Is 45."
+}

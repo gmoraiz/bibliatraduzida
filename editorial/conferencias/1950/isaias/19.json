@@ -1,0 +1,22 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-07.pdf",
+      "paginas": [
+        24,
+        29
+      ],
+      "sha256": "4aae758c79c7dc1d33b60eaafe744bb8e812f811c6ca10e4fb49d5455b0bad4f"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Desgraça do Egito. Eis-aí subirá o Senhor"
+  },
+  "ultimo": {
+    "versiculo": 25,
+    "trecho": "Porém a minha herança é Israel."
+  },
+  "recorte_sha256": "61b1e1d188978cdbe6f744c8396563731628714b5fedf5c0f7afc071b200f421",
+  "observacao": "O capítulo ocupa as páginas físicas 24 a 29."
+}

@@ -1,0 +1,22 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-07.pdf",
+      "paginas": [
+        42,
+        46
+      ],
+      "sha256": "4aae758c79c7dc1d33b60eaafe744bb8e812f811c6ca10e4fb49d5455b0bad4f"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Eis-aí dissipará o Senhor a terra"
+  },
+  "ultimo": {
+    "versiculo": 23,
+    "trecho": "na presença dos seus anciãos. (9)"
+  },
+  "recorte_sha256": "720d16d5a602ffe03c168c83b12c95cf6d40d1c70fb4abc13e5805e274c8ef98",
+  "observacao": "A página 42 também contém o final de Is 23."
+}

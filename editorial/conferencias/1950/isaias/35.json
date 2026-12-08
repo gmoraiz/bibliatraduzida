@@ -1,0 +1,22 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-07.pdf",
+      "paginas": [
+        85,
+        86
+      ],
+      "sha256": "4aae758c79c7dc1d33b60eaafe744bb8e812f811c6ca10e4fb49d5455b0bad4f"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "A terra deserta e sem caminho se alegrará,"
+  },
+  "ultimo": {
+    "versiculo": 10,
+    "trecho": "e dêles fugirá a dor e o gemido."
+  },
+  "recorte_sha256": "01c2278a55d3dff6cbde1600a9d2237fbf965ff2db39ead50641317f3735ebbf",
+  "observacao": "A página 85 também contém o final de Is 34."
+}

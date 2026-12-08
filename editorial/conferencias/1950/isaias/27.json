@@ -1,0 +1,22 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-07.pdf",
+      "paginas": [
+        52,
+        55
+      ],
+      "sha256": "4aae758c79c7dc1d33b60eaafe744bb8e812f811c6ca10e4fb49d5455b0bad4f"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Naquele dia o Senhor armado com a sua espada"
+  },
+  "ultimo": {
+    "versiculo": 13,
+    "trecho": "no monte santo em Jerusalém."
+  },
+  "recorte_sha256": "1afbed4ce73d4f0372a84ba4b906ecb9c389919bfa89f3a290e1a2decf60388f",
+  "observacao": "A página 52 também contém o final de Is 26. A página 55 também contém o início de Is 28."
+}

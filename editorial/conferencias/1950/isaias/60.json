@@ -1,0 +1,22 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-07.pdf",
+      "paginas": [
+        173,
+        176
+      ],
+      "sha256": "4aae758c79c7dc1d33b60eaafe744bb8e812f811c6ca10e4fb49d5455b0bad4f"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Levanta-te, esclarece-te, Jerusalém:"
+  },
+  "ultimo": {
+    "versiculo": 22,
+    "trecho": "Eu o Senhor a seu tempo farei isto sùbitamente."
+  },
+  "recorte_sha256": "157981cebbbe529603c8c83166bd55dba6ed81bbb4040a869804c9c3ae8e1881",
+  "observacao": "A página 176 também contém o início de Is 61."
+}

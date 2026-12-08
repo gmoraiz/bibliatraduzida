@@ -1,0 +1,22 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-07.pdf",
+      "paginas": [
+        101,
+        106
+      ],
+      "sha256": "4aae758c79c7dc1d33b60eaafe744bb8e812f811c6ca10e4fb49d5455b0bad4f"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Consolai-vos, consolai-vos, povo meu,"
+  },
+  "ultimo": {
+    "versiculo": 31,
+    "trecho": "andarão e não desfalecerão."
+  },
+  "recorte_sha256": "5735d1f02d2f563d715f19e886871cf945d3d8b0ff5b1bda095b6b9623b25465",
+  "observacao": "A página 101 também contém o final de Is 39. A página 106 também contém o início de Is 41."
+}

@@ -1,13 +1,39 @@
 # Transcrever Isaías em 1950 e na original
 
-- Estado: backlog
+- Estado: em-andamento
 - Prioridade: normal
 - Livro: isaias
 - Capítulos: 1-66
 
-Os capítulos 1–66 têm PDF nas duas edições. Falta o JSON de cada capítulo nas duas pastas. [PDFs de 1950](../../edicoes/figueiredo/isaias/) · [PDFs da original](../../edicoes/figueiredo-original/isaias/)
+## Edições portuguesas
 
-1. **1950.** Conferir o recorte no exemplar, registrar as páginas na ficha do capítulo e transcrever os versículos, o sumário e os rodapés. Fonte de 1950 em [volume-06.pdf](../../material/biblia-figueiredo-1950/volume-06.pdf) e [volume-07.pdf](../../material/biblia-figueiredo-1950/volume-07.pdf). Conferir a transição entre os volumes VI e VII na ordem impressa.
-2. **Original.** Para cada capítulo N, consultar `python scripts/conferencia.py ocr 1950 isaias N`. Com a base aceita, conferir o PDF da original na própria fonte, registrar a ficha e transcrever o texto e as notas conforme o impresso. Fonte da original em [at-13.pdf](../../material/biblia-figueiredo-original/at-13.pdf).
+Os 66 recortes de 1950 foram conferidos nos volumes VI (pp. 391–444, capítulos 1–11) e VII (pp. 5–197, capítulos 12–66). Em Is 17, o recorte terminava no meio de 17:11. A página 20 do volume VII completa o versículo e traz 17:12–14 e os rodapés (4) e (5). A introdução de Isaías, no volume VI, pp. 387–390, tem transcrição e fac-símile no índice. [Fichas dos recortes](../conferencias/1950/isaias/) · [Is 17 corrigido](../../edicoes/figueiredo/isaias/17.pdf) · [Introdução](../../edicoes/figueiredo/isaias/introducao.pdf)
 
-Concluir quando os capítulos 1–66 tiverem JSON nas duas edições, com segunda leitura e evidência integral por capítulo. Validar com `python scripts/conferir_ocr.py 1950 isaias` e `python scripts/conferir_ocr.py original isaias`. Ao publicar o primeiro texto da original, cadastrar o livro no índice da edição. [rotina editorial](../../AGENTS.md) · [ficha de conferência](../conferencias/README.md)
+Três notas de 1950 terminam em folhas suplementares. A de 10:34, chamada (13), termina no volume VI, p. 440. As de 18:7, chamada (4), e 33:24, chamada (11), terminam no volume VII, pp. 24 e 81, respectivamente. [Is 10](../conferencias/1950/isaias/10.json) · [Is 18](../conferencias/1950/isaias/18.json) · [Is 33](../conferencias/1950/isaias/33.json)
+
+A tabela registra as páginas físicas do volume e os rodapés impressos dos capítulos transcritos. No tomo XIII da original, a p. física 39 corresponde à p. impressa 1.
+
+| Capítulo | Edição de 1950 | Edição original |
+| --- | --- | --- |
+| 1 | [VI, 391–399](../conferencias/1950/isaias/1.json) · 31 versículos, 24 rodapés | [XIII, 39–53](../conferencias/original/isaias/1.json) · 31 versículos, 37 rodapés |
+| 2 | [VI, 399–403](../conferencias/1950/isaias/2.json) · 22 versículos, 9 rodapés | [XIII, 54–61](../conferencias/original/isaias/2.json) · 22 versículos, 22 rodapés |
+| 3 | [VI, 403–408](../conferencias/1950/isaias/3.json) · 26 versículos, 12 rodapés | [XIII, 62–71](../conferencias/original/isaias/3.json) · 26 versículos, 24 rodapés |
+| 4 | [VI, 409–410](../conferencias/1950/isaias/4.json) · 6 versículos, 5 rodapés | [XIII, 72–74](../conferencias/original/isaias/4.json) · 6 versículos, 8 rodapés |
+| 5 | [VI, 410–416](../conferencias/1950/isaias/5.json) · 30 versículos, 9 rodapés | [XIII, 75–82](../conferencias/original/isaias/5.json) · 30 versículos, 14 rodapés |
+| 6 | [VI, 416–420](../conferencias/1950/isaias/6.json) · 13 versículos, 11 rodapés | [XIII, 82–89](../conferencias/original/isaias/6.json) · 13 versículos, 16 rodapés |
+| 7 | [VI, 420–427](../conferencias/1950/isaias/7.json) · 25 versículos, 10 rodapés | Pendente |
+| 12 | [VII, 5](../conferencias/1950/isaias/12.json) · 6 versículos, 1 rodapé | [XIII, 134–135](../conferencias/original/isaias/12.json) · 6 versículos, 6 rodapés |
+| 17 | [VII, 18–20](../conferencias/1950/isaias/17.json) · 14 versículos, 5 rodapés | [XIII, 160–164](../conferencias/original/isaias/17.json) · 14 versículos, 12 rodapés |
+| 20 | [VII, 30–31](../conferencias/1950/isaias/20.json) · 6 versículos, 3 rodapés | [XIII, 183–186](../conferencias/original/isaias/20.json) · 6 versículos, 7 rodapés |
+
+Em 1950, faltam os capítulos 8–11, 13–16, 18–19, 21–66. Na original, faltam os capítulos 7–11, 13–16, 18–19, 21–66 e a prefação do tomo XIII. O cotejo da original começa após o aceite integral do capítulo correspondente de 1950. [Volume VI](../../material/biblia-figueiredo-1950/volume-06.pdf) · [Volume VII](../../material/biblia-figueiredo-1950/volume-07.pdf) · [Tomo XIII](../../material/biblia-figueiredo-original/at-13.pdf)
+
+Na original, em 2:20, a impressão perdeu o início de «[si]mulacros». No rodapé (h) de 4:5, a palavra aparece como «to[d]os». [Is 2:20](original-isaias-2-20.md) · [Is 4:5, nota (h)](original-isaias-4-5-nota-h.md)
+
+No tomo XIII da original, o recorte de Is 6 terminava no meio de 6:13. A página física 89 (impressa 51) completa o versículo, a nota (q) e a nota (r). Essa página também abre Is 7. [Recorte corrigido](../../edicoes/figueiredo-original/isaias/6.pdf#page=8)
+
+O sumário de Is 5 na original conserva «pade[c]er», com uma letra apagada. Em 1950, o rodapé (11) de 3:22 perdeu uma palavra no fim da página 407. O rodapé (s) da original fundamenta a leitura «[seu]». Em 7:14 de 1950, uma falha de impressão atingiu «[mesmo]», «[conceberá]» e «[nome]». Os cartões reúnem a fotografia e o fundamento de cada leitura. [Original, sumário de Is 5](original-isaias-5-sumario.md) · [1950, Is 3:22](1950-isaias-3-22-nota-11.md) · [1950, Is 7:14](1950-isaias-7-14.md)
+
+## Inglês e latim
+
+Os 66 capítulos e 1.292 versículos de cada edição coincidem com a respectiva página do Wikisource. Na Douay-Rheims, os links remetem ao título canônico *Isaiah* e 66:24 termina em «flesh.». Na Vulgata, foi recuperado o final de 57:13, de «Qui autem fiduciam habet mei» até «montem sanctum meum». [Douay-Rheims, revisão 14693663](https://en.wikisource.org/w/index.php?title=Bible_(Douay-Rheims,_Challoner)/Isaiah&oldid=14693663) · [Vulgata, revisão 146817](https://la.wikisource.org/w/index.php?title=Vulgata_Clementina/Prophetia_Isaiae&oldid=146817)

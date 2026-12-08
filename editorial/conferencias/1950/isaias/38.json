@@ -1,0 +1,22 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-07.pdf",
+      "paginas": [
+        95,
+        99
+      ],
+      "sha256": "4aae758c79c7dc1d33b60eaafe744bb8e812f811c6ca10e4fb49d5455b0bad4f"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Naqueles dias adoeceu Ezequias"
+  },
+  "ultimo": {
+    "versiculo": 22,
+    "trecho": "ainda subirei à casa do Senhor?"
+  },
+  "recorte_sha256": "29a6ffd14a0b7a4dfe2b80e2a4d444afb35a969be46cb9576df9ed413607839a",
+  "observacao": "A página 95 também contém o final de Is 37. A página 99 também contém o início de Is 39."
+}

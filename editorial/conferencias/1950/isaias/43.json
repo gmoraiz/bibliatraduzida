@@ -1,0 +1,22 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-07.pdf",
+      "paginas": [
+        114,
+        118
+      ],
+      "sha256": "4aae758c79c7dc1d33b60eaafe744bb8e812f811c6ca10e4fb49d5455b0bad4f"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "E entretanto eis-aqui o que diz o Senhor"
+  },
+  "ultimo": {
+    "versiculo": 28,
+    "trecho": "e Israel à blasfêmia."
+  },
+  "recorte_sha256": "dc04327130295befb31ad38209c6cae5c696bd98cf2279e2930800ca639cf993",
+  "observacao": "A página 114 também contém o final de Is 42. A página 118 também contém o início de Is 44."
+}

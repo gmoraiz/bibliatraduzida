@@ -1,0 +1,22 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-07.pdf",
+      "paginas": [
+        191,
+        197
+      ],
+      "sha256": "4aae758c79c7dc1d33b60eaafe744bb8e812f811c6ca10e4fb49d5455b0bad4f"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Eis-aqui o que diz o Senhor: O céu é o meu trono"
+  },
+  "ultimo": {
+    "versiculo": 24,
+    "trecho": "até ela se fartar de ver semelhante objeto. (12)"
+  },
+  "recorte_sha256": "cbbf328002f98d0a3f9c7cda1c75d56a0dc1542a1815f3514c47221a80f4982c",
+  "observacao": "A página 191 também contém o final de Is 65. A página física 198 abre a introdução de Jeremias."
+}

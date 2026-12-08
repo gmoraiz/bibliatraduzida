@@ -1,0 +1,22 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-07.pdf",
+      "paginas": [
+        73,
+        74
+      ],
+      "sha256": "4aae758c79c7dc1d33b60eaafe744bb8e812f811c6ca10e4fb49d5455b0bad4f"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Ai dos que descem ao Egito a buscar socorro,"
+  },
+  "ultimo": {
+    "versiculo": 9,
+    "trecho": "e a sua fornalha em Jerusalém."
+  },
+  "recorte_sha256": "ac58949c7735cc2bcf0cba54667daff56c4e857df4b20bb7f2bff5066b9a6210",
+  "observacao": "A página 73 também contém o final de Is 30. A página 74 também contém o início de Is 32."
+}

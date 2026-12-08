@@ -1,0 +1,22 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-07.pdf",
+      "paginas": [
+        87,
+        90
+      ],
+      "sha256": "4aae758c79c7dc1d33b60eaafe744bb8e812f811c6ca10e4fb49d5455b0bad4f"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "E aconteceu no ano décimo quarto"
+  },
+  "ultimo": {
+    "versiculo": 22,
+    "trecho": "e todos lhe relataram as palavras de Rabsaces."
+  },
+  "recorte_sha256": "0a377619900f68fa3b02c146cea2253b24ce60fa01202b50865fde6186e5011c",
+  "observacao": "A página 90 também contém o início de Is 37."
+}

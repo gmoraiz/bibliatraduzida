@@ -1,0 +1,22 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-07.pdf",
+      "paginas": [
+        6,
+        9
+      ],
+      "sha256": "4aae758c79c7dc1d33b60eaafe744bb8e812f811c6ca10e4fb49d5455b0bad4f"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Desgraça de Babilônia, que viu Isaías,"
+  },
+  "ultimo": {
+    "versiculo": 22,
+    "trecho": "e as sereias nos templos do deleite. (8)"
+  },
+  "recorte_sha256": "11893b00204f9b0649e1da606dbcf77914c5ee1fa816aa4a832c6b6d4b9d471d",
+  "observacao": "O capítulo ocupa as páginas físicas 6 a 9."
+}

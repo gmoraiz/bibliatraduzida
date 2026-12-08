@@ -1,0 +1,22 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-07.pdf",
+      "paginas": [
+        142,
+        144
+      ],
+      "sha256": "4aae758c79c7dc1d33b60eaafe744bb8e812f811c6ca10e4fb49d5455b0bad4f"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Eis-aqui o que diz o Senhor: Que libelo"
+  },
+  "ultimo": {
+    "versiculo": 11,
+    "trecho": "vós dormireis nas dores."
+  },
+  "recorte_sha256": "d7e6c2eee9f82a39ea45f65c516a431fb4d26b6c46358075e7e38c93f91bf24c",
+  "observacao": "A página 142 também contém o final de Is 49. A página 144 também contém o início de Is 51."
+}

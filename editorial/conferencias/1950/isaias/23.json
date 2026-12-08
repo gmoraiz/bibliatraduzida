@@ -1,0 +1,22 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-07.pdf",
+      "paginas": [
+        39,
+        42
+      ],
+      "sha256": "4aae758c79c7dc1d33b60eaafe744bb8e812f811c6ca10e4fb49d5455b0bad4f"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Opróbrio de Tiro: Uivai, naus do mar:"
+  },
+  "ultimo": {
+    "versiculo": 18,
+    "trecho": "e se vistam até à velhice."
+  },
+  "recorte_sha256": "1173f01d7958eb1b160631633df53954d701a8e405cbd69472b86da7a1d7c281",
+  "observacao": "A página 39 também contém o final de Is 22. A página 42 também contém o início de Is 24."
+}

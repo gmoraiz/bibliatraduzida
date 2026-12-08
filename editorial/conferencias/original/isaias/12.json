@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-13.pdf",
+      "paginas": [
+        134,
+        135
+      ],
+      "sha256": "32e120be0d0c86d90ec67afa1efac582b7d4b44e2e5c21ff5851e6e6450b4033"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "E Dirás naquelle dia: Eu te rendo,"
+  },
+  "ultimo": {
+    "versiculo": 6,
+    "trecho": "o Santo d’Israel está no meio de ti."
+  },
+  "recorte_sha256": "1ae12d3f1d142e6c1688b8e839a1e9bcfc07aafa57d1a9fd966bdde3bd17db38",
+  "observacao": "Páginas impressas 96 e 97. A primeira também conclui 11:16. O rodapé (b) passa de uma página à outra. O capítulo 13 começa na página física 136.",
+  "ocr_sha256": "9949b63ded7e8e648a97e1a49448513a18b4c8bd66d90428dd921d9a6e5c161e"
+}

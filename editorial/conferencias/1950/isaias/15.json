@@ -1,0 +1,22 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-07.pdf",
+      "paginas": [
+        14,
+        15
+      ],
+      "sha256": "4aae758c79c7dc1d33b60eaafe744bb8e812f811c6ca10e4fb49d5455b0bad4f"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Desgraça de Moab. Porque de noite"
+  },
+  "ultimo": {
+    "versiculo": 9,
+    "trecho": "e contra as relíquias da terra."
+  },
+  "recorte_sha256": "5d742eab4378557b3552607985b09f7a22b3d9775c06ab7a4c64fb5fc39214f8",
+  "observacao": "O capítulo ocupa as páginas físicas 14 a 15."
+}

@@ -1,0 +1,22 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-07.pdf",
+      "paginas": [
+        67,
+        73
+      ],
+      "sha256": "4aae758c79c7dc1d33b60eaafe744bb8e812f811c6ca10e4fb49d5455b0bad4f"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Ai, filhos desertores, diz o Senhor,"
+  },
+  "ultimo": {
+    "versiculo": 33,
+    "trecho": "uma torrente de enxôfre é o que o acende. (10)"
+  },
+  "recorte_sha256": "2a5b3ec348a7cf3e297d91849dbf290d55dc7ea2d5058c5c2c3a6cbf0e78609a",
+  "observacao": "A página 73 também contém o início de Is 31."
+}

@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-06.pdf",
+      "paginas": [
+        416,
+        420
+      ],
+      "sha256": "addd7af5bd175a522cceb9108079c389b561a0ae4d7f024a30174e1556179486"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "No ano em que o rei Ozias morreu:"
+  },
+  "ultimo": {
+    "versiculo": 13,
+    "trecho": "A linhagem que ficar nela será santa. (11)"
+  },
+  "recorte_sha256": "89fcf87591ee1f2c6bdb2f6b66ac6bb441a633dce5e672395da6dc7f59ec0234",
+  "observacao": "A página 416 também contém o final de Is 5. A página 420 também contém o início de Is 7.",
+  "ocr_sha256": "e22d137a7f4b7f303fcafa2368d9b4be230a5b0685e8c46ffa249f6c261b7084"
+}

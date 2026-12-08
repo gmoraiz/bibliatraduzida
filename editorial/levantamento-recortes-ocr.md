@@ -4,10 +4,12 @@ Em 8 de dezembro de 2026, o catálogo e os índices de 1950 previam 1.334 capít
 
 | Edição | PDFs de capítulo presentes | PDFs a recortar | PDFs com OCR a fazer | Capítulos com JSON |
 | --- | ---: | ---: | ---: | ---: |
-| 1950 | 1.334 | 0 | 500 | 834 |
-| Original | 1.334 | 0 | 531 | 803 |
+| 1950 | 1.334 | 0 | 490 | 844 |
+| Original | 1.334 | 0 | 522 | 812 |
 
 Os 27 livros do Novo Testamento têm 260 capítulos com transcrição e ficha de conferência em cada edição portuguesa. As leituras conjecturais permanecem identificadas nas respectivas fichas e nos cartões de cada livro. [Fichas de 1950](conferencias/1950/) · [Fichas da original](conferencias/original/)
+
+Em Isaías, os 66 recortes de 1950 foram conferidos nos volumes VI e VII. A edição inglesa e a latina têm os 66 capítulos cotejados. [Transcrições portuguesas, leituras conjecturais e fontes do Wikisource](pendencias/ocr-isaias-duas-edicoes.md)
 
 Em 1950, os 22 recortes de Apocalipse foram conferidos no volume XII. Foram corrigidos os capítulos 2–13 e acrescentados os capítulos 15–22. [Resultado da revisão](pendencias/1950-apocalipse-livro-recortes.md)
 
@@ -81,7 +83,7 @@ Na original, a liberação é por capítulo. Com o recorte e o OCR integral de 1
 | Cântico dos Cânticos | [1–8](pendencias/ocr-cantico-dos-canticos-duas-edicoes.md) | [1–8](pendencias/ocr-cantico-dos-canticos-duas-edicoes.md) |
 | Sabedoria | [1–19](pendencias/ocr-sabedoria-duas-edicoes.md) | [1–19](pendencias/ocr-sabedoria-duas-edicoes.md) |
 | Eclesiástico | [Concluído](pendencias/1950-eclesiastico-livro-ocr.md) | [Concluído com uma letra restituída](pendencias/original-eclesiastico-livro-ocr.md) |
-| Isaías | [1–66](pendencias/ocr-isaias-duas-edicoes.md) | [1–66](pendencias/ocr-isaias-duas-edicoes.md) |
+| Isaías | [8–11, 13–16, 18–19, 21–66](pendencias/ocr-isaias-duas-edicoes.md) | [7–11, 13–16, 18–19, 21–66](pendencias/ocr-isaias-duas-edicoes.md) |
 | Jeremias | [1–52](pendencias/ocr-jeremias-duas-edicoes.md) | [1–52](pendencias/ocr-jeremias-duas-edicoes.md) |
 | Lamentações | [1–5](pendencias/ocr-lamentacoes-duas-edicoes.md) | [1–5](pendencias/ocr-lamentacoes-duas-edicoes.md) |
 | Baruc | [1–6](pendencias/ocr-baruc-duas-edicoes.md) | [1–6](pendencias/ocr-baruc-duas-edicoes.md) |

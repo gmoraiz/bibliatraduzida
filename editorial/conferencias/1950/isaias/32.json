@@ -1,0 +1,22 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-07.pdf",
+      "paginas": [
+        74,
+        76
+      ],
+      "sha256": "4aae758c79c7dc1d33b60eaafe744bb8e812f811c6ca10e4fb49d5455b0bad4f"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Eis-aí está que reinará um rei com justiça,"
+  },
+  "ultimo": {
+    "versiculo": 20,
+    "trecho": "o pé do boi e do asno."
+  },
+  "recorte_sha256": "6e63e928bdaf937a7c737a5bed234626de02a597f12a3bc47b5a067ed64fbfdb",
+  "observacao": "A página 74 também contém o final de Is 31. A página 76 também contém o início de Is 33."
+}

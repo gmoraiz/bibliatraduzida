@@ -1,0 +1,22 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-07.pdf",
+      "paginas": [
+        20,
+        23
+      ],
+      "sha256": "4aae758c79c7dc1d33b60eaafe744bb8e812f811c6ca10e4fb49d5455b0bad4f"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Ai da terra címbalo de asas,"
+  },
+  "ultimo": {
+    "versiculo": 7,
+    "trecho": "o monte de Sião. (4)"
+  },
+  "recorte_sha256": "824209e52ae62b1f5b8a7fa619066f857113f9ed2f13a648118f348f14535323",
+  "observacao": "A página 20 também contém o final de Is 17. O rodapé (4) de 18:7 continua no volume VII, página física 24, até «onde é invocado o Nome do Senhor»."
+}

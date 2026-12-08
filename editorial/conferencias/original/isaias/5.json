@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-13.pdf",
+      "paginas": [
+        75,
+        82
+      ],
+      "sha256": "32e120be0d0c86d90ec67afa1efac582b7d4b44e2e5c21ff5851e6e6450b4033"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "(a) Cantarei ao meu Amado"
+  },
+  "ultimo": {
+    "versiculo": 30,
+    "trecho": "com a cerração (p) della."
+  },
+  "recorte_sha256": "c8cf775a7587be6a95432c875a2baf7b9f65e3baf312b65b204e925d20e96a94",
+  "observacao": "Páginas impressas 37–44. A nota (c) termina na p. 38. A nota (m) termina na p. 42. A p. 44 também contém o início de Is 6. No sumário, a impressão perdeu uma letra. A conjectura «pade[c]er» remete à linha fotografada e ao sumário da edição de 1950.",
+  "ocr_sha256": "60398e8b19a9c65789516b9d1eb98e61a955146b6a463ba56f6268e58e766ba9"
+}
