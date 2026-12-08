@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-06.pdf",
+      "paginas": [
+        132,
+        140
+      ],
+      "sha256": "57a1a9d4dbd2af6d377c1dd2f6d95f700e4c8256cb69775213a13c89d36873d0"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Então veio Roboão a Siquem"
+  },
+  "ultimo": {
+    "versiculo": 33,
+    "trecho": "para offerecer o incenso."
+  },
+  "recorte_sha256": "8bf69213a2a628ae4436b65e852620457390b3b2723be6618617b2eac34e31e3",
+  "observacao": "Tomo VI, páginas impressas 112–120. A última página também abre o capítulo XIII.",
+  "ocr_sha256": "a7fd5c7acd8a8ae7261ef302dde20ce92dbf0c804acce9300c61ad3500422129"
+}

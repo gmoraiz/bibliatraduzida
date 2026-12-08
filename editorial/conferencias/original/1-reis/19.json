@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-06.pdf",
+      "paginas": [
+        189,
+        194
+      ],
+      "sha256": "57a1a9d4dbd2af6d377c1dd2f6d95f700e4c8256cb69775213a13c89d36873d0"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Tendo Acab referido a Jezabel tudo o que Elias havia feito"
+  },
+  "ultimo": {
+    "versiculo": 21,
+    "trecho": "em alcance d’Elias, e o servia."
+  },
+  "recorte_sha256": "96a9b33184e3084e289f6d72fe02f3d1b75b7252b2500500edb00e3420e11e85",
+  "observacao": "Tomo VI, pp. impressas 169–174. Páginas inicial e final compartilhadas com os capítulos vizinhos.",
+  "ocr_sha256": "3d52f6dbd1fc1460a5c36d92c19c56cbe4822c756a3337032e59e5a042be0eda"
+}

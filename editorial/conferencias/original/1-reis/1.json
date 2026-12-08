@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-06.pdf",
+      "paginas": [
+        21,
+        33
+      ],
+      "sha256": "57a1a9d4dbd2af6d377c1dd2f6d95f700e4c8256cb69775213a13c89d36873d0"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "O Rei David tinha envelhecido"
+  },
+  "ultimo": {
+    "versiculo": 53,
+    "trecho": "Vai para tua casa."
+  },
+  "recorte_sha256": "cad4eb7bb25f1e01f0a913942ee32050c4fd4f7fd5945273bff5c0a6e8efa065",
+  "observacao": "Reis, livro terceiro, chamado em Hebraico primeiro livro dos Melaquins. A página física 33 termina o capítulo I e abre o II.",
+  "ocr_sha256": "23862e8ee6d755368844d47dd7f5a48a21d0b46f607053553ee5585c00e1d470"
+}

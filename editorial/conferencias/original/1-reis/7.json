@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-06.pdf",
+      "paginas": [
+        74,
+        86
+      ],
+      "sha256": "57a1a9d4dbd2af6d377c1dd2f6d95f700e4c8256cb69775213a13c89d36873d0"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Edificou Salamão o seu Palacio"
+  },
+  "ultimo": {
+    "versiculo": 51,
+    "trecho": "nos thesouros da casa do Senhor."
+  },
+  "recorte_sha256": "93647aa123b7490d872affcd1c27ec3f70aa8c9aba52e65165c355cd6670bfa2",
+  "observacao": "Tomo VI, páginas impressas 54–66. O capítulo VIII começa na página seguinte.",
+  "ocr_sha256": "01ded9967f87e0ebe1b9b7edc8671d616bf639a593b1f84a22c1ab794db14239"
+}

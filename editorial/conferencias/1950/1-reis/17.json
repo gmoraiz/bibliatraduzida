@@ -15,8 +15,9 @@
   },
   "ultimo": {
     "versiculo": 24,
-    "trecho": "é verdadeira na tua bôca."
+    "trecho": "é verdadeira na tua bôca. (3)"
   },
   "recorte_sha256": "01fefa7d534a56343c1db43c5c0e00637c06bdd1500f10c08fbb9c92a7821b54",
-  "observacao": "Volume III, páginas físicas 280–283. A nota (3) de 17:24 continua na página 284, até «sub Prælato suo monachos»."
+  "observacao": "Volume III, páginas físicas 280–283. A nota (3) de 17:24 continua na página 284, até «sub Prælato suo monachos».",
+  "ocr_sha256": "7c5d88e5c76be113d3ef2f6bbeef3f849ed84c145b7977a45568c8b9c1e6105b"
 }

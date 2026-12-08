@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-06.pdf",
+      "paginas": [
+        175,
+        179
+      ],
+      "sha256": "57a1a9d4dbd2af6d377c1dd2f6d95f700e4c8256cb69775213a13c89d36873d0"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Naquelle tempo Elias de Thesba"
+  },
+  "ultimo": {
+    "versiculo": 24,
+    "trecho": "do Senhor he verdadeira na tua boca."
+  },
+  "recorte_sha256": "decefa3d0190ba6b12f5aae39c17f3d1209efe91d4e227c1f234163d791c7ca1",
+  "observacao": "Tomo VI, pp. impressas 155–159. A última página também abre o capítulo XVIII.",
+  "ocr_sha256": "5ac099684ef0f65480492283c3c3326c337189bcc13fc314c5be06e31f978a04"
+}

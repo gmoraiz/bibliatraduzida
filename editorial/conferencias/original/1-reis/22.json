@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-06.pdf",
+      "paginas": [
+        211,
+        222
+      ],
+      "sha256": "57a1a9d4dbd2af6d377c1dd2f6d95f700e4c8256cb69775213a13c89d36873d0"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Depois disto passárão-se tres annos"
+  },
+  "ultimo": {
+    "versiculo": 54,
+    "trecho": "que seu pai tinha feito."
+  },
+  "recorte_sha256": "0ddb3c98c21b239d1b89f557808425e19d1652f2aa67eb927c531ac16b6afdf7",
+  "observacao": "Tomo VI, pp. impressas 191–202. A nota de 22:50 termina no rodapé da p. 202. O Livro Quarto começa na página seguinte.",
+  "ocr_sha256": "b593eb7ea680c40b587c22a5cfcac075c19b800f1858d6e9008831ea01d604bf"
+}

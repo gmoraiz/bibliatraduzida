@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-06.pdf",
+      "paginas": [
+        33,
+        44
+      ],
+      "sha256": "57a1a9d4dbd2af6d377c1dd2f6d95f700e4c8256cb69775213a13c89d36873d0"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Estando proximo o dia da morte de David"
+  },
+  "ultimo": {
+    "versiculo": 46,
+    "trecho": "ferio a Semei, e o matou."
+  },
+  "recorte_sha256": "7249b60b55060cf51ebd81dd94ce07a63dbf09e4c00410f06b99c85642d54472",
+  "observacao": "As páginas impressas 13 e 24 são compartilhadas com os capítulos I e III.",
+  "ocr_sha256": "c7e687f04072d84dc0feabc9c1ab370ed28d1a52ed4b36e84181a80e4204f191"
+}

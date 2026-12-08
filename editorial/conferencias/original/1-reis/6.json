@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-06.pdf",
+      "paginas": [
+        64,
+        73
+      ],
+      "sha256": "57a1a9d4dbd2af6d377c1dd2f6d95f700e4c8256cb69775213a13c89d36873d0"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Foi assim pois"
+  },
+  "ultimo": {
+    "versiculo": 38,
+    "trecho": "em sete annos."
+  },
+  "recorte_sha256": "0f1ed1ff0781bb8788451e5767d259540bc4c6d8fb3a6db8a4ea1a81bb57e57e",
+  "observacao": "O capítulo VI começa após o fim da nota (d) de 5:18 e termina na página impressa 53 com as notas (p) e (q).",
+  "ocr_sha256": "e6b108c1ce145a96cf4764d7e176df445dba5217f9bb4d485c420311ce927a98"
+}

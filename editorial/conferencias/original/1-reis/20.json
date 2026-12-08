@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-06.pdf",
+      "paginas": [
+        194,
+        204
+      ],
+      "sha256": "57a1a9d4dbd2af6d377c1dd2f6d95f700e4c8256cb69775213a13c89d36873d0"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Ora Benadad Rei de Syria"
+  },
+  "ultimo": {
+    "versiculo": 43,
+    "trecho": "e cheio de furor entrou em Samaria."
+  },
+  "recorte_sha256": "6b44bdc6f28b7354df058934f1ab59068cb9eb5dc5392c0194f249a3dd8e3cf4",
+  "observacao": "Tomo VI, pp. impressas 174–184. As notas do capítulo terminam antes do início do capítulo XXI.",
+  "ocr_sha256": "905188b4277a90be50ed2fae0a1ee32a32e7c91fb05a7ef868f4929b4dd41bb8"
+}

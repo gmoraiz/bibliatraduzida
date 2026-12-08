@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-06.pdf",
+      "paginas": [
+        103,
+        111
+      ],
+      "sha256": "57a1a9d4dbd2af6d377c1dd2f6d95f700e4c8256cb69775213a13c89d36873d0"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Tendo Salamão acabado"
+  },
+  "ultimo": {
+    "versiculo": 28,
+    "trecho": "que trouxerão ao Rei Salmão."
+  },
+  "recorte_sha256": "a105e290a3dcc71c3b6c21ae5b99f2365cd500081709715eb5a2716fa3828772",
+  "observacao": "Tomo VI, páginas impressas 83–91. A página 91 traz o fim de 9:28 e a abertura do capítulo X.",
+  "ocr_sha256": "cd934a94d1caa5614f0efed68d5f1fe58f10a4ef2df15d6c887c1e96d83b8040"
+}
