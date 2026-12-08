@@ -1,6 +1,6 @@
 {
   "num": 37,
-  "sumario": "Beseleel trabalha em fazer a arca, a mesa da proposição, o candieiro, o altar dos perfumes e os mesmos perfumes.",
+  "sumario": "BESELEEL TRABALHA EM FAZER A ARCA, A MESA DA PROPOSIÇÃO, O CANDIEIRO, O ALTAR DOS PERFUMES E OS MESMOS PERFUMES.",
   "versiculos": [
     {
       "n": 1,
@@ -12,7 +12,7 @@
     },
     {
       "n": 3,
-      "texto": "Fundiu quatro argolas de ouro, que pôs nos quatro cantos da arca, dois duma parte, e dois da outra."
+      "texto": "Fundiu quatro, argolas de ouro, que pôs nos quatro cantos da arca, dois duma parte, e dois da outra."
     },
     {
       "n": 4,
@@ -24,8 +24,7 @@
     },
     {
       "n": 6,
-      "texto": "Fêz mais o propiciatório, isto é, o oráculo, dum ouro puríssimo, que tinha dois côvados e meio de comprido, e côvado e meio de largo:",
-      "nota": "fn37_1"
+      "texto": "Fêz mais o propiciatório, isto é, o oráculo, dum ouro puríssimo, que tinha dois côvados e meio de comprido, e côvado e meio de largo: <sup data-nota=\"fn37_1\">(1)</sup>"
     },
     {
       "n": 7,
@@ -49,8 +48,7 @@
     },
     {
       "n": 12,
-      "texto": "Sôbre o frizo pôs uma coroa de ouro esculturada, de altura de quatro dedos, e sôbre esta outra coroa de ouro.",
-      "nota": "fn37_2"
+      "texto": "Sôbre o frizo pôs uma coroa de ouro esculturada, de altura de quatro dedos, e sôbre esta outra coroa de ouro. <sup data-nota=\"fn37_2\">(2)</sup>"
     },
     {
       "n": 13,
@@ -98,8 +96,7 @@
     },
     {
       "n": 24,
-      "texto": "O candieiro com tôdas as suas peças pesava um talento de ouro.",
-      "nota": "fn37_3"
+      "texto": "O candieiro com tôdas as suas peças pesava um talento de ouro. <sup data-nota=\"fn37_3\">(3)</sup>"
     },
     {
       "n": 25,
@@ -133,7 +130,7 @@
     },
     "fn37_3": {
       "rotulo": "UM TALENTO DE OURO",
-      "texto": "Era o maior pêso, valia 3.000 siclos, e pesava 42 quilos e meio; em ouro tinha um valor superior a vinte e seis contos de réis. O talento em hebreu chamava-se kikkar, isto é, redondo. Vigouroux dá-nos notícia do único talento hebraico conhecido, descoberto em Jerusalém, perto do Templo; é uma pedra grossa, redonda, com uma enorme cavidade, tendo uma inscrição em velhos caracteres hebraicos."
+      "texto": "Era o maior pêso, valia 3,000 siclos, e pesava 42 quilos e meio; em ouro tinha um valor superior a vinte e seis contos de réis. O talento em hebreu chamava-se kikkar, isto é, redondo. Vigouroux dá-nos notícia do único talento hebraico conhecido, descoberto em Jerusalém, perto do Templo; é uma pedra grossa, redonda, com uma enorme cavidade, tendo uma inscrição em velhos caracteres hebraicos."
     }
   }
 }

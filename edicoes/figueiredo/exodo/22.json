@@ -1,11 +1,10 @@
 {
   "num": 22,
-  "sumario": "Leis sôbre o furto, a fornicação, a usura, os dízimos, as primícias.",
+  "sumario": "LEIS SÔBRE O FURTO, A FORNICAÇÃO, A USURA, OS DÍZIMOS, AS PRIMÍCIAS.",
   "versiculos": [
     {
       "n": 1,
-      "texto": "Se alguém furtar um boi, ou uma ovelha, e os matar, ou vender, restituirá cinco bois por um boi, e quatro ovelhas por uma ovelha.",
-      "nota": "fn22_1"
+      "texto": "Se alguém furtar um boi, ou uma ovelha, e os matar, ou vender, restituirá cinco bois por um boi, e quatro ovelhas por uma ovelha <sup data-nota=\"fn22_1\">(1)</sup>"
     },
     {
       "n": 2,
@@ -21,16 +20,15 @@
     },
     {
       "n": 5,
-      "texto": "Se algum homem danificou um campo, ou uma vinha, deixando lá entrar a sua bêsta a pastar o que não é seu, dará o melhor que houver no seu campo, ou na sua vinha, para satisfazer o prejuízo, segundo a avaliação, que se fizer dêle."
+      "texto": "Se algum homem danificou um campo, ou uma vinha, deixando lá entrar a sua bêsta a pastar o que não é seu, dará o melhor que houver no seu campo, ou na sua vinha, para satisfazer o prejuízo, segundo a avaliação. que se fizer dêle."
     },
     {
       "n": 6,
-      "texto": "Se o fogo prendendo em matérias secas, pegou nas medas de trigo, ou nos feixes que ainda estavam no campo: Aquêle, que acendeu o fogo, pagará a perda, que êle causou."
+      "texto": "Se o fogo prendendo em matérias sêcas, pegou nas medas de trigo, ou nos feixes que ainda estavam no campo: Aquêle, que acendeu o fogo, pagará, a perda, que êle causou."
     },
     {
       "n": 7,
-      "texto": "Se alguém depositar algum dinheiro, ou puser em guarda qualquer móvel em casa de seu amigo, dado caso que o furtem ao depositário, e se ache o ladrão, pagará êste o dôbro:",
-      "nota": "fn22_2"
+      "texto": "Se alguém depositar algum dinheiro, ou puser em guarda qualquer móvel em casa de seu amigo, dado caso que o furtem ao depositário, e se ache o ladrão, pagará êste o dôbro: <sup data-nota=\"fn22_2\">(2)</sup>"
     },
     {
       "n": 8,
@@ -114,12 +112,11 @@
     },
     {
       "n": 28,
-      "texto": "Não falarás mal dos deuses, nem amaldiçoarás o príncipe do teu povo.",
-      "nota": "fn22_3"
+      "texto": "Não falarás mal dos deuses, nem amaldiçoarás o príncipe do teu povo. <sup data-nota=\"fn22_3\">(3)</sup>"
     },
     {
       "n": 29,
-      "texto": "Não tardarás em pagar os dízimos, e as primícias dos teus bens: e tu me consagrarás o primogénito de teus filhos."
+      "texto": "Não tardarás em pagar os dízimos, e as primícias dos teus bens: e tu me consagrarás o primogênito de teus filhos."
     },
     {
       "n": 30,

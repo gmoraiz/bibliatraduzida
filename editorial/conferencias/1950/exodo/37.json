@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-01.pdf",
+      "paginas": [
+        357,
+        360
+      ],
+      "sha256": "0a44ed6fed04906c105badef0a5fb4515dbfd63276c30badb12e69d48b9cd484"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Fêz também Beseleel a arca"
+  },
+  "ultimo": {
+    "versiculo": 29,
+    "trecho": "segundo as regras desta arte."
+  },
+  "recorte_sha256": "eb77e2a98fca091971bd9edfc860b34e1c971f43e35510cde7e9c5f019541879",
+  "observacao": "A página 357 contém também o fim de Êx 36. A página 360 contém também o início de Êx 38. Duas leituras dos 29 versículos e das três notas. A nota sobre o talento de ouro termina na página 360.",
+  "ocr_sha256": "d08fe622e6c321c304c54b7568b5db59a637ce56b541c996a68c4d3b036e82ad"
+}

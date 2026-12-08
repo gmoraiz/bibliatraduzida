@@ -1,6 +1,6 @@
 {
   "num": 4,
-  "sumario": "Milagres, que Deus faz a favor de Moisés. Torna Moisés para o Egito. Circuncisão de seu filho. Aarão se lhe ajunta.",
+  "sumario": "MILAGRES, QUE DEUS FAZ A FAVOR DE MOISÉS. TORNA MOISÉS PARA O EGITO. CIRCUNCISÃO DE SEU FILHO. AARÃO SE LHE AJUNTA.",
   "versiculos": [
     {
       "n": 1,
@@ -8,8 +8,7 @@
     },
     {
       "n": 2,
-      "texto": "Disse-lhe pois Deus: Que é o que tu tens na tua mão? Uma vara, lhe respondeu êle.",
-      "nota": "fn4_1"
+      "texto": "Disse-lhe pois Deus: Que é o que tu tens na tua mão? Uma vara, lhe respondeu êle. <sup data-nota=\"fn4_1\">(1)</sup>"
     },
     {
       "n": 3,
@@ -25,8 +24,7 @@
     },
     {
       "n": 6,
-      "texto": "Ainda mais lhe disse o Senhor: Mete a tua mão no teu seio. E tendo-a metido no seio, tirou-a cheia duma lepra branca, como a neve.",
-      "nota": "fn4_2"
+      "texto": "Ainda mais lhe disse o Senhor: Mete a tua mão no teu seio. E tendo-a metido no seio, tirou-a cheia duma lepra branca, como a neve. <sup data-nota=\"fn4_2\">(2)</sup>"
     },
     {
       "n": 7,
@@ -58,8 +56,7 @@
     },
     {
       "n": 14,
-      "texto": "Irou-se o Senhor contra Moisés, e disse-lhe: Eu sei que Aarão teu irmão, filho de Levi, é eloquente: êle te sairá ao encontro, e quando te vir, alegrar-se-á no seu coração.",
-      "nota": "fn4_3"
+      "texto": "Irou-se o Senhor contra Moisés, e disse-lhe: Eu sei que Aarão teu irmão, filho de Levi, é eloqüente: êle te sairá ao encontro, e quando te vir, alegrar-se-á no seu coração. <sup data-nota=\"fn4_3\">(3)</sup>"
     },
     {
       "n": 15,
@@ -79,7 +76,7 @@
     },
     {
       "n": 19,
-      "texto": "Ora o Senhor disse a Moisés, quando ainda estava em Madian: Vai, torna para o Egito; porque são mortos todos aqueles, que te queriam tirar a vida."
+      "texto": "Ora o Senhor disse a Moisés, quando ainda estava em Madian: Vai, torna para o Egito; porque são mortos todos aquêles, que te queriam tirar a vida."
     },
     {
       "n": 20,
@@ -91,11 +88,11 @@
     },
     {
       "n": 22,
-      "texto": "Tu pois lhe falarás desta sorte: Eis aqui o que diz o Senhor: Israel é meu filho primogénito."
+      "texto": "Tu pois lhe falarás desta sorte: Eis aqui o que diz o Senhor: Israel é meu filho primogênito."
     },
     {
       "n": 23,
-      "texto": "Eu te ordenei, que deixasses sair meu filho, para que êle me sirva; e tu não quiseste deixá-lo sair. Pois sabe que também eu matarei teu filho primogénito."
+      "texto": "Eu te ordenei, que deixasses sair meu filho, para que êle me sirva; e tu não quiseste deixá-lo sair. Pois sabe que também eu matarei teu filho primogênito."
     },
     {
       "n": 24,
@@ -103,11 +100,11 @@
     },
     {
       "n": 25,
-      "texto": "Mas Séfora, tomando sem demora uma pedra muito aguda, circuncidou com ela o prepúcio de seu filho; e tocando os pés de Moisés, disse: Tu és para mim um esposo de sangue."
+      "texto": "Mas Séfora, tomando sem demora uma pedra muito aguda, circuncidou com ela o prepúcio de seu filho; e tocando os pés de Moisés, disse: Tu és para mim um espôso de sangue."
     },
     {
       "n": 26,
-      "texto": "Então deixou o Senhor a Moisés, depois de Séfora lhe ter dito por causa da circuncisão: Tu és para mim um esposo de sangue."
+      "texto": "Então deixou o Senhor a Moisés, depois de Séfora lhe ter dito por causa da circuncisão: Tu és para mim um espôso de sangue."
     },
     {
       "n": 27,
@@ -127,7 +124,7 @@
     },
     {
       "n": 31,
-      "texto": "Pelo que o povo lhes deu crédito. E êles conheceram bem que o Senhor tinha visitado os filhos de Israel, e tinha olhado para a sua aflição: e prostrados por terra o adoraram."
+      "texto": "Pelo que o povo lhes deu crédito. E êles conheceram bem que o Senhor tinha visitado os filhos de Israel, e tinha olhado para a sua aflição: e prostrados por terra o adoraram,"
     }
   ],
   "notas": {
@@ -140,7 +137,7 @@
       "texto": "Segundo atesta Celso, esta era a lepra mais comum entre os hebreus e a mais fácil de curar."
     },
     "fn4_3": {
-      "rotulo": "IROU-SE O SENHOR",
+      "rotulo": "IROU-SE O SENHOR.",
       "texto": "Ainda que estas palavras sejam escritas em sentido metafórico, como no Gên 6, 8, contudo indicam que a conduta de Moisés não foi louvável, pois que deixa entrever uma tal ou qual falta de confiança nas promessas divinas. E só êle seria capaz de escrever isto da sua própria pessoa. Alguns Santos Padres — como S. Basílio, e S. Gregório Magno, — têm o procedimento de Moisés como prova de modéstia e de prudência. Os modernos exegetas não aceitam esta opinião, porque então Deus, que prescruta os corações, não censuraria Moisés, antes louvaria as suas boas intenções."
     }
   }

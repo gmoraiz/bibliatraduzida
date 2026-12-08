@@ -1,6 +1,6 @@
 {
   "num": 9,
-  "sumario": "Quinta praga, a peste nos animais. Sexta, as úlceras. Sétima, a da chuva de pedra.",
+  "sumario": "QUINTA PRAGA, A PESTE NOS ANIMAIS. SEXTA, AS ÚLCERAS. SÉTIMA, A DA CHUVA DE PEDRA.",
   "versiculos": [
     {
       "n": 1,
@@ -12,8 +12,7 @@
     },
     {
       "n": 3,
-      "texto": "será a minha mão sôbre os teus campos: e os cavalos, os jumentos, os camelos, os bois, e as ovelhas serão tocados de uma peste perniciosíssima.",
-      "nota": "fn9_1"
+      "texto": "será a minha mão sôbre os teus campos: e os cavalos, os jumentos, os camelos, os bois, e as ovelhas serão tocados de uma peste perniciosíssima. <sup data-nota=\"fn9_1\">(1)</sup>"
     },
     {
       "n": 4,
@@ -21,8 +20,7 @@
     },
     {
       "n": 5,
-      "texto": "O mesmo Senhor foi o que designou o tempo, declarando que amanhã fará êle esta maravilha.",
-      "nota": "fn9_2"
+      "texto": "O mesmo Senhor foi o que designou o tempo, declarando que amanhã fará êle esta maravilha. <sup data-nota=\"fn9_2\">(2)</sup>"
     },
     {
       "n": 6,
@@ -30,7 +28,7 @@
     },
     {
       "n": 7,
-      "texto": "Mandou Faraó ver, e achou-se que nada do que possuíam os filhos de Israel estava morto. Mas o coração de Faraó se endureceu, e êle não quis deixar ir o povo."
+      "texto": "Mandou Faraó, ver, e achou-se que nada do que possuíam os filhos de Israel estava morto. Mas o coração de Faraó se endureceu, e êle não quis deixar ir o povo."
     },
     {
       "n": 8,
@@ -38,8 +36,7 @@
     },
     {
       "n": 9,
-      "texto": "e espalhe-se êste pó por todo o Egito; e daqui se formarão umas úlceras, e uns tumores nos homens, e nos animais por todo o Egito.",
-      "nota": "fn9_3"
+      "texto": "e espalhe-se êste pó por todo o Egito; e daqui se formarão umas úlceras, e uns tumores nos homens, e nos animais por todo o Egito. <sup data-nota=\"fn9_3\">(3)</sup>"
     },
     {
       "n": 10,
@@ -75,21 +72,19 @@
     },
     {
       "n": 18,
-      "texto": "Pois sabe que amanhã, a esta mesma hora, farei eu chover uma horrível pedra, qual se não viu nunca semelhante no Egito, desde que êle foi fundado até o dia de hoje.",
-      "nota": "fn9_4"
+      "texto": "Pois sabe que amanhã, a esta mesma hora, farei eu chover uma horrível pedra, qual se não viu nunca semelhante no Egito, desde que êle foi fundado até o dia de hoje. <sup data-nota=\"fn9_4\">(4)</sup>"
     },
     {
       "n": 19,
-      "texto": "Manda pois já desde agora ao campo, e recolhe os teus animais, e tudo o que tens: porque homens, animais, e tudo o que se achar fora, e não tiver sido recolhido dos campos, todos morrerão feridos da pedra.",
-      "nota": "fn9_5"
+      "texto": "Manda pois já desde agora ao campo, e recolhe os teus animais, e tudo o que tens: porque homens, animais, e tudo o que se achar fora, e não tiver sido recolhido dos campos, todos morrerão feridos da pedra. <sup data-nota=\"fn9_5\">(5)</sup>"
     },
     {
       "n": 20,
-      "texto": "Aqueles dos servos de Faraó, que temeram a palavra do Senhor, fizeram retirar os seus servos, e os seus animais para suas casas."
+      "texto": "Aquêles dos servos de Faraó, que temeram a palavra do Senhor, fizeram retirar os seus servos, e os seus animais para suas casas."
     },
     {
       "n": 21,
-      "texto": "Aqueles porém, que desprezaram a palavra, que o Senhor tinha dito, deixaram os seus servos, e os seus animais nos campos."
+      "texto": "Aquêles porém, que desprezaram a palavra, que o Senhor tinha dito, deixaram os seus servos, e os seus animais nos campos."
     },
     {
       "n": 22,
@@ -97,8 +92,7 @@
     },
     {
       "n": 23,
-      "texto": "Tendo Moisés levantado a sua vara para o céu, fez o Senhor cair uma chuva de pedra sôbre a terra, no meio de trovões, e de relâmpagos, que descorriam pelo ar de tôdas as partes. Assim fêz o Senhor chover pedra sôbre a terra do Egito.",
-      "nota": "fn9_6"
+      "texto": "Tendo Moisés levantado a sua vara para o céu, fêz o Senhor cair uma chuva de pedra sôbre a terra, no meio de trovões, e de relâmpagos, que descorriam pelo ar de tôdas as partes. Assim fêz o Senhor chover pedra sôbre a terra do Egito. <sup data-nota=\"fn9_6\">(6)</sup>"
     },
     {
       "n": 24,
@@ -110,8 +104,7 @@
     },
     {
       "n": 26,
-      "texto": "Só na terra de Gessen, onde estavam os filhos de Israel, não caiu pedra.",
-      "nota": "fn9_7"
+      "texto": "Só na terra de Gessen, onde estavam os filhos de Israel, não caiu pedra. <sup data-nota=\"fn9_7\">(7)</sup>"
     },
     {
       "n": 27,
@@ -139,7 +132,7 @@
     },
     {
       "n": 33,
-      "texto": "Moisés depois que deixou a Faraó, e saiu da cidade, levantou as mãos ao Senhor, e cessaram os trovões, e a pedra, e não choveu mais uma gôta d'água sôbre a terra."
+      "texto": "Moisés depois que deixou a Faraó, e saiu da cidade, levantou as mãos ao Senhor, e cessaram os trovões, e a pedra, e não choveu mais uma gôta d’água sôbre a terra."
     },
     {
       "n": 34,
@@ -153,15 +146,15 @@
   "notas": {
     "fn9_1": {
       "rotulo": "UMA PESTE PERNICIOSÍSSIMA",
-      "texto": "É sabido que no Delta os campos estão de tal modo povoados por animais, que em parte alguma do mundo se vê tão grande número. Esta praga acarretava graves danos, representando uma perda considerável. A peste devia ter sido a epizootia, que ainda agora é frequente no Delta. Por muito vulgar que seja esta doença, o que só pode suceder por um milagre, é o anúncio da sua aparição."
+      "texto": "E’ sabido que no Delta os campos estão de tal modo povoados por animais, que em parte alguma do mundo se vê tão grande número. Esta praga acarretava graves danos, representando uma perda considerável. A peste devia ter sido a epizootia, que ainda agora é freqüente no Delta. Por muito vulgar que seja esta doença, o que só pode suceder por um milagre, é o anúncio da sua aparição."
     },
     "fn9_2": {
       "rotulo": "AMANHÃ FARÁ ÊLE ESTA MARAVILHA",
-      "texto": "Orígenes escreve: \"Ainda que êstes prodígios sejam naturais, contudo êles manifestam que têm Deus por autor, que assim castigava a tirania de Faraó.\" Orígenes, Comment. in Mat."
+      "texto": "Orígenes escreve: “Ainda que êstes prodígios sejam naturais, contudo êles manifestam que têm Deus por autor, que assim castigava a tirania de Faraó. Orígenes, Comment. in Mat."
     },
     "fn9_3": {
       "rotulo": "NOS HOMENS E NOS ANIMAIS",
-      "texto": "O Egito foi sempre uma região muito salubre; as inundações do Nilo, que à primeira vista deviam tornar aquela região doentia, não produzem efeitos perniciosos. As correntes de vento, a proximidade dos desertos da África e da Arábia, absorvem tôdas as exalações miasmáticas. Por isto esta praga deveria, por ser rara, causar profunda impressão entre aquêle povo. É impossível determinar exatamente qual foi a peste com que Deus feriu os egípcios, e que atacou simultâneamente homens e animais; Glaire (ob. cit.), inclina-se a que fôsse o carbúnculo. Foi uma espécie de peste, milagrosa pela forma como Moisés a predizia, e que vai descrita no v. seguinte."
+      "texto": "O Egito foi sempre uma região muito salubre; as inundações do Nilo, que à primeira vista deviam tornar aquela região doentia, não produzem efeitos perniciosos. As correntes de vento, a proximidade dos desertos da África e da Arábia, absorvem tôdas as exalações miasmáticas. Por isto esta praga deveria, por ser rara, causar profunda impressão entre aquêle povo. E’ impossível determinar exatamente qual foi a peste com que Deus feriu os egípcios, e que atacou simultâneamente homens e animais; Glaire (ob. cit.), inclina-se a que fôsse o carbúnculo. Foi uma espécie de peste, milagrosa pela forma como Moisés a predizia, e que vai descrita no v. seguinte."
     },
     "fn9_4": {
       "rotulo": "QUAL SE NÃO VIU NUNCA SEMELHANTE",
@@ -169,7 +162,7 @@
     },
     "fn9_5": {
       "rotulo": "RECOLHE OS ANIMAIS",
-      "texto": "Têm alguns pretendido encontrar uma contradição entre êste v. e o 6, onde se lê \"Todos os animais dos egípcios morreram.\" Porém, tal contradição não existe; 1.° No v. 6 refere-se o autor aos animais que estavam nos campos (V. 3 será a minha mão sôbre os teus campos). 2.° O texto pode muito bem entender-se de todos os animais, não tomados individualmente, mas considerados em relação à própria espécie, de maneira que o sentido seja: tôda a espécie de animais. Esta interpretação é confirmada pelos versículos 9 e 10, em que o autor sagrado, quase imediatamente depois de ter dito que \"todos os animais morreram\", na quinta praga, acrescenta que a morte atingiu não só os homens como os animais."
+      "texto": "Têm alguns pretendido encontrar uma contradição entre êste v. e o 6, onde se lê “Todos os animais dos egípcios morreram.” Porém, tal contradição não existe: 1.º No v. 6 refere-se o autor aos animais que estavam nos campos (V. 3 será a minha mão sôbre os teus campos). 2.º O texto pode muito bem entender-se de todos os animais, não tomados individualmente, mas considerados em relação à própria espécie, de maneira que o sentido seja: tôda a espécie de animais. Esta interpretação é confirmada pelos versículos 9 e 10, em que o autor sagrado, quase imediatamente depois de ter dito que “todos os animais morreram”, na quinta praga, acrescenta que a morte atingiu não só os homens como os animais."
     },
     "fn9_6": {
       "rotulo": "TENDO MOISÉS LEVANTADO A SUA VARA",

@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-01.pdf",
+      "paginas": [
+        324,
+        330
+      ],
+      "sha256": "0a44ed6fed04906c105badef0a5fb4515dbfd63276c30badb12e69d48b9cd484"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Eis-aqui o que tu deves fazer"
+  },
+  "ultimo": {
+    "versiculo": 46,
+    "trecho": "eu, que sou o Senhor seu Deus. (7)"
+  },
+  "recorte_sha256": "46df27364160ac91ab1afc5119316febeb2dc37d247553048a6f2a35d957982a",
+  "observacao": "A página 324 contém também o fim de Êx 28. A página 330 contém também o início de Êx 30. Conferidos os 46 versículos e os doze rodapés. Na p. 328 o impresso recomeça a numeração das chamadas em (1), terminando em (7) na p. 330.",
+  "ocr_sha256": "2b74398986a82d1f00413927f4155c5d8fd71f78730684b1c6dd8567e5c4d8a7"
+}

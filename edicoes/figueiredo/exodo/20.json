@@ -1,6 +1,6 @@
 {
   "num": 20,
-  "sumario": "O Senhor anuncia ao povo os seus mandamentos. Temor, que teve o povo. Moisés o assegura. Ordens de Deus sôbre a construção de um altar.",
+  "sumario": "O SENHOR ANUNCIA AO POVO OS SEUS MANDAMENTOS. TEMOR, QUE TEVE O POVO. MOISÉS O ASSEGURA. ORDENS DE DEUS SÔBRE A CONSTRUÇÃO DE UM ALTAR.",
   "versiculos": [
     {
       "n": 1,
@@ -16,12 +16,11 @@
     },
     {
       "n": 4,
-      "texto": "Não farás para ti imagem de escultura, nem figura alguma de tudo o que há em cima no céu, e do que há em baixo na terra, nem de coisa, que haja nas águas debaixo da terra.",
-      "nota": "fn20_1"
+      "texto": "Não farás para ti imagem de escultura, nem figura alguma de tudo o que há em cima no céu, e do que há em baixo na terra, nem de coisa, que haja nas águas debaixo da terra. <sup data-nota=\"fn20_1\">(1)</sup>"
     },
     {
       "n": 5,
-      "texto": "Não as adorarás, nem lhes darás culto: porque eu sou o Senhor teu Deus, o Deus forte, e zeloso, que vinga a iniquidade dos pais nos filhos até à terceira, e quarta geração daqueles, que me aborrecem;"
+      "texto": "Não as adorarás, nem lhes darás culto: porque eu sou o senhor teu Deus, o Deus forte, e zelozo, que vinga a iniquidade dos pais nos filhos até à terceira, e quarta geração daqueles, que me aborrecem;"
     },
     {
       "n": 6,
@@ -41,7 +40,7 @@
     },
     {
       "n": 10,
-      "texto": "O sétimo dia porém é o dia do descanso consagrado ao Senhor teu Deus. Não farás nesse dia obra alguma, nem tu, nem teu filho, nem tua filha, nem o teu escravo, nem a tua escrava, nem a tua besta, nem o peregrino, que vive das tuas portas para dentro."
+      "texto": "O sétimo dia porém é o dia do descanso consagrado ao Senhor teu Deus. Não farás nesse dia obra alguma, nem tu, nem teu filho, nem tua filha, nem o teu escravo, nem a tua escrava, nem a tua bêsta, nem o peregrino, que vive das tuas portas para dentro."
     },
     {
       "n": 11,
@@ -49,8 +48,7 @@
     },
     {
       "n": 12,
-      "texto": "Honrarás a teu pai, e tua mãe, para teres uma vida dilatada sôbre a terra, que o Senhor teu Deus te há de dar.",
-      "nota": "fn20_2"
+      "texto": "Honrarás a teu pai, e tua mãe, para teres uma vida dilatada sôbre a terra, que o Senhor teu Deus te há de dar. <sup data-nota=\"fn20_2\">(2)</sup>"
     },
     {
       "n": 13,
@@ -58,8 +56,7 @@
     },
     {
       "n": 14,
-      "texto": "Não cometerás adultério.",
-      "nota": "fn20_3"
+      "texto": "Não cometerás adultério. <sup data-nota=\"fn20_3\">(3)</sup>"
     },
     {
       "n": 15,
@@ -103,27 +100,25 @@
     },
     {
       "n": 25,
-      "texto": "Se tu me edificares algum altar de pedra, não o edificarás de pedras cortadas: porque êle ficará poluto, se vós empregardes na sua fábrica o cinzel.",
-      "nota": "fn20_4"
+      "texto": "Se tu me edificares algum altar de pedra, não o edificarás de pedras cortadas: porque êle ficará poluto, se vós empregardes na sua fábrica o cinzel. <sup data-nota=\"fn20_4\">(4)</sup>"
     },
     {
       "n": 26,
-      "texto": "Não subirás por degraus ao meu altar, para que se não revele a tua torpeza.",
-      "nota": "fn20_5"
+      "texto": "Não subirás por degraus ao meu altar, para que se não revele a tua torpeza. <sup data-nota=\"fn20_5\">(5)</sup>"
     }
   ],
   "notas": {
     "fn20_1": {
-      "rotulo": "NÃO FARÁS PARA TI IMAGEM",
-      "texto": "Fàcilmente se compreende o alcance desta proibição, que tem evidentemente por fim impedir a idolatria; mas não é lícito inferir daqui que fôssem proibidas, em absoluto, tôdas as representações e imagens; o próprio Moisés mandou esculpir querubins que colocou sôbre a arca (Êx 31, 18.19). Salomão procedeu da mesma maneira (3 Rs 6, 23; 7, 29-44). Demais as representações da Divindade despertam em nossa alma os sentimentos de adoração, amor e reconhecimento, como as imagens dos Santos nos lembram as suas virtudes e nos animam a imitá-los. As palavras seguintes aludem à idolatria egípcia; o culto do sol, adorado sob o nome de Ra, os animais, peixes e crocodilos, por exemplo o Boi Apis, etc. As palavras do texto compreendem-se bem desde que nos lembremos que se dirigiam a um povo, que acabava de assistir a essas práticas idolátricas."
+      "rotulo": "NÃO FARÁS PARA TI IMAGEM...",
+      "texto": "Fàcilmente se compreende o alcance desta proibição, que tem evidentemente por fim impedir a idolatria; mas não é lícito inferir daqui que fôssem proibidas, em absoluto, tôdas as representações e imagens; o próprio Moisés mandou esculpir querubins que colocou sôbre a arca (Êx 31, 18.19). Salomão procedeu da mesma maneira (3 Rs 6, 23; 7, 29-44). Demais as representações da Divindade despertam em nossa alma os sentimentos de adoração, amor e reconhecimento, como as imagens dos Santos nos lembram as suas virtudes e nos animam a imitá-los. As palavras seguintes aludem à idolatria egípcia; o culto do sol, adorado sob o nome de Ra, os animais, peixes e crocodilos, por exemplo o Boi Ápis, etc. As palavras do texto compreendem-se bem desde que nos lembremos que se dirigiam a um povo, que acabava de assistir a essas práticas idolátricas."
     },
     "fn20_2": {
       "rotulo": "PARA TERES UMA VIDA DILATADA",
-      "texto": "Nesta e em muitas outras passagens, Deus dá por sanção à sua lei penas temporais. S. Agostinho, no seu comentário ao Êxodo, diz: \"Neste testamento, que se chama Antigo e que foi dado sôbre o monte Sinai, não se encontra outra promessa explícita senão de felicidade terrestre. Para homens grosseiros, recompensas grosseiras\"."
+      "texto": "Nesta e em muitas outras passagens, Deus dá por sanção à sua lei penas temporais. S. Agostinho, no seu comentário ao Êxodo, diz: “Neste testamento, que se chama Antigo e que foi dado sôbre o monte Sinai, não se encontra outra promessa explícita senão de felicidade terrestre. Para homens grosseiros, recompensas grosseiras”."
     },
     "fn20_3": {
       "rotulo": "NÃO COMETERÁS ADULTÉRIO",
-      "texto": "A vulgata traduziu non moechaberis. De fato o verbo naaph, que se encontra no original, significa adulterium committere, os Santos Padres dão-lhe porém mais lata interpretação. Por todos cita-se S. Agostinho. \"Nomine moechiae omnis illicitus concubitus, atque illorum membrorum non legitimus usus, prohibitus debet intelligi. Exod quaest. LXXXI.\""
+      "texto": "A vulgata traduziu non mocchaberis. De fato o verbo naaph, que se encontra no original, significa adulterium committere, os Santos Padres dão-lhe porém mais lata interpretação. Por todos cita-se S. Agostinho. “Nomine mœchiae omnis illicitus concubitis, atque illorum membrorum non legitimus usus, prohibitus debet intelligi. Exod quæst. LXXXI.”"
     },
     "fn20_4": {
       "rotulo": "ALTAR DE PEDRA",

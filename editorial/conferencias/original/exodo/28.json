@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-02.pdf",
+      "paginas": [
+        195,
+        203
+      ],
+      "sha256": "4feeb12d779d66f64693a14d1f0db7f939117def668b6a634683ee2c40a78762"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Faze tambem que se chegem a ti Arão"
+  },
+  "ultimo": {
+    "versiculo": 43,
+    "trecho": "e para a sua posteridade depois delle."
+  },
+  "recorte_sha256": "08eca762a87261f0198a5d61ba147eb61bf16bf33f31a0e619100aba6978aaf3",
+  "observacao": "Páginas impressas 169–177. O título de XXVIII segue o fim de XXVII. O capítulo XXIX começa na página seguinte ao recorte. Duas leituras dos 43 versículos, das inscrições em maiúsculas e das três notas. Mantida a redação integral de 28:27 e «linha fino» em 28:39.",
+  "ocr_sha256": "63aec6600bfbef4740895f9ae8cc93071f57a1651b4bb26ab6f7ad85621102ab"
+}

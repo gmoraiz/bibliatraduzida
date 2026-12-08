@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-02.pdf",
+      "paginas": [
+        272,
+        276
+      ],
+      "sha256": "4feeb12d779d66f64693a14d1f0db7f939117def668b6a634683ee2c40a78762"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Depois fallou o Senhor"
+  },
+  "ultimo": {
+    "versiculo": 36,
+    "trecho": "onde estivessem alojados."
+  },
+  "recorte_sha256": "45d88d10c6a55c1efaa0a4d44efc54a5866007ead2cacf206ea4ea748162d9c2",
+  "observacao": "Páginas impressas 246–250. Depois do versículo 36 lê-se «Fim do Livro do Exodo.» Conferidos os 36 versículos, as chamadas e os dois rodapés. A página impressa 250 termina com «Fim do Livro do Exodo.» após o versículo 36.",
+  "ocr_sha256": "261b72a3e3a6d4d2ab632e9b39a34beefd384582cc92046aa940eef1fb45d111"
+}

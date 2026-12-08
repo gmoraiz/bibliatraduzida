@@ -1,10 +1,10 @@
 {
   "num": 36,
-  "sumario": "Moisés faz trabalhar nas obras, que o Senhor lhe tinha ordenado. Construção do tabernáculo.",
+  "sumario": "MOISÉS FAZ TRABALHAR NAS OBRAS, QUE O SENHOR LHE TINHA ORDENADO. CONSTRUÇÃO DO TABERNÁCULO.",
   "versiculos": [
     {
       "n": 1,
-      "texto": "Trabalhou pois Beseleel com Ooliab em tôdas estas obras, e trabalharam todos os homens hábeis, a quem o Senhor tinha dado sabedoria, e inteligência para saberem fazer excelentemente, o que era necessário para o uso do santuário, e tudo o que o Senhor tinha ordenado."
+      "texto": "Trabalhou pois Beseleel com Ooliab em tôdas estas obras, e trabalharam todos os homens hábeis, a quem o Senhor tinha dado sabedoria, e inteligência para saberem fazer excelentemente, o que era necessário para o uso, do santuário, e tudo o que o Senhor tinha ordenado."
     },
     {
       "n": 2,
@@ -40,12 +40,11 @@
     },
     {
       "n": 10,
-      "texto": "Juntou cinco destas cortinas uma à outra, e as outras cinco da mesma sorte entre si.",
-      "nota": "fn36_1"
+      "texto": "Juntou cinco destas cortinas uma à outra, e as outras cinco da mesma sorte entre si. <sup data-nota=\"fn36_1\">(1)</sup>"
     },
     {
       "n": 11,
-      "texto": "Uma cortina tinha cordões de jacinto na ourela duma, e outra banda; e a cortina da mesma sorte cordões na ourela;"
+      "texto": "Uma cortina tinha cordões de jacinto na ourela duma, e outra bandeira; e a cortina da mesma sorte cordões na ourela;"
     },
     {
       "n": 12,
@@ -53,7 +52,7 @@
     },
     {
       "n": 13,
-      "texto": "Por isso fêz êle fundir também cinquenta argolas de ouro, onde se pudessem prender os cordões das cortinas, para que tudo não parecesse senão um tabernáculo."
+      "texto": "Por isso fêz êle fundir também cinqüenta argolas de ouro, onde se pudessem prender os cordões das cortinas, para que tudo não parecesse senão um tabernáculo."
     },
     {
       "n": 14,
@@ -69,21 +68,19 @@
     },
     {
       "n": 17,
-      "texto": "Fêz também cinquenta cordões na ourela duma coberta, e cinquenta cordões na ourela da outra para estarem juntas."
+      "texto": "Fêz também cinqüenta cordões na ourela duma coberta, e cinqüenta cordões na ourela da outra para estarem juntas."
     },
     {
       "n": 18,
-      "texto": "Fêz outrossim cinquenta fivelas de bronze para as ter prêsas, a fim de parecer tudo uma peça."
+      "texto": "Fêz outrossim cinqüenta fivelas de bronze para as ter prêsas, a fim de parecer tudo uma peça."
     },
     {
       "n": 19,
-      "texto": "Fêz além disto uma terceira coberta de peles de carneiro tintas de vermelho, e por cima desta outra quarta coberta de peles roxas.",
-      "nota": "fn36_2"
+      "texto": "Fêz além disto uma terceira coberta de peles de carneiro tintas de vermelho, e por cima desta outra quarta coberta de peles roxas. <sup data-nota=\"fn36_2\">(2)</sup>"
     },
     {
       "n": 20,
-      "texto": "Fêz também tábuas de pau de cetim para o tabernáculo, que estavam postas ao alto.",
-      "nota": "fn36_3"
+      "texto": "Fêz também tábuas de pau de cetim para o tabernáculo, que estavam postas ao alto. <sup data-nota=\"fn36_3\">(3)</sup>"
     },
     {
       "n": 21,
@@ -161,11 +158,11 @@
   "notas": {
     "fn36_1": {
       "rotulo": "JUNTOU CINCO DESTAS CORTINAS",
-      "texto": "O Padre Antônio Pereira traduziu \"cinco destas cortinas estavam juntas uma a outra\", ora não é isto o que está na Vulgata, que diz: \"Conjunxitque\", verbo que está na terceira pessoa do singular, e que por isso deve ter um sujeito no singular; êle juntou, conforme traduz Glaire, La Sainte Bible traduite. O sujeito é Beseleel, indicado no versículo 1.º, que é o sujeito dêste verbo e dos seguintes. Vigouroux, La Sainte Bible Polyglotte."
+      "texto": "O Padre Antônio Pereira traduziu “cinco destas cortinas estavam juntas uma a outra”, ora não é isto o que está na Vulgata, que diz: “Conjunxitque”, verbo que está na terceira pessoa do singular, e que por isso deve ter um sujeito no singular; êle juntou, conforme traduz Glaire, La Sainte Bible traduite. O sujeito é Beseleel, indicado no versículo 1.º, que é o sujeito dêste verbo e dos seguintes. Vigouroux, La Sainte Bible Polyglotte."
     },
     "fn36_2": {
       "rotulo": "TINTAS DE VERMELHO",
-      "texto": "Os egípcios usavam muito estas coberturas multicolores; encontra-se um exemplo na sepultura da princesa egípcia Zumkliele, descoberta por H. Brugsch."
+      "texto": "Os egípcios usavam muito estas coberturas multicolores; encontra-se um exemplo na sepultura da princesa egípcia Zumkhele, descoberta por H. Brugsch."
     },
     "fn36_3": {
       "rotulo": "FÊZ",

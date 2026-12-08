@@ -1,6 +1,6 @@
 {
   "num": 25,
-  "sumario": "Ordenações do Senhor acêrca da construção da arca, e da mesa dos pães da proposição, e do candieiro de ouro.",
+  "sumario": "ORDENAÇÕES DO SENHOR ACÊRCA DA CONSTRUÇÃO DA ARCA, E DA MESA DOS PÃES DA PROPOSIÇÃO, E DO CANDIEIRO DE OURO.",
   "versiculos": [
     {
       "n": 1,
@@ -20,8 +20,7 @@
     },
     {
       "n": 5,
-      "texto": "peles de carneiro tintas de vermelho, e outras roxas, e paus de cetim:",
-      "nota": "fn25_1"
+      "texto": "peles de carneiro tintas de vermelho, e outras roxas, e paus de cetim: <sup data-nota=\"fn25_1\">(1)</sup>"
     },
     {
       "n": 6,
@@ -29,8 +28,7 @@
     },
     {
       "n": 7,
-      "texto": "pedras cornalinas, e outras pedras preciosas para se ornar o efod, e o racional.",
-      "nota": "fn25_2"
+      "texto": "pedras cornalinas, e outras pedras preciosas para se ornar o efod, e o racional. <sup data-nota=\"fn25_2\">(2)</sup>"
     },
     {
       "n": 8,
@@ -38,13 +36,11 @@
     },
     {
       "n": 9,
-      "texto": "o qual santuário será conforme a exatíssima planta, que eu te hei-de mostrar do tabernáculo; como também o será o modêlo dos vasos, que nêle hão de servir. Eis-aqui como vós fareis êste santuário.",
-      "nota": "fn25_3"
+      "texto": "o qual santuário será conforme a exatíssima planta, que eu te hei-de mostrar do tabernáculo; como também o será o modêlo dos vasos, que nêle hão de servir. Eis-aqui como vós fareis êste santuário. <sup data-nota=\"fn25_3\">(3)</sup>"
     },
     {
       "n": 10,
-      "texto": "Fareis uma arca de pau de cetim, que tenha dois côvados e meio de comprido, côvado e meio de largo, e côvado e meio de alto.",
-      "nota": "fn25_4"
+      "texto": "Fareis uma arca de pau de cetim, que tenha dois côvados e meio de comprido, côvado e meio de largo, e côvado e meio de alto. <sup data-nota=\"fn25_4\">(4)</sup>"
     },
     {
       "n": 11,
@@ -64,7 +60,7 @@
     },
     {
       "n": 15,
-      "texto": "Êstes varais estarão sempre metidos nas argolas, e nunca se tirarão delas."
+      "texto": "Êstes varais estarão sempre metidos nas argolas. e nunca se tirarão delas."
     },
     {
       "n": 16,
@@ -72,8 +68,7 @@
     },
     {
       "n": 17,
-      "texto": "Farás outrossim um propiciatório de finíssimo ouro, que terá dois côvados e meio de comprido, e côvado e meio de largo.",
-      "nota": "fn25_5"
+      "texto": "Farás outrossim um propiciatório de finíssimo ouro, que terá dois côvados e meio de comprido, e côvado e meio de largo <sup data-nota=\"fn25_5\">(5)</sup>"
     },
     {
       "n": 18,
@@ -97,7 +92,7 @@
     },
     {
       "n": 23,
-      "texto": "Farás também uma mesa de madeira de cetim, que terá dois côvados de comprido, um côvado de largo, e côvado e meio de alto."
+      "texto": "Farás também uma mesa de madeira de cetim, que terá dois côvados de comprido, um côvado de largo, e côvado de alto."
     },
     {
       "n": 24,
@@ -105,7 +100,7 @@
     },
     {
       "n": 25,
-      "texto": "Porás sôbre esse friso uma coroa de quatro dedos de alto, com seus ornatos de escultura, e sôbre esta outra pequena coroa de ouro."
+      "texto": "Porás sôbre êsse friso uma coroa de quatro dedos de alto, com seus ornatos de escultura, e sôbre esta outra pequena coroa de ouro."
     },
     {
       "n": 26,
@@ -117,7 +112,7 @@
     },
     {
       "n": 28,
-      "texto": "Farás também de pau de cetim êstes varais, sôbre que se leve a mesa, e cobri-los-ás de ouro."
+      "texto": "Farás também de pau de cetim êstes varais, sôbre que se leve a mesa, e cobri-lo-ás de ouro."
     },
     {
       "n": 29,
@@ -129,8 +124,7 @@
     },
     {
       "n": 31,
-      "texto": "Farás também um candieiro de ouro finíssimo, batido ao martelo, com seu tronco, suas hastes, e seus ornatos em forma de copos, seus pomos, e suas açucenas, que sairão dêle.",
-      "nota": "fn25_6"
+      "texto": "Farás também um candieiro de ouro finíssimo, batido ao martelo, com seu tronco, suas hastes, e seus ornatos em forma de copos, seus pomos, e suas açucenas, que sairão dêle. <sup data-nota=\"fn25_6\">(6)</sup>"
     },
     {
       "n": 32,
@@ -166,18 +160,17 @@
     },
     {
       "n": 40,
-      "texto": "Toma bem sentido, e faze tudo conforme o modêlo, que te foi mostrado no monte.",
-      "nota": "fn25_7"
+      "texto": "Toma bem sentido, e faze tudo conforme o modêlo, que te foi mostrado no monte. <sup data-nota=\"fn25_7\">(7)</sup>"
     }
   ],
   "notas": {
     "fn25_1": {
       "rotulo": "E OUTRAS ROXAS",
-      "texto": "São as peles do dugang, anfíbio vulgar no Mar Vermelho. PAUS DE CETIM — O cetim é a acácia, quase desconhecida na terra de Canaã, mas frequente na península do Sinai. A acácia reúne tôdas as qualidades necessárias para o uso que Moisés lhe queria dar. É muito leve, qualidade excelente para os israelitas, que tinham de conduzir consigo as tábuas do tabernáculo, tôdas as vêzes que mudassem de acampamento; é dura e conserva-se muito tempo; com os anos adquire uma côr escura, semelhante ao ébano; pode servir para o fabrico de móveis, como fizeram os hebreus no deserto para os objetos de culto."
+      "texto": "São as peles do dugang, anfíbio vulgar no Mar Vermelho.<br>PAUS DE CETIM — O cetim é a acácia, quase desconhecida na terra de Canaã, mas freqüente na península do Sinai. A acácia reúne tôdas as qualidades necessárias para o uso que Moisés lhe queria dar. E’ muito leve, qualidade excelente para os israelitas, que tinham de conduzir consigo as tábuas do tabernáculo, tôdas as vêzes que mudassem de acampamento; é dura e conserva-se muito tempo; com os anos adquire uma côr escura, semelhante ao ébano; pode servir para o fabrico de móveis, como fizeram os hebreus no deserto para os objetos de culto."
     },
     "fn25_2": {
-      "rotulo": "EFOD",
-      "texto": "Está descrito minuciosamente no c. 28, v. 5-14. RACIONAL — Encontra-se a descrição no v. 15 do mesmo c."
+      "rotulo": "Efod",
+      "texto": "Está descrito minuciosamente no c. 28, v. 5-14.<br>RACIONAL — Encontra-se a descrição no v. 15 do mesmo c."
     },
     "fn25_3": {
       "rotulo": "TABERNÁCULO",
@@ -185,15 +178,15 @@
     },
     "fn25_4": {
       "rotulo": "FAREIS UMA ARCA",
-      "texto": "Os egípcios colocavam, em cada templo, uma bari ou barça santa, onde estava o naos, em que se guardavam os emblemas religiosos, em honra dum deus, e que era conduzida procissionalmente nas grandes solenidades. Moisés, por inspiração divina, adaptou êste uso egípcio à religião mosaica, com o enorme cuidado de arredar tudo quanto não fôsse conforme à santidade do culto de Iahvéh. Esta arca, chamada da aliança, era um cofre em madeira de cetim ou acácia, revestido interna e externamente de lâminas de ouro: tinha cêrca de 1m,30 de comprimento e 0m,80 de largura e altura. Encimava-a uma espécie de coroa de ouro. Nos quatro ângulos estavam fixos outros tantos anéis de ouro, que prendiam varais da mesma madeira, a fim de poder ser transportada fàcilmente, à frente de Israel, dum acampamento para outro. Dois querubins de ouro postados em frente um do outro, nas duas extremidades, com as asas estendidas, velavam o propiciatório. Deus permitiu estas imagens para que o seu povo se compenetrasse da adoração que era devida ao Criador, e para que se lembrasse de que os querubins estão incessantemente adorando o Eterno. No propiciatório residia a Majestade de Deus, e a arca não era mais do que um sinal sensível da presença do Ser Supremo entre o seu povo. Ali tudo era de molde a levantar o espírito do povo até Deus, não permitindo que descesse a rojar-se na idolatria. Deus deu a arca ao povo escolhido para que êste tivesse sob os seus olhos um objeto material que simbolizasse o culto e excitasse a piedade. Colocada na Sancta Sanctorum, no lugar mais sagrado do santuário, e de ordinário invisível a todos os olhares como a divindade que representava, excluía eficazmente todo o ídolo da religião mosaica. Chamava-se arca de aliança, porque continha as tábuas da lei (Êx 34, 29), que eram o resumo das condições da aliança de Deus com o seu povo."
+      "texto": "Os egípcios colocavam, em cada templo, uma bari ou barca santa, onde estava o naos, em que se guardavam os emblemas religiosos, em honra dum deus, e que era conduzida procissionalmente nas grandes solenidades. Moisés, por inspiração divina, adaptou êste uso egípcio à religião mosaica, com o enorme cuidado de arredar tudo quanto não fôsse conforme à santidade do culto de Iahvéh. Esta arca, chamada da aliança, era um cofre em madeira de cetim ou acácia, revestido interna e externamente do lâminas de ouro: tinha cêrca de 1m.30 de comprimento e 0m,80 de largura e altura. Encimava-a uma espécie de coroa de ouro. Nos quatro ângulos estavam fixos outros tantos anéis de ouro, que prendiam varais da mesma madeira, a fim de poder ser transportada fàcilmente, à frente de Israel, dum acampamento para outro. Dois querubins de ouro postados em frente um do outro, nas duas extremidades, com as asas estendidas, velavam o propiciatório. Deus permitiu estas imagens para que o seu povo se compenetrasse da adoração que era devida ao Criador, e para que se lembrasse de que os querubins estão incessantemente adorando o Eterno. No propiciatório residia a Majestade de Deus, e a arca não era mais do que um sinal sensível da presença do Ser Supremo entre o seu povo. Ali tudo era de molde a levantar o espírito do povo até Deus, não permitindo que descesse a rojar-se na idolatria. Com razão escreve R. S. Poole, Ancien Egypt, artigo publicado na Contemporary Review, março 1879. “A arca hebraica, por isso mesmo que não continha nenhuma imagem, a não ser os querubins, símbolo da adoração, era um protesto perene contra as idéias que os egípcios ligavam às suas arcas, e contra tôdas as manifestações idolátricas.” Deus deu a arca ao povo escolhido para que êste tivesse sob os seus olhos um objeto material que simbolizasse o culto e excitasse a piedade. Colocada na Sancta Sanctorum, no lugar mais sagrado do santuário, e de ordinário invisível a todos os olhares como a divindade que representava, excluía eficazmente todo o ídolo da religião mosaica. Chamava-se arca de aliança, porque continha as tábuas da lei. (Êx 34, 29), que eram o resumo das condições da aliança de Deus com o seu povo."
     },
     "fn25_5": {
       "rotulo": "PROPICIATÓRIO",
-      "texto": "Era a tampa da arca, e dava-se-lhe êste nome porque daí Deus escutava as preces do seu povo. Por aqui se vê que o Antigo Testamento é o tipo e a figura da Nova Aliança. Na Lei Mosaica, Deus manifestava a sua presença entre os dois querubins, sôbre o propiciatório da Arca da Aliança, na Lei Nova, Deus habita pela Eucaristia entre os homens tão real e perfeitamente como no céu. O Antigo Testamento é a sombra, o Novo a realidade. Cfr. Martin Becano S. J. Analogia veteris ac novi Testamenti, e os trabalhos de J. Knabenbauer, S. J."
+      "texto": "Era a tampa da arca, e dava-se-lhe êste nome porque daí Deus escutava as preces do seu povo. Por aqui se vê que o Antigo Testamento é o tipo e a figura da Nova Aliança. Na Lei Mosaica, Deus manifestava a sua presença entre os dois querubins, sôbre o propiciatório da Arca da Aliança, na Lei Nova, Deus habita pela Eucaristia entre os homens tão real e perfeitamente como no céu. O Antigo Testamento é a sombra, o Novo a realidade. Cfr. Martin Becano S. J. Analogia veteris ao novi Testamenti, e os trabalhos de J. Knabenbauer, S. J. e o artigo publicado na Correspondance Catholique, 28 fevereiro 1895."
     },
     "fn25_6": {
       "rotulo": "UM CANDIEIRO",
-      "texto": "Nos antigos cemitérios judaicos, em diversos monumentos antigos e ainda no Arco do triunfo de Tito, em Roma, vêem-se representações dos dez candieiros do Templo de Jerusalém, feitos segundo êste modêlo. Êste candieiro era de ouro puro; compunha-se duma haste de ouro, terminada por uma lâmpada; desta haste saíam seis ramos, três de cada lado, encimados por outras lâmpadas, iguais à primeira. De dia conservavam-se três acesas, e à noite tôdas, sendo os sacerdotes encarregados de alimentar e vigiar estas luzes. O candieiro colocava-se do lado do norte. Entre êste candieiro e a mesa dos pães estava o altar dos perfumes, onde se queimava o incenso. No museu do Louvre, na sala judaica, guarda-se um baixo relêvo encontrado em Tiberíades, que reproduz o candieiro de sete braços."
+      "texto": "Nos antigos cemitérios judaicos, em diversos monumentos antigos e ainda no Arco do triunfo de Tito, em Roma, vêem-se representações dos dez candieiros do Templo de Jerusalém, feitos segundo êste modêlo. Êste candieiro era de ouro puro; compunha-se duma haste de ouro, terminada por uma lâmpada; desta haste saíam seis ramos, três de cada lado, encimados por outras lâmpadas, iguais à primeira. De dia conservavam-se três acesas, e à noite tôdas, sendo os sacerdotes encarregados de alimentar e vigiar estas luzes. O candieiro colocava-se do lado do norte. Entre êste candieiro e a mesa dos pães estava o altar dos perfumes, onde se queimava o incenso. No museu do Louvre, na sala judaica, guarda-se um baixo relêvo encontrado em Tiberíades, que reproduz o candieiro de sete braços. Basio, Roma subterrânea, e Perret, Catacombes de Rome dão-nos notícia do candieiro de ouro, pintado nas catacumbas da Cidade Eterna."
     },
     "fn25_7": {
       "rotulo": "CONFORME O MODÊLO",

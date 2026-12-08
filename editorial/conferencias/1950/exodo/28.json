@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-01.pdf",
+      "paginas": [
+        319,
+        324
+      ],
+      "sha256": "0a44ed6fed04906c105badef0a5fb4515dbfd63276c30badb12e69d48b9cd484"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Faze também que se cheguem a ti Aarão"
+  },
+  "ultimo": {
+    "versiculo": 43,
+    "trecho": "a sua posteridade depois dêle."
+  },
+  "recorte_sha256": "a8ff6c532e95eea503a41d47959765049998a0e954f088749229038541f876d9",
+  "observacao": "A página 319 contém também o fim de Êx 27. A página 324 contém também o início de Êx 29. Duas leituras das páginas 319–324, com a continuação da nota (2) que descreve os peitorais de Gisé e do Louvre e o itálico das inscrições.",
+  "ocr_sha256": "00860b1b92b9cdcb5c640e0e6030ed4874a1ac2f5ad5835848ef7161c9f124b5"
+}

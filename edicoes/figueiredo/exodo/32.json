@@ -1,25 +1,22 @@
 {
   "num": 32,
-  "sumario": "O povo adora o bezerro de ouro. Moisés quebra as tábuas da lei. Castigo dos israelitas. Moisés ora por êles.",
+  "sumario": "O POVO ADORA O BEZERRO DE OURO. MOISÉS QUEBRA AS TÁBUAS DA LEI. CASTIGO DOS ISRAELITAS. MOISÉS ORA POR ÊLES.",
   "versiculos": [
     {
       "n": 1,
-      "texto": "Mas o povo, vendo que Moisés não acabava de descer do monte, se ajuntou contra Aarão, e lhe disse: Vem fazer-nos deuses, que vão adiante de nós: porque pelo que toca a Moisés, a êste homem, que nos tirou do Egito, nós não sabemos o que lhe aconteceu.",
-      "nota": "fn32_1"
+      "texto": "Mas o povo, vendo que Moisés não acabava de descer do monte, se ajuntou contra Aarão, e lhe disse: Vem fazer-nos deuses, que vão adiante de nós: porque pelo que toca a Moisés, a êste homem, que nos tirou do Egito, nós não sabemos o que lhe aconteceu. <sup data-nota=\"fn32_1\">(1)</sup>"
     },
     {
       "n": 2,
-      "texto": "Aarão lhes disse: Tirai as arrecadas de ouro, que vossas mulheres, filhos, e filhas trazem nas orelhas, e trazei-mas.",
-      "nota": "fn32_2"
+      "texto": "Aarão lhes disse: Tirai as arrecadas de ouro, que vossas mulheres, filhos, e filhas trazem nas orelhas, e trazei-mas. <sup data-nota=\"fn32_2\">(2)</sup>"
     },
     {
       "n": 3,
-      "texto": "Fêz o povo o que Aarão lhe mandara, e trouxe-lhe as arrecadas."
+      "texto": "Fêz o povo o que Aarão lhe mandara, e trouxe-lhe as arrecedas."
     },
     {
       "n": 4,
-      "texto": "Aarão depois que as recebeu, fundiu-as, e formou delas um bezerro. Então disseram os israelitas: Eis-aqui, ó Israel, os teus deuses, que te tiraram do Egito.",
-      "nota": "fn32_3"
+      "texto": "Aarão depois que as recebeu, fundiu-as, e formou delas um bezerro. Então disseram os israelitas: Eis-aqui, ó Israel, os teus deuses, que te tiraram do Egito.<sup data-nota=\"fn32_3\">(3)</sup>"
     },
     {
       "n": 5,
@@ -71,8 +68,7 @@
     },
     {
       "n": 17,
-      "texto": "Ora Josué ouvindo o tumulto, e a vozeria do povo, disse para Moisés: No campo ouve-se alarido de quem peleja.",
-      "nota": "fn32_4"
+      "texto": "Ora Josué ouvindo o tumulto, e a vozeria do povo, disse para Moisés: No campo ouve-se alarido de quem peleja. <sup data-nota=\"fn32_4\">(4)</sup>"
     },
     {
       "n": 18,
@@ -80,8 +76,7 @@
     },
     {
       "n": 19,
-      "texto": "E tendo-se aproximado ao campo, viu o bezerro, e as danças. Então irado na última diferença, atirou as tábuas que trazia na mão em terra, e as quebrou na falda do monte.",
-      "nota": "fn32_5"
+      "texto": "E tendo-se aproximado ao campo, viu o bezerro, e as danças. Então irado na última diferença, atirou as tábuas que trazia na mão em terra, e as quebrou na falda do monte. <sup data-nota=\"fn32_5\">(5)</sup>"
     },
     {
       "n": 20,
@@ -93,8 +88,7 @@
     },
     {
       "n": 22,
-      "texto": "Êle lhe respondeu: Não se ire meu Senhor: Porque tu sabes muito bem, quanto êste povo é propenso para o mal.",
-      "nota": "fn32_6"
+      "texto": "Êle lhe respondeu: Não se ire meu Senhor: Porque tu sabes muito bem, quanto êste povo é propenso para o mal. <sup data-nota=\"fn32_6\">(6)</sup>"
     },
     {
       "n": 23,
@@ -118,8 +112,7 @@
     },
     {
       "n": 28,
-      "texto": "Fizeram os filhos de Levi o que Moisés tinha ordenado, e foram quase vinte e três mil homens, os que caíram mortos aquêle dia.",
-      "nota": "fn32_7"
+      "texto": "Fizeram os filhos de Levi o que Moisés tinha ordenado, e foram quase vinte e três mil homens, os que caíram mortos aquêle dia. <sup data-nota=\"fn32_7\">(7)</sup>"
     },
     {
       "n": 29,
@@ -135,8 +128,7 @@
     },
     {
       "n": 32,
-      "texto": "ou se o não fazes, me apagues do teu livro, que escreveste.",
-      "nota": "fn32_8"
+      "texto": "ou se o não fazes, me apagues do teu livro, que escreveste. <sup data-nota=\"fn32_8\">(8)</sup>"
     },
     {
       "n": 33,
@@ -162,7 +154,7 @@
     },
     "fn32_3": {
       "rotulo": "FUNDIU-AS",
-      "texto": "Pelos dados fornecidos pela Egiptologia sabemos que os egípcios eram muito peritos na fundição dos metais; não admira pois que os hebreus aí tivessem praticado igual arte. Sabe-se também que os egípcios exploravam minas na península do Sinai, onde havia o que era preciso para a fundição e trabalho do ouro. UM BEZERRO — Isto mostra-nos um povo vindo do Egito, único país, aonde se prestava culto ao Boi Ápis, e que se recordava das práticas idolátricas a que tinha assistido; Cfr. At 7, 39 s."
+      "texto": "Pelos dados fornecidos pela Egiptologia sabemos que os egípcios eram muito peritos na fundição dos metais; não admira pois que os hebreus aí tivessem praticado igual arte Sabe-se também que os egípcios exploravam minas na península do Sinai, onde havia o que era preciso para a fundição e trabalho do ouro.<br>UM BEZERRO — Isto mostra-nos um povo vindo do Egito, único país, aonde se prestava culto ao Boi Ápis, e que se recordava das práticas idolátricas a que tinha assistido; Cfr. At 7, 39 s."
     },
     "fn32_4": {
       "rotulo": "JOSUÉ OUVINDO O TUMULTO",
@@ -174,11 +166,11 @@
     },
     "fn32_6": {
       "rotulo": "ÊLE LHE RESPONDEU",
-      "texto": "S. Ambrósio aprecia desta maneira o proceder de Aarão: Nem podemos sòmente desculpar o sacerdote, nem nos atrevemos a condenar. \"Neque excusare tantum sacerdotem possumus, neque condemnare audemus\". Epist. LVI ad Romulum, n.º 2."
+      "texto": "S. Ambrósio aprecia desta maneira o proceder de Aarão: Nem podemos sòmente desculpar o sacerdote, nem nos atrevemos a condenar. “Neque excusare tantum sacerdotem possumus, neque condemnare audemus”. Epist. LVI ad Romulum, n.º 2."
     },
     "fn32_7": {
       "rotulo": "VINTE E TRÊS MIL HOMENS",
-      "texto": "Parece que a palavra \"vinte\" está aqui a mais, por um êrro dos copistas, pois não se encontra nem no original hebraico, nem nas paráfrases caldaica, siríaca. Setenta; esta é a opinião de S. Ambrósio, (Ep. VI ad Romulum) e Optato e Isidoro."
+      "texto": "Parece que a palavra “vinte” está aqui a mais, por um êrro dos copistas, pois não se encontra nem no original hebraico, nem nas paráfrases caldaica, siríaca. Setenta; esta é a opinião de S. Ambrósio, (Ep. VI ad Romulum) e Optato e Isidoro."
     },
     "fn32_8": {
       "rotulo": "ME APAGUES DE TEU LIVRO",

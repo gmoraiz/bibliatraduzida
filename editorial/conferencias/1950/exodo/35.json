@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-01.pdf",
+      "paginas": [
+        350,
+        353
+      ],
+      "sha256": "0a44ed6fed04906c105badef0a5fb4515dbfd63276c30badb12e69d48b9cd484"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Moisés pois tendo ajuntado todos os filhos de Israel"
+  },
+  "ultimo": {
+    "versiculo": 35,
+    "trecho": "tudo o que puderem inventar de novo."
+  },
+  "recorte_sha256": "5c22627165195922de7f03c3ae655a7b7828397dbc3c4f0e4418fe70382ae264",
+  "observacao": "A página 353 contém também o início de Êx 36. Duas leituras dos 35 versículos e quatro notas. Reunida a nota de 35:7 que atravessa a página 350.",
+  "ocr_sha256": "4c679f2120e7a67f08fa733cd49e5669865ca473f8463aa50698cd987424f93c"
+}

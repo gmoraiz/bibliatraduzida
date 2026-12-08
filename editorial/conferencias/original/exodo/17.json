@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-02.pdf",
+      "paginas": [
+        132,
+        135
+      ],
+      "sha256": "4feeb12d779d66f64693a14d1f0db7f939117def668b6a634683ee2c40a78762"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Tendo-se partido pois todos os filhos"
+  },
+  "ultimo": {
+    "versiculo": 16,
+    "trecho": "no decurso de todas as gérações."
+  },
+  "recorte_sha256": "bb5ba281665a1d050d15aba6cf3dfff412b8dffbce373798ff903452b83fdede",
+  "observacao": "Páginas impressas 106–109. O capítulo XVIII começa na última página. Os rodapés de XVII terminam no próprio recorte. Duas leituras dos 16 versículos e quatro rodapés das páginas impressas 106–109.",
+  "ocr_sha256": "fb2121f6fed13b28a9a567dc7405797c5cdcfd59fe8b9bb0d831e6b8397ff58a"
+}

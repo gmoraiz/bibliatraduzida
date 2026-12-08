@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-01.pdf",
+      "paginas": [
+        301,
+        305
+      ],
+      "sha256": "0a44ed6fed04906c105badef0a5fb4515dbfd63276c30badb12e69d48b9cd484"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Não receberás a palavra da mentira"
+  },
+  "ultimo": {
+    "versiculo": 33,
+    "trecho": "será para ti um tropêço."
+  },
+  "recorte_sha256": "2ffc464858fb285e1ac7b27d8c70d382b1296dbf91f651e3986d9aacd7b1696e",
+  "observacao": "A página 301 contém também o fim de Êx 22. A página 305 contém também o início de Êx 24. Conferidos os 33 versículos e sete rodapés, com a continuação de (1) na página 303. Em 23:29 há um ponto após a chamada.",
+  "ocr_sha256": "0a9c62299f95cd5c4fd26beec5d586ceedef66ec13b93322945b16ce27ff90ce"
+}

@@ -1,15 +1,14 @@
 {
   "num": 13,
-  "sumario": "Leis para a consagração dos primogénitos, e para a observação da Páscoa. Caminho por onde Deus conduziu os israelitas. Colunas de nuvem e de fogo.",
+  "sumario": "LEIS PARA A CONSAGRAÇÃO DOS PRIMOGÊNITOS, E PARA A OBSERVAÇÃO DA PÁSCOA. CAMINHO, POR ONDE DEUS CONDUZIU OS ISRAELITAS. COLUNAS DE NUVEM E DE FOGO.",
   "versiculos": [
     {
       "n": 1,
-      "texto": "Falou mais o Senhor a Moisés, e lhe disse:",
-      "nota": "fn13_1"
+      "texto": "Falou mais o Senhor a Moisés, e lhe disse: <sup data-nota=\"fn13_1\">(1)</sup>"
     },
     {
       "n": 2,
-      "texto": "Consagra-me todos os primogénitos, que abrem o útero de sua mãe entre os filhos de Israel, assim de homens como de animais, porque todos êles são meus."
+      "texto": "Consagra-me todos os primogênitos, que abrem o útero de sua mãe entre os filhos de Israel, assim de homens como de animais, porque todos êles são meus."
     },
     {
       "n": 3,
@@ -49,11 +48,11 @@
     },
     {
       "n": 12,
-      "texto": "Vós separareis para o Senhor tudo o que abre o útero de sua mãe, e todos os primogénitos dos vossos animais; e consagrareis ao Senhor todos os machos, que tiverdes."
+      "texto": "Vós separareis para o Senhor tudo o que abre o útero de sua mãe, e todos os primogênitos dos vossos animais; e consagrareis ao Senhor todos os machos, que tiverdes."
     },
     {
       "n": 13,
-      "texto": "O primogénito do jumento vós o trocareis por uma ovelha: se o não resgatardes, matá-lo-eis. E vós resgatareis com dinheiro todos os primogénitos de vossos filhos."
+      "texto": "O primogênito do jumento vós o trocareis por uma ovelha: se o não resgatardes, matá-lo-eis. E vós resgatareis com dinheiro todos os primogênitos de vossos filhos."
     },
     {
       "n": 14,
@@ -61,7 +60,7 @@
     },
     {
       "n": 15,
-      "texto": "Porque como Faraó se endurecesse, e não nos quisesse deixar ir, o Senhor matou no Egito todos os primogénitos, desde os primogénitos dos homens até os primogénitos dos animais. Por isso é que eu sacrifico ao Senhor todos os machos, que abrem o útero de sua mãe, e resgato todos os primogénitos de meus filhos."
+      "texto": "Porque como Faraó se endurecesse, e não nos quisesse deixar ir, o Senhor matou no Egito todos os primogênitos, desde os primogênitos dos homens até os primogênitos dos animais. Por isso é que eu sacrifico ao Senhor todos os machos, que abrem o útero de sua mãe, e resgato todos os primogênitos de meus filhos."
     },
     {
       "n": 16,
@@ -85,8 +84,7 @@
     },
     {
       "n": 21,
-      "texto": "E o Senhor caminhava adiante dêles, para lhes mostrar o caminho, dando-se a conhecer de dia numa coluna de nuvem, e de noite numa coluna de fogo, para lhes servir de guia em ambos os tempos.",
-      "nota": "fn13_2"
+      "texto": "E o Senhor caminhava adiante dêles, para lhes mostrar o caminho, dando-se a conhecer de dia numa coluna de nuvem, e de noite numa coluna de fogo, para lhes servir de guia em ambos os tempos. <sup data-nota=\"fn13_2\">(2)</sup>"
     },
     {
       "n": 22,
@@ -100,7 +98,7 @@
     },
     "fn13_2": {
       "rotulo": "UMA COLUNA DE NUVENS",
-      "texto": "É a primeira vez que aparece esta coluna de nuvem e de fogo, que devia acompanhar os israelitas através o deserto. No capítulo seguinte se falará, desenvolvidamente sôbre êste extraordinário fenômeno."
+      "texto": "E’ a primeira vez que aparece esta coluna de nuvem e de fogo, que devia acompanhar os israelitas através o deserto. No capítulo seguinte se falará desenvolvidamente sôbre êste extraordinário fenômeno."
     }
   }
 }

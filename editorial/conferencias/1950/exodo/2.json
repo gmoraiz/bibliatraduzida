@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-01.pdf",
+      "paginas": [
+        221,
+        224
+      ],
+      "sha256": "0a44ed6fed04906c105badef0a5fb4515dbfd63276c30badb12e69d48b9cd484"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Algum tempo depois um homem da tribo de Levi"
+  },
+  "ultimo": {
+    "versiculo": 25,
+    "trecho": "e êle os conheceu."
+  },
+  "recorte_sha256": "9da35e807af4293f7292630f48d9270f12736641a0e7dac8b17fdceb97ec6584",
+  "observacao": "A página 221 contém também o fim de Êx 1. A página 224 contém também o início de Êx 3. Duas leituras do sumário, dos 25 versículos e das cinco notas. O rodapé de 2:5 inclui as explicações «A BANHAR-SE NO RIO» e «NO CESTINHO».",
+  "ocr_sha256": "c2b3c2d2d8d4659a991a755e19eb1301203f1006a51dc2d4189770cc510867a2"
+}

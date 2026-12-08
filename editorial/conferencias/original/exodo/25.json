@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-02.pdf",
+      "paginas": [
+        177,
+        184
+      ],
+      "sha256": "4feeb12d779d66f64693a14d1f0db7f939117def668b6a634683ee2c40a78762"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Fallou pois o Senhor a Moysés"
+  },
+  "ultimo": {
+    "versiculo": 40,
+    "trecho": "que te foi mostrado no monte."
+  },
+  "recorte_sha256": "3d16ab0d08877bda8e90c4b4ece62601ac4d5331f20295b3ebec7561bf9b1b8d",
+  "observacao": "Páginas impressas 151–158. A última contém o rodapé de 25:39 antes de XXVI. Conferidos os 40 versículos e oito rodapés. XXV:7 tem duas chamadas independentes; (d) e (g) continuam nas páginas seguintes. O tomo imprime «estantaneamente» em 25:2. Grafia «outrosi» confirmada no exemplar.",
+  "ocr_sha256": "3915869188d253dcce618dc8b02cfbd0858473aa5166c49972cb7d9eaf81f00d"
+}

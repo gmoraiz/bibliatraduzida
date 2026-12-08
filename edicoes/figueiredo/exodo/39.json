@@ -1,6 +1,6 @@
 {
   "num": 39,
-  "sumario": "Beseleel trabalha em fazer as vestes pontificais. Rol das obras, que se fizeram para o culto divino.",
+  "sumario": "BESELEEL TRABALHA EM FAZER AS VESTES PONTIFICAIS. RÓL DAS OBRAS, QUE SE FIZERAM PARA O CULTO DIVINO.",
   "versiculos": [
     {
       "n": 1,
@@ -8,12 +8,11 @@
     },
     {
       "n": 2,
-      "texto": "Fêz pois o efod de ouro, de jacinto, de púrpura, de escarlata tinta duas vêzes, e de linho fino retorcido."
+      "texto": "Fêz pois o efod de ouro, de jacinto, de púrpura, de escarlata tinta duas vêzes, e de linho fino retorcido,"
     },
     {
       "n": 3,
-      "texto": "tudo tecido de bordados de diferentes côres. Cortou umas folhetas de ouro, que reduziu a fios mui delgados, para poderem entretecer-se nos outros fios de diversas côres.",
-      "nota": "fn39_1"
+      "texto": "tudo tecido de bordados de diferentes côres. Cortou umas folhetas de ouro, que reduziu a fios mui delgados, para poderem entretecer-se nos outros fios de diversas côres. <sup data-nota=\"fn39_1\">(1)</sup>"
     },
     {
       "n": 4,
@@ -21,7 +20,7 @@
     },
     {
       "n": 5,
-      "texto": "Fêz o cingulo com a mescla das mesmas côres, conforme o que o Senhor tinha mandado a Moisés."
+      "texto": "Fêz o cíngulo com a mescla das mesmas côres, conforme o que o Senhor tinha mandado a Moisés."
     },
     {
       "n": 6,
@@ -49,7 +48,7 @@
     },
     {
       "n": 12,
-      "texto": "Na terceira um ligúrio, uma ágata e uma ametista."
+      "texto": "na terceira um ligúrio, uma ágata e uma ametista."
     },
     {
       "n": 13,
@@ -97,7 +96,7 @@
     },
     {
       "n": 24,
-      "texto": "Assim é que estavam entressachadas as campainhas de ouro, e as romãs. E dêste ornamento estava revestido o pontífice, quando exercitava as funções do seu ministério, conforme o Senhor tinha ordenado a Moisés."
+      "texto": "Assim é que estavam entressachadas as campainhas de ouro, e as romãs. E dêste ornamento estava revestido o pontífice, quando exercitava as funções do seu ministério, conforme o Senhor tinta ordenado a Moisés."
     },
     {
       "n": 25,
@@ -113,11 +112,11 @@
     },
     {
       "n": 28,
-      "texto": "Com um cingido bordado de diferentes fios de linho fino retorcido, de jacinto, de púrpura, e de escarlata tinta duas vêzes, segundo a ordem que o Senhor tinha dado a Moisés."
+      "texto": "Com um cíngulo bordado de diferentes fios de linho fino retorcido, de jacinto, de púrpura, e de escarlata tinta duas vêzes, segundo a ordem que o Senhor tinha dado a Moisés."
     },
     {
       "n": 29,
-      "texto": "Fizeram mais a santa, e veneranda lâmina de puríssimo ouro, e gravaram em cima dela, do modo que se escreve sôbre as pedras preciosas, estas palavras: A Santidade é do Senhor,"
+      "texto": "Fizeram mais a santa, e veneranda lâmina de puríssimo ouro, e gravaram em cima dela, do modo que se escreve sôbre as pedras preciosas, estas palavras: <em>A Santidade é do Senhor.</em>"
     },
     {
       "n": 30,
@@ -173,8 +172,7 @@
     },
     {
       "n": 43,
-      "texto": "E Moisés tendo visto que tôdas estas coisas estavam acabadas, os abençoou.",
-      "nota": "fn39_2"
+      "texto": "E Moisés tendo visto que tôdas estas coisas estavam acabadas, os abençoou. <sup data-nota=\"fn39_2\">(2)</sup>"
     }
   ],
   "notas": {

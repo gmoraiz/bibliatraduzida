@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-02.pdf",
+      "paginas": [
+        260,
+        265
+      ],
+      "sha256": "4feeb12d779d66f64693a14d1f0db7f939117def668b6a634683ee2c40a78762"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Fez tambem Beseleel o Altar"
+  },
+  "ultimo": {
+    "versiculo": 31,
+    "trecho": "do Tabernaculo, e do Atrio."
+  },
+  "recorte_sha256": "f18bc0c148e6b406f87ec2e25930f3a2f330e93817880efcb69c0aade50d99a3",
+  "observacao": "Páginas impressas 234–239. Fim de 38:31 na página partilhada com XXXIX. Duas leituras dos 31 versículos e das duas notas. O título do rodapé (a) está na página impressa 236 e o texto na 237; a chamada (b) precede «cem talentos» na página 238.",
+  "ocr_sha256": "9a07ba6fdc7375d203ca5fd74194e431ec26f3c133c6453f40f4340d4d9427b5"
+}

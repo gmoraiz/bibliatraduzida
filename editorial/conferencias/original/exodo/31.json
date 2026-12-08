@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-02.pdf",
+      "paginas": [
+        219,
+        222
+      ],
+      "sha256": "4feeb12d779d66f64693a14d1f0db7f939117def668b6a634683ee2c40a78762"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Fallou mais o Senhor"
+  },
+  "ultimo": {
+    "versiculo": 18,
+    "trecho": "pelo dedo de Deos."
+  },
+  "recorte_sha256": "d81312f65e460e474186c24d112e1d1bf80e9eda0e573744043eceeacadc8f35",
+  "observacao": "Páginas impressas 193–196. A página 196 também contém o início de XXXII. Conferidos em duas leituras o título, o sumário, a sequência dos versículos, as quebras de página e o final do capítulo.",
+  "ocr_sha256": "fde0efe74f8dba1d9377537febfb3df5bdeee47cf7b02a8d2491fce44c096a9a"
+}

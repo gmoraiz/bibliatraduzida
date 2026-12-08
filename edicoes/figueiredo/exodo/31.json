@@ -1,6 +1,6 @@
 {
   "num": 31,
-  "sumario": "Beseleel, e Ooliab destinados por Deus para trabalharem o tabernáculo. Leis tocantes ao sábado. As duas tábuas da lei dadas a Moisés.",
+  "sumario": "BESELEEL, E OOLIAB DESTINADOS POR DEUS PARA TRABALHAR O TABERNÁCULO. LEIS TOCANTES AO SÁBADO. AS DUAS TÁBUAS DA LEI DADAS A MOISÉS.",
   "versiculos": [
     {
       "n": 1,
@@ -52,8 +52,7 @@
     },
     {
       "n": 13,
-      "texto": "Fala aos filhos de Israel, e dize-lhes: Tende grande cuidado de observar o meu sábado, porque êste é o sinal que eu estabeleci entre mim, e vós, e que deve passar depois de vós a vossos filhos; para que vós saibais que eu é que sou o Senhor, que vos santifico.",
-      "nota": "fn31_1"
+      "texto": "Fala aos filhos de Israel, e dize-lhes: Tendo grande cuidado de observar o meu sábado, porque êste é o sinal que eu estabeleci entre mim, e vós, e que deve passar depois de vós a vossos filhos; para que vós saibais que eu é que sou o Senhor, que vos santifico. <sup data-nota=\"fn31_1\">(1)</sup>"
     },
     {
       "n": 14,
@@ -79,7 +78,21 @@
   "notas": {
     "fn31_1": {
       "rotulo": "TENDE GRANDE CUIDADO DE OBSERVAR O MEU SÁBADO",
-      "texto": "E' a terceira vez que encontramos êste preceito exarado no Êxodo, prova concludente da sua grande importância, inculcada pelo próprio Deus aos homens e pregada pelos profetas. Doze vêzes Moisés intima êste preceito ao povo de Israel. Os autores sagrados, que se sucedem antes e depois do cativeiro de Babilónia, insistem com uma persistência notável sôbre o cumprimento dêste preceito divino. Isaías, Jeremias, Ezequiel, Oséias, Amós não se cansam de anunciar os bens que resultam da obediência a êste preceito, e os males que provêm da profanação do dia do Senhor. (Cfr. Perennès, Inst. du dimanche, pág. 61 e seguintes.) Neste lugar apresenta-se o sábado como sinal da aliança entre Deus e o seu povo, (vv. 13.16 s) e considera-se réu de morte o profanador dêste santo dia. (vv. 14 s)."
+      "texto": "E' a terceira vez que encontramos êste preceito exarado no Êxodo, prova concludente da sua grande importância, inculcada pelo próprio Deus aos homens e pregada pelos profetas. Doze vêzes Moisés intima êste preceito ao povo de Israel. Os autores sagrados, que se sucedem antes e depois do cativeiro de Babilônia, insistem com uma persistência notável sôbre o cumprimento dêste preceito divino. Isaías, Jeremias, Ezequiel, Oséias, Amós não se cansam de anunciar os bens que resultam da obediência a êste preceito, e os males que provêm da profanação do dia do Senhor. (Cfr. Perennès, Inst. du dimanche, pág. 51 e seguintes.) Neste lugar apresenta-se o sábado como sinal da aliança entre De[us] e o seu povo, (vv. 13.16 s) e considera-se réu de morte o profanador dêste santo dia. (vv. 14 s).",
+      "correcoes": [
+        {
+          "imagem": "/edicoes/figueiredo/exodo/31-nota-1.png",
+          "descricao": "Linha da página 336 com tinta sobre o final da palavra depois de «aliança entre De».",
+          "local": "Figueiredo 1950, volume I, p. 336, Êxodo 31:13, nota (1).",
+          "explicacao": "A nota menciona «o próprio Deus» e comenta o sinal entre o Senhor e os filhos de Israel descrito nos versículos 13, 16 e 17. A mancha encobre as duas letras finais.",
+          "sugestao": "us",
+          "fonte": {
+            "titulo": "Êxodo 31:13, 16–17 e nota (1), no mesmo exemplar.",
+            "url": "/edicoes/figueiredo/exodo/31.pdf#page=2"
+          },
+          "pdf": "/edicoes/figueiredo/exodo/31.pdf#page=2"
+        }
+      ]
     }
   }
 }

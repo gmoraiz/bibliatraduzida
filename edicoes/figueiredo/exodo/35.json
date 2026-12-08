@@ -1,6 +1,6 @@
 {
   "num": 35,
-  "sumario": "Declara Moisés ao povo as ordenações do Senhor. O povo traz suas ofertas. Beseleel, e Ooliab são nomeados para trabalharem no tabernáculo.",
+  "sumario": "DECLARA MOISÉS AO POVO AS ORDENAÇÕES DO SENHOR. O POVO TRAZ SUAS OFERTAS. BESELEEL, E OOLIAB SÃO NOMEADOS PARA TRABALHAREM NO TABERNÁCULO.",
   "versiculos": [
     {
       "n": 1,
@@ -8,8 +8,7 @@
     },
     {
       "n": 2,
-      "texto": "Vós trabalhareis seis dias: e o dia sétimo será para vós santo, como sábado que é, e descanso do Senhor. Aquêle, que trabalhar neste dia, será morto.",
-      "nota": "fn35_1"
+      "texto": "Vós trabalhareis seis dias: e o dia sétimo será para vós santo, como sábado que é, e descanso do Senhor. Aquêle, que trabalhar neste dia, será morto. <sup data-nota=\"fn35_1\">(1)</sup>"
     },
     {
       "n": 3,
@@ -25,12 +24,11 @@
     },
     {
       "n": 6,
-      "texto": "jacinto, púrpura, escarlata tinta duas vêzes, linho fino, pêlos de cabra;"
+      "texto": "Jacinto, púrpura, escarlata tinta duas vêzes, linho fino, pêlos de cabra;"
     },
     {
       "n": 7,
-      "texto": "peles de carneiro tintas de vermelho, peles roxas, paus de cetim;",
-      "nota": "fn35_2"
+      "texto": "peles de carneiro tintas de vermelho, peles roxas, paus de cetim; <sup data-nota=\"fn35_2\">(2)</sup>"
     },
     {
       "n": 8,
@@ -102,8 +100,7 @@
     },
     {
       "n": 25,
-      "texto": "Houve também mulheres habilidosas, que deram o que tinham fiado de jacinto, de púrpura, de escarlata, de linho fino,",
-      "nota": "fn35_3"
+      "texto": "Houve também mulheres habilidosas, que deram o que tinham fiado de jacinto, de púrpura, de escarlata, de linho fino, <sup data-nota=\"fn35_3\">(3)</sup>"
     },
     {
       "n": 26,
@@ -131,8 +128,7 @@
     },
     {
       "n": 32,
-      "texto": "para inventar, e para executar tudo o que se pode fazer em ouro, prata, e bronze;",
-      "nota": "fn35_4"
+      "texto": "para inventar, e para executar tudo o que se pode fazer em ouro, prata, e bronze; <sup data-nota=\"fn35_4\">(4)</sup>"
     },
     {
       "n": 33,
@@ -150,15 +146,15 @@
   "notas": {
     "fn35_1": {
       "rotulo": "COMO SÁBADO QUE É",
-      "texto": "Nova promulgação do sábado, para impor o cumprimento dêste preceito."
+      "texto": "Nova promulgação de sábado, para impor o cumprimento dêste preceito."
     },
     "fn35_2": {
       "rotulo": "PELES DE CARNEIRO TINTAS",
-      "texto": "A tintura das peles era uma arte muito conhecida entre os egípcios. No museu do Louvre guarda-se uma harpa coberta de couro tingido de verde. PELES ROXAS — Eram as do urso marinho, cetáceo que se encontra fàcilmente no Mar Vermelho. O seu corpo é revestido dum couro liso e espêsso, azulado, exceto na parte inferior, que é esbranquiçado. Como os israelitas estavam perto do Mar Vermelho era-lhes fácil obtê-lo, porque o podiam pescar sem grande incómodo, o que também é um esclarecimento precioso para estabelecer a autenticidade do Êxodo e a exatidão das narrações relativas ao Tabernáculo."
+      "texto": "A tintura das peles era uma arte muito conhecida entre os egípcios. No museu do Louvre guarda-se uma harpa coberta de couro tingido de verde. PELES ROXAS — Eram as do urso marinho, cetáceo que se encontra fàcilmente no Mar Vermelho. O seu corpo é revestido dum couro liso e espêsso, azulado, exceto na parte inferior, que é esbranquiçado. Como os israelitas estavam perto do Mar Vermelho era-lhes fácil obtê-lo, porque o podiam pescar sem grande incômodo, o que também é um esclarecimento precioso para estabelecer a autenticidade do Êxodo e a exatidão das narrações relativas ao Tabernáculo."
     },
     "fn35_3": {
       "rotulo": "QUE TINHAM FIADO",
-      "texto": "Os monumentos egípcios representam a manufatura da fiação e tecelagem, tal como as mulheres deveriam ter aprendido nas margens do Nilo. Não conheciam a roca, serviam-se quase exclusivamente de fusos de madeira, curtos, encimados por uma maçaneta de gêsso. A tecelagem era rudimentar: teares simples, ordinàriamente horizontais, e algumas vêzes verticais. Os tecidos encontrados nos túmulos egípcios mostram que eram urdidos com fio tinto, predominando a côr azul."
+      "texto": "Os monumentos egípcios representam a manufatura da fiação e tecelagem, tal como as mulheres deveriam ter aprendido nas margens do Nilo. Não conheciam a roca, serviam-se quase exclusivamente de fusos de madeira, curtos, encimados por uma maçanêta de gêsso. A tecelagem era rudimentar: teares simples, ordinàriamente horizontais, e algumas vêzes verticais. Os tecidos encontrados nos túmulos egípcios mostram que eram urdidos com fio tinto, predominando a côr azul."
     },
     "fn35_4": {
       "rotulo": "PARA INVENTAR TUDO QUANTO SE PODE FAZER EM OURO",

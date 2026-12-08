@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-02.pdf",
+      "paginas": [
+        108,
+        115
+      ],
+      "sha256": "4feeb12d779d66f64693a14d1f0db7f939117def668b6a634683ee2c40a78762"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Tornou o Senhor a fallar a Moysés"
+  },
+  "ultimo": {
+    "versiculo": 31,
+    "trecho": "e em seu servo Moysés."
+  },
+  "recorte_sha256": "22dade35eee6cafb2237c63a3f8c76c4c0717e977c39c192d5710de6f90cf3cc",
+  "observacao": "Páginas impressas 82–89. O rodapé (f) de 14:31 termina na página 115. O capítulo XV começa na página seguinte. Conferidos os 31 versículos e os seis rodapés das páginas impressas 82–89, inclusive as duas chamadas de 14:25.",
+  "ocr_sha256": "48e0e79cdd69850112723ee1df13db289244d93a0105b6b8a565c4d11331e013"
+}

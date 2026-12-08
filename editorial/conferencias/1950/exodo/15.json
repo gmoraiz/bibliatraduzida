@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-01.pdf",
+      "paginas": [
+        274,
+        277
+      ],
+      "sha256": "0a44ed6fed04906c105badef0a5fb4515dbfd63276c30badb12e69d48b9cd484"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Então Moisés, e os filhos de Israel"
+  },
+  "ultimo": {
+    "versiculo": 27,
+    "trecho": "ao pé das águas. (2)"
+  },
+  "recorte_sha256": "ad82baff901e654794dad4f92c4d0594d6b5b2d0edcb950f327abb08bb5047a0",
+  "observacao": "A página 277 contém também o início de Êx 16. O rodapé (2) de 15:27 termina na página 277, antes da nota (1) de 16:1. Conferidos em duas leituras o cântico, os 27 versículos e os dois rodapés, inclusive a continuação da nota (1) na página 276.",
+  "ocr_sha256": "a0c388abffc8fcc45e3b1197d7de7e65e6c57f5baf27e310a0d74b2226a93214"
+}

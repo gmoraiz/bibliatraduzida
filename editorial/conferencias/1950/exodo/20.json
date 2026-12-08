@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-01.pdf",
+      "paginas": [
+        291,
+        294
+      ],
+      "sha256": "0a44ed6fed04906c105badef0a5fb4515dbfd63276c30badb12e69d48b9cd484"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Depois falou o Senhor nêstes têrmos."
+  },
+  "ultimo": {
+    "versiculo": 26,
+    "trecho": "se não revele a tua torpeza. (5)"
+  },
+  "recorte_sha256": "9eb712551a900219d9ee1b0e762caab1458edb63111f29f49cf9ed53f1ebb7a2",
+  "observacao": "A página 291 contém também o fim de Êx 19. A página 294 contém também o início de Êx 21. Cotejados o sumário, os 26 versículos e os cinco rodapés. A nota (1) de 20:4 continua na página 292; as notas de 20:25–26 estão na página compartilhada com XXI.",
+  "ocr_sha256": "a95c4b2a918677c2a7118fe01e4c8480c87d83beedd665bf77104910aa63bc0b"
+}

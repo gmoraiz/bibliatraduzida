@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-02.pdf",
+      "paginas": [
+        44,
+        50
+      ],
+      "sha256": "4feeb12d779d66f64693a14d1f0db7f939117def668b6a634683ee2c40a78762"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Moysés respondeo a Deos"
+  },
+  "ultimo": {
+    "versiculo": 31,
+    "trecho": "prostrados por terra o adorárão."
+  },
+  "recorte_sha256": "64eaac1368962e8bd1fd5e5a5180dd4a3a2ecbe5c17314b5042606ebdba43401",
+  "observacao": "Páginas impressas 18–24. O capítulo seguinte começa na página física 51. Duas leituras do sumário, dos 31 versículos e de cinco rodapés. A nota (b) continua na página 47. As duas chamadas de 4:24 ocupam posições distintas na página 49.",
+  "ocr_sha256": "06ad36d549071e47570593008e60c5966167f01f303ba89ffba67b06dfad3c09"
+}

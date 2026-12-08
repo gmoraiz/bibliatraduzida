@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-01.pdf",
+      "paginas": [
+        277,
+        282
+      ],
+      "sha256": "0a44ed6fed04906c105badef0a5fb4515dbfd63276c30badb12e69d48b9cd484"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Tendo tôda a multidão dos filhos de Israel"
+  },
+  "ultimo": {
+    "versiculo": 36,
+    "trecho": "a décima parte de um efi."
+  },
+  "recorte_sha256": "ce61786a3b57eaa3ddc8de65ccbdd7b02d5ffdd26118ed4f471c63279b3ae59d",
+  "observacao": "A página 277 contém também o fim de Êx 15. A página 282 contém também o início de Êx 17. Cotejo dos 36 versículos e três notas. A nota (1) continua na página 278 e a nota (2) na página 280. Repostas as duas continuações e a referência alemã na página 279.",
+  "ocr_sha256": "0ec3ae64a47b4e2b0264d58527c94b860566c54b6c6bb5f97d7a46eb9f7edc88"
+}

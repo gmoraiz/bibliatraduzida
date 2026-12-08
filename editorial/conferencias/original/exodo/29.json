@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-02.pdf",
+      "paginas": [
+        204,
+        212
+      ],
+      "sha256": "4feeb12d779d66f64693a14d1f0db7f939117def668b6a634683ee2c40a78762"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Eis-aqui o que tu deves fazer"
+  },
+  "ultimo": {
+    "versiculo": 46,
+    "trecho": "que sou o Senhor seu Deos."
+  },
+  "recorte_sha256": "3b85942be7078bf70eb4c767a6ccfb5ede952bf475423753a47aac061662aab6",
+  "observacao": "Páginas impressas 178–186. A nota de 29:37 continua na p. 185. O capítulo XXX abre na p. 187. Duas leituras, incluindo as três chamadas de 29:40. Em 29:37, chamada (a) e rodapé (b); o segundo 32 aparece entre 32 e 34 na página impressa 183.",
+  "ocr_sha256": "46115c6ac11bca821694381dfaeac055e9514a05e7c6b3133f469b84ea3847bb"
+}

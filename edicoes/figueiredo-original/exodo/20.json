@@ -1,0 +1,136 @@
+{
+  "num": 20,
+  "sumario": "<em>O Senhor annuncía ao Povo os seus Mandamentos. Temor, que teve o Povo. Moysés o assegura. Ordens de Deos sobre a construcção de hum Altar.</em>",
+  "versiculos": [
+    {
+      "n": 1,
+      "texto": "Depois fallou o Senhor nestes termos."
+    },
+    {
+      "n": 2,
+      "texto": "Eu sou o Senhor teu Deos, que te tirei do Egypto, da casa da servidão."
+    },
+    {
+      "n": 3,
+      "texto": "<sup data-nota=\"fn20_1\"><em>(a)</em></sup> Não terás Deoses estrangeiros diante de mim."
+    },
+    {
+      "n": 4,
+      "texto": "<sup data-nota=\"fn20_2\"><em>(b)</em></sup> Não farás para ti imagem de escultura, <sup data-nota=\"fn20_3\"><em>(c)</em></sup> nem figura alguma de tudo o que ha em sima no Ceo, e do que ha em baixo na terra, nem de cousa, que haja nas aguas debaixo da terra."
+    },
+    {
+      "n": 5,
+      "texto": "<sup data-nota=\"fn20_4\"><em>(d)</em></sup> Não as adorarás, nem lhes darás culto: porque eu sou o Senhor teu Deos, o Deos forte, e zeloso, que vinga a iniquidade dos pais nos filhos até á terceira, e quarta géração daquelles, que me aborrecem;"
+    },
+    {
+      "n": 6,
+      "texto": "e que faz misericordia até mil gérações áquelles, que me amão, e que guardão os meus preceitos."
+    },
+    {
+      "n": 7,
+      "texto": "Não tomarás em vão o nome do Senhor teu Deos: porque o Senhor não terá por innocente aquelle, que tomar em vão o nome do Senhor seu Deos."
+    },
+    {
+      "n": 8,
+      "texto": "Lembra-te de santificar o dia de sabbado."
+    },
+    {
+      "n": 9,
+      "texto": "Trabalharás seis dias, e farás nelles tudo o que tens para fazer."
+    },
+    {
+      "n": 10,
+      "texto": "O setimo dia porém he o dia do descanço consagrado ao Senhor teu Deos. Não farás nesse dia obra alguma, nem tu, nem teu filho, nem tua filha, nem o teu escravo, nem a tua escrava, nem a tua besta, nem o peregrino, que vive das tuas portas para dentro."
+    },
+    {
+      "n": 11,
+      "texto": "Porque o Senhor fez em seis dias o Ceo, e a terra, e tudo o que nelles ha, e descançou ao setimo dia. Por isso o Senhor abençoou o dia setimo, e o santificou."
+    },
+    {
+      "n": 12,
+      "texto": "Honrarás a teu pai, e a tua mãi, para teres huma vida dilatada sobre a terra, que o Senhor teu Deos te ha de dar."
+    },
+    {
+      "n": 13,
+      "texto": "Não matarás."
+    },
+    {
+      "n": 14,
+      "texto": "<sup data-nota=\"fn20_5\"><em>(e)</em></sup> Não fornicarás."
+    },
+    {
+      "n": 15,
+      "texto": "Não furtarás."
+    },
+    {
+      "n": 16,
+      "texto": "Não dirás falso testemunho contra o teu proximo."
+    },
+    {
+      "n": 17,
+      "texto": "Não cubiçarás a casa de teu proximo: não desejarás a sua mulher, nem o seu servo, nem a sua serva, nem o seu boi, nem o seu jumento, nem cousa alguma, que lhe pertencer."
+    },
+    {
+      "n": 18,
+      "texto": "Ora todo o Povo ouvia os trovões, e o som da trombeta, e via os relampagos, e o monte coberto de fumo: e como estavão passados de medo, e de pavor, deixárão-se estar de longe."
+    },
+    {
+      "n": 19,
+      "texto": "E elles disserão a Moysés: Falla-nos tu, que nós te ouviremos; e não nos falle o Senhor, não succeda que morramos."
+    },
+    {
+      "n": 20,
+      "texto": "Respondeo Moysés ao Povo: Não temais. Porque o Senhor veio para vos provar, e para imprimir em vós o seu temor, a fim de vós não peccardes."
+    },
+    {
+      "n": 21,
+      "texto": "O Povo pois ficou longe: e Moysés se chegou á escuridade, em que Deos estava."
+    },
+    {
+      "n": 22,
+      "texto": "Disse outrosi o Senhor a Moysés: Dirás mais aos filhos d’Israel: Vós bem vistes que eu vos fallei do Ceo."
+    },
+    {
+      "n": 23,
+      "texto": "Não fareis para vós nem Deoses de prata, nem Deoses d’ouro."
+    },
+    {
+      "n": 24,
+      "texto": "Far-me-heis hum Altar de terra, e offerecereis em sima delle os vossos holocaustos, as vossas hostias pacificas, as vossas ovelhas, e os vossos bois em todos os lugares, onde o meu nome for lembrado. Eu virei a ti, e eu te abençoarei."
+    },
+    {
+      "n": 25,
+      "texto": "Se tu me edificares algum Altar de pedra, não o edificarás de pedras cortadas: porque elle ficará polluto, se vós empregardes na sua fábrica o cinzel."
+    },
+    {
+      "n": 26,
+      "texto": "<sup data-nota=\"fn20_6\"><em>(f)</em></sup> Não subirás por degráos ao meu Altar, para que se não revele a tua torpeza."
+    }
+  ],
+  "notas": {
+    "fn20_1": {
+      "rotulo": "<em>(a) Não terás Deoses estrangeiros diante de mim.</em>",
+      "texto": "Neste preceito se prohibem todos os falsos Deoses da Gentilidade, e todos os seus Idolos. Os Setenta vertem: <em>Não terás outros Deoses, que não sejão eu.</em> E assim o lião tambem nas suas Biblias S. Cypriano, e Santo Agostinho. <em>Non habebis Deos absque me</em>, ou <em>praeter me.</em> PEREIRA."
+    },
+    "fn20_2": {
+      "rotulo": "<em>(b) Não farás para ti imagem d’escultura, &c.</em>",
+      "texto": "Debaixo deste nome se entendem todas as Imagens de vulto, de qualquer materia que sejão, como as Estatuas, os Relevos. PEREIRA."
+    },
+    "fn20_3": {
+      "rotulo": "<em>(c) Nem figura alguma, &c.</em>",
+      "texto": "Debaixo deste nome se entendem de mais a mais as Pinturas, e os Debuxos, ou sejão em pedra, ou em páo, ou em lenço. PEREIRA."
+    },
+    "fn20_4": {
+      "rotulo": "<em>(d) Não as adorarás, nem lhes darás culto.</em>",
+      "texto": "Entende-se, culto soberano, como aqui parafrazeão Saci, Calmet, e de Carrieres: isto he, culto de Latria, qual só se deve tributar ao verdadeiro, e unico Deos, Criador do Ceo, e da Terra.<br>Por este verso 5. inferem gravissimos Theologos, que a prohibição feita por Deos aos Hebreos para não terem Imagem alguma nem de Escultura, nem de Pintura, não foi huma prohibição absoluta, de sorte que Deos lhes prohibisse todo o uso de Imagens sem excepção; mas huma prohibição restricta neste sentido, que as não tivessem para as adorar como Deoses, nem para lhes dar culto de Latria, que he o summo. Confirmão esta intelligencia com advertir, que tanto não prohibíra Deos absolutamente aos Hebreos o uso das Imagens, que antes pelo contrario o mesmo Deos ao depois deo ordem a Moysés, (Exod. XXV. 18. 19.) que pozesse sobre a Arca as Estatuas de dous Querubins d’ouro. E de Salamão refere a Escritura, (III. Reg. VII. 14.) que guarnecêra o Mar de bronze de muitas Estatuas de touros do mesmo metal.<br>Admittida esta restricção, ou modificação do preceito divino do verso 4. como antes dos sobreditos Theologos modernos a tinhão seguido os Padres da Setima Synodo Geral; nenhum argumento podem fazer os modernos Iconoclastas daquelle lugar, para impugnarem o culto de Dulia, que hoje damos ás Imagens dos Santos: culto não absoluto, como o que damos a Deos por amor delle mesmo; mas relativo, como o he tambem o que damos aos mesmos Santos, por serem amigos de Deos.<br>Mas demos que a dita prohibição foi absoluta, como com effeito querem outros Padres, e Theologos. Nem ainda assim se póde fazer daqui argumento contra o culto das Santas Imagens. Porque se responde, que do que Deos mandou aos Hebreos, não se argumenta bem para o que devem observar os Christãos. Este preceito de não se fazerem Imagens algumas, era hum dos judiciaes da Lei de Moysés. Com elle quiz Deos precaver que os Hebreos não cahissem na idolatria, como hum Povo, que estava costumado por duzentos annos a ver no Egypto tantos idolos adorados por Deoses. Como por huma parte este perigo de cahir em idolatria cessou entre os Christãos: e pela outra parte os preceitos judiciaes, e ceremoniaes da Lei Mosaica ja os não obrigão: prudentemente podia a Igreja introduzir o uso das Imagens dos Santos, e justamente as manda venerar, sem que nisto offenda algum preceito da Lei natural. PEREIRA."
+    },
+    "fn20_5": {
+      "rotulo": "<em>(e) Não fornicarás.</em>",
+      "texto": "O Texto vertido á letra diz: <em>Não commetterás adulterio.</em> Mas eu a exemplo do Padre de Carrieres accommodei-me aos termos dos nossos Catecismos: porque todos os Santos Padres, e Theologos reconhecem, que debaixo do nome <em>d’adulterio</em> prohibe Deos aqui todo o ajuntamento illegitimo, e todo o uso desordenado dos membros do corpo. <em>Nomine moechiae omnis illicitus concubitus, atque illorum membrorum non legitimus usus, prohibitus debet intelligi</em>, diz por todos Santo Agostinho na Questão LXXI. sobre o Exodo. PEREIRA."
+    },
+    "fn20_6": {
+      "rotulo": "<em>(f) Não subirás por degráos ao meu Altar.</em>",
+      "texto": "Isto denota, que não queria Deos que estes Altares de pedras brutas tivessem degráos, mas fossem rasteiros. Porque a fallar dos outros Altares, que depois se erigírão no Tabernaculo do Deserto, e no Templo de Jerusalem, estes sem dúvida tinhão degráos, por onde se subia; mas tão pouco distantes hum do outro, que não havia perigo de se ver o sagrado Ministro descomposto. CALMET."
+    }
+  }
+}

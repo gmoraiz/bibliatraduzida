@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-02.pdf",
+      "paginas": [
+        69,
+        76
+      ],
+      "sha256": "4feeb12d779d66f64693a14d1f0db7f939117def668b6a634683ee2c40a78762"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Tornou o Senhor a dizer a Moysés"
+  },
+  "ultimo": {
+    "versiculo": 32,
+    "trecho": "elle deixar ir o Povo."
+  },
+  "recorte_sha256": "55d3fd9b6f859d0c159dd6abbafb5a73ae13b88fa8fa610e9669c558eea2b703",
+  "observacao": "Páginas impressas 43–50. A primeira página contém 7:25 e a última contém o começo de IX. Duas leituras dos 32 versículos e das cinco notas. As notas (b) e (c) atravessam páginas. Em 8:11 o tomo traz «da tua casa», e em 8:18 traz «bestas».",
+  "ocr_sha256": "881e720c2cfcbdbee54f08ddcce594e55b8f89bff8b64d4f858a2e2af84a9036"
+}

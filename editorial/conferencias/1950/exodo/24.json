@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-01.pdf",
+      "paginas": [
+        305,
+        307
+      ],
+      "sha256": "0a44ed6fed04906c105badef0a5fb4515dbfd63276c30badb12e69d48b9cd484"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Disse também Deus a Moisés"
+  },
+  "ultimo": {
+    "versiculo": 18,
+    "trecho": "quarenta dias, e quarenta noites."
+  },
+  "recorte_sha256": "b6b0b11ba545d3cf50c5d8757166e076050fc16cec55d3f65cf35289e69b9800",
+  "observacao": "A página 305 contém também o fim de Êx 23. A página 307 contém também o início de Êx 25. Duas leituras dos 18 versículos e das duas notas; o rodapé (2) termina na página compartilhada com XXV.",
+  "ocr_sha256": "eb5e7c95d819eb42f413a7a4d06b25b7a709dd22e9e2816288f54d03ba100721"
+}

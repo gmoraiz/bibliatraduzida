@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-02.pdf",
+      "paginas": [
+        27,
+        31
+      ],
+      "sha256": "4feeb12d779d66f64693a14d1f0db7f939117def668b6a634683ee2c40a78762"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Eis-aqui os nomes dos filhos d’Israel"
+  },
+  "ultimo": {
+    "versiculo": 22,
+    "trecho": "e não reserveis senão as femeas."
+  },
+  "recorte_sha256": "40aac083cadb867be301dbe5f5950f028f52af030599696d59d34f297fe10cc0",
+  "observacao": "Páginas impressas 1–5. A página física 26 está em branco. Os rodapés (e) e (f) terminam na página 31. A página 32 abre o capítulo II. Duas leituras do sumário, dos 22 versículos, da data marginal em 1:8 e das seis chamadas com os respectivos rodapés. A prefação ocupa as páginas físicas 19–25 (I–VII).",
+  "ocr_sha256": "1e3c2653e3f9fac2b34e26178897ceefc3337fcd2d2d3458d6466eb77a1c0eaa"
+}

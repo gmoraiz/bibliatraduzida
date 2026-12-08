@@ -1,6 +1,6 @@
 {
   "num": 15,
-  "sumario": "Cântico de ação de graças depois da passagem do Mar Vermelho. Acampamento em Mara, onde Moisés torna as águas doces.",
+  "sumario": "CÂNTICO DE AÇÃO DE GRAÇAS DEPOIS DA PASSAGEM DO MAR VERMELHO. ACAMPAMENTO EM MARA, ONDE MOISÉS TORNA AS ÁGUAS DOCES.",
   "versiculos": [
     {
       "n": 1,
@@ -32,7 +32,7 @@
     },
     {
       "n": 8,
-      "texto": "Tu excitaste o vento do teu furor, e ao seu assopro se congregaram as águas. A corrente da água parou, e os abismos se ajuntaram no meio do mar."
+      "texto": "Tu excitaste o vento do teu furor, e ao seu assôpro se congregaram as águas. A corrente da água parou, e os abismos se ajuntaram no meio do mar."
     },
     {
       "n": 9,
@@ -76,8 +76,7 @@
     },
     {
       "n": 19,
-      "texto": "Porque Faraó entrou a cavalo no mar com as suas carroças, e cavalaria: e o Senhor fêz que tornassem sôbre êles as águas do mar. Os filhos de Israel porém caminharam a pé enxuto pelo meio dêle.",
-      "nota": "fn15_1"
+      "texto": "Porque Faraó entrou a cavalo no mar com as suas carroças, e cavalaria: e o Senhor fêz que tornassem sôbre êles as águas do mar. Os filhos de Israel porém caminharam a pé enxuto pelo meio dêle. <sup data-nota=\"fn15_1\">(1)</sup>"
     },
     {
       "n": 20,
@@ -109,8 +108,7 @@
     },
     {
       "n": 27,
-      "texto": "Depois vieram os filhos de Israel a Elim, onde havia doze fontes, e setenta palmeiras, e êles se acamparam ao pé das águas.",
-      "nota": "fn15_2"
+      "texto": "Depois vieram os filhos de Israel a Elim, onde havia doze fontes, e setenta palmeiras, e êles se acamparam ao pé das águas. <sup data-nota=\"fn15_2\">(2)</sup>"
     }
   ],
   "notas": {
@@ -120,7 +118,7 @@
     },
     "fn15_2": {
       "rotulo": "ELIM",
-      "texto": "É um oásis situado a 86 quilómetros de Ayoun Mouça. Dão-se aí palmeiras selvagens, tâmaras, e outras plantas, perpètuamente regadas por um límpido riacho. Na primavera, isto é, na época em que os hebreus aí estiveram, êste regato subdivide-se e forma algumas lagoas, que são as doze fontes cantadas por Moisés."
+      "texto": "E’ um oásis situado a 86 quilômetros de Ayoun Mouça. Dão-se aí palmeiras selvagens, tâmaras, e outras plantas, perpètuamente regadas por um límpido riacho. Na primavera, isto é, na época em que os hebreus aí estiveram, êste regato subdivide-se e forma algumas lagoas, que são as doze fontes cantadas por Moisés."
     }
   }
 }

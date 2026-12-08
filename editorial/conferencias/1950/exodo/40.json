@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-01.pdf",
+      "paginas": [
+        367,
+        370
+      ],
+      "sha256": "0a44ed6fed04906c105badef0a5fb4515dbfd63276c30badb12e69d48b9cd484"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Depois falou o Senhor a Moisés"
+  },
+  "ultimo": {
+    "versiculo": 36,
+    "trecho": "lugar, onde estivessem alojados."
+  },
+  "recorte_sha256": "9aa332a9836220cf714346c38aa2d8b0e388938c4a928c5bf784744b584a830a",
+  "observacao": "A página 367 contém também o fim de Êx 39. Duas leituras dos 36 versículos e cinco rodapés. A primeira nota passa de 367 a 368 e a última termina em 370. Preservada a construção «pôs oráculo» em 40:18.",
+  "ocr_sha256": "0a8b02042ad6411cfe579321954347778e06cd918a2ac77d0163723453eb286a"
+}

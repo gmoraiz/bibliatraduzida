@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-01.pdf",
+      "paginas": [
+        265,
+        267
+      ],
+      "sha256": "0a44ed6fed04906c105badef0a5fb4515dbfd63276c30badb12e69d48b9cd484"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Falou mais o Senhor a Moisés"
+  },
+  "ultimo": {
+    "versiculo": 22,
+    "trecho": "nem a coluna de fogo durante a noite."
+  },
+  "recorte_sha256": "ab924a0ffad9d5e08ca675e575009da96b650a7eeb45f1ea00815471e9313d4f",
+  "observacao": "A página 265 contém também o fim de Êx 12. Duas leituras dos 22 versículos e dois rodapés. O versículo 7 e o versículo 16 continuam nas páginas seguintes.",
+  "ocr_sha256": "055e29e3d60f8c90502ceb87db3de1001243b179e64160183f9d71d9aff644c3"
+}

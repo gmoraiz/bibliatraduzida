@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-01.pdf",
+      "paginas": [
+        330,
+        334
+      ],
+      "sha256": "0a44ed6fed04906c105badef0a5fb4515dbfd63276c30badb12e69d48b9cd484"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Farás também um altar de pau de cetim"
+  },
+  "ultimo": {
+    "versiculo": 38,
+    "trecho": "perecerá do meio do seu povo."
+  },
+  "recorte_sha256": "aa9348b2d1b8c237bd9f7bb1e3b48befd2a07d18fa48c3ba7781480959a69352",
+  "observacao": "A página 330 contém também o fim de Êx 29. Duas leituras das páginas 330–334. Repostas as referências a Perrot e Vigouroux na nota (1) e a Ptinnel na nota (4).",
+  "ocr_sha256": "8e9a597daef92d91a43273787b71aa03741418d9c842255a02916b67d894f0bb"
+}

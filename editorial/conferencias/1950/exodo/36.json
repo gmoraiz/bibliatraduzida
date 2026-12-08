@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-01.pdf",
+      "paginas": [
+        353,
+        357
+      ],
+      "sha256": "0a44ed6fed04906c105badef0a5fb4515dbfd63276c30badb12e69d48b9cd484"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Trabalhou pois Beseleel com Ooliab"
+  },
+  "ultimo": {
+    "versiculo": 38,
+    "trecho": "as suas bases fundidas, feitas de metal."
+  },
+  "recorte_sha256": "15106903fafa61012de30c2dc85b2e65aff38e2921cdc2f4102efcb7f5c4efc9",
+  "observacao": "A página 353 contém também o fim de Êx 35. A página 357 contém também o início de Êx 37. Duas leituras dos 38 versículos e três notas. Preservada a forma «bandeira» em 36:11. As notas (1) e (3) continuam nas páginas seguintes.",
+  "ocr_sha256": "087cf7c5d8ef604228358a1e3c0b6693c5a7ea7e79995693d8ad5f6acb6a0827"
+}

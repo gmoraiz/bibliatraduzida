@@ -1,11 +1,10 @@
 {
   "num": 16,
-  "sumario": "Murmuração dos hebreus. Deus lhes manda codornízes, e faz chover o maná. Instruções como o maná se deve apanhar.",
+  "sumario": "MURMURAÇÃO DOS HEBREUS. DEUS LHES MANDA CODORNIZES, E FAZ CHOVER O MANÁ. INSTRUÇÕES COMO O MANÁ SE DEVE APANHAR.",
   "versiculos": [
     {
       "n": 1,
-      "texto": "Tendo tôda a multidão dos filhos de Israel partido de Elim, veio para o deserto de Sin, que é entre Elim e Sinai, ao décimo quinto dia do segundo mês, depois que tinham saído do Egito.",
-      "nota": "fn16_1"
+      "texto": "Tendo tôda a multidão dos filhos de Israel partido de Elim, veio para o deserto de Sin, que é entre Elim e Sinai, ao décimo quinto dia do segundo mês, depois que tinham saído do Egito. <sup data-nota=\"fn16_1\">(1)</sup>"
     },
     {
       "n": 2,
@@ -53,7 +52,7 @@
     },
     {
       "n": 13,
-      "texto": "À tarde pois veio um número sem número de codornízes, que cobriram todo o campo; e pela manhã também todos os arredores do campo foram carregados de orvalho."
+      "texto": "À tarde pois veio um número sem número de codornizes, que cobriram todo o campo; e pela manhã também todos os arredores do campo foram carregados de orvalho."
     },
     {
       "n": 14,
@@ -61,13 +60,11 @@
     },
     {
       "n": 15,
-      "texto": "O que tendo visto os filhos de Israel, disseram uns para os outros: Manhu, isto é: Que é isto? Porque não sabiam o que era. Moisés lhes respondeu: Êste é o pão, que o Senhor vos deu para comerdes.",
-      "nota": "fn16_2"
+      "texto": "O que tendo visto os filhos de Israel, disseram uns para os outros: <em>Manou</em>, isto é: Que é isto? Porque não sabiam o que era. Moisés lhes respondeu: Êste é o pão, que o Senhor vos deu para comerdes. <sup data-nota=\"fn16_2\">(2)</sup>"
     },
     {
       "n": 16,
-      "texto": "E eis-aqui o que o Senhor ordena: Cada um apanhe dêle quanto lhe fôr necessário para comer. Tomai um gomor para cada pessoa, conforme o número daqueles, que houver em cada tenda.",
-      "nota": "fn16_3"
+      "texto": "E eis-aqui o que o Senhor ordena: Cada um apanhe dêle quanto lhe fôr necessário para comer. Tomai um gomor para cada pessoa, conforme o número daqueles, que houver em cada tenda. <sup data-nota=\"fn16_3\">(3)</sup>"
     },
     {
       "n": 17,
@@ -152,16 +149,16 @@
   ],
   "notas": {
     "fn16_1": {
-      "rotulo": "TENDO TÔDA A MULTIDÃO PARTIDO",
-      "texto": "Partindo de Elim sabe-se que acamparam nas margens do Mar Vermelho (Núm 33, 10). Em 1868 organizou-se na Inglaterra uma expedição científica para ir estudar a península do Sinai, tendo à frente Henri Palmer e Wihn, acompanhados de orientalistas, geógrafos, zoólogos, fotógrafos, etc. Os seus trabalhos foram publicados e prestaram grandes serviços à crítica bíblica, pois das suas investigações se servem os mais abalisados exegetas na interpretação hodierna destas passagens. O deserto do Sin é a planície atual do El Markha, limitada a este pelas montanhas e a oeste pelo Mar Vermelho. Tem uma extensão de 24 quilómetros de comprimento por 5 de largura. Começa a uma distância de 16 quilómetros ao sul de Tayibeh."
+      "rotulo": "TENDO TODA A MULTIDÃO PARTIDO...",
+      "texto": "Partindo de Elim sabe-se que acamparam nas margens do Mar Vermelho (Núm 33, 10). Em 1868 organizou-se na Inglaterra uma expedição científica para ir estudar a península do Sinai, tendo à frente Henri Palmer e Wihn, acompanhados de orientalistas, geógrafos, zoólogos, fotógrafos, etc. Os seus trabalhos foram publicados e prestaram grandes serviços à crítica bíblica, pois das suas investigações se servem os mais abalisados exegetas na interpretação hodierna destas passagens. O deserto do Sin é a planície atual do El Markha, limitada à este pelas montanhas e a oeste pelo Mar Vermelho. Tem uma extensão de 24 quilômetros de comprimento por 5 de largura. Começa a uma distância de 16 quilômetros ao sul de Tayibeh. Também neste versículo Moisés fixa a data. Esta precisão não se encontra no Gênesis, mas de ora avante os acontecimentos são datados pela maneira mais precisa, contando os dias decorridos após a saída do Egito, como o faria o mais profundo e minucioso historiador, o que prova o rigor com que o escritor sagrado descreve êstes fatos, tão importantes."
     },
     "fn16_2": {
-      "rotulo": "MANHU?",
-      "texto": "Esta expressão mostra que os hebreus ficaram estupefatos e não conheciam a substância que caía cobrindo a superfície da terra. Mas que substância era esta? pergunta a crítica. Que se trata duma substância nova, desconhecida para êles, não há dúvida alguma; infere-se claramente do texto, como igualmente se deduz que êles tiveram êsse fato como sobrenatural. Os escritores racionalistas negam que haja aqui um milagre. Ritter diz que em certas partes do Sinai há um maná comestível, a que os beduínos dão hoje o nome de manna essemma, maná celeste. É uma goma esbranquiçada, de cheiro agradável, que goteja da tamargueira, Tamarix mannifera, planta que se dá na parte ocidental da península do Sinai, na Arábia Pétrea, em Moab, e em Galaad; tem o sabor do mel. Porém, tôdas as explicações, por mais engenhosas, não podem negar o caráter miraculoso dêste fenômeno."
+      "rotulo": "MANOU?",
+      "texto": "Esta expressão mostra que os hebreus ficaram estupefatos e não conheciam a substância que caía cobrindo a superfície da terra. Mas que substância era esta? pergunta a crítica. Que se trata duma substância nova, desconhecida para êles, não há dúvida alguma; infere-se claramente do texto, como igualmente se deduz que êles tiveram êsse fato como sobrenatural. Os escritores racionalistas negam que haja aqui um milagre. Ritter diz que em certas partes do Sinai há um maná comestível, a que os beduínos dão hoje o nome de manna essemma, maná celeste. E’ uma goma esbranquiçada, de cheiro agradável, que goteja da tamargueira, Tamarix mannifera, planta que se dá na parte ocidental da península do Sinai, na Arábia Pétrea, em Moab, e em Galaced; tem o sabor do mel. Die Sinai Halbinsel, Palastina und Syrien. Porém, tôdas as explicações, por mais engenhosas, não podem negar o caráter miraculoso dêste fenômeno. Em 1.º lugar, quanto à duração: sabe-se que o maná caiu no deserto de Sin (Ex 16, 14) e cessou quando passaram o rio (Jos 5, 12), isto é, pelo espaço de quarenta anos. 2.º Durante todo êsse largo espaço de tempo, caía todos os dias como o orvalho sôbre a terra. (Núm 11, 9). 3.º Na véspera de sábado a chuva do maná era em quantidade duplicada, e cada um devia prover-se para dois dias, a fim de não ser violado o repouso de sábado (Ex 16, 22-24.) 4.º Com êste maná alimentavam-se tantos e tantos indivíduos. Porém, ainda se deve advertir que o maná de que fala Moisés em nada se parece com o maná da tamargueira nem com o air manna de Kalisch. 1.º Êste maná recolhe-se apenas no mês de junho, o do Êxodo caiu ininterrompidamente por quarenta anos. 2.º Êste produto vegetal é raro, dizendo Stanley que não chegaria para sustentar um homem durante seis meses, o de Moisés alimentou por todos aquêles anos uma enorme multidão. 3.º O maná que choveu sôbre aquêle povo alimentou-o durante tanto tempo, o da tamargueira, afirma o insuspeito Berthelot, não satisfaz como substância alimentícia, porque além de não conter princípio algum azotado, é um remédio purgativo. 4.º O maná vegetal não se corrompe nem se enche de vermes, no dia seguinte àquele em que é colhido, conserva-se indefinidamente, o que não sucede ao do Sinai (v. 20). Por isto, conclui Vigouroux, “êste maná é milagroso, porque da análise química do maná natural resulta que não podia sustentar Israel no deserto, e que por isso o maná que Deus lhe deu era verdadeiramente pão do Céu.” Vigouroux, La Bible et les decouvertes modernes."
     },
     "fn16_3": {
       "rotulo": "GOMOR",
-      "texto": "O hebreu gomer, de origem egípcia, designa pròpriamente um vaso. Porém passou a significar uma medida, a décima parte do efi (v. 36), e daí o nome de issaron, décima parte, que designa esta medida em vários lugares do Pentateuco. Os rabinos dizem que o gomor continha 45 ovos e meio e 3 litros e 83."
+      "texto": "O hebreu gomer, de origem egípcia, designa pròpriamente um vaso. Porém passou a significar uma medida, a décima parte do efi, (v. 36), e daí o nome de issaron, décima parte, que designa esta medida em vários lugares do Pentateuco. Os rabinos dizem que o Gomor continha 45 ovos e meio e 3 litros e 83."
     }
   }
 }

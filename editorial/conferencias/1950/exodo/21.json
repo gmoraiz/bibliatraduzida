@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-01.pdf",
+      "paginas": [
+        294,
+        298
+      ],
+      "sha256": "0a44ed6fed04906c105badef0a5fb4515dbfd63276c30badb12e69d48b9cd484"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Eis-aqui as ordenações de justiça"
+  },
+  "ultimo": {
+    "versiculo": 36,
+    "trecho": "a carne do boi morto será sua."
+  },
+  "recorte_sha256": "c22ca672a0ae695a25238286c1e23db284058a8a08315e1b8e773dc11e662c75",
+  "observacao": "A página 294 contém também o fim de Êx 20. A página 298 contém também o início de Êx 22. Conferidos os 36 versículos e seis rodapés. Na página 297 a forma impressa em 21:30 é «rima».",
+  "ocr_sha256": "e314bdbeaa7207cf03833a9d3be64eb2b89832cef4cad9189b4f6c5da6b9d571"
+}

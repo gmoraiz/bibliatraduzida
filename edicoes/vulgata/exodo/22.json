@@ -4,11 +4,11 @@
   "versiculos": [
     {
       "n": 1,
-      "texto": "Si quis furatus fuerit bovem, aut ovem, et occiderit vel vendiderit : quinque boves pro uno bove restituet, et quatuor oves pro una ove."
+      "texto": "Si quis furatus fuerit bovem aut ovem, et occiderit vel vendiderit : quinque boves pro uno bove restituet, et quatuor oves pro una ove."
     },
     {
       "n": 2,
-      "texto": "Si effringens fur domum sive suffodiens fuerit inventus, et accepto vulnere mortuus fuerit : percussor non erit reus sanguinis."
+      "texto": "Si effringens fur domum sive suffodiens fuerit inventus, et accepto vulnere mortuus fuerit, percussor non erit reus sanguinis."
     },
     {
       "n": 3,
@@ -16,7 +16,7 @@
     },
     {
       "n": 4,
-      "texto": "Si inventum fuerit apud eum quod furatus est, vivens, sive bos, sive asinus, sive ovis : duplum restituet."
+      "texto": "Si inventum fuerit apud eum quod furatus est, vivens : sive bos, sive asinus, sive ovis, duplum restituet."
     },
     {
       "n": 5,
@@ -28,7 +28,7 @@
     },
     {
       "n": 7,
-      "texto": "Si quis commendaverit amico pecuniam, aut vas in custodiam, et ab eo qui susceperat furto ablata fuerint : si invenitur fur, duplum reddet :"
+      "texto": "Si quis commendaverit amico pecuniam aut vas in custodiam, et ab eo, qui susceperat, furto ablata fuerint : si invenitur fur, duplum reddet :"
     },
     {
       "n": 8,
@@ -36,7 +36,7 @@
     },
     {
       "n": 9,
-      "texto": "ad perpetrandam fraudem, tam in bove, quam in asino, et ove ac vestimento, et quidquid damnum inferre potest : ad deos utriusque causa perveniet, et si illi judicaverint, duplum restituet proximo suo."
+      "texto": "ad perpetrandam fraudem, tam in bove quam in asino, et ove ac vestimento, et quidquid damnum inferre potest : ad deos utriusque causa perveniet, et si illi judicaverint, duplum restituet proximo suo."
     },
     {
       "n": 10,
@@ -48,11 +48,11 @@
     },
     {
       "n": 12,
-      "texto": "Quod si furto ablatum fuerit, restituet damnum domino."
+      "texto": "Quod si furto ablatum fuerit, restituet damnum domino ;"
     },
     {
       "n": 13,
-      "texto": "Si comestum a bestia, deferat ad eum quod occisum est, et non restituet."
+      "texto": "si comestum a bestia, deferat ad eum quod occisum est, et non restituet."
     },
     {
       "n": 14,
@@ -80,7 +80,7 @@
     },
     {
       "n": 20,
-      "texto": "Qui immolat diis, occidetur, præter Domino soli."
+      "texto": "Qui immolat diis, occidetur, præterquam Domino soli."
     },
     {
       "n": 21,
@@ -108,7 +108,7 @@
     },
     {
       "n": 27,
-      "texto": "Ipsum enim est solum quo operitur, indumentum carnis ejus, nec habet aliud in quo dormiat : si clamaverit ad me, exaudiam eum, quia misericors sum."
+      "texto": "Ipsum enim est solum, quo operitur, indumentum carnis ejus, nec habet aliud in quo dormiat : si clamaverit ad me, exaudiam eum, quia misericors sum."
     },
     {
       "n": 28,
@@ -120,7 +120,7 @@
     },
     {
       "n": 30,
-      "texto": "De bobus quoque et ovibus similiter facies : septem diebus sit cum matre sua, die octava reddes illum mihi."
+      "texto": "De bobus quoque, et ovibus similiter facies : septem diebus sit cum matre sua, die octava reddes illum mihi."
     },
     {
       "n": 31,

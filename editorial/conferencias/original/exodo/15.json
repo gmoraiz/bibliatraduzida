@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-02.pdf",
+      "paginas": [
+        116,
+        123
+      ],
+      "sha256": "4feeb12d779d66f64693a14d1f0db7f939117def668b6a634683ee2c40a78762"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Então Moysés, e os filhos d’Israel"
+  },
+  "ultimo": {
+    "versiculo": 27,
+    "trecho": "ao pé das aguas."
+  },
+  "recorte_sha256": "21bbd515653c94e98a7ad67130cfe793a04dce9301e1eccc633ebb9282a825b1",
+  "observacao": "Páginas impressas 90–97. A página 123 contém os versículos finais de XV e os primeiros de XVI. Duas leituras das páginas impressas 90–97, incluindo as dez notas e suas continuações. Os versículos nas posições 4, 5 e 15 trazem os números impressos 2, 3 e 25.",
+  "ocr_sha256": "4d55effe46fbe5af76e78a72e4207042601a8ced99ae4c6d0ab398502907b9c3"
+}

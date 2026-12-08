@@ -1,6 +1,6 @@
 {
   "num": 6,
-  "sumario": "Torna Deus a assegurar Moisés, e consola os israelitas. Genealogia de Levi.",
+  "sumario": "TORNA DEUS A ASSEGURAR MOISÉS, E CONSOLA OS ISRAELITAS. GENEALOGIA DE LEVI.",
   "versiculos": [
     {
       "n": 1,
@@ -12,8 +12,7 @@
     },
     {
       "n": 3,
-      "texto": "que apareci a Abraão, Isaac, e Jacó, como o Deus todo poderoso: mas eu não lhes declarei o meu nome Adonai.",
-      "nota": "fn6_1"
+      "texto": "que apareci a Abraão, Isaac, e Jacó, como o Deus todo poderoso: mas eu não lhes declarei o meu nome Adonai. <sup data-nota=\"fn6_1\">(1)</sup>"
     },
     {
       "n": 4,
@@ -33,8 +32,7 @@
     },
     {
       "n": 8,
-      "texto": "e depois que vos tiver introduzido na terra, sôbre a qual levantei a mão para a dar a Abraão, Isaac, e Jacó, porque eu vo-la darei, e vos meterei de posse dela, eu o Senhor.",
-      "nota": "fn6_2"
+      "texto": "e depois que vos tiver introduzido na terra, sôbre a qual levantei a mão para a dar a Abraão, Isaac, e Jacó, porque eu vo-la darei, e vos meterei de posse dela, eu o Senhor. <sup data-nota=\"fn6_2\">(2)</sup>"
     },
     {
       "n": 9,
@@ -50,8 +48,7 @@
     },
     {
       "n": 12,
-      "texto": "Moisés respondeu ao Senhor: Tu bem vês que os filhos de Israel me não ouviram: como logo me ouvirá Faraó, principalmente sendo eu, como sou, incircuncidado dos lábios?",
-      "nota": "fn6_3"
+      "texto": "Moisés respondeu ao Senhor: Tu bem vês que os filhos de Israel me não ouviram: como logo me ouvirá Faraó, principalmente sendo eu, como sou, incircuncidado dos lábios? <sup data-nota=\"fn6_3\">(3)</sup>"
     },
     {
       "n": 13,
@@ -59,7 +56,7 @@
     },
     {
       "n": 14,
-      "texto": "Eis aqui os nomes dos príncipes das casas, segundo a ordem das suas famílias. Filhos de Rúben, primogénito de Israel, foram Enoc, Falu, Efron, e Carmi. Estas são as famílias de Rúben."
+      "texto": "Eis aqui os nomes dos príncipes das casas, segundo a ordem das suas famílias. Filhos de Rúben, primogênito de Israel, foram Enoc, Falu, Efron, e Carmi. Estas são as famílias de Rúben."
     },
     {
       "n": 15,
@@ -133,7 +130,7 @@
     },
     "fn6_2": {
       "rotulo": "SÔBRE A QUAL LEVANTEI A MÃO PARA A DAR",
-      "texto": "Quer dizer — que eu jurei dar; preferimos traduzir com Glaire (La Sainte Bible traduite), à letra, a vulgata \"super quam levavi manum meam\", que corresponde ao texto hebraico, afastando-nos assim um pouco da tradução do padre Figueiredo, que verteu \"que eu jurei dar\", que é o sentido da frase original, pois que levantar a mão era uma cerimónia usual nos juramentos, como êle mesmo adverte."
+      "texto": "Quer dizer — que eu jurei dar; preferimos traduzir com Glaire (La Sainte Bible traduite), à letra, a vulgata “Super quam levavi manum meam”, que corresponde ao texto hebraico, afastando-nos assim um pouco da tradução do padre Figueiredo, que verteu “que eu jurei dar”, que é o sentido da frase original, pois que levantar a mão era uma cerimônia usual nos juramentos, como êle mesmo adverte."
     },
     "fn6_3": {
       "rotulo": "INCIRCUNCIDADO DOS LÁBIOS",

@@ -1,15 +1,14 @@
 {
   "num": 40,
-  "sumario": "Ereção do tabernáculo. Êle é coberto da nuvem, que representa a majestade de Deus.",
+  "sumario": "EREÇÃO DO TABERNÁCULO. ÊLE É COBERTO DA NUVEM, QUE REPRESENTA A MAJESTADE DE DEUS.",
   "versiculos": [
     {
       "n": 1,
-      "texto": "Depois falou o Senhor a Moisés, e lhe disse:"
+      "texto": "Depois falou o Senhor a Moisés, e lhe disse:."
     },
     {
       "n": 2,
-      "texto": "Levantarás o tabernáculo do testemunho no primeiro dia do primeiro mês.",
-      "nota": "fn40_1"
+      "texto": "Levantarás o tabernáculo do testemunho no primeiro dia do primeiro mês. <sup data-nota=\"fn40_1\">(1)</sup>"
     },
     {
       "n": 3,
@@ -29,7 +28,7 @@
     },
     {
       "n": 7,
-      "texto": "A bacia, que tu encherás d'água, pô-la-ás entre o altar, e o tabernáculo."
+      "texto": "A bacia, que tu encherás d’água, pô-la-ás entre o altar, e o tabernáculo."
     },
     {
       "n": 8,
@@ -53,8 +52,7 @@
     },
     {
       "n": 13,
-      "texto": "os vestirás das santas vestimentas, para que êles me sirvam, e para que a sua unção se continue para sempre nos sacerdotes, que lhes sucederem.",
-      "nota": "fn40_2"
+      "texto": "os vestirás das santas vestimentas, para que êles me sirvam, e para que a sua unção se continue para sempre nos sacerdotes, que lhes sucederem. <sup data-nota=\"fn40_2\">(2)</sup>"
     },
     {
       "n": 14,
@@ -74,8 +72,7 @@
     },
     {
       "n": 18,
-      "texto": "Pôs o testemunho na arca: fêz passar os varais pelas argolas, e pôs o oráculo por cima da arca.",
-      "nota": "fn40_3"
+      "texto": "Pôs o testemunho na arca: fêz passar os varais pelas argolas, e pôs oráculo por cima da arca. <sup data-nota=\"fn40_3\">(3)</sup>"
     },
     {
       "n": 19,
@@ -111,12 +108,11 @@
     },
     {
       "n": 27,
-      "texto": "e o altar do holocausto no vestíbulo do testemunho, sôbre o qual ofereceu êle holocausto, e sacrifícios, como o Senhor tinha mandado.",
-      "nota": "fn40_4"
+      "texto": "e o altar do holocausto no vestíbulo do testemunho, sôbre o qual ofereceu êle holocausto, e sacrifícios, como o Senhor tinha mandado. <sup data-nota=\"fn40_4\">(4)</sup>"
     },
     {
       "n": 28,
-      "texto": "Pôs outrossim a bacia entre o tabernáculo do testemunho, e o altar, e a encheu d'água."
+      "texto": "Pôs outrossim a bacia entre o tabernáculo do testemunho, e o altar, e a encheu d’água."
     },
     {
       "n": 29,
@@ -132,8 +128,7 @@
     },
     {
       "n": 32,
-      "texto": "uma nuvem cobriu o tabernáculo do testemunho, e êle foi cheio da glória do Senhor.",
-      "nota": "fn40_5"
+      "texto": "uma nuvem cobriu o tabernáculo do testemunho, e êle foi cheio da glória do Senhor. <sup data-nota=\"fn40_5\">(5)</sup>"
     },
     {
       "n": 33,
@@ -159,7 +154,7 @@
     },
     "fn40_2": {
       "rotulo": "PARA QUE A SUA UNÇÃO SE CONTINUE PARA SEMPRE",
-      "texto": "Esta unção imprimia nos sacerdotes da antiga lei, como o Sacramento da Ordem nos da Nova, um caráter pelo qual eram sacerdotes durante tôda a vida. Outros explicam o texto neste sentido, que a unção foi só para os filhos de Aarão, que a receberam por todos os seus sucessores, visto que, sendo o sacerdócio hereditário na sua família, não era necessário reiterá-la para qualquer sacerdote dessa estirpe (Cfr. Vigouroux, ob. cit.)."
+      "texto": "Esta unção imprimia nos sacerdotes da antiga lei, como o Sacramento da Ordem nos da Nova, um caráter pelo qual eram sacerdotes durante tôda a vida. Outros explicam o texto neste sentido, que a unção foi só para os filhos de Aarão, que a receberam por todos os seus sucessores, visto que, sendo o sacerdócio hereditário na sua família, não era necessário reitèrá-la para qualquer sacerdote dessa estirpe (Cfr. Vigouroux, ob. cit.)."
     },
     "fn40_3": {
       "rotulo": "O TESTEMUNHO",

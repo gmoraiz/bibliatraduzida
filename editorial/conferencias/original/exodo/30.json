@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-02.pdf",
+      "paginas": [
+        213,
+        219
+      ],
+      "sha256": "4feeb12d779d66f64693a14d1f0db7f939117def668b6a634683ee2c40a78762"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Farás tambem hum Altar"
+  },
+  "ultimo": {
+    "versiculo": 38,
+    "trecho": "do meio do seu Povo."
+  },
+  "recorte_sha256": "0e6a44ac2fd6ec79ebfb81b89670b577d73248307f4d96ce0149d2af4ee67f31",
+  "observacao": "Páginas impressas 187–193. XXXI começa abaixo do versículo 38. Conferidos em duas leituras o título, o sumário, a sequência dos versículos, as quebras de página e o final do capítulo.",
+  "ocr_sha256": "ba8160f653df5580ca81bf053adbd2696ef061e5a41e2f2246ae86aff687368c"
+}

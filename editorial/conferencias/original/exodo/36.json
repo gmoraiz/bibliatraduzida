@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-02.pdf",
+      "paginas": [
+        249,
+        255
+      ],
+      "sha256": "4feeb12d779d66f64693a14d1f0db7f939117def668b6a634683ee2c40a78762"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Trabalhou pois Beseleel"
+  },
+  "ultimo": {
+    "versiculo": 38,
+    "trecho": "e feitas de metal."
+  },
+  "recorte_sha256": "642adade0ec1906cd407f1afcdfbc37552b97a193551fbe09e618a6dd6bcd582",
+  "observacao": "Páginas impressas 223–229. O capítulo XXXVII começa na página que termina 36:38. Conferidos em duas leituras o título, o sumário, a sequência dos versículos, as quebras de página e o final do capítulo.",
+  "ocr_sha256": "ab6c82adb34341b278da83b89e806cf4bc6760985534adb6269605b71c0af359"
+}

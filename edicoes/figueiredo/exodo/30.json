@@ -1,6 +1,6 @@
 {
   "num": 30,
-  "sumario": "Ordenações acêrca do altar dos perfumes. Meio siclo, que se deve pagar por cabeça. Bacia de bronze. Óleo santo. Caçoula de cheiros.",
+  "sumario": "ORDENAÇÕES ACÊRCA DO ALTAR DOS PERFUMES. MEIO SICLO, QUE SE DEVE PAGAR POR CABEÇA. BACIA DE BRONZE. ÓLEO SANTO. CAÇOULA DE CHEIROS.",
   "versiculos": [
     {
       "n": 1,
@@ -8,8 +8,7 @@
     },
     {
       "n": 2,
-      "texto": "Êle terá um côvado de comprido, e outro de largo para ser quadrado. Terá dois côvados de alto, e dos seus ângulos sairão umas pontas.",
-      "nota": "fn30_1"
+      "texto": "Êle terá um côvado de comprido, e outro de largo para ser quadrado. Terá dois côvados de alto, e dos seus ângulos sairão umas pontas. <sup data-nota=\"fn30_1\">(1)</sup>"
     },
     {
       "n": 3,
@@ -53,8 +52,7 @@
     },
     {
       "n": 13,
-      "texto": "Todos os que se compreenderem neste arrolamento, darão meio siclo, segundo a medida do templo. O siclo tem vinte óbolos. Oferecer-se-á pois ao Senhor meio siclo.",
-      "nota": "fn30_2"
+      "texto": "Todos os que se compreenderem neste arrolamento, darão meio siclo, segundo a medida do templo. O siclo tem vinte óbolos. Oferecer-se-á pois ao Senhor meio siclo. <sup data-nota=\"fn30_2\">(2)</sup>"
     },
     {
       "n": 14,
@@ -74,8 +72,7 @@
     },
     {
       "n": 18,
-      "texto": "Farás outrossim uma bacia de metal, e de lavar, com sua base, e pô-la-ás entre o tabernáculo do testemunho, e o altar.",
-      "nota": "fn30_3"
+      "texto": "Farás outrossim uma bacia de metal, e de lavar, com sua base, e pô-la-ás entre o tabernáculo do testemunho, e o altar. <sup data-nota=\"fn30_3\">(3)</sup>"
     },
     {
       "n": 19,
@@ -95,11 +92,11 @@
     },
     {
       "n": 23,
-      "texto": "Toma de aromas quinhentos siclos de mirra da primeira, e da mais excelente; de cinamomo metade desta quantidade, isto é, duzentos e cinquenta siclos, de cana aromática outros duzentos e cinquenta siclos."
+      "texto": "Toma de aromas quinhentos siclos de mirra da primeira, e da mais excelente; de cinamomo metade desta quantidade, isto é, duzentos e cinqüenta siclos, de cana aromática outros duzentos e cinqüenta siclos."
     },
     {
       "n": 24,
-      "texto": "De cássia quinhentos siclos do peso do santuário; e de azeite de oliveiras a medida dum hin."
+      "texto": "De cássia quinhentos siclos do pêso do santuário; e de azeite de oliveiras a medida dum hin."
     },
     {
       "n": 25,
@@ -139,8 +136,7 @@
     },
     {
       "n": 34,
-      "texto": "Disse mais o Senhor a Moisés: Toma dos aromas, isto é, de estacte, de onix, de gálbano bem cheiroso, e de incenso o mais luzido, tudo em igual peso.",
-      "nota": "fn30_4"
+      "texto": "Disse mais o Senhor a Moisés: Toma dos aromas, isto é, de estate, de onix, de galbano bem cheiroso, e de incenso o mais luzido, tudo em igual pêso. <sup data-nota=\"fn30_4\">(4)</sup>"
     },
     {
       "n": 35,
@@ -162,11 +158,11 @@
   "notas": {
     "fn30_1": {
       "rotulo": "UMAS PONTAS",
-      "texto": "Dos quatro ângulos da mesa superior do altar saíam umas proeminências ponteagudas, que se chamavam os cornos do altar. Os altares da antiguidade tinham comumente esta forma tanto no Oriente como no Ocidente. O museu do Louvre possui um altar assírio encontrado no palácio de Sargão em Corsabad."
+      "texto": "Dos quatro ângulos da mesa superior do altar saíam umas proeminências ponteagudas, que se chamavam os cornos do altar. Os altares da antiguidade tinham comumente esta forma tanto no Oriente como no Ocidente. O museu do Louvre possui um altar assírio encontrado no palácio de Sargão em Corsabad. Cf. Perrot, Histoire de l’art dans l’antiquité T. II, pg. 268, 269; Vigouroux nota um outro com a mesma configuração descoberto nas ruínas de Pompéia. La Bible et les decouvertes modernes, T. III, pg. 322."
     },
     "fn30_2": {
       "rotulo": "MEIO SICLO",
-      "texto": "Chamava-se beqá, e valia aproximadamente quatrocentos réis; não era um impôsto pesado. SEGUNDO A MEDIDA DO TEMPLO — Para evitar confusões e dúvidas, e estabelecer a uniformidade, Moisés depositou no templo medidas padrões que se chamavam pesos e medidas do Santuário (Lev 27, 25; Núm 3, 47). Mais tarde foram confiados à guarda dos sacerdotes (1 Par 23, 29). VINTE ÓBOLOS — O óbolo correspondia à sexta parte do Dracma da Grécia, e equivalia à vigésima parte do siclo."
+      "texto": "Chamava-se beqá e valia aproximadamente quatrocentos réis; não era um impôsto pesado.<br>SEGUNDO A MEDIDA DO TEMPLO — Para evitar confusões e dúvidas, e estabelecer a uniformidade, Moisés depositou no templo medidas padrões que se chamavam pesos e medidas do Santuário. (Lev 27, 25; Núm 3, 47) Mais tarde foram confiados à guarda dos sacerdotes (1 Par 23, 29).<br>VINTE ÓBOLOS — O óbolo correspondia à sexta parte do Dracma da Grécia, e equivalia à vigésima parte do siclo."
     },
     "fn30_3": {
       "rotulo": "UMA BACIA DE METAL",
@@ -174,7 +170,7 @@
     },
     "fn30_4": {
       "rotulo": "ONIX",
-      "texto": "Em grego significa unha. Segundo a versão geralmente seguida o onix é a concha dum peixe, que se achava no mar Vermelho, semelhante à unha do homem, e que exalava um agradável cheiro a nardo, que era o seu alimento. GÁLBANO — Resina extraída da férula, arbusto que cresce na Síria, na Arábia e na Abissínia. INCENSO — É uma goma-resina obtida pela incisão duma terebintácea denominada pelos antigos Thurifera e a que os modernos chamam Boswelia Thurifera, originária da Arábia. Um incenso queimado só produz um fumo acre e pouco agradável; junta-se-lhe porém benjoim."
+      "texto": "Em grego significa unha. Segundo a versão geralmente seguida o onix é a concha dum peixe, que se achava no mar Vermelho, semelhante à unha do homem, e que exalava um agradável cheiro a nardo, que era o seu alimento. Ptinnel citado por Vigouroux, La Sainte Bible Polyglotte.<br>GALBANO — Resina extraída da ferula, arbusto que cresce na Síria, na Arábia e na Abissínia.<br>INCENSO — E’ uma goma-resina obtida pela incisão duma terebintácea denominada pelos antigos Thurifera e a que os modernos chamam Boswelia Thurifera, originária da Arábia. Um incenso queimado só produz um fumo acre e pouco agradável; junta-se-lhe porém benjoim."
     }
   }
 }

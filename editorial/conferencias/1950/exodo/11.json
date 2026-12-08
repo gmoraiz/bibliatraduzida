@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-01.pdf",
+      "paginas": [
+        257,
+        258
+      ],
+      "sha256": "0a44ed6fed04906c105badef0a5fb4515dbfd63276c30badb12e69d48b9cd484"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "E o Senhor disse a Moisés"
+  },
+  "ultimo": {
+    "versiculo": 10,
+    "trecho": "saíssem das suas terras."
+  },
+  "recorte_sha256": "dd8a035a2fcf8479d2379e651018e8eff65681a6ed05f842728a06c1bf692349",
+  "observacao": "A página 257 contém também o fim de Êx 10. Duas leituras dos dez versículos e três chamadas, do título na página 257 ao último rodapé na 258.",
+  "ocr_sha256": "d103956de19d07b4bf6936de45aa120ab40a8b3e0840c1f5e046eeaf581721b9"
+}

@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-02.pdf",
+      "paginas": [
+        184,
+        190
+      ],
+      "sha256": "4feeb12d779d66f64693a14d1f0db7f939117def668b6a634683ee2c40a78762"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "O Tabernaculo fal-lo-has assim."
+  },
+  "ultimo": {
+    "versiculo": 37,
+    "trecho": "e as bases de metal."
+  },
+  "recorte_sha256": "887b57da1c0f669777317d7f1e7c3f71b1a93705778a4862bc3d1e007c327532",
+  "observacao": "Páginas impressas 158–164. A nota (h) da primeira página pertence a XXV; o capítulo XXVII começa na página seguinte ao recorte. Duas leituras dos 37 versículos, sem rodapés próprios. Em 26:33 o tomo imprime «o Santo do Santo dos Santos».",
+  "ocr_sha256": "602d1617d0245f704cd0acb5ed4d5df129d8fa5764c90c7ee513c9af999c8efe"
+}

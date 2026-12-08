@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-01.pdf",
+      "paginas": [
+        234,
+        237
+      ],
+      "sha256": "0a44ed6fed04906c105badef0a5fb4515dbfd63276c30badb12e69d48b9cd484"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "O Senhor disse a Moisés"
+  },
+  "ultimo": {
+    "versiculo": 30,
+    "trecho": "Como logo me ouvirá Faraó?"
+  },
+  "recorte_sha256": "d8c64a8e666a44ff699b9f02730ca125bd87e165c1aacbe278a5e1aecf640d56",
+  "observacao": "A página 234 contém também o fim de Êx 5. Duas leituras do sumário, dos trinta versículos e dos três rodapés. Conferida a mudança de página em 6:1 e em 6:18.",
+  "ocr_sha256": "4ab6fcf02c6b115bcb6567ea00a6239161f862b3f6571b9a627f6a22f3083266"
+}

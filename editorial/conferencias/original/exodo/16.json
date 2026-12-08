@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-02.pdf",
+      "paginas": [
+        123,
+        131
+      ],
+      "sha256": "4feeb12d779d66f64693a14d1f0db7f939117def668b6a634683ee2c40a78762"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Tendo toda a multidão dos filhos"
+  },
+  "ultimo": {
+    "versiculo": 36,
+    "trecho": "a sexta parte d’hum Efi."
+  },
+  "recorte_sha256": "4516c6a2637e926721c156b9edab2d807374b09ddcf27ebd964de896429cd03f",
+  "observacao": "Páginas impressas 97–105. A página 123 é compartilhada com XV. O rodapé (e) de 16:33 termina na página 131. O versículo 36 diz «sexta parte» nesta edição. Conferidos sumário, margem, 36 versículos e cinco notas, incluindo a nota (b) nas páginas impressas 100–101 e a (d) nas páginas 102–103. Em 16:36, «sexta parte» diverge da «décima parte» de 1950.",
+  "ocr_sha256": "d58ed570299231e82a73554c6ef3727e74918d5616e4e25a7e78c36d9b53bf10"
+}

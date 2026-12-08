@@ -1,6 +1,6 @@
 {
   "num": 8,
-  "sumario": "Segunda praga, a das rãs. Terceira, a dos mosquitos. Quarta, a das moscas. Vãs promessas de Faraó.",
+  "sumario": "SEGUNDA PRAGA, A DAS RÃS. TERCEIRA, A DOS MOSQUITOS. QUARTA, A DAS MOSCAS. VÃS PROMESSAS DE FARAÓ.",
   "versiculos": [
     {
       "n": 1,
@@ -8,8 +8,7 @@
     },
     {
       "n": 2,
-      "texto": "Se o não quiseres deixar ir, eu ferirei tôdas as tuas terras, cobrindo-as de rãs.",
-      "nota": "fn8_1"
+      "texto": "Se o não quiseres deixar ir, eu ferirei tôdas as tuas terras, cobrindo-as de rãs. <sup data-nota=\"fn8_1\">(1)</sup>"
     },
     {
       "n": 3,
@@ -25,13 +24,11 @@
     },
     {
       "n": 6,
-      "texto": "Estendeu Aarão a sua mão sôbre as águas do Egito, e saíram delas rãs, que cobriram o Egito.",
-      "nota": "fn8_2"
+      "texto": "Estendeu Aarão a sua mão sôbre as águas do Egito, e saíram delas rãs, que cobriram o Egito. <sup data-nota=\"fn8_2\">(2)</sup>"
     },
     {
       "n": 7,
-      "texto": "Os mágicos fizeram também a mesma coisa por meio dos seus encantos, e fizeram vir rãs sôbre a terra do Egito.",
-      "nota": "fn8_3"
+      "texto": "Os mágicos fizeram também a mesma coisa por meio dos seus encantos, e fizeram vir rãs sôbre a terra do Egito. <sup data-nota=\"fn8_3\">(3)</sup>"
     },
     {
       "n": 8,
@@ -67,35 +64,31 @@
     },
     {
       "n": 16,
-      "texto": "Então disse o Senhor a Moisés: Dize a Aarão: Estende a tua vara, e fere o pó da terra; tôda a terra do Egito se encha de mosquitos.",
-      "nota": "fn8_4"
+      "texto": "Então disse o Senhor a Moisés: Dize a Aarão: Estende a tua vara, e fere o pó da terra; tôda a terra do Egito se encha de mosquitos. <sup data-nota=\"fn8_4\">(4)</sup>"
     },
     {
       "n": 17,
-      "texto": "Fizeram êles o que lhes ordenara. E Aarão, pegando na vara, estendeu a mão, e feriu o pó da terra: e homens, e bêstas foram todos cobertos de mosquitos, e todo o pó da terra se converteu em mosquitos por todo o Egito.",
-      "nota": "fn8_5"
+      "texto": "Fizeram êles o que Deus lhes ordenara. E Aarão, pegando na vara, estendeu a mão, e feriu o pó da terra: e homens, e bêstas foram todos cobertos de mosquitos, e todo o pó da terra se converteu em mosquitos por todo o Egito. <sup data-nota=\"fn8_5\">(5)</sup>"
     },
     {
       "n": 18,
-      "texto": "Intentaram os mágicos fazer a mesma coisa com os seus encantamentos, e produzir destes mosquitos; mas não o puderam conseguir: e homens, e animais estavam cobertos dêles."
+      "texto": "Intentaram os mágicos fazer a mesma coisa com os seus encantamentos, e produzir dêstes mosquitos; mas não o puderam conseguir: e homens, e animais estavam cobertos dêles."
     },
     {
       "n": 19,
-      "texto": "Então disseram os mágicos a Faraó: O dedo de Deus é o que obra aqui. Mas o coração de Faraó se endureceu, e não ouviu a Moisés, nem a Aarão, nem quis obedecer ao que o Senhor tinha mandado."
+      "texto": "Então disseram os mágicos a Faraó: o dedo de Deus é o que obra aqui. Mas o coração de Faraó se endureceu, e não ouviu a Moisés, nem a Aarão, nem quis obedecer ao que o Senhor tinha mandado."
     },
     {
       "n": 20,
-      "texto": "Tornou o Senhor a dizer a Moisés: Levanta-te logo pela madrugada, e apresenta-te a Faraó: Porque êle há de sair às águas, e tu lhe dirás: Eis-aqui o que diz o Senhor: Deixa ir o meu povo a sacrificar-me."
+      "texto": "Tornou o Senhor a dizer a Moisés: levanta-te logo pela madrugada, e apresenta-te a Faraó: Porque êle há de sair às águas, e tu lhe dirás: Eis-aqui o que diz o Senhor: Deixa ir o meu povo a sacrificar-me."
     },
     {
       "n": 21,
-      "texto": "Se tu o não deixares ir, mandarei eu contra ti, contra os teus servos, contra o teu povo, e às tuas casas tôda a casta de moscas; e tôdas as casas dos egípcios, e todos os lugares, onde êles se acharem, serão cheios de tôda a casta de moscas.",
-      "nota": "fn8_6"
+      "texto": "Se tu o não deixares ir, mandarei eu contra ti, contra os teus servos, contra o teu povo, e às tuas casas tôda a casta de moscas; e tôdas as casas dos egípcios, e todos os lugares, onde êles se acharem, serão cheios de tôda a casta de moscas. <sup data-nota=\"fn8_6\">(6)</sup>"
     },
     {
       "n": 22,
-      "texto": "E eu farei admirável naquele dia a terra de Gessen, onde habita o meu povo, com se não achar nela mosca de casta alguma; para que tu saibas, que eu é que sou o Senhor de tôda a terra.",
-      "nota": "fn8_7"
+      "texto": "E eu farei admirável naquele dia a terra de Gessen, onde habita o meu povo, com se não achar nela mosca de casta alguma; para que tu saibas, que eu é que sou o Senhor de tôda a terra. <sup data-nota=\"fn8_7\">(7)</sup>"
     },
     {
       "n": 23,
@@ -123,8 +116,7 @@
     },
     {
       "n": 29,
-      "texto": "Respondeu Moisés: Tanto que eu tiver saído da tua presença, eu rogarei o Senhor: e amanhã tôdas as moscas se retirarão de Faraó, de seus servos, e do seu povo. Mas não me tornes a enganar, não deixando ainda sair o povo a sacrificar ao Senhor.",
-      "nota": "fn8_8"
+      "texto": "Respondeu Moisés: Tanto que eu tiver saído da tua presença, eu rogarei o Senhor: e amanhã tôdas as moscas se retirarão de Faraó, de seus servos, e do seu povo. Mas não me tornes a enganar, não deixando ainda sair o povo a sacrificar ao Senhor. <sup data-nota=\"fn8_8\">(8)</sup>"
     },
     {
       "n": 30,
@@ -146,7 +138,7 @@
     },
     "fn8_2": {
       "rotulo": "E SAÍRAM DELAS AS RÃS",
-      "texto": "Esta praga era também conhecida dos egípcios, porque desde a mais remota antiguidade os indígenas confiavam à deusa Hiqt o cuidado de extermínio dêstes animais, para que fôssem poupados aos incómodos por êles causados. Êste culto, segundo a opinião do padre Bohnem, remonta à quinta dinastia. O Padre Noory encontrou no museu de Boulac uma divindade com a cabeça de rã. É certo que o Nilo era abundante de rãs. Nilus quidem ranes abundat, mas tôdas as circunstâncias que revestem êste acontecimento indicam o milagre, at circumstantiae omnes miraculi naturam indicant, Zschokke, Historia sacra antiqui Testamenti, pag. 56. A aparição súbita, e a cessação repentina no dia pedido pelo Faraó (v. 10), constituem a primeira nota característica do milagre. A multiplicação prodigiosa dêstes animais, cobrindo tôda a terra do Egito, em tal quantidade, que depois de finalizar esta praga, os seus cadáveres fizeram grandes montões, que infeccionaram a terra (v. 14) proclama a sobrenaturalidade dêste castigo."
+      "texto": "Esta praga era também conhecida dos egípcios, porque desde a mais remota antiguidade os indígenas confiavam à deusa Hiqt o cuidado de extermínio dêstes animais, para que fôssem poupados aos incômodos por êles causados. Êste culto, segundo a opinião do padre Bohnem, remonta à quinta dinastia. O Padre Noory encontrou no museu de Boulac uma divindade com a cabeça de rã. E’ certo que o Nilo era abundante de rãs. Nilus quidem ranes abundat, mas tôdas as circunstâncias que revestem êste acontecimento indicam o milagre at circumstantiæ omnes miraculi naturam indicant, Zschokke, Historia sacra antiqui Testamenti, pag. 56. A aparição súbita, e a cessação repentina no dia pedido pelo Faraó (v. 10), constituem a primeira nota característica do milagre. A multiplicação prodigiosa dêstes animais, cobrindo tôda a terra do Egito, em tal quantidade, que depois de finalizar esta praga, os seus cadáveres fizeram grandes montões, que infeccionaram a terra (v. 14) proclama a sobrenaturalidade dêste castigo."
     },
     "fn8_3": {
       "rotulo": "OS MÁGICOS FIZERAM TAMBÉM A MESMA COISA",
@@ -154,11 +146,11 @@
     },
     "fn8_4": {
       "rotulo": "SE ENCHA DE MOSQUITOS",
-      "texto": "Êstes insetos, kinnim no hebreu, são os mosquitos, flagelo ordinário do Egito. Heródoto descreve-o na sua história. Perseguem os homens por tôdas as formas, perturbam o sono, ferem com as suas mordeduras, muito perigosas no tempo úmido e fresco, e sempre dolorosas. No fim da cheia são frequentes, e não se pode dispensar o mosquiteiro para a noite, durante o sono. Nos monumentos vêem-se gravados os reis acompanhados de escravos com enormes leques — flabelos — que os livram dos mosquitos."
+      "texto": "Êstes insetos, kinim no hebreu, são os mosquitos, flagelo ordinário do Egito. Heródoto descreve-o na sua história. Perseguem os homens por tôdas as formas, perturbam o sono, ferem com as suas mordeduras, muito perigosas no tempo úmido e fresco, e sempre dolorosas. No fim da cheia são freqüentes, e não se pode dispensar o mosquiteiro para a noite, durante o sono. Nos monumentos vêem-se gravados os reis acompanhados de escravos com enormes leques — flabelos — que os livram dos mosquitos."
     },
     "fn8_5": {
       "rotulo": "E FERIU O PÓ DA TERRA",
-      "texto": "O caráter miraculoso desta praga, aliás frequente no Egito, consiste exatamente nisto, na abundância nunca igualada dêstes insetos, e na ocasião em que se deu, que não era a estação em que os mosquitos costumam infestar o Egito."
+      "texto": "O caráter miraculoso desta praga, aliás freqüente no Egito, consiste exatamente nisto, na abundância nunca igualada dêstes insetos, e na ocasião em que se deu, que não era a estação em que os mosquitos costumam infestar o Egito."
     },
     "fn8_6": {
       "rotulo": "TÔDA A CASTA DE MOSCAS",

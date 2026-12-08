@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-01.pdf",
+      "paginas": [
+        288,
+        291
+      ],
+      "sha256": "0a44ed6fed04906c105badef0a5fb4515dbfd63276c30badb12e69d48b9cd484"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Ao terceiro dia do terceiro mês"
+  },
+  "ultimo": {
+    "versiculo": 25,
+    "trecho": "tudo o que Deus lhe tinha dito."
+  },
+  "recorte_sha256": "1fa33441717c7214bcd45b0cc497e55eac94756c11849b97adaf8c3060ade1ac",
+  "observacao": "A página 291 contém também o início de Êx 20. Duas leituras dos 25 versículos e dos dois rodapés. Repostas a citação, a descrição acústica da planície e a explicação de Rafidim na nota de 19:2.",
+  "ocr_sha256": "1eb15e3722aa47b75161b437f72cf016d5dd1ea76f5f18face2bccb3729a9e92"
+}

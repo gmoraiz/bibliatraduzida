@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-02.pdf",
+      "paginas": [
+        191,
+        195
+      ],
+      "sha256": "4feeb12d779d66f64693a14d1f0db7f939117def668b6a634683ee2c40a78762"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Farás tambem hum Altar de páo de setim"
+  },
+  "ultimo": {
+    "versiculo": 21,
+    "trecho": "entre os filhos d’Israel."
+  },
+  "recorte_sha256": "26697970b144e44bd6d8f5c9a8b57fab33a95d18953533c8120796ab030d6ac0",
+  "observacao": "Páginas impressas 165–169. O rodapé (a) continua na página 166 e o fim de XXVII precede o título de XXVIII na página compartilhada. Conferidos os 21 versículos e o rodapé de 27:5 nas pp. 165–166. A última frase continua na p. 169. Grafia «esprimido» confirmada no exemplar.",
+  "ocr_sha256": "11492013640f4e1d3550ab8cbf2b83621a168695a0ab1c75a7b80bc994b103c8"
+}

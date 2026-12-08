@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-02.pdf",
+      "paginas": [
+        141,
+        147
+      ],
+      "sha256": "4feeb12d779d66f64693a14d1f0db7f939117def668b6a634683ee2c40a78762"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Ao terceiro dia do terceiro mez"
+  },
+  "ultimo": {
+    "versiculo": 25,
+    "trecho": "Deos lhe tinha dito."
+  },
+  "recorte_sha256": "a28b4075df369bb8ae2e0792b6a45330919b0d0d8018507564a8af345fd216a9",
+  "observacao": "Páginas impressas 115–121. O rodapé de XIX termina na página 121 antes de XX. Conferidos os 25 versículos e os quatro rodapés. A nota (d) termina na página 121. O número 25 aparece nas duas últimas posições.",
+  "ocr_sha256": "4bb074348f2ce8bb43186559aca1c566505ef7bd98ae30077a277b451887fa00"
+}

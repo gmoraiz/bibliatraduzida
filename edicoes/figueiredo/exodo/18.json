@@ -1,6 +1,6 @@
 {
   "num": 18,
-  "sumario": "Jetro, sogro de Moisés, vem ao campo dos israelitas. Conselhos que êle deu a Moisés.",
+  "sumario": "JETRO, SOGRO DE MOISÉS, VEM AO CAMPO DOS ISRAELITAS. CONSELHOS QUE ÊLE DEU A MOISÉS.",
   "versiculos": [
     {
       "n": 1,
@@ -60,7 +60,7 @@
     },
     {
       "n": 15,
-      "texto": "Moisés lhe respondeu: É que o povo vem a mim para ouvir pronunciar a sentença de Deus."
+      "texto": "Moisés lhe respondeu: E’ que o povo vem a mim para ouvir pronunciar a sentença de Deus."
     },
     {
       "n": 16,
@@ -72,7 +72,7 @@
     },
     {
       "n": 18,
-      "texto": "Estás-te fatigando sem propósito, tu, e êste povo, que vive contigo. Êste trabalho é sôbre as tuas forças, e tu só não o poderás aturar."
+      "texto": "Estás-te fatigando sem propósito, tu, e êste povo, que vive contigo. Êste trabalho é sôbre as tuas fôrças, e tu só não o poderás aturar."
     },
     {
       "n": 19,
@@ -80,17 +80,15 @@
     },
     {
       "n": 20,
-      "texto": "para lhe ensinares as cerimónias, e o modo, com que devem honrar a Deus; o caminho por onde devem andar; e as obras que devem fazer."
+      "texto": "para lhe ensinares as cerimônias, e o modo, com que devem honrar a Deus; o caminho por onde devem andar; e as obras que devem fazer."
     },
     {
       "n": 21,
-      "texto": "Mas escolhe dentre os do povo uns tantos homens poderosos, que temam a Deus, que sejam amigos da verdade, e inimigos da avareza; e constitui do número dêstes homens uns chefes de mil, outros chefes de cento, outros de cinquenta, outros de dez:",
-      "nota": "fn18_1"
+      "texto": "Mas escolhe dentre os do povo uns tantos homens poderosos, que temam a Deus, que sejam amigos da verdade, e inimigos da avareza; e constitui do número dêstes homens uns chefes de mil, outros chefes de cento, outros de cinqüenta, outros de dez: <sup data-nota=\"fn18_1\">(1)</sup>"
     },
     {
       "n": 22,
-      "texto": "cuja ocupação seja fazer justiça ao povo em todo o tempo; mas que reservem ao teu conhecimento os negócios de maior suposição, e julguem somente os mais pequenos. Desta sorte o pêso, que te oprime, virá a ser mais leve, sendo repartido entre outros.",
-      "nota": "fn18_2"
+      "texto": "cuja ocupação seja fazer justiça ao povo em todo o tempo; mas que reservem ao teu conhecimento os negócios de maior suposição, e julguem sòmente os mais pequenos. Desta sorte o pêso; que te oprime, virá a ser mais leve, sendo repartido entre outros. <sup data-nota=\"fn18_2\">(2)</sup>"
     },
     {
       "n": 23,
@@ -102,11 +100,11 @@
     },
     {
       "n": 25,
-      "texto": "E tendo escolhido dentre todo o povo de Israel homens de valor, constituiu-os príncipes do povo, para uns governarem mil, outros cem, outros cinquenta, outros dez."
+      "texto": "E tendo escolhido dentre todo o povo de Israel homens de valor, constituiu-os príncipes do povo, para uns governarem mil outros cem, outros cinqüenta, outros dez."
     },
     {
       "n": 26,
-      "texto": "Êstes faziam justiça ao povo, em todo o tempo: mas davam conta a Moisés de todos os negócios mais difíceis, sentenciando êles somente os mais fáceis."
+      "texto": "Êstes faziam justiça ao povo, em todo o tempo: mas davam conta a Moisés de todos os negócios mais difíceis, sentenciando êles sòmente os mais fáceis."
     },
     {
       "n": 27,
@@ -116,11 +114,11 @@
   "notas": {
     "fn18_1": {
       "rotulo": "E CONSTITUI UNS CHEFES",
-      "texto": "Stanley diz que hoje a constituição das tribos, com graus subordinados aos \"xeiquès\", tal qual foi recomendada a Moisés por Jetro subsiste ainda, inteiramente semelhante, entre aquêles que são talvez seus descendentes diretos, a nobre raça dos Towara."
+      "texto": "Stanley diz que hoje a constituição das tribos, com graus subordinados aos “xeiquès”, tal qual foi recomendada a Moisés por Jetro subsiste ainda, inteiramente semelhante, entre aquêles que são talvez seus descendentes diretos, a nobre raça dos Towara."
     },
     "fn18_2": {
       "rotulo": "MAS QUE RESERVEM AO TEU CONHECIMENTO",
-      "texto": "Calmet indica que devia ser reservado a Moisés o seguinte: 1.° O que se referisse à religião; 2.° o que fôsse atinente a minorar os rigores da lei; 3.° a aplicação da pena de morte; 4.° os apelos das sentenças dos juízes inferiores."
+      "texto": "Calmet indica que devia ser reservado a Moisés o seguinte: 1.º O que se referisse à religião; 2.º o que fôsse atinente a minorar os rigores da lei; 3.º a aplicação da pena de morte; 4.º os apelos das sentenças dos juízes inferiores."
     }
   }
 }

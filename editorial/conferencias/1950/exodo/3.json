@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-01.pdf",
+      "paginas": [
+        224,
+        228
+      ],
+      "sha256": "0a44ed6fed04906c105badef0a5fb4515dbfd63276c30badb12e69d48b9cd484"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Entretanto Moisés apascentava as ovelhas de"
+  },
+  "ultimo": {
+    "versiculo": 22,
+    "trecho": "deixareis despojados os egípcios."
+  },
+  "recorte_sha256": "86fd8054b7013514913862af2ac82ce00e8cf799edd645942b1503682d7924cc",
+  "observacao": "A página 224 contém também o fim de Êx 2. A página 228 contém também o início de Êx 4. Sumário, 22 versículos e cinco notas cotejados duas vezes. A nota (1) passa da página 224 à 225, a (3) da 225 à 226 e a (4) da 226 à 227.",
+  "ocr_sha256": "758027d875a1d65d7b6a922815658a8cbc644c82b6c269d55bf33c3c8f060230"
+}

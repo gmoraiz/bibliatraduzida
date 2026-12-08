@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-01.pdf",
+      "paginas": [
+        219,
+        221
+      ],
+      "sha256": "0a44ed6fed04906c105badef0a5fb4515dbfd63276c30badb12e69d48b9cd484"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Eis-aqui os nomes dos filhos de Israel"
+  },
+  "ultimo": {
+    "versiculo": 22,
+    "trecho": "senão as fêmeas."
+  },
+  "recorte_sha256": "3c8a4c2e8a8d57b46bde46409c0b0ec223bbeda8b8b7a307a73f00f3e9cab32d",
+  "observacao": "A página 221 contém também o início de Êx 2. Sumário, 22 versículos e três rodapés cotejados nas duas leituras. O versículo 18 continua na página 221.",
+  "ocr_sha256": "0a7112193028d153aa02dfd8d241c2ad001c6d4d244bb90640410077a48acdc6"
+}

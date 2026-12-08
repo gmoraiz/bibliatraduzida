@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-01.pdf",
+      "paginas": [
+        282,
+        284
+      ],
+      "sha256": "0a44ed6fed04906c105badef0a5fb4515dbfd63276c30badb12e69d48b9cd484"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Tendo-se partido pois todos os filhos de Israel"
+  },
+  "ultimo": {
+    "versiculo": 16,
+    "trecho": "no decurso de tôdas as gerações."
+  },
+  "recorte_sha256": "9abb406257e6356d1ed891520b4a6939204b90518d1dcb857cf6566902999edb",
+  "observacao": "A página 282 contém também o fim de Êx 16. Duas leituras dos 16 versículos e dos dois rodapés. O primeiro versículo começa na página 282 e termina na 283.",
+  "ocr_sha256": "83ab744465686905c9ff54b8fbedcd95f8bca1860d3324f57f5533a6585cd0d8"
+}

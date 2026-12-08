@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-02.pdf",
+      "paginas": [
+        89,
+        91
+      ],
+      "sha256": "4feeb12d779d66f64693a14d1f0db7f939117def668b6a634683ee2c40a78762"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "E o Senhor disse a Moysés"
+  },
+  "ultimo": {
+    "versiculo": 10,
+    "trecho": "sahissem das suas terras."
+  },
+  "recorte_sha256": "b2b1ecaeb2a111b902fc2d8572736252511179e3c5c1f2d9946141c4f1e497b9",
+  "observacao": "Páginas impressas 63–65. O capítulo XI começa depois da nota de 10:29; o XII inicia na página 92. Conferidos o sumário, os dez versículos e a data marginal em duas leituras. O primeiro rodapé da página 89 pertence a 10:29.",
+  "ocr_sha256": "2fe603eb03956faa5ae6b7127791ee5d617813ebec08b72f5e18406763c51baa"
+}

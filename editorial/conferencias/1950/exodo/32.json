@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-01.pdf",
+      "paginas": [
+        337,
+        341
+      ],
+      "sha256": "0a44ed6fed04906c105badef0a5fb4515dbfd63276c30badb12e69d48b9cd484"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Mas o povo, vendo que Moisés"
+  },
+  "ultimo": {
+    "versiculo": 35,
+    "trecho": "que Aarão lhe tinha feito."
+  },
+  "recorte_sha256": "e131d9dd607cf381e658fb38ec76c087145833d8fc0927ddf5d63b2f522fe544",
+  "observacao": "O capítulo começa na página 337 e termina na página 341. Conferidos os 35 versículos, oito rodapés e a continuação «UM BEZERRO» na página 338. Conservou-se a grafia própria de 32:3.",
+  "ocr_sha256": "7e711f7251a98ce8e697467387d844e6b4c76d6a72bd9f38f9fd29ed2f64dbcf"
+}

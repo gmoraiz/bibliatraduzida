@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-02.pdf",
+      "paginas": [
+        102,
+        107
+      ],
+      "sha256": "4feeb12d779d66f64693a14d1f0db7f939117def668b6a634683ee2c40a78762"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Fallou mais o Senhor a Moysés"
+  },
+  "ultimo": {
+    "versiculo": 22,
+    "trecho": "nem a columna de fogo durante a noite."
+  },
+  "recorte_sha256": "2a8db17348a3375db35145855238693edf1bd5b53bad953eea3bc092b7a68593",
+  "observacao": "Páginas impressas 76–81. O capítulo XIV começa na página seguinte. Os rodapés de XIII estão nas páginas do recorte. Duas leituras das páginas impressas 76–81, inclusive os três rodapés. As duas chamadas de 13:12 estão em suas posições dentro do versículo.",
+  "ocr_sha256": "92f94736a1a1bd9d415792ea98d54b43e36b1df813f7fda17a440fcb6a6b4f0c"
+}

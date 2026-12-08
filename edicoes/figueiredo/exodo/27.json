@@ -1,11 +1,10 @@
 {
   "num": 27,
-  "sumario": "Ordenações acêrca do altar dos holocaustos, do átrio do tabernáculo, dos vasos sagrados, do azeite, e das lâmpadas.",
+  "sumario": "ORDENAÇÕES ACÊRCA DO ALTAR DOS HOLOCAUSTOS, DO ÁTRIO DO TABERNÁCULO, DOS VASOS SAGRADOS, DO AZEITE, E DAS LÂMPADAS.",
   "versiculos": [
     {
       "n": 1,
-      "texto": "Farás também um altar de pau de cetim, que terá cinco côvados de comprido, e outros tantos de largo, isto é, que será quadrado, e terá três côvados de alto.",
-      "nota": "fn27_1"
+      "texto": "Farás também um altar de pau de cetim, que terá cinco côvados de comprido, e outros tantos de largo, isto é, que será quadrado, e terá três côvados de alto. <sup data-nota=\"fn27_1\">(1)</sup>"
     },
     {
       "n": 2,
@@ -37,8 +36,7 @@
     },
     {
       "n": 9,
-      "texto": "Farás também o átrio do tabernáculo. Êle terá da banda do meio-dia umas cortinas de linho fino retorcido, êste lado terá cem côvados de comprido.",
-      "nota": "fn27_2"
+      "texto": "Farás também o átrio do tabernáculo. Êle terá da banda do meio-dia umas cortinas de linho fino retorcido, êste lado terá cem côvados de comprido. <sup data-nota=\"fn27_2\">(2)</sup>"
     },
     {
       "n": 10,
@@ -50,11 +48,11 @@
     },
     {
       "n": 12,
-      "texto": "A largura do átrio, que olha para o poente, terá cinquenta côvados, ao longo da qual porás umas cortinas, e dez colunas com outras tantas bases."
+      "texto": "A largura do átrio, que olha para o poente, terá cinqüenta côvados, ao longo da qual porás umas cortinas, e dez colunas com outras tantas bases."
     },
     {
       "n": 13,
-      "texto": "A largura do átrio, que olha para o nascente, terá também cinquenta côvados."
+      "texto": "A largura do átrio, que olha para o nascente, terá também cinqüenta côvados."
     },
     {
       "n": 14,
@@ -66,7 +64,7 @@
     },
     {
       "n": 16,
-      "texto": "À entrada do átrio pelo espaço de vinte côvados, porás cortinas de jacinto, de púrpura, de escarlata tingida duas vêzes, e de linho fino retorcido, que serão brincadas de vários bordados. Esta entrada terá quatro colunas com outras tantas bases."
+      "texto": "À entrada do átrio pelo espaço de vinte côvados, porás cortinas de jacinto, de púrpura de escarlata tingida duas vêzes, e de linho fino retorcido, que serão brincadas de vários bordados. Esta entrada terá quatro colunas com outras tantas bases."
     },
     {
       "n": 17,
@@ -74,16 +72,15 @@
     },
     {
       "n": 18,
-      "texto": "O átrio terá cem côvados de comprido, cinquenta de largo, e cinco de alto. As suas cortinas far-se-ão de linho fino retorcido, e as bases serão de metal."
+      "texto": "O átrio terá cem côvados de comprido, cinqüenta de largo, e cinco de alto. As suas cortinas far-se-ão de linho fino retorcido, e as bases serão de metal."
     },
     {
       "n": 19,
-      "texto": "Todos os vasos, que houverem de servir para qualquer uso, e para qualquer cerimónia do tabernáculo, como também tôdas as estacas, que se empregarem, tanto no tabernáculo, como no átrio, serão de metal."
+      "texto": "Todos os vasos, que houverem de servir para qualquer uso, e para qualquer cerimônia do tabernáculo, como também tôdas as estacas, que se empregarem, tanto no tabernáculo, como no átrio, serão de metal."
     },
     {
       "n": 20,
-      "texto": "Ordena aos filhos de Israel, que te tragam do mais puro azeite de oliveira, espremido no gral, para que as lâmpadas luzam sempre",
-      "nota": "fn27_3"
+      "texto": "Ordena aos filhos de Israel, que te tragam do mais puro azeite de oliveira, espremido no gral, para que as lâmpadas luzam sempre <sup data-nota=\"fn27_3\">(3)</sup>"
     },
     {
       "n": 21,
@@ -93,7 +90,7 @@
   "notas": {
     "fn27_1": {
       "rotulo": "UM ALTAR",
-      "texto": "Trata-se aqui do altar dos holocaustos. Pelos dados que a narração bíblica nos fornece, pode descrever-se assim: era uma espécie de cofre sem fundo (Êx 27, 8), de forma quadrangular, tendo 3 côvados de altura, ou seja 1 metro e meio, 5 de comprimento e largura, aproximadamente 2m,50. Era feito de madeira de acácia, guarnecido de bronze; a parte côncava enchia-se de terra e de pedras, em cuja superfície revestida de metal, se queimavam as vítimas destinadas ao sacrifício, e se conservava o fogo sagrado. Cfr. Vigouroux, La Sainte Bible polyglotte."
+      "texto": "Trata-se aqui do altar dos holocaustos. Pelos dados que a narração bíblica nos fornece, pode descrever-se assim: era uma espécie de cofre sem fundo (Êx 27,8), de forma quadrangular, tendo 3 côvados de altura, ou seja 1 metro e meio, 5 de comprimento e largura, aproximadamente 2<sup>m</sup>,50. Era feito de madeira de acácia, guarnecido de bronze; a parte côncava enchia-se de terra e de pedras, em cuja superfície revestida de metal, se queimavam as vítimas destinadas ao sacrifício, e se conservava o fogo sagrado. Cfr. Vigouroux, La Sainte Bible polyglotte."
     },
     "fn27_2": {
       "rotulo": "O ÁTRIO",

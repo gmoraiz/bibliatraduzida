@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-02.pdf",
+      "paginas": [
+        255,
+        259
+      ],
+      "sha256": "4feeb12d779d66f64693a14d1f0db7f939117def668b6a634683ee2c40a78762"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Fez tambem Beseleel a Arca"
+  },
+  "ultimo": {
+    "versiculo": 29,
+    "trecho": "segundo as regras desta arte."
+  },
+  "recorte_sha256": "3cde591120c2b6f1d27252e5260cfbaeae9467639ab96546ab92369977ce1ae2",
+  "observacao": "Páginas impressas 229–233. O capítulo seguinte começa na página 234. Conferidos em duas leituras o título, o sumário, a sequência dos versículos, as quebras de página e o final do capítulo.",
+  "ocr_sha256": "3d51741decb27990d89ed29cef0ba45629adeab00375d5d8517e8e28ec11943a"
+}

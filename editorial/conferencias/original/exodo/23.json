@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-02.pdf",
+      "paginas": [
+        166,
+        172
+      ],
+      "sha256": "4feeb12d779d66f64693a14d1f0db7f939117def668b6a634683ee2c40a78762"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Não receberás a palavra da mentira"
+  },
+  "ultimo": {
+    "versiculo": 33,
+    "trecho": "será para ti hum tropeço."
+  },
+  "recorte_sha256": "72e6b40cb18ef19d8e652304cb9bcc19f3d4ec55a14897d06277e36d16bc9578",
+  "observacao": "Páginas impressas 140–146. Os rodapés (c) e (d) estão na última página. Conferidos os 33 versículos, data marginal, as duas chamadas de 23:31 e o rodapé do anno sabbatico que passa da p. 141 à p. 142.",
+  "ocr_sha256": "a559935e6f01b191ba59c5ed5b17ccb814fa6107e68b27b2a8673995a20a3913"
+}

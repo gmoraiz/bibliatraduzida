@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-02.pdf",
+      "paginas": [
+        154,
+        160
+      ],
+      "sha256": "4feeb12d779d66f64693a14d1f0db7f939117def668b6a634683ee2c40a78762"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Eis-aqui as ordenações de justiça"
+  },
+  "ultimo": {
+    "versiculo": 36,
+    "trecho": "a carne do boi morto será sua."
+  },
+  "recorte_sha256": "bfbfcae6fada41bb16b90075c0091c5ab8597b26664c90c4248c2d2365c53285",
+  "observacao": "Páginas impressas 128–134, compartilhadas com XX e XXII nos extremos. Duas leituras das páginas impressas 128–134. As notas (a) e (b) remetem aos versículos 16 e 24. O versículo 30 tem «rima».",
+  "ocr_sha256": "e245236d53268fc32778f98a30596b8d9411baf250dc8e3b759c15a61922abe5"
+}

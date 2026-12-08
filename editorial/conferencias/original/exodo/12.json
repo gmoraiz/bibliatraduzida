@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-02.pdf",
+      "paginas": [
+        92,
+        102
+      ],
+      "sha256": "4feeb12d779d66f64693a14d1f0db7f939117def668b6a634683ee2c40a78762"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Disse tambem o Senhor a Moysés"
+  },
+  "ultimo": {
+    "versiculo": 51,
+    "trecho": "repartidos em diversas turmas."
+  },
+  "recorte_sha256": "c9fa37bf542a2050d45dd47cfa4cbe9d8a0b5ac17973e4459429f49cae404c4e",
+  "observacao": "Páginas impressas 66–76. A página 102 encerra o capítulo e começa o XIII. A nota de 12:46 termina na página 101. Conferidos os 51 versículos, a data marginal em 12:37 e os cinco rodapés. A nota (b) de 12:22 ocupa as páginas 96 e 97.",
+  "ocr_sha256": "4d1b30319108e608a7a3c0a6a307467afdb14cfe9b090c16e5c31cb869cadbc8"
+}

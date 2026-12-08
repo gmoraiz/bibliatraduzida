@@ -1,6 +1,6 @@
 {
   "num": 17,
-  "sumario": "Murmuração dos israelitas em Rafidim. Faz Deus sair água de um rochedo. Desfeita dos amalecitas.",
+  "sumario": "MURMURAÇÃO DOS ISRAELITAS EM RAFIDIM. FAZ DEUS SAIR ÁGUA DE UM ROCHEDO. DESFEITA DOS AMALECITAS.",
   "versiculos": [
     {
       "n": 1,
@@ -32,8 +32,7 @@
     },
     {
       "n": 8,
-      "texto": "Entretanto Amalec veio a Rafidim a pelejar contra Israel.",
-      "nota": "fn17_1"
+      "texto": "Entretanto Amalec veio a Rafidim a pelejar contra Israel. <sup data-nota=\"fn17_1\">(1)</sup>"
     },
     {
       "n": 9,
@@ -53,12 +52,11 @@
     },
     {
       "n": 13,
-      "texto": "Josué pois fêz fugir a Amalec, e passar ao fio da espada o seu povo."
+      "texto": "Josué pois fêz fugir a Amalec. e passar ao fio da espada o seu povo."
     },
     {
       "n": 14,
-      "texto": "Então disse o Senhor a Moisés: Escreve isto num livro, para servir de monumento, e faze-o ouvir a Josué. Porque eu hei de extinguir a memória de Amalec de debaixo do céu.",
-      "nota": "fn17_2"
+      "texto": "Então disse o Senhor a Moisés: Escreve isto num livro, para servir de monumento, e faze-o ouvir a Josué. Porque eu hei de extinguir a memória de Amalec de debaixo do céu. <sup data-nota=\"fn17_2\">(2)</sup>"
     },
     {
       "n": 15,
@@ -72,11 +70,11 @@
   "notas": {
     "fn17_1": {
       "rotulo": "AMALEC",
-      "texto": "Tribo descendente de Abraão por Amalec (Gén 36,12). Os amalecitas ocupavam o deserto de Faram, isto é, uma parte do deserto de Tih, desde o Uadi el-Arabah a este, até ao Egito pelo oeste, e ao norte até aos arredores do Sinai. Era uma tribo belicosa, capaz de se bater com um exército numeroso. Partilhavam a província do Sinai com os madianitas."
+      "texto": "Tribo descendente de Abraão por Amalec (Gên 36, 12). Os amalecitas ocupavam o deserto de Faram, isto é, uma parte do deserto de Tih, desde o Uadi el-Arabah a este, até ao Egito pelo oeste, e ao norte até aos arredores do Sinai. Era uma tribo belicosa, capaz de se bater com um exército numeroso. Partilhavam a província do Sinai com os madianitas."
     },
     "fn17_2": {
       "rotulo": "ESCREVE ISTO NUM LIVRO",
-      "texto": "No texto, tal como foi pontuado pelos massoretas, está \"no livro\" com o artigo, e não \"num livro\", o que é racional, pois Moisés não teria de escrever um livro só para uma passagem tão curta, bastava escrevê-la no livro em que relatava os demais acontecimentos."
+      "texto": "No texto, tal como foi pontuado pelos massoretas, está “no livro” com o artigo, e não “num livro”, o que é racional, pois Moisés não teria de escrever um livro só para uma passagem tão curta, bastava escrevê-la no livro em que relatava os demais acontecimentos."
     }
   }
 }

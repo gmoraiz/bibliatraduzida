@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-02.pdf",
+      "paginas": [
+        32,
+        37
+      ],
+      "sha256": "4feeb12d779d66f64693a14d1f0db7f939117def668b6a634683ee2c40a78762"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Algum tempo depois"
+  },
+  "ultimo": {
+    "versiculo": 25,
+    "trecho": "e elle os conheceo."
+  },
+  "recorte_sha256": "f23ee2c0e6ddfbac79f7c273a8a2634acecc25c0711c1a81e107084405ab520c",
+  "observacao": "Páginas impressas 6–11. O rodapé (f) termina na página 37. O capítulo III começa na página 38. Conferidos em duas leituras o sumário, 25 versículos, seis rodapés e três datas marginais. Na página 34, a data junto à transição de 2:10 para 2:11 acompanha Moisés adulto. Na nota (e) de 2:18, a fotografia documenta a mancha e «p[ai]» é conjectural, com apoio no próprio versículo.",
+  "ocr_sha256": "1ff183f9c100074eadb6e668c562a999ec92514a50faf584c5c79d3c0e20b167"
+}

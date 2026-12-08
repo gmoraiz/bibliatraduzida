@@ -1,15 +1,14 @@
 {
   "num": 5,
-  "sumario": "Moisés e Aarão se apresentam diante de Faraó. Éste oprime de novos trabalhos os israelitas. Queixas dos israelitas contra Moisés e Aarão.",
+  "sumario": "MOISÉS E AARÃO SE APRESENTAM DIANTE DE FARAÓ. ÉSTE OPRIME DE NOVOS TRABALHOS OS ISRAELITAS. QUEIXAS DOS ISRAELITAS CONTRA MOISÉS E AARÃO.",
   "versiculos": [
     {
       "n": 1,
-      "texto": "Passado isto, Moisés e Aarão foram ter com Faraó e lhe disseram: Eis aqui o que diz o Senhor Deus de Israel: Deixa ir o meu povo, para que êle me sacrifique no deserto.",
-      "nota": "fn5_1"
+      "texto": "Passado isto, Moisés e Aarão foram ter com Faraó e lhe disseram: Eis aqui o que diz o Senhor Deus de Israel: Deixa ir o meu povo, para que êle me sacrifique no deserto. <sup data-nota=\"fn5_1\">(1)</sup>"
     },
     {
       "n": 2,
-      "texto": "Mas Faraó respondeu: Quem é o Senhor, para eu estar obrigado a ouvir a sua voz, e a deixar sair Israel? Eu não conheço esse Senhor, e não deixarei sair Israel."
+      "texto": "Mas Faraó respondeu: Quem é o Senhor, para eu estar obrigado a ouvir a sua voz, e a deixar sair Israel? Eu não conheço êsse Senhor, e não deixarei sair Israel."
     },
     {
       "n": 3,
@@ -29,8 +28,7 @@
     },
     {
       "n": 7,
-      "texto": "Não torneis a dar palha, como antes, a êste povo para fazer tijolo: mas sejam êles mesmos os que a vão buscar.",
-      "nota": "fn5_2"
+      "texto": "Não torneis a dar palha, como antes, a êste povo para fazer tijolo: mas sejam êles mesmos os que a vão buscar. <sup data-nota=\"fn5_2\">(2)</sup>"
     },
     {
       "n": 8,
@@ -38,7 +36,7 @@
     },
     {
       "n": 9,
-      "texto": "Carregai-os de trabalho; e êles que ponham para ali tudo o que se lhes pedir, para que não deem ouvidos a palavras mentirosas."
+      "texto": "Carregai-os de trabalho; e êles que ponham para ali tudo o que se lhes pedir, para que não dêem ouvidos a palavras mentirosas."
     },
     {
       "n": 10,
@@ -66,8 +64,7 @@
     },
     {
       "n": 16,
-      "texto": "A nós já se nos não dá a palha, e ainda assim manda-se que demos o mesmo número de tijolo, que antes. Eis aqui somos açoutados, nós, que somos teus servos, e injustamente é atormentado o teu povo.",
-      "nota": "fn5_3"
+      "texto": "A nós já se nos não dá a palha, e ainda assim manda-se que demos o mesmo número de tijolo, que antes. Eis aqui somos açoutados, nós, que somos teus servos, e injustamente é atormentado o teu povo. <sup data-nota=\"fn5_3\">(3)</sup>"
     },
     {
       "n": 17,
@@ -95,8 +92,7 @@
     },
     {
       "n": 23,
-      "texto": "Pois desde que eu me apresentei a Faraó, para lhe falar em teu nome, êle atormentou o teu povo, e tu não o livraste.",
-      "nota": "fn5_4"
+      "texto": "Pois desde que eu me apresentei a Faraó, para lhe falar em teu nome, êle atormentou o teu povo, e tu não o livraste. <sup data-nota=\"fn5_4\">(4)</sup>"
     }
   ],
   "notas": {
@@ -110,7 +106,7 @@
     },
     "fn5_3": {
       "rotulo": "EIS AQUI SOMOS AÇOUTADOS",
-      "texto": "A bastonada era tão frequente como cruel no Egito, e encontra-se frequentemente insculpida nos monumentos da antiguidade."
+      "texto": "A bastonada era tão freqüente como cruel no Egito, e encontra-se freqüentemente insculpida nos monumentos da antigüidade."
     },
     "fn5_4": {
       "rotulo": "ATORMENTOU O TEU POVO",

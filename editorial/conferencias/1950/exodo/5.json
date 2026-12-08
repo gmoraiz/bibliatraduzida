@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-01.pdf",
+      "paginas": [
+        231,
+        234
+      ],
+      "sha256": "0a44ed6fed04906c105badef0a5fb4515dbfd63276c30badb12e69d48b9cd484"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Passado isto, Moisés e Aarão"
+  },
+  "ultimo": {
+    "versiculo": 23,
+    "trecho": "e tu não o livraste. (4)"
+  },
+  "recorte_sha256": "a4ab8feb34f96998f14c45e77ba98ffd1628905e63d901b35c2631444415a8a8",
+  "observacao": "A página 231 contém também o fim de Êx 4. A página 234 contém também o início de Êx 6. Duas leituras do sumário, dos 23 versículos e das quatro notas. O versículo 18 começa na página 233 e termina na página 234, onde também está o último rodapé de Êx 5.",
+  "ocr_sha256": "d215eeafea7106c6e69ccd4c9dae3d152d912a767ea864dcfb4b661e6e3c34f8"
+}

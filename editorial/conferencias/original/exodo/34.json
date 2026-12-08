@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-02.pdf",
+      "paginas": [
+        236,
+        244
+      ],
+      "sha256": "4feeb12d779d66f64693a14d1f0db7f939117def668b6a634683ee2c40a78762"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Depois disse o Senhor"
+  },
+  "ultimo": {
+    "versiculo": 35,
+    "trecho": "que lhes havia de fallar."
+  },
+  "recorte_sha256": "8be1a1956512da1ae4349b1a571376b86ba9ba2c6910f5faa992ac72dbfdc10c",
+  "observacao": "Páginas impressas 210–218. XXXV começa abaixo da conclusão de XXXIV. Duas leituras dos 35 versículos e das quatro notas. Reunida a nota (a), que continua na página impressa 211.",
+  "ocr_sha256": "7631b110f2a00c796b9e2481946d87db39197468c62605ebc46cdd3230e8b71c"
+}

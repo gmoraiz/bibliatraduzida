@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-02.pdf",
+      "paginas": [
+        83,
+        89
+      ],
+      "sha256": "4feeb12d779d66f64693a14d1f0db7f939117def668b6a634683ee2c40a78762"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Então disse o Senhor a Moysés"
+  },
+  "ultimo": {
+    "versiculo": 29,
+    "trecho": "eu te não verei mais a cara."
+  },
+  "recorte_sha256": "0fb5f41ff8f535b18e4113dc15b88d8e932fee4f69f85731646a3e56dd37af67",
+  "observacao": "Páginas impressas 57–63. A nota (c) termina na página 89 antes do título XI. Duas leituras do sumário, dos 29 versículos e das três notas. A nota de 10:23 continua na página 88. A de 10:29 antecede o capítulo XI na página 89.",
+  "ocr_sha256": "863826b2b9d928794f21babf58006fd222b116c8b9123e9b68f12d8def38e9c2"
+}

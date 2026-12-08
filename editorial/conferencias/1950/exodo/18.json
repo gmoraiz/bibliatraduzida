@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-01.pdf",
+      "paginas": [
+        285,
+        287
+      ],
+      "sha256": "0a44ed6fed04906c105badef0a5fb4515dbfd63276c30badb12e69d48b9cd484"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Ora Jetro, sacerdote de Madian"
+  },
+  "ultimo": {
+    "versiculo": 27,
+    "trecho": "se recolheu para a sua terra."
+  },
+  "recorte_sha256": "bf617324f01b0c14fdfcf24f305b2a4744b5962306ec716a23165e8293e87150",
+  "observacao": "O capítulo começa na página 285 e termina na página 287. Duas leituras dos 27 versículos, do sumário e dos dois rodapés da página 287.",
+  "ocr_sha256": "01e1758777d3a5d2c2b343765214b90517e4482dc6f656f5b3a9ee9430f8d363"
+}

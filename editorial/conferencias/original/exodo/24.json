@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-02.pdf",
+      "paginas": [
+        173,
+        177
+      ],
+      "sha256": "4feeb12d779d66f64693a14d1f0db7f939117def668b6a634683ee2c40a78762"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Disse tambem Deos a Moysés"
+  },
+  "ultimo": {
+    "versiculo": 18,
+    "trecho": "quarenta dias, e quarenta noites."
+  },
+  "recorte_sha256": "585a281ef7e4a4b7ed9af3630408e2e4dc81366cebbd0b254ea620c7b2f11671",
+  "observacao": "Páginas impressas 147–151. A última página contém o rodapé (d) antes de XXV. Duas leituras das pp. 147–151. Mantidos Adab em 24:1 e Nadab em 24:9, os quatro rodapés e a continuação de (c) na p. 150.",
+  "ocr_sha256": "5b81d41ee5739e4b3938250214dfee3abf592310a26720270cd3dde924ee2e91"
+}

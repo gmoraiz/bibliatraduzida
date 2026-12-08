@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-01.pdf",
+      "paginas": [
+        364,
+        367
+      ],
+      "sha256": "0a44ed6fed04906c105badef0a5fb4515dbfd63276c30badb12e69d48b9cd484"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Fêz também Beseleel de púrpura"
+  },
+  "ultimo": {
+    "versiculo": 43,
+    "trecho": "estavam acabadas, os abençoou. (2)"
+  },
+  "recorte_sha256": "e94ed03ab6edc2584ed3562852577a485c0dfebc43680e78fd1aa9e9d725d70b",
+  "observacao": "A página 367 contém também o início de Êx 40. Duas leituras dos 43 versículos e dois rodapés. Mantidos «tinta» em 39:24, «cíngulo» em 39:28 e a inscrição em itálico em 39:29.",
+  "ocr_sha256": "78b1a7099f36c7025c31d59c9e8d0772f96d0812249bcb321dfaea024c2781fb"
+}

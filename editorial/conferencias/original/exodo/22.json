@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-02.pdf",
+      "paginas": [
+        160,
+        166
+      ],
+      "sha256": "4feeb12d779d66f64693a14d1f0db7f939117def668b6a634683ee2c40a78762"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Se alguem furtar hum boi"
+  },
+  "ultimo": {
+    "versiculo": 31,
+    "trecho": "aos cães."
+  },
+  "recorte_sha256": "42afe6fd64bb448010175239b17f64f1ee961b6750b1c27d93466ec5ba7acf93",
+  "observacao": "Páginas impressas 134–140. Na p. 140 o rodapé (a) pertence ao capítulo XXIII. Duas leituras das páginas impressas 134–140 e três rodapés. A chamada de 22:8 antecede «a presentar-se» e o rótulo imprime «Apresentar-se».",
+  "ocr_sha256": "bd2356dfae13203122f5a4ca0259f6e3374309bcc02bc4b04ed1a50fb2049bac"
+}

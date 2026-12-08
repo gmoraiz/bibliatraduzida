@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-02.pdf",
+      "paginas": [
+        63,
+        69
+      ],
+      "sha256": "4feeb12d779d66f64693a14d1f0db7f939117def668b6a634683ee2c40a78762"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Então disse o Senhor a Moysés"
+  },
+  "ultimo": {
+    "versiculo": 25,
+    "trecho": "o rio com esta praga."
+  },
+  "recorte_sha256": "adfa1bd1c810fff90f9dacd2f3776daf91090693c442eefe61001661e94a3fd5",
+  "observacao": "Páginas impressas 37–43. Na página 69 o fim de VII precede o título de VIII. Duas leituras dos 25 versículos e quatro rodapés. As notas (a) e (b) continuam nas páginas 65 e 66. A nota (d) precede o texto do versículo 22.",
+  "ocr_sha256": "b0afa45a0649aea26df57468ccfcbf3f579c93104675bfaeac79c89ff573fe80"
+}

@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-01.pdf",
+      "paginas": [
+        228,
+        231
+      ],
+      "sha256": "0a44ed6fed04906c105badef0a5fb4515dbfd63276c30badb12e69d48b9cd484"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Moisés respondeu a Deus"
+  },
+  "ultimo": {
+    "versiculo": 31,
+    "trecho": "e prostrados por terra o adoraram,"
+  },
+  "recorte_sha256": "d0e9e930de21232173a499cc2ef969b45128fa31aca7f47f8e0490266fce9e11",
+  "observacao": "A página 228 contém também o fim de Êx 3. A página 231 contém também o início de Êx 5. Duas leituras do sumário, dos 31 versículos e dos três rodapés. Tanto 4:25 como o rodapé (3) atravessam uma mudança de página. O impresso encerra 4:31 com vírgula.",
+  "ocr_sha256": "999b51d98e93ec547b4daeb85529b5b21d99e67d56805b3c86409c8709f3fdae"
+}

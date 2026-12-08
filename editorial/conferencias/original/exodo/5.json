@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-02.pdf",
+      "paginas": [
+        51,
+        55
+      ],
+      "sha256": "4feeb12d779d66f64693a14d1f0db7f939117def668b6a634683ee2c40a78762"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Passado isto, Moysés, e Arão"
+  },
+  "ultimo": {
+    "versiculo": 23,
+    "trecho": "e tu não o livraste."
+  },
+  "recorte_sha256": "77a25d6baa9d5591c851c2981440957a843a2ca1d24ae5c472ecc8f15de35a4d",
+  "observacao": "Páginas impressas 25–29. O capítulo VI começa na página seguinte. Duas leituras dos 23 versículos e do rodapé sobre o tijolo na página 52. A chamada (a) precede «para fazer tijolo» em 5:7.",
+  "ocr_sha256": "76c48e356adcd971d64eb2747cc6127d768e4e767532b232c8c30da617ad877a"
+}

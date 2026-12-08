@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-01.pdf",
+      "paginas": [
+        316,
+        319
+      ],
+      "sha256": "0a44ed6fed04906c105badef0a5fb4515dbfd63276c30badb12e69d48b9cd484"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Farás também um altar de pau de cetim"
+  },
+  "ultimo": {
+    "versiculo": 21,
+    "trecho": "entre os filhos de Israel."
+  },
+  "recorte_sha256": "889bef9fdcd8583e3e06ab1d54aa0b0312d0aa4388aa27552d62190b9a1ac1b4",
+  "observacao": "A página 316 contém também o fim de Êx 26. A página 319 contém também o início de Êx 28. O cabeçalho da página 319 só identifica o capítulo 28. As primeiras linhas concluem 27:21. Conferidos os 21 versículos e três rodapés, inclusive a nota do altar que passa da página 316 para a 317.",
+  "ocr_sha256": "09bb82e067648d5c088f1467724e55ff9042f30447d00ab79f539a014083f9a1"
+}

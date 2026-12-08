@@ -5,7 +5,7 @@ Em 7 de dezembro de 2026, o catálogo e os índices de 1950 previam 1.334 capít
 | Edição | PDFs de capítulo presentes | PDFs a recortar | PDFs com OCR a fazer | Capítulos com JSON |
 | --- | ---: | ---: | ---: | ---: |
 | 1950 | 1.334 | 0 | 500 | 834 |
-| Original | 1.334 | 0 | 655 | 679 |
+| Original | 1.334 | 0 | 615 | 719 |
 
 Os 27 livros do Novo Testamento têm 260 capítulos com transcrição e ficha de conferência em cada edição portuguesa. As leituras conjecturais permanecem identificadas nas respectivas fichas e nos cartões de cada livro. [Fichas de 1950](conferencias/1950/) · [Fichas da original](conferencias/original/)
 
@@ -16,6 +16,8 @@ No Apocalipse em inglês e latim, os 405 versículos de cada edição foram cote
 Em 6 de dezembro, Eclesiástico ficou completo nas duas edições portuguesas. Cada uma tem 51 capítulos com PDF, transcrição e ficha de conferência, além da introdução com o respectivo fac-símile. Na original, uma letra de 11:23 foi restituída entre colchetes. A fotografia da linha está no rodapé. [OCR de 1950](pendencias/1950-eclesiastico-livro-ocr.md) · [Recortes da original](pendencias/original-eclesiastico-livro-recortes.md) · [OCR da original](pendencias/original-eclesiastico-livro-ocr.md) · [Leitura de 11:23](pendencias/original-eclesiastico-11-23-letra.md)
 
 Os 51 capítulos de Eclesiástico em inglês e em latim foram comparados com os textos do Wikisource. Em 51:38, a edição inglesa terminava com dois rótulos de navegação incorporados ao versículo. Em 19:17, a edição latina omitia a oração “Corripe proximum antequam commineris,”. Ambas as passagens foram corrigidas. [Douay-Rheims, capítulo 51](https://en.wikisource.org/wiki/Bible_(Douay-Rheims,_Challoner)/Ecclesiasticus#Chapter_51) · [Vulgata, capítulo 19](https://la.wikisource.org/wiki/Vulgata_Clementina/Liber_Ecclesiasticus#Caput_19)
+
+Êxodo tem 40 capítulos e 1.211 versículos em cada edição. O cotejo abrange a introdução e os 175 rodapés de 1950, a prefação e os 128 rodapés da original. Duas fotografias documentam letras encobertas nos exemplares. [Revisão das quatro edições e fotografias](pendencias/original-exodo-livro-ocr.md)
 
 Levítico tem 27 capítulos e 858 versículos em cada uma das quatro edições. A revisão conferiu os 133 rodapés de 1950 e os 143 da original, além da introdução e da prefação. [Resultado do cotejo e fontes](pendencias/original-levitico-livro-ocr.md)
 
@@ -52,7 +54,7 @@ Na original, a liberação é por capítulo. Com o recorte e o OCR integral de 1
 | Livro | 1950 · capítulos com PDF e sem JSON | Original · capítulos com PDF e sem JSON |
 | --- | --- | --- |
 | Gênesis | — | [1–50](pendencias/original-genesis-livro-ocr.md) |
-| Êxodo | — | [1–40](pendencias/original-exodo-livro-ocr.md) |
+| Êxodo | [Concluído](conferencias/1950/exodo/) | [Concluído](pendencias/original-exodo-livro-ocr.md) |
 | Levítico | [Concluído](conferencias/1950/levitico/) | [Concluído](pendencias/original-levitico-livro-ocr.md) |
 | Números | [Concluído](pendencias/1950-numeros-livro-vinculos-de-notas.md) | [Concluído](pendencias/original-numeros-livro-ocr.md) |
 | Deuteronômio | — | [1–34](pendencias/original-deuteronomio-livro-ocr.md) |

@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-02.pdf",
+      "paginas": [
+        230,
+        235
+      ],
+      "sha256": "4feeb12d779d66f64693a14d1f0db7f939117def668b6a634683ee2c40a78762"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Depois fallou o Senhor"
+  },
+  "ultimo": {
+    "versiculo": 23,
+    "trecho": "ver o meu rosto."
+  },
+  "recorte_sha256": "cb72f1d1e61321b8c50b800bc290520ad7d4b56c6bce9ee3f1d2c9018fa6b408",
+  "observacao": "Páginas impressas 204–209. O rodapé (f) termina na página 209. Duas leituras dos 23 versículos e seis notas. Em 33:7, a segunda chamada é (b) e seu rodapé tem o rótulo (c), que reaparece na página 206 para a nota de 33:11.",
+  "ocr_sha256": "b0e912515dd92ec24aa3cf5145e5d7dd2eb15241c628573d7f5aeaa009e75252"
+}

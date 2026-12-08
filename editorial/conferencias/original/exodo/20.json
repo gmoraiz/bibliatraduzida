@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-02.pdf",
+      "paginas": [
+        147,
+        154
+      ],
+      "sha256": "4feeb12d779d66f64693a14d1f0db7f939117def668b6a634683ee2c40a78762"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Depois fallou o Senhor nestes termos."
+  },
+  "ultimo": {
+    "versiculo": 26,
+    "trecho": "a tua torpeza."
+  },
+  "recorte_sha256": "93e9b4f880587e47649358ab4b3963f8c996f08d8b00f9450cef971f20fdf157",
+  "observacao": "Páginas impressas 121–128. O último rodapé chega à página 128 antes de XXI. Duas leituras das páginas impressas 121–128. Registradas as duas chamadas de 20:4 e as continuações das notas (a), (d), (e) e (f), inclusive a nota (d) até a página 124.",
+  "ocr_sha256": "b98bc00909be3df39e6e0298de23afa8a5c072c25f9262db3ddf8c9e456d00c5"
+}

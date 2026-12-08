@@ -1,6 +1,6 @@
 {
   "num": 12,
-  "sumario": "Cerimónia da primeira Páscoa. Décima praga, a morte dos primogénitos dos egípcios. Saída dos israelitas fora do Egito. Preceitos acêrca da Páscoa.",
+  "sumario": "CERIMÔNIA DA PRIMEIRA PÁSCOA. DÉCIMA PRAGA, A MORTE DOS PRIMOGÊNITOS DOS EGÍPCIOS. SAÍDA DOS ISRAELITAS FORA DO EGITO. PRECEITOS ACÊRCA DA PÁSCOA.",
   "versiculos": [
     {
       "n": 1,
@@ -32,12 +32,11 @@
     },
     {
       "n": 8,
-      "texto": "E esta mesma noite comerão êles a carne do cordeiro assada no fogo, e pães asmos com leitugas bravas.",
-      "nota": "fn12_1"
+      "texto": "E esta mesma noite comerão êles a carne do cordeiro assada no fogo, e pães asmos com leitugas bravas. <sup data-nota=\"fn12_1\">(1)</sup>"
     },
     {
       "n": 9,
-      "texto": "Não comereis nada dêle, que seja cru, ou cozido em água, mas somente assado no fogo. Comer-lhe-eis a cabeça com os pés, e com os intestinos."
+      "texto": "Não comereis nada dêle, que seja cru, ou cozido em água, mas sòmente assado no fogo. Comer-lhe-eis a cabeça com os pés, e com os intestinos."
     },
     {
       "n": 10,
@@ -45,11 +44,11 @@
     },
     {
       "n": 11,
-      "texto": "Eis-aqui porém como o háveis de comer. Cingireis os vossos rins, e tereis sapatos nos pés, e bordões nas mãos, e comereis à pressa: Porque esta é a Páscoa, isto é, a passagem do Senhor."
+      "texto": "Eis-aqui porém como o haveis de comer. Cingireis os vossos rins, e tereis sapatos nos pés, e bordões nas mãos, e comereis à pressa: Porque esta é a Páscoa, isto é, a passagem do Senhor."
     },
     {
       "n": 12,
-      "texto": "E aquela noite passarei eu pelo Egito, e matarei na terra do Egito todos os primogénitos, desde os homens até os animais: E eu exercitarei os meus juízos sôbre todos os deuses, eu, que sou o Senhor."
+      "texto": "E aquela noite passarei eu pelo Egito, e matarei na terra do Egito todos os primogênitos, desde os homens até os animais: E eu exercitarei os meus juízos sôbre todos os deuses, eu, que sou o Senhor."
     },
     {
       "n": 13,
@@ -57,8 +56,7 @@
     },
     {
       "n": 14,
-      "texto": "Êsse dia ser-vos-á um monumento: e vós o celebrareis de geração em geração com um culto perpétuo, como uma festa solene à honra do Senhor.",
-      "nota": "fn12_2"
+      "texto": "Êsse dia ser-vos-á um monumento: e vós o celebrareis de geração em geração com um culto perpétuo, como uma festa solene à honra do Senhor. <sup data-nota=\"fn12_2\">(2)</sup>"
     },
     {
       "n": 15,
@@ -102,7 +100,7 @@
     },
     {
       "n": 25,
-      "texto": "Depois que vós tiverdes entrado na terra, que o Senhor vos há de dar, como prometeu, observareis estas mesmas cerimónias."
+      "texto": "Depois que vós tiverdes entrado na terra, que o Senhor vos há de dar, como prometeu, observareis estas mesmas cerimônias."
     },
     {
       "n": 26,
@@ -118,8 +116,7 @@
     },
     {
       "n": 29,
-      "texto": "Pelo meio da noite feriu o Senhor todos os primogénitos do Egito, desde o primogénito de Faraó, que estava assentado no seu trono, até o primogénito da escrava cativa que estava em prisão, e até o primogénito de todos os animais.",
-      "nota": "fn12_3"
+      "texto": "Pelo meio da noite feriu o Senhor todos os primogênitos do Egito, desde o primogênito de Faraó, que estava assentado no seu trono, até o primogênito da escrava cativa que estava em prisão, e até o primogênito de todos os animais <sup data-nota=\"fn12_3\">(3)</sup>"
     },
     {
       "n": 30,
@@ -151,8 +148,7 @@
     },
     {
       "n": 37,
-      "texto": "Partiram pois os filhos de Israel de Ramessés, e vieram a Socote, sendo perto de seiscentos mil homens de pé, afora os meninos.",
-      "nota": "fn12_4"
+      "texto": "Partiram pois os filhos de Israel de Ramessés, e vieram a Socote, sendo perto de seiscentos mil homens de pé, afora os meninos. <sup data-nota=\"fn12_4\">(4)</sup>"
     },
     {
       "n": 38,
@@ -214,19 +210,19 @@
   "notas": {
     "fn12_1": {
       "rotulo": "PÃES ASMOS",
-      "texto": "Era assim que se devia comemorar a partida rápida dos hebreus naquela noite. As leitugas bravas; as ervas amargas, que simbolizavam as agruras do exílio."
+      "texto": "Era assim que se devia comemorar a partida rápida dos hebreus naquela noite.<br>AS LEITUGAS BRAVAS; as ervas amargas, que simbolizavam as agruras do exílio."
     },
     "fn12_2": {
       "rotulo": "UM CULTO PERPÉTUO",
       "texto": "E assim sucedeu, porque se a Páscoa dos hebreus cessou, a Páscoa cristã, de que a primeira era a figura, durará até à consumação dos séculos."
     },
     "fn12_3": {
-      "rotulo": "FERIU O SENHOR TODOS OS PRIMOGÉNITOS",
-      "texto": "Foi a décima e última praga. Não há fato algum análogo na história do Egito. Refere o texto que entre as vítimas contava-se o filho do Faraó. No museu de Berlim guarda-se um monumento egípcio, onde se faz menção dum filho de Meneftá, que foi morto. É uma estátua colossal de Meneftá, o Faraó do Êxodo, tendo ao lado seu filho, ornado com insígnias reais, o que mostra estar associado ao poder, e que se chamava Meneftá, como o pai. O Faraó de Moisés teve por sucessor seu filho segundo, chamado Set, e por conseguinte aquêle era o primogénito, vitimado pela décima praga, pois sentava-se no trono de seu pai. Ex 11, 6 e a êle se refere o v. 23 e o c. 4 do mesmo livro, como o prova Lauth, Aus altagyptischer Zeit. Pharao. Moses und Exodus, na Allgemeine Zeitung, 25 Julho 1875."
+      "rotulo": "FERIU O SENHOR TODOS OS PRIMOGÊNITOS",
+      "texto": "Foi a décima e última praga. Não há fato algum análogo na história do Egito. Refere o texto que entre as vítimas contava-se o filho do Faraó. No museu de Berlim guarda-se um monumento egípcio, onde se faz menção dum filho de Meneftá, que foi morto. E’ uma estátua colossal de Meneftá, o Faraó do Êxodo, tendo ao lado seu filho, ornado com insígnias reais, o que mostra estar associado ao poder, e que se chamava Meneftá, como o pai. O Faraó de Moisés teve por sucessor seu filho segundo, chamado Set, e por conseguinte aquêle era o primogênito, vitimado pela décima praga, pois sentava-se no trono de seu pai. Ex 11, 5 e a êle se refere o v. 23 e o c. 4 do mesmo livro, como o prova Lauth, Aus altagyptischer Zeit. Pharao. Moses und Exodus, na Allegemeine Zeitung, 25 julho 1875. Estas dez pragas do Egito foram reunidas nestes versos mnemônicos:<br>Prima rubens unda, ranarum plaga secunda<br>Inde culex tristis, post musca nocentior istis,<br>Quinta precus stravit, anthraces sexta creavit,<br>Post sequitur grando, post bruchus dente nefando<br>Nona tegit solem, primam necat ultima prolem.<br>(Salianus, Annalis Ecclesiasticis Veteris Testamenti, pág. 90)"
     },
     "fn12_4": {
       "rotulo": "PARTIRAM POIS OS FILHOS DE ISRAEL",
-      "texto": "Começa Moisés descrevendo a marcha dos hebreus. A partida foi de Ramessés, situada na vizinhança de Fiton, arsenal e praça forte de Gessen, ponto regularmente central, pouco afastado do deserto, para onde se dirigiam. Têm sido os progressos da Egiptologia que têm auxiliado os eruditos na investigação da marcha de Moisés. O primeiro foi o jesuíta padre Sicard, natural de Aubagne, falecido no Egito, vítima da sua dedicação pelos pestíferos, em 1726, autor de trabalhos importantes sôbre o Egito. A sua opinião hoje está posta de parte, porque investigações posteriores aclararam pontos que o ilustre missionário, apesar da sua erudição e boa vontade, não conseguiu averiguar. Socote é o nome civil de Fiton, indicando os arredores da cidade, porque a multidão não podia acampar dentro dos muros. Neville é que localizou esta região em Tell-el-Maskhuta."
+      "texto": "Começa Moisés descrevendo a marcha dos hebreus. A partida foi de Ramessés, situada na vizinhança de Fiton, arsenal e praça forte de Gessen, ponto regularmente central, pouco afastado do deserto, para onde se dirigiam. Têm sido os progressos da Egiptologia que têm auxiliado os eruditos na investigação da marcha de Moisés. O primeiro foi o jesuíta padre Sicard, natural de Aubagne, falecido no Egito, vítima da sua dedicação pelos pestíferos, em 1726, autor de trabalhos importantes sôbre o Egito. A sua opinião hoje está posta de parte, porque investigações posteriores aclararam pontos que o ilustre missionário, apesar da sua erudição e boa vontade, não conseguiu averiguar. Socote é o nome civil de Fiton, indicando os arredores da cidade, porque a multidão não podia acampar dentro dos muros. Neville é que localizou esta região em Tell-el-Maskkuta."
     }
   }
 }

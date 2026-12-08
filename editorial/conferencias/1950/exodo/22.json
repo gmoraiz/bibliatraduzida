@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-01.pdf",
+      "paginas": [
+        298,
+        301
+      ],
+      "sha256": "0a44ed6fed04906c105badef0a5fb4515dbfd63276c30badb12e69d48b9cd484"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Se alguém furtar um boi"
+  },
+  "ultimo": {
+    "versiculo": 31,
+    "trecho": "mas deitá-la-eis aos cães."
+  },
+  "recorte_sha256": "c3ca9aa740f26f6882c985f76bb06516239c2af1e06c4560319c82054edbab94",
+  "observacao": "A página 298 contém também o fim de Êx 21. A página 301 contém também o início de Êx 23. Duas leituras dos 31 versículos e três rodapés, inclusive a chamada sem ponto no fim de 22:1.",
+  "ocr_sha256": "4a4a403f57dacc7f11121120ead422a36d9a23df5addfec2b0d9b6650833e189"
+}

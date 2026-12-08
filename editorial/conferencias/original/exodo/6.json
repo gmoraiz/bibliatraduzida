@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-02.pdf",
+      "paginas": [
+        56,
+        62
+      ],
+      "sha256": "4feeb12d779d66f64693a14d1f0db7f939117def668b6a634683ee2c40a78762"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "O Senhor disse a Moysés"
+  },
+  "ultimo": {
+    "versiculo": 30,
+    "trecho": "como logo me ouvirá Faraó?"
+  },
+  "recorte_sha256": "2f0ef0ab9c7c48a0e95145fe7170594cee9494a09d46f9d96155a07e3df2d895",
+  "observacao": "Páginas impressas 30–36. O capítulo VII começa na página seguinte. Sumário, 30 versículos e três notas cotejados em duas leituras. O rodapé (a) atravessa as páginas 56–58 e o (b) as páginas 58–59. Em 6:14 o exemplar traz apenas Effron e Carmi.",
+  "ocr_sha256": "ef3a7a0335b53f6975e7ff5e7431b077f47f53601b7e9ce5d0d645767b8bdbc9"
+}

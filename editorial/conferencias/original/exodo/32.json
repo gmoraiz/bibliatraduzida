@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-02.pdf",
+      "paginas": [
+        222,
+        229
+      ],
+      "sha256": "4feeb12d779d66f64693a14d1f0db7f939117def668b6a634683ee2c40a78762"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Mas o Povo vendo"
+  },
+  "ultimo": {
+    "versiculo": 35,
+    "trecho": "que Arão lhe tinha feito."
+  },
+  "recorte_sha256": "eb15ef3be1d9a5da49d8aa444c593ee16fc649c9691ba217beda4d905db5bc5c",
+  "observacao": "Páginas impressas 196–203. O último rodapé, (d), termina na página 203. Duas leituras dos 35 versículos, data marginal e quatro notas. A nota (c) continua na página impressa 202.",
+  "ocr_sha256": "fab3706607ae7c792d9b015cde19e2c92e0f6078e5288b9883eb88dc68c2a925"
+}

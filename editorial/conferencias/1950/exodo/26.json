@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-01.pdf",
+      "paginas": [
+        313,
+        316
+      ],
+      "sha256": "0a44ed6fed04906c105badef0a5fb4515dbfd63276c30badb12e69d48b9cd484"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "O tabernáculo fá-los-ás assim."
+  },
+  "ultimo": {
+    "versiculo": 37,
+    "trecho": "e as bases de metal."
+  },
+  "recorte_sha256": "318705383d069c8ccc8df8b66ec2ba5bf66dfe0ce06490a1b250b456d54b9fde",
+  "observacao": "A página 316 contém também o início de Êx 27. Conferidos os 37 versículos e a nota (1) na p. 313. O início traz «fá-los-ás».",
+  "ocr_sha256": "56afb6aab00435552190ea31710c38149de991095b52147b5132d0e00755a4d4"
+}

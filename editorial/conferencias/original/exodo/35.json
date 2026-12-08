@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-02.pdf",
+      "paginas": [
+        244,
+        249
+      ],
+      "sha256": "4feeb12d779d66f64693a14d1f0db7f939117def668b6a634683ee2c40a78762"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Moysés pois tendo ajuntado"
+  },
+  "ultimo": {
+    "versiculo": 35,
+    "trecho": "o que poderem inventar de novo."
+  },
+  "recorte_sha256": "a52e89b8980354042af4863c1331f3f278b6f070a9656edfc3e4439c8ebb2503",
+  "observacao": "Páginas impressas 218–223. Completam-se 35:35 e o sumário de XXXVI na página 223. Conferidos em duas leituras o título, o sumário, a sequência dos versículos, as quebras de página e o final do capítulo.",
+  "ocr_sha256": "95e741fc619c505c745e4368e7709259c3e213a4bdc6751b050aea83b5c3be0b"
+}

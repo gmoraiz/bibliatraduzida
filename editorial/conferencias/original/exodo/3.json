@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-02.pdf",
+      "paginas": [
+        38,
+        43
+      ],
+      "sha256": "4feeb12d779d66f64693a14d1f0db7f939117def668b6a634683ee2c40a78762"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Entretanto Moysés apascentava"
+  },
+  "ultimo": {
+    "versiculo": 22,
+    "trecho": "deixareis despojados os Egypcios."
+  },
+  "recorte_sha256": "6fa633776c4f144e2715efc90992dd7ea7a6dad07a142575b409d15f3061682f",
+  "observacao": "Páginas impressas 12–17. A última página conclui 3:22. O capítulo IV abre na página 44. Em duas leituras conferiram-se o sumário, os 22 versículos, a data marginal e os rodapés (a) e (b). A citação latina começa na página 38, e o comentário continua na página 39.",
+  "ocr_sha256": "23b903792cd29346e906d3c47d676c881129b354c43d3894018390ef25d29528"
+}

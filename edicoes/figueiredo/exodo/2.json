@@ -1,11 +1,10 @@
 {
   "num": 2,
-  "sumario": "Nascimento, e educação de Moisés. Serviços que faz a seus irmãos. Sua fugida para Madian. Seu casamento com Séfora. Clamor dos israelitas ao Senhor.",
+  "sumario": "NASCIMENTO, E EDUCAÇÃO DE MOISÉS. SERVIÇOS QUE FAZ A SEUS IRMÃOS. SUA FUGIDA PARA MADIAN. SEU CASAMENTO COM SÉFORA. CLAMOR DOS ISRAELITAS AO SENHOR.",
   "versiculos": [
     {
       "n": 1,
-      "texto": "Algum tempo depois um homem da tribo de Levi casou com uma mulher da sua estirpe.",
-      "nota": "fn2_1"
+      "texto": "Algum tempo depois um homem da tribo de Levi casou com uma mulher da sua estirpe. <sup data-nota=\"fn2_1\">(1)</sup>"
     },
     {
       "n": 2,
@@ -21,16 +20,15 @@
     },
     {
       "n": 5,
-      "texto": "Neste tempo veio a filha do Faraó banhar-se no rio, acompanhada das suas damas, que caminhavam ao longo da borda da água. E como desse com os olhos no cestinho entre as canas, mandou a uma delas que lho trouxesse.",
-      "nota": "fn2_2"
+      "texto": "Neste tempo veio a filha do Faraó banhar-se no rio, acompanhada das suas damas, que caminhavam ao longo da borda da água. E como desse com os olhos no cestinho entre as canas, mandou a uma delas que lho trouxesse. <sup data-nota=\"fn2_2\">(2)</sup>"
     },
     {
       "n": 6,
-      "texto": "Trazido que foi, abriu-o, e achou dentro um menino chorando. Do que compadecida disse: Este é algum dos meninos dos hebreus."
+      "texto": "Trazido que foi, abriu-o, e achou dentro um menino chorando. Do que compadecida disse: Êste é algum dos meninos dos hebreus."
     },
     {
       "n": 7,
-      "texto": "Então chegando-se a irmã do menino, disse para a princesa: É vossa alteza servida, que eu vá buscar alguma mulher dos hebreus, que crie êste menino?"
+      "texto": "Então chegando-se a irmã do menino, disse para a princesa: E’ vossa alteza servida, que eu vá buscar alguma mulher dos hebreus, que crie êste menino?"
     },
     {
       "n": 8,
@@ -38,13 +36,11 @@
     },
     {
       "n": 9,
-      "texto": "A filha de Faraó lhe falou, e disse: Toma êste menino, e cria-mo, que eu te pagarei êste trabalho. Tomou a mãe o menino, criou-o e depois de grande tornou-o a dar à filha de Faraó,",
-      "nota": "fn2_3"
+      "texto": "A filha de Faraó lhe falou, e disse: Toma êste menino, e cria-mo, que eu te pagarei êste trabalho. Tomou a mãe o menino, criou-o e depois de grande tornou-o a dar à filha de Faraó, <sup data-nota=\"fn2_3\">(3)</sup>"
     },
     {
       "n": 10,
-      "texto": "a qual o adotou por seu filho, e lhe pôs o nome de Moisés, dizendo: Porque eu o tirei da água.",
-      "nota": "fn2_4"
+      "texto": "a qual o adotou por seu filho, e lhe pôs o nome de Moisés, dizendo: Porque eu o tirei da água. <sup data-nota=\"fn2_4\">(4)</sup>"
     },
     {
       "n": 11,
@@ -64,8 +60,7 @@
     },
     {
       "n": 15,
-      "texto": "Faraó tendo notícia do caso, procurava matar a Moisés; mas êste, fugindo de diante dêle, se retirou para a terra de Madian, e se assentou junto a um poço.",
-      "nota": "fn2_5"
+      "texto": "Faraó tendo notícia do caso, procurava matar a Moisés; mas êste, fugindo de diante dêle, se retirou para a terra de Madian, e se assentou junto a um poço. <sup data-nota=\"fn2_5\">(5)</sup>"
     },
     {
       "n": 16,
@@ -77,7 +72,7 @@
     },
     {
       "n": 18,
-      "texto": "Quando elas voltaram para casa de Raguel seu pai, disse-lhe êste: Por que viestes vós mais cedo do costumado?"
+      "texto": "Quando elas voltaram para casa de Raguel seu pai, disse-lhe êste: Por que viestes vós mais cêdo do costumado?"
     },
     {
       "n": 19,
@@ -115,7 +110,7 @@
     },
     "fn2_2": {
       "rotulo": "A FILHA DE FARAÓ",
-      "texto": "A tradição judaica conservou-lhe o nome Termoutis, provàvelmente filha de Seti 1.°, pai de Ramsés 2.°. Os monumentos egípcios mencionam uma mulher de Ramsés chamada Termut. Será a mesma? Entendem alguns críticos que sim, baseando-se no costume egípcio de casarem os irmãos com as irmãs, para que se conservasse o sangue divino na família real. A BANHAR-SE NO RIO — Uso muito comum no Egito. NO CESTINHO — No hebreu está tebah, que corresponde ao têrmo egípcio tba que significa cofre ou berço. Há neste livro e nos restantes do Pentateuco muitas palavras semelhantes às egípcias, e que nos mostram como o autor conhecia as duas línguas."
+      "texto": "A tradição judaica conservou-lhe o nome Termoutis, provàvelmente filha de Seti 1.°. pai de Ramsés 2.°. Os monumentos egípcios mencionam uma mulher de Ramsés chamada Termut. Será a mesma? Entendem alguns críticos que sim, baseando-se no costume egípcio de casarem os irmãos com as irmãs, para que se conservasse o sangue divino na família real.\n\nA BANHAR-SE NO RIO — Uso muito comum no Egito.\n\nNO CESTINHO — No hebreu está tebah, que corresponde ao têrmo egípcio tba que significa cofre ou berço. Há neste livro e nos restantes do Pentateuco muitas palavras semelhantes às egípcias, e que nos mostram como o autor conhecia as duas línguas."
     },
     "fn2_3": {
       "rotulo": "TOMA ÊSTE MENINO",
@@ -127,7 +122,7 @@
     },
     "fn2_5": {
       "rotulo": "E SE RETIROU PARA MADIAN",
-      "texto": "Retirou-se para êste país porque nêle não tinha que recear o Faraó, e ao mesmo tempo por meio das caravanas que faziam o comércio entre a Ásia e o Egito, ali podia ter conhecimento de tudo quanto se passava no vale do Nilo."
+      "texto": "Retirou-se para êste país porque nêle não tinha que recear o Faraó, e ao mesmo tempo por meio das caravanàs que faziam o comércio entre a Ásia e o Egito, ali podia ter conhecimento de tudo quanto se passava no vale do Nilo."
     }
   }
 }

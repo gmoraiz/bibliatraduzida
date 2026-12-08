@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-02.pdf",
+      "paginas": [
+        135,
+        141
+      ],
+      "sha256": "4feeb12d779d66f64693a14d1f0db7f939117def668b6a634683ee2c40a78762"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Ora Jethro, Sacerdote de Madian"
+  },
+  "ultimo": {
+    "versiculo": 27,
+    "trecho": "se recolheo para a sua terra."
+  },
+  "recorte_sha256": "709605d2a421e99aa461b9d2f287aabd5412d6deeb17d219e538808183bbcc23",
+  "observacao": "Páginas impressas 109–115. Os dois extremos são páginas compartilhadas. Duas leituras das páginas impressas 109–115. O versículo na posição 21 leva o número 31 e contém a chamada (a).",
+  "ocr_sha256": "b4eb8a7189faee94ca2a1e1d4169dffadb3291ec05500b356a2b920b84172951"
+}

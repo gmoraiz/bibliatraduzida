@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-01.pdf",
+      "paginas": [
+        243,
+        247
+      ],
+      "sha256": "0a44ed6fed04906c105badef0a5fb4515dbfd63276c30badb12e69d48b9cd484"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Tornou o Senhor a dizer a Moisés"
+  },
+  "ultimo": {
+    "versiculo": 32,
+    "trecho": "não quis êle deixar ir o povo."
+  },
+  "recorte_sha256": "0ba0b4020b9055698a392ac832d770aa415d0af7c13f6948fd41acf278750f6d",
+  "observacao": "A página 243 contém também o fim de Êx 7. Duas leituras dos 32 versículos e de oito notas, incluindo a nota (2), que continua na página 244. Restituído «Deus» em 8:17, na página 245.",
+  "ocr_sha256": "0ba1807e742bf805e4b7533ab745fc61c33fa3c6aadcd1a6d8bf90ade8779e66"
+}

@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-02.pdf",
+      "paginas": [
+        265,
+        271
+      ],
+      "sha256": "4feeb12d779d66f64693a14d1f0db7f939117def668b6a634683ee2c40a78762"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Fez tambem Beseleel de purpura"
+  },
+  "ultimo": {
+    "versiculo": 43,
+    "trecho": "estavão acabadas, os abençoou."
+  },
+  "recorte_sha256": "901f7f500ee188d09dfc33475aff8f1922242a7c878b23a9f6077d10cd5d7ba2",
+  "observacao": "Páginas impressas 239–245. XL começa na página 246. Conferidos em duas leituras o título, o sumário, a sequência dos versículos, as quebras de página e o final do capítulo.",
+  "ocr_sha256": "3916c15bbf57cf6a1e09d0e9a5715e9605685b04b78f44f7405e4861254b0ca1"
+}

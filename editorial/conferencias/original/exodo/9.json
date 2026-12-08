@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-02.pdf",
+      "paginas": [
+        76,
+        82
+      ],
+      "sha256": "4feeb12d779d66f64693a14d1f0db7f939117def668b6a634683ee2c40a78762"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Disse o Senhor a Moysés"
+  },
+  "ultimo": {
+    "versiculo": 35,
+    "trecho": "Deos por meio de Moysés."
+  },
+  "recorte_sha256": "9b7a6a196cc836921baa11d5773f8d273dc5ab784e3e27afc196755e0952d31a",
+  "observacao": "Páginas impressas 50–56. Na página 76 o título IX sucede a 8:32. O capítulo X começa na página 83. Conferidos os 35 versículos e os dois rodapés, inclusive a continuação da nota (a) na página física 80.",
+  "ocr_sha256": "3b54ae389667bec6e000f1184c350fb809df13ced4f718593003a17b82bd867a"
+}

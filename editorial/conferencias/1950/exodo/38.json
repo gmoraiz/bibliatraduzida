@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-01.pdf",
+      "paginas": [
+        360,
+        363
+      ],
+      "sha256": "0a44ed6fed04906c105badef0a5fb4515dbfd63276c30badb12e69d48b9cd484"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Fêz também Beseleel o altar"
+  },
+  "ultimo": {
+    "versiculo": 31,
+    "trecho": "ao redor do tabernáculo, e do átrio."
+  },
+  "recorte_sha256": "844c30f6192a088839c0528e40c5e3d387b123c0d997bd5412f72833e3eaed82",
+  "observacao": "A página 360 contém também o fim de Êx 37. Duas leituras dos 31 versículos e quatro notas. Conferidos os pesos, valores e a grafia nas páginas 362–363.",
+  "ocr_sha256": "46a244a12f11b48a9652b06ae3113ee24621a5766294b9162611fb07c047264f"
+}
