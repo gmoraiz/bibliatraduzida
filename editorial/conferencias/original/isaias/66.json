@@ -11,12 +11,13 @@
   ],
   "primeiro": {
     "versiculo": 1,
-    "trecho": "Eis-aqui o que diz o Senhor: O Ceo he o meu Throno"
+    "trecho": "Eis-aqui o que diz o Senhor: o Ceo he o meu Throno"
   },
   "ultimo": {
     "versiculo": 24,
     "trecho": "até ella se fartar de ver semelhante objecto."
   },
   "recorte_sha256": "d3a33a55aab61cca320c3712d73fd2d30bd336291194a0dbe6a9e1667e8a52af",
-  "observacao": "Páginas físicas 504–516 do tomo XIII. Numeração impressa inicial 466, final 478. Recorte refeito a partir do título impresso e do último versículo completo."
+  "observacao": "Páginas físicas 504–516 do tomo XIII. Numeração impressa inicial 466, final 478. Recorte refeito a partir do título impresso e do último versículo completo.",
+  "ocr_sha256": "857e07a4e468265126ec4e78f5523e46a1a5e93917cf5c0f0ac08a567aa45b9e"
 }

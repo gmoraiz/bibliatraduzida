@@ -1,9 +1,13 @@
-# Transcrever Isaías em 1950 e na original
+# Isaías nas quatro edições
 
-- Estado: em-andamento
+- Estado: concluido
 - Prioridade: normal
 - Livro: isaias
 - Capítulos: 1-66
+
+## Resultado da revisão
+
+Isaías tem 66 capítulos nas quatro edições. Cada edição portuguesa traz 1.293 versículos. As duas leituras abrangeram 453 rodapés impressos em 1950 e 969 na original, além da introdução de 1950 e da prefação do tomo XIII. A Douay-Rheims e a Vulgata têm 1.292 versículos cada. Oito cartões de revisão humana documentam as leituras conjecturais nos exemplares portugueses.
 
 ## Edições portuguesas
 
@@ -11,7 +15,7 @@ Os 66 recortes de 1950 foram conferidos nos volumes VI (pp. 391–444, capítulo
 
 Três notas de 1950 terminam em folhas suplementares. A de 10:34, chamada (13), termina no volume VI, p. 440. As de 18:7, chamada (4), e 33:24, chamada (11), terminam no volume VII, pp. 24 e 81, respectivamente. [Is 10](../conferencias/1950/isaias/10.json) · [Is 18](../conferencias/1950/isaias/18.json) · [Is 33](../conferencias/1950/isaias/33.json)
 
-A tabela registra as páginas físicas do volume e os rodapés impressos dos capítulos transcritos. No tomo XIII da original, a p. física 39 corresponde à p. impressa 1.
+Os 66 capítulos da original ocupam as páginas impressas 1–478 do tomo XIII, e a prefação ocupa as páginas i–xvi. A tabela indica a numeração física dos PDFs. A página física 39 do tomo XIII corresponde à página impressa 1. [Prefação](../../edicoes/figueiredo-original/isaias/introducao.pdf)
 
 | Capítulo | Edição de 1950 | Edição original |
 | --- | --- | --- |
@@ -80,21 +84,23 @@ A tabela registra as páginas físicas do volume e os rodapés impressos dos cap
 | 63 | [VII, 180–185](../conferencias/1950/isaias/63.json) · 19 versículos, 7 rodapés | [XIII, 478–487](../conferencias/original/isaias/63.json) · 19 versículos, 19 rodapés |
 | 64 | [VII, 185–187](../conferencias/1950/isaias/64.json) · 12 versículos, 3 rodapés | [XIII, 488–492](../conferencias/original/isaias/64.json) · 12 versículos, 8 rodapés |
 | 65 | [VII, 187–191](../conferencias/1950/isaias/65.json) · 25 versículos, 6 rodapés | [XIII, 493–503](../conferencias/original/isaias/65.json) · 25 versículos, 26 rodapés |
-| 66 | [VII, 191–197](../conferencias/1950/isaias/66.json) · 24 versículos, 12 rodapés | Pendente |
+| 66 | [VII, 191–197](../conferencias/1950/isaias/66.json) · 24 versículos, 12 rodapés | [XIII, 504–516](../conferencias/original/isaias/66.json) · 24 versículos, 24 rodapés |
 
-Os 66 capítulos de 1950 têm duas leituras registradas, com 1.293 versículos e 453 rodapés impressos. Na original, faltam os capítulos 66. A prefação da original foi conferida nas páginas impressas i–xvi do tomo XIII (páginas físicas 23–38). [Prefação](../../edicoes/figueiredo-original/isaias/introducao.pdf) O cotejo da original começa após o aceite integral do capítulo correspondente de 1950. [Volume VI](../../material/biblia-figueiredo-1950/volume-06.pdf) · [Volume VII](../../material/biblia-figueiredo-1950/volume-07.pdf) · [Tomo XIII](../../material/biblia-figueiredo-original/at-13.pdf)
-
-Na original, em 2:20, a impressão perdeu o início de «[si]mulacros». No rodapé (h) de 4:5, a palavra aparece como «to[d]os». [Is 2:20](original-isaias-2-20.md) · [Is 4:5, nota (h)](original-isaias-4-5-nota-h.md)
+## Recortes corrigidos na original
 
 No tomo XIII da original, o recorte de Is 6 terminava no meio de 6:13. A página física 89 (impressa 51) completa o versículo, a nota (q) e a nota (r). Essa página também abre Is 7. O recorte de Is 7 terminava no versículo 22. A página física 101 (impressa 63) completa o capítulo com os versículos 23–25. [Is 6, página final](../../edicoes/figueiredo-original/isaias/6.pdf#page=8) · [Is 7, página final](../../edicoes/figueiredo-original/isaias/7.pdf#page=13). Em Is 11, a última palavra da página impressa 95 continua na 96, que completa 11:16. [Is 11, página final](../../edicoes/figueiredo-original/isaias/11.pdf#page=8)
 
-O sumário de Is 5 na original conserva «pade[c]er», com uma letra apagada. Em 1950, o rodapé (11) de 3:22 perdeu uma palavra no fim da página 407. O rodapé (s) da original fundamenta a leitura «[seu]». Em 7:14 de 1950, uma falha de impressão atingiu «[mesmo]», «[conceberá]» e «[nome]». Os cartões reúnem a fotografia e o fundamento de cada leitura. [Original, sumário de Is 5](original-isaias-5-sumario.md) · [1950, Is 3:22](1950-isaias-3-22-nota-11.md) · [1950, Is 7:14](1950-isaias-7-14.md)
-
 Em Is 15, o recorte da original parava na primeira linha de 15:8. A página impressa 117 completa esse versículo e traz 15:9 com a nota (l). [Is 15, página recuperada](../../edicoes/figueiredo-original/isaias/15.pdf#page=4)
 
-Em Is 53 de 1950, duas manchas atingem palavras nos rodapés (4) e (7). [Fotografias e leituras conjecturais](1950-isaias-53-notas.md)
-
 Na original, o título de Is 32 está na página impressa 230. A partir daí, os recortes antigos de Is 32–38 começavam no capítulo seguinte, e o de Is 39 continha apenas o último versículo. Os capítulos 31–39 foram recortados de novo. As páginas impressas 323 e 339 completam 44:28 e 46:13. O capítulo 66 termina na página impressa 478, com as notas (aa) e (bb). [Fichas da original](../conferencias/original/isaias/)
+
+## Leituras que aguardam confirmação
+
+Na original, em 2:20, a impressão perdeu o início de «[si]mulacros». No rodapé (h) de 4:5, a palavra aparece como «to[d]os». [Is 2:20](original-isaias-2-20.md) · [Is 4:5, nota (h)](original-isaias-4-5-nota-h.md)
+
+O sumário de Is 5 na original conserva «pade[c]er», com uma letra apagada. Em 1950, o rodapé (11) de 3:22 perdeu uma palavra no fim da página 407. O rodapé (s) da original fundamenta a leitura «[seu]». Em 7:14 de 1950, uma falha de impressão atingiu «[mesmo]», «[conceberá]» e «[nome]». Os cartões reúnem a fotografia e o fundamento de cada leitura. [Original, sumário de Is 5](original-isaias-5-sumario.md) · [1950, Is 3:22](1950-isaias-3-22-nota-11.md) · [1950, Is 7:14](1950-isaias-7-14.md)
+
+Em Is 53 de 1950, duas manchas atingem palavras nos rodapés (4) e (7). [Fotografias e leituras conjecturais](1950-isaias-53-notas.md)
 
 Em Is 16:13, a nota (p) da original traz um algarismo apagado na referência ao nascimento de Moab. [Fotografia e leitura «3[7]»](original-isaias-16-13-nota-p.md)
 
