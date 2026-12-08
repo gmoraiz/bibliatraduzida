@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-01.pdf",
+      "paginas": [
+        356,
+        363
+      ],
+      "sha256": "720ae627e37abf06ac1506766e690c790f9fbb945fc1cac054584d05a1e5d05c"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "PArtio pois Israel com tudo o que tinha,"
+  },
+  "ultimo": {
+    "versiculo": 34,
+    "trecho": "todos os pastores d’ovelhas."
+  },
+  "recorte_sha256": "b798734ded96f5b0e1acfe33ae15a961af986be11a696ebbfc8e90fbf960c2df",
+  "observacao": "A página impressa 327 completa 46:34 e a nota (i). Duas leituras das páginas físicas 356–363 (impressas 320–327). Conferidos 34 versículos, a data marginal em 46:1 e nove chamadas. A nota (a) continua na página impressa 321. Mantidas as diferenças de grafia entre a genealogia e os rodapés.",
+  "ocr_sha256": "ba49d4fd2b07e1dac8e5f3926251d73dab576c921427a69eca2eb87061ead52f"
+}

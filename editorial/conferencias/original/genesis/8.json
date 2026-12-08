@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-01.pdf",
+      "paginas": [
+        85,
+        90
+      ],
+      "sha256": "720ae627e37abf06ac1506766e690c790f9fbb945fc1cac054584d05a1e5d05c"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "TEndo-se o Senhor lembrado de Noé"
+  },
+  "ultimo": {
+    "versiculo": 22,
+    "trecho": "hum ao outro todo o tempo que a terra durar."
+  },
+  "recorte_sha256": "d72012e6202723efb04b8d23262bbccb05b3e6917c70db558b7b528a8d7739a6",
+  "observacao": "O antigo recorte terminava no meio de Gn 8:22. As duas primeiras linhas da página física 90, antes de Gn 9, completam o versículo. O rodapé dessa página já pertence a Gn 9. Cotejados o sumário, os 22 versículos e os quatro rodapés. O versículo 22 termina no alto da página impressa 54.",
+  "ocr_sha256": "36991a05471770860f49434ae9d5fd33e4dd0ff1e77ea3a6673a81ce99d3a8bf"
+}

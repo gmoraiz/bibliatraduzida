@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-01.pdf",
+      "paginas": [
+        117,
+        121
+      ],
+      "sha256": "720ae627e37abf06ac1506766e690c790f9fbb945fc1cac054584d05a1e5d05c"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "ABrão pois tendo sahido do Egypto"
+  },
+  "ultimo": {
+    "versiculo": 18,
+    "trecho": "e alli edificou hum Altar ao Senhor."
+  },
+  "recorte_sha256": "ccc855f6037f9834de73f5734aaae9c79b37e659e6757ee9fae3eeb62753dfa3",
+  "observacao": "Começa abaixo de Gn 12:20 na página impressa 81. A nota (b) de 13:18 termina na página impressa 85. Conferidos sumário, 18 versículos e duas notas. A página impressa 82 numera com 4 tanto «que era onde estava o Altar» como «Lot, que se conservava». O quinto item conserva o segundo 4 do impresso.",
+  "ocr_sha256": "0d66be88d7b406c0ef7e2eb9f226674dc0043edaf695b4747c039069d149c920"
+}

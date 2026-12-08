@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-01.pdf",
+      "paginas": [
+        174,
+        180
+      ],
+      "sha256": "720ae627e37abf06ac1506766e690c790f9fbb945fc1cac054584d05a1e5d05c"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "PAssado isto, (a) tentou Deos a Abrahão,"
+  },
+  "ultimo": {
+    "versiculo": 24,
+    "trecho": "Tabéa, Gahão, Tahás, e Maácca."
+  },
+  "recorte_sha256": "042027006aa2d2b4494343aeaab5a1c011c3bbe532c7395a5053dddb5969dd67",
+  "observacao": "A página física 180 contém os versículos 21–24, antes do início de Gn 23. Duas leituras das páginas 174–180, dos 24 versículos e dos dez rodapés. Gn 22:2 tem três chamadas distribuídas pelas páginas 174 e 175. A nota (g) continua na página 178.",
+  "ocr_sha256": "88f3fc2c78cb314aa3a4cb6a43473b3687499a5e9f6b70646fa38f1aebd726e6"
+}

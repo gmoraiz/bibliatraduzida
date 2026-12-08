@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-01.pdf",
+      "paginas": [
+        327,
+        335
+      ],
+      "sha256": "720ae627e37abf06ac1506766e690c790f9fbb945fc1cac054584d05a1e5d05c"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "ENtretanto Jacob, tendo ouvido"
+  },
+  "ultimo": {
+    "versiculo": 38,
+    "trecho": "que me levará á sepultura."
+  },
+  "recorte_sha256": "8f1624286c1033b83f06cfce0b7ec4904266f8995e68d4cc9c2d507c2d8e2591",
+  "observacao": "O antigo PDF parava a meio de 42:38. A página impressa 299 termina a fala de Jacob antes do capítulo 43. Duas leituras das páginas físicas 327–335, impressas 291–299, com sumário, 38 versos, data marginal e dois rodapés. A nota (b) continua na página 330; as duas últimas linhas de 42:38 aparecem na página 335, antes do cap. XLIII.",
+  "ocr_sha256": "60a440c6442c10a96ff5f95b5e8a10ba70041d6baef2383017ef00aa104e50d4"
+}

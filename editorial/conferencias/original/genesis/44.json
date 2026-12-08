@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-01.pdf",
+      "paginas": [
+        343,
+        350
+      ],
+      "sha256": "720ae627e37abf06ac1506766e690c790f9fbb945fc1cac054584d05a1e5d05c"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "ORa José deo esta ordem"
+  },
+  "ultimo": {
+    "versiculo": 34,
+    "trecho": "que acabará a meu pai."
+  },
+  "recorte_sha256": "c04c54362f5c3da1817553e1449a57004dc0169722544bb3c74210decb019ac8",
+  "observacao": "A página impressa 314 acrescenta o último versículo, antes de Gn 45. Duas leituras das páginas físicas 343–350, impressas 307–314. Conferidos o sumário, os 34 versículos e os rodapés (a)–(c), incluindo o v. 34 completo na página 350 antes do título XLV.",
+  "ocr_sha256": "e1463e9dd7c033ebe26b0c8ac38f1ae6b71fabeb87fcdabfc2ba6b8ee205fb2a"
+}

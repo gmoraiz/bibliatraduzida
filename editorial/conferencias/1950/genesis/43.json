@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-01.pdf",
+      "paginas": [
+        183,
+        187
+      ],
+      "sha256": "0a44ed6fed04906c105badef0a5fb4515dbfd63276c30badb12e69d48b9cd484"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Entretanto a fome assolava extraordinàriamente"
+  },
+  "ultimo": {
+    "versiculo": 34,
+    "trecho": "com José, e regalaram-se."
+  },
+  "recorte_sha256": "ff591414e3f5670f032e153db9fbe7c78cbce7a576053e781f313e1d4b4ba783",
+  "observacao": "A página 183 traz o fim de Gn 42 e o início de Gn 43. A página 187 traz o fim de Gn 43 e o início de Gn 44. Duas leituras das páginas 183–187, incluindo os 34 versículos, as três chamadas e as rubricas sobre aromas no rodapé (2).",
+  "ocr_sha256": "8d46b15953739ec7cea39930a06b52b05e30378898c415ed02ee2b65458df252"
+}

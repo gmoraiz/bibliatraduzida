@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-01.pdf",
+      "paginas": [
+        266,
+        270
+      ],
+      "sha256": "720ae627e37abf06ac1506766e690c790f9fbb945fc1cac054584d05a1e5d05c"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "LEvantando Jacob depois os olhos,"
+  },
+  "ultimo": {
+    "versiculo": 20,
+    "trecho": "o Deos Fortissimo d’Israel."
+  },
+  "recorte_sha256": "65fe0510a58040f34248b13746450992f34ee21a3e026bc7cc3e9199c71d6642",
+  "observacao": "Gn 33:20 e a continuação do rodapé sobre Kesitah estão na página impressa 234. Duas leituras das páginas físicas 266–270. Data marginal em 33:1 e três notas, incluindo a discussão de «cem cordeiros» nas páginas 269 e 270.",
+  "ocr_sha256": "33cdbcf63e806a8a4a40d72d525f3faeadb6131624f0c84dddb049fd99183a9e"
+}

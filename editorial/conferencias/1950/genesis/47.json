@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-01.pdf",
+      "paginas": [
+        198,
+        202
+      ],
+      "sha256": "0a44ed6fed04906c105badef0a5fb4515dbfd63276c30badb12e69d48b9cd484"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Tendo ido pois José à presença de Faraó,"
+  },
+  "ultimo": {
+    "versiculo": 31,
+    "trecho": "voltado para a cabeceira do leito. (6)"
+  },
+  "recorte_sha256": "603ff16657da36e9d340da454e74570b40fa38cb7541d1c67d406389433b78f8",
+  "observacao": "A página 198 traz o fim de Gn 46 e o início de Gn 47. A página 202 traz o fim de Gn 47 e o início de Gn 48. Duas leituras das páginas 198–202, com 31 versículos e seis chamadas. A página 202 repete a conjunção em 47:30 e contém os rodapés de 47:29 e 47:31.",
+  "ocr_sha256": "5637ad51fe9f3332ebcc7b2b796fb1cf3cc06d18f87e898a9877518021be2014"
+}

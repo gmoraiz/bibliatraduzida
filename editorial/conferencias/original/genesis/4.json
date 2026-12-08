@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-01.pdf",
+      "paginas": [
+        58,
+        63
+      ],
+      "sha256": "720ae627e37abf06ac1506766e690c790f9fbb945fc1cac054584d05a1e5d05c"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "ORa Adão conheceo a sua mulher Eva"
+  },
+  "ultimo": {
+    "versiculo": 26,
+    "trecho": "começou a invocar o nome do Senhor."
+  },
+  "recorte_sha256": "f0fd82ee77024101dd63cc3748896ff723897b8ed4bfc7808558602cf096af73",
+  "observacao": "As páginas impressas 22–27 contêm os versículos. A nota (e) de Gn 4:26 continua no alto da página física 64 (impressa 28), antes do título de Gn 5, até «a qualidade de Deoses. Pereira». Conferidos os 26 versículos, a data à margem de Gn 4:1 e os cinco rodapés, incluindo a página suplementar.",
+  "ocr_sha256": "7a7d8f03132e3895c12be45a5a4384e83525a52f3de6aeb85ce678f792ff5724"
+}

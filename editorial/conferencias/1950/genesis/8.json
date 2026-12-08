@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-01.pdf",
+      "paginas": [
+        52,
+        54
+      ],
+      "sha256": "0a44ed6fed04906c105badef0a5fb4515dbfd63276c30badb12e69d48b9cd484"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Tendo-se o Senhor lembrado de Noé"
+  },
+  "ultimo": {
+    "versiculo": 22,
+    "trecho": "todo o tempo que a terra durar."
+  },
+  "recorte_sha256": "99bdd0aa03f687b404eb31e6d51a3cb7ad96fada3af1383595926c7c4b5fae03",
+  "observacao": "A página 52 traz o fim de Gn 7 e o início de Gn 8. Conferidos os 22 versículos e os dois rodapés da página 54. O segundo traz só o número antes do comentário.",
+  "ocr_sha256": "e7f1107fb5072817cf12415f7bc982273decda1f90013a9cdc7cb64a913d57b7"
+}

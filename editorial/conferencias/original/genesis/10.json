@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-01.pdf",
+      "paginas": [
+        97,
+        104
+      ],
+      "sha256": "720ae627e37abf06ac1506766e690c790f9fbb945fc1cac054584d05a1e5d05c"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "(a) EIs-aqui as gérações dos filhos de Noé"
+  },
+  "ultimo": {
+    "versiculo": 32,
+    "trecho": "procedem todas as nações da terra depois do Diluvio."
+  },
+  "recorte_sha256": "76bab2469483fd8cbcf98bd2e724354f33caff285ef03a8b209dd0f0879da7a0",
+  "observacao": "O versículo 32 continua no alto da página física 104, antes do título de Gn 11. A chamada (a) precede a capitular de Gn 10:1. Duas leituras dos 32 versículos e dos seis rodapés. Conferidos os nomes próprios e a posição das duas letras de 10:11, nas páginas físicas 99 e 100. A nota (d) continua na página 101 e o versículo 32, na 104.",
+  "ocr_sha256": "94399cbac6ea43a219af85b6569160d2ffd8a08b72869630a772659695e55477"
+}

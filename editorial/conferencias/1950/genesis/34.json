@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-01.pdf",
+      "paginas": [
+        147,
+        150
+      ],
+      "sha256": "0a44ed6fed04906c105badef0a5fb4515dbfd63276c30badb12e69d48b9cd484"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Então saiu Dina, filha de Lia,"
+  },
+  "ultimo": {
+    "versiculo": 31,
+    "trecho": "como duma prostituta? (4)"
+  },
+  "recorte_sha256": "5b241bf5eea9a33a6861f40be2579f5af7f00bcfba7470f89eac742fcadc77bf",
+  "observacao": "A página 147 traz o fim de Gn 33 e o início de Gn 34. A nota (4) de Gn 34:31 continua no rodapé da página 151 do volume I, até «as censuras de Jacó». Duas leituras das páginas 147–150 e do rodapé suplementar na 151. Conferidos o sumário, os 31 versículos e as quatro chamadas. A nota (2) atravessa as páginas 149–150 e a (4) atravessa as páginas 150–151.",
+  "ocr_sha256": "a9cb240e1f16d1c494b2a0dac3302c78488f5c59fe4838a3e3b439658cbbc422"
+}

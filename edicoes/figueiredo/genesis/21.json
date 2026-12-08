@@ -1,6 +1,6 @@
 {
   "num": 21,
-  "sumario": "Nascimento de Isaac. Expulsão de Agar e Ismael. Aliança entre Abimelec e Abraão em Bersabé.",
+  "sumario": "Nascimento de Isaac. Fugida de Agar, e Ismael. Aliança entre Abimelec e Abraão.",
   "versiculos": [
     {
       "n": 1,
@@ -40,8 +40,7 @@
     },
     {
       "n": 10,
-      "texto": "Expulsa esta escrava com seu filho: Porque o filho da escrava não será herdeiro com meu filho Isaac.",
-      "nota": "fn21_1"
+      "texto": "Expulsa esta escrava com seu filho: Porque o filho da escrava não será herdeiro com meu filho Isaac. <sup data-nota=\"fn21_1\">(1)</sup>"
     },
     {
       "n": 11,
@@ -57,8 +56,7 @@
     },
     {
       "n": 14,
-      "texto": "Abraão pois tendo-se levantado de manhã, tomou pão e um odre d'água, e pô-lo às costas a Agar: Entregou-lhe seu filho, e despediu-a. Agar tendo partido, andava errante pelo deserto de Bersabé.",
-      "nota": "fn21_2"
+      "texto": "Abraão pois tendo-se levantado de manhã, tomou pão e um odre d’água, e pô-lo às costas a Agar: Entregou-lhe seu filho, e despediu-a. Agar tendo partido, andava errante pelo deserto de Bersabé.<sup data-nota=\"fn21_2\">(2)</sup>"
     },
     {
       "n": 15,
@@ -78,8 +76,7 @@
     },
     {
       "n": 19,
-      "texto": "Ao mesmo tempo abriu Deus os olhos de Agar, a qual vendo um poço d'água, foi a êle, e encheu o seu odre, e deu de beber ao menino.",
-      "nota": "fn21_3"
+      "texto": "Ao mesmo tempo abriu Deus os olhos de Agar, a qual vendo um poço dágua, foi a êle, e encheu o seu odre, e deu de beber ao menino. <sup data-nota=\"fn21_3\">(3)</sup>"
     },
     {
       "n": 20,
@@ -91,8 +88,7 @@
     },
     {
       "n": 22,
-      "texto": "Neste mesmo tempo Abimelec acompanhado de Ficol, general do seu exército, veio dizer a Abraão: Deus é contigo em tudo o que tu fazes.",
-      "nota": "fn21_4"
+      "texto": "Neste mesmo tempo Abimelec acompanhado de Ficol, general do seu exército, veio dizer a Abraão: Deus é contigo em tudo o que tu fazes.<sup data-nota=\"fn21_4\">(4)</sup>"
     },
     {
       "n": 23,
@@ -124,7 +120,7 @@
     },
     {
       "n": 30,
-      "texto": "Tu receberás, disse Abraão, estas sete cordeiras da minha mão, para que elas me sirvam de testemunho, de como eu abri êste poço."
+      "texto": "Tu receberás, disse Abraão estas sete cordeiras da minha mão, para que elas me sirvam de testemunho, de como eu abri êste poço."
     },
     {
       "n": 31,
@@ -136,8 +132,7 @@
     },
     {
       "n": 33,
-      "texto": "Abimelec pois, e Ficol, general do seu exército, voltaram para a terra da Palestina: E Abraão plantou um bosque em Bersabé, onde invocou o nome do Senhor Deus eterno.",
-      "nota": "fn21_5"
+      "texto": "Abimelec pois, e Ficol, general do seu exército, voltaram para a terra da Palestina: E Abraão plantou um bosque em Bersabé, onde invocou o nome do Senhor Deus eterno. <sup data-nota=\"fn21_5\">(5)</sup>"
     },
     {
       "n": 34,
@@ -146,24 +141,24 @@
   ],
   "notas": {
     "fn21_1": {
-      "rotulo": "EXPULSA ESTA ESCRAVA",
+      "rotulo": "(1) EXPULSA ESTA ESCRAVA",
       "texto": "Compreende-se êste despeito de Sara. Tendo um filho, repugnava-lhe ver a escrava, que era sua rival, e mãe dum filho de seu marido, o que ia ofender o seu amor maternal. Os autores inspirados louvam Sara, como S. Paulo (Hbr 11) e S. Paulo apresentando-a como modêlo de obediência conjugal. Ep. 3, 6."
     },
     "fn21_2": {
-      "rotulo": "BERSABÉ",
-      "texto": "É hoje Bir-es-Seba, ao sul de Hebron, sôbre a estrada do Egito."
+      "rotulo": "(2) BERSABÉ",
+      "texto": "E’ hoje Bir-es-Seba, ao sul de Hebron, sôbre a estrada do Egito."
     },
     "fn21_3": {
-      "rotulo": "O ODRE",
-      "texto": "Os monumentos do Oriente testemunham o uso frequente do odre entre os antigos, em especial para o transporte de água no deserto. É curioso o baixo relevo de Koyoundjik, onde se vê a figura duma mulher dando a beber a uma criança por um odre. Num monumento assírio encontra-se uma forma de odre."
+      "rotulo": "(3) O ODRE",
+      "texto": "Os monumentos do Oriente testemunham o uso freqüente do odre entre os antigos, em especial para o transporte de água no deserto. E’ curioso o baixo relêvo de Koyoundjik, onde se vê a figura duma mulher dando a beber a uma criança por um odre. Num monumento assírio encontra-se uma forma de odre."
     },
     "fn21_4": {
-      "rotulo": "FICOL",
+      "rotulo": "(4) FICOL",
       "texto": "Título de ministro do rei, general dos seus exércitos."
     },
     "fn21_5": {
-      "rotulo": "PLANTOU UM BOSQUE",
-      "texto": "Ou melhor uma tamargueira. — Era costume plantar uma árvore que ficava como sinal de posse."
+      "rotulo": "(5) PLANTOU UM BOSQUE, ou melhor uma tamargueira.",
+      "texto": "Era costume plantar uma árvore que ficava como sinal de posse."
     }
   }
 }

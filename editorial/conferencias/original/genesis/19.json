@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-01.pdf",
+      "paginas": [
+        152,
+        163
+      ],
+      "sha256": "720ae627e37abf06ac1506766e690c790f9fbb945fc1cac054584d05a1e5d05c"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "SObre a tarde chegárão os dous Anjos a Sodoma,"
+  },
+  "ultimo": {
+    "versiculo": 38,
+    "trecho": "dos Ammonitas, que ainda hoje vemos."
+  },
+  "recorte_sha256": "6d955839aef8940e899b9ce8a17cd8946a3e10fc63c44454c91ca58a5787cb80",
+  "observacao": "A página física 163 contém o fim do versículo 38, iniciado na página 162, antes de Gn 20. Duas leituras dos 38 versículos e sete notas (a)–(g). A nota (a) atravessa as páginas 153–155. As três chamadas em 19:24 remetem às notas das páginas 158–159. O último versículo termina na página 163.",
+  "ocr_sha256": "81ad3ee213e1a52dabcaa6cb140bab1ce45088f89313ce14d6f64dfd61b04cf6"
+}

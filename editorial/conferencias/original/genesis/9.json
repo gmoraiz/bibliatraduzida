@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-01.pdf",
+      "paginas": [
+        90,
+        97
+      ],
+      "sha256": "720ae627e37abf06ac1506766e690c790f9fbb945fc1cac054584d05a1e5d05c"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "E Deos abençoou a Noé, e a seus filhos,"
+  },
+  "ultimo": {
+    "versiculo": 29,
+    "trecho": "novecentos e sincoenta annos, morreo."
+  },
+  "recorte_sha256": "e53b8d3ae32e14189ef62ce84662e19b530f8fe6d944adbe543dfd06ca3928ad",
+  "observacao": "A página física 97 (impressa 61) completa o capítulo com o versículo 29 e o fim da nota (i), antes de Gn 10. Duas leituras das páginas físicas 90–97. Conferidos os 29 versículos e os nove comentários, inclusive as notas (a), (f) e (i) que continuam em outra página e as duas chamadas de Gn 9:25.",
+  "ocr_sha256": "3e1bfc67ab881af2fdec699a82ab2815b61ddb5a9d97e7ca0e49322affdb6c71"
+}

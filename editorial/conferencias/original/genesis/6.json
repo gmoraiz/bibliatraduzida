@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-01.pdf",
+      "paginas": [
+        71,
+        78
+      ],
+      "sha256": "720ae627e37abf06ac1506766e690c790f9fbb945fc1cac054584d05a1e5d05c"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "COmo os homens tivessem começado a se multiplicar"
+  },
+  "ultimo": {
+    "versiculo": 22,
+    "trecho": "tudo o que Deos lhe tinha ordenado."
+  },
+  "recorte_sha256": "8e9d4c1b77c4eff0c5d005bd14e7d537133236a4fa6e7bdec70911dd2d4271a1",
+  "observacao": "Gn 6 começa abaixo de Gn 5:31 na página impressa 35. O último versículo está completo na página impressa 42. Cotejados os 22 versículos e os nove rodapés. Gn 6:3 contém as chamadas (b), (c) e (d), Gn 6:6 contém (f) e (g), e Gn 6:16 contém (h) e (i).",
+  "ocr_sha256": "c3dbacfc0d34294af92491a9449098454879b8142a11ec388b3540ce5eae3b07"
+}

@@ -1,11 +1,10 @@
 {
   "num": 23,
-  "sumario": "Morte de Sara aos cento e vinte e sete anos. Abraão compra a caverna de Macpela aos filhos de Het para a enterrar.",
+  "sumario": "Morte de Sara. Abraão compra uma caverna para a enterrar.",
   "versiculos": [
     {
       "n": 1,
-      "texto": "Ora Sara, tendo vivido cento e vinte e sete anos,",
-      "nota": "fn23_1"
+      "texto": "Ora Sara, tendo vivido cento e vinte sete anos, <sup data-nota=\"fn23_1\">(1)</sup>"
     },
     {
       "n": 2,
@@ -17,8 +16,7 @@
     },
     {
       "n": 4,
-      "texto": "Eu na vossa terra sou como um peregrino, e um forasteiro. Peço-vos, que me deis o direito de ter entre vós uma sepultura, para eu enterrar nela uma pessoa, que me morreu.",
-      "nota": "fn23_2"
+      "texto": "Eu na vossa terra sou como um peregrino, e um forasteiro. Peço-vos, que me deis o direito de ter entre vós uma sepultura, para eu enterrar nela uma pessoa, que me morreu. <sup data-nota=\"fn23_2\">(2)</sup>"
     },
     {
       "n": 5,
@@ -26,8 +24,7 @@
     },
     {
       "n": 6,
-      "texto": "Senhor, ouve-nos. Tu és para nós um príncipe de Deus, poderás escolher de entre todos os nossos mais formosos sepulcros um, onde enterres essa pessoa, que te morreu. Ninguém te tolherá, que enterres no seu sepulcro essa pessoa, que te morreu.",
-      "nota": "fn23_3"
+      "texto": "Senhor, ouve-nos. Tu és para nós um príncipe de Deus, poderás escolher de entre todos os nossos mais formosos sepulcros um, onde enterres essa pessoa, que te morreu. Ninguém te tolherá, que enterres no seu sepulcro essa pessoa, que te morreu. <sup data-nota=\"fn23_3\">(3)</sup>"
     },
     {
       "n": 7,
@@ -43,7 +40,7 @@
     },
     {
       "n": 10,
-      "texto": "É de saber, que Efron habitava no meio dos filhos de Het; e êle respondeu a Abraão, ouvindo-o todos os que entravam pela porta da cidade, e lhe disse:"
+      "texto": "E’ de saber, que Efron habitava no meio dos filhos de Het; e êle respondeu a Abraão, ouvindo-o todos os que entravam pela porta da cidade, e lhe disse:"
     },
     {
       "n": 11,
@@ -63,8 +60,7 @@
     },
     {
       "n": 15,
-      "texto": "Meu senhor, ouve-me. A terra que tu pedes, vale quatrocentos siclos de prata. Êste é o seu preço entre mim e ti. Mas isto que é? enterra a tua defunta.",
-      "nota": "fn23_4"
+      "texto": "Meu senhor, ouve-me. A terra que tu pedes, vale quatrocentos siclos de prata. Êste é o seu preço entre mim e ti. Mas isto que é? enterra a tua defunta. <sup data-nota=\"fn23_4\">(4)</sup>"
     },
     {
       "n": 16,
@@ -72,8 +68,7 @@
     },
     {
       "n": 17,
-      "texto": "Assim foi entregue a Abraão o campo, que fôra de Efron, onde havia uma caverna de dois repartimentos, que olhava para Mambre; e entregue tanto o campo, como a caverna, com tôdas as árvores que estavam à roda por todo o seu circuito;",
-      "nota": "fn23_5"
+      "texto": "Assim foi entregue a Abraão o campo, que fôra de Efron, onde havia uma caverna de dois repartimentos, que olhava para Mambre; e entregue tanto o campo, como a caverna, com tôdas as árvores que estavam à roda por todo o seu circuito; <sup data-nota=\"fn23_5\">(5)</sup>"
     },
     {
       "n": 18,
@@ -90,23 +85,23 @@
   ],
   "notas": {
     "fn23_1": {
-      "rotulo": "CENTO E VINTE E SETE ANOS",
+      "rotulo": "(1) CENTO E VINTE E SETE ANOS",
       "texto": "Sara é a única mulher da Bíblia de quem a Escritura menciona a idade."
     },
     "fn23_2": {
-      "rotulo": "O DIREITO DE SEPULTURA",
-      "texto": "É o primeiro exemplo de enterramento de que a escritura nos dá notícia, e agora ficamos sabendo que os hebreus possuíam lugares especialmente destinados à jazida dos mortos, e que os sepulcros eram propriedade particular, (v. 6 \"os nossos mais formosos sepulcros\") destinados a uma família, esmerando-se mesmo na sua conservação, sendo partidários do inumacionismo."
+      "rotulo": "(2) O DIREITO DE SEPULTURA",
+      "texto": "E’ o primeiro exemplo de enterramento de que a escritura nos dá notícia, e agora ficamos sabendo que os hebreus possuíam lugares especialmente destinados à jazida dos mortos, e que os sepulcros eram propriedade particular, (v. 6 “os nossos mais formosos sepulcros”) destinados a uma família, esmerando-se mesmo na sua conservação, sendo partidários do inumacionismo."
     },
     "fn23_3": {
-      "rotulo": "PRÍNCIPE DE DEUS",
-      "texto": "Isto é um príncipe que goza de enorme prestígio, um grande príncipe."
+      "rotulo": "(3) PRÍNCIPE DE DEUS",
+      "texto": "isto é um príncipe que goza de enorme prestígio, um grande príncipe."
     },
     "fn23_4": {
-      "rotulo": "QUATROCENTOS SICLOS DE PRATA",
+      "rotulo": "(4) QUATROCENTOS SICLOS DE PRATA",
       "texto": "A palavra siclo designa um pêso. A moeda batida é posterior: no tempo de Abraão os egípcios tinham uns anéis de ouro e de prata, com um pêso fixo e determinado, que desempenhavam o papel da moeda. Vêem-se representados em muitos monumentos da antiguidade. Não podemos hoje apreciar o valor da prata em época tão distante. Quando se fêz a versão dos Setenta, o meio siclo de prata valia um didracma grego, isto é, aproximadamente 330 réis. Segundo esta avaliação, a sepultura de Makpelah deveria ter custado a Abraão aproximadamente entre 260 e 280 mil réis; porém êste cálculo estará longe da verdade, porque a prata tinha então na Palestina um valor muito diferente do que hoje tem."
     },
     "fn23_5": {
-      "rotulo": "UMA CAVERNA DE DOIS REPARTIMENTOS",
+      "rotulo": "(5) UMA CAVERNA DE DOIS REPARTIMENTOS",
       "texto": "Foi visitada no século XII por Benjamim de Tudela; estão lá seis túmulos, e ossos de muitos israelitas para ali transportados por devoção. Os seis túmulos, segundo as inscrições seriam de Abraão, Isaac, Jacó, Sara, Rebeca e Lia."
     }
   }

@@ -84,6 +84,7 @@
     "edicao": "Pe. Figueiredo (original)",
     "idioma": "pt",
     "livros": [
+      "edicoes/figueiredo-original/genesis/index.json",
       "edicoes/figueiredo-original/exodo/index.json",
       "edicoes/figueiredo-original/levitico/index.json",
       "edicoes/figueiredo-original/numeros/index.json",

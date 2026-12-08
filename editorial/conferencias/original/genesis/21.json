@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-01.pdf",
+      "paginas": [
+        168,
+        173
+      ],
+      "sha256": "720ae627e37abf06ac1506766e690c790f9fbb945fc1cac054584d05a1e5d05c"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "ORa o Senhor visitou a Sara,"
+  },
+  "ultimo": {
+    "versiculo": 34,
+    "trecho": "muito tempo na terra dos Palestinos."
+  },
+  "recorte_sha256": "9a6f7ad8d391a35951d3964ee93c7657fff063dc7d0faec8813558fb01e194eb",
+  "observacao": "A data marginal aparece junto de 21:1 na página física 168. A página 173 encerra o capítulo e as duas últimas notas. Duas leituras dos 34 versículos, das cinco chamadas e da data marginal, nas páginas físicas 168–173. A chamada (d) abre o versículo 31.",
+  "ocr_sha256": "2c2b52411ed53bcb366a8f040288d51a2a8a3b8599b5c8c0c68dea4b8537977f"
+}

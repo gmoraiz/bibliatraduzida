@@ -5,7 +5,7 @@ Em 8 de dezembro de 2026, o catálogo e os índices de 1950 previam 1.334 capít
 | Edição | PDFs de capítulo presentes | PDFs a recortar | PDFs com OCR a fazer | Capítulos com JSON |
 | --- | ---: | ---: | ---: | ---: |
 | 1950 | 1.334 | 0 | 500 | 834 |
-| Original | 1.334 | 0 | 581 | 753 |
+| Original | 1.334 | 0 | 531 | 803 |
 
 Os 27 livros do Novo Testamento têm 260 capítulos com transcrição e ficha de conferência em cada edição portuguesa. As leituras conjecturais permanecem identificadas nas respectivas fichas e nos cartões de cada livro. [Fichas de 1950](conferencias/1950/) · [Fichas da original](conferencias/original/)
 
@@ -53,7 +53,7 @@ Na original, a liberação é por capítulo. Com o recorte e o OCR integral de 1
 
 | Livro | 1950 · capítulos com PDF e sem JSON | Original · capítulos com PDF e sem JSON |
 | --- | --- | --- |
-| Gênesis | — | [1–50](pendencias/original-genesis-livro-ocr.md) |
+| Gênesis | [Concluído](conferencias/1950/genesis/) | [Concluído](pendencias/original-genesis-livro-ocr.md) |
 | Êxodo | [Concluído](conferencias/1950/exodo/) | [Concluído](pendencias/original-exodo-livro-ocr.md) |
 | Levítico | [Concluído](conferencias/1950/levitico/) | [Concluído](pendencias/original-levitico-livro-ocr.md) |
 | Números | [Concluído](pendencias/1950-numeros-livro-vinculos-de-notas.md) | [Concluído](pendencias/original-numeros-livro-ocr.md) |
@@ -129,14 +129,14 @@ Na original, a liberação é por capítulo. Com o recorte e o OCR integral de 1
 
 ### Conferência do texto já existente
 
-Em 1 Samuel, as duas edições têm fichas de recorte e OCR para os 31 capítulos. Em 5 de dezembro, outros 16 livros de 1950 tinham 536 capítulos com JSON que aguardavam cotejo integral documentado. As revisões concluídas desde então constam na tabela por livro. Gênesis 2 e 2 Samuel 2 já têm ficha de recorte em 1950. [Fichas de 1 Samuel em 1950](conferencias/1950/1-samuel/) · [Fichas da original](conferencias/original/1-samuel/) · [Gênesis 2](conferencias/1950/genesis/2.json) · [2 Samuel 2](conferencias/1950/2-samuel/2.json)
+Em 1 Samuel, as duas edições têm fichas de recorte e OCR para os 31 capítulos. Em 5 de dezembro, outros 16 livros de 1950 tinham 536 capítulos com JSON que aguardavam cotejo integral documentado. As revisões concluídas desde então constam na tabela por livro. Em Gênesis, os 50 capítulos das duas edições portuguesas têm recortes, texto e rodapés conferidos. [Fichas de 1 Samuel em 1950](conferencias/1950/1-samuel/) · [Fichas da original](conferencias/original/1-samuel/) · [Gênesis 2](conferencias/1950/genesis/2.json) · [2 Samuel 2](conferencias/1950/2-samuel/2.json)
 
-A pontuação da nota de Gênesis 1:1 aguarda decisão humana. Em Números, foram resolvidas as 35 divergências nos vínculos de notas de 22 capítulos de 1950. As sete notas dos cinco Salmos foram vinculadas às respectivas chamadas no volume V. [Nota de Gênesis](pendencias/1950-genesis-1-nota-fn1-1.md) · [Notas de Números](pendencias/1950-numeros-livro-vinculos-de-notas.md) · [Notas dos Salmos](pendencias/1950-salmos-livro-vinculos-de-notas.md)
+Em Gênesis 1:1, a revisão humana confirmou os pontos após «Segundo» e «(1873)» no primeiro rodapé de 1950. Em Números, foram resolvidas as 35 divergências nos vínculos de notas de 22 capítulos de 1950. As sete notas dos cinco Salmos foram vinculadas às respectivas chamadas no volume V. [Nota de Gênesis](pendencias/1950-genesis-1-nota-fn1-1.md) · [Notas de Números](pendencias/1950-numeros-livro-vinculos-de-notas.md) · [Notas dos Salmos](pendencias/1950-salmos-livro-vinculos-de-notas.md)
 
 ## Vulgata Clementina e Douay-Rheims
 
 Todos os 73 livros têm ao menos parte do texto nas duas referências. A conferência do inglês e do latim pode avançar independentemente das edições portuguesas.
 
-- **Vulgata Clementina.** Faltam os dez capítulos de Gênesis 21–30. [Preparar e cotejar Gênesis](pendencias/vulgata-genesis-livro-cotejo.md)
+- **Vulgata Clementina.** Gênesis tem os 50 capítulos, incluindo os 360 versículos dos capítulos 21–30. [Cotejo de Gênesis e diferenças de numeração](pendencias/vulgata-genesis-livro-cotejo.md)
 - **Douay-Rheims.** Os 27 livros do Novo Testamento têm texto nos 260 capítulos. Em Lucas 3–24, os 1.019 versículos foram cotejados com a revisão 14693728 do Wikisource. A revisão retirou rótulos de navegação do último versículo de Mateus, Marcos, João, Atos, 1 e 2 Coríntios, 1 e 2 Tessalonicenses, 1 e 2 Timóteo, Tiago, 1 e 2 Pedro, 1 a 3 João e Judas. [Índice de Lucas](../edicoes/douay-rheims/lucas/index.json) · [Lucas no Wikisource](https://en.wikisource.org/w/index.php?title=Bible_(Douay-Rheims,_Challoner)/Luke&oldid=14693728)
 - **Samuel em inglês.** Os arquivos publicados sob 1 e 2 Samuel contêm 1 e 2 Reis. As prévias locais de Samuel têm 31 e 24 capítulos, respectivamente, e já têm cartões de cotejo. [Conferir 1 Samuel](pendencias/douay-rheims-1-samuel-livro-cotejo.md) · [Conferir 2 Samuel](pendencias/douay-rheims-2-samuel-livro-cotejo.md)

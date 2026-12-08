@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-01.pdf",
+      "paginas": [
+        29,
+        34
+      ],
+      "sha256": "0a44ed6fed04906c105badef0a5fb4515dbfd63276c30badb12e69d48b9cd484"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "No príncipio criou Deus o céu e a terra."
+  },
+  "ultimo": {
+    "versiculo": 31,
+    "trecho": "se fêz o dia sexto."
+  },
+  "recorte_sha256": "8c9da51191d1356d39a67d3557a205124b79590cede48982d9ef371cd6c4d3d7",
+  "observacao": "A página 34 traz o fim de Gn 1 e o início de Gn 2. Foram cotejados o sumário, os 31 versículos e os nove rodapés, incluindo a passagem da nota (6) à página 32 e da nota (8) à 33. Na página 29, a revisão humana confirmou os pontos após «Segundo» e «(1873)» no rodapé (1). A transcrição foi cotejada após a correção.",
+  "ocr_sha256": "5ddb02ed43d3e0a4ecb6dc1a96fdc3ab48fb5470c465caac59d6c937f6552536"
+}

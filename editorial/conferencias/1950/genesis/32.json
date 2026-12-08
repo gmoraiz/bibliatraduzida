@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-01.pdf",
+      "paginas": [
+        142,
+        145
+      ],
+      "sha256": "0a44ed6fed04906c105badef0a5fb4515dbfd63276c30badb12e69d48b9cd484"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Continuando Jacó o seu caminho,"
+  },
+  "ultimo": {
+    "versiculo": 32,
+    "trecho": "e que ficou sem movimento."
+  },
+  "recorte_sha256": "6a25423297ada28327864c36b7430e8bb70ed2090ce3da60f1b826d701a9e17c",
+  "observacao": "A página 142 traz o fim de Gn 31 e o início de Gn 32. A página 145 traz o fim de Gn 32 e o início de Gn 33. Duas leituras das páginas 142–145, dos 32 versículos, do sumário e das duas notas. Maanaim no versículo 2 e MAANAIN no rodapé.",
+  "ocr_sha256": "f7c0cd1dcf50ff1d65101e28ecd656c1e26c5556c861c52e7f6eb6959be08bb9"
+}

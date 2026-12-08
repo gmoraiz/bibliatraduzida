@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-01.pdf",
+      "paginas": [
+        52,
+        57
+      ],
+      "sha256": "720ae627e37abf06ac1506766e690c790f9fbb945fc1cac054584d05a1e5d05c"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "HE de saber que a serpente era"
+  },
+  "ultimo": {
+    "versiculo": 24,
+    "trecho": "para guardar a entrada da arvore da vida."
+  },
+  "recorte_sha256": "b44b7dad1b5e93fea85409660342d72ec4065a92fa0d86b82485fc27158e6a5f",
+  "observacao": "Gn 3 começa na página impressa 16, compartilhada com Gn 2. A nota (a) continua na página física 53 e a (c) na 56. A nota (d) termina na mesma página que Gn 3:24. Conferidos o sumário, os 24 versículos e os quatro rodapés. As chamadas ocorrem no interior dos versículos 1, 14, 15 e 24.",
+  "ocr_sha256": "ed319e04e8dc351e4dedc085d9358af4de8acfe9a3771cfa4086e24d270fd11c"
+}

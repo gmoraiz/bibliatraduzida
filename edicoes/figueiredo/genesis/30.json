@@ -1,11 +1,10 @@
 {
   "num": 30,
-  "sumario": "Nascimento de Dan e de Neftali, filhos de Bala, escrava de Raquel: e de Gad, e de Aser filhos de Zelfa, escrava de Lia. Rúben traz umas mandrágoras a Lia. Nascimento de Issacar, de Zabulon e de Dina, filhos de Lia. Raquel tem enfim a José. Jacó quer tornar para a Palestina. Compõe-se com Labão.",
+  "sumario": "Nascimento de Dan e de Neftali, filhos de Bala, escrava de Raquel: e de Gad, e de Aser filhos de Zelfa e escrava de Lia. Traz Rúben umas mandrágoras a Lia. Deseja-as Raquel, e pede-as. Nascimento de Issacar, e de Zabulon, e de Dina filhos de Lia. Raquel tem enfim a José. Jacó quer tornar para a Palestina. Compõe-se com Labão.",
   "versiculos": [
     {
       "n": 1,
-      "texto": "Ora Raquel vendo que ela era infecunda, teve inveja a sua irmã, e disse a seu marido: Dá-me filhos senão morrerei.",
-      "nota": "fn30_1"
+      "texto": "Ora Raquel vendo que ela era infecunda, teve inveja a sua irmã, e disse a seu marido: Dá-me filhos senão morrerei. <sup data-nota=\"fn30_1\">(1)</sup>"
     },
     {
       "n": 2,
@@ -37,8 +36,7 @@
     },
     {
       "n": 9,
-      "texto": "Lia vendo que ela tinha cessado de ter filhos, deu também a seu marido Zelfa sua escrava.",
-      "nota": "fn30_2"
+      "texto": "Lia vendo que ela tinha cessado de ter filhos, deu também a seu marido Zelfa sua escrava. <sup data-nota=\"fn30_2\">(2)</sup>"
     },
     {
       "n": 10,
@@ -86,7 +84,7 @@
     },
     {
       "n": 21,
-      "texto": "Depois deste filho deu à luz uma filha chamada Dina."
+      "texto": "Depois dêste filho deu à luz uma filha chamada Dina."
     },
     {
       "n": 22,
@@ -122,7 +120,7 @@
     },
     {
       "n": 30,
-      "texto": "Tu tinhas pouco, antes que eu viesse para ti; agora, estás rico. Deus te abençoou tanto que eu entrei em tua casa. E' justo que enfim cuide eu também em estabelecer a minha."
+      "texto": "Tu tinhas pouco, antes que eu viesse para ti; agora, estás rico. Deus te abençoou tanto que eu entrei em tua casa. E’ justo que enfim cuide eu também em estabelecer a minha."
     },
     {
       "n": 31,
@@ -158,8 +156,7 @@
     },
     {
       "n": 39,
-      "texto": "Com efeito sucedeu, que estando as ovelhas no fervor do coito, e olhando para estas varas, conceberam uns cordeiros malhados, vários, e de diversas côres.",
-      "nota": "fn30_3"
+      "texto": "Com efeito sucedeu, que estando as ovelhas no fervor do coito, e olhando para estas varas, conceberam uns cordeiros malhados, vários, e de diversas côres. <sup data-nota=\"fn30_3\">(3)</sup>"
     },
     {
       "n": 40,
@@ -180,16 +177,16 @@
   ],
   "notas": {
     "fn30_1": {
-      "rotulo": "SENÃO MORREREI",
+      "rotulo": "(1) SENÃO MORREREI",
       "texto": "S. João Crisóstomo entende que há aqui uma ameaça de suicídio. Não nos parece. Raquel tem mêdo de morrer de tristeza e de vergonha."
     },
     "fn30_2": {
-      "rotulo": "LIA DEU A SEU MARIDO ZELFA",
-      "texto": "E' a quarta esposa de Jacó, que foi assim arrastado à poligamia; primeiro a astúcia de Labão, depois a inveja e as rivalidades de Lia e Raquel."
+      "rotulo": "(2) LIA... DEU A SEU MARIDO ZELFA",
+      "texto": "E’ a quarta espôsa de Jacó, que foi assim arrastado à poligamia; primeiro a astúcia de Labão, depois a inveja e as rivalidades de Lia e Raquel."
     },
     "fn30_3": {
-      "rotulo": "CONCEBERAM UNS CORDEIROS MALHADOS",
-      "texto": "Trata-se dum milagre ou dum fenômeno natural? Jacó atribui à proteção divina o sucesso do meio que empregou, mas o texto não diz formalmente que houve milagre; parece apresentar o uso de varas descortiçadas como um segredo natural que produziu o seu efeito sem prodígio especial. Os Santos Padres divergem. Uns consideram êste fato miraculoso, outros como pertencendo à ordem natural, conforme entendem S. Agostinho e S. Isidoro de Sevilha."
+      "rotulo": "(3) CONCEBERAM UNS CORDEIROS MALHADOS",
+      "texto": "Trata-se dum milagre ou dum fenômeno natural? Jacó atribui à proteção divina o sucesso do meio que empregou, mas o texto não diz formalmente que houve milagre; parece apresentar o uso de varas descortiçadas como um segrêdo natural que produziu o seu efeito sem prodígio especial. Os Santos Padres divergem. Uns consideram êste fato miraculoso, outros como pertencendo à ordem natural, conforme entendem S. Agostinho e S. Isidoro de Sevilha."
     }
   }
 }

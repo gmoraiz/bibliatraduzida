@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-01.pdf",
+      "paginas": [
+        38,
+        41
+      ],
+      "sha256": "0a44ed6fed04906c105badef0a5fb4515dbfd63276c30badb12e69d48b9cd484"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "É de saber que a serpente"
+  },
+  "ultimo": {
+    "versiculo": 24,
+    "trecho": "para guardar a entrada da árvore da vida. (3)"
+  },
+  "recorte_sha256": "7067d23ee90d0ebdd67f016adc4936fb18c74227ee19f00b30f8d4515b980916",
+  "observacao": "A página 38 traz o fim de Gn 2 e o início de Gn 3. A página 41 traz o fim de Gn 3 e o início de Gn 4. Cotejados o sumário, os 24 versículos e as três notas. Gn 3:5 e 3:15 continuam nas páginas 39 e 40, respectivamente.",
+  "ocr_sha256": "caf7199b1db0c76ef2d08b1d0c375a93d97485b1a64a3ed4949484069797830f"
+}

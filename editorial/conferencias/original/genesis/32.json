@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-01.pdf",
+      "paginas": [
+        259,
+        265
+      ],
+      "sha256": "720ae627e37abf06ac1506766e690c790f9fbb945fc1cac054584d05a1e5d05c"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "COntinuando Jacob o seu caminho,"
+  },
+  "ultimo": {
+    "versiculo": 32,
+    "trecho": "e que ficou sem movimento."
+  },
+  "recorte_sha256": "c365a3ea483c33632538fdd3a927c74785b1775f3d9bc07388b026e9bb5ff5ee",
+  "observacao": "A página impressa 229 inclui as notas (d), (e) e (f). Duas leituras nas páginas físicas 259–265. Seis chamadas, duas em 32:30; a nota (a) passa da página 262 à 263. O rodapé (e) começa com «Iste he».",
+  "ocr_sha256": "f0ab871eb5cd30c6f363c65f4ede6a8b825a507e9a1709f4e003d1301241728c"
+}

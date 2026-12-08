@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-01.pdf",
+      "paginas": [
+        112,
+        117
+      ],
+      "sha256": "720ae627e37abf06ac1506766e690c790f9fbb945fc1cac054584d05a1e5d05c"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "(a) ORa o Senhor disse a Abrão:"
+  },
+  "ultimo": {
+    "versiculo": 20,
+    "trecho": "a elle, e a sua mulher com tudo o que tinhão."
+  },
+  "recorte_sha256": "ff78c5679e67aec86c9e17507a8fbe924089e06e7e45d0ccac3fca84a84769f7",
+  "observacao": "O antigo recorte parava no versículo 17. A página física 117, impressa 81, contém os versículos 18–20, antes do início de Gn 13. Duas leituras dos 20 versículos e das quatro notas do tomo I. A nota (a) começa na página física 112 e continua na 113. A data à margem precede o primeiro versículo; a chamada (d) fica entre «Fidalgos» e «o derão».",
+  "ocr_sha256": "efa1866a39697e763f3fbc91261796ef84b82ba0ca07cb5af8d0d668a2d80675"
+}

@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-01.pdf",
+      "paginas": [
+        163,
+        166
+      ],
+      "sha256": "0a44ed6fed04906c105badef0a5fb4515dbfd63276c30badb12e69d48b9cd484"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Neste mesmo tempo deixou Judá seus irmãos,"
+  },
+  "ultimo": {
+    "versiculo": 30,
+    "trecho": "E foi chamado Zara."
+  },
+  "recorte_sha256": "16701575c446ea3989f2bf4b52248781080242a58fa447f9fe074c231b3fa0e3",
+  "observacao": "A página 166 traz o fim de Gn 38 e o início de Gn 39. Duas leituras das páginas 163–166, do sumário, dos 30 versículos e do rodapé (1) de 38:18.",
+  "ocr_sha256": "cc111267f94d688c6ce509870fe2c44d34e369a925e14f0d48239d108138e968"
+}

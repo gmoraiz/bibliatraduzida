@@ -1,6 +1,6 @@
 {
   "num": 24,
-  "sumario": "Jornada de Eliezer, mordomo de Abraão, à Mesopotâmia, onde pede e alcança Rebeca para mulher de Isaac.",
+  "sumario": "Jornada de Eliezer, mordomo de Abraão, à Mesopotâmia, onde pede, e alcança a Rebeca para mulher de Isaac.",
   "versiculos": [
     {
       "n": 1,
@@ -44,8 +44,7 @@
     },
     {
       "n": 11,
-      "texto": "Tendo chegado sôbre a tarde perto de um poço fora da cidade, ao tempo que as mulheres costumam sair a tirar água, fêz descansar os seus camelos, e orou assim a Deus:",
-      "nota": "fn24_1"
+      "texto": "Tendo chegado sôbre a tarde perto de um poço fora da cidade, ao tempo que as mulheres costumam sair a tirar água, fêz descansar os seus camelos, e orou assim a Deus: <sup data-nota=\"fn24_1\">(1)</sup>"
     },
     {
       "n": 12,
@@ -53,8 +52,7 @@
     },
     {
       "n": 13,
-      "texto": "Eis-aqui estou eu ao pé desta fonte, e as filhas dos habitantes da cidade hão de vir tirar água.",
-      "nota": "fn24_2"
+      "texto": "Eis-aqui estou eu ao pé desta fonte, e as filhas dos habitantes da cidade hão de vir tirar água. <sup data-nota=\"fn24_2\">(2)</sup>"
     },
     {
       "n": 14,
@@ -70,7 +68,7 @@
     },
     {
       "n": 17,
-      "texto": "Foi o servo pois encontrar-se com ela, e disse-lhe: Dá-me de beber uma pouca d'água da tua cântara."
+      "texto": "Foi o servo pois encontrar-se com ela, e disse-lhe: Dá-me de beber uma pouca d’água da tua cântara."
     },
     {
       "n": 18,
@@ -78,8 +76,7 @@
     },
     {
       "n": 19,
-      "texto": "Depois que êle bebeu, acrescentou ela: Eu vou também tirar água para os teus camelos, até que todos tenham bebido.",
-      "nota": "fn24_3"
+      "texto": "Depois que êle bebeu, acrescentou ela: Eu vou também tirar água para os teus camelos, até que todos tenham bebido. <sup data-nota=\"fn24_3\">(3)</sup>"
     },
     {
       "n": 20,
@@ -91,8 +88,7 @@
     },
     {
       "n": 22,
-      "texto": "E depois que os camelos beberam, tirou de umas arrecadas de ouro, que pesavam dois siclos, e de dois braceletes, que pesavam dez, e disse-lhe:",
-      "nota": "fn24_4"
+      "texto": "E depois que os camelos beberam, tirou de umas arrecadas de ouro, que pesavam dois siclos, e de dois braceletes, que pesavam dez, e disse-lhe: <sup data-nota=\"fn24_4\">(4)</sup>"
     },
     {
       "n": 23,
@@ -124,8 +120,7 @@
     },
     {
       "n": 30,
-      "texto": "E tendo já visto as arrecadas, e os braceletes nas mãos de sua irmã, que lhe tinha referido tudo quanto aquele homem lhe dissera, foi dar com o homem, quando êle ainda estava junto à fonte com os seus camelos, e disse-lhe:",
-      "nota": "fn24_5"
+      "texto": "E tendo já visto as arrecadas, e os braceletes nas mãos de sua irmã, que lhe tinha referido tudo quanto aquêle homem lhe dissera, foi dar com o homem, quando êle ainda estava junto à fonte com os seus camelos, e disse-lhe: <sup data-nota=\"fn24_5\">(5)</sup>"
     },
     {
       "n": 31,
@@ -177,7 +172,7 @@
     },
     {
       "n": 43,
-      "texto": "eis-me aqui junto a esta fonte: Faze que aquela dentre as moças, que vierem a tirar água, a quem eu disser, dá-me de beber uma pouca d'água da tua cântara,"
+      "texto": "eis-me aqui junto a esta fonte: Faze que aquela dentre as moças, que vierem a tirar água, a quem eu disser, dá-me de beber uma pouca d’água da tua cântara,"
     },
     {
       "n": 44,
@@ -193,7 +188,7 @@
     },
     {
       "n": 47,
-      "texto": "Depois perguntei-lhe eu, e lhe disse: De quem és tu filha? E ela me respondeu: Eu sou filha de Batuel, filho de Nacor, e de Melca sua mulher. Então lhe pendurei eu das orelhas umas arrecadas para adorno do seu rosto e lhe meti uns braceletes nas mãos."
+      "texto": "Depois perguntei-lhe eu, e lhe disse: De quem és tu filha? E ela me respondeu: Eu sou filha de Batuel, filho de Nacor, e de Melca sua mulher. Então lhe pendurei eu das orelhas umas arrecadas para adôrno do seu rosto e lhe meti uns braceletes nas mãos."
     },
     {
       "n": 48,
@@ -209,7 +204,7 @@
     },
     {
       "n": 51,
-      "texto": "Eis-aí está Rebeca diante de ti: Toma-a, e parte com ela, e ela seja esposa do filho de teu amo, conforme o Senhor se tem declarado."
+      "texto": "Eis-aí está Rebeca diante de ti: Toma-a, e parte com ela, e ela seja espôsa do filho de teu amo, conforme o Senhor se tem declarado."
     },
     {
       "n": 52,
@@ -221,7 +216,7 @@
     },
     {
       "n": 54,
-      "texto": "Então postos à mesa, comeram, e beberam juntos, e ficaram ali aquêle dia. Ao outro pela manhã lhes disse o servo de Abraão: Permiti-me que eu volte para meu amo."
+      "texto": "Então postos à mesa, comeram, e beberam juntos. e ficaram ali aquêle dia. Ao outro pela manhã lhes disse o servo de Abraão: Permiti-me que eu volte para meu amo."
     },
     {
       "n": 55,
@@ -265,7 +260,7 @@
     },
     {
       "n": 65,
-      "texto": "e disse ao servo: Que homem é aquêle, que vem pelo campo a encontrar-se conosco? Êle lhe respondeu: É meu amo: E ela tomou muito depressa o seu véu, e se cobriu com êle."
+      "texto": "e disse ao servo: Que homem é aquêle, que vem pelo campo a encontrar-se conosco? Êle lhe respondeu: E’ meu amo: E ela tomou muito depressa o seu véu, e se cobriu com êle."
     },
     {
       "n": 66,
@@ -278,23 +273,23 @@
   ],
   "notas": {
     "fn24_1": {
-      "rotulo": "PERTO DUM POÇO",
-      "texto": "Êste poço foi visitado por Malau, citado por Vigouroux. Em volta dêle tudo atesta a mais alta antiguidade. É curioso, porque tem vários canais de alturas diferentes, para os camelos, ovelhas, cabras e cordeiros."
+      "rotulo": "(1) PERTO DUM POÇO",
+      "texto": "Êste poço foi visitado por Malau, citado por Vigouroux. Em volta dêle tudo atesta a mais alta antiguidade. E’ curioso, porque tem vários canais de alturas diferentes, para os camelos, ovelhas, cabras e cordeiros."
     },
     "fn24_2": {
-      "rotulo": "E AS FILHAS DOS HABITANTES",
-      "texto": "Ainda hoje são as mulheres e as raparigas que se incumbem dêste mister no Oriente."
+      "rotulo": "(2) E AS FILHAS DOS HABITANTES",
+      "texto": "Ainda hoje são as mulheres e as raparigas que se incumbem dêste mister no Oriente,"
     },
     "fn24_3": {
-      "rotulo": "DEPOIS QUE ÊLE BEBEU",
-      "texto": "No texto hebreu está — quando ela acabou de lhe dar de beber."
+      "rotulo": "(3) DEPOIS QUE ÊLE BEBEU",
+      "texto": "No texto hebreu está — <strong>quando ela acabou de lhe dar de beber.</strong>"
     },
     "fn24_4": {
-      "rotulo": "ARRECADAS DE OURO",
-      "texto": "A vulgata traduzia inaures, brincos, arrecadas, o têrmo hebreu nézen. Ora êste nézen, ainda em uso no Oriente, é uma argola de ouro ou de prata, algumas vêzes com pedras e corais incrustados, que as mulheres trazem no nariz. Prisse apresenta-nos o retrato duma mulher árabe com êste enfeite, a que correspondiam, quase sempre, outros iguais que se penduravam nas orelhas. Layard tirou fotografias de mulheres árabes ornadas com êstes enfeites."
+      "rotulo": "(4) ARRECADAS DE OURO",
+      "texto": "A vulgata traduzia <strong>inaures</strong>, brincos, arrecadas, o têrmo hebreu <strong>nézen</strong>. Ora êste <strong>nézen</strong>, ainda em uso no Oriente, é uma argola de ouro ou de prata, algumas vêzes com pedras e corais incrustados, que as mulheres trazem no nariz. Prisse apresenta-nos o retrato duma mulher árabe com êste enfeite, a que correspondiam, quase sempre, outros iguais que se penduravam nas orelhas. Layard tirou fotografias de mulheres árabes ornadas com êstes enfeites."
     },
     "fn24_5": {
-      "rotulo": "BRACELETES",
+      "rotulo": "(5) BRACELETES",
       "texto": "Era enfeite muito em moda; até os homens os usavam, como se vê em muitos baixos relevos, tijolos, inscrições e antiguidades."
     }
   }

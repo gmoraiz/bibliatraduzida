@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-01.pdf",
+      "paginas": [
+        137,
+        143
+      ],
+      "sha256": "720ae627e37abf06ac1506766e690c790f9fbb945fc1cac054584d05a1e5d05c"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "ENtrava Abrão no anno noventa e nove"
+  },
+  "ultimo": {
+    "versiculo": 27,
+    "trecho": "e dos que erão estrangeiros."
+  },
+  "recorte_sha256": "dc0d33ea6049dbcd93e628a44ac9951ae0c0349602bef338477d8b469d9ce1c0",
+  "observacao": "A página impressa 101 é compartilhada com Gn 16. O versículo 27 termina na página impressa 107. Duas leituras do sumário, dos 27 versículos e das três notas. As páginas impressas 102 e 103 repetem no fim de 17:9 e de 17:10 a frase sobre os machos. A nota (a) de 17:11 ocupa as páginas impressas 103–104. As chamadas (b) e (c) estão dentro de 17:15 e 17:20.",
+  "ocr_sha256": "594b960dfb65ca39f47fb9f545627b3d3e8927e223616c7121e0b1b906562585"
+}

@@ -1,6 +1,6 @@
 {
   "num": 2,
-  "sumario": "Abençoa e santifica Deus o dia sétimo. Põe ao homem num paraíso, ou jardim delicioso. Defende-lhe que não coma da árvore da ciência do bem e do mal. De que modo foi Eva formada de Adão. Instituição do matrimônio.",
+  "sumario": "Abençoa e santifica Deus o dia sétimo. Põe ao homem num paraíso, ou jardim delicioso, ornado de tôda a casta de árvore, e regado de muita água: Defende-lhe que não coma da árvore da ciência do bem e do mal. De que modo foi Eva formada de Adão. Instituição do matrimônio.",
   "versiculos": [
     {
       "n": 1,
@@ -16,20 +16,19 @@
     },
     {
       "n": 4,
-      "texto": "Tal foi a origem do céu, e da terra, e assim é que êles foram criados no dia, que o Senhor os criou,",
-      "nota": "fn2_1"
+      "texto": "Tal foi a origem do céu, e da terra, e assim é que êles foram criados no dia, que o Senhor os criou, <sup data-nota=\"fn2_1\">(1)</sup>"
     },
     {
       "n": 5,
-      "texto": "e que criou tôdas as plantas do campo, antes que elas tivessem saido da terra; e tôdas as ervas da terra, antes que elas tivessem arrebentado: porque ainda o Senhor Deus não tinha chovido sôbre a terra, nem o homem, que a devia cultivar, era ainda nada:"
+      "texto": "e que criou tôdas as plantas do campo, antes que elas tivessem saído da terra; e tôdas as ervas da terra. antes que elas tivessem arrebentado: porque ainda o Senhor Deus não tinha chovido sôbre a terra, nem o homem, que a devia cultivar, era ainda nada:"
     },
     {
       "n": 6,
-      "texto": "mas da terra saia uma fonte de água, que lhe regava tôda a superfície."
+      "texto": "mas da terra saía uma fonte de água, que lhe regava tôda a superfície."
     },
     {
       "n": 7,
-      "texto": "Formou pois o Senhor Deus ao homem do limo da terra, e assoprou sôbre o seu rosto um assopro de vida; e recebeu o homem, alma e vida."
+      "texto": "Formou pois o Senhor Deus ao homem do limo da terra, e assoprou sôbre o seu rosto um assôpro de vida; e recebeu o homem, alma e vida."
     },
     {
       "n": 8,
@@ -61,8 +60,7 @@
     },
     {
       "n": 15,
-      "texto": "Tomou pois o Senhor Deus ao homem, e pô-lo no paraíso das delícias, para êle o hortar e guardar.",
-      "nota": "fn2_2"
+      "texto": "Tomou pois o Senhor Deus ao homem, e pô-lo no paraíso das delícias, para êle o hortar e guardar. <sup data-nota=\"fn2_2\">(2)</sup>"
     },
     {
       "n": 16,
@@ -107,12 +105,12 @@
   ],
   "notas": {
     "fn2_1": {
-      "rotulo": "CRONOLOGIA BÍBLICA",
-      "texto": "Não existe uma cronologia bíblica, e conquanto apareçam vários sistemas e se tenham defendido variadas hipóteses, mais ou menos rigorosamente fundamentadas, contudo a Igreja nunca se pronuncia sôbre tão delicado assunto. \"E', diz o Cardeal Meignan, um êrro acreditar que a Igreja estabeleça para a antiguidade do homem esta ou aquela duração, por isso que nunca emitiu o seu juízo sôbre a questão\". Quanto às datas que encimam vários capítulos, ou parte da Bíblia, fique desde já assente, que nem fazem parte do texto inspirado nem são dos hagiógrafos, mas de diversos comentadores."
+      "rotulo": "(1)",
+      "texto": "Não existe uma cronologia bíblica, e conquanto apareçam vários sistemas e se tenham defendido variadas hipóteses, mais ou menos rigorosamente fundamentadas, contudo a Igreja nunca se pronuncia sôbre tão delicado assunto. “E’, diz o Cardeal Meignan, um êrro acreditar que a Igreja estabeleça para a antiguidade do homem esta ou aquela duração, por isso que nunca emitiu o seu juízo sôbre a questão”. Quanto às datas que encimam vários capítulos, ou parte da Bíblia, fique desde já assente, que nem fazem parte do texto inspirado nem são dos hagiógrafos, mas de diversos comentadores."
     },
     "fn2_2": {
-      "rotulo": "PARAÍSO DAS DELÍCIAS",
-      "texto": "A palavra paraíso corresponde ao hebreu pardês e ao persa paradoesa, significa parque, jardim cerrado e plantado de árvores. O texto determina a situação do paraíso terrestre, dizendo que o Éden estava situado no levante, banhado por quatro rios, ou melhor, por um rio que se dividia em quatro braços, que se chamavam Fison, Geon, Tigre e Eufrates. A identificação dos dois últimos não oferece dúvidas; outro tanto não sucede com os primeiros, e daí a dificuldade de localizar o paraíso terrestre. Têm-se apresentado várias conjeturas, mas nada de positivo se sabe, porque o dilúvio e tantos acidentes cósmicos, no decurso dos séculos, podem ter modificado notàvelmente a topografia dêsses lugares, tornando difíceis, senão baldadas, quaisquer pesquisas. A terra de Hevilat, banhada pelo Fison, é a Cólchida, o país dos metais preciosos, onde os argonautas iam procurar o velo de ouro. O Geon parece ser o moderno Aras, que vai desaguar no mar Cáspio. Por tudo isto o sábio filólogo alemão Ebers diz \"que o paraíso terrestre deve ser procurado nas origens do Tigre e do Eufrates, e a isso chegamos pelos conhecimentos de etnografia, geografia, história hebraica, crónicas arménias e, dum modo particular, da filologia comparada\". Sayce, professor em Oxford, sustenta que o paraíso estava situado na planície de Babilónia, e que o rio que o banhava era o gôlfo Pérsico, chamado pelos babilónios o rio amargo. The higher Criticism and the verdict of the Monuments (1895). Não se trata dum mito geográfico ou pura ficção, mas sim da primeira página da história da humanidade, história cujos documentos têm passado através dos séculos gravados nas pedras dos templos das mais antinômicas religiões, e nas mitologias de todos os povos."
+      "rotulo": "(2) PARAÍSO DAS DELÍCIAS",
+      "texto": "A palavra paraíso corresponde ao hebreu pardês e ao persa paradoesa, significa parque, jardim cerrado e plantado de árvores. O texto determina a situação do paraíso terrestre, dizendo que o Éden estava situado no levante, banhado por quatro rios, ou melhor, por um rio que se dividia em quatro braços, que se chamavam Fison, Geon, Tigre e Eufrates. A identificação dos dois últimos não oferece dúvidas; outro tanto não sucede com os primeiros, e daí a dificuldade de localizar o paraíso terrestre. Têm-se apresentado várias conjeturas, mas nada de positivo se sabe, porque o dilúvio e tantos acidentes cósmicos, no decurso dos séculos, podem ter modificado notàvelmente a topografia dêsses lugares, tornando difíceis, senão baldadas, quaisquer pesquisas. A terra de Hevilat, banhada pelo Fison, é a Cólchida, o país dos metais preciosos, onde os argonautas iam procurar o velo de ouro. O Geon parece ser o moderno Aras, que vai desaguar no mar Cáspio. Por tudo isto o sábio filólogo alemão Ebers diz “que o paraíso terrestre deve ser procurado nas origens do Tigre e do Eufrates, e a isso chegamos pelos conhecimentos de etnografia, geografia, história hebraica, crônicas armênias e, dum modo particular, da filologia comparada”. Sayce, professor em Oxford, sustenta que o paraíso estava situado na planície de Babilônia, e que o rio que o banhava era o gôlfo Pérsico, chamado pelos babilônios o rio amargo. The higher Criticism and the verdict of the Monuments (1895). Não se trata dum mito geográfico ou pura ficção, mas sim da primeira página da história da humanidade, história cujos documentos têm passado através dos séculos gravados nas pedras dos templos das mais antinômicas religiões, e nas mitologias de todos os povos."
     }
   }
 }

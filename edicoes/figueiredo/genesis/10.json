@@ -20,7 +20,7 @@
     },
     {
       "n": 5,
-      "texto": "Êstes repartiram entre si as ilhas das nações, estabelecendo-se em diversos países, onde cada um teve a sua língua, as suas famílias, e o seu povo particular."
+      "texto": "Êstes repartiram entre si as ilhas das nações. estabelecendo-se em diversos países, onde cada um teve a sua língua, as suas famílias, e o seu povo particular."
     },
     {
       "n": 6,
@@ -32,8 +32,7 @@
     },
     {
       "n": 8,
-      "texto": "Ora, Cus foi pai de Nemrod, o qual Nemrod começou a ser poderoso na terra.",
-      "nota": "fn10_1"
+      "texto": "Ora, Cus foi pai de Nemrod, o qual Nemrod começou a ser poderoso na terra. <sup data-nota=\"fn10_1\">(1)</sup>"
     },
     {
       "n": 9,
@@ -41,7 +40,7 @@
     },
     {
       "n": 10,
-      "texto": "A cidade capital do seu reino foi Babilónia, além das de Arac, Acad e Calana na terra de Senaar."
+      "texto": "A cidade capital do seu reino foi Babilônia, além das de Arac, Acad e Calana na terra de Senaar."
     },
     {
       "n": 11,
@@ -61,7 +60,7 @@
     },
     {
       "n": 15,
-      "texto": "Canaã gerou a Sidon, que foi seu filho primogénito;"
+      "texto": "Canaã gerou a Sidon, que foi seu filho primogênito;"
     },
     {
       "n": 16,
@@ -77,7 +76,7 @@
     },
     {
       "n": 19,
-      "texto": "Os limites porém de Canaã eram desde o caminho, que vem de Sidônia para Gerara, até Gaza, e até entrar em Sodoma, em Gomorra, em Adama e em Seboim até Leza."
+      "texto": "Os limites porém de Canaã eram desde o caminho, que vem de Sidônia para Gérara, até Gaza, e até entrar em Sodoma, em Gomorra, em Adama e em Seboim até Leza."
     },
     {
       "n": 20,
@@ -93,7 +92,7 @@
     },
     {
       "n": 23,
-      "texto": "Os filhos de Arão foram Us, Hui, Heter e Més."
+      "texto": "Os filhos de Arão foram Us, Hul, Heter e Més."
     },
     {
       "n": 24,
@@ -109,7 +108,7 @@
     },
     {
       "n": 27,
-      "texto": "a Adorão, a Usai, a Decla,"
+      "texto": "a Adorão, a Usal, a Decla,"
     },
     {
       "n": 28,
@@ -117,7 +116,7 @@
     },
     {
       "n": 29,
-      "texto": "a Ofir, a Hévila, a Jobab. Eis-aqui todos os filhos de Jectan."
+      "texto": "a Ofir, a Hèvila, a Jobab. Eis-aqui todos os filhos de Jectan."
     },
     {
       "n": 30,
@@ -129,18 +128,17 @@
     },
     {
       "n": 32,
-      "texto": "E êstes são os descendentes de Noé, segundo os diversos povos, que dêles saíram. Destas famílias é que procedem tôdas as nações da terra depois do dilúvio.",
-      "nota": "fn10_2"
+      "texto": "E êstes são os descendentes de Noé, segundo os diversos povos, que dêles saíram. Destas famílias é que procedem tôdas as nações da terra depois do dilúvio. <sup data-nota=\"fn10_2\">(2)</sup>"
     }
   ],
   "notas": {
     "fn10_1": {
-      "rotulo": "NEMROD",
-      "texto": "As tradições assírio-caldaicas dão-nos notícia dum herói que lembra o Nemrod bíblico. Chamava-se Gilgamés."
+      "rotulo": "(1) NEMROD",
+      "texto": "As tradições assírio-caldaicas dão-nos notícia dum herói que lembra o Nemrod bíblico. Chamava-se Gilgamês."
     },
     "fn10_2": {
-      "rotulo": "TÁBUA ETNOGRÁFICA",
-      "texto": "Esta é a chamada tábua etnográfica de Moisés. — I. Os camitas foram os primeiros que se afastaram do centro comum da humanidade, ocuparam a parte mais vasta do território, e fundaram as mais antigas monarquias. 1.° Cus e os cusitas estenderam-se desde a Babilónia até à Etiópia. 2.° Misraim povoou o Egito. 3.° Fut habitou as costas setentrionais da África. 4.° Canaã habitou a Cananéia. Nas inscrições hieroglíficas encontra-se a confirmação e narração do Génesis. — II Os descendentes de Sem ocuparam a parte de terra que se estende entre o Mediterrâneo e o Índico, dum lado e do nordeste da Lídia à península arábica; ao sul Arão habitou a Síria; Arfaxad a Caldéia; Assur a Assíria; Elam a Elamida, que mais tarde foi a Pérsia; Jectan a Arábia. — III De Jafé saíram: 1.° Gomer, pai dos celtas; 2.° Magog, das raças teutônicas; 3.° Madaio, medas e persas; 4.° Javean, gregos e italiotas, etc.; 5.° Tubal, os iberos; 6.° Mosoc, os capadócios; 7.° Tiras, os eslavos. A tradição grega conservou a lembrança de origem asiática de Jafé."
+      "rotulo": "(2)",
+      "texto": "Esta é a chamada tábua etnográfica de Moisés. — I. Os camitas foram os primeiros que se afastaram do centro comum da humanidade, ocuparam a parte mais vasta do território, e fundaram as mais antigas monarquias. 1.º Cus e os cusitas estenderam-se desde a Babilônia até à Etiópia. 2.º Misraim povoou o Egito. 3.º Fut habitou as costas setentrionais da África. 4.º Canaã habitou a Cananéia. Nas inscrições hieroglíficas encontra-se a confirmação e narração do Gênesis. — II Os descendentes de Sem ocuparam a parte de terra que se estende entre o Mediterrâneo e o índico, dum lado e do nordeste da Lídia a península arábica; ao sul Arão habitou a Síria; Arfaxad a Caldéia; Assur a Assíria; Elam a Elamida, que mais tarde foi a Pérsia; Jectan a Arábia. — III De Jafé saíram: 1.º Gomer, pai dos celtas; 2.º Magog, das raças teutônicas; 3.º Madaio, medas e persas; 4.º Javean, gregos e italiotas, etc.; 5.º Tubal, os iberos; 6.º Mosoc, os capadócios; 7.º Tiras, os eslavos. A tradição grega conservou a lembrança de origem asiática de Jafé."
     }
   }
 }

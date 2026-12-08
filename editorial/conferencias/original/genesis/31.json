@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-01.pdf",
+      "paginas": [
+        248,
+        258
+      ],
+      "sha256": "720ae627e37abf06ac1506766e690c790f9fbb945fc1cac054584d05a1e5d05c"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "JAcob como ouvio estarem os filhos"
+  },
+  "ultimo": {
+    "versiculo": 55,
+    "trecho": "e tornou-se para sua casa."
+  },
+  "recorte_sha256": "472b2ef980b4093881883c643bd5f5a08d425c4a42c67193f812d3ea5a560249",
+  "observacao": "As notas (e) e (f) terminam na página impressa 222, com o retorno de Labão. Duas leituras nas páginas físicas 248–258. Seis chamadas. A nota (a) continua na página 252. A mancha em 31:32 cobre o sinal depois de «dizia». A leitura editorial [,] remete à fotografia; a vírgula está na edição de 1950. O impresso repete 10, segue com 11 e 13 e traz 36 entre 45 e 47.",
+  "ocr_sha256": "cf1af077e2a153819d888b711f0feeb1941d82f8625f60309e71061bfc9d2930"
+}

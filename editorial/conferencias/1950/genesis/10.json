@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-01.pdf",
+      "paginas": [
+        58,
+        60
+      ],
+      "sha256": "0a44ed6fed04906c105badef0a5fb4515dbfd63276c30badb12e69d48b9cd484"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Eis-aqui as gerações dos filhos de Noé,"
+  },
+  "ultimo": {
+    "versiculo": 32,
+    "trecho": "as nações da terra depois do dilúvio. (2)"
+  },
+  "recorte_sha256": "459abd7b8c9681c0acdd8e4b65211bb94313b7f1866055d614b5721955057b23",
+  "observacao": "A página 58 traz o fim de Gn 9 e o início de Gn 10. Conferidos os 32 versículos e as duas notas. A nota (2) da página 60 inicia diretamente com «Esta é a chamada tábua etnográfica de Moisés.»",
+  "ocr_sha256": "b45b8f025d6e9cc2f5c5060d77079e9b507ba7fae6755735ec3f2a56ec842a83"
+}

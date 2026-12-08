@@ -1,6 +1,6 @@
 {
   "num": 26,
-  "sumario": "Jornada de Isaac a Gérara e o que nela lhe sucedeu. Sua tornada para Bersabé. Aliança entre êle e Abimelec. Casamento de Esaú.",
+  "sumario": "Jornada de Isaac a Gérara, e o que nela lhe sucedeu. Sua tornada para Bersabé. Aliança entre êle e Abimelec. Casamento de Esaú.",
   "versiculos": [
     {
       "n": 1,
@@ -16,12 +16,11 @@
     },
     {
       "n": 4,
-      "texto": "Multiplicarei a tua raça como as estrelas do céu, e darei à tua posteridade tôdas estas terras, que vês; e tôdas as nações da terra serão benditas naquele, que sairá de ti;",
-      "nota": "fn26_1"
+      "texto": "Multiplicarei a tua raça como as estrêlas do céu, e darei à tua posteridade tôdas estas terras, que vês; e tôdas as nações da terra serão benditas naquele, que sairá de ti; <sup data-nota=\"fn26_1\">(1)</sup>"
     },
     {
       "n": 5,
-      "texto": "pois que Abraão obedeceu à minha voz; e observou os meus preceitos, e as minhas ordenações, as minhas cerimónias, e as leis."
+      "texto": "pois que Abraão obedeceu à minha voz; e observou os meus preceitos, e as minhas ordenações, as minhas cerimônias, e as leis."
     },
     {
       "n": 6,
@@ -29,8 +28,7 @@
     },
     {
       "n": 7,
-      "texto": "E como os habitantes daquele país lhe perguntassem, que coisa lhe era Rebeca, êle lhes respondeu: E' minha irmã. Porque temeu confessar-lhes que era sua mulher, pelo receio que tinha não o matassem, por causa da beleza da esposa.",
-      "nota": "fn26_2"
+      "texto": "E como os habitantes daquele país lhe perguntassem, que coisa lhe era Rebeca, êle lhes respondeu: E’ minha irmã. Porque temeu confessar-lhes que era sua mulher, pelo receio que tinha não o matassem, por causa da beleza da espôsa. <sup data-nota=\"fn26_2\">(2)</sup>"
     },
     {
       "n": 8,
@@ -42,16 +40,15 @@
     },
     {
       "n": 10,
-      "texto": "Replicou Abimelec: Por que nos enganaste em semelhante matéria? Podia muito bem suceder, que algum do povo abusasse de tua mulher, e então imputar-nos-ias tu a nós esse grande pecado. Depois mandou passar esta ordem por todo o povo:"
+      "texto": "Replicou Abimelec: Por que nos enganaste em semelhante matéria? Podia muito bem suceder, que algum do povo abusasse de tua mulher, e então imputar-nos-ias tu a nós êsse grande pecado. Depois mandou passar esta ordem por todo o povo:"
     },
     {
       "n": 11,
-      "texto": "Todo aquêle, que tocar a mulher deste homem, será punido de morte."
+      "texto": "Todo aquêle, que tocar a mulher dêste homem, será punido de morte."
     },
     {
       "n": 12,
-      "texto": "Ora Isaac tendo semeado naquela terra, colheu no mesmo ano cento por um: porque o Senhor o abençoou.",
-      "nota": "fn26_3"
+      "texto": "Ora Isaac tendo semeado naquela terra, colheu no mesmo ano cento por um: porque o Senhor o abençoou. <sup data-nota=\"fn26_3\">(3)</sup>"
     },
     {
       "n": 13,
@@ -67,8 +64,7 @@
     },
     {
       "n": 16,
-      "texto": "O mesmo Abimelec chegou a dizer a Isaac: Retira-te de viveres aqui conosco; pois que te tens feito muito mais poderoso do que nós.",
-      "nota": "fn26_4"
+      "texto": "O mesmo Abimelec chegou a dizer a Isaac: Retira-te de viveres aqui conosco; pois que te tens feito muito mais poderoso do que nós. <sup data-nota=\"fn26_4\">(4)</sup>"
     },
     {
       "n": 17,
@@ -84,7 +80,7 @@
     },
     {
       "n": 20,
-      "texto": "Mas ainda nesta ocasião houve contenda entre os pastores de Gérara, e os de Isaac, sustentando os primeiros que a água era sua. Por isso chamou Isaac a êste poço Calúnia, atendendo ao que lhe tinha acontecido."
+      "texto": "Mas ainda nesta ocasião houve contenda entre os pastôres de Gérara, e os de Isaac, sustentando os primeiros que a água era sua. Por isso chamou Isaac a êste poço Calúnia, atendendo ao que lhe tinha acontecido."
     },
     {
       "n": 21,
@@ -92,7 +88,7 @@
     },
     {
       "n": 22,
-      "texto": "Partido dali, abriu outro poço, acêrca do qual não houve contestação nenhuma. Por isso o chamou Isaac Largura, dizendo: Agora nos pôs o Senhor ao largo, e nos fêz crescer na terra."
+      "texto": "Partido dali, abriu outro poço; acêrca do qual não houve contestação nenhuma. Por isso o chamou Isaac Largura, dizendo: Agora nos pôs o Senhor ao largo, e nos fêz crescer na terra."
     },
     {
       "n": 23,
@@ -140,8 +136,7 @@
     },
     {
       "n": 34,
-      "texto": "Esaú tendo quarenta anos, tomou por mulheres a Judite filha de Beeri Heteu, e a Basemate filha de Elon, do mesmo país;",
-      "nota": "fn26_5"
+      "texto": "Esaú tendo quarenta anos, tomou por mulheres a Judite filha de Beeri Heteu, e a Basemate filha de Elon, do mesmo país; <sup data-nota=\"fn26_5\">(5)</sup>"
     },
     {
       "n": 35,
@@ -150,24 +145,24 @@
   ],
   "notas": {
     "fn26_1": {
-      "rotulo": "AS NAÇÕES DA TERRA SERÃO BENDITAS",
-      "texto": "E' confirmação da promessa feita a Abraão, e que a tradição judaica e cristã sempre referiu ao Messias."
+      "rotulo": "(1) AS NAÇÕES DA TERRA SERÃO BENDITAS",
+      "texto": "E’ a confirmação da promessa feita a Abraão, e que a tradição judaica e cristã sempre referiu ao Messias."
     },
     "fn26_2": {
-      "rotulo": "É MINHA IRMÃ",
-      "texto": "E' a repetição do procedimento de Abraão em idênticas circunstâncias. (Gen 12, 13; 20, 2); porém Rebeca era prima de Isaac, por Taró, avô de Isaac e bisavô de Rebeca; mas nós já dissemos que as palavras usadas para exprimirem os graus de parentesco não tinham, entre os antigos, a rigorosa precisão que hoje têem."
+      "rotulo": "(2) É MINHA IRMÃ",
+      "texto": "E’ a repetição do procedimento de Abraão em idênticas circunstâncias. (Gen 12, 13; 20, 2); porém Rebeca era prima de Isaac, por Taré, avô de Isaac e bisavô de Rebeca; mas nós já dissemos que as palavras usadas para exprimirem os graus de parentesco não tinham, entre os antigos, a rigorosa precisão que hoje têem."
     },
     "fn26_3": {
-      "rotulo": "CENTO POR UM",
+      "rotulo": "(3)",
       "texto": "Esta bênção refere-se à colheita, que foi excepcionalmente abundante."
     },
     "fn26_4": {
-      "rotulo": "RETIRA-TE",
+      "rotulo": "(4) RETIRA-TE",
       "texto": "A causa desta inimizade é a inveja que ocasionou tantas e tão funestas inimizades."
     },
     "fn26_5": {
-      "rotulo": "TOMOU POR MULHERES",
-      "texto": "Além destas Esaú esposou Maelete, filha de Ismael e irmã de Nabaiote (Gên 28, 9). Ora numa outra passagem do Génesis (36, 2) as três mulheres de Esaú são designadas pelos nomes de: Ada, filha de Elon Heteu, Olibama, filha de Ana, filha de Sebeon o Heveu e Basemate filha de Ismael, irmã de Nabaiote. Como explicar estas mudanças de nomes? Erros dos copistas. Na transcrição dos manuscritos eram frequentes as transposições e as alterações dos nomes próprios; e assim estas variações não podem ser imputadas a Moisés, mas aos copistas. Além disso tanto os homens como as mulheres podiam usar diferentes nomes. Quanto porém a chamar-se aqui Heveu o mesmo indivíduo que depois se chama Heteu bem pode ser, pela mesma razão que um homem pode ser chamado portuense e português. Heveu designa uma raça particular, e Heteu um nome mais genérico, significando habitante do país de Canaã. Assim resolve Vigouroux a dificuldade."
+      "rotulo": "(5) TOMOU POR MULHERES...",
+      "texto": "Além destas Esaú esposou Maelete, filha de Ismael e irmã de Nabaiote (Gên 28, 9). Ora numa outra passagem do Gênesis (36, 2) as três mulheres de Esaú são designadas pelos nomes de: Ada, filha de Elon Heteu, Olibama, filha de Ana, filha de Sebeon o Heveu e Basemate filha de Ismael, irmã de Nabaiote. Como explicar estas mudanças de nomes? Erros dos copistas. Na transcrição dos manuscritos eram freqüentes as transposições e as alterações dos nomes próprios; e assim estas variações não podem ser imputadas a Moisés, mas aos copistas. Além disso tanto os homens como as mulheres podiam usar diferentes nomes. Quanto porém a chamar-se aqui Heveu o mesmo indivíduo que depois se chama Heteu bem pôde ser, pela mesma razão que um homem pôde ser chamado portuense e português. Heveu designa uma raça particular, e Heteu um nome mais genérico, significando habitante do país de Canaã. Assim resolve Vigouroux a dificuldade."
     }
   }
 }

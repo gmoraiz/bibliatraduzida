@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-01.pdf",
+      "paginas": [
+        151,
+        154
+      ],
+      "sha256": "0a44ed6fed04906c105badef0a5fb4515dbfd63276c30badb12e69d48b9cd484"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Entretanto falou Deus a Jacó,"
+  },
+  "ultimo": {
+    "versiculo": 29,
+    "trecho": "Esaú e Jacó o sepultaram. (5)"
+  },
+  "recorte_sha256": "dc4eabf8a161f5ae63d7568ed91d959149f3af058923f1df82c0c3574954504e",
+  "observacao": "A página 154 traz o fim de Gn 35 e o início de Gn 36. Duas leituras das páginas 151–154, dos 29 versículos e cinco notas. O exemplar imprime um ponto depois da chamada (3) em 35:19.",
+  "ocr_sha256": "de5df3cb9e8764534ee0a2dab21c3f053f6ccfb01f16ab7033a3f67385921ca7"
+}

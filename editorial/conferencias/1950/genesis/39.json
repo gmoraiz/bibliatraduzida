@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-01.pdf",
+      "paginas": [
+        166,
+        169
+      ],
+      "sha256": "0a44ed6fed04906c105badef0a5fb4515dbfd63276c30badb12e69d48b9cd484"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Conduzido pois José ao Egito,"
+  },
+  "ultimo": {
+    "versiculo": 23,
+    "trecho": "as coisas lhe sucedessem felizmente."
+  },
+  "recorte_sha256": "0bea1e54a7e3f46c0066b960dc7ec301458b310906e2325fe773942ee75b2534",
+  "observacao": "A página 166 traz o fim de Gn 38 e o início de Gn 39. A página 169 traz o fim de Gn 39 e o início de Gn 40. Duas leituras dos 23 versículos e das seis chamadas do impresso. A nota (1) reúne «EUNUCO DE FARAÓ» e «GENERAL DAS SUAS TROPAS», cujo texto continua na página 167. A nota (4) passa de 168 a 169.",
+  "ocr_sha256": "2b46a4ad2ffa3cbc9d6de43363df86405d49c4eb5762f6640bc202a952491a07"
+}

@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-01.pdf",
+      "paginas": [
+        224,
+        230
+      ],
+      "sha256": "720ae627e37abf06ac1506766e690c790f9fbb945fc1cac054584d05a1e5d05c"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "ISaac pois tendo feito chamar a Jacob,"
+  },
+  "ultimo": {
+    "versiculo": 22,
+    "trecho": "vos offerecerei o Dizimo."
+  },
+  "recorte_sha256": "b059fd41bf5cf01cffad2e6a0e1a2a48ddc29d7ac99bbb4c3d581f7fac36134f",
+  "observacao": "As páginas impressas 188–194 contêm todo o capítulo. A nota sobre a pedra termina na página impressa 194 com a referência a Elagabalo. Duas leituras nas páginas físicas 224–230. O nono parágrafo volta ao número 7 na página 225, seguido de 9, 10, 11 e 12. A numeração retoma em 14 na página 227. Mantidos os números impressos. Seis notas, (e) e (f) continuam nas páginas 229 e 230.",
+  "ocr_sha256": "3dce46bcfdcd6b32be71efc5a436fe8ca355447b6f65201595b04256ee474fb3"
+}

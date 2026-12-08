@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-01.pdf",
+      "paginas": [
+        82,
+        86
+      ],
+      "sha256": "0a44ed6fed04906c105badef0a5fb4515dbfd63276c30badb12e69d48b9cd484"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Ora, o Senhor apareceu a Abraão"
+  },
+  "ultimo": {
+    "versiculo": 33,
+    "trecho": "Abraão voltou para sua casa."
+  },
+  "recorte_sha256": "6fea8896b327b1d25d35eed96888cbd275c824eefb58e9bdf15fcdc1ec65e2a1",
+  "observacao": "A página 82 traz o fim de Gn 17 e o início de Gn 18. Conferidos os 33 versículos e os quatro comentários. A chamada de Gn 18:2 vem depois de dois-pontos; a nota começa sem título. Conferida a continuação da nota (3) na página 85.",
+  "ocr_sha256": "38891ca2b4568b76255d87c81a6374cb8d67f962ff3961f3e7cbd5c7c08eb659"
+}

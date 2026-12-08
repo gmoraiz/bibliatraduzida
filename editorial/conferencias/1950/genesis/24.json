@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-01.pdf",
+      "paginas": [
+        104,
+        111
+      ],
+      "sha256": "0a44ed6fed04906c105badef0a5fb4515dbfd63276c30badb12e69d48b9cd484"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Ora Abraão estava velho,"
+  },
+  "ultimo": {
+    "versiculo": 67,
+    "trecho": "que a morte de sua mãe lhe causara."
+  },
+  "recorte_sha256": "3bb77f570e02de379f0d1a9abf09819edb21685f8e381c5262ee9299572b40b4",
+  "observacao": "A página 104 traz o fim de Gn 23 e o início de Gn 24. A página 111 traz o fim de Gn 24 e o início de Gn 25. Conferidos 67 versículos e cinco notas nas páginas 104–111. O versículo 22 atravessa as páginas 106–107, e a chamada (4) vem depois de «disse-lhe:».",
+  "ocr_sha256": "b3210ef0e0d5612c62d6940c93033731c73fd94fffe6e686ad0e04f56eae5373"
+}

@@ -2,47 +2,127 @@
   "num": 50,
   "sumario": "Exéquias de Jacó. Morte de José.",
   "versiculos": [
-    { "n": 1, "texto": "José, vendo que seu pai tinha expirado, lançou-se sôbre o seu rosto, e o beijou, chorando." },
-    { "n": 2, "texto": "Mandou aos médicos, que tinha em seu serviço, que embalsamassem o corpo de seu pai.", "nota": "fn50_1" },
-    { "n": 3, "texto": "E êles executaram a ordem, que José lhes tinha dado, no que se passaram quarenta dias: porque êste é o costume, empregar-se todo êste tempo em embalsamar os corpos dos mortos. E o Egito chorou a Jacó setenta dias.", "nota": "fn50_2" },
-    { "n": 4, "texto": "Acabado que foi o tempo do nojo, disse José aos oficiais de Faraó: Se eu achei graça diante de vós, rogo-vos, que representeis ao rei," },
-    { "n": 5, "texto": "que meu pai me disse: Tu vês que eu morro: promete-me pois com juramento que me hás de sepultar no jazigo, que eu fiz abrir para mim na terra de Canaã. Eu pois irei sepultar meu pai, e tornarei logo." },
-    { "n": 6, "texto": "Faraó lhe disse: Vai, e sepulta teu pai, visto ter-te êle obrigado a isso com juramento." },
-    { "n": 7, "texto": "E quando José foi, acompanharam-no todos os primeiros oficiais da casa de Faraó, e todos os grandes do Egito,", "nota": "fn50_3" },
-    { "n": 8, "texto": "com a casa de José e com todos os seus irmãos, que o seguiram, deixando na terra de Gessen os seus meninos, e todos os seus rebanhos." },
-    { "n": 9, "texto": "Teve também José na sua comitiva carruagens, e cavaleiros; de sorte, que se viu nesta função um numeroso concurso de pessoas." },
-    { "n": 10, "texto": "Depois que chegaram à eira de Atad, a qual está situada da banda de além do Jordão, celebraram ali o funeral por sete dias com grandes prantos, e altos gritos." },
-    { "n": 11, "texto": "O que tendo visto os habitantes da terra de Canaã, disseram: Grande pranto é êste dos egípcios. Por isso se ficou chamando aquêle lugar o Pranto do Egito." },
-    { "n": 12, "texto": "Cumpriram pois os filhos de Jacó o que êle lhes tinha mandado:" },
-    { "n": 13, "texto": "E tendo o levado à terra de Canaã, o sepultaram na caverna dobrada, que Abraão tinha comprado a Efron heteu, com êste campo, que olha para Mambre, para dela fazer o seu jazigo." },
-    { "n": 14, "texto": "Tanto que José sepultou seu pai, tornou êle a vir para o Egito com seus irmãos, e tôda a comitiva." },
-    { "n": 15, "texto": "Depois da morte de Jacó tiveram mêdo os irmãos de José, e disseram uns para os outros: Poderá José lembrar-se agora da injúria, que padeceu, e tornar-nos todo o mal, que nós lhe fizemos." },
-    { "n": 16, "texto": "Mandaram êles pois dizer-lhe: Teu pai antes de morrer ordenou-nos," },
-    { "n": 17, "texto": "que da sua parte te disséssemos: Eu te conjuro, que te esqueças do crime de teus irmãos, e daquela negra maldade, que êles usaram contra ti. Nós te suplicamos também, que perdoes esta iniquidade aos servos do Deus de teu pai. José, tendo ouvido estas palavras, chorou." },
-    { "n": 18, "texto": "E seus irmãos, tendo-o vindo buscar, se prostraram diante dêle, adorando-o, e lhe disseram: Nós somos teus servos." },
-    { "n": 19, "texto": "Aos quais êle respondeu: Não tenhais mêdo: Acaso podemos nós resistir à vontade de Deus?" },
-    { "n": 20, "texto": "Vós intentastes fazer-me mal: Mas Deus trocou êsse mal em bem, para me exaltar a mim, como vós presentemente vêdes, e para salvar a muitos povos." },
-    { "n": 21, "texto": "Não temais logo: Eu vos sustentarei a vós, e aos vossos filhinhos. E êle os consolou, falando-lhes com muita brandura, e muito carinho." },
-    { "n": 22, "texto": "Assistiu José no Egito com tôda a casa de seu pai, e viveu cem anos. Êle viu os filhos de Efraim até à terceira geração. Maquir, filho de Manassés, também teve filhos, que ao nascerem foram recebidos sôbre os joelhos de José." },
-    { "n": 23, "texto": "Ao depois disse José a seus irmãos: Deus vos há de visitar depois da minha morte, e vos há de fazer passar desta terra para a que êle jurou que havia de dar a Abraão, a Isaac, e a Jacó." },
-    { "n": 24, "texto": "Êle pois os obrigou com juramento, dizendo: Deus vos há de visitar: Transportai então os meus ossos convosco dêste lugar." },
-    { "n": 25, "texto": "Depois morreu em idade de cento e dez anos completos, e o seu corpo, tendo sido embalsamado, foi pôsto num caixão no Egito.", "nota": "fn50_4" }
+    {
+      "n": 1,
+      "texto": "José, vendo que seu pai tinha expirado, lançou-se sôbre o seu rosto, e o beijou, chorando."
+    },
+    {
+      "n": 2,
+      "texto": "Mandou aos médicos, que tinha em seu serviço, que embalsamassem o corpo de seu pai. <sup data-nota=\"fn50_1\">(1)</sup>"
+    },
+    {
+      "n": 3,
+      "texto": "E êles executaram a ordem, que José lhes tinha dado, no que se passaram quarenta dias: porque êste é o costume, empregar-se todo êste tempo em embalsamar os corpos dos mortos. E o Egito chorou a Jacó setenta dias. <sup data-nota=\"fn50_2\">(2)</sup>"
+    },
+    {
+      "n": 4,
+      "texto": "Acabado que foi o tempo do nojo, disse José aos oficiais de Faraó: Se eu achei graça diante de vós, rogo-vos, que representeis ao rei,"
+    },
+    {
+      "n": 5,
+      "texto": "que meu pai me disse: Tu vês que eu morro: promete-me pois com juramento que me hás de sepultar no jazigo, que eu fiz abrir para mim na terra de Canaã. Eu pois irei sepultar meu pai, e tornarei logo."
+    },
+    {
+      "n": 6,
+      "texto": "Faraó lhe disse: Vai, e sepulta teu pai, visto ter-te êle obrigado a isso com juramento."
+    },
+    {
+      "n": 7,
+      "texto": "E quando José foi, acompanharam-no todos os primeiros oficiais da casa de Faraó, e todos os grandes do Egito, <sup data-nota=\"fn50_3\">(3)</sup>"
+    },
+    {
+      "n": 8,
+      "texto": "com a casa de José e com todos os seus irmãos, que o seguiram, deixando na terra de Gessen os seus meninos, e todos os seus rebanhos."
+    },
+    {
+      "n": 9,
+      "texto": "Teve também José na sua comitiva carruagens, e cavaleiros; de sorte, que se viu nesta função um numeroso concurso de pessoas."
+    },
+    {
+      "n": 10,
+      "texto": "Depois que chegaram à eira de Atad, a qual está situada da banda de além do Jordão, celebraram ali o funeral por sete dias com grandes prantos, e altos gritos."
+    },
+    {
+      "n": 11,
+      "texto": "O que tendo visto os habitantes da terra de Canaã, disseram: Grande pranto é êste dos egípcios. Por isso se ficou chamando aquêle lugar o Pranto do Egito."
+    },
+    {
+      "n": 12,
+      "texto": "Cumpriram pois os filhos de Jacó o que êle lhes tinha mandado:"
+    },
+    {
+      "n": 13,
+      "texto": "E tendo o levado à terra de Canaã, o sepultaram na caverna dobrada, que Abraão tinha comprado a Efron heteu, com êste campo, que olha para Mambre, para dela fazer o seu jazigo."
+    },
+    {
+      "n": 14,
+      "texto": "Tanto que José sepultou seu pai, tornou êle a vir para o Egito com seus irmãos, e tôda a comitiva."
+    },
+    {
+      "n": 15,
+      "texto": "Depois da morte de Jacó tiveram mêdo os irmãos de José, e disseram uns para os outros: Poderá José lembrar-se agora da injúria, que padeceu, e tornar-nos todo o mal, que nós lhe fizemos."
+    },
+    {
+      "n": 16,
+      "texto": "Mandaram êles pois dizer-lhe: Teu pai antes de morrer ordenou-nos,"
+    },
+    {
+      "n": 17,
+      "texto": "que da sua parte te disséssemos: Eu te conjuro, que te esqueças do crime de teus irmãos, e daquela negra maldade, que êles usaram contra ti. Nós te suplicamos também, que perdoes esta iniquidade aos servos do Deus de teu pai. José, tendo ouvido estas palavras, chorou."
+    },
+    {
+      "n": 18,
+      "texto": "E seus irmãos, tendo-o vindo buscar, se prostraram diante dêle, adorando-o, e lhe disseram: Nós somos teus servos."
+    },
+    {
+      "n": 19,
+      "texto": "Aos quais êle respondeu: Não tenhais mêdo: Acaso podemos nós resistir à vontade de Deus?"
+    },
+    {
+      "n": 20,
+      "texto": "Vós intentastes fazer-me mal: Mas Deus trocou êsse mal em bem, para me exaltar a mim, como vós presentemente vêdes, e para salvar a muitos povos."
+    },
+    {
+      "n": 21,
+      "texto": "Não temais logo: Eu vos sustentarei a vós, e aos vossos filhinhos. E êle os consolou, falando-lhes com muita brandura, e muito carinho."
+    },
+    {
+      "n": 22,
+      "texto": "Assistiu José no Egito com tôda a casa de seu pai, e viveu cem anos. Êle viu os filhos de Efraim até à terceira geração. Maquir, filho de Manassés, também teve filhos, que ao nascerem foram recebidos sôbre os joelhos de José."
+    },
+    {
+      "n": 23,
+      "texto": "Ao depois disse José a seus irmãos: Deus vos há de visitar depois da minha morte, e vos há de fazer passar desta terra para a que êle jurou que havia de dar a Abraão, a Isaac, e a Jacó."
+    },
+    {
+      "n": 24,
+      "texto": "Êle pois os obrigou com juramento, dizendo: Deus vos há de visitar: Transportai então os meus ossos convosco dêste lugar."
+    },
+    {
+      "n": 25,
+      "texto": "Depois morreu em idade de cento e dez anos completos, e o seu corpo, tendo sido embalsamado, foi pôsto num caixão no Egito. <sup data-nota=\"fn50_4\">(1)</sup>"
+    },
+    {
+      "tipo": "bio",
+      "titulo": "NOTA FINAL",
+      "texto": "Terminou o primeiro livro do Pentateuco, isto é, o primeiro dos cinco livros escritos por Moisés, a que o autor deu o nome de Gênesis, porque conta a origem de tôdas as coisas criadas. Os hebreus chamam a êste livro <strong>Berechitt</strong>, porque esta é a palavra inicial do 1.º capítulo. O Gênesis serve de introdução aos demais livros sagrados e à história do povo de Deus. Podemos dividi-lo em dez seções, precedidas dum preâmbulo, pela seguinte ordem: Preâmbulo: — Criação do mundo, 1; 2, 3. — 1.º História das origens do mundo e da humanidade, 2-4. — 2.º História da descendência de Adão, 5-6, 8. — 3.º História de Noé, 6, 9; 9, 29. — 4.º História dos Filhos de Noé, 10; 11, 9. — 5.º História de Sem, 11, 10-26. — 6.º História de Taré e de Abraão, 11, 27; 25, 11. — 7.º História de Ismael, 25, 12-18. — 8.º História de Isaac, 25, 19; 35. — 9.º História de Esau, 36. — 10.º História de Jacó, 37-50. Por aqui se vê que a redação de Gênesis obedeceu a um plano regular; é um grande quadro genealógico que nos dá notícia de todos os acontecimentos da história primitiva e da história patriarcal, intercalada de fatos e personagens secundários, dos quais dá notícia, mais ou menos circunstanciada, conforme a importância que tiveram na história do povo de Deus."
+    }
   ],
   "notas": {
     "fn50_1": {
-      "rotulo": "OS MÉDICOS",
+      "rotulo": "(1) OS MÉDICOS",
       "texto": "Havia no Egito grande número de médicos. São conhecidas as práticas dos embalsamamentos."
     },
     "fn50_2": {
-      "rotulo": "SETENTA DIAS",
-      "texto": "Só ao cabo dêste tempo se realizavam os funerais, porque tanto era preciso para a mumificação do cadáver. Os processos de embalsamamento variavam conforme os haveres da família do morto; para os menos abastados consistia apenas numa purificação interior com drogas de pouco preço; os felizes eram imersos em mirra, láudano, e outros custosos perfumes; todos porém ficavam numa solução durante os setenta dias, ao cabo dos quais só restava a pele e o osso. Só então tinham lugar as cerimónias fúnebres."
+      "rotulo": "(2) SETENTA DIAS",
+      "texto": "Só ao cabo dêste tempo se realizavam os funerais, porque tanto era preciso para a mumificação do cadáver. Os processos de embalsamamento variavam conforme os haveres da família do morto; para os menos abastados consistia apenas numa purificação interior com drogas de pouco preço; os felizes eram imersos em mirra, láudano, e outros custosos perfumes; todos porém ficavam numa solução durante os setenta dias, ao cabo dos quais só restava a pele e o osso. Só então tinham lugar as cerimônias fúnebres."
     },
     "fn50_3": {
-      "rotulo": "TODOS OS PRIMEIROS OFICIAIS",
+      "rotulo": "(3) TODOS OS PRIMEIROS OFICIAIS",
       "texto": "Era um dever acompanhar o morto à casa da eternidade. Jacó teve tôdas as honras, exceto as práticas supersticiosas. Vigouroux, ob. cit."
     },
     "fn50_4": {
-      "rotulo": "FOI PÔSTO NUM CAIXÃO NO EGITO",
+      "rotulo": "(1) FOI PÔSTO NUM CAIXÃO NO EGITO",
       "texto": "Assim termina propositadamente Moisés êste livro, para dar aos hebreus a impressão de que a vontade de Jacó não estava cumprida."
     }
   }

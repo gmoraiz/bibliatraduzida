@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-01.pdf",
+      "paginas": [
+        128,
+        131
+      ],
+      "sha256": "0a44ed6fed04906c105badef0a5fb4515dbfd63276c30badb12e69d48b9cd484"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Partido pois daquele lugar,"
+  },
+  "ultimo": {
+    "versiculo": 35,
+    "trecho": "cessou por então de ter filhos."
+  },
+  "recorte_sha256": "77b0f81a8fbb9ca4e5c54e900066a58b99a0644a608677a5f9f890e5a0e4468f",
+  "observacao": "A página 131 traz o fim de Gn 29 e o início de Gn 30. Duas leituras dos 35 versículos e dos dois rodapés. O versículo 22 fecha a página 129. A página 130 imprime «senhor» com inicial minúscula em 29:31 e a página 131 reúne notas dos capítulos 29 e 30.",
+  "ocr_sha256": "356e39f244a4e6554e37796e419b12d75a6628b1fed2ab543258371e4b27fd5e"
+}

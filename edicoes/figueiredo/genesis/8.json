@@ -12,11 +12,11 @@
     },
     {
       "n": 3,
-      "texto": "E as águas levadas duma parte a outra se retiraram de cima da terra e começaram a diminuir depois de cento e cinquenta dias."
+      "texto": "E as águas levadas duma parte a outra se retiraram de cima da terra e começaram a diminuir depois de cento e cinqüenta dias."
     },
     {
       "n": 4,
-      "texto": "E no dia vinte e sete do sétimo mês, parou a arca sôbre os montes de Arménia."
+      "texto": "E no dia vinte e sete do sétimo mês, parou a arca sôbre os montes de Armênia."
     },
     {
       "n": 5,
@@ -28,7 +28,7 @@
     },
     {
       "n": 7,
-      "texto": "o qual saiu, e não tornou, até que as águas, que estavam sôbre a terra, se secaram."
+      "texto": "o qual saiu, e não tornou, até que as águas, que estavam sôbre a terra; se secaram."
     },
     {
       "n": 8,
@@ -68,7 +68,7 @@
     },
     {
       "n": 17,
-      "texto": "Faze sair também todos os animais, que nela estão contigo, de tôda a carne, tanto de aves como de bestas, como de répteis, que andam de rastos sôbre a terra: Entrai na terra, crescei e multiplicai-vos nela."
+      "texto": "Faze sair também todos os animais, que nela estão contigo, de tôda a carne, tanto de aves como de bêstas, como de répteis, que andam de rastos sôbre a terra: Entrai na terra, crescei e multiplicai-vos nela."
     },
     {
       "n": 18,
@@ -76,17 +76,15 @@
     },
     {
       "n": 19,
-      "texto": "Saíram também da arca tôdas as bestas silvestres, os animais domésticos e os répteis que andam de rastos sôbre a terra, cada um na sua espécie."
+      "texto": "Saíram também da arca tôdas as bêstas silvestres, os animais domésticos e os répteis que andam de rastos sôbre a terra, cada um na sua espécie."
     },
     {
       "n": 20,
-      "texto": "Ora, Noé edificou um altar ao Senhor; e tomando de tôdas as reses e de tôdas as aves, ofereceu-lhas em holocausto sôbre o altar.",
-      "nota": "fn8_1"
+      "texto": "Ora, Noé edificou um altar ao Senhor; e tomando de tôdas as rêses e de tôdas as aves, ofereceu-lhas em holocausto sôbre o altar. <sup data-nota=\"fn8_1\">(1)</sup>"
     },
     {
       "n": 21,
-      "texto": "O que foi assim agradável ao Senhor, como um suave cheiro; e êle disse: Não amaldiçoarei mais a terra por causa dos homens: porque o espírito e o pensamento do coração do homem são inclinados para o mal desde a sua mocidade. Não tornarei pois a ferir de morte todo o vivente como fiz.",
-      "nota": "fn8_2"
+      "texto": "O que foi assim agradável ao Senhor, como um suave cheiro; e êle disse: Não amaldiçoarei mais a terra por causa dos homens: porque o espírito e o pensamento do coração do homem são inclinados para o mal desde a sua mocidade. Não tornarei pois a ferir de morte todo o vivente como fiz. <sup data-nota=\"fn8_2\">(2)</sup>"
     },
     {
       "n": 22,
@@ -95,11 +93,11 @@
   ],
   "notas": {
     "fn8_1": {
-      "rotulo": "UM ALTAR AO SENHOR",
-      "texto": "E' a primeira vez que, até êste ponto, se fêz menção dum altar na Sagrada Escritura."
+      "rotulo": "(1) UM ALTAR AO SENHOR",
+      "texto": "E’ a primeira vez que, até êste ponto, se fêz menção dum altar na Sagrada Escritura."
     },
     "fn8_2": {
-      "rotulo": "MISERICÓRDIA DE DEUS",
+      "rotulo": "(2)",
       "texto": "Aqui está manifestada a Misericórdia de Deus, e a eficácia da oração de Noé, que alcançou de Deus a piedade para com as faltas dos homens."
     }
   }

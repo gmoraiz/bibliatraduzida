@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-01.pdf",
+      "paginas": [
+        125,
+        127
+      ],
+      "sha256": "0a44ed6fed04906c105badef0a5fb4515dbfd63276c30badb12e69d48b9cd484"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Isaac pois tendo feito chamar a Jacó"
+  },
+  "ultimo": {
+    "versiculo": 22,
+    "trecho": "vos oferecerei o dízimo."
+  },
+  "recorte_sha256": "e17fd68218995f18f7fc1d19cc3fef6c6d43ff51c2f2b6699b92146d6b815f51",
+  "observacao": "O capítulo começa na página 125 e termina na 127 do volume I. Duas leituras do sumário, dos 22 versículos e dos quatro rodapés. A página 126 imprime «cabeca» em 28:11, ao passo que a 127 traz «cabeça» em 28:18 e «Betel» em 28:19. O rodapé (4) termina na própria página 127. A ampliação do rodapé distingue «mascbah» na primeira ocorrência de «masebah» na segunda.",
+  "ocr_sha256": "43a2570eaadd7ce3e537b3ecc235cbfa36572b98bacfd86b631be7878d3d54de"
+}

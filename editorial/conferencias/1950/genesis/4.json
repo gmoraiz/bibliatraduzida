@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-01.pdf",
+      "paginas": [
+        41,
+        43
+      ],
+      "sha256": "0a44ed6fed04906c105badef0a5fb4515dbfd63276c30badb12e69d48b9cd484"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Ora Adão conheceu a sua mulher Eva"
+  },
+  "ultimo": {
+    "versiculo": 26,
+    "trecho": "começou a invocar o nome do Senhor."
+  },
+  "recorte_sha256": "bde411a60d77e11bf4f4dfc5e5e6e16078ebae28d20d69a73fb6200ee3ac3059",
+  "observacao": "A página 41 traz o fim de Gn 3 e o início de Gn 4. Cotejados o sumário e os 26 versículos. A página 43 completa Gn 4:15. O rodapé da página 41 ainda comenta Gn 3:24.",
+  "ocr_sha256": "efc2d3abedacbcbd004c94237e3a3d9343f27da1c45ae32bd456c1fda50e997b"
+}

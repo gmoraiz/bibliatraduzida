@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-01.pdf",
+      "paginas": [
+        92,
+        94
+      ],
+      "sha256": "0a44ed6fed04906c105badef0a5fb4515dbfd63276c30badb12e69d48b9cd484"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Tendo Abraão partido dali"
+  },
+  "ultimo": {
+    "versiculo": 18,
+    "trecho": "por causa de Sara, mulher de Abraão."
+  },
+  "recorte_sha256": "c269b12884b81a059af5ade639b039de6fbf25712d31e8ef387ed5d2a2f0602a",
+  "observacao": "A página 94 traz o fim de Gn 20 e o início de Gn 21. Conferidos os 18 versículos e os três rodapés. O comentário de 20:16 começa na página 93 e termina na 94, sob o início de Gn 21.",
+  "ocr_sha256": "742d8495e69a7a3d07a3739e61e5db49bb020328a416cf59676fc6b25bdad7f6"
+}

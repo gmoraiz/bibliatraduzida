@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-01.pdf",
+      "paginas": [
+        71,
+        74
+      ],
+      "sha256": "0a44ed6fed04906c105badef0a5fb4515dbfd63276c30badb12e69d48b9cd484"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Naquele tempo sucedeu que Anrafel,"
+  },
+  "ultimo": {
+    "versiculo": 24,
+    "trecho": "a parte, que lhes é devida."
+  },
+  "recorte_sha256": "e6b297fe030e2d278432e16af5e8ed2a4984cce2ee3d64dae89186c24dde8551",
+  "observacao": "A página 71 traz o fim de Gn 13 e o início de Gn 14. Cotejados os 24 versículos e os quatro rodapés. O comentário de Gn 14:1 continua na página 72. As chamadas de Gn 14:1 e 14:18 vêm depois de vírgula.",
+  "ocr_sha256": "aec04718937b80f834b64f0bebd6cc17ba6ef11d1ac7d929c976f079fb40a80a"
+}

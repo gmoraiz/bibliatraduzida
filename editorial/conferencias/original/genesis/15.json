@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-01.pdf",
+      "paginas": [
+        128,
+        133
+      ],
+      "sha256": "720ae627e37abf06ac1506766e690c790f9fbb945fc1cac054584d05a1e5d05c"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "PAssado isto, fallou o Senhor a Abrão"
+  },
+  "ultimo": {
+    "versiculo": 21,
+    "trecho": "os Gergeseos, e os Jebuseos."
+  },
+  "recorte_sha256": "4ce673a7746081d7eae858cdc2eaa5e77acbc189d977dd2357639d61843094b5",
+  "observacao": "O capítulo começa abaixo do fim de Gn 14 e termina na página impressa 97. Conferidos os 21 versículos e os seis rodapés. Os comentários (a), (b) e (c) atravessam, respectivamente, as páginas impressas 92–93, 93–94 e 94–95.",
+  "ocr_sha256": "5faab22220e47b37813867041b3a0e8c7960652ed3df81b666eb217e2d4a9a84"
+}

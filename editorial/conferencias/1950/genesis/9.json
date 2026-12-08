@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-01.pdf",
+      "paginas": [
+        55,
+        58
+      ],
+      "sha256": "0a44ed6fed04906c105badef0a5fb4515dbfd63276c30badb12e69d48b9cd484"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "E Deus abençoou a Noé e seus filhos,"
+  },
+  "ultimo": {
+    "versiculo": 29,
+    "trecho": "novecentos e cinqüenta anos, morreu."
+  },
+  "recorte_sha256": "9ed61c70b1d6df34922c064f37eeed435d21fc6be519f2b5ac553f7ec0943ca0",
+  "observacao": "A página 58 traz o fim de Gn 9 e o início de Gn 10. Cotejados os 29 versículos e os três rodapés. Na página 57, as notas (2) e (3) começam diretamente pelo comentário.",
+  "ocr_sha256": "0ce5aed83a73e1e840c612bb907914bb3e077d5bb0eb2c9c63d00e51e277dc10"
+}

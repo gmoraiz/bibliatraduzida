@@ -2,12 +2,22 @@
   "fontes": [
     {
       "volume": "volume-01.pdf",
-      "paginas": [34, 38],
+      "paginas": [
+        34,
+        38
+      ],
       "sha256": "0a44ed6fed04906c105badef0a5fb4515dbfd63276c30badb12e69d48b9cd484"
     }
   ],
-  "primeiro": {"versiculo": 1, "trecho": "Assim pois foram acabados o céu, e a terra"},
-  "ultimo": {"versiculo": 25, "trecho": "estavam nus e não se envergonhavam."},
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Assim pois foram acabados o céu, e a terra"
+  },
+  "ultimo": {
+    "versiculo": 25,
+    "trecho": "estavam nus e não se envergonhavam."
+  },
   "recorte_sha256": "ce03235990a4f24900ab0eb51a9248c4cd93175139c53c248e264c518604638e",
-  "observacao": "Cinco páginas comparadas em ordem com o volume. A primeira também contém o fim de Gn 1 e a última contém o começo de Gn 3. O rodapé da página 38 pertence a Gn 3:1."
+  "observacao": "Cinco páginas comparadas em ordem com o volume. A primeira também contém o fim de Gn 1 e a última contém o começo de Gn 3. O rodapé da página 38 pertence a Gn 3:1. O sumário inclui a descrição do jardim na página 34. A nota (1) está na página 35 e a nota (2), nas páginas 36–37. Gn 2:24 continua na página 38.",
+  "ocr_sha256": "2dc71e72456a3d4bcb1fd56a97806bf9ee67f80845b69e714668809591ee5a64"
 }

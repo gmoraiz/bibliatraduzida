@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-01.pdf",
+      "paginas": [
+        378,
+        387
+      ],
+      "sha256": "720ae627e37abf06ac1506766e690c790f9fbb945fc1cac054584d05a1e5d05c"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "(a) ORa Jacob chamou seus filhos,"
+  },
+  "ultimo": {
+    "versiculo": 32,
+    "trecho": "e foi-se unir ao seu povo."
+  },
+  "recorte_sha256": "312829a36c1da0372e967450fa5984bc6c224a8668449d6441c706945b536116",
+  "observacao": "A primeira chamada antecede a primeira palavra de 49:1. A página impressa 351 inclui a nota (t), última do capítulo. Duas leituras das páginas físicas 378–387 (impressas 342–351). Conferidos os 32 versículos, a anotação cronológica e os dezoito rodapés. A nota (i) atravessa três páginas, com continuação do versículo 10 na impressa 346 e continuação da nota (l) na 347.",
+  "ocr_sha256": "ede330692bbdb07b67e2cd0614f63641114a464ca1b08dc6cade263b272a893e"
+}

@@ -28,7 +28,7 @@
     },
     {
       "n": 7,
-      "texto": "Entrou Noé na arca com seus filhos, sua mulher, e as mulheres de seus filhos, para se salvarem das águas do dilúvio."
+      "texto": "Entrou Noé na arca com seus filhos, sua mulher. e as mulheres de seus filhos, para se salvarem das águas do dilúvio."
     },
     {
       "n": 8,
@@ -36,12 +36,11 @@
     },
     {
       "n": 9,
-      "texto": "entraram também na arca com Noé dois e dois, macho e fêmea, conforme o Senhor tinha mandado a Noé."
+      "texto": "entraram também na arca com Noé dois e dois. macho e fêmea, conforme o Senhor tinha mandado a Noé."
     },
     {
       "n": 10,
-      "texto": "Passados pois que foram os sete dias, se derramaram sôbre a terra as águas do dilúvio.",
-      "nota": "fn7_1"
+      "texto": "Passados pois que foram os sete dias, se derramaram sôbre a terra as águas do dilúvio. <sup data-nota=\"fn7_1\">(1)</sup>."
     },
     {
       "n": 11,
@@ -85,7 +84,7 @@
     },
     {
       "n": 21,
-      "texto": "Tôda a carne, que se move sôbre a terra foi consumida: tôdas as aves, todos os animais, tôdas as bestas, e tudo o que anda de rastos sôbre a terra."
+      "texto": "Tôda a carne, que se move sôbre a terra foi consumida: tôdas as aves, todos os animais, tôdas as bêstas, e tudo o que anda de rastos sôbre a terra."
     },
     {
       "n": 22,
@@ -93,17 +92,17 @@
     },
     {
       "n": 23,
-      "texto": "Tôdas as criaturas, que havia sôbre a terra, desde o homem até às bestas; tanto as que andam de rastos, como as que voam pelo ar, tudo pereceu. Ficaram somente Noé, e os que estavam com êle na arca."
+      "texto": "Tôdas as criaturas, que havia sôbre a terra, desde o homem até às bêstas; tanto as que andam de rastos, como as que voam pelo ar, tudo pereceu. Ficaram sòmente Noé, e os que estavam com êle na arca."
     },
     {
       "n": 24,
-      "texto": "E as águas tiveram a terra coberta cento e cinquenta dias."
+      "texto": "E as águas tiveram a terra coberta cento e cinqüenta dias."
     }
   ],
   "notas": {
     "fn7_1": {
-      "rotulo": "O DILÚVIO",
-      "texto": "Descreve agora Moisés o dilúvio bíblico, castigo enviado por Deus, por causa da malícia dos homens. E' certo, e é claro que nos convém notar, que a história do dilúvio encontra-se nas tradições de quase todos os povos. Berésio, padre caldeu, recolheu a tradição diluviana do seu país; nos índios, nos persas, nos egípcios, gregos e na América, encontram-se vestígios profundos desta tradição: mas, observa Gainet, La Bible sans la Bible, a narração bíblica é um contraste frizante com os destroços das antigas histórias, que hoje aparecem nos papiros das múmias contemporâneas do legislador dos hebreus, nas estelas dos templos, nas inscrições cuneiformes dos velhos muros de Nínive e Babilónia. A Bíblia fala com singeleza profunda, e humilhante simplicidade: a narração do dilúvio é calma, curta, precisa e clara, ao passo que a dos outros é palavrosa, cheia de ficções e contradições. O dilúvio foi universal ou parcial? Êste ponto foi muito controvertido, mas a doutrina, hoje aceite pelos exegetas de melhor nome, é a opinião média entre os que sustentam a universalidade e parcialidade, afirmando que o dilúvio foi universal neste sentido; — as águas cobriram tôda a região habitada, mas não tôda a terra habitável — Entre muitos argumentos que numa nota se não podem apresentar, há o seguinte, deduzido de usus loquendi bíblico, que nos ensina que devemos entender a linguagem de Moisés sempre no sentido restrito, como se vê, por exemplo, no Gen 41, 54. 56. 57 que se refere à fome do tempo de Jacó, e onde a expressão tôda a terra se deve entender por todos os povos conhecidos dos hebreus, e não por tôda a humanidade. As expressões empregadas na narração do dilúvio devem aplicar-se à terra conhecida de Noé e dos hebreus, sem que seja necessário admitir que os altos cumes do Himalaia, os vulcões da América e as montanhas da África, que os antigos não conheciam, tivessem sido cobertos de água. (Vigouroux, ob. cit.) Esta hipótese tem pelo seu lado teólogos abalisados, exegetas de reputação incontestável. No campo teológico travou-se a luta, escreveu-se muito, sendo notáveis os artigos de Estienne, na Revue des questions scientifiques, que rebateu Lamy, partidário da Universalidade, o conde Barthelemy — Le deluge, artigo de Controverse, 1885, Motais, Robert, Vigouroux e outros, não esquecendo um teólogo português de vasta erudição e brilhante talento, o dr. Porfírio da Silva, lente de teologia na Universidade de Coimbra, que publicou um Estudo bíblico científico sôbre o dilúvio, que é um belo monumento de investigação científica. Todos êstes trabalhos de autores de competência indiscutível, crentes sinceros, de ortodoxia indubitável, exímios exegetas, sábios eminentes, baseados nos novos progressos científicos, nas mais conscienciosas indagações a respeito dos dados etnográficos e linguísticos, removeram embaraçosas dificuldades, e lograram conciliar a Bíblia e a ciência."
+      "rotulo": "(1) O DILÚVIO",
+      "texto": "Descreve agora Moisés o dilúvio bíblico, castigo enviado por Deus, por causa da malícia dos homens. E’ certo, e é claro que nos convém notar, que à história do dilúvio encontra-se nas tradições de quase todos os povos. Berésio, padre caldeu, recolheu a tradição diluviana do seu país; nos índios, nos persas, nos egípcios, gregos e na América, encontram-se vestígios profundos desta tradição: mas, observa Gainet, La Bible sans la Bible, a narração bíblica é um contraste frizante com os destroços das antigas histórias, que hoje aparecem nos papiros das múmias contemporâneas do legislador dos hebreus, nas estelas dos templos, nas inscrições cuneiformes dos velhos muros de Nínive e Babilônia. A Bíblia fala com singeleza profunda, e humilhante simplicidade: a narração do dilúvio é calma, curta, precisa e clara, ao passo que a dos outros é palavrosa, cheia de ficções e contradições. O dilúvio foi universal ou parcial? Êste ponto foi muito controvertido, mas a doutrina, hoje aceite pelos exegetas de melhor nome, é a opinião média entre os que sustentam a universalidade e parcialidade, afirmando que o dilúvio foi universal neste sentido; — as águas cobriram tôda a região habitada, mas não tôda a terra habitável — Entre muitos argumentos que numa nota se não podem apresentar, há o seguinte, deduzido de usus loquendi bíblico, que nos ensina que devemos entender a linguagem de Moisés sempre no sentido restrito, como se vê, por exemplo, no Gen 41, 54. 56. 57 que se refere à fome do tempo de Jacó, e onde a expressão tôda a terra se deve entender por todos os povos conhecidos dos hebreus, e não por tôda a humanidade. As expressões empregadas na narração do dilúvio devem aplicar-se à terra conhecida de Noé e dos hebreus, sem que seja necessário admitir que os altos cumes do Himalaia, os vulcões da América e as montanhas da África, que os antigos não conheciam, tivessem sido cobertos de água. (Vigouroux, ob. cit.) Esta hipótese tem pelo seu lado teólogos abalisados, exegetas de reputação incontestável. No campo teólogico travou-se a luta, escreveu-se muito, sendo notáveis os artigos de Estienne, na Revue des questions scientifiques, que rebateu Lamy, partidário da Universalidade, o conde Barthelemy — Le deluge, artigo de Controverse, 1885, Motais, Robert, Vigouroux e outros, não esquecendo um teólogo português de vasta erudição e brilhante talento, o dr. Porfírio da Silva, lente de teologia na Universidade de Coimbra, que publicou um Estudo bíblico científico sôbre o dilúvio, que é um belo monumento de investigação científica. Todos êstes trabalhos de autores de competência indiscutível, crentes sinceros, de ortodoxia indubitável, exímios exegetas, sábios eminentes, baseados nos novos progressos científicos, nas mais conscienciosas indagações a respeito dos dados etnográficos e linguísticos, removeram embaraçosas dificuldades, e lograram conciliar à Bíblia e a ciência."
     }
   }
 }

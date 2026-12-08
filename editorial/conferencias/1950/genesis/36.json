@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-01.pdf",
+      "paginas": [
+        154,
+        158
+      ],
+      "sha256": "0a44ed6fed04906c105badef0a5fb4515dbfd63276c30badb12e69d48b9cd484"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Eis aqui o catálogo dos descendentes de Esaú,"
+  },
+  "ultimo": {
+    "versiculo": 43,
+    "trecho": "que foi pai dos idumeus."
+  },
+  "recorte_sha256": "3aab353f5c787f182b236c38428732c907ca8906a8204a93b906f9b69d940033",
+  "observacao": "A página 154 traz o fim de Gn 35 e o início de Gn 36. A página 158 traz o fim de Gn 36 e o início de Gn 37. Duas leituras das páginas 154–158, dos 43 versículos da genealogia e das três notas. A nota (1) prossegue na página 156.",
+  "ocr_sha256": "aa81f8f8edd393e2ca41dbcd92761c68cd7462e3444e12efb0b54e5df6080bbe"
+}

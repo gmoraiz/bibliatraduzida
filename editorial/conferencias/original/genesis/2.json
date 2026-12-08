@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-01.pdf",
+      "paginas": [
+        46,
+        52
+      ],
+      "sha256": "720ae627e37abf06ac1506766e690c790f9fbb945fc1cac054584d05a1e5d05c"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "ASsim pois forão acabados o Ceo, e a Terra"
+  },
+  "ultimo": {
+    "versiculo": 25,
+    "trecho": "estavão nús, e não se envergonhavão."
+  },
+  "recorte_sha256": "c1aac98d1c186fe5a3a7038960d947be5c258bd8180402bb29ef6be11dfd8c4c",
+  "observacao": "O recorte antigo terminava no meio de Gn 2:22. A página física 52 (impressa 16) completa esse versículo e contém Gn 2:23–25 e o começo de Gn 3. No alto da página 46 termina a nota (n) de Gn 1:31. O rodapé da página 52 já pertence a Gn 3:1. Nove chamadas, de (a) a (i). A nota (d) atravessa as páginas 48–49 e o versículo 19 tem duas chamadas, nas páginas 50 e 51.",
+  "ocr_sha256": "c668068d0c8a68c0c938951af774a759738380c3f13ada27cad637c3f59acb17"
+}

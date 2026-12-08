@@ -4,13 +4,11 @@
   "versiculos": [
     {
       "n": 1,
-      "texto": "Ora Sarai, mulher de Abrão, não tinha filhos: mas como tinha uma escrava egiptana, chamada Agar,",
-      "nota": "fn16_1"
+      "texto": "Ora Sarai, mulher de Abrão, não tinha filhos: mas como tinha uma escrava egiptana, chamada Agar, <sup data-nota=\"fn16_1\">(1)</sup>"
     },
     {
       "n": 2,
-      "texto": "disse a seu marido: Bem vês que o Senhor me fêz estéril, e que eu não posso ter filhos. Toma pois a minha escrava, a ver se ao menos por ela posso ter filhos. E como Abrão anuísse aos seus rogos,",
-      "nota": "fn16_2"
+      "texto": "disse a seu marido: Bem vês que o Senhor me fêz estéril, e que eu não posso ter filhos. Toma pois a minha escrava, a ver se ao menos por ela posso ter filhos. E como Abrão anuísse aos seus rogos, <sup data-nota=\"fn16_2\">(2)</sup>"
     },
     {
       "n": 3,
@@ -30,7 +28,7 @@
     },
     {
       "n": 7,
-      "texto": "E tendo-a o anjo do Senhor, achado no ermo ao pé da fonte, que está junto ao caminho de Sur no deserto, disse-lhe:"
+      "texto": "E tendo-a o anjo do Senhor, achado no ermo ao pé da fonte, que está junto ao-caminho de Sur no deserto, disse-lhe:"
     },
     {
       "n": 8,
@@ -54,7 +52,7 @@
     },
     {
       "n": 13,
-      "texto": "Então invocou Agar o nome do Senhor, que lhe tinha falado, e disse: Tu és o Deus que me viste; porque é certo, (ajuntou ela) que eu vi aqui por detrás aquele, que me vê."
+      "texto": "Então invocou Agar o nome do Senhor. que lhe tinha falado, e disse: Tu és o Deus que me viste; porque é certo, (ajuntou ela) que eu vi aqui por detrás aquêle, que me vê."
     },
     {
       "n": 14,
@@ -71,12 +69,12 @@
   ],
   "notas": {
     "fn16_1": {
-      "rotulo": "AGAR",
+      "rotulo": "(1) AGAR",
       "texto": "Naturalmente era uma das escravas que o Faraó tinha dado a Abrão (Gen 12, 6) e estava desde êsse tempo ao seu serviço."
     },
     "fn16_2": {
-      "rotulo": "POLIGAMIA",
-      "texto": "Concordaram todos os Santos Padres que a poligamia, ainda que contrária à instituição primitiva do matrimónio (Gen 2, 24), foi tolerada por Deus, com o fim de aumentar a população, permissão que existiu durante a legislação mosaica, tendo contudo Moisés publicado várias disposições, que eram outros tantos obstáculos à poligamia. Veja-se o que sôbre tal assunto escreve Glaire, Introduction a l'Écriture Sainte."
+      "rotulo": "(2)",
+      "texto": "Concordaram todos os Santos Padres que a poligamia, ainda que contrária à instituição primitiva do matrimônio (Gen 2, 24), foi tolerada por Deus, com o fim de aumentar a população, permissão que existiu durante a legislação mosaica, tendo contudo Moisés publicado várias disposições, que eram outros tantos obstáculos à poligamia. Veja-se o que sôbre tal assunto escreve Glaire, Introduction a l’E’criture Sainte."
     }
   }
 }

@@ -4,8 +4,7 @@
   "versiculos": [
     {
       "n": 1,
-      "texto": "No principio criou Deus o céu e a terra.",
-      "nota": "fn1_1"
+      "texto": "No príncipio criou Deus o céu e a terra. <sup data-nota=\"fn1_1\">(1)</sup>"
     },
     {
       "n": 2,
@@ -13,8 +12,7 @@
     },
     {
       "n": 3,
-      "texto": "Disse Deus: Faça-se a luz; e fêz-se a luz.",
-      "nota": "fn1_2"
+      "texto": "Disse Deus: Faça-se a luz; e fêz-se a luz. <sup data-nota=\"fn1_2\">(2)</sup>"
     },
     {
       "n": 4,
@@ -22,13 +20,11 @@
     },
     {
       "n": 5,
-      "texto": "E chamou à luz dia, e às trevas noite; e da tarde e da manhã se fêz o dia primeiro.",
-      "nota": "fn1_3"
+      "texto": "E chamou à luz dia, e às trevas noite; e da tarde e da manhã se fêz o dia primeiro. <sup data-nota=\"fn1_3\">(3)</sup>"
     },
     {
       "n": 6,
-      "texto": "Disse também Deus: Faça-se o firmamento no meio das águas, e separe umas águas das outras águas.",
-      "nota": "fn1_4"
+      "texto": "Disse também Deus: Faça-se o firmamento no meio das águas, e separe umas águas das outras águas. <sup data-nota=\"fn1_4\">(4)</sup>"
     },
     {
       "n": 7,
@@ -48,13 +44,11 @@
     },
     {
       "n": 11,
-      "texto": "Disse também Deus: Produza a terra erva verde, que dê a sua semente; e produza árvores frutíferas, que deem fruto, segundo a sua espécie, e que contenham a sua semente em si mesmas, para a reproduzirem sôbre a terra. E assim se fêz.",
-      "nota": "fn1_5"
+      "texto": "Disse também Deus: Produza a terra erva verde, que dê a sua semente; e produza árvores frutíferas, que dêem fruto, segundo a sua espécie, e que contenham a sua semente em si mesmas, para a reproduzirem sôbre a terra. E assim se fêz. <sup data-nota=\"fn1_5\">(5)</sup>"
     },
     {
       "n": 12,
-      "texto": "E produziu a terra erva verde, que dava semente segundo a sua espécie; e produziu árvores frutíferas que continham a sua semente em si mesmas. E viu Deus que isto era bom.",
-      "nota": "fn1_6"
+      "texto": "E produziu a terra erva verde, que dava semente segundo a sua espécie; e produziu árvores frutíferas que continham a sua semente em si mesmas. E viu Deus que isto era bom. <sup data-nota=\"fn1_6\">(6)</sup>"
     },
     {
       "n": 13,
@@ -70,8 +64,7 @@
     },
     {
       "n": 16,
-      "texto": "Fêz Deus, pois, dois grandes luzeiros, um maior, que presidisse ao dia; outro mais pequeno, que presidisse à noite: e criou também as estrêlas.",
-      "nota": "fn1_7"
+      "texto": "Fêz Deus, pois, dois grandes luzeiros, um maior, que presidisse ao dia; outro mais pequeno, que presidisse à noite: e criou também as estrêlas. <sup data-nota=\"fn1_7\">(7)</sup>"
     },
     {
       "n": 17,
@@ -87,8 +80,7 @@
     },
     {
       "n": 20,
-      "texto": "Disse também Deus: Produzam as águas animais viventes, que nadem nas águas; e aves, que voem sôbre a terra, e debaixo do firmamento do céu.",
-      "nota": "fn1_8"
+      "texto": "Disse também Deus: Produzam as águas animais viventes, que nadem nas águas; e aves, que voem sôbre a terra, e debaixo do firmamento do céu. <sup data-nota=\"fn1_8\">(8)</sup>"
     },
     {
       "n": 21,
@@ -104,8 +96,7 @@
     },
     {
       "n": 24,
-      "texto": "Disse também Deus: Produza a terra animais viventes, cada um segundo a sua espécie: animais domésticos, répteis e animais selvagens, segundo as suas espécies. E assim se fêz;",
-      "nota": "fn1_9"
+      "texto": "Disse também Deus: Produza a terra animais viventes, cada um segundo a sua espécie: animais domésticos, répteis e animais selvagens, segundo as suas espécies. E assim se fêz: <sup data-nota=\"fn1_9\">(9)</sup>"
     },
     {
       "n": 25,
@@ -113,7 +104,7 @@
     },
     {
       "n": 26,
-      "texto": "Disse também Deus: Façamos o homem à nossa imagem e semelhança, o qual presida aos peixes do mar, às aves do céu, às bestas, e a todos os répteis, que se movem sôbre a terra, e domine em tôda a terra."
+      "texto": "Disse também Deus: Façamos o homem à nossa imagem e semelhança, o qual presida aos peixes do mar, às aves do céu, às bêstas, e a todos os répteis, que se movem sôbre a terra, e domine em tôda a terra."
     },
     {
       "n": 27,
@@ -138,40 +129,40 @@
   ],
   "notas": {
     "fn1_1": {
-      "rotulo": "NO PRINCÍPIO",
-      "texto": "O valor do têrmo hebraico do original é — \"antes de existir coisa alguma criada\". — Segundo, a opinião de Fabre d'Envieu, Origines de la terre et de l'homme (1873), êste versículo inicial refere-se à criação primordial da matéria (período ante-hexamérico), enquanto que os seguintes contam a organização da matéria criada, em seis épocas. CRIOU — No original emprega-se o têrmo bara, que significa crear ex nihilo, enquanto que nos versículos seguintes a vulgata traduziu por criar o têrmo hebraico hasah, que significa organizar a matéria preexistente. Com esta interpretação concordam os modernos Owen, Herschell, Wallace, Naudin, Jousset e outros insignes naturalistas."
+      "rotulo": "(1) NO PRINCÍPIO",
+      "texto": "O valor do têrmo hebraico do original é — “antes de existir coisa alguma criada”. — Segundo. a opinião de Fabre d’Envieu, Origines de la terre et de l’homme (1873). êste versículo inicial refere-se à criação primordial da matéria (período ante-hexamérico), enquanto que os seguintes contam a organização da matéria criada, em seis épocas.<br><br>CRIOU — No original emprega-se o têrmo bara, que significa crear ex nihilo, enquanto que nos versículos seguintes a vulgata traduziu por criar o têrmo hebraico hasah, que significa organizar a matéria preexistente. Com esta interpretação concordam os modernos Owen, Herschell, Wallace, Naudin, Jousset e outros insignes naturalistas."
     },
     "fn1_2": {
-      "rotulo": "FAÇA-SE A LUZ",
+      "rotulo": "(2) FAÇA-SE A LUZ",
       "texto": "Os modernos comentadores entendem que a expressão faça-se, em latim fiat, não indica necessàriamente a criação duma coisa que não existia, mas sim que se lhe deve ligar a significação de aparecer, e assim entendem que Moisés quis exprimir a aparição da luz onde ela ainda não penetrava, conforme ensina Lestrade no seu livro Accord de la science avec le premier chapitre de la Génèse (1883)."
     },
     "fn1_3": {
-      "rotulo": "O DIA PRIMEIRO",
+      "rotulo": "(3) O DIA PRIMEIRO",
       "texto": "A organização do mundo é dividida por Moisés em seis atos, que êle designa pela palavra yôm, e que a vulgata traduziu por dia, quando é certo que em hebreu esta palavra designa espaço de tempo, época ou período; mas ainda mesmo que significasse apenas o espaço de vinte e quatro horas, nunca se devia entender no sentido próprio, mas em sentido figurado, o que está perfeitamente na índole da linguagem oriental, tão fértil no emprêgo de metáforas, que a cada passo se encontram. Esta opinião não é nova; já a seguiu Santo Agostinho. Não se deve deixar de atender também à intenção litúrgica, que Moisés tinha em vista querendo consagrar a semana hebraica. Vejam-se os artigos da Dublin Review e Revue des questions scientifiques."
     },
     "fn1_4": {
-      "rotulo": "FIRMAMENTO",
-      "texto": "Por esta palavra traduziu S. Jerônimo o têrmo hebraico râqîa, que significa extensão, expansão, e por isso os exegetas de hoje dão-lhe a significação de atmosfera, que não sòmente divide as águas das nuvens que os vapores aí formam, das da terra, mas que, exercendo pressão sôbre as águas dos mares, se conservam em seu estado líquido e dentro dos seus limites, como ensina Vigouroux, La sainte Bible polyglotte (1900). Êste é o segundo período da criação, cuja narração vai até ao versículo oitavo."
+      "rotulo": "(4) FIRMAMENTO",
+      "texto": "Por esta palavra traduziu S. Jerônimo o têrmo hebraico râqi’a, que significa extensão, expansão, e por isso os exegetas de hoje dão-lhe a significação de atmosfera, que não sòmente divide as águas das nuvens que os vapores aí formam, das da terra, mas que, exercendo pressão sôbre as águas dos mares, se conservam em seu estado líquido e dentro dos seus limites, como ensina Vigouroux, La sainte Bible polyglotte (1900). Êste é o segundo período da criação, cuja narração vai até ao versículo oitavo."
     },
     "fn1_5": {
-      "rotulo": "PRODUZA A TERRA",
-      "texto": "Santo Agostinho, no seu tratado sôbre o Génesis, espraia-se em largas considerações sôbre estas palavras para sustentar a teoria da criação secundária e derivada, doutrina perfilhada pelo Doutor Exímio, o Padre Suarez, na qual se firma o moderno e notável naturalista católico Saint Georges Mivart, que sustenta haver no Génesis, claramente evidenciadas as duas criações: (a) imediata, no ato pelo qual Deus do nada criou a matéria; ao que chama criação primordial e absoluta; e (b) criação mediata, quando Deus, depois de ter criado diretamente a matéria, imprimiu-lhe a fôrça para se desenvolver sob certas e determinadas leis, impostas pela sua Onipotência Infinita e Onisciência Indefectível. Assim ficaram criadas, não em ato, mas em potência, tôdas as formas que mais tarde surgiram da matéria, sob a ação das fôrças e propriedades que a esta são inerentes. Veja-se o livro do Padre Zahm, Science catholique et savants catholiques (1895)."
+      "rotulo": "(5) PRODUZA A TERRA",
+      "texto": "Santo Agostinho, no seu tratado sôbre o Gênesis, espraia-se em largas considerações sôbre estas palavras para sustentar a teoria da criação secundária e derivada, doutrina perfilhada pelo Doutor Exímio, o Padre Suarez, na qual se firma o moderno e notável naturalista católico Saint Georges Mivart, que sustenta haver no Gênesis, claramente evidenciadas as duas criações: (a) imediata, no ato pelo qual Deus do nada criou a matéria; ao que chama criação primordial e absoluta; e (b) criação mediata, quando Deus, depois de ter criado diretamente a matéria, imprimiu-lhe a fôrça para se desenvolver sob certas e determinadas leis, impostas pela sua Onipotência Infinita e Onisciência Indefectível. Assim ficaram criadas, não em ato, mas em potência, tôdas as formas que mais tarde surgiram da matéria, sob a ação das fôrças e propriedades que a esta são inerentes. Veja-se o livro do Padre Zahm, Science catholique et savants catholiques (1895)."
     },
     "fn1_6": {
-      "rotulo": "ERVA",
-      "texto": "No primeiro e segundo período não se fala em manifestação alguma da vida, o que corresponde fielmente ao período azóico da geologia; mas neste terceiro período já se alude a uma, embora rudimentar, flora — a erva verde e as árvores. Que vegetais eram êstes? Fetos, musgos, o equisetum, os ginospermas. Mas, objeta-se, como se podiam desenvolver estas plantas sem a ação dos raios solares? Plaff responde a estas perguntas com tôda a precisão: \"Não é de sol que as plantas necessitam, mas de luz e calor\". Ora, a luz e o calor, é cientificamente certo, existiram antes do sol. Outra objeção, que se levanta, é, que pelos dados de geologia sabemos existirem neste mesmo período, que corresponde à idade paleozóica, alguns batráquios, anfíbios e peixes; a isto respondem os exegetas dizendo, e com razão, que Moisés não estava escrevendo um tratado científico, e por isso só menciona, em cada época os seres que a caracterizam. Vigouroux, ob. cit.; Lapparent, Traité de géologie; Pozzy, La terre et le recit biblique, L'oeuvre."
+      "rotulo": "(6) ERVA",
+      "texto": "No primeiro e segundo período não se fala em manifestação alguma da vida, o que corresponde fielmente ao período azóico da geologia; mas neste terceiro período já se alude a uma, embora rudimentar, flora — a erva verde e as árvores. Que vegetais eram êstes? Fetos, musgos, o equisetum, os ginospermas. Mas, objeta-se, como se podiam desenvolver estas plantas sem a ação dos raios solares? Plaff responde a estas perguntas com tôda a precisão: “Não é de sol que as plantas necessitam, mas de luz e calor”. Ora, a luz e o calor, é cientificamente certo, existiram antes do sol. Outra objeção, que se levanta, é, que pelos dados de geologia sabemos existirem neste mesmo período, que corresponde à idade paleozóica, alguns batráquios, anfíbios e peixes; a isto respondem os exegetas dizendo, e com razão, que Moisés não estava escrevendo um tratado científico, e por isso só menciona, em cada época os sêres que a caracterizam. Vigouroux, ob. cit.; Lapparent, Traité de géologie; Pozzy, La terre et le recit biblique, L’œuvre."
     },
     "fn1_7": {
-      "rotulo": "DOIS GRANDES LUZEIROS",
-      "texto": "Não esquecendo que Moisés não escrevia um tratado de astronomia (Pioger, L'oeuvre des six jours), devemos notar que neste quarto período se assinala a organização do nosso sistema solar. Basta que se note que entre a narração bíblica e os dados da astronomia, em que pese a Drapper e White, não existe contradição real, pois todos sabem que M. Faye sustenta que a terra foi criada antes do sol, do que fàcilmente nos convencemos estudando as várias hipóteses cósmicas, e lendo Kant, Herschell, Laplace, Faye e Wolf. Cf. Estienne, Comment c'est formé l'Univers."
+      "rotulo": "(7) DOIS GRANDES LUZEIROS",
+      "texto": "Não esquecendo que Moisés não escrevia um tratado de astronomia (Pioger, L’œuvre des six jours), devemos notar que neste quarto período se assinala a organização do nosso sistema solar. Basta que se note que entre a narração bíblica e os dados da astronomia, em que pese a Drapper e White, não existe contradição real, pois todos sabem que M. Faye sustenta que a terra foi criada antes do sol, do que fàcilmente nos convencemos estudando as várias hipóteses cósmicas, e lendo Kant, Herschell, Laplace, Faxe e Wolf. Cf. Estienne, Comment c’est formé l’Univers."
     },
     "fn1_8": {
-      "rotulo": "ANIMAIS VIVENTES",
-      "texto": "Dêste versículo ao 23 vai o quinto período que corresponde à idade mesozóica ou secundária, que é caracterizada por uma abundância prodigiosa da vida animal. Destacam-se os enormes répteis armados de terríveis meios de destruição, e por isso os geólogos lhe chamaram a \"a era dos répteis\". Os dados geológicos estão em perfeito acordo com a narração mosaica. Nesta camada geológica encontram-se os fósseis dêsses gigantescos sáurios, e os ictiossauros de formas extraordinárias, anfíbios de enormes dimensões, cete grandia, belluinas marinas, como diz o texto sagrado. Depois vêm as aves, das quais se encontram os vestígios nos terrenos jurássico e cretáceo, e aí temos nós os pterodátilos, os répteis alados, e os grandes pássaros, do gênero do avestruz. Gosselet, Cours de géologie."
+      "rotulo": "(8) ANIMAIS VIVENTES",
+      "texto": "Dêste versículo ao 23 vai o quinto período que corresponde à idade mesozóica ou secundária, que é caracterizada por uma abundância prodigiosa da vida animal. Destacam-se os enormes répteis, armados de terríveis meios de destruição, e por isso os geólogos lhe chamaram a “a era dos répteis”. Os dados geológicos estão em perfeito acôrdo com a narração mosaica. Nesta camada geológica encontram-se os fósseis dêsses gigantescos sáurios, e os ictiossauros de formas extraordinárias, anfíbios de enormes dimensões, cete grandia, belluinas marinas, como diz o texto sagrado. Depois vêm as aves, das quais se encontram os vestígios nos terrenos jurássico e cretáceo, e aí temos nós os pterodátilos, os répteis alados, e os grandes pássaros, do gênero do avestruz. Gosselet, Cours de géologie."
     },
     "fn1_9": {
-      "rotulo": "ANIMAIS SELVAGENS",
-      "texto": "E' a tradução à letra do texto hebreu. Neste versículo começa a decorrer o sexto período. Até aqui Moisés não nos falou dos mamíferos, também na idade geológica anterior êles não apareceram; agora fala-nos dos animais domésticos e dos selvagens; mas a êste período pertencem a idade cenozóica ou terciária, e a idade quaternária, nas quais aparecem os vestígios dos mamíferos. \"Por isso, diz Plaff, se nós compararmos os dados científicos com a História Bíblica, vemos que está em perfeita harmonia com aquêles... Assim a sequência cronológica de Moisés é rigorosa; o caos, a terra emergindo coberta pelas águas; a formação do reino inorgânico, depois o vegetal, a seguir o animal, tendo por primeiros representantes os aquáticos, após os terrestres, e por fim o homem, o último e o mais perfeito — tal é, na verdade, a sucessão dos sêres\"."
+      "rotulo": "(9) ANIMAIS SELVAGENS",
+      "texto": "E’ a tradução à letra do texto hebreu. Neste versículo começa a decorrer o sexto período. Até aqui Moisés não nos falou dos mamíferos, também na idade geológica anterior êles não apareceram; agora fala-nos dos animais domésticos e dos selvagens; mas a êste período pertencem a idade cenozóica ou terciária, e a idade quaternária, nas quais aparecem os vestígios dos mamíferos. “Por isso, diz Plaff, se nós compararmos os dados científicos com a História Bíblica, vemos que está em perfeita harmonia com aquêles... Assim a seqüência cronológica de Moisés é rigorosa; o caos, a terra emergindo coberta pelas águas; a formação do reino inorgânico, depois o vegetal, a seguir o animal, tendo por primeiros representantes os aquáticos, após os terrestres, e por fim o homem, o último e o mais perfeito — tal é, na verdade, a sucessão dos sêres”."
     }
   }
 }

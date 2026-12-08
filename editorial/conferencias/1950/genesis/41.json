@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-01.pdf",
+      "paginas": [
+        172,
+        179
+      ],
+      "sha256": "0a44ed6fed04906c105badef0a5fb4515dbfd63276c30badb12e69d48b9cd484"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Passados dois anos teve Faraó um sonho."
+  },
+  "ultimo": {
+    "versiculo": 57,
+    "trecho": "o mal desta falta de grão."
+  },
+  "recorte_sha256": "53460f7cdb4a782b883ed956ec725da2e85b4a26bc7fce014679f1d26eadf3c1",
+  "observacao": "A página 172 traz o fim de Gn 40 e o início de Gn 41. A página 179 traz o fim de Gn 41 e o início de Gn 42. Duas leituras das páginas 172–179, do sumário, dos 57 versículos e das dez chamadas. Os rodapés (5) e (7) contêm duas rubricas cada um.",
+  "ocr_sha256": "4291a04d83f4a81a03c8803720b65407d1e02f34f6cd618bf7ce1e75cad8cb96"
+}

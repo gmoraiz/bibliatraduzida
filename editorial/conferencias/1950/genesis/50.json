@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-01.pdf",
+      "paginas": [
+        211,
+        214
+      ],
+      "sha256": "0a44ed6fed04906c105badef0a5fb4515dbfd63276c30badb12e69d48b9cd484"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "José, vendo que seu pai tinha expirado,"
+  },
+  "ultimo": {
+    "versiculo": 25,
+    "trecho": "foi pôsto num caixão no Egito. (1)"
+  },
+  "recorte_sha256": "0a1f86bbfcbc937d57bfb8829db00db07125fe760b47d0db21b7bd2c89417af6",
+  "observacao": "A página 211 traz o fim de Gn 49 e o início de Gn 50. O Êxodo começa na página 215. Conferidos sumário, 25 versículos, quatro rodapés e a Nota Final. A nota de 50:3 passa de 211 a 212. Em 50:22 a página 213 traz «viveu cem anos». Na página 214, a indicação (1) de 50:25 distingue-se da primeira nota do capítulo. A Nota Final é a passagem referida na introdução da página 27.",
+  "ocr_sha256": "d73ba3e15a880668997786646eb00d7ada4b19326470b9e2ebfe56df4f37b3b3"
+}

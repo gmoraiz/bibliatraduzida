@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-01.pdf",
+      "paginas": [
+        111,
+        114
+      ],
+      "sha256": "0a44ed6fed04906c105badef0a5fb4515dbfd63276c30badb12e69d48b9cd484"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Pelo tempo adiante tomou Abraão"
+  },
+  "ultimo": {
+    "versiculo": 34,
+    "trecho": "o seu direito de primogenitura."
+  },
+  "recorte_sha256": "cb17371d4be9d5d3ab777ddc8949ea7b7e6fd1d4301f95508174300592a6583a",
+  "observacao": "A página 111 traz o fim de Gn 24 e o início de Gn 25. Conferidos 34 versículos e três notas nas páginas 111–114. Gn 25:23 traz «vencerá» nas duas orações, inclusive «o mais velho vencerá o mais moço».",
+  "ocr_sha256": "39e31db14a5df1196e7422c1610517e4cce39daab4852c7bef0f71757f718e89"
+}

@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-01.pdf",
+      "paginas": [
+        364,
+        372
+      ],
+      "sha256": "720ae627e37abf06ac1506766e690c790f9fbb945fc1cac054584d05a1e5d05c"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "TEndo ido pois José á presença"
+  },
+  "ultimo": {
+    "versiculo": 31,
+    "trecho": "voltado para a cabeceira do leito."
+  },
+  "recorte_sha256": "b1decbc6894baa640be60c324f9c6b40ead4e7fe50567109551e6ef36b5ac758",
+  "observacao": "A página impressa 336 acrescenta ao recorte as últimas palavras de 47:31 e o fim do rodapé (g). Duas leituras das páginas físicas 364–372 (impressas 328–336), incluindo 31 versículos, sete notas e o fim do versículo 31 e da nota (g) na página compartilhada com Gênesis 48.",
+  "ocr_sha256": "b841e3b5bf1b1751ad46ff6bcf00a2220f7d6083f2f946d58a66bf515c39fd11"
+}

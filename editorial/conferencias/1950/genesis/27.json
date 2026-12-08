@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-01.pdf",
+      "paginas": [
+        119,
+        124
+      ],
+      "sha256": "0a44ed6fed04906c105badef0a5fb4515dbfd63276c30badb12e69d48b9cd484"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Isaac estava velho, e a sua vista"
+  },
+  "ultimo": {
+    "versiculo": 46,
+    "trecho": "não quero mais viver."
+  },
+  "recorte_sha256": "19f3c3cb4b6d916230618d4d0b30a716d239528a974557d33c619f368329adda",
+  "observacao": "O capítulo começa na página 119 e termina na 124 do volume I. Duas leituras dos 46 versículos e dos seis rodapés. A primeira nota passa da página 120 à 121. Em 27:29 a linha termina em «amaldi-» e a seguinte começa em «diçoado». O último rodapé traz «Idal. Hircan» e «Mac 5, 3-65».",
+  "ocr_sha256": "c3995b85f98bcb27bfe247027ffec0cbd80772c2482bb2de7299b0616a7894df"
+}

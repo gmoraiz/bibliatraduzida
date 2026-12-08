@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-01.pdf",
+      "paginas": [
+        37,
+        45
+      ],
+      "sha256": "720ae627e37abf06ac1506766e690c790f9fbb945fc1cac054584d05a1e5d05c"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "(a) NO princípio criou Deos o Ceo, e a Terra."
+  },
+  "ultimo": {
+    "versiculo": 31,
+    "trecho": "(n) o dia sexto."
+  },
+  "recorte_sha256": "f7d9f1dfdb76b4bd3d3d68f0482960bf59f6a1dd563f265df0f1b4a47344bf1c",
+  "observacao": "O capítulo começa na página física 37, impressa 1, e termina na 45, impressa 9. A nota (n) de 1:31 termina na página suplementar 46, impressa 10, antes de Gênesis 2. A chamada (a) antecede a capitular. Duas leituras da página impressa 1 até à 10, com os 31 versículos, as doze chamadas e a data marginal. A segunda nota começa na página 1 e termina na 2. A última termina antes do título do capítulo II, na primeira página do recorte de Gênesis 2.",
+  "ocr_sha256": "71f677e9848c83293b12d4c30bf53338ce8b4b91c84a7f43dd2f2b4eb33b0696"
+}

@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-01.pdf",
+      "paginas": [
+        179,
+        183
+      ],
+      "sha256": "0a44ed6fed04906c105badef0a5fb4515dbfd63276c30badb12e69d48b9cd484"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Entretanto Jacó, tendo ouvido"
+  },
+  "ultimo": {
+    "versiculo": 38,
+    "trecho": "que me levará à sepultura."
+  },
+  "recorte_sha256": "1a42d66a4ffb3fa5095a55caf36e877571d418c1479fdf1928d3833a4e75921b",
+  "observacao": "A página 179 traz o fim de Gn 41 e o início de Gn 42. A página 183 traz o fim de Gn 42 e o início de Gn 43. Duas leituras das páginas 179–183, do sumário, dos 38 versículos e das cinco notas. O rodapé de 42:36 está abaixo do início do capítulo 43.",
+  "ocr_sha256": "b93c31ad339704a55083c40c37390124e75e95c43c2165bcd4c900d09aa32990"
+}

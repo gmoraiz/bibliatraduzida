@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-01.pdf",
+      "paginas": [
+        101,
+        104
+      ],
+      "sha256": "0a44ed6fed04906c105badef0a5fb4515dbfd63276c30badb12e69d48b9cd484"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Ora Sara, tendo vivido"
+  },
+  "ultimo": {
+    "versiculo": 20,
+    "trecho": "como dum jazigo seu próprio."
+  },
+  "recorte_sha256": "deb651f683f866fff1a03c4a7454943d3f94d17c73badcd9f16122cbc18a4741",
+  "observacao": "A página 101 traz o fim de Gn 22 e o início de Gn 23. A página 104 traz o fim de Gn 23 e o início de Gn 24. Conferidos 20 versículos e cinco notas. Em 23:1, lê-se «vinte sete» no versículo e «VINTE E SETE» no rodapé. O comentário de 23:17 termina na página 104.",
+  "ocr_sha256": "4e3336ded49326239589ff7bfcf3bbc68c176b890f11efe70a437400d9565ac3"
+}

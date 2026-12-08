@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-01.pdf",
+      "paginas": [
+        158,
+        162
+      ],
+      "sha256": "0a44ed6fed04906c105badef0a5fb4515dbfd63276c30badb12e69d48b9cd484"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Ora Jacó habitava na terra de Canaã,"
+  },
+  "ultimo": {
+    "versiculo": 36,
+    "trecho": "e general das suas tropas."
+  },
+  "recorte_sha256": "ab5c9057775af6d2f6df4361491dbcd537d7cb9a5379240f1bca3e297e1bca4f",
+  "observacao": "A página 158 traz o fim de Gn 36 e o início de Gn 37. A nota (6) de Gn 37:35 continua no rodapé da página 163 do volume I, até «visão beatífica». Duas leituras do sumário, dos 36 versículos e das seis notas, páginas 158–163. Em 37:28 o volume imprime «moedas de pratas». A nota de 37:35 termina sob o início do capítulo 38.",
+  "ocr_sha256": "e40e6a0eb2d17144de8a2a108ccf6ec3da6a7b6dff1c91041db3a507c5291f42"
+}

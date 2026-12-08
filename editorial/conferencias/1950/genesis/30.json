@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-01.pdf",
+      "paginas": [
+        131,
+        135
+      ],
+      "sha256": "0a44ed6fed04906c105badef0a5fb4515dbfd63276c30badb12e69d48b9cd484"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Ora Raquel vendo que ela era infecunda,"
+  },
+  "ultimo": {
+    "versiculo": 43,
+    "trecho": "camelos, e jumentos."
+  },
+  "recorte_sha256": "c834f2cc80e2250f3b2294a2bb4afb9ecf0c7a93bfac18fc48e742f8a1dabddc",
+  "observacao": "A página 131 traz o fim de Gn 29 e o início de Gn 30. Duas leituras dos 43 versículos e das três notas. A nota (1) de 30:1 começa abaixo da última nota de Gn 29, na página 131. A nota (2) traz «LIA... DEU A SEU MARIDO ZELFA» e a (3) imprime «segrêdo».",
+  "ocr_sha256": "5f7d8414374112f204ae40d7b7ac827b740f0a1510d327846690510350e18f61"
+}

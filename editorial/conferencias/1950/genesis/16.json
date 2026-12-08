@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-01.pdf",
+      "paginas": [
+        77,
+        78
+      ],
+      "sha256": "0a44ed6fed04906c105badef0a5fb4515dbfd63276c30badb12e69d48b9cd484"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Ora Sarai, mulher de Abrão,"
+  },
+  "ultimo": {
+    "versiculo": 16,
+    "trecho": "lhe pariu a Ismael."
+  },
+  "recorte_sha256": "cc8dafa8f8dbd45450b28424df549bc982595b7f66995115603a0dc93f3b5bcc",
+  "observacao": "A página 77 traz o fim de Gn 15 e o início de Gn 16. Conferidos os 16 versículos e os dois rodapés. As duas chamadas da página 77 seguem vírgulas. A nota (2) começa diretamente por «Concordaram».",
+  "ocr_sha256": "746a80ebcdf1bbfbde8df6b6707b6720771ea2293a4df324e247879f4de09cb9"
+}

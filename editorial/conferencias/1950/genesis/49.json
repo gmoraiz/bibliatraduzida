@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-01.pdf",
+      "paginas": [
+        205,
+        211
+      ],
+      "sha256": "0a44ed6fed04906c105badef0a5fb4515dbfd63276c30badb12e69d48b9cd484"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Ora Jacó chamou seus filhos,"
+  },
+  "ultimo": {
+    "versiculo": 32,
+    "trecho": "e foi-se unir ao seu povo."
+  },
+  "recorte_sha256": "073119984de1dd06cebf52ae5e909aa05e3206285262175845b5fb8f1493311f",
+  "observacao": "A página 205 traz o fim de Gn 48 e o início de Gn 49. A página 211 traz o fim de Gn 49 e o início de Gn 50. Duas leituras das páginas 205–211, dos 32 versículos e das nove chamadas. O rodapé (1) começa sem rubrica. O (6) percorre quatro páginas, com grafias distintas de Meignan e Meignam. Na página 206 o rótulo da quarta nota é “4)”.",
+  "ocr_sha256": "b5ac1b6111814b3515805d4ac83ae1a7ad6c9db85a63a5fc0d6d6ade72841757"
+}

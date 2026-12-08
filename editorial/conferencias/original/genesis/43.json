@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-01.pdf",
+      "paginas": [
+        335,
+        342
+      ],
+      "sha256": "720ae627e37abf06ac1506766e690c790f9fbb945fc1cac054584d05a1e5d05c"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "ENtretanto a fome assolava extraordinariamente"
+  },
+  "ultimo": {
+    "versiculo": 34,
+    "trecho": "e regalárão-se."
+  },
+  "recorte_sha256": "a135175b7746bfe2f0c2bce113b0c2a4bf1dc9a198aac3fff1766a20735f8acb",
+  "observacao": "A página impressa 306 contém 43:33–34 e a nota (d). Duas leituras das páginas físicas 335–342, impressas 299–306. Conferidos os 34 versos, o sumário, a data marginal e os quatro rodapés, inclusive o fim de (a) antes da nota de Saci e o rodapé de 43:34.",
+  "ocr_sha256": "bd7303ad8cfc41bdececd02f2a7ed5189035f595e0982683cd56da66ead03d82"
+}

@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-01.pdf",
+      "paginas": [
+        372,
+        377
+      ],
+      "sha256": "720ae627e37abf06ac1506766e690c790f9fbb945fc1cac054584d05a1e5d05c"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "PAssadas assim estas cousas,"
+  },
+  "ultimo": {
+    "versiculo": 22,
+    "trecho": "a minha espada, e o meu arco."
+  },
+  "recorte_sha256": "42012b40c6d915fdab5b59ce9318378cd07d01645f17609e2626c05867c7228c",
+  "observacao": "A página impressa 341 inclui o fim do capítulo e a nota (e) sobre a fazenda. Duas leituras das páginas físicas 372–377 (impressas 336–341). Conferidos os 22 versículos, as cinco chamadas e os rodapés, inclusive a citação no fim da nota (e).",
+  "ocr_sha256": "2c8bccfe90ebd5daad5bb82e090f9d71f7d481c8772cc8d6d25b8d82481d0a30"
+}

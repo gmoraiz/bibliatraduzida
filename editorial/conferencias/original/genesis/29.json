@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-01.pdf",
+      "paginas": [
+        231,
+        239
+      ],
+      "sha256": "720ae627e37abf06ac1506766e690c790f9fbb945fc1cac054584d05a1e5d05c"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "PArtido pois daquelle lugar,"
+  },
+  "ultimo": {
+    "versiculo": 35,
+    "trecho": "E cessou por então de ter filhos."
+  },
+  "recorte_sha256": "643052c931e6f9b0741e07e0293b30a285fff76ddae2a44f8dd913e5310b6114",
+  "observacao": "O antigo PDF parava no meio de 29:35. A página física 239 traz as duas linhas finais do versículo acima do título de Gn 30. A nota (g) termina na 238. Duas leituras das páginas físicas 231–239. Notas (c) e (f) continuam nas páginas 235 e 238. Há sete chamadas, duas em 29:11, e datas à margem de 29:32 e 29:35.",
+  "ocr_sha256": "0f26922447ebb89a6ee6af6a7af6c63a62d02bac29d6cdce4f6989b36320c1a3"
+}

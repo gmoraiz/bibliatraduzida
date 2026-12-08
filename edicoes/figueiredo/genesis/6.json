@@ -1,6 +1,6 @@
 {
   "num": 6,
-  "sumario": "Casamento dos filhos de Deus com as filhas dos homens. A geral corrupção do gênero humano faz resolver a Deus a destruí-lo. Noé acha agrado nos olhos de Deus. Deus lhe ordena, que faça uma arca.",
+  "sumario": "Casamento dos filhos de Deus com as filhas dos homens. A geral corrupção do gênero humano faz resolver a Deus a destruí-lo. Noé acha agrado nos olhos de Deus. Deus lhe ordena, que faça uma arca, em que êle, Noé se meta com um certo número de cada espécie de animais.",
   "versiculos": [
     {
       "n": 1,
@@ -8,8 +8,7 @@
     },
     {
       "n": 2,
-      "texto": "vendo os filhos de Deus que as filhas dos homens eram formosas, tomaram por mulheres as que de entre elas escolheram.",
-      "nota": "fn6_1"
+      "texto": "vendo os filhos de Deus que as filhas dos homens eram formosas, tomaram por mulheres as que de entre elas escolheram. <sup data-nota=\"fn6_1\">(1)</sup>"
     },
     {
       "n": 3,
@@ -17,8 +16,7 @@
     },
     {
       "n": 4,
-      "texto": "Ora naquele tempo havia gigantes sôbre a terra. Porque como os filhos de Deus tivessem tido comércio com as filhas dos homens, pariram estas aqueles possantes homens, que tão famosos são na antiguidade.",
-      "nota": "fn6_2"
+      "texto": "Ora naquele tempo havia gigantes sôbre a terra. Porque como os filhos de Deus tivessem tido comércio com as filhas dos homens, pariram estas aquêles possantes homens, que tão famosos, são na antiguidade. <sup data-nota=\"fn6_2\">(2)</sup>"
     },
     {
       "n": 5,
@@ -26,8 +24,7 @@
     },
     {
       "n": 6,
-      "texto": "Arrependeu-se de ter criado o homem no mundo; e tocado interiormente de dor, disse:",
-      "nota": "fn6_3"
+      "texto": "Arrependeu-se de ter criado o homem no mundo; e tocado interiormente de dor, disse: <sup data-nota=\"fn6_3\">(3)</sup>"
     },
     {
       "n": 7,
@@ -47,7 +44,7 @@
     },
     {
       "n": 11,
-      "texto": "Ora tôda a terra estava corrompida, e cheia de iniquidade diante do Senhor."
+      "texto": "Ora tôda a terra estava corrompida, e cheia de iniqüidade diante do Senhor."
     },
     {
       "n": 12,
@@ -55,16 +52,15 @@
     },
     {
       "n": 13,
-      "texto": "disse a Noé: Eu tenho resolvido dar cabo de tôda a carne. A terra está cheia das iniquidades, que os homens têm nela cometido, e eu os farei perecer com a terra."
+      "texto": "disse a Noé: Eu tenho resolvido dar cabo de tôda a carne. A terra está cheia das iniqüidades, que os homens têm nela cometido, e eu os farei perecer com a terra."
     },
     {
       "n": 14,
-      "texto": "Faze para ti uma arca de madeira alisada. Farás nela uns pequenos repartimentos, e betumá-la-ás por dentro e por fora.",
-      "nota": "fn6_4"
+      "texto": "Faze para ti uma arca de madeira alisada. Farás nela uns pequenos repartimentos, e betumá-la-ás por dentro e por fora. <sup data-nota=\"fn6_4\">(4)</sup>"
     },
     {
       "n": 15,
-      "texto": "E eis aqui como a hás de fazer. Ela terá trezentos côvados de comprido, cinquenta de largo e trinta de alto."
+      "texto": "E eis aqui como a hás de fazer. Ela terá trezentos côvados de comprido, cinqüenta de largo e trinta de alto."
     },
     {
       "n": 16,
@@ -76,7 +72,7 @@
     },
     {
       "n": 18,
-      "texto": "Eu farei um concerto contigo, e tu entrarás na arca, tu, e teus filhos e tua mulher e as mulheres de teus filhos contigo."
+      "texto": "Eu farei um concêrto contigo, e tu entrarás na arca, tu, e teus filhos e tua mulher e as mulheres de teus filhos contigo."
     },
     {
       "n": 19,
@@ -97,19 +93,19 @@
   ],
   "notas": {
     "fn6_1": {
-      "rotulo": "FILHOS DE DEUS",
+      "rotulo": "(1) FILHOS DE DEUS",
       "texto": "São os descendentes de Set, que obtiveram êste título pela sua piedade, ao passo que as filhas dos homens eram as mulheres descendentes da raça perversa de Caim."
     },
     "fn6_2": {
-      "rotulo": "GIGANTES",
+      "rotulo": "(2) GIGANTES",
       "texto": "A tradição dos gigantes permaneceu na Caldéia. Abydene fala dêsses homens, que tinham muito orgulho pela sua fôrça e elevada estatura; difere apenas esta tradição da Bíblica em a fazer viver depois do dilúvio. Vigouroux, ob. cit."
     },
     "fn6_3": {
-      "rotulo": "E ARREPENDEU-SE",
+      "rotulo": "(3) E ARREPENDEU-SE",
       "texto": "Estas expressões são metafóricas, e significam, sob a forma de afeições humanas, o decreto pelo qual Deus punia os homens obstinados em sua desordem e em sua incredulidade."
     },
     "fn6_4": {
-      "rotulo": "ARCA DE NOÉ",
+      "rotulo": "(4) ARCA DE NOÉ",
       "texto": "Tem-se escrito muito sôbre esta arca, que não foi destinada para a navegação, diferenciando-se muito dos navios. Tiele provou que na arca cabiam tôdas as espécies que Noé recebeu ordem de salvar."
     }
   }

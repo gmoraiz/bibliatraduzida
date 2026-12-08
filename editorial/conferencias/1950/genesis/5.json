@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-01.pdf",
+      "paginas": [
+        44,
+        46
+      ],
+      "sha256": "0a44ed6fed04906c105badef0a5fb4515dbfd63276c30badb12e69d48b9cd484"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Eis aqui a Genealogia de Adão."
+  },
+  "ultimo": {
+    "versiculo": 31,
+    "trecho": "gerou a Sem, Cam, e Jafé."
+  },
+  "recorte_sha256": "3387f48e6ffc674defa703c9b0f32b6c06c876b4dae52be7bb1cadbc80ec9eec",
+  "observacao": "A página 46 traz o fim de Gn 5 e o início de Gn 6. O impresso reúne a morte de Lamec e a descendência de Noé em Gn 5:31. O JSON anterior dividia a última frase como versículo 32. Cotejados os 31 versículos e a nota (1) da página 44.",
+  "ocr_sha256": "c4a0279b6e14a85ddd641dda04b99edbf2a558667df540fa4949a4686a25ef89"
+}

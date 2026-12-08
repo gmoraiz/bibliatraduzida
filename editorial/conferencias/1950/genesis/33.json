@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-01.pdf",
+      "paginas": [
+        145,
+        147
+      ],
+      "sha256": "0a44ed6fed04906c105badef0a5fb4515dbfd63276c30badb12e69d48b9cd484"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Levantando Jacó depois os olhos,"
+  },
+  "ultimo": {
+    "versiculo": 20,
+    "trecho": "o Deus fortíssimo de Israel."
+  },
+  "recorte_sha256": "032aab4eb4696f350bdb43f5557d047f0eeb6ff917e52e9baeabfd76c194e228",
+  "observacao": "A página 145 traz o fim de Gn 32 e o início de Gn 33. A página 147 traz o fim de Gn 33 e o início de Gn 34. Duas leituras das páginas 145–147. O sumário, os 20 versículos e o rodapé (1) de 33:19 foram cotejados.",
+  "ocr_sha256": "81d848b76319de7667c8875070177b5c6eb1441be3b9ab2e4f465a5395eb2314"
+}

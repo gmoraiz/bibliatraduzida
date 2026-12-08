@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-01.pdf",
+      "paginas": [
+        49,
+        52
+      ],
+      "sha256": "0a44ed6fed04906c105badef0a5fb4515dbfd63276c30badb12e69d48b9cd484"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Disse o Senhor a Noé:"
+  },
+  "ultimo": {
+    "versiculo": 24,
+    "trecho": "coberta cento e cinqüenta dias."
+  },
+  "recorte_sha256": "29909378cb81d32ae5074bd801737e4217acebad2d4ad18b50dc2c02caf962bd",
+  "observacao": "A página 49 traz o fim de Gn 6 e o início de Gn 7. A página 52 traz o fim de Gn 7 e o início de Gn 8. Conferidos os 24 versículos e o rodapé de Gn 7:10, que começa na página 50 e termina na 51. O ponto depois da chamada também aparece no impresso.",
+  "ocr_sha256": "db00feec7984fdf6b9a2f398eeb789184a4d94c1b5c0b986d75b5eef9f3016de"
+}

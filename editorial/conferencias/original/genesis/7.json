@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-01.pdf",
+      "paginas": [
+        79,
+        85
+      ],
+      "sha256": "720ae627e37abf06ac1506766e690c790f9fbb945fc1cac054584d05a1e5d05c"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "DIsse o Senhor a Noé:"
+  },
+  "ultimo": {
+    "versiculo": 24,
+    "trecho": "coberta cento e sincoenta dias."
+  },
+  "recorte_sha256": "6ebbcdcb63452fa8d7c7a37198af9ea03d7bfe583791c4b0d097c49c67bbb8a4",
+  "observacao": "O recorte antigo parava no meio de Gn 7:21. A página física 85 completa esse versículo e contém os versículos 22–24, antes de Gn 8. Cotejados o sumário, os 24 versículos, a data à margem e os quatro rodapés. A nota (d) de 7:18 começa na página 83 e termina na 84.",
+  "ocr_sha256": "fc9ca8c8eb3718814361bf281e25c3f9bd69fe96fa0c9d30748cc4056277b7f5"
+}

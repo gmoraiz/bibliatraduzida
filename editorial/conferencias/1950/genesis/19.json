@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-01.pdf",
+      "paginas": [
+        87,
+        91
+      ],
+      "sha256": "0a44ed6fed04906c105badef0a5fb4515dbfd63276c30badb12e69d48b9cd484"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Sôbre a tarde chegaram os dois anjos"
+  },
+  "ultimo": {
+    "versiculo": 38,
+    "trecho": "dos amonitas, que ainda hoje vemos."
+  },
+  "recorte_sha256": "bbe8583169e9642612d434171028189d9ac3e2f2dc14dcdc5f46711fe4bce61b",
+  "observacao": "O capítulo começa na página 87 e termina na 91 do volume I. Duas leituras dos 38 versículos e dos cinco rodapés. O versículo 24 atravessa as páginas 89–90. No versículo 23 há um ponto de tinta à direita de «sol». Na referência da última nota consta o número 56.",
+  "ocr_sha256": "025a7f767a8fb0bb71b0614c652525cc932c4c5078d04ab015ee71742f2f7e16"
+}

@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-01.pdf",
+      "paginas": [
+        350,
+        356
+      ],
+      "sha256": "720ae627e37abf06ac1506766e690c790f9fbb945fc1cac054584d05a1e5d05c"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "JOsé não podia conter mais as lagrimas:"
+  },
+  "ultimo": {
+    "versiculo": 28,
+    "trecho": "antes que eu morra."
+  },
+  "recorte_sha256": "5b1a0068cdec5aa52f6e47f33131c51c874645a47c04c72e0f38671b7d737814",
+  "observacao": "A página impressa 320 traz 45:28 antes da jornada de Jacob descrita no capítulo 46. Duas leituras das páginas físicas 350–356, impressas 314–320. Conferidos o sumário, os 28 versos e as quatro notas. O verso 10 traz Gessen e seu rodapé traz Gessem. O verso 28 inteiro está na página compartilhada com XLVI.",
+  "ocr_sha256": "2d385f0f4866d92116455fe2039e6a8e55e555df76b28d9903a078fd51cbbae0"
+}

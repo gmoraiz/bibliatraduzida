@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-01.pdf",
+      "paginas": [
+        75,
+        77
+      ],
+      "sha256": "0a44ed6fed04906c105badef0a5fb4515dbfd63276c30badb12e69d48b9cd484"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Passado isto, falou o Senhor a Abrão"
+  },
+  "ultimo": {
+    "versiculo": 21,
+    "trecho": "os gergeseus, e os jebuseus."
+  },
+  "recorte_sha256": "2bc04c6428e298014dbd7a84d66c546cff5a28050f108d8067b3082bd7b4f3d9",
+  "observacao": "A página 77 traz o fim de Gn 15 e o início de Gn 16. Conferidos o sumário, os 21 versículos e os três rodapés. A nota (1) da página 75 usa uma vírgula entre «UR DOS CALDEUS» e «hoje Mugheir». O versículo 18 continua na página 77.",
+  "ocr_sha256": "dc56b7e0455e84a1771830c3b6ff7d343b8520ff555746e3836e202d6bf5b438"
+}

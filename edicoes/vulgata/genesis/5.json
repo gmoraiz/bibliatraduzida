@@ -64,7 +64,7 @@
     },
     {
       "n": 16,
-      "texto": "Et vixit Malaleel, postquam genuit Jared, octingentis triginta annis, genuitque filios et filias."
+      "texto": "Et vixit Malaleel, postquam genuit Jared, octingentis triginta annis, et genuit filios et filias."
     },
     {
       "n": 17,
@@ -76,7 +76,7 @@
     },
     {
       "n": 19,
-      "texto": "Et vixit Jared, postquam genuit Henoch, octingentis annis, genuitque filios et filias."
+      "texto": "Et vixit Jared, postquam genuit Henoch, octingentis annis, et genuit filios et filias."
     },
     {
       "n": 20,
@@ -88,7 +88,7 @@
     },
     {
       "n": 22,
-      "texto": "Et ambulavit Henoch cum Deo : et vixit, postquam genuit Mathusalam, trecentis annis, genuitque filios et filias."
+      "texto": "Et ambulavit Henoch cum Deo : et vixit, postquam genuit Mathusalam, trecentis annis, et genuit filios et filias."
     },
     {
       "n": 23,
@@ -104,7 +104,7 @@
     },
     {
       "n": 26,
-      "texto": "Et vixit Mathusala, postquam genuit Lamech, septingentis octoginta duobus annis, genuitque filios et filias."
+      "texto": "Et vixit Mathusala, postquam genuit Lamech, septingentis octoginta duobus annis, et genuit filios et filias."
     },
     {
       "n": 27,
@@ -120,15 +120,11 @@
     },
     {
       "n": 30,
-      "texto": "Vixitque Lamech, postquam genuit Noë, quingentis nonaginta quinque annis, genuitque filios et filias."
+      "texto": "Vixitque Lamech, postquam genuit Noë, quingentis nonaginta quinque annis, et genuit filios et filias."
     },
     {
       "n": 31,
-      "texto": "Et facti sunt omnes dies Lamech septingenti septuaginta septem anni, et mortuus est."
-    },
-    {
-      "n": 32,
-      "texto": "Noë vero cum quingentorum esset annorum, genuit Sem, Cham, et Japheth."
+      "texto": "Et facti sunt omnes dies Lamech septingenti septuaginta septem anni, et mortuus est. Noë vero cum quingentorum esset annorum, genuit Sem, Cham et Japheth."
     }
   ],
   "notas": {},

@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-01.pdf",
+      "paginas": [
+        104,
+        112
+      ],
+      "sha256": "720ae627e37abf06ac1506766e690c790f9fbb945fc1cac054584d05a1e5d05c"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "ORa na terra não havia senão"
+  },
+  "ultimo": {
+    "versiculo": 32,
+    "trecho": "duzentos e sinco annos, morreo em Haran."
+  },
+  "recorte_sha256": "ae7803eb58ee4d188c57ee8cf4e40a2cdc3f29d5f1f303219fa62c249a232a98",
+  "observacao": "O versículo 31 atravessa as páginas físicas 111–112. A página 112 encerra o versículo 32 e traz o título de Gn 12. Duas leituras do sumário, dos 32 versículos e dos nove comentários. A cronologia impressa à margem de 11:8 está em margem. Os comentários (c), (f), (g) e (h) prosseguem através de mudanças de página; 11:31 termina na 112.",
+  "ocr_sha256": "6d32bb890c2f3a8ba4296fdd28cf7ab826b3f144d05fd5e5d2c8d12ff17d705e"
+}

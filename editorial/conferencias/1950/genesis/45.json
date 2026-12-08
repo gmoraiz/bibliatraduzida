@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-01.pdf",
+      "paginas": [
+        191,
+        194
+      ],
+      "sha256": "0a44ed6fed04906c105badef0a5fb4515dbfd63276c30badb12e69d48b9cd484"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "José não podia conter mais as lágrimas:"
+  },
+  "ultimo": {
+    "versiculo": 28,
+    "trecho": "antes que eu morra."
+  },
+  "recorte_sha256": "f41f436bc19da9ed93fdc40a823b61ae5c890e3f56e91c9162d263a85093a1a9",
+  "observacao": "A página 191 traz o fim de Gn 44 e o início de Gn 45. Duas leituras das páginas 191–194, incluindo 28 versículos e as três chamadas. Em 45:18 a página 194 traz “do beijinho desta terra”.",
+  "ocr_sha256": "de1b3337ef5cc3f05d5e9b5a9c88c84112aad1ef777f70cf4959bd9e1f1a981e"
+}

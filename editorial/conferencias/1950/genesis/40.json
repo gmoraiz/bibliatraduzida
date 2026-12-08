@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-01.pdf",
+      "paginas": [
+        169,
+        172
+      ],
+      "sha256": "0a44ed6fed04906c105badef0a5fb4515dbfd63276c30badb12e69d48b9cd484"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Depois disto aconteceu que dois eunucos"
+  },
+  "ultimo": {
+    "versiculo": 23,
+    "trecho": "esqueceu-se do seu intérprete."
+  },
+  "recorte_sha256": "dab5d67942e623205a2ad34c5a15a90052ce644422335064e6fb7ed1775411a4",
+  "observacao": "A página 169 traz o fim de Gn 39 e o início de Gn 40. A página 172 traz o fim de Gn 40 e o início de Gn 41. Duas leituras das páginas 169–172, do sumário, dos 23 versículos e das cinco notas. Na página 172 o rodapé (5) pertence ao capítulo 40, e os seguintes ao capítulo 41.",
+  "ocr_sha256": "70a41eb669cd47659e4da00376fe570ab0d6576a372ed1633a903418a6750c9a"
+}

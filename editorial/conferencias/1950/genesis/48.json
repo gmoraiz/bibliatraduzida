@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-01.pdf",
+      "paginas": [
+        202,
+        205
+      ],
+      "sha256": "0a44ed6fed04906c105badef0a5fb4515dbfd63276c30badb12e69d48b9cd484"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Passadas assim estas coisas,"
+  },
+  "ultimo": {
+    "versiculo": 22,
+    "trecho": "a minha espada, e o meu arco."
+  },
+  "recorte_sha256": "34c4251b8ee73d335e5627362990578a90dd224faf10d9fbc34456e70aae33d0",
+  "observacao": "A página 202 traz o fim de Gn 47 e o início de Gn 48. A página 205 traz o fim de Gn 48 e o início de Gn 49. Duas leituras das páginas 202–205. Os 22 versículos incluem a inversão das mãos em 48:14, com um rodapé na página 204.",
+  "ocr_sha256": "f72e46e0c87811c9946f3370a5f4b07922122942d9b574f6cdff66b39cb2b26f"
+}

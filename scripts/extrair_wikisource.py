@@ -133,10 +133,12 @@ def extrair_livro(documento, url):
     notas = notas_do_livro(corpo)
     capitulos = {}
     capitulo = None
-    for elemento in corpo.xpath(".//h2|.//h3|.//p"):
+    for elemento in corpo.xpath(".//h2|.//h3|.//h4|.//p"):
         if elemento.tag != "p":
             ancora = elemento.get("id") or elemento.xpath("string(.//*[@id][1]/@id)")
             numero = re.fullmatch(r"(?:Chapter|Psalm|Caput|Psalmus|Capitulum)_(\d+)", ancora, re.I)
+            if elemento.tag == "h4" and not numero:
+                continue
             capitulo = None
             if numero:
                 n = int(numero[1])
@@ -147,6 +149,10 @@ def extrair_livro(documento, url):
         elif capitulo is not None:
             partes = re.split(r"\{\{verso:(\d+)\}\}", preparar_paragrafo(elemento))
             versiculos = capitulo["versiculos"]
+            # Em Gn 23:12 e 23:18 há um algarismo solto antes da âncora do versículo.
+            if (url == FONTES["douay-rheims"] + "Genesis" and capitulo["num"] == 23
+                    and partes[0].strip() == "2" and len(partes) > 1 and partes[1] in ("12", "18")):
+                partes[0] = ""
             if partes[0]:
                 if versiculos:
                     ultimo = versiculos[-1]

@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-01.pdf",
+      "paginas": [
+        388,
+        393
+      ],
+      "sha256": "720ae627e37abf06ac1506766e690c790f9fbb945fc1cac054584d05a1e5d05c"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "JOsé vendo que seu pai tinha espirado,"
+  },
+  "ultimo": {
+    "versiculo": 25,
+    "trecho": "foi posto num caixão no Egypto."
+  },
+  "recorte_sha256": "f8d2ae023fccd39699dda3d8dea2978a0c0d6790bc19cc23ceb2d59683508996",
+  "observacao": "O capítulo ocupa as páginas impressas 352–357. A página 393 encerra o último versículo, o colofão e a nota (d). O antigo PDF incluía as guardas e a contracapa da biblioteca, páginas físicas 394–400. Duas leituras do sumário, dos 25 versículos, da data à margem de 50:23, das quatro notas (a) a (d) e do colofão. A nota (a) continua na página física 389. O rótulo editorial Colofão apresenta a fórmula de encerramento da página 393.",
+  "ocr_sha256": "b80b78578cd5b89d0f002a073f2309d5b4d020f64276dde19c2aa33ecfa79439"
+}

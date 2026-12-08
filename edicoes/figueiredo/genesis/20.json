@@ -1,6 +1,6 @@
 {
   "num": 20,
-  "sumario": "Abraão se retira a Gérara. Abimelec leva Sara para casar com ela. É castigado por Deus e torna a remetê-la a Abraão.",
+  "sumario": "Abraão se retira a Gérara. Abimelec leva a Sara para casar com ela. É por isso castigado por Deus. Torna a remetê-la a Abraão, depois que conheceu que ela era sua mulher.",
   "versiculos": [
     {
       "n": 1,
@@ -28,8 +28,7 @@
     },
     {
       "n": 7,
-      "texto": "Entrega pois já desde agora essa mulher a seu marido: Porque êle é profeta, e êle rogará por ti, e tu viverás. Porém se tu lha não quiseres entregar, sabe que serás ferido de morte tu, e tudo o que fôr teu.",
-      "nota": "fn20_1"
+      "texto": "Entrega pois já desde agora essa mulher a seu marido: Porque êle é profeta, e êle rogará por ti, e tu viverás. Porém se tu lha não quiseres entregar, sabe que serás ferido de morte tu, e tudo o que fôr teu. <sup data-nota=\"fn20_1\">(1)</sup>"
     },
     {
       "n": 8,
@@ -49,8 +48,7 @@
     },
     {
       "n": 12,
-      "texto": "Por outra parte ela é verdadeiramente minha irmã, como filha, que é de meu pai, ainda que não filha de minha mãe, e eu a recebi por mulher.",
-      "nota": "fn20_2"
+      "texto": "Por outra parte ela é verdadeiramente minha irmã, como filha, que é de meu pai, ainda que não filha de minha mãe, e eu a recebi por mulher. <sup data-nota=\"fn20_2\">(2)</sup>"
     },
     {
       "n": 13,
@@ -66,8 +64,7 @@
     },
     {
       "n": 16,
-      "texto": "Depois disse a Sara: Eis aí dou eu mil peças de prata a teu irmão, para que tenhas um véu, que ponhas sôbre os teus olhos diante de todos os que estiverem contigo, e em tôda a parte, para onde fores: e lembra-te que fôste apanhada.",
-      "nota": "fn20_3"
+      "texto": "Depois disse a Sara: Eis aí dou eu mil peças de prata a teu irmão, para que tenhas um véu, que ponhas sôbre os teus olhos diante de todos os que estiverem contigo, e em tôda a parte, para onde fores: e lembra-te que fôste apanhada. <sup data-nota=\"fn20_3\">(3)</sup>"
     },
     {
       "n": 17,
@@ -80,16 +77,16 @@
   ],
   "notas": {
     "fn20_1": {
-      "rotulo": "UM PROFETA",
-      "texto": "É a primeira vez que se encontra esta palavra, e tomada no sentido lato, isto é, como homem que tem relações com Deus, e não no sentido particular de homem anunciando o futuro."
+      "rotulo": "(1) UM PROFETA",
+      "texto": "E’ a primeira vez que se encontra esta palavra, e tomada no sentido lato, isto é, como homem que tem relações com Deus, e não no sentido particular de homem anunciando o futuro."
     },
     "fn20_2": {
-      "rotulo": "FILHA DE MEU PAI",
-      "texto": "A maior parte das leis da antiguidade permitiam o casamento entre os irmãos consanguíneos."
+      "rotulo": "(2) FILHA DE MEU PAI",
+      "texto": "A maior parte das leis da antiguidade permitiam o casamento entre os irmãos consangüíneos."
     },
     "fn20_3": {
-      "rotulo": "PARA QUE TENHAS UM VÉU",
-      "texto": "O sentido do texto é muito controvertido. A tradução literal do hebreu é \"isto será para ti um véu sôbre os olhos diante de todos aquêles que estão contigo\". Uns intérpretes entendem que se trata dum véu material, cujo preço foi pago por Abimelec a Abraão, e que serviria para evitar a Sara cair em iguais aventuras; outros querem que estas expressões sejam metafóricas, e que devem ter êste sentido \"êste presente te fará fechar os olhos a ti e aos que estão contigo\"."
+      "rotulo": "(3) PARA QUE TENHAS UM VÉU",
+      "texto": "O sentido do texto é muito controvertido. A tradução literal do hebreu é “isto será para ti um véu sôbre os olhos diante de todos aquêles que estão contigo”. Uns intérpretes entendem que se trata dum véu material, cujo preço foi pago por Abimelec a Abraão, e que serviria para evitar a Sara cair em iguais aventuras; outros querem que estas expressões sejam metafóricas, e que devem ter êste sentido “êste presente te fará fechar os olhos a ti e aos que estão contigo”."
     }
   }
 }

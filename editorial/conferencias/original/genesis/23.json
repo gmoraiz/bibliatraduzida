@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-01.pdf",
+      "paginas": [
+        180,
+        185
+      ],
+      "sha256": "720ae627e37abf06ac1506766e690c790f9fbb945fc1cac054584d05a1e5d05c"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "ORa Sara, tendo vivido cento e vinte e sete annos,"
+  },
+  "ultimo": {
+    "versiculo": 20,
+    "trecho": "como d’hum jazigo seu proprio."
+  },
+  "recorte_sha256": "2f2bf041c607952ee376a1bba07721d0fa30dbf814d644e1aad121d3e9b63415",
+  "observacao": "Os versículos 18–20 estão no alto da página física 185, compartilhada com Gn 24. Duas leituras das páginas 180–185, da data marginal, dos 20 versículos e das sete notas, incluindo as duas chamadas de 23:3.",
+  "ocr_sha256": "d2d931bcb9bb081041fd262f7de5434d6ad1c2c443f310307fbaacf64e6421e7"
+}

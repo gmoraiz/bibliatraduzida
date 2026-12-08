@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-01.pdf",
+      "paginas": [
+        61,
+        65
+      ],
+      "sha256": "0a44ed6fed04906c105badef0a5fb4515dbfd63276c30badb12e69d48b9cd484"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Ora, na terra não havia senão"
+  },
+  "ultimo": {
+    "versiculo": 32,
+    "trecho": "anos, morreu em Haran."
+  },
+  "recorte_sha256": "2753ebe994a7fd004e697bbe58e26f34ba4edcf0f1de213c05dfd9669a6382cb",
+  "observacao": "O capítulo começa na página 61 e termina na 65 do volume I. Conferidos o sumário, os 32 versículos e os cinco rodapés. As duas chamadas de 11:4 são separadas por travessão e seguidas de ponto. O rodapé (3) segue na página 63. A nota (4) começa diretamente pelo comentário.",
+  "ocr_sha256": "6b97e07b71aede969da2b8420648a4f837623e449dbeb156586b2177f2b7c0ce"
+}

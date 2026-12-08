@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-01.pdf",
+      "paginas": [
+        69,
+        71
+      ],
+      "sha256": "0a44ed6fed04906c105badef0a5fb4515dbfd63276c30badb12e69d48b9cd484"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Abrão pois tendo saído do Egito"
+  },
+  "ultimo": {
+    "versiculo": 18,
+    "trecho": "ali edificou um altar ao Senhor."
+  },
+  "recorte_sha256": "735935320e8db9cb281acd80348c6a57fb4c27eeadd32e7598ee963ac3b79310",
+  "observacao": "A página 69 traz o fim de Gn 12 e o início de Gn 13. A página 71 traz o fim de Gn 13 e o início de Gn 14. Cotejados os 18 versículos, as três chamadas e as respectivas notas. O rodapé (1) na página 69 começa diretamente por «Na Palestina do Sul.»; o (3), na página 71, cita Dt 4, 25.",
+  "ocr_sha256": "40c572778ab00953b73d3a7f77ff4aca02a112e3897b4803b0f3decf47ff860d"
+}

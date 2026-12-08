@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-01.pdf",
+      "paginas": [
+        136,
+        142
+      ],
+      "sha256": "0a44ed6fed04906c105badef0a5fb4515dbfd63276c30badb12e69d48b9cd484"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Jacó como ouviu estarem os filhos de Labão"
+  },
+  "ultimo": {
+    "versiculo": 55,
+    "trecho": "e tornou-se para sua casa."
+  },
+  "recorte_sha256": "85ff287a671f1c77fa022afe0894f7b21a2b7b3b28e7c5992d6fc2385fb3c102",
+  "observacao": "A página 142 traz o fim de Gn 31 e o início de Gn 32. Duas leituras das páginas 136–142, do sumário, dos 55 versículos e das cinco notas. A nota (5) da página 141 imprime «upiaco».",
+  "ocr_sha256": "4a4be6a12030f53e39427f1dcbf056aae6fff18c5b634f6d9a200b451b08948e"
+}

@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-01.pdf",
+      "paginas": [
+        213,
+        223
+      ],
+      "sha256": "720ae627e37abf06ac1506766e690c790f9fbb945fc1cac054584d05a1e5d05c"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "ISaac estava velho, e a sua vista"
+  },
+  "ultimo": {
+    "versiculo": 46,
+    "trecho": "não quero mais viver."
+  },
+  "recorte_sha256": "5e2f091f5ce67d36a39cd8db765e51280453d595a4d39dccdd5eaeba4ad439f0",
+  "observacao": "A página física 213 termina Gn 26, traz o seu último rodapé e inicia Gn 27. Gn 27:46 e a nota (c) de 27:45 terminam na página 223. Duas leituras das páginas físicas 213–223. A nota (a) de 27:19 abrange as páginas 216–218 e contém três parágrafos. Conferidas também as notas (b) e (c).",
+  "ocr_sha256": "f9a1896334fc31862ca56412a6231364c4f5fa5e48e2a19e6967b50fa33ff63b"
+}

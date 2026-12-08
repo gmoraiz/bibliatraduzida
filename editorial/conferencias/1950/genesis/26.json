@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-01.pdf",
+      "paginas": [
+        115,
+        118
+      ],
+      "sha256": "0a44ed6fed04906c105badef0a5fb4515dbfd63276c30badb12e69d48b9cd484"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Ora na terra houve uma grande fome,"
+  },
+  "ultimo": {
+    "versiculo": 35,
+    "trecho": "desgostos a Isaac, e a Rebeca."
+  },
+  "recorte_sha256": "df5d915c422f9ce0922fdf7186fc395e0053f966cfdb949afdd14241cd02f809",
+  "observacao": "A nota (5) de Gn 26:34 continua no rodapé da página 119 do volume I, até «Assim resolve Vigouroux a dificuldade». Conferidos 35 versículos e cinco rodapés, incluindo a continuação de 26:34 na página 119. A nota (3) começa diretamente com «Esta bênção». A chamada de 26:34 e o rodapé trazem (5).",
+  "ocr_sha256": "357339c44215b3e94fe48598b1643aeade258bab5ccfdacc36833dc90a0a27f3"
+}

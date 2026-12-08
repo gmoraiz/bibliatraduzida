@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-01.pdf",
+      "paginas": [
+        94,
+        97
+      ],
+      "sha256": "0a44ed6fed04906c105badef0a5fb4515dbfd63276c30badb12e69d48b9cd484"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Ora o Senhor visitou a Sara,"
+  },
+  "ultimo": {
+    "versiculo": 34,
+    "trecho": "na terra dos palestinos."
+  },
+  "recorte_sha256": "4a8d77c350f8743e4d07406cef1904b7afff0ab3048a67e3c02f18062d8bf4a1",
+  "observacao": "A página 94 traz o fim de Gn 20 e o início de Gn 21. Conferidos os 34 versículos e os cinco comentários. Em 21:14 lê-se «d’água», em 21:19 «dágua». As chamadas de 21:14 e 21:22 estão junto do ponto final.",
+  "ocr_sha256": "ad894c4f7bf824da1db8a1440ebe6b3b8324e6dc08aae0eb015703a78da938c5"
+}

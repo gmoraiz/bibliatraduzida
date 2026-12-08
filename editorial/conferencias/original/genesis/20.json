@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-01.pdf",
+      "paginas": [
+        163,
+        168
+      ],
+      "sha256": "720ae627e37abf06ac1506766e690c790f9fbb945fc1cac054584d05a1e5d05c"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "TEndo Abrahão partido dalli"
+  },
+  "ultimo": {
+    "versiculo": 18,
+    "trecho": "por causa de Sara, mulher d’Abrahão."
+  },
+  "recorte_sha256": "778ec753204e7b39958653f1920fe06d53dfa0505f9d9407d3cc908e4d01cd5f",
+  "observacao": "O versículo 18 atravessa a mudança das páginas físicas 167–168. Duas leituras dos 18 versículos e dos dois rodapés nas páginas físicas 163–168. A nota (a) de 20:12 prossegue na página 166.",
+  "ocr_sha256": "db198e12c549a80dc6978acea7f8ee57805a74f14126abf74ae4eb51c8427011"
+}

@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-01.pdf",
+      "paginas": [
+        187,
+        191
+      ],
+      "sha256": "0a44ed6fed04906c105badef0a5fb4515dbfd63276c30badb12e69d48b9cd484"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Ora José deu esta ordem ao dispenseiro"
+  },
+  "ultimo": {
+    "versiculo": 34,
+    "trecho": "que acabará a meu pai. (3)"
+  },
+  "recorte_sha256": "de9b6dc2b08360bf2d55f9cec1e854b0fdd34ce9590e81c3afbfdbee0c3dc18e",
+  "observacao": "A página 187 traz o fim de Gn 43 e o início de Gn 44. A página 191 traz o fim de Gn 44 e o início de Gn 45. Duas leituras das páginas 187–191, incluindo o sumário, os 34 versículos e as notas. A fala de Judá em 44:20 começa por “Sua mãe”.",
+  "ocr_sha256": "bf9f3b977b60a2f9c795868a183866b1c65664cb3d6590dc840213c25d3b1561"
+}

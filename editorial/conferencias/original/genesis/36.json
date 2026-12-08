@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-01.pdf",
+      "paginas": [
+        283,
+        291
+      ],
+      "sha256": "720ae627e37abf06ac1506766e690c790f9fbb945fc1cac054584d05a1e5d05c"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "EIs-aqui o Catalogo dos descendentes"
+  },
+  "ultimo": {
+    "versiculo": 43,
+    "trecho": "pai dos Idumeos."
+  },
+  "recorte_sha256": "16b7ecf0d428bf6b4a1208081d225d62e02918102e741a8a8e796eeb763c6f86",
+  "observacao": "A página impressa 255 acrescenta 36:40–43 ao antigo recorte, antes de Gn 37. Duas leituras das páginas físicas 283–291, impressas 247–255. Conferidos o sumário, os 43 versos, os nomes da genealogia e os quatro rodapés, incluindo as continuações de (a), (c) e (d). O verso 43 termina antes do capítulo XXXVII.",
+  "ocr_sha256": "43a0cbd7e7e6233e653be60eb64aa1452206742b6715555400e66f2b211ca167"
+}

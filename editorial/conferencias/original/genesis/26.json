@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-01.pdf",
+      "paginas": [
+        206,
+        213
+      ],
+      "sha256": "720ae627e37abf06ac1506766e690c790f9fbb945fc1cac054584d05a1e5d05c"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "ORa na terra houve huma grande fome,"
+  },
+  "ultimo": {
+    "versiculo": 35,
+    "trecho": "derão muitos desgostos a Isaac, e a Rebecca."
+  },
+  "recorte_sha256": "f8106040a86db89051550e4bb8005c28e48e4e362d7935a0064b6c44805b610f",
+  "observacao": "Gn 26:33 atravessa as páginas físicas 212–213. A página 213 contém também os versículos 34–35 e o comentário (d) antes de Gn 27. Duas leituras das páginas físicas 206–213. Quatro chamadas e respectivas notas, incluindo (c) em 26:33 e (d) em 26:35 na última página.",
+  "ocr_sha256": "8a51b049683eb08cc76485d831093da5502cf722219a000cbf8b2d25b5fcb2b4"
+}

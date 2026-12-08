@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-01.pdf",
+      "paginas": [
+        79,
+        82
+      ],
+      "sha256": "0a44ed6fed04906c105badef0a5fb4515dbfd63276c30badb12e69d48b9cd484"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Entrava Abrão no ano noventa e nove"
+  },
+  "ultimo": {
+    "versiculo": 27,
+    "trecho": "e dos que eram estrangeiros."
+  },
+  "recorte_sha256": "244f0ac3a9760775843b74a0fc6cfaff484ba2530ae9fcfe2933a4a3a529e631",
+  "observacao": "A página 82 traz o fim de Gn 17 e o início de Gn 18. Conferidos os 27 versículos, as cinco chamadas e os cinco rodapés. A frase «Todos os machos dentre vós serão circuncidados.» aparece tanto em 17:9 como em 17:10, nas páginas 79 e 80.",
+  "ocr_sha256": "a0a3a492e2e53e4c1a13361830060a24979ea7ac27b80ed45ffcd090cad30652"
+}

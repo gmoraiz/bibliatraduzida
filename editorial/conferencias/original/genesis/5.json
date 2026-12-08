@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-01.pdf",
+      "paginas": [
+        64,
+        71
+      ],
+      "sha256": "720ae627e37abf06ac1506766e690c790f9fbb945fc1cac054584d05a1e5d05c"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "EIs-aqui a Genealogia de Adão."
+  },
+  "ultimo": {
+    "versiculo": 31,
+    "trecho": "gérou a Sem, Cão, e Jafeth."
+  },
+  "recorte_sha256": "2188b04a95f41380578052ba4c272c10d40cf60d395f5d1619350782cb5cd0d1",
+  "observacao": "O recorte antigo parava em Gn 5:29. A página física 71, compartilhada com Gn 6, contém os versículos 30 e 31. No alto da primeira página termina a nota (e) de Gn 4:26. Cotejados o sumário, os 31 versículos e as quatro notas. O versículo 3 e a sua nota (a) ocupam as páginas 64–67. A nota (d) continua na página 70. Sem, Cão e Jafeth aparecem no versículo 31.",
+  "ocr_sha256": "7e69531f3da57d3dca82705b9eeed4fd1b28c94463dce1bbd333b95869c2706c"
+}

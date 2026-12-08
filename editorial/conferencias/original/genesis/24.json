@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-01.pdf",
+      "paginas": [
+        185,
+        199
+      ],
+      "sha256": "720ae627e37abf06ac1506766e690c790f9fbb945fc1cac054584d05a1e5d05c"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "ORa Abrahão estava velho,"
+  },
+  "ultimo": {
+    "versiculo": 67,
+    "trecho": "que a morte de sua mãi lhe causava."
+  },
+  "recorte_sha256": "e844778aff0a96712e09f98eb305019c4ef62fbf270a346ea10af353b7b10a7c",
+  "observacao": "Os versículos 66–67 estão na página física 199, antes de Gn 25. As últimas notas de Gn 24 estão na página 198. Duas leituras das páginas físicas 185–199, dos 67 versículos e das nove chamadas. A nota (e) de 24:32 atravessa as páginas 191–192 e a nota (g) de 24:50 continua até a página 196.",
+  "ocr_sha256": "a6d51904d5b0962f108475712a2d4b577c8c971d6194c290bf307529eaff9740"
+}

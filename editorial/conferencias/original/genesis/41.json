@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-01.pdf",
+      "paginas": [
+        316,
+        326
+      ],
+      "sha256": "720ae627e37abf06ac1506766e690c790f9fbb945fc1cac054584d05a1e5d05c"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "PAssados dous annos teve Faraó hum sonho."
+  },
+  "ultimo": {
+    "versiculo": 57,
+    "trecho": "o mal desta falta de grão."
+  },
+  "recorte_sha256": "12ad9df7069f4c858d072bf977817bbd2e65f3ba3e9676dcf8dc48ade8b40d5e",
+  "observacao": "A página impressa 290 contém nova data marginal, os versículos finais e o rodapé (g). Duas leituras das páginas físicas 316–326, impressas 280–290. Conferidos os 57 versos, as três datas marginais, o sumário e as sete notas, incluindo a continuação de (c) e as assinaturas de De Carrieres.",
+  "ocr_sha256": "f0c4dce7487cd0e9857d84e835cc53b26b630936e86afbbb313ecb9303e93756"
+}

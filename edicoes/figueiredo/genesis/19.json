@@ -1,10 +1,10 @@
 {
   "num": 19,
-  "sumario": "Chegada dos anjos a Sodoma. Ló os recebe em sua casa. Violência dos sodomitas. Destruição de Sodoma e Gomorra. A mulher de Ló convertida em estátua de sal. Incesto de Ló com suas filhas.",
+  "sumario": "Chegada dos anjos a Sodoma. Ló os recebe em sua casa. Violência dos sodomitas contra Ló. Êle se salva em Segor, e sua mulher é convertida em estátua de sal. Destruição de Sodoma e Gomorra e das outras duas cidades. Incesto de Ló com suas duas filhas.",
   "versiculos": [
     {
       "n": 1,
-      "texto": "Sôbre a tarde chegaram os dois anjos a Sodoma, a tempo que Ló estava assentado à porta da cidade. Tanto que êle os viu, levantou-se e saiu a recebê-los, prostrando-se em terra, e lhes disse:"
+      "texto": "Sôbre a tarde chegaram os dois anjos a Sodoma, a tempo que Ló estava assentado à porta da cidade. Tanto que êle os viu, levantou-se e saiu a recebê-los. prostrando-se em terra, e lhes disse:"
     },
     {
       "n": 2,
@@ -24,7 +24,7 @@
     },
     {
       "n": 6,
-      "texto": "Saiu Ló de sua casa: e tendo fechado a porta nas suas costas, lhes disse:"
+      "texto": "Saiu Ló de sua casa: é tendo fechado a porta nas suas costas, lhes disse:"
     },
     {
       "n": 7,
@@ -32,8 +32,7 @@
     },
     {
       "n": 8,
-      "texto": "Eu tenho duas filhas, que ainda são donzelas; eu vo-las trarei, e vós usai delas como fôr do vosso gosto, contanto que não façais mal algum àqueles homens, porque entraram em minha casa, como para um lugar de segurança.",
-      "nota": "fn19_1"
+      "texto": "Eu tenho duas filhas, que ainda são donzelas; eu vo-las trarei, e vós usai delas como fôr do vosso gôsto, contanto que não façais mal algum àqueles homens, porque entraram em minha casa, como para um lugar de segurança. <sup data-nota=\"fn19_1\">(1)</sup>"
     },
     {
       "n": 9,
@@ -89,8 +88,7 @@
     },
     {
       "n": 22,
-      "texto": "Apressa-te por te salvares ali: Porque eu não posso fazer nada, enquanto tu não tiveres lá entrado. Por isso a esta cidade puseram o nome de Segor.",
-      "nota": "fn19_2"
+      "texto": "Apressa-te por te salvares ali: Porque eu não posso fazer nada, enquanto tu não tiveres lá entrado. Por isso a esta cidade puseram o nome de Segor. <sup data-nota=\"fn19_2\">(2)</sup>"
     },
     {
       "n": 23,
@@ -98,8 +96,7 @@
     },
     {
       "n": 24,
-      "texto": "Fêz o Senhor pois, cair sôbre Sodoma, e Gomorra uma chuva de enxofre e de fogo, que o Senhor fêz descer do céu.",
-      "nota": "fn19_3"
+      "texto": "Fêz o Senhor pois, cair sôbre Sodoma, e Gomorra uma chuva de enxofre e de fogo, que o Senhor fêz descer do céu. <sup data-nota=\"fn19_3\">(3)</sup>"
     },
     {
       "n": 25,
@@ -107,8 +104,7 @@
     },
     {
       "n": 26,
-      "texto": "A mulher de Ló olhou para trás, e ficou convertida em estátua de sal.",
-      "nota": "fn19_4"
+      "texto": "A mulher de Ló olhou para trás, e ficou convertida em estátua de sal. <sup data-nota=\"fn19_4\">(4)</sup>"
     },
     {
       "n": 27,
@@ -116,11 +112,11 @@
     },
     {
       "n": 28,
-      "texto": "E levantando os olhos para Sodoma, e Gomorra, e para os países em tôrno, viu que se elevaram da terra cinzas inflamadas, como fumo, que sai duma fornalha."
+      "texto": "E levantando os olhos para Sodoma, e Gomorra, e para os países em tôrno, viu que se elevaram da terra cinzas inflamadas, como fumo. que sai duma fornalha."
     },
     {
       "n": 29,
-      "texto": "Ao tempo que Deus destruía as cidades daquele território, êle se lembrou de Abraão, e livrou a Ló da ruína destas cidades, onde êle tinha assentado a sua vivenda."
+      "texto": "Ao tempo que Deus, destruía as cidades daquele território, êle se lembrou de Abraão, e livrou a Ló a ruína destas cidades, onde êle tinha assentado a sua vivenda."
     },
     {
       "n": 30,
@@ -128,7 +124,7 @@
     },
     {
       "n": 31,
-      "texto": "Então disse a mais velha para a mais moça: Nosso pai está velho, e na terra não ficou homem algum, com quem possamos casar, segundo o costume de todos os países."
+      "texto": "Então disse a mais velha para a mais moça: Nosso pai está velho, e na terra não ficou homem algum. com quem possamos casar, segundo o costume de todos os países."
     },
     {
       "n": 32,
@@ -148,8 +144,7 @@
     },
     {
       "n": 36,
-      "texto": "Assim ambas elas conceberam de seu próprio pai.",
-      "nota": "fn19_5"
+      "texto": "Assim ambas elas conceberam de seu próprio pai. <sup data-nota=\"fn19_5\">(5)</sup>"
     },
     {
       "n": 37,
@@ -162,24 +157,24 @@
   ],
   "notas": {
     "fn19_1": {
-      "rotulo": "LÓ",
-      "texto": "É certo que se colocou em má situação, porém as circunstâncias especiais em que se encontrava, atenuam a gravidade da sua culpa, pois que entendeu que assim defendia, como lhe cumpria os sagrados deveres da hospitalidade. \"Aliena quippe ille vir justus timendo peccata, quae nisi consentientes inquinare non possunt, perturbatis non attendit suam, quo voluit subdere filias libidinibus impiorum\". S. Agostinho, contra a mentira, n.º 21."
+      "rotulo": "(1) LÓ",
+      "texto": "E’ certo que se colocou em má situação, porém as circunstâncias especiais em que se encontrava, atenuam a gravidade da sua culpa, pois que entendeu que assim defendia, como lhe cumpria os sagrados deveres da hospitalidade. “Aliena quippe ille vir justus timendo peccata, quae nisi consentientes inquinaro non possunt, perturbatis non attendit suam, quo voluit subdere filias libidinibus impiorum”. S. Agostinho, contra a mentira, n.º 21."
     },
     "fn19_2": {
-      "rotulo": "SEGOR",
-      "texto": "Em hebreu Tschar — Provàvelmente estava na costa oriental do mar Morto, e era uma das cinco cidades do vale de Sidim."
+      "rotulo": "(2) SEGOR, em hebreu Tschar",
+      "texto": "Provàvelmente estava na costa oriental do mar Morto, e era uma das cinco cidades do vale de Sidim."
     },
     "fn19_3": {
-      "rotulo": "SÔBRE SODOMA E GOMORRA",
+      "rotulo": "(3) SÔBRE SODOMA E GOMORRA",
       "texto": "O autor só menciona estas duas cidades destruídas pelo fogo, porém o mesmo castigo arrasou Seboim e Adama Dt 29, 23. Estrabão (E-XVI) dá-nos notícia, a propósito duma descrição do lago Asfaltite, de treze cidades, que tinham por capital Sodoma, e que foram umas destruídas pelo fogo e outras abandonadas pelos habitantes, que fugiam espavoridos. Solin afirma que a terra está ali coberta de cinzas."
     },
     "fn19_4": {
-      "rotulo": "ESTÁTUA DE SAL",
+      "rotulo": "(4) ESTATUA DE SAL",
       "texto": "Os intérpretes tomaram sempre esta passagem à letra; o próprio Filon, que considera tudo alegorias, confessa que êste castigo foi real e que contém grandes ensinamentos. Entre os Cristãos escreveram largamente sôbre esta passagem S. Clemente, S. Ireneu, S. Cirilo de Jerusalém e S. Ambrósio, mas sobretudo está o livro da Sabedoria, c. 10, v. 7."
     },
     "fn19_5": {
-      "rotulo": "CONCEBERAM DO SEU PRÓPRIO PAI",
-      "texto": "Trata-se dum incesto condenado pela lei natural; o V. 31, porém, pode atenuar-lhes a grave enormidade da culpa. S. Ambrósio desculpa-as da seguinte forma: \"Putaverunt non vicinae, et se solas cum pater superstitis ex-omnibus populis remansisse\". De Abraam, livro 1.º capítulo 6.º, n.º 66. Julgavam que aquêle cataclismo tivesse sido universal, e que se encontravam só elas e o pai na terra, e assim, como modernamente se diria, pelo instinto da conservação e propagação da espécie, cometeram o incestuoso crime."
+      "rotulo": "(5) CONCEBERAM DO SEU PRÓPRIO PAI",
+      "texto": "Trata-se dum incesto condenado pela lei natural; o V. 31, porém, pode atenuar-lhes a grave enormidade da culpa. S. Ambrósio desculpa-as da seguinte forma: “Putaverunt non vicinae, et se solas cum pater superestitis ex-omnibus populis remansisse”. De Abraam, livro 1.º capítulo 6.º, n.º 56. Julgavam que aquêle cataclismo tivesse sido universal, e que se encontravam só elas e o pai na terra, e assim, como modernamente se diria, pelo instinto da conservação e propagação da espécie, cometeram o incestuoso crime."
     }
   }
 }

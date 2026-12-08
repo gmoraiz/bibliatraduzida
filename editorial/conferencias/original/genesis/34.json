@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-01.pdf",
+      "paginas": [
+        271,
+        277
+      ],
+      "sha256": "720ae627e37abf06ac1506766e690c790f9fbb945fc1cac054584d05a1e5d05c"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "ENtão sahio Dina, filha de Lia,"
+  },
+  "ultimo": {
+    "versiculo": 31,
+    "trecho": "como d’huma prostituta?"
+  },
+  "recorte_sha256": "c6d4d9e43787a958a57d1b0902ba1e166c1368ca32bdd60c8f375b775b36abc5",
+  "observacao": "O recorte anterior terminava a meio de 34:30. A página física 277 traz o restante, 34:31 e a nota (d) antes do título de Gn 35. Duas leituras das páginas físicas 271–277. Conferidas a data de 34:1, as quatro notas e a continuação de 34:30 na última página antes de 34:31 e sua nota (d).",
+  "ocr_sha256": "919d4192120e03024a629023d0516ac1e48b0d98ab8ddec747fc4453a93057c6"
+}

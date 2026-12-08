@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-01.pdf",
+      "paginas": [
+        277,
+        283
+      ],
+      "sha256": "720ae627e37abf06ac1506766e690c790f9fbb945fc1cac054584d05a1e5d05c"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "ENtretanto fallou Deos a Jacob,"
+  },
+  "ultimo": {
+    "versiculo": 29,
+    "trecho": "e Jacob o sepultárão."
+  },
+  "recorte_sha256": "b1a82fe838b01808d0b13859329c27b02b5d1da8a1f8e7cc15f0dc5cea065c11",
+  "observacao": "O antigo recorte terminava no início de 35:29. O versículo e a nota (f) terminam na página impressa 247, antes de Gn 36. Duas leituras das páginas físicas 277–283, impressas 241–247. Conferidos o sumário, a data marginal, os 29 versículos e os seis rodapés. O fim de 35:29 e da nota (f) precede a abertura do cap. XXXVI na última página.",
+  "ocr_sha256": "2d21edc4363cbc76a092110b0059acb5a7fbda6366c5690e77005b68e00769b0"
+}

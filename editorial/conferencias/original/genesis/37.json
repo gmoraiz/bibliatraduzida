@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-01.pdf",
+      "paginas": [
+        291,
+        300
+      ],
+      "sha256": "720ae627e37abf06ac1506766e690c790f9fbb945fc1cac054584d05a1e5d05c"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "ORa Jacob habitava na terra de Canaan,"
+  },
+  "ultimo": {
+    "versiculo": 36,
+    "trecho": "e General das suas tropas."
+  },
+  "recorte_sha256": "af5eaa2d7d96c25a85d77f7cded37788b82c6fdec5b810ec255d53004d276679",
+  "observacao": "A página impressa 264 contém o final de 37:36 e das notas sobre Putifar. Duas leituras das páginas físicas 291–300, impressas 255–264, incluindo a data na margem, os 36 versos e os dez rodapés. Conferidas as duas chamadas em 37:2 e em 37:36, com o fim do verso e das notas (i) e (l) na página 300.",
+  "ocr_sha256": "eb2b5e97cf2fedb0d9b6a8c8f64220a1c7ab8553c688487ccd670d57c7f326be"
+}

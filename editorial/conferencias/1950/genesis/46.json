@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-01.pdf",
+      "paginas": [
+        195,
+        198
+      ],
+      "sha256": "0a44ed6fed04906c105badef0a5fb4515dbfd63276c30badb12e69d48b9cd484"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Partiu pois Israel com tudo o que tinha,"
+  },
+  "ultimo": {
+    "versiculo": 34,
+    "trecho": "todos os pastôres de ovelhas."
+  },
+  "recorte_sha256": "0354124770f47622e2ae4fe9a399a53e8008ab39576d23a669cf79f0ebe9d0b6",
+  "observacao": "A página 198 traz o fim de Gn 46 e o início de Gn 47. Gn 46:34 começa na página 197 e termina no alto da 198. Duas leituras das páginas 195–198, incluindo os 34 versículos e a chamada de 46:4. As duas rubricas do rodapé estão na página 195, que remete a Gên 35, 12.",
+  "ocr_sha256": "9a3a5812aa9a3da81e5919c0198a03c37321e470fbdaf0d29cdd29844ffe1ebb"
+}

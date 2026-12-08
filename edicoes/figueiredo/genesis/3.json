@@ -1,11 +1,10 @@
 {
   "num": 3,
-  "sumario": "Tentação de Eva pela serpente. Queda de Eva e de Adão. A serpente amaldiçoada. O primeiro homem condenado é lançado fora do paraíso.",
+  "sumario": "Tentação de Eva pela serpente. Queda de Eva e de Adão. A serpente amaldiçoada. O primeiro homem condenado e’ lançado fora do paraíso.",
   "versiculos": [
     {
       "n": 1,
-      "texto": "É de saber que a serpente era o mais astuto de todos os animais da terra, que Deus tinha feito: e ela disse à mulher: Por que vos proibiu Deus que não comêsseis do fruto de tôdas as árvores do paraíso?",
-      "nota": "fn3_1"
+      "texto": "É de saber que a serpente era o mais astuto de todos os animais da terra, que Deus tinha feito: e ela disse à mulher: Por que vos proibiu Deus que não comêsseis do fruto de tôdas as árvores do paraíso? <sup data-nota=\"fn3_1\">(1)</sup>"
     },
     {
       "n": 2,
@@ -21,15 +20,15 @@
     },
     {
       "n": 5,
-      "texto": "porque Deus sabe que tanto que vós comerdes desse fruto, se abrirão vossos olhos; e vós sereis como uns deuses pelo conhecimento, que tereis do bem e do mal."
+      "texto": "porque Deus sabe que tanto que vós comerdes dêsse fruto, se abrirão vossos olhos; e vós sereis como uns deuses pelo conhecimento, que tereis do bem e do mal."
     },
     {
       "n": 6,
-      "texto": "A mulher, pois, vendo que o fruto daquela árvore era bom para se comer, e era formoso, e agradável à vista, tomou dele, e comeu, e deu a seu marido, que comeu do mesmo fruto como ela."
+      "texto": "A mulher, pois, vendo que o fruto daquela árvore era bom para se comer, e era formoso, e agradável à vista, tomou dêle, e comeu, e deu a seu marido, que comeu do mesmo fruto como ela."
     },
     {
       "n": 7,
-      "texto": "No mesmo ponto se lhes abriram os olhos, e ambos conheceram que estavam nus; e tendo cosido umas com outras, umas folhas de figueira, fizeram delas umas cintas."
+      "texto": "No mesmo ponto se lhes abriram os olhos, e ambos conheceram que estavam nus; e tendo cosido umas com outras, umas fôlhas de figueira, fizeram delas umas cintas."
     },
     {
       "n": 8,
@@ -41,7 +40,7 @@
     },
     {
       "n": 10,
-      "texto": "Respondeu-lhe Adão: Como ouvi a tua voz no paraíso, e estava nu, tive medo e escondi-me."
+      "texto": "Respondeu-lhe Adão: Como ouvi a tua voz no paraíso, e estava nu, tive mêdo e escondi-me."
     },
     {
       "n": 11,
@@ -49,7 +48,7 @@
     },
     {
       "n": 12,
-      "texto": "Respondeu Adão: A mulher que tu me deste por companheira, deu-me desse fruto, e eu comi dêle."
+      "texto": "Respondeu Adão: A mulher que tu me deste por companheira, deu-me dêsse fruto, e eu comi dêle."
     },
     {
       "n": 13,
@@ -57,12 +56,11 @@
     },
     {
       "n": 14,
-      "texto": "E o Senhor Deus disse à serpente: Pois que tu assim o fizeste, tu és maldita entre todos os animais e bestas da terra: tu andarás de rôjo sôbre o teu ventre, e comerás terra todos os dias da tua vida."
+      "texto": "E o Senhor Deus disse à serpente: Pois que tu assim o fizeste, tu és maldita entre todos os animais e bêstas da terra: tu andarás de rôjo sôbre o teu ventre, e comerás terra todos os dias da tua vida."
     },
     {
       "n": 15,
-      "texto": "Eu porei inimizades entre ti, e a mulher; entre a tua posteridade e a sua dela. Ela te pisará a cabeça e tu procurarás mordê-la no calcanhar.",
-      "nota": "fn3_2"
+      "texto": "Eu porei inimizades entre ti, e a mulher; entre a tua posteridade e a sua dela. Ela te pisará a cabeça e tu procurarás mordê-la no calcanhar. <sup data-nota=\"fn3_2\">(2)</sup>"
     },
     {
       "n": 16,
@@ -98,22 +96,21 @@
     },
     {
       "n": 24,
-      "texto": "E depois que o deitou fora do paraíso, pôs diante dêste lugar de delícias a um querubim com uma espada cintilante e versátil, para guardar a entrada da árvore da vida.",
-      "nota": "fn3_3"
+      "texto": "E depois que o deitou fora do paraíso, pôs diante dêste lugar de delícias a um querubim com uma espada cintilante e versátil, para guardar a entrada da árvore da vida. <sup data-nota=\"fn3_3\">(3)</sup>"
     }
   ],
   "notas": {
     "fn3_1": {
-      "rotulo": "SERPENTE",
-      "texto": "A serpente foi o demónio sob aquela figura para assim tentar Eva. \"Como os anjos conversavam com os homens, — escreve Bossuet nas Elevations, — Eva não se surpreendeu, nem estranhou tão singular aparição\". Foi escolhida a forma da serpente, por causa da astúcia dêste réptil: \"Ela sabe, diz Chateaubriand, à maneira do homem manchado com sinais de homicida, despir a pele maculada de sangue, com mêdo que a conheçam\" (Genie du Christianisme). Os livros sagrados da Pérsia confirmam esta passagem do sagrado texto. Arimã, sob a forma de serpente, lança-se na terra para destruir os homens, como se lê no notável livro indu Zend Avesta."
+      "rotulo": "(1) SERPENTES",
+      "texto": "A serpente foi o demônio sob aquela figura para assim tentar Eva. “Como os anjos conversavam com os homens, — escreve Bossuet nas Elevations, — Eva não se surpreendeu, nem estranhou tão singular aparição”. Foi escolhida a forma da serpente, por causa da astúcia dêste réptil: “Ela sabe, diz Chateaubriand, à maneira do homem manchado com sinais de homicida, despir a pele maculada de sangue, com mêdo que a conheçam (Genie du Christianisme). Os livros sagrados da Pérsia confirmam esta passagem do sagrado texto. Arimã, sob a forma de serpente, lança-se na terra para destruir os homens, como se lê no notável livro indu Zend Avesta."
     },
     "fn3_2": {
-      "rotulo": "POREI INIMIZADES",
-      "texto": "Contém êste versículo a primeira profecia messiânica, a que os Santos Padres chamam Proto Evangelho, e com sobeja razão, porque é êste o primeiro anúncio da boa nova da redenção dos homens. E' de advertir que a tradução da Vulgata não concorda com o original hebreu. A tradução diz Ela te pisará a cabeça, quando o original diz êle, conforme se vê em tôdas as paráfrases caldaicas, versões de Onkelos, as siríacas, a copta, a arménia, e o texto samaritano. Que êste texto se refere ao Messias, e que a mulher de quem Êste provirá é a Virgem, dizem-no os concludentes textos de todos os Doutores e Santos Padres das Igrejas Latina e Grega, verdadeiros representantes da fé nos primeiros séculos. Os esforços dos modernos racionalistas Eichorn, Less, Dath, Hufnazel Strauss, etc., longe de surtirem efeito põem mais em relêvo a realidade do Proto Evangelho, resplandecendo, com tôdas as luzes, por entre as brilhantes refutações dos apologetas insignes e de altíssimo valor, como Meignam, Reinke, etc."
+      "rotulo": "(2) POREI INIMIZADES",
+      "texto": "Contém êste versículo a primeira profecia messiânica, a que os Santos Padres chamam Proto Evangelho, e com sobeja razão, porque é êste o primeiro anúncio da boa nova da redenção dos homens. E’ de advertir que a tradução da Vulgata não concorda com o original hebreu. A tradução diz Ela te pisará a cabeça, quando o original diz êle, conforme se vê em tôdas as paráfrases caldaicas, versões de Onkelos, as siríacas, a copta, a armênia, e o texto samaritano. Que êste texto se refere ao Messias, e que a mulher de quem Êste provirá é a Virgem, dizem-no os concludentes textos de todos os Doutores e Santos Padres das Igrejas Latina e Grega, verdadeiros representantes da fé nos primeiros séculos. Os esforços dos modernos racionalistas Eichorn, Less, Dath, Hufnazel Strauss, etc., longe de surtirem efeito põem mais em relêvo a realidade do Proto Evangelho, resplandecendo, com tôdas as luzes, por entre as brilhantes refutações dos apologetas insignes e de altíssimo valor, como Meignam, Reinke, etc."
     },
     "fn3_3": {
-      "rotulo": "QUERUBIM",
-      "texto": "Alguns dos escritores alemães, querem ver neste Querubim apenas um símbolo, uma imagem sem realidade; porém, o texto não autoriza a tirar esta conclusão. Últimamente nas ruínas de Nínive e de Persépolis foi encontrado um alto relêvo com a imagem do Querubim bíblico, em figura humana, com quatro asas, o que demonstra vestígios duma primitiva tradição. Não sabemos o que tornava a espada cintilante. (Vigouroux)."
+      "rotulo": "(3) QUERUBIM",
+      "texto": "Alguns dos escritores alemães, querem ver neste Querubim apenas um símbolo, uma imagem sem realidade; porém, o texto não autoriza a tirar esta conclusão. Ultimamente nas ruínas de Nínive e de Persépolis foi encontrado um alto relêvo com a imagem do Querubim bíblico, em figura humana, com quatro asas, o que demonstra vestígios duma primitiva tradição. Não sabemos o que tornava a espada cintilante. (Vigouroux)."
     }
   }
 }

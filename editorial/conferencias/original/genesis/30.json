@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-01.pdf",
+      "paginas": [
+        239,
+        247
+      ],
+      "sha256": "720ae627e37abf06ac1506766e690c790f9fbb945fc1cac054584d05a1e5d05c"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "ORa Raquel vendo que ella era infecunda,"
+  },
+  "ultimo": {
+    "versiculo": 43,
+    "trecho": "camelos, e jumentos."
+  },
+  "recorte_sha256": "32b3ead39ebada42317537c2707f12eb16d918a5064b113566922adc223935ec",
+  "observacao": "Gn 30 começa na página impressa 203 depois de Gn 29:35 e termina na página impressa 211 com 30:43. Duas leituras das páginas físicas 239–247. Conservadas a data marginal em 30:24 e a nota (b) de 30:39, que passa da página 245 à 246.",
+  "ocr_sha256": "bcfaa3ec510489f6a3dfed57b14cff463c13791d35e4066d3a36d557874be648"
+}

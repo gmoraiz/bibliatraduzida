@@ -1,6 +1,6 @@
 {
   "num": 29,
-  "sumario": "Chega Jacó a Haran, obriga-se a servir sete anos a Labão para alcançar a Raquel. Na noite das bodas põe-lhe a Lia em lugar de Raquel. Serve outros sete anos por merecer a Raquel. Nascimento de Rúben, de Simeão, de Levi, e de Judá tidos em Lia.",
+  "sumario": "Chega Jacó a Haran, obriga-se a servir sete anos a Labão, para alcançar a Raquel. Na noite das bodas põe-lhe a Lia em lugar de Raquel. Serve outros sete anos por merecer a Raquel. Nascimento de Rúben, de Simeão, de Levi, e de Judá tidos em Lia.",
   "versiculos": [
     {
       "n": 1,
@@ -16,7 +16,7 @@
     },
     {
       "n": 4,
-      "texto": "Disse pois Jacó aos pastores: Irmãos, donde sois vós? Responderam êles: Somos de Haran."
+      "texto": "Disse pois Jacó aos pastôres: Irmãos, donde sois vós? Responderam êles: Somos de Haran."
     },
     {
       "n": 5,
@@ -32,7 +32,7 @@
     },
     {
       "n": 8,
-      "texto": "Não o podemos fazer, responderam êles. E' necessário que todos os rebanhos se ajuntem, e que nós tiremos a pedra que tapa o poço, para lhes darmos de beber a todos juntos."
+      "texto": "Não o podemos fazer, responderam êles. E’ necessário que todos os rebanhos se ajuntem, e que nós tiremos a pedra que tapa o poço, para lhes darmos de beber a todos juntos."
     },
     {
       "n": 9,
@@ -92,8 +92,7 @@
     },
     {
       "n": 23,
-      "texto": "e à tarde introduziu a Lia na câmara de Jacó,",
-      "nota": "fn29_1"
+      "texto": "e à tarde introduziu a Lia na câmara de Jacó, <sup data-nota=\"fn29_1\">(1)</sup>"
     },
     {
       "n": 24,
@@ -109,7 +108,7 @@
     },
     {
       "n": 27,
-      "texto": "Acaba a semana dêste primeiro matrimónio, e depois dar-te-ei a Raquel pelo trabalho doutros sete anos, que me servirás."
+      "texto": "Acaba a semana dêste primeiro matrimônio, e depois dar-te-ei a Raquel pelo trabalho doutros sete anos, que me servirás."
     },
     {
       "n": 28,
@@ -125,12 +124,11 @@
     },
     {
       "n": 31,
-      "texto": "Mas o Senhor vendo que Jacó desprezava a Lia, fêz fecunda a esta ao mesmo tempo que Raquel era estéril."
+      "texto": "Mas o senhor vendo que Jacó desprezava a Lia, fêz fecunda a esta ao mesmo tempo que Raquel era estéril."
     },
     {
       "n": 32,
-      "texto": "Concebeu, pois Lia, e pariu um filho, a quem chamou Rúben, dizendo: O Senhor olhou para a minha humilhação: agora me amará meu marido.",
-      "nota": "fn29_2"
+      "texto": "Concebeu, pois Lia, e pariu um filho, a quem chamou Rúben, dizendo: O Senhor olhou para a minha humilhação: agora me amará meu marido. <sup data-nota=\"fn29_2\">(2)</sup>"
     },
     {
       "n": 33,
@@ -147,11 +145,11 @@
   ],
   "notas": {
     "fn29_1": {
-      "rotulo": "À TARDE INTRODUZIU LIA NA CÂMARA DE JACÓ",
-      "texto": "Era fácil cometer o lôgro, porque, segundo o antigo uso, o noivo esperava na sua câmara a desposada, que lhe era trazida coberta com um véu. E' claro que a conduta de Labão, sendo o autor do embuste, e de Lia, por se prestar a êle, é condenável; porém, aqui se deve ver o castigo infligido a Jacó, por causa da astúcia por êle perpetrada para obter a bênção de seu pai. Enganou, foi enganado."
+      "rotulo": "(1) E A TARDE INTRODUZIU LIA NA CÂMARA DE JACÓ",
+      "texto": "Era fácil cometer o lôgro, porque, segundo o antigo uso, o noivo esperava na sua câmara a desposada, que lhe era trazida coberta com um véu. E’ claro que a conduta de Labão, sendo o autor do embuste, e de Lia, por se prestar a êle, é condenável; porém, aqui se deve ver o castigo infligido a Jacó, por causa da astúcia por êle perpetrada para obter a bênção de seu pai. Enganou, foi enganado."
     },
     "fn29_2": {
-      "rotulo": "RÚBEN",
+      "rotulo": "(2) RÚBEN",
       "texto": "Significa: vêde um filho."
     }
   }

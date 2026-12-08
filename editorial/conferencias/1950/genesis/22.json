@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-01.pdf",
+      "paginas": [
+        98,
+        101
+      ],
+      "sha256": "0a44ed6fed04906c105badef0a5fb4515dbfd63276c30badb12e69d48b9cd484"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Passado isto, tentou Deus a Abraão,"
+  },
+  "ultimo": {
+    "versiculo": 24,
+    "trecho": "Tabéia, Gaão, Taás, e Maaca."
+  },
+  "recorte_sha256": "6345184dfa1946f2fad7cf008d5f2a590d3d0b3e7b700328f4d1024a337df02e",
+  "observacao": "A página 101 traz o fim de Gn 22 e o início de Gn 23. Conferidos 24 versículos e cinco notas. A página 100 traz duas chamadas separadas por hífen em 22:18. A citação de Bossuet termina na página 101.",
+  "ocr_sha256": "928a60300b673e3de47f5751c21ab16828521f12ea80faf384eeeeccf27da769"
+}

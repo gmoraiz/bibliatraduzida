@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-01.pdf",
+      "paginas": [
+        199,
+        206
+      ],
+      "sha256": "720ae627e37abf06ac1506766e690c790f9fbb945fc1cac054584d05a1e5d05c"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "PElo tempo adiante tomou Abrahão"
+  },
+  "ultimo": {
+    "versiculo": 34,
+    "trecho": "de ter vendido o seu direito de primogenitura."
+  },
+  "recorte_sha256": "3425b3954241700a27d4b56e09839fa17fb9b3552d8c2ddd23685cf0d1382a37",
+  "observacao": "A página física 206 completa o versículo 33 e contém 25:34, antes do título de Gn 26. Duas leituras das páginas físicas 199–206. Nove chamadas, três em 25:23, continuação da nota (b) na página 201 e data marginal em 25:24.",
+  "ocr_sha256": "0c6bdd3af043ca94722eaf7c5d4f75166281e850dbc51a0a5d14b9ebd6ea7e61"
+}

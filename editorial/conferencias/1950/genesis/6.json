@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-01.pdf",
+      "paginas": [
+        46,
+        49
+      ],
+      "sha256": "0a44ed6fed04906c105badef0a5fb4515dbfd63276c30badb12e69d48b9cd484"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Como os homens tivessem começado"
+  },
+  "ultimo": {
+    "versiculo": 22,
+    "trecho": "o que Deus lhe tinha ordenado."
+  },
+  "recorte_sha256": "8bc7a1e9a0b0c878748be5cba487623b7071c4647e9b160809b4e4e497785b17",
+  "observacao": "A página 46 traz o fim de Gn 5 e o início de Gn 6. A página 49 traz o fim de Gn 6 e o início de Gn 7. Conferidos os 22 versículos e os quatro rodapés nas páginas 46–49. As páginas 48 e 49 completam os versículos 12 e 21.",
+  "ocr_sha256": "7a73c3b3c1820692f6fbc31e0c002c774161a4a1162f5357fdbb7898a677301a"
+}
