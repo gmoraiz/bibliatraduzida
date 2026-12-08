@@ -1,0 +1,22 @@
+{
+  "fontes": [
+    {
+      "volume": "at-13.pdf",
+      "paginas": [
+        431,
+        435
+      ],
+      "sha256": "32e120be0d0c86d90ec67afa1efac582b7d4b44e2e5c21ff5851e6e6450b4033"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Todos vós os que tendes sede"
+  },
+  "ultimo": {
+    "versiculo": 13,
+    "trecho": "hum sinal eterno, que não será tirado."
+  },
+  "recorte_sha256": "d302329f0f3615bbe5c1b1e3bbb7a86b6b0e5726a041af44c1649d089fb63dd0",
+  "observacao": "Páginas físicas 431–435 do tomo XIII. Numeração impressa inicial 393, final 397."
+}

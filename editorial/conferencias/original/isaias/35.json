@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-13.pdf",
+      "paginas": [
+        293,
+        296
+      ],
+      "sha256": "32e120be0d0c86d90ec67afa1efac582b7d4b44e2e5c21ff5851e6e6450b4033"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "(a) A Terra deserta e sem caminho se alegrará"
+  },
+  "ultimo": {
+    "versiculo": 10,
+    "trecho": "delles fugirá a dor e o gemido."
+  },
+  "recorte_sha256": "99021788ad78a0bb67531cf1f008c48db0050273ef90818879ecc7e52af2d4ef",
+  "observacao": "Páginas físicas 293–296 do tomo XIII. Numeração impressa inicial 255, final 258. Recorte refeito a partir do título impresso e do último versículo completo.",
+  "ocr_sha256": "61860324a6327f35017626fa02f4c51ea30030f66e2efc49f2a8a7ce003f6114"
+}

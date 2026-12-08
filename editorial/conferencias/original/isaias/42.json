@@ -1,0 +1,22 @@
+{
+  "fontes": [
+    {
+      "volume": "at-13.pdf",
+      "paginas": [
+        338,
+        344
+      ],
+      "sha256": "32e120be0d0c86d90ec67afa1efac582b7d4b44e2e5c21ff5851e6e6450b4033"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "(a) Eis-aqui o meu servo"
+  },
+  "ultimo": {
+    "versiculo": 25,
+    "trecho": "e elle não o entendeo."
+  },
+  "recorte_sha256": "6844bb7a7d44969b8a1bb0e526b747716503ec606e366e44e5927fe445e33f01",
+  "observacao": "Páginas físicas 338–344 do tomo XIII. Numeração impressa inicial 300, final 306."
+}

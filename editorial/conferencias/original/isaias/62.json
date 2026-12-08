@@ -1,0 +1,22 @@
+{
+  "fontes": [
+    {
+      "volume": "at-13.pdf",
+      "paginas": [
+        474,
+        478
+      ],
+      "sha256": "32e120be0d0c86d90ec67afa1efac582b7d4b44e2e5c21ff5851e6e6450b4033"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Por amor de Sião eu me não calarei"
+  },
+  "ultimo": {
+    "versiculo": 12,
+    "trecho": "a Cidade Buscada, e não a Desamparada."
+  },
+  "recorte_sha256": "5b7f00c0c9a0fbbc4dd103e08c387a2648d843dacf9c55492efc750f5c2a6e66",
+  "observacao": "Páginas físicas 474–478 do tomo XIII. Numeração impressa inicial 436, final 440."
+}

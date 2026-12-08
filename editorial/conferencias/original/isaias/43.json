@@ -1,0 +1,22 @@
+{
+  "fontes": [
+    {
+      "volume": "at-13.pdf",
+      "paginas": [
+        344,
+        352
+      ],
+      "sha256": "32e120be0d0c86d90ec67afa1efac582b7d4b44e2e5c21ff5851e6e6450b4033"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "E entretanto eis-aqui o que diz o Senhor que te criou"
+  },
+  "ultimo": {
+    "versiculo": 28,
+    "trecho": "e Israel á blasfemia."
+  },
+  "recorte_sha256": "585cbd15ea55149c4798692e3e46d6bff67d87ae7cc25745bddd5aef37bf094f",
+  "observacao": "Páginas físicas 344–352 do tomo XIII. Numeração impressa inicial 306, final 314."
+}

@@ -1,0 +1,22 @@
+{
+  "fontes": [
+    {
+      "volume": "at-13.pdf",
+      "paginas": [
+        405,
+        412
+      ],
+      "sha256": "32e120be0d0c86d90ec67afa1efac582b7d4b44e2e5c21ff5851e6e6450b4033"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Ouvi-me todos os que seguis o que he justo"
+  },
+  "ultimo": {
+    "versiculo": 23,
+    "trecho": "e como caminho aos viandantes."
+  },
+  "recorte_sha256": "59d159cbee40112224b3a809033dc7f2de8c97d2315b8272cd9326b2c8c12ac9",
+  "observacao": "Páginas físicas 405–412 do tomo XIII. Numeração impressa inicial 367, final 374."
+}

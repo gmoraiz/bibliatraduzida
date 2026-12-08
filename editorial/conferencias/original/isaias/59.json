@@ -1,0 +1,22 @@
+{
+  "fontes": [
+    {
+      "volume": "at-13.pdf",
+      "paginas": [
+        454,
+        460
+      ],
+      "sha256": "32e120be0d0c86d90ec67afa1efac582b7d4b44e2e5c21ff5851e6e6450b4033"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Eis-ahi está que a mão do Senhor"
+  },
+  "ultimo": {
+    "versiculo": 21,
+    "trecho": "des d’agora e até para toda a eternidade."
+  },
+  "recorte_sha256": "0701c1617cf8e6c55937037d4a80b831409f5828198eda11ab4c6ea5751c7f94",
+  "observacao": "Páginas físicas 454–460 do tomo XIII. Numeração impressa inicial 416, final 422."
+}

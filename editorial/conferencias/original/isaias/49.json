@@ -1,0 +1,22 @@
+{
+  "fontes": [
+    {
+      "volume": "at-13.pdf",
+      "paginas": [
+        390,
+        400
+      ],
+      "sha256": "32e120be0d0c86d90ec67afa1efac582b7d4b44e2e5c21ff5851e6e6450b4033"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "(a) Ouvi, ilhas, e attendei"
+  },
+  "ultimo": {
+    "versiculo": 26,
+    "trecho": "o teu Redemptor he o Forte de Jacob."
+  },
+  "recorte_sha256": "24c2716ed89f24f36851f6a9a7d14741b2cc379f5db19a48361df27b562ddf04",
+  "observacao": "Páginas físicas 390–400 do tomo XIII. Numeração impressa inicial 352, final 362."
+}

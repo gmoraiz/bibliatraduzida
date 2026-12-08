@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-13.pdf",
+      "paginas": [
+        317,
+        320
+      ],
+      "sha256": "32e120be0d0c86d90ec67afa1efac582b7d4b44e2e5c21ff5851e6e6450b4033"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Naquelle tempo enviou (a) Merodac Baladan"
+  },
+  "ultimo": {
+    "versiculo": 8,
+    "trecho": "paz e verdade em meus dias."
+  },
+  "recorte_sha256": "1894e8c698c1ed4a529c5f9afd8906c0b7cde9ca4cd13e4393b9afead4091ca8",
+  "observacao": "Páginas físicas 317–320 do tomo XIII. Numeração impressa inicial 279, final 282. Recorte refeito a partir do título impresso e do último versículo completo.",
+  "ocr_sha256": "cf56f69e69f3ae12ce62e64da0cdd8ca51a613d2eb10e651644bd303d7711b95"
+}

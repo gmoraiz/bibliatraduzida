@@ -1,0 +1,22 @@
+{
+  "fontes": [
+    {
+      "volume": "at-13.pdf",
+      "paginas": [
+        361,
+        371
+      ],
+      "sha256": "32e120be0d0c86d90ec67afa1efac582b7d4b44e2e5c21ff5851e6e6450b4033"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Eis-aqui o que diz o Senhor (a) a Cyro meu Christo"
+  },
+  "ultimo": {
+    "versiculo": 26,
+    "trecho": "toda a descendencia d’Israel."
+  },
+  "recorte_sha256": "e0c79b44254c4c583ffc12bf5ab43716d6b33fb3ccb71a840fec9e4b8d5c9756",
+  "observacao": "Páginas físicas 361–371 do tomo XIII. Numeração impressa inicial 323, final 333."
+}

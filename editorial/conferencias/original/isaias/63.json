@@ -1,0 +1,22 @@
+{
+  "fontes": [
+    {
+      "volume": "at-13.pdf",
+      "paginas": [
+        478,
+        487
+      ],
+      "sha256": "32e120be0d0c86d90ec67afa1efac582b7d4b44e2e5c21ff5851e6e6450b4033"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "(a) Quem he este, que vem de Edom"
+  },
+  "ultimo": {
+    "versiculo": 19,
+    "trecho": "nem o teu Nome se invocava sobre nós."
+  },
+  "recorte_sha256": "8d10f80af17bd2b07618635f8f1dccad68d985c92841c45ca7ee99b8f3ad2568",
+  "observacao": "Páginas físicas 478–487 do tomo XIII. Numeração impressa inicial 440, final 449."
+}

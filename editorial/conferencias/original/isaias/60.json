@@ -1,0 +1,22 @@
+{
+  "fontes": [
+    {
+      "volume": "at-13.pdf",
+      "paginas": [
+        461,
+        469
+      ],
+      "sha256": "32e120be0d0c86d90ec67afa1efac582b7d4b44e2e5c21ff5851e6e6450b4033"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "(a) Levanta-te, esclarece-te Jerusalem"
+  },
+  "ultimo": {
+    "versiculo": 22,
+    "trecho": "a seu tempo farei isto subitamente."
+  },
+  "recorte_sha256": "9d0e7efe2a7243439cd2ed2736c24aa82ec302f77f584b1913d07e0ea30aa4b5",
+  "observacao": "Páginas físicas 461–469 do tomo XIII. Numeração impressa inicial 423, final 431."
+}

@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-13.pdf",
+      "paginas": [
+        470,
+        473
+      ],
+      "sha256": "32e120be0d0c86d90ec67afa1efac582b7d4b44e2e5c21ff5851e6e6450b4033"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "(a) O Espirito do Senhor repousou sobre mim"
+  },
+  "ultimo": {
+    "versiculo": 11,
+    "trecho": "o louvor diante de todas as Gentes."
+  },
+  "recorte_sha256": "1de2220b4222225b69ba0d597da31a153cc8eb0484682aab62ab3c877b397d1f",
+  "observacao": "Páginas físicas 470–473 do tomo XIII. Numeração impressa inicial 432, final 435.",
+  "ocr_sha256": "5348b8b84b8408532edd0815dc563f25dd4a963abb92b164aba745ba46a8fa1c"
+}

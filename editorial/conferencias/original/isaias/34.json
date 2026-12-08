@@ -1,0 +1,22 @@
+{
+  "fontes": [
+    {
+      "volume": "at-13.pdf",
+      "paginas": [
+        284,
+        292
+      ],
+      "sha256": "32e120be0d0c86d90ec67afa1efac582b7d4b44e2e5c21ff5851e6e6450b4033"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Chegai Gentes, e ouvi"
+  },
+  "ultimo": {
+    "versiculo": 17,
+    "trecho": "de geração em geração habitarão nella."
+  },
+  "recorte_sha256": "0373f66aa469f753feb52db3df54709982bc0e7a15af86f1ac2274d8c0a6811c",
+  "observacao": "Páginas físicas 284–292 do tomo XIII. Numeração impressa inicial 246, final 254. Recorte refeito a partir do título impresso e do último versículo completo."
+}

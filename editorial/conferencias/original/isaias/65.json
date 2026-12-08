@@ -1,0 +1,22 @@
+{
+  "fontes": [
+    {
+      "volume": "at-13.pdf",
+      "paginas": [
+        493,
+        503
+      ],
+      "sha256": "32e120be0d0c86d90ec67afa1efac582b7d4b44e2e5c21ff5851e6e6450b4033"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Buscárão-me os que antes não perguntavão por mim"
+  },
+  "ultimo": {
+    "versiculo": 25,
+    "trecho": "em todo o meu santo monte, diz o Senhor."
+  },
+  "recorte_sha256": "2b36449d6a6322e08d6f256be5d5a82928236b06779264945ad701cfa457c1bf",
+  "observacao": "Páginas físicas 493–503 do tomo XIII. Numeração impressa inicial 455, final 465."
+}

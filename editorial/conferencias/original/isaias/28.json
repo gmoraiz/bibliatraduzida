@@ -1,0 +1,22 @@
+{
+  "fontes": [
+    {
+      "volume": "at-13.pdf",
+      "paginas": [
+        232,
+        244
+      ],
+      "sha256": "32e120be0d0c86d90ec67afa1efac582b7d4b44e2e5c21ff5851e6e6450b4033"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "(a) Ai da coroa de soberba"
+  },
+  "ultimo": {
+    "versiculo": 29,
+    "trecho": "e engrandecer a sua justiça."
+  },
+  "recorte_sha256": "78c82f1d6a5ddb5e8a3b74676bc8fc484270a79c999f67e756ab3a802e7e6b1e",
+  "observacao": "Páginas físicas 232–244 do tomo XIII. Numeração impressa inicial 194, final 206."
+}

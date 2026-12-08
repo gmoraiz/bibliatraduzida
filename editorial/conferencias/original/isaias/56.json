@@ -1,0 +1,22 @@
+{
+  "fontes": [
+    {
+      "volume": "at-13.pdf",
+      "paginas": [
+        435,
+        439
+      ],
+      "sha256": "32e120be0d0c86d90ec67afa1efac582b7d4b44e2e5c21ff5851e6e6450b4033"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Eis-aqui o que diz o Senhor: Guardai o direito"
+  },
+  "ultimo": {
+    "versiculo": 12,
+    "trecho": "assim tambem á manhã, e ainda muito mais."
+  },
+  "recorte_sha256": "33d013921e220c7f47219da73c3122349f80b066214fb2119a134e67455c8d85",
+  "observacao": "Páginas físicas 435–439 do tomo XIII. Numeração impressa inicial 397, final 401."
+}

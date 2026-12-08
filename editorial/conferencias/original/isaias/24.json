@@ -1,0 +1,22 @@
+{
+  "fontes": [
+    {
+      "volume": "at-13.pdf",
+      "paginas": [
+        207,
+        214
+      ],
+      "sha256": "32e120be0d0c86d90ec67afa1efac582b7d4b44e2e5c21ff5851e6e6450b4033"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "(a) Eis-ahi dissipará o Senhor a terra"
+  },
+  "ultimo": {
+    "versiculo": 23,
+    "trecho": "na presença de seus Anciãos."
+  },
+  "recorte_sha256": "f9191295710edec1df8f807c6be4043c4d0789ff4835c0d32f7c69b14f5069ab",
+  "observacao": "Páginas físicas 207–214 do tomo XIII. Numeração impressa inicial 169, final 176."
+}

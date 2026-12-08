@@ -1,0 +1,22 @@
+{
+  "fontes": [
+    {
+      "volume": "at-13.pdf",
+      "paginas": [
+        384,
+        389
+      ],
+      "sha256": "32e120be0d0c86d90ec67afa1efac582b7d4b44e2e5c21ff5851e6e6450b4033"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Ouvi estas cousas, Casa de Jacob"
+  },
+  "ultimo": {
+    "versiculo": 22,
+    "trecho": "Para os ímpios não ha paz, diz o Senhor."
+  },
+  "recorte_sha256": "7f9c40b74b70d55855551357eb571c4bd3ae2ac757ade4df28795d07e6d3430a",
+  "observacao": "Páginas físicas 384–389 do tomo XIII. Numeração impressa inicial 346, final 351."
+}

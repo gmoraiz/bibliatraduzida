@@ -1,0 +1,22 @@
+{
+  "fontes": [
+    {
+      "volume": "at-13.pdf",
+      "paginas": [
+        303,
+        311
+      ],
+      "sha256": "32e120be0d0c86d90ec67afa1efac582b7d4b44e2e5c21ff5851e6e6450b4033"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "E aconteceo, que tendo ouvido a tal noticia o Rei Ezequias"
+  },
+  "ultimo": {
+    "versiculo": 38,
+    "trecho": "e reinou Asarhaddon seu filho em seu lugar."
+  },
+  "recorte_sha256": "cbcc420c9817d4fc759ead722ae0b4339118dd1a0979edefa85f8c2b62f05ceb",
+  "observacao": "Páginas físicas 303–311 do tomo XIII. Numeração impressa inicial 265, final 273. Recorte refeito a partir do título impresso e do último versículo completo."
+}

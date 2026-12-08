@@ -1,0 +1,22 @@
+{
+  "fontes": [
+    {
+      "volume": "at-13.pdf",
+      "paginas": [
+        219,
+        226
+      ],
+      "sha256": "32e120be0d0c86d90ec67afa1efac582b7d4b44e2e5c21ff5851e6e6450b4033"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Naquelle dia se cantará este Cantico"
+  },
+  "ultimo": {
+    "versiculo": 21,
+    "trecho": "os seus violentamente mortos."
+  },
+  "recorte_sha256": "ac7d61f80a4fb59ed96a6e67db56fb4a6c8b01d08d5951ff695bf5c29d7adcea",
+  "observacao": "Páginas físicas 219–226 do tomo XIII. Numeração impressa inicial 181, final 188."
+}

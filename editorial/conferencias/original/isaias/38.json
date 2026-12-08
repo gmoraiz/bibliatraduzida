@@ -1,0 +1,22 @@
+{
+  "fontes": [
+    {
+      "volume": "at-13.pdf",
+      "paginas": [
+        311,
+        317
+      ],
+      "sha256": "32e120be0d0c86d90ec67afa1efac582b7d4b44e2e5c21ff5851e6e6450b4033"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "(a) Naquelles dias adoeceo Ezequias"
+  },
+  "ultimo": {
+    "versiculo": 22,
+    "trecho": "ainda subirei á Casa do Senhor?"
+  },
+  "recorte_sha256": "bb8b425d4ce0d124833c279b4a540265ccdc79a1b983e3c777a15a523b7b763d",
+  "observacao": "Páginas físicas 311–317 do tomo XIII. Numeração impressa inicial 273, final 279. Recorte refeito a partir do título impresso e do último versículo completo."
+}

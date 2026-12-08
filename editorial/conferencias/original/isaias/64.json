@@ -1,0 +1,22 @@
+{
+  "fontes": [
+    {
+      "volume": "at-13.pdf",
+      "paginas": [
+        488,
+        492
+      ],
+      "sha256": "32e120be0d0c86d90ec67afa1efac582b7d4b44e2e5c21ff5851e6e6450b4033"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "(a) Oxalá rompêras tu os Ceos"
+  },
+  "ultimo": {
+    "versiculo": 12,
+    "trecho": "e affligir-nos-has até ás ultimas?"
+  },
+  "recorte_sha256": "02428ca33a73b183c03c6c1d80d8c446cd2c2c398bb4ba9341c1acb322e50c77",
+  "observacao": "Páginas físicas 488–492 do tomo XIII. Numeração impressa inicial 450, final 454."
+}

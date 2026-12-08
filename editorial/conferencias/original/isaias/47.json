@@ -1,0 +1,22 @@
+{
+  "fontes": [
+    {
+      "volume": "at-13.pdf",
+      "paginas": [
+        377,
+        383
+      ],
+      "sha256": "32e120be0d0c86d90ec67afa1efac582b7d4b44e2e5c21ff5851e6e6450b4033"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Désce, assenta-te no pó"
+  },
+  "ultimo": {
+    "versiculo": 15,
+    "trecho": "não ha quem te salve."
+  },
+  "recorte_sha256": "209b7f7cd9edf72a17442ab5596592db39fae0054c52ea98943e0bbf08525dd3",
+  "observacao": "Páginas físicas 377–383 do tomo XIII. Numeração impressa inicial 339, final 345."
+}

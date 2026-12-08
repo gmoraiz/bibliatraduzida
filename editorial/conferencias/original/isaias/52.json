@@ -1,0 +1,22 @@
+{
+  "fontes": [
+    {
+      "volume": "at-13.pdf",
+      "paginas": [
+        413,
+        419
+      ],
+      "sha256": "32e120be0d0c86d90ec67afa1efac582b7d4b44e2e5c21ff5851e6e6450b4033"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "(a) Levanta-te, ó Sião, levanta-te"
+  },
+  "ultimo": {
+    "versiculo": 15,
+    "trecho": "e os que o não ouvirão, o contemplárão."
+  },
+  "recorte_sha256": "1c6407a07fd7ffa437321a75b9064778f09f8d54f74821a9a47f4ceddb1aedad",
+  "observacao": "Páginas físicas 413–419 do tomo XIII. Numeração impressa inicial 375, final 381."
+}

@@ -1,0 +1,22 @@
+{
+  "fontes": [
+    {
+      "volume": "at-13.pdf",
+      "paginas": [
+        320,
+        330
+      ],
+      "sha256": "32e120be0d0c86d90ec67afa1efac582b7d4b44e2e5c21ff5851e6e6450b4033"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "(a) Consolai-vos, consolai-vos, Povo meu"
+  },
+  "ultimo": {
+    "versiculo": 31,
+    "trecho": "andarão, e não desfalecerão."
+  },
+  "recorte_sha256": "6674c6150c8107df2de11f126d76edcc80414b1e09c70670ba707e84233ef30f",
+  "observacao": "Páginas físicas 320–330 do tomo XIII. Numeração impressa inicial 282, final 292."
+}

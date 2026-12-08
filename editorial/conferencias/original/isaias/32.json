@@ -1,0 +1,22 @@
+{
+  "fontes": [
+    {
+      "volume": "at-13.pdf",
+      "paginas": [
+        268,
+        275
+      ],
+      "sha256": "32e120be0d0c86d90ec67afa1efac582b7d4b44e2e5c21ff5851e6e6450b4033"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "(a) Eis-ahi está que reinará hum Rei com justiça"
+  },
+  "ultimo": {
+    "versiculo": 20,
+    "trecho": "o pé do boi e do asno."
+  },
+  "recorte_sha256": "5505f6feff8fa69e17e2a126824166c535f3cef6fdd9078ea69884971abb49a2",
+  "observacao": "Páginas físicas 268–275 do tomo XIII. Numeração impressa inicial 230, final 237. Recorte refeito a partir do título impresso e do último versículo completo."
+}

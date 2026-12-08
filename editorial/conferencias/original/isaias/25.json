@@ -1,0 +1,22 @@
+{
+  "fontes": [
+    {
+      "volume": "at-13.pdf",
+      "paginas": [
+        214,
+        219
+      ],
+      "sha256": "32e120be0d0c86d90ec67afa1efac582b7d4b44e2e5c21ff5851e6e6450b4033"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Senhor, tu es o meu Deos"
+  },
+  "ultimo": {
+    "versiculo": 12,
+    "trecho": "até se reduzirem a pó."
+  },
+  "recorte_sha256": "756fdff674d010168b7f8cb486c7d66276cbc86e3841c4d47e775e558cc26f7d",
+  "observacao": "Páginas físicas 214–219 do tomo XIII. Numeração impressa inicial 176, final 181."
+}

@@ -1,0 +1,22 @@
+{
+  "fontes": [
+    {
+      "volume": "at-13.pdf",
+      "paginas": [
+        504,
+        516
+      ],
+      "sha256": "32e120be0d0c86d90ec67afa1efac582b7d4b44e2e5c21ff5851e6e6450b4033"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Eis-aqui o que diz o Senhor: O Ceo he o meu Throno"
+  },
+  "ultimo": {
+    "versiculo": 24,
+    "trecho": "até ella se fartar de ver semelhante objecto."
+  },
+  "recorte_sha256": "d3a33a55aab61cca320c3712d73fd2d30bd336291194a0dbe6a9e1667e8a52af",
+  "observacao": "Páginas físicas 504–516 do tomo XIII. Numeração impressa inicial 466, final 478. Recorte refeito a partir do título impresso e do último versículo completo."
+}

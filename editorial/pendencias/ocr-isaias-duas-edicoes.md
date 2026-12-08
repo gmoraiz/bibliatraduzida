@@ -30,7 +30,7 @@ A tabela registra as páginas físicas do volume e os rodapés impressos dos cap
 | 13 | [VII, 6–9](../conferencias/1950/isaias/13.json) · 22 versículos, 8 rodapés | [XIII, 136–142](../conferencias/original/isaias/13.json) · 22 versículos, 14 rodapés |
 | 14 | [VII, 10–13](../conferencias/1950/isaias/14.json) · 32 versículos, 6 rodapés | [XIII, 142–151](../conferencias/original/isaias/14.json) · 32 versículos, 20 rodapés |
 | 15 | [VII, 14–15](../conferencias/1950/isaias/15.json) · 9 versículos, 4 rodapés | [XIII, 152–155](../conferencias/original/isaias/15.json) · 9 versículos, 10 rodapés |
-| 16 | [VII, 16–18](../conferencias/1950/isaias/16.json) · 14 versículos, 6 rodapés | Pendente |
+| 16 | [VII, 16–18](../conferencias/1950/isaias/16.json) · 14 versículos, 6 rodapés | [XIII, 155–160](../conferencias/original/isaias/16.json) · 14 versículos, 15 rodapés |
 | 17 | [VII, 18–20](../conferencias/1950/isaias/17.json) · 14 versículos, 5 rodapés | [XIII, 160–164](../conferencias/original/isaias/17.json) · 14 versículos, 12 rodapés |
 | 18 | [VII, 20–23](../conferencias/1950/isaias/18.json) · 7 versículos, 4 rodapés | Pendente |
 | 19 | [VII, 24–29](../conferencias/1950/isaias/19.json) · 25 versículos, 14 rodapés | Pendente |
@@ -49,11 +49,11 @@ A tabela registra as páginas físicas do volume e os rodapés impressos dos cap
 | 32 | [VII, 74–76](../conferencias/1950/isaias/32.json) · 20 versículos, 0 rodapés | Pendente |
 | 33 | [VII, 76–80](../conferencias/1950/isaias/33.json) · 24 versículos, 11 rodapés | Pendente |
 | 34 | [VII, 81–85](../conferencias/1950/isaias/34.json) · 17 versículos, 9 rodapés | Pendente |
-| 35 | [VII, 85–86](../conferencias/1950/isaias/35.json) · 10 versículos, 3 rodapés | Pendente |
+| 35 | [VII, 85–86](../conferencias/1950/isaias/35.json) · 10 versículos, 3 rodapés | [XIII, 293–296](../conferencias/original/isaias/35.json) · 10 versículos, 9 rodapés |
 | 36 | [VII, 87–90](../conferencias/1950/isaias/36.json) · 22 versículos, 8 rodapés | Pendente |
 | 37 | [VII, 90–95](../conferencias/1950/isaias/37.json) · 38 versículos, 7 rodapés | Pendente |
 | 38 | [VII, 95–99](../conferencias/1950/isaias/38.json) · 22 versículos, 7 rodapés | Pendente |
-| 39 | [VII, 99–101](../conferencias/1950/isaias/39.json) · 8 versículos, 3 rodapés | Pendente |
+| 39 | [VII, 99–101](../conferencias/1950/isaias/39.json) · 8 versículos, 3 rodapés | [XIII, 317–320](../conferencias/original/isaias/39.json) · 8 versículos, 3 rodapés |
 | 40 | [VII, 101–106](../conferencias/1950/isaias/40.json) · 31 versículos, 5 rodapés | Pendente |
 | 41 | [VII, 106–110](../conferencias/1950/isaias/41.json) · 29 versículos, 8 rodapés | Pendente |
 | 42 | [VII, 110–114](../conferencias/1950/isaias/42.json) · 25 versículos, 6 rodapés | Pendente |
@@ -75,14 +75,14 @@ A tabela registra as páginas físicas do volume e os rodapés impressos dos cap
 | 58 | [VII, 168–170](../conferencias/1950/isaias/58.json) · 14 versículos, 2 rodapés | Pendente |
 | 59 | [VII, 170–172](../conferencias/1950/isaias/59.json) · 21 versículos, 1 rodapé | Pendente |
 | 60 | [VII, 173–176](../conferencias/1950/isaias/60.json) · 22 versículos, 6 rodapés | Pendente |
-| 61 | [VII, 176–178](../conferencias/1950/isaias/61.json) · 11 versículos, 2 rodapés | Pendente |
+| 61 | [VII, 176–178](../conferencias/1950/isaias/61.json) · 11 versículos, 2 rodapés | [XIII, 470–473](../conferencias/original/isaias/61.json) · 11 versículos, 8 rodapés |
 | 62 | [VII, 178–180](../conferencias/1950/isaias/62.json) · 12 versículos, 2 rodapés | Pendente |
 | 63 | [VII, 180–185](../conferencias/1950/isaias/63.json) · 19 versículos, 7 rodapés | Pendente |
 | 64 | [VII, 185–187](../conferencias/1950/isaias/64.json) · 12 versículos, 3 rodapés | Pendente |
 | 65 | [VII, 187–191](../conferencias/1950/isaias/65.json) · 25 versículos, 6 rodapés | Pendente |
 | 66 | [VII, 191–197](../conferencias/1950/isaias/66.json) · 24 versículos, 12 rodapés | Pendente |
 
-Os 66 capítulos de 1950 têm duas leituras registradas, com 1.293 versículos e 453 rodapés impressos. Na original, faltam os capítulos 16, 18–19, 21–66 e a prefação do tomo XIII. O cotejo da original começa após o aceite integral do capítulo correspondente de 1950. [Volume VI](../../material/biblia-figueiredo-1950/volume-06.pdf) · [Volume VII](../../material/biblia-figueiredo-1950/volume-07.pdf) · [Tomo XIII](../../material/biblia-figueiredo-original/at-13.pdf)
+Os 66 capítulos de 1950 têm duas leituras registradas, com 1.293 versículos e 453 rodapés impressos. Na original, faltam os capítulos 18–19, 21–34, 36–38, 40–60, 62–66 e a prefação do tomo XIII. O cotejo da original começa após o aceite integral do capítulo correspondente de 1950. [Volume VI](../../material/biblia-figueiredo-1950/volume-06.pdf) · [Volume VII](../../material/biblia-figueiredo-1950/volume-07.pdf) · [Tomo XIII](../../material/biblia-figueiredo-original/at-13.pdf)
 
 Na original, em 2:20, a impressão perdeu o início de «[si]mulacros». No rodapé (h) de 4:5, a palavra aparece como «to[d]os». [Is 2:20](original-isaias-2-20.md) · [Is 4:5, nota (h)](original-isaias-4-5-nota-h.md)
 
@@ -94,6 +94,12 @@ Em Is 15, o recorte da original parava na primeira linha de 15:8. A página impr
 
 Em Is 53 de 1950, duas manchas atingem palavras nos rodapés (4) e (7). [Fotografias e leituras conjecturais](1950-isaias-53-notas.md)
 
+Na original, o título de Is 32 está na página impressa 230. A partir daí, os recortes antigos de Is 32–38 começavam no capítulo seguinte, e o de Is 39 continha apenas o último versículo. Os capítulos 31–39 foram recortados de novo. As páginas impressas 323 e 339 completam 44:28 e 46:13. O capítulo 66 termina na página impressa 478, com as notas (aa) e (bb). [Fichas da original](../conferencias/original/isaias/)
+
+Em Is 16:13, a nota (p) da original traz um algarismo apagado na referência ao nascimento de Moab. [Fotografia e leitura «3[7]»](original-isaias-16-13-nota-p.md)
+
 ## Inglês e latim
 
 Os 66 capítulos e 1.292 versículos de cada edição coincidem com a respectiva página do Wikisource. Na Douay-Rheims, os links remetem ao título canônico *Isaiah* e 66:24 termina em «flesh.». Na Vulgata, foi recuperado o final de 57:13, de «Qui autem fiduciam habet mei» até «montem sanctum meum». [Douay-Rheims, revisão 14693663](https://en.wikisource.org/w/index.php?title=Bible_(Douay-Rheims,_Challoner)/Isaiah&oldid=14693663) · [Vulgata, revisão 146817](https://la.wikisource.org/w/index.php?title=Vulgata_Clementina/Prophetia_Isaiae&oldid=146817)
+
+Em Is 45, a Vulgata reúne em 45:23 o texto que Figueiredo distribui entre 45:23 e 45:24. Em Is 46, a Douay-Rheims reúne em 46:11 o que Figueiredo numera como 46:11 e 46:12. As quatro edições conservam a numeração das respectivas fontes.

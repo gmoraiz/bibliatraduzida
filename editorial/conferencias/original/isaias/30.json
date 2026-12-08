@@ -1,0 +1,22 @@
+{
+  "fontes": [
+    {
+      "volume": "at-13.pdf",
+      "paginas": [
+        253,
+        265
+      ],
+      "sha256": "32e120be0d0c86d90ec67afa1efac582b7d4b44e2e5c21ff5851e6e6450b4033"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "(a) Ai filhos desertores"
+  },
+  "ultimo": {
+    "versiculo": 33,
+    "trecho": "he o que o accende."
+  },
+  "recorte_sha256": "628f156acf80ff97a560a6c226f30a29567c134cbc5629fc31a5c77ce400395d",
+  "observacao": "Páginas físicas 253–265 do tomo XIII. Numeração impressa inicial 215, final 227."
+}

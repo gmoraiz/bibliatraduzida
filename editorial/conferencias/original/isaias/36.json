@@ -1,0 +1,22 @@
+{
+  "fontes": [
+    {
+      "volume": "at-13.pdf",
+      "paginas": [
+        297,
+        303
+      ],
+      "sha256": "32e120be0d0c86d90ec67afa1efac582b7d4b44e2e5c21ff5851e6e6450b4033"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "(a) E aconteceo no anno decimo quarto"
+  },
+  "ultimo": {
+    "versiculo": 22,
+    "trecho": "as palavras de Rabsaces."
+  },
+  "recorte_sha256": "b0a3c5d7568652fc04712e616da2646cf07aebe013d8a9d171c33f90878c22ca",
+  "observacao": "Páginas físicas 297–303 do tomo XIII. Numeração impressa inicial 259, final 265. Recorte refeito a partir do título impresso e do último versículo completo."
+}

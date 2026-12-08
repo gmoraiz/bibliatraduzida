@@ -1,0 +1,22 @@
+{
+  "fontes": [
+    {
+      "volume": "at-13.pdf",
+      "paginas": [
+        419,
+        426
+      ],
+      "sha256": "32e120be0d0c86d90ec67afa1efac582b7d4b44e2e5c21ff5851e6e6450b4033"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "(a) Quem deo credito ao que nos ouvio?"
+  },
+  "ultimo": {
+    "versiculo": 12,
+    "trecho": "(r) e rogou pelos transgressores da Lei."
+  },
+  "recorte_sha256": "50f189eeb43738d2aeb04259acdf9b6c479338fae24eacef25592d01c0d2ca9c",
+  "observacao": "Páginas físicas 419–426 do tomo XIII. Numeração impressa inicial 381, final 388."
+}
