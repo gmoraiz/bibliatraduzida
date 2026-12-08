@@ -1,6 +1,6 @@
 # Reconciliar Números com a fonte da Vulgata Clementina
 
-- Estado: backlog
+- Estado: concluido
 - Prioridade: normal
 - Edição: vulgata
 - Livro: numeros
@@ -19,4 +19,4 @@ O acervo latino e a revisão 147290 do *Liber Numeri* contêm 36 capítulos e 1.
 
 Em 1:27 e 1:29, a fonte inicia a contagem com «recensiti sunt», expressão ausente no acervo. O texto local de 12:16 corresponde a 13:1 da fonte. A primeira parte do capítulo 17 local está no fim do capítulo 16 da fonte. O versículo local 20:29 reúne os dois últimos versículos do capítulo na fonte. [Capítulo 1](https://la.wikisource.org/w/index.php?title=Vulgata_Clementina/Liber_Numeri&oldid=147290#Caput_1) · [Capítulo 13](https://la.wikisource.org/w/index.php?title=Vulgata_Clementina/Liber_Numeri&oldid=147290#Caput_13) · [Capítulo 16](https://la.wikisource.org/w/index.php?title=Vulgata_Clementina/Liber_Numeri&oldid=147290#Caput_16) · [Capítulo 20](https://la.wikisource.org/w/index.php?title=Vulgata_Clementina/Liber_Numeri&oldid=147290#Caput_20)
 
-Na correção, alinhar as passagens pelo conteúdo, tomando a revisão indicada como referência. Documentar a origem dos sumários locais e conservar as anotações editoriais do acervo. Conferir os vínculos do leitor nos seis capítulos da tabela.
+Os 1.288 versículos publicados seguem agora o texto, a ordem e a numeração da revisão 147290. Os links dos 36 capítulos foram conferidos. Os sumários editoriais foram preservados do acervo local (commit 2dd19e79).
