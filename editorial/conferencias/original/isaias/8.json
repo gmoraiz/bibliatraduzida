@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-13.pdf",
+      "paginas": [
+        101,
+        107
+      ],
+      "sha256": "32e120be0d0c86d90ec67afa1efac582b7d4b44e2e5c21ff5851e6e6450b4033"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "E O Senhor me disse"
+  },
+  "ultimo": {
+    "versiculo": 22,
+    "trecho": "do apêrto em que se acha."
+  },
+  "recorte_sha256": "37bcf3b20a86745400670d27471e0388a53136ae38407e12ce59fb7091a1eca4",
+  "observacao": "Tomo XIII, páginas impressas 63–69. O primeiro fólio também encerra Is 7. Os rodapés (l) a (o) terminam na página 69.",
+  "ocr_sha256": "ad8308d68b486720feee5d6e4f966cae0d6f58d55b0d32fa6e9ce994aadb6ee0"
+}

@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-13.pdf",
+      "paginas": [
+        89,
+        101
+      ],
+      "sha256": "32e120be0d0c86d90ec67afa1efac582b7d4b44e2e5c21ff5851e6e6450b4033"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "E Aconteceo nos dias d’Accaz"
+  },
+  "ultimo": {
+    "versiculo": 25,
+    "trecho": "e para serem pizados dos gados."
+  },
+  "recorte_sha256": "a31ac15dc38ca621c0dcae0480d375d31597021741d7d3b9b27729f65206251c",
+  "observacao": "Páginas impressas 51–63. O recorte terminava no versículo 22. A página 63 fornece os versículos 23–25 e também abre Is 8.",
+  "ocr_sha256": "1ed9e3bf2ad686cd6714cc2167be0a8212f9d3745f53d3c964c26186013cc4bf"
+}

@@ -21,16 +21,20 @@ A tabela registra as páginas físicas do volume e os rodapés impressos dos cap
 | 4 | [VI, 409–410](../conferencias/1950/isaias/4.json) · 6 versículos, 5 rodapés | [XIII, 72–74](../conferencias/original/isaias/4.json) · 6 versículos, 8 rodapés |
 | 5 | [VI, 410–416](../conferencias/1950/isaias/5.json) · 30 versículos, 9 rodapés | [XIII, 75–82](../conferencias/original/isaias/5.json) · 30 versículos, 14 rodapés |
 | 6 | [VI, 416–420](../conferencias/1950/isaias/6.json) · 13 versículos, 11 rodapés | [XIII, 82–89](../conferencias/original/isaias/6.json) · 13 versículos, 16 rodapés |
-| 7 | [VI, 420–427](../conferencias/1950/isaias/7.json) · 25 versículos, 10 rodapés | Pendente |
+| 7 | [VI, 420–427](../conferencias/1950/isaias/7.json) · 25 versículos, 10 rodapés | [XIII, 89–101](../conferencias/original/isaias/7.json) · 25 versículos, 22 rodapés |
+| 8 | [VI, 427–430](../conferencias/1950/isaias/8.json) · 22 versículos, 5 rodapés | [XIII, 101–107](../conferencias/original/isaias/8.json) · 22 versículos, 13 rodapés |
+| 9 | [VI, 430–435](../conferencias/1950/isaias/9.json) · 21 versículos, 10 rodapés | Pendente |
+| 10 | [VI, 435–439](../conferencias/1950/isaias/10.json) · 34 versículos, 13 rodapés | Pendente |
+| 11 | [VI, 440–444](../conferencias/1950/isaias/11.json) · 16 versículos, 9 rodapés | Pendente |
 | 12 | [VII, 5](../conferencias/1950/isaias/12.json) · 6 versículos, 1 rodapé | [XIII, 134–135](../conferencias/original/isaias/12.json) · 6 versículos, 6 rodapés |
 | 17 | [VII, 18–20](../conferencias/1950/isaias/17.json) · 14 versículos, 5 rodapés | [XIII, 160–164](../conferencias/original/isaias/17.json) · 14 versículos, 12 rodapés |
 | 20 | [VII, 30–31](../conferencias/1950/isaias/20.json) · 6 versículos, 3 rodapés | [XIII, 183–186](../conferencias/original/isaias/20.json) · 6 versículos, 7 rodapés |
 
-Em 1950, faltam os capítulos 8–11, 13–16, 18–19, 21–66. Na original, faltam os capítulos 7–11, 13–16, 18–19, 21–66 e a prefação do tomo XIII. O cotejo da original começa após o aceite integral do capítulo correspondente de 1950. [Volume VI](../../material/biblia-figueiredo-1950/volume-06.pdf) · [Volume VII](../../material/biblia-figueiredo-1950/volume-07.pdf) · [Tomo XIII](../../material/biblia-figueiredo-original/at-13.pdf)
+Em 1950, faltam os capítulos 13–16, 18–19, 21–66. Na original, faltam os capítulos 9–11, 13–16, 18–19, 21–66 e a prefação do tomo XIII. O cotejo da original começa após o aceite integral do capítulo correspondente de 1950. [Volume VI](../../material/biblia-figueiredo-1950/volume-06.pdf) · [Volume VII](../../material/biblia-figueiredo-1950/volume-07.pdf) · [Tomo XIII](../../material/biblia-figueiredo-original/at-13.pdf)
 
 Na original, em 2:20, a impressão perdeu o início de «[si]mulacros». No rodapé (h) de 4:5, a palavra aparece como «to[d]os». [Is 2:20](original-isaias-2-20.md) · [Is 4:5, nota (h)](original-isaias-4-5-nota-h.md)
 
-No tomo XIII da original, o recorte de Is 6 terminava no meio de 6:13. A página física 89 (impressa 51) completa o versículo, a nota (q) e a nota (r). Essa página também abre Is 7. [Recorte corrigido](../../edicoes/figueiredo-original/isaias/6.pdf#page=8)
+No tomo XIII da original, o recorte de Is 6 terminava no meio de 6:13. A página física 89 (impressa 51) completa o versículo, a nota (q) e a nota (r). Essa página também abre Is 7. O recorte de Is 7 terminava no versículo 22. A página física 101 (impressa 63) completa o capítulo com os versículos 23–25. [Is 6, página final](../../edicoes/figueiredo-original/isaias/6.pdf#page=8) · [Is 7, página final](../../edicoes/figueiredo-original/isaias/7.pdf#page=13)
 
 O sumário de Is 5 na original conserva «pade[c]er», com uma letra apagada. Em 1950, o rodapé (11) de 3:22 perdeu uma palavra no fim da página 407. O rodapé (s) da original fundamenta a leitura «[seu]». Em 7:14 de 1950, uma falha de impressão atingiu «[mesmo]», «[conceberá]» e «[nome]». Os cartões reúnem a fotografia e o fundamento de cada leitura. [Original, sumário de Is 5](original-isaias-5-sumario.md) · [1950, Is 3:22](1950-isaias-3-22-nota-11.md) · [1950, Is 7:14](1950-isaias-7-14.md)
 
