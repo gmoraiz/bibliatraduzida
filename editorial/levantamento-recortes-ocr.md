@@ -5,7 +5,7 @@ Em 8 de dezembro de 2026, o catálogo e os índices de 1950 previam 1.334 capít
 | Edição | PDFs de capítulo presentes | PDFs a recortar | PDFs com OCR a fazer | Capítulos com JSON |
 | --- | ---: | ---: | ---: | ---: |
 | 1950 | 1.334 | 0 | 412 | 922 |
-| Original | 1.334 | 0 | 484 | 850 |
+| Original | 1.334 | 0 | 478 | 856 |
 
 Os 27 livros do Novo Testamento têm 260 capítulos com transcrição e ficha de conferência em cada edição portuguesa. As leituras conjecturais permanecem identificadas nas respectivas fichas e nos cartões de cada livro. [Fichas de 1950](conferencias/1950/) · [Fichas da original](conferencias/original/)
 
@@ -62,7 +62,7 @@ Na original, a liberação é por capítulo. Com o recorte e o OCR integral de 1
 | Levítico | [Concluído](conferencias/1950/levitico/) | [Concluído](pendencias/original-levitico-livro-ocr.md) |
 | Números | [Concluído](pendencias/1950-numeros-livro-vinculos-de-notas.md) | [Concluído](pendencias/original-numeros-livro-ocr.md) |
 | Deuteronômio | [Concluído](conferencias/1950/deuteronomio/) | [Concluído](pendencias/original-deuteronomio-livro-ocr.md) |
-| Josué | [1–24](pendencias/ocr-josue-duas-edicoes.md) | [1–24](pendencias/ocr-josue-duas-edicoes.md) |
+| Josué | [Concluído](conferencias/1950/josue/) | [Concluído](pendencias/ocr-josue-duas-edicoes.md) |
 | Juízes | [1–21](pendencias/ocr-juizes-duas-edicoes.md) | [1–21](pendencias/ocr-juizes-duas-edicoes.md) |
 | Rute | [1–4](pendencias/ocr-rute-duas-edicoes.md) | [1–4](pendencias/ocr-rute-duas-edicoes.md) |
 | 1 Samuel | [Concluído](pendencias/1950-1-samuel-livro-ocr.md) | [Concluído](pendencias/original-1-samuel-livro-ocr.md) |
@@ -85,7 +85,7 @@ Na original, a liberação é por capítulo. Com o recorte e o OCR integral de 1
 | Cântico dos Cânticos | [1–8](pendencias/ocr-cantico-dos-canticos-duas-edicoes.md) | [1–8](pendencias/ocr-cantico-dos-canticos-duas-edicoes.md) |
 | Sabedoria | [1–19](pendencias/ocr-sabedoria-duas-edicoes.md) | [1–19](pendencias/ocr-sabedoria-duas-edicoes.md) |
 | Eclesiástico | [Concluído](pendencias/1950-eclesiastico-livro-ocr.md) | [Concluído com uma letra restituída](pendencias/original-eclesiastico-livro-ocr.md) |
-| Isaías | — | [22–30, 32–34, 36–38, 40–60, 62–66](pendencias/ocr-isaias-duas-edicoes.md) |
+| Isaías | — | [28–30, 32–34, 36–38, 40–60, 62–66](pendencias/ocr-isaias-duas-edicoes.md) |
 | Jeremias | [1–52](pendencias/ocr-jeremias-duas-edicoes.md) | [1–52](pendencias/ocr-jeremias-duas-edicoes.md) |
 | Lamentações | [1–5](pendencias/ocr-lamentacoes-duas-edicoes.md) | [1–5](pendencias/ocr-lamentacoes-duas-edicoes.md) |
 | Baruc | [1–6](pendencias/ocr-baruc-duas-edicoes.md) | [1–6](pendencias/ocr-baruc-duas-edicoes.md) |
