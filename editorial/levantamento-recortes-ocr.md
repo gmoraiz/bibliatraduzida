@@ -4,8 +4,8 @@ Em 8 de dezembro de 2026, o catálogo e os índices de 1950 previam 1.334 capít
 
 | Edição | PDFs de capítulo presentes | PDFs a recortar | PDFs com OCR a fazer | Capítulos com JSON |
 | --- | ---: | ---: | ---: | ---: |
-| 1950 | 1.334 | 0 | 452 | 882 |
-| Original | 1.334 | 0 | 504 | 830 |
+| 1950 | 1.334 | 0 | 441 | 893 |
+| Original | 1.334 | 0 | 493 | 841 |
 
 Os 27 livros do Novo Testamento têm 260 capítulos com transcrição e ficha de conferência em cada edição portuguesa. As leituras conjecturais permanecem identificadas nas respectivas fichas e nos cartões de cada livro. [Fichas de 1950](conferencias/1950/) · [Fichas da original](conferencias/original/)
 
@@ -32,6 +32,8 @@ Em Efésios, as duas edições portuguesas têm introdução, seis recortes e 15
 Os 155 versículos latinos de Efésios coincidem com o Wikisource, consideradas as marcações editoriais e o espaçamento. Na Douay-Rheims, a revisão de 6:24 retirou dois rótulos de navegação depois de “Amen.”. [Vulgata, revisão 147238](https://la.wikisource.org/w/index.php?title=Vulgata_Clementina/Pauli_Epistola_ad_Ephesios&oldid=147238) · [Correção de 6:24 em inglês](pendencias/douay-rheims-efesios-6-24-navegacao.md)
 
 Em Hebreus, as duas edições portuguesas têm introdução, 13 capítulos e 303 versículos conferidos. Na original, o capítulo 11 recuperou o título e os versículos iniciais. Em 1950, a continuação do rodapé de 11:39 nas pp. 254–255 está vinculada ao capítulo 11. A revisão humana confirmou as oito passagens com letras danificadas nas duas edições. Os cartões conservam as fotografias das linhas. [Edição de 1950](pendencias/1950-hebreus-livro-ocr.md) · [PDFs da original](pendencias/original-hebreus-livro-recortes.md) · [Revisão da original](pendencias/original-hebreus-livro-ocr.md) · [Correção do inglês em 13:25](pendencias/douay-rheims-hebreus-13-25-navegacao.md)
+
+Os 22 capítulos de 1 Reis têm 817 versículos em cada uma das quatro edições. O cotejo dos dois impressos abrangeu os 146 rodapés de 1950, a prefação e os 184 rodapés da original. A revisão do Wikisource recuperou o fim de 18:30 em latim e retirou dois títulos de navegação de 22:54 em inglês. [Conferências, páginas e fontes de 1 Reis](pendencias/ocr-1-reis-duas-edicoes.md)
 
 Em 2 Reis, os 25 capítulos têm recorte e transcrição conferidos nas duas edições portuguesas. A original tem 719 versículos e 179 rodapés. O PDF original do capítulo 4, antes de 2 Samuel, foi substituído. O capítulo 14 termina no v. 29 na original e no v. 28 no exemplar digital de 1950. A nota de 3:4 de 1950 apresenta uma vírgula conjectural. [Recortes da original](pendencias/original-2-reis-livro-recortes.md) · [OCR da original](pendencias/original-2-reis-livro-ocr.md) · [Sinal na nota de 3:4](pendencias/1950-2-reis-3-nota-1-linha-27.md) · [Final do capítulo 14](pendencias/1950-2-reis-14-final.md)
 
@@ -65,7 +67,7 @@ Na original, a liberação é por capítulo. Com o recorte e o OCR integral de 1
 | Rute | [1–4](pendencias/ocr-rute-duas-edicoes.md) | [1–4](pendencias/ocr-rute-duas-edicoes.md) |
 | 1 Samuel | [Concluído](pendencias/1950-1-samuel-livro-ocr.md) | [Concluído](pendencias/original-1-samuel-livro-ocr.md) |
 | 2 Samuel | [Concluído](pendencias/1950-2-samuel-livro-ocr.md) | [Concluído](pendencias/original-2-samuel-livro-ocr.md) |
-| 1 Reis | [1–22](pendencias/ocr-1-reis-duas-edicoes.md) | [1–22](pendencias/ocr-1-reis-duas-edicoes.md) |
+| 1 Reis | [Concluído](conferencias/1950/1-reis/) | [Concluído](conferencias/original/1-reis/) |
 | 2 Reis | [Concluído](pendencias/1950-2-reis-livro-ocr.md) | [Concluído](pendencias/original-2-reis-livro-ocr.md) |
 | 1 Crônicas | [Concluído](pendencias/1950-1-cronicas-livro-ocr.md) | [Concluído](pendencias/original-1-cronicas-livro-ocr.md) |
 | 2 Crônicas | [Concluído](pendencias/1950-2-cronicas-livro-ocr.md) | [Concluído](pendencias/original-2-cronicas-livro-ocr.md) |

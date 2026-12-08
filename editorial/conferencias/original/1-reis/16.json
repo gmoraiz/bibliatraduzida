@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-06.pdf",
+      "paginas": [
+        166,
+        174
+      ],
+      "sha256": "57a1a9d4dbd2af6d377c1dd2f6d95f700e4c8256cb69775213a13c89d36873d0"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Ora o Senhor dirigio a sua palavra a Jehu"
+  },
+  "ultimo": {
+    "versiculo": 34,
+    "trecho": "por boca de Josué filho de Nun."
+  },
+  "recorte_sha256": "331d7150d0e7aa591c088d83831da81597952a42ec764f8fade87218de8ce5c6",
+  "observacao": "Tomo VI, pp. impressas 146–154. A nota (h) prossegue na p. 154.",
+  "ocr_sha256": "3872c72c92d4c6e3c61dbedea19b4b5eb00e98d389fc059a1539e6ff4a9839cc"
+}

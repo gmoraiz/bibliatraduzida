@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-06.pdf",
+      "paginas": [
+        150,
+        157
+      ],
+      "sha256": "57a1a9d4dbd2af6d377c1dd2f6d95f700e4c8256cb69775213a13c89d36873d0"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Naquelle tempo cahio doente"
+  },
+  "ultimo": {
+    "versiculo": 31,
+    "trecho": "Naama, que era Ammonita."
+  },
+  "recorte_sha256": "ef8d7c8ee54004403e9e570f6f719c9bb9d1238779bc547ae26b61661b92df09",
+  "observacao": "Tomo VI, páginas impressas 130–137. O texto impresso de 14:31 termina em Ammonita. A página 137 também abre o capítulo XV.",
+  "ocr_sha256": "61c8405744de827ca982e3139375f2353992d207e3f68f79bd513624a437b88e"
+}

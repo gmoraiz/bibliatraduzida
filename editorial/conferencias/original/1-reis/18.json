@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-06.pdf",
+      "paginas": [
+        179,
+        189
+      ],
+      "sha256": "57a1a9d4dbd2af6d377c1dd2f6d95f700e4c8256cb69775213a13c89d36873d0"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Muito tempo depois dirigio o Senhor a sua palavra a Elias"
+  },
+  "ultimo": {
+    "versiculo": 46,
+    "trecho": "até chegar a Jezrael."
+  },
+  "recorte_sha256": "7a7091d2996284a6155abcee730f6e98b6359324b4c435f8f76622d9ae2ededd",
+  "observacao": "Tomo VI, pp. impressas 159–169. A nota (b) continua na p. 160 e a nota (d) na p. 166.",
+  "ocr_sha256": "654014c88c7222f9b43da2bda7ae6575a1be96526adfc9639dab142dc5b74916"
+}

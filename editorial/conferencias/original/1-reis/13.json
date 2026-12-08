@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-06.pdf",
+      "paginas": [
+        140,
+        149
+      ],
+      "sha256": "57a1a9d4dbd2af6d377c1dd2f6d95f700e4c8256cb69775213a13c89d36873d0"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Ao mesmo tempo que Jeroboão"
+  },
+  "ultimo": {
+    "versiculo": 34,
+    "trecho": "e extincta da face da terra."
+  },
+  "recorte_sha256": "b8c90a0caf5c6a09bd95a509342a552f5c111e2f3846ca9843bc06657848d1d7",
+  "observacao": "Tomo VI, páginas impressas 120–129. A primeira página também encerra o capítulo XII.",
+  "ocr_sha256": "3f2093ac15eaa236cdfd64108c67d67dd6edcb7dfc0638d4a6fde2db374b4803"
+}

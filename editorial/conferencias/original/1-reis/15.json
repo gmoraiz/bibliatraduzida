@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-06.pdf",
+      "paginas": [
+        157,
+        166
+      ],
+      "sha256": "57a1a9d4dbd2af6d377c1dd2f6d95f700e4c8256cb69775213a13c89d36873d0"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "No decimo oitavo anno"
+  },
+  "ultimo": {
+    "versiculo": 34,
+    "trecho": "tinha feito commetter a Israel."
+  },
+  "recorte_sha256": "f96ce2c1d5900295a24e4a307237d8738e8f7f08b3377c59ccceac150c25bfa3",
+  "observacao": "Tomo VI, páginas impressas 137–146. A primeira e a última página são compartilhadas com os capítulos XIV e XVI.",
+  "ocr_sha256": "23c6a58396113b829053d71466656d858140c5a6cc7ed371c8fabf6f98f6e80a"
+}

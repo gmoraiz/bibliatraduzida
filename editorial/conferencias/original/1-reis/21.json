@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-06.pdf",
+      "paginas": [
+        204,
+        211
+      ],
+      "sha256": "57a1a9d4dbd2af6d377c1dd2f6d95f700e4c8256cb69775213a13c89d36873d0"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Depois destes successos vio-se naquelle mesmo tempo outro."
+  },
+  "ultimo": {
+    "versiculo": 29,
+    "trecho": "fallo-hei cahir sobre a sua casa."
+  },
+  "recorte_sha256": "9b66aae1fb3dc2f6786088f660e337a9bbc649ffe4dc446112bb36396cea4a24",
+  "observacao": "Tomo VI, pp. impressas 184–191. A nota (h) de 21:29 termina na p. 191, antes do título do capítulo XXII.",
+  "ocr_sha256": "e8e7f2273b277989c42ff36eeede90b5cfd156d4c2663d4f6447331cff1ad80b"
+}
