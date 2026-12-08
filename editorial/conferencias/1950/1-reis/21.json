@@ -1,0 +1,22 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-03.pdf",
+      "paginas": [
+        298,
+        301
+      ],
+      "sha256": "e8b28f13986a0c425aa355720df0da8d6d3322db6a5e70f3a943f1b3cf27b911"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Passadas pois estas coisas"
+  },
+  "ultimo": {
+    "versiculo": 29,
+    "trecho": "farei cair o mal sôbre a sua casa."
+  },
+  "recorte_sha256": "c6bc8044c9f9cf638830e5341194ec779d7c653744f7839543e6272c63fccd27",
+  "observacao": "Volume III, páginas físicas 298–301."
+}

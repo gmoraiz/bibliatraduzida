@@ -1,0 +1,22 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-03.pdf",
+      "paginas": [
+        272,
+        276
+      ],
+      "sha256": "e8b28f13986a0c425aa355720df0da8d6d3322db6a5e70f3a943f1b3cf27b911"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "No décimo oitavo ano pois"
+  },
+  "ultimo": {
+    "versiculo": 34,
+    "trecho": "tinha feito cometer a Israel."
+  },
+  "recorte_sha256": "44426c3bf600e8161b71ec87484503cabcb5488c3c89ffe8f044d75dff4fd5f3",
+  "observacao": "Volume III, páginas físicas 272–276. O capítulo 16 começa na página 276."
+}

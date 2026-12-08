@@ -1,0 +1,22 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-03.pdf",
+      "paginas": [
+        260,
+        264
+      ],
+      "sha256": "e8b28f13986a0c425aa355720df0da8d6d3322db6a5e70f3a943f1b3cf27b911"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Veio pois Roboão a Siquém"
+  },
+  "ultimo": {
+    "versiculo": 33,
+    "trecho": "subiu ao altar para oferecer incenso."
+  },
+  "recorte_sha256": "d3eb77081609484099c2242604fd7c04e5eb0c9da59023f38e462d09459ed6a8",
+  "observacao": "Volume III, páginas físicas 260–264. O capítulo 13 começa na página 264."
+}

@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-06.pdf",
+      "paginas": [
+        59,
+        64
+      ],
+      "sha256": "57a1a9d4dbd2af6d377c1dd2f6d95f700e4c8256cb69775213a13c89d36873d0"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Hirão Rei de Tyro tambem enviou"
+  },
+  "ultimo": {
+    "versiculo": 18,
+    "trecho": "as pedras para se edificar a casa."
+  },
+  "recorte_sha256": "b3892495cf8b8c01d016c6f85a2872b512bdcc8e8770453ea100706705c3f1aa",
+  "observacao": "Páginas impressas 39–44. A nota (d) de 5:18 termina antes da abertura do capítulo VI na página física 64.",
+  "ocr_sha256": "69e34d7b674baa3881038e9f71e4b95b925d5f922e8078bbefa682695b3ac4ff"
+}

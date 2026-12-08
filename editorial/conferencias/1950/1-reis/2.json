@@ -1,0 +1,22 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-03.pdf",
+      "paginas": [
+        211,
+        217
+      ],
+      "sha256": "e8b28f13986a0c425aa355720df0da8d6d3322db6a5e70f3a943f1b3cf27b911"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Aproximando-se pois o dia da morte de Davi"
+  },
+  "ultimo": {
+    "versiculo": 46,
+    "trecho": "o feriu, e êle morreu."
+  },
+  "recorte_sha256": "41e42bb28ff2057a50a4484780c52fa17c3c0ad80cf25bce70407a9d22a737ed",
+  "observacao": "Volume III, páginas físicas 211–217. O capítulo 3 começa na página 217."
+}

@@ -1,0 +1,22 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-03.pdf",
+      "paginas": [
+        227,
+        232
+      ],
+      "sha256": "e8b28f13986a0c425aa355720df0da8d6d3322db6a5e70f3a943f1b3cf27b911"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Sucedeu pois que aos quatrocentos e oitenta anos"
+  },
+  "ultimo": {
+    "versiculo": 38,
+    "trecho": "a edificou em sete anos."
+  },
+  "recorte_sha256": "3a5bdd51afc3101629118f3af339cd4e333a3b5ff5b33546a4e5979439bd5e59",
+  "observacao": "Volume III, páginas físicas 227–232. O capítulo 7 começa na página 232."
+}

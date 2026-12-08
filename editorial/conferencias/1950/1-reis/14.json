@@ -1,0 +1,22 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-03.pdf",
+      "paginas": [
+        268,
+        272
+      ],
+      "sha256": "e8b28f13986a0c425aa355720df0da8d6d3322db6a5e70f3a943f1b3cf27b911"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Naquele tempo adoeceu Abia"
+  },
+  "ultimo": {
+    "versiculo": 31,
+    "trecho": "Abião seu filho."
+  },
+  "recorte_sha256": "12bce260259f0e69d344cfa47adfe731429ffdac227224c1d9117eb224138b1a",
+  "observacao": "Volume III, páginas físicas 268–272. O capítulo 15 começa na página 272."
+}

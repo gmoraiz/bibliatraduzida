@@ -1,0 +1,22 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-03.pdf",
+      "paginas": [
+        217,
+        221
+      ],
+      "sha256": "e8b28f13986a0c425aa355720df0da8d6d3322db6a5e70f3a943f1b3cf27b911"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Confirmou-se pois o reino"
+  },
+  "ultimo": {
+    "versiculo": 28,
+    "trecho": "a sabedoria de Deus para fazer justiça."
+  },
+  "recorte_sha256": "588a82319eceb4596cab9b96c7ac7a85753acc5ecf697aa979aed5cb43ac8b08",
+  "observacao": "Volume III, páginas físicas 217–221. O capítulo 4 começa na página 221."
+}

@@ -1,0 +1,22 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-03.pdf",
+      "paginas": [
+        221,
+        225
+      ],
+      "sha256": "e8b28f13986a0c425aa355720df0da8d6d3322db6a5e70f3a943f1b3cf27b911"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Mas o rei Salomão reinava"
+  },
+  "ultimo": {
+    "versiculo": 34,
+    "trecho": "a ouvir a sua sabedoria."
+  },
+  "recorte_sha256": "16e68b2bfae157060134b94d24be8d0c62ac1d21f8925349d8329157f1670d97",
+  "observacao": "Volume III, páginas físicas 221–225. O capítulo 5 começa na página 225."
+}

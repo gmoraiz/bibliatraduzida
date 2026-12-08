@@ -1,0 +1,22 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-03.pdf",
+      "paginas": [
+        293,
+        298
+      ],
+      "sha256": "e8b28f13986a0c425aa355720df0da8d6d3322db6a5e70f3a943f1b3cf27b911"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Benadad porém, rei da Síria"
+  },
+  "ultimo": {
+    "versiculo": 43,
+    "trecho": "enfurecido veio para Samaria."
+  },
+  "recorte_sha256": "2e29d262e4a67fb7da31b88d714aa95868034f38c9d83a995f8227a78dcfcc83",
+  "observacao": "Volume III, páginas físicas 293–298. O capítulo 21 começa na página 298."
+}

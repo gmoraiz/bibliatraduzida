@@ -1,0 +1,13 @@
+{
+  "id": "1-reis",
+  "titulo": "Primeiro Livro dos Reis",
+  "abreviacao": "1Rs",
+  "testamento": "Antigo Testamento",
+  "edicao": "figueiredo-original",
+  "grupo": "Livros Históricos",
+  "totalCapitulos": 22,
+  "capitulos": [
+    5
+  ],
+  "tituloIndice": "1 Reis"
+}

@@ -1,0 +1,22 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-03.pdf",
+      "paginas": [
+        276,
+        280
+      ],
+      "sha256": "e8b28f13986a0c425aa355720df0da8d6d3322db6a5e70f3a943f1b3cf27b911"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Dirigiu pois o Senhor a sua palavra"
+  },
+  "ultimo": {
+    "versiculo": 34,
+    "trecho": "por bôca de Josué, filho de Nun."
+  },
+  "recorte_sha256": "228323550370c98e49c7f3293164310fe70e7e927592ee350297f1d0b0d1614f",
+  "observacao": "Volume III, páginas físicas 276–280. O capítulo 17 começa na página 280."
+}
