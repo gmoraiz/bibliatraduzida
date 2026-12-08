@@ -51,8 +51,8 @@ A tabela registra as páginas físicas do volume e os rodapés impressos dos cap
 | 34 | [VII, 81–85](../conferencias/1950/isaias/34.json) · 17 versículos, 9 rodapés | [XIII, 284–292](../conferencias/original/isaias/34.json) · 17 versículos, 16 rodapés |
 | 35 | [VII, 85–86](../conferencias/1950/isaias/35.json) · 10 versículos, 3 rodapés | [XIII, 293–296](../conferencias/original/isaias/35.json) · 10 versículos, 9 rodapés |
 | 36 | [VII, 87–90](../conferencias/1950/isaias/36.json) · 22 versículos, 8 rodapés | [XIII, 297–303](../conferencias/original/isaias/36.json) · 22 versículos, 7 rodapés |
-| 37 | [VII, 90–95](../conferencias/1950/isaias/37.json) · 38 versículos, 7 rodapés | Pendente |
-| 38 | [VII, 95–99](../conferencias/1950/isaias/38.json) · 22 versículos, 7 rodapés | Pendente |
+| 37 | [VII, 90–95](../conferencias/1950/isaias/37.json) · 38 versículos, 7 rodapés | [XIII, 303–311](../conferencias/original/isaias/37.json) · 38 versículos, 6 rodapés |
+| 38 | [VII, 95–99](../conferencias/1950/isaias/38.json) · 22 versículos, 7 rodapés | [XIII, 311–317](../conferencias/original/isaias/38.json) · 22 versículos, 8 rodapés |
 | 39 | [VII, 99–101](../conferencias/1950/isaias/39.json) · 8 versículos, 3 rodapés | [XIII, 317–320](../conferencias/original/isaias/39.json) · 8 versículos, 3 rodapés |
 | 40 | [VII, 101–106](../conferencias/1950/isaias/40.json) · 31 versículos, 5 rodapés | Pendente |
 | 41 | [VII, 106–110](../conferencias/1950/isaias/41.json) · 29 versículos, 8 rodapés | Pendente |
@@ -82,7 +82,7 @@ A tabela registra as páginas físicas do volume e os rodapés impressos dos cap
 | 65 | [VII, 187–191](../conferencias/1950/isaias/65.json) · 25 versículos, 6 rodapés | Pendente |
 | 66 | [VII, 191–197](../conferencias/1950/isaias/66.json) · 24 versículos, 12 rodapés | Pendente |
 
-Os 66 capítulos de 1950 têm duas leituras registradas, com 1.293 versículos e 453 rodapés impressos. Na original, faltam os capítulos 37–38, 40–60, 62–66. A prefação da original foi conferida nas páginas impressas i–xvi do tomo XIII (páginas físicas 23–38). [Prefação](../../edicoes/figueiredo-original/isaias/introducao.pdf) O cotejo da original começa após o aceite integral do capítulo correspondente de 1950. [Volume VI](../../material/biblia-figueiredo-1950/volume-06.pdf) · [Volume VII](../../material/biblia-figueiredo-1950/volume-07.pdf) · [Tomo XIII](../../material/biblia-figueiredo-original/at-13.pdf)
+Os 66 capítulos de 1950 têm duas leituras registradas, com 1.293 versículos e 453 rodapés impressos. Na original, faltam os capítulos 40–60, 62–66. A prefação da original foi conferida nas páginas impressas i–xvi do tomo XIII (páginas físicas 23–38). [Prefação](../../edicoes/figueiredo-original/isaias/introducao.pdf) O cotejo da original começa após o aceite integral do capítulo correspondente de 1950. [Volume VI](../../material/biblia-figueiredo-1950/volume-06.pdf) · [Volume VII](../../material/biblia-figueiredo-1950/volume-07.pdf) · [Tomo XIII](../../material/biblia-figueiredo-original/at-13.pdf)
 
 Na original, em 2:20, a impressão perdeu o início de «[si]mulacros». No rodapé (h) de 4:5, a palavra aparece como «to[d]os». [Is 2:20](original-isaias-2-20.md) · [Is 4:5, nota (h)](original-isaias-4-5-nota-h.md)
 
