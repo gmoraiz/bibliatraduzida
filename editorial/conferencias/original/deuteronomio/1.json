@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-03.pdf",
+      "paginas": [
+        269,
+        279
+      ],
+      "sha256": "288ab6a68f48276d62d5eb3824a601e5726f19dc8a43e9ac36f41aeb547470b2"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Eis-aqui as palavras, que Moysés"
+  },
+  "ultimo": {
+    "versiculo": 46,
+    "trecho": "muito tempo em Cadésbarné."
+  },
+  "recorte_sha256": "c9ead9aa1ce6aae6d2794f98fd1f31580e8a37ea600a333fea53f1638dfa1fef",
+  "observacao": "A página física 279, impressa 261, contém o fim do primeiro capítulo e o começo do segundo. A Prefação está na página física 267.",
+  "ocr_sha256": "6a6aead2f263247ba67b84b44e7aa27f6882b9522df7849c149d8bec3f451587"
+}

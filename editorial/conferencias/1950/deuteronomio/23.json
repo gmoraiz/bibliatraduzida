@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-02.pdf",
+      "paginas": [
+        226,
+        229
+      ],
+      "sha256": "f13458ab608159cda4947bc31c77505c5aeaf2c3a6594516b953d3376c5c858b"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "O eunuco a quem foram trilhados"
+  },
+  "ultimo": {
+    "versiculo": 25,
+    "trecho": "não segá-las com foice."
+  },
+  "recorte_sha256": "9be2e05e2577314fd5560d5ed9dfc239a786d93d8328469a816e68f23e6490b2",
+  "observacao": "A página 226 também contém o fim do capítulo 22. A página 229 também contém o início do capítulo 24.",
+  "ocr_sha256": "4ad9668b4a430030266e7aac31a95175e18f6450fd9f3c74d2eb4b7afcb8fa4b"
+}

@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-03.pdf",
+      "paginas": [
+        311,
+        315
+      ],
+      "sha256": "288ab6a68f48276d62d5eb3824a601e5726f19dc8a43e9ac36f41aeb547470b2"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Ora eis-aqui os preceitos, as ceremonias"
+  },
+  "ultimo": {
+    "versiculo": 25,
+    "trecho": "como elle nos mandou."
+  },
+  "recorte_sha256": "9d6875660e83cfadebd07902599a4c6ee22feef3be9cb6a47eb97f6b070147c9",
+  "observacao": "Na página impressa 293, o número 3 aparece duas vezes. Na p. 296, o versículo seguinte ao 17 leva o número 10. A p. 297 inclui o início do capítulo 7.",
+  "ocr_sha256": "a211660efda2686a4e2c9c7ce77925e5ed580121c4294518ad4e63f1c70a1f47"
+}

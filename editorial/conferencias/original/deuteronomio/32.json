@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-03.pdf",
+      "paginas": [
+        466,
+        476
+      ],
+      "sha256": "288ab6a68f48276d62d5eb3824a601e5726f19dc8a43e9ac36f41aeb547470b2"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Ouvi, Ceos, o que eu vou a dizer"
+  },
+  "ultimo": {
+    "versiculo": 52,
+    "trecho": "e não entrarás nella."
+  },
+  "recorte_sha256": "3badaf7c4fe7edb2b7f5745f275e1ded739361499aa96dc3be381b27a6ba3f5d",
+  "observacao": "As notas (d) e (e) estão na página impressa 457. O capítulo XXXIII começa na página impressa 458.",
+  "ocr_sha256": "5476b788ce0eafad08c0542f7ee3147bfa64a590ff85542ee6f0d6485d9fe7a0"
+}

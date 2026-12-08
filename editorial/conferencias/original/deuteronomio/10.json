@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-03.pdf",
+      "paginas": [
+        335,
+        341
+      ],
+      "sha256": "288ab6a68f48276d62d5eb3824a601e5726f19dc8a43e9ac36f41aeb547470b2"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Neste tempo me disse o Senhor:"
+  },
+  "ultimo": {
+    "versiculo": 22,
+    "trecho": "como as estrellas do Ceo."
+  },
+  "recorte_sha256": "9c0ebfd893b957269b542b5874f53f2a796b7b70f6362ee07f56b64983945d3d",
+  "observacao": "O título do capítulo X está sob o cabeçalho corrente CAPITULO IX. A página impressa 323 contém a nota (h) e o início do capítulo XI.",
+  "ocr_sha256": "51e5c19cd0066c96757b10cb8f8398a9d1d943c78b119b34250ff93dc85bb75b"
+}

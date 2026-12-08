@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-02.pdf",
+      "paginas": [
+        175,
+        179
+      ],
+      "sha256": "f13458ab608159cda4947bc31c77505c5aeaf2c3a6594516b953d3376c5c858b"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Quando o Senhor teu Deus te tiver introduzido"
+  },
+  "ultimo": {
+    "versiculo": 26,
+    "trecho": "porque é um anátema."
+  },
+  "recorte_sha256": "e6c9da5423da75052f2faa47ff9ba3a20d4d57aafdfa5aec1c54a231285cbd82",
+  "observacao": "A página 175 também contém o fim do capítulo 6. A página 179 também contém o início do capítulo 8.",
+  "ocr_sha256": "4c61e55ec0f752aafe9ef5bab7c772138ceaef89275d8de25f5c23c8b85a4db8"
+}

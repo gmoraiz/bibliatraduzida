@@ -1,0 +1,122 @@
+{
+  "num": 6,
+  "sumario": "<em>Exhorta Moysés os Israelitas a amar o Senhor, e a não se esquecer jámais dos seus preceitos, e beneficios.</em>",
+  "versiculos": [
+    {
+      "n": 1,
+      "texto": "Ora eis-aqui os preceitos, as ceremonias, e as ordenações, que o Senhor vosso Deos me mandou que vos ensinasse, para que vós as observeis na terra, que ides a possuir;"
+    },
+    {
+      "n": 2,
+      "texto": "para que temas o Senhor teu Deos, e todos os dias da tua vida guardes todos os seus mandamentos, e preceitos, que eu te intímo a ti, e a teus filhos, e netos, e vivas muito tempo."
+    },
+    {
+      "n": 3,
+      "texto": "Ouve, ó Israel, e tem grande cuidado de fazer o que o Senhor te mandou, para seres ditoso, e os teus dias se multiplicarem cada vez mais, segundo a promessa, que o Senhor Deos de teus pais te fez, de te dar huma terra, onde o leite, e o mel correrião em arroios."
+    },
+    {
+      "n": 4,
+      "texto": "Ouve, ó Israel: o Senhor nosso Deos he o unico Senhor.",
+      "numeroImpresso": 3
+    },
+    {
+      "n": 5,
+      "texto": "Amarás o Senhor teu Deos <sup data-nota=\"fn6_1\"><em>(a)</em></sup> de todo o teu coração, de toda a tua alma, e de todas as tuas forças."
+    },
+    {
+      "n": 6,
+      "texto": "Estes mandamentos, que eu hoje te dou, serão gravados no teu coração."
+    },
+    {
+      "n": 7,
+      "texto": "Tu os inculcarás a teus filhos: tu os meditarás assentado em tua casa, e andando pelo caminho, ao deitares-te para dormir, e ao levantares-te."
+    },
+    {
+      "n": 8,
+      "texto": "<sup data-nota=\"fn6_2\"><em>(b)</em></sup> Tu os atarás como hum sinal na tua mão: elles estarão, e se moverão diante dos teus olhos:"
+    },
+    {
+      "n": 9,
+      "texto": "tu os escreverás no lumiar, e nas portas da tua casa."
+    },
+    {
+      "n": 10,
+      "texto": "E quando o Senhor teu Deos te tiver introduzido na terra, que elle prometteo com juramento a teus pais Abrahão, Isaac, e Jacob; e te tiver dado grandes, e excellentes Cidades, que tu não edificaste;"
+    },
+    {
+      "n": 11,
+      "texto": "casas cheias de toda a sorte de bens, que não fabricaste; cisternas, que não abriste; vinhas, e olivaes, que não plantaste;"
+    },
+    {
+      "n": 12,
+      "texto": "e comeres, e te fartares:"
+    },
+    {
+      "n": 13,
+      "texto": "olha bem, não te esqueças do Senhor, que te tirou do Egypto, daquella morada de servidão. Temerás o Senhor teu Deos, e só a elle servirás, e não jurarás senão pelo seu nome."
+    },
+    {
+      "n": 14,
+      "texto": "Não seguireis os deoses estrangeiros d’alguma das Nações, que estão á roda de vós:"
+    },
+    {
+      "n": 15,
+      "texto": "porque o Senhor teu Deos, que está no meio de ti, he hum Deos de zelos: não succeda que o furor do Senhor teu Deos se accenda contra ti, e te extermine da superficie da terra."
+    },
+    {
+      "n": 16,
+      "texto": "Não tentarás o Senhor teu Deos, <sup data-nota=\"fn6_3\"><em>(c)</em></sup> como o tentaste no lugar da tentação."
+    },
+    {
+      "n": 17,
+      "texto": "Guarda os preceitos do Senhor teu Deos, as ordenações, e as ceremonias, que elle te tem prescriptas;"
+    },
+    {
+      "n": 18,
+      "texto": "e faze o que he bom, e agradavel aos olhos do Senhor, para seres ditoso, e para possuires aquella excellente terra, em que estás para entrar, a qual o Senhor jurou dar a teus pais,",
+      "numeroImpresso": 10
+    },
+    {
+      "n": 19,
+      "texto": "promettendo-lhes, que exterminaria diante de ti todos os teus inimigos."
+    },
+    {
+      "n": 20,
+      "texto": "E quando teus filhos te perguntarem pelo tempo adiante, e te disserem: Que querem dizer estes mandamentos, estas ceremonias, e estas ordenações, que o Senhor nosso Deos nos mandou observar?"
+    },
+    {
+      "n": 21,
+      "texto": "Tu lhes responderás: Nós estavamos escravos de Faraó no Egypto, e o Senhor nos tirou do Egypto com huma mão forte:"
+    },
+    {
+      "n": 22,
+      "texto": "elle á nossa vista fez no Egypto espantosos milagres, e terriveis prodigios contra Faraó, e contra toda a sua casa:"
+    },
+    {
+      "n": 23,
+      "texto": "e elle nos tirou de lá, para nos introduzir nesta terra, que elle com juramento tinha promettido a nossos pais, que no-la havia de dar."
+    },
+    {
+      "n": 24,
+      "texto": "E o Senhor depois nos mandou que observassemos todas estas Leis, e que temessemos o Senhor nosso Deos, para sermos bem succedidos todos os dias da nossa vida, como nós o somos hoje."
+    },
+    {
+      "n": 25,
+      "texto": "E o Senhor nosso Deos nos fará misericordia, se nós guardarmos, e praticarmos todos os seus preceitos, como elle nos mandou."
+    }
+  ],
+  "notas": {
+    "fn6_1": {
+      "rotulo": "<em>(a) De todo o teu coração.</em>",
+      "texto": "Amar a Deos de todo o coração he amal-lo sem partilha. Theodoreto."
+    },
+    "fn6_2": {
+      "rotulo": "<em>(b) Tu os atarás como hum sinal na tua mão.</em>",
+      "texto": "Quando nós queremos que nos não esqueça huma cousa, costumamos pôr no vestido algum sinal, que ande sempre á vista, para no-la lembrar sempre. Assim quer Deos que tragamos atados na mão os seus preceitos, para nunca nos esquecermos delles. Pereira."
+    },
+    "fn6_3": {
+      "rotulo": "<em>(c) Como o tentaste no lugar da tentação.</em>",
+      "texto": "Isto he, naquella Estação do deserto, onde os Israelitas tentárão o Senhor, murmurando de Moysés, e pedindo agua com impaciencia. Moysés ferio com a vara o rochedo d’Horeb, e fel-la sahir delle: e poz a este lugar o nome de <em>Tentação</em>. Exodo XVII. 7. Pereira."
+    }
+  }
+}

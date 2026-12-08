@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-02.pdf",
+      "paginas": [
+        179,
+        181
+      ],
+      "sha256": "f13458ab608159cda4947bc31c77505c5aeaf2c3a6594516b953d3376c5c858b"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Põe todo o cuidado em observar"
+  },
+  "ultimo": {
+    "versiculo": 20,
+    "trecho": "à voz do Senhor vosso Deus."
+  },
+  "recorte_sha256": "2175778f3583782323b7e176d2e57385a0a448187cc0270488db8d5f0af1994b",
+  "observacao": "A página 179 também contém o fim do capítulo 7.",
+  "ocr_sha256": "3d678508aa8448768a33dbab060392bbd33004f7de09c75d5fd19e3c17c477b6"
+}

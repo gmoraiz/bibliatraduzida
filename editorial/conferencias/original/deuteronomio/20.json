@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-03.pdf",
+      "paginas": [
+        394,
+        399
+      ],
+      "sha256": "288ab6a68f48276d62d5eb3824a601e5726f19dc8a43e9ac36f41aeb547470b2"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Se sahindo tu a fazer guerra"
+  },
+  "ultimo": {
+    "versiculo": 20,
+    "trecho": "a Cidade, que se defende contra ti."
+  },
+  "recorte_sha256": "61251a8e2dd95fc529ab0da4b8e502d19b48d2323af1bbe133cc8cf29ec94d47",
+  "observacao": "As páginas impressas 376 e 381 também contêm trechos dos capítulos vizinhos.",
+  "ocr_sha256": "58183f1b7d3407188b558655a50e55af8cb8cb1e32431da33c35d0fd3a7b98ae"
+}

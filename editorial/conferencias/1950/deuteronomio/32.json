@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-02.pdf",
+      "paginas": [
+        259,
+        265
+      ],
+      "sha256": "f13458ab608159cda4947bc31c77505c5aeaf2c3a6594516b953d3376c5c858b"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Ouvi, céus, o que vou a dizer"
+  },
+  "ultimo": {
+    "versiculo": 52,
+    "trecho": "e não entrarás nela."
+  },
+  "recorte_sha256": "c8b0ab2b6806454fb900e0d5829a6b551bfb1e61bb546e5f040602cb5933927c",
+  "observacao": "A página 259 também contém o fim do capítulo 31. A página 265 também contém o início do capítulo 33.",
+  "ocr_sha256": "a5eaedcab236fdb3a2da167307a23bb0e2bb4a6f4856e6eeddb9622f1474eb2e"
+}

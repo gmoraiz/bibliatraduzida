@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-02.pdf",
+      "paginas": [
+        182,
+        185
+      ],
+      "sha256": "f13458ab608159cda4947bc31c77505c5aeaf2c3a6594516b953d3376c5c858b"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Ouve, ó Israel: Tu passarás hoje"
+  },
+  "ultimo": {
+    "versiculo": 29,
+    "trecho": "com o teu braço estendido."
+  },
+  "recorte_sha256": "23d1aa144a72df3b129b0f1e52217687c98f388548ea5ebc508247313be9f0fd",
+  "observacao": "A página 185 também contém o início do capítulo 10.",
+  "ocr_sha256": "555af2e9bfd6c84c1207d385a4106f5e9ae07d755577a4ec3abf81b243ed2e27"
+}

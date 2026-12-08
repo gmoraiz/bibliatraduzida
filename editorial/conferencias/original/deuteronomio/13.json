@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-03.pdf",
+      "paginas": [
+        356,
+        360
+      ],
+      "sha256": "288ab6a68f48276d62d5eb3824a601e5726f19dc8a43e9ac36f41aeb547470b2"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Se se levantar no meio de ti hum Profeta"
+  },
+  "ultimo": {
+    "versiculo": 18,
+    "trecho": "aos olhos do Senhor teu Deos."
+  },
+  "recorte_sha256": "dcc4145d8ff79531527a2807f075d8185fa303bea02a7c8ab2a38af0f9e3156b",
+  "observacao": "A página impressa 338 também contém o fim do capítulo 12. O capítulo 14 começa na página seguinte à impressa 342. A página impressa 340 traz o número 10 entre 11 e 13.",
+  "ocr_sha256": "c91024ac919e7825296b66c4937810ecdbff509911c72717673d33c04394b387"
+}

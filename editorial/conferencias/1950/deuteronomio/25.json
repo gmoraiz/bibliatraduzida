@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-02.pdf",
+      "paginas": [
+        232,
+        234
+      ],
+      "sha256": "f13458ab608159cda4947bc31c77505c5aeaf2c3a6594516b953d3376c5c858b"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Se se mover pleito entre alguns"
+  },
+  "ultimo": {
+    "versiculo": 19,
+    "trecho": "Olha, não te esqueças disto."
+  },
+  "recorte_sha256": "ac7e9f1cabd5022b979490971745aba1f1464abb676ef53954c5db96197bc4c6",
+  "observacao": "A página 232 também contém o fim do capítulo 24. A página 234 também contém o início do capítulo 26.",
+  "ocr_sha256": "967a6d9ceafa9e301558ee6ad824c773752e27da21119344dc12bc6ab9109009"
+}

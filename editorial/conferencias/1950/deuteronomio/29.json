@@ -1,0 +1,22 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-02.pdf",
+      "paginas": [
+        248,
+        251
+      ],
+      "sha256": "f13458ab608159cda4947bc31c77505c5aeaf2c3a6594516b953d3376c5c858b"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Estas são as palavras do concêrto"
+  },
+  "ultimo": {
+    "versiculo": 29,
+    "trecho": "tôdas as palavras desta lei."
+  },
+  "recorte_sha256": "3b50db053c693041752e894c421efbc44b9b09d2a808847e4242918a60fa01f8",
+  "ocr_sha256": "ce7e874f241a3c2b41e45c723e8175c794f90d0331a1aaa9115beee86ad33b2d"
+}

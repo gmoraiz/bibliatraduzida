@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-03.pdf",
+      "paginas": [
+        328,
+        334
+      ],
+      "sha256": "288ab6a68f48276d62d5eb3824a601e5726f19dc8a43e9ac36f41aeb547470b2"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Ouve, ó Israel:"
+  },
+  "ultimo": {
+    "versiculo": 29,
+    "trecho": "da força do teu braço."
+  },
+  "recorte_sha256": "12bf7b52d11fb80e3b4900d86b391c87e5d04bf71010650060785dc49354a0a3",
+  "observacao": "Na página impressa 315 o número 24 ocorre duas vezes. O capítulo seguinte começa na página física 335.",
+  "ocr_sha256": "55abeef56aa3a4d7d6fe9b1b468345cfa416782aa4322a9846d77770b03e3120"
+}

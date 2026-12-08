@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-03.pdf",
+      "paginas": [
+        287,
+        293
+      ],
+      "sha256": "288ab6a68f48276d62d5eb3824a601e5726f19dc8a43e9ac36f41aeb547470b2"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Tendo pois tomado outro caminho"
+  },
+  "ultimo": {
+    "versiculo": 29,
+    "trecho": "defronte do Templo de Fogor."
+  },
+  "recorte_sha256": "63317ed49d444849ff53e8380eccdb6b2a89ce0f91bb62beb1e662c92ea2fc6c",
+  "observacao": "A página física 293, impressa 275, contém também o princípio do capítulo IV.",
+  "ocr_sha256": "48e91c6347dd00550568ccd313a333d2c9a4b4dc83253a04136ce03438492bb9"
+}

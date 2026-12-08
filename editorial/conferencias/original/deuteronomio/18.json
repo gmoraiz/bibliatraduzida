@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-03.pdf",
+      "paginas": [
+        385,
+        390
+      ],
+      "sha256": "288ab6a68f48276d62d5eb3824a601e5726f19dc8a43e9ac36f41aeb547470b2"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Os Sacerdotes, e os Levitas"
+  },
+  "ultimo": {
+    "versiculo": 22,
+    "trecho": "e assim não o temerás."
+  },
+  "recorte_sha256": "a24f13e3c13918a21af7700d889f87e2c80a42d6ff5040bf96093f6f1441dd35",
+  "observacao": "As páginas impressas 367 e 372 também contêm trechos dos capítulos vizinhos.",
+  "ocr_sha256": "987e923637b667ae5c426f2ccffabe0bce153c2b5222030dde8ea7f46dc9feb7"
+}

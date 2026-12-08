@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-03.pdf",
+      "paginas": [
+        404,
+        411
+      ],
+      "sha256": "288ab6a68f48276d62d5eb3824a601e5726f19dc8a43e9ac36f41aeb547470b2"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Quando vires extraviados o boi"
+  },
+  "ultimo": {
+    "versiculo": 30,
+    "trecho": "o que o pejo manda estar occulto."
+  },
+  "recorte_sha256": "973047d69206e602f73874df69fc6c9953874cd2982d05ec25587b6601159947",
+  "observacao": "O versículo 30 termina no alto da página impressa 393.",
+  "ocr_sha256": "7130effac53fc9d61dca3c26569c34a8304f55611b4f3f0f95861713e31b4cfd"
+}

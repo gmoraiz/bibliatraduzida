@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-03.pdf",
+      "paginas": [
+        411,
+        416
+      ],
+      "sha256": "288ab6a68f48276d62d5eb3824a601e5726f19dc8a43e9ac36f41aeb547470b2"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Não entrará na Assembléa do Senhor o eunuco"
+  },
+  "ultimo": {
+    "versiculo": 25,
+    "trecho": "mas não segal-las com fouce."
+  },
+  "recorte_sha256": "6fd08c6d53547886f7c89d0a11a121419a1341b7bf82a9e17935389f7d151f5b",
+  "observacao": "O capítulo XXIV começa na página seguinte, impressa 399.",
+  "ocr_sha256": "2ed8ff31fe64c7c3f1d949ac204674a34d8e7f5ef5ce7468d3269e054af6634c"
+}

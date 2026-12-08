@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-02.pdf",
+      "paginas": [
+        173,
+        175
+      ],
+      "sha256": "f13458ab608159cda4947bc31c77505c5aeaf2c3a6594516b953d3376c5c858b"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Êstes são os preceitos"
+  },
+  "ultimo": {
+    "versiculo": 25,
+    "trecho": "como êle no-lo mandou."
+  },
+  "recorte_sha256": "55d5390917fa177a628b6c174f18592422d1763408c4e16254c3b813a79be948",
+  "observacao": "A página 175 também contém o início do capítulo 7.",
+  "ocr_sha256": "2357ba7cd6c0944ae40bbe4db1d7b9470c2c7d2262bb2ad30b681681e7c4e28a"
+}

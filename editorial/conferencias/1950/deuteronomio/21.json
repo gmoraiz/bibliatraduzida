@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-02.pdf",
+      "paginas": [
+        220,
+        223
+      ],
+      "sha256": "f13458ab608159cda4947bc31c77505c5aeaf2c3a6594516b953d3376c5c858b"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Quando no país, que o Senhor"
+  },
+  "ultimo": {
+    "versiculo": 23,
+    "trecho": "te der em possessão. (4)"
+  },
+  "recorte_sha256": "495c1d05b9f37cfd74288921de29cbf8836cf1ae1a22af9c9ac79687363752e8",
+  "observacao": "A página 220 também contém o fim do capítulo 20. A página 223 também contém o início do capítulo 22.",
+  "ocr_sha256": "cebcf85f9aaf9ef633e913ff34019202044dc5d8a16c08eb0036b7b6a6d75442"
+}

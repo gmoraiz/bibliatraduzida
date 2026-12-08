@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-03.pdf",
+      "paginas": [
+        390,
+        394
+      ],
+      "sha256": "288ab6a68f48276d62d5eb3824a601e5726f19dc8a43e9ac36f41aeb547470b2"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Quando o Senhor teu Deos tiver exterminado os Póvos"
+  },
+  "ultimo": {
+    "versiculo": 21,
+    "trecho": "mão por mão, pé por pé."
+  },
+  "recorte_sha256": "62d93c6491d5f6007b5e956db4c1b41817948a3d14bea7328e94885bdd7eabfe",
+  "observacao": "As páginas impressas 372 e 376 também contêm trechos dos capítulos vizinhos.",
+  "ocr_sha256": "99450d03b0df75c7aaf2390a11a27a12ce94d008dcdad37c67d484d83c96728f"
+}

@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-03.pdf",
+      "paginas": [
+        454,
+        458
+      ],
+      "sha256": "288ab6a68f48276d62d5eb3824a601e5726f19dc8a43e9ac36f41aeb547470b2"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Quando pois vierem sobre ti todas estas cousas"
+  },
+  "ultimo": {
+    "versiculo": 20,
+    "trecho": "que lha havia de dar."
+  },
+  "recorte_sha256": "aa44b8615cae36c164195e70332c27e39594782bd41c284157679344a8016431",
+  "observacao": "O capítulo XXXI começa na página seguinte, impressa 441.",
+  "ocr_sha256": "b60678f7adeb7d85fde421b31f709263ecbc386633900e7671604710961714ca"
+}

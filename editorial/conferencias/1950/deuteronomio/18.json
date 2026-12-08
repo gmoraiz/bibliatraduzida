@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-02.pdf",
+      "paginas": [
+        210,
+        214
+      ],
+      "sha256": "f13458ab608159cda4947bc31c77505c5aeaf2c3a6594516b953d3376c5c858b"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Os sacerdotes e os levitas"
+  },
+  "ultimo": {
+    "versiculo": 22,
+    "trecho": "E por isso não o temerás."
+  },
+  "recorte_sha256": "a81fe428456ddacb9b7ab72ccd60fdef530fe5193bffccc404f169644afdee2b",
+  "observacao": "A página 210 também contém o fim do capítulo 17.",
+  "ocr_sha256": "d3e0856ef22791084d3cfb228eeba914da7277bbfb7d78f0bdd4fede64a38461"
+}

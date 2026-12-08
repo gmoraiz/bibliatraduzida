@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-03.pdf",
+      "paginas": [
+        484,
+        486
+      ],
+      "sha256": "288ab6a68f48276d62d5eb3824a601e5726f19dc8a43e9ac36f41aeb547470b2"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Subio pois Moysés da campina de Moab"
+  },
+  "ultimo": {
+    "versiculo": 12,
+    "trecho": "fez diante de todo o Israel."
+  },
+  "recorte_sha256": "3b2ce1d3ae3307a245aad8223a39d92bcb7408d59a01278780822f29c749af08",
+  "observacao": "O texto termina com FIM na página impressa 468. As seis folhas digitalizadas subsequentes correspondem a páginas em branco e à capa do tomo.",
+  "ocr_sha256": "3e51f2b37a85f9753091a5f71eb0a6dd86541f59ce421cb1602890749aa76be7"
+}

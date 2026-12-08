@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-03.pdf",
+      "paginas": [
+        304,
+        310
+      ],
+      "sha256": "288ab6a68f48276d62d5eb3824a601e5726f19dc8a43e9ac36f41aeb547470b2"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Moysés pois, tendo feito vir todo o Israel"
+  },
+  "ultimo": {
+    "versiculo": 33,
+    "trecho": "no paiz, que ides a possuir."
+  },
+  "recorte_sha256": "930c4acdf7fc48a3a640c7cecfb4896a8626426a20a022aad1fb339ca323cbeb",
+  "observacao": "O rodapé (e) continua na página 310.",
+  "ocr_sha256": "e2d43b4c7ca621f1a5e045bcfa4c27a981e6047ec6e7fd43e5a8eda1d3a68043"
+}

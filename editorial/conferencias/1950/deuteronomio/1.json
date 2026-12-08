@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-02.pdf",
+      "paginas": [
+        149,
+        154
+      ],
+      "sha256": "f13458ab608159cda4947bc31c77505c5aeaf2c3a6594516b953d3376c5c858b"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Estas são as palavras, que Moisés"
+  },
+  "ultimo": {
+    "versiculo": 46,
+    "trecho": "muito tempo em Cadesbarne."
+  },
+  "recorte_sha256": "b63d8c3c15a7ffd73847b7c3bbe8f4347c3b344767a9c653aa9cbfb3076c1ecf",
+  "observacao": "A página 154 também contém o início do capítulo 2.",
+  "ocr_sha256": "842d425ca67971e8fefef68b78a9efa9bc00104c4bb408b4bcb6bc664431513b"
+}

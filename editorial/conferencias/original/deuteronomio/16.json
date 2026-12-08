@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-03.pdf",
+      "paginas": [
+        372,
+        377
+      ],
+      "sha256": "288ab6a68f48276d62d5eb3824a601e5726f19dc8a43e9ac36f41aeb547470b2"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Observa o mez dos frutos novos"
+  },
+  "ultimo": {
+    "versiculo": 22,
+    "trecho": "cousas que o Senhor teu Deos aborrece."
+  },
+  "recorte_sha256": "31d2d4a5a4eed1d9f58a9819db23d9bcf8883f48da2199279e7714805fc277b9",
+  "observacao": "As páginas impressas 354 e 359 também contêm trechos dos capítulos vizinhos.",
+  "ocr_sha256": "9ccc1367868f29ff765335042d5622392f9425e894363c07d97dd830bb097d24"
+}

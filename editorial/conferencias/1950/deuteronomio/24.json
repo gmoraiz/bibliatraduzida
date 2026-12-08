@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-02.pdf",
+      "paginas": [
+        229,
+        232
+      ],
+      "sha256": "f13458ab608159cda4947bc31c77505c5aeaf2c3a6594516b953d3376c5c858b"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Se um homem tomar uma mulher"
+  },
+  "ultimo": {
+    "versiculo": 22,
+    "trecho": "por isso te mando que faças isto."
+  },
+  "recorte_sha256": "4a5abc18067bb397a34c0c971b0669551335b5ee49b5a5107031c8dcfc0447d2",
+  "observacao": "A página 229 também contém o fim do capítulo 23. A página 232 também contém o início do capítulo 25.",
+  "ocr_sha256": "9bb855a5a46357fd18ae667e6700193736a6f037c18a13bf6a465ce596097716"
+}

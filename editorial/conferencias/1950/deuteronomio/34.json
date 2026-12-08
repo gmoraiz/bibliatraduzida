@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-02.pdf",
+      "paginas": [
+        269,
+        271
+      ],
+      "sha256": "f13458ab608159cda4947bc31c77505c5aeaf2c3a6594516b953d3376c5c858b"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Subiu pois Moisés da campina de Moab"
+  },
+  "ultimo": {
+    "versiculo": 12,
+    "trecho": "à vista de todo o Israel."
+  },
+  "recorte_sha256": "27cdb9c4fbba7b3c5fe75be87b4ea6fdbd5fb1c6fcc6fd34aa6d450ee7c8e25b",
+  "observacao": "A página 269 também contém o fim do capítulo 33.",
+  "ocr_sha256": "67e87727b51a15c68bc76a9dd8a5103f21cec19160025bbbfdcab3e660764034"
+}

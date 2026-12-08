@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-03.pdf",
+      "paginas": [
+        341,
+        348
+      ],
+      "sha256": "288ab6a68f48276d62d5eb3824a601e5726f19dc8a43e9ac36f41aeb547470b2"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Ama pois ao Senhor teu Deos"
+  },
+  "ultimo": {
+    "versiculo": 32,
+    "trecho": "que eu vos porei hoje á vista."
+  },
+  "recorte_sha256": "f40732a176702bfcdb0f8d68849fed0248eea32569fbe29b5434cbf68f49c4e7",
+  "observacao": "As duas páginas extremas são compartilhadas com os capítulos vizinhos. A nota na página impressa 330 pertence ao capítulo XII.",
+  "ocr_sha256": "d795513248a2ce082d1a65f6624a3d179b2976e7d535ee6bd05fd46f65ea128e"
+}

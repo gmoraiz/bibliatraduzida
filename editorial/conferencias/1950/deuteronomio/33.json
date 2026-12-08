@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-02.pdf",
+      "paginas": [
+        265,
+        269
+      ],
+      "sha256": "f13458ab608159cda4947bc31c77505c5aeaf2c3a6594516b953d3376c5c858b"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Esta é a bênção, que deu Moisés"
+  },
+  "ultimo": {
+    "versiculo": 29,
+    "trecho": "o pé no pescoço."
+  },
+  "recorte_sha256": "bfbe48cce176b5720e93acb78f8f3a48b79cfd3a382992dc33a4a9e0f41cf395",
+  "observacao": "A página 265 também contém o fim do capítulo 32. A página 269 também contém o início do capítulo 34.",
+  "ocr_sha256": "0a04738f958197962c0e7a492c982c15196e7ecebd6778038bb0dd73f75e91e2"
+}

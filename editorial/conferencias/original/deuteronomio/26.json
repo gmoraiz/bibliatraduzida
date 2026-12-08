@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-03.pdf",
+      "paginas": [
+        426,
+        430
+      ],
+      "sha256": "288ab6a68f48276d62d5eb3824a601e5726f19dc8a43e9ac36f41aeb547470b2"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Depois que tu tiveres entrado na terra"
+  },
+  "ultimo": {
+    "versiculo": 19,
+    "trecho": "como elle te disse."
+  },
+  "recorte_sha256": "3d45fc8c98b107a69ae0ff53c6a9e7f43913b255f4ebbc79ddb72c9a2337a670",
+  "observacao": "O capítulo seguinte começa em nova página.",
+  "ocr_sha256": "62805d29622b24a15ab395f24074b6912983dbdddda2e1c6d9127d0744156157"
+}

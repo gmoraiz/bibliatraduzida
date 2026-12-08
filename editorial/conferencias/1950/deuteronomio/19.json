@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-02.pdf",
+      "paginas": [
+        215,
+        217
+      ],
+      "sha256": "f13458ab608159cda4947bc31c77505c5aeaf2c3a6594516b953d3376c5c858b"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Quando o Senhor teu Deus tiver exterminado"
+  },
+  "ultimo": {
+    "versiculo": 21,
+    "trecho": "mão por mão, pé por pé."
+  },
+  "recorte_sha256": "fe05f0eb4d5553d4847439345281ff251211f09d5425546cc1f21fe65839e0f8",
+  "observacao": "A página 217 também contém o início do capítulo 20.",
+  "ocr_sha256": "eb2cbb2be8e5620a574b99739d5640d0b8bf965ec42e34dcee6ce53596766b69"
+}

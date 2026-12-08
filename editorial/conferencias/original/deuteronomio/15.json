@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-03.pdf",
+      "paginas": [
+        366,
+        372
+      ],
+      "sha256": "288ab6a68f48276d62d5eb3824a601e5726f19dc8a43e9ac36f41aeb547470b2"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "O Setimo anno será o anno da remissão,"
+  },
+  "ultimo": {
+    "versiculo": 23,
+    "trecho": "na terra, como se faz á agua."
+  },
+  "recorte_sha256": "baa2a94b33896bf794ac18816ae9b8d9fe341dfd4bbea91ee4340beb93b2b8e5",
+  "observacao": "As páginas impressas 348 e 354 também contêm trechos dos capítulos vizinhos.",
+  "ocr_sha256": "ca674113f159d6238a4331c2cc9ec2aae2cf2eff1e0f4164870b9168b0faac4b"
+}

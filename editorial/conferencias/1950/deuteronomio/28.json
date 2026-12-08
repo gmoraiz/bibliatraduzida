@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-02.pdf",
+      "paginas": [
+        240,
+        247
+      ],
+      "sha256": "f13458ab608159cda4947bc31c77505c5aeaf2c3a6594516b953d3376c5c858b"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Se tu porém ouvires a voz"
+  },
+  "ultimo": {
+    "versiculo": 68,
+    "trecho": "e não haverá quem vos compre. (9)"
+  },
+  "recorte_sha256": "22f1eec1a334a4866224b161f9adf4b1ae1a3913847385ab4949278d247dbec6",
+  "observacao": "A página 240 também contém o fim do capítulo 27.",
+  "ocr_sha256": "58453e3248eb6b4f3683ff486fba9f1e1095c2e1d2c3529e147434761f0244ee"
+}

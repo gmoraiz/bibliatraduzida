@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-03.pdf",
+      "paginas": [
+        322,
+        327
+      ],
+      "sha256": "288ab6a68f48276d62d5eb3824a601e5726f19dc8a43e9ac36f41aeb547470b2"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Põe todo o cuidado por observares"
+  },
+  "ultimo": {
+    "versiculo": 20,
+    "trecho": "á voz do Senhor vosso Deos."
+  },
+  "recorte_sha256": "1330e5cc968af5e1de837f38d6a222bfb683eee320bc2e5380767c0a304eca3b",
+  "observacao": "O capítulo 9 começa na página física 328, impressa 310.",
+  "ocr_sha256": "5c5ed113e84873db4b61d4457e8abff07cb096f2ff3e47cac5afae6d4856c550"
+}

@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-02.pdf",
+      "paginas": [
+        201,
+        204
+      ],
+      "sha256": "f13458ab608159cda4947bc31c77505c5aeaf2c3a6594516b953d3376c5c858b"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "No sétimo ano farás a remissão,"
+  },
+  "ultimo": {
+    "versiculo": 23,
+    "trecho": "pela terra como água. (4)"
+  },
+  "recorte_sha256": "a0867253ae78006afaa7d54e1284807e661ea0b99e104d274059796a4b45a5da",
+  "observacao": "A página 201 também contém o fim do capítulo 14. A página 204 também contém o início do capítulo 16.",
+  "ocr_sha256": "42217b8020dcad1221e3e70064aa5d1b87a464430ca1229d37fa71377f703d41"
+}

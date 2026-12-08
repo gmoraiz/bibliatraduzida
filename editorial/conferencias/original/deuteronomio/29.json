@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-03.pdf",
+      "paginas": [
+        448,
+        454
+      ],
+      "sha256": "288ab6a68f48276d62d5eb3824a601e5726f19dc8a43e9ac36f41aeb547470b2"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Eis-aqui as palavras do concerto"
+  },
+  "ultimo": {
+    "versiculo": 29,
+    "trecho": "para que guardemos todas as palavras desta Lei."
+  },
+  "recorte_sha256": "304d5480696c2d93fa42e1d98857b16cc68bfb37a28a4a177700f456169a1afd",
+  "observacao": "O capítulo XXX começa na página impressa 436, depois de 29:29.",
+  "ocr_sha256": "e22e9e7d7fcf36cc14e870c7d0dd75209b3666145a52a253eb2336320160ca20"
+}

@@ -1,11 +1,11 @@
 # Levantamento de recortes e OCR por livro
 
-Em 7 de dezembro de 2026, o catálogo e os índices de 1950 previam 1.334 capítulos em 73 livros. A contagem reúne, para cada edição, os PDFs numerados publicados e as cópias locais em `material/extracoes/`, contando cada capítulo uma vez. A última coluna conta as transcrições com versículos em `edicoes/`. Introduções, índices e volumes inteiros ficam fora dos totais. [Catálogo](../src/data/catalog.js) · [Guia dos volumes](../material/README.md)
+Em 8 de dezembro de 2026, o catálogo e os índices de 1950 previam 1.334 capítulos em 73 livros. A contagem reúne, para cada edição, os PDFs numerados publicados e as cópias locais em `material/extracoes/`, contando cada capítulo uma vez. A última coluna conta as transcrições com versículos em `edicoes/`. Introduções, índices e volumes inteiros ficam fora dos totais. [Catálogo](../src/data/catalog.js) · [Guia dos volumes](../material/README.md)
 
 | Edição | PDFs de capítulo presentes | PDFs a recortar | PDFs com OCR a fazer | Capítulos com JSON |
 | --- | ---: | ---: | ---: | ---: |
 | 1950 | 1.334 | 0 | 500 | 834 |
-| Original | 1.334 | 0 | 615 | 719 |
+| Original | 1.334 | 0 | 581 | 753 |
 
 Os 27 livros do Novo Testamento têm 260 capítulos com transcrição e ficha de conferência em cada edição portuguesa. As leituras conjecturais permanecem identificadas nas respectivas fichas e nos cartões de cada livro. [Fichas de 1950](conferencias/1950/) · [Fichas da original](conferencias/original/)
 
@@ -57,7 +57,7 @@ Na original, a liberação é por capítulo. Com o recorte e o OCR integral de 1
 | Êxodo | [Concluído](conferencias/1950/exodo/) | [Concluído](pendencias/original-exodo-livro-ocr.md) |
 | Levítico | [Concluído](conferencias/1950/levitico/) | [Concluído](pendencias/original-levitico-livro-ocr.md) |
 | Números | [Concluído](pendencias/1950-numeros-livro-vinculos-de-notas.md) | [Concluído](pendencias/original-numeros-livro-ocr.md) |
-| Deuteronômio | — | [1–34](pendencias/original-deuteronomio-livro-ocr.md) |
+| Deuteronômio | [Concluído](conferencias/1950/deuteronomio/) | [Concluído](pendencias/original-deuteronomio-livro-ocr.md) |
 | Josué | [1–24](pendencias/ocr-josue-duas-edicoes.md) | [1–24](pendencias/ocr-josue-duas-edicoes.md) |
 | Juízes | [1–21](pendencias/ocr-juizes-duas-edicoes.md) | [1–21](pendencias/ocr-juizes-duas-edicoes.md) |
 | Rute | [1–4](pendencias/ocr-rute-duas-edicoes.md) | [1–4](pendencias/ocr-rute-duas-edicoes.md) |

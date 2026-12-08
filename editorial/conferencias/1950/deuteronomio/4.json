@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-02.pdf",
+      "paginas": [
+        163,
+        169
+      ],
+      "sha256": "f13458ab608159cda4947bc31c77505c5aeaf2c3a6594516b953d3376c5c858b"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "E agora, ó Israel, ouve"
+  },
+  "ultimo": {
+    "versiculo": 49,
+    "trecho": "e até as faldas do monte Fasga."
+  },
+  "recorte_sha256": "1939242ee9e9d5c09156365a92830e1202057036541a710826d02cb12a78e954",
+  "observacao": "A página 169 também contém o início do capítulo 5.",
+  "ocr_sha256": "9818699cd031a97f3a75d57631ad570ca4744d8fd9b715b6a9e26313f0f701a2"
+}

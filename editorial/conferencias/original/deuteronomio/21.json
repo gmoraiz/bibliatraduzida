@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-03.pdf",
+      "paginas": [
+        399,
+        404
+      ],
+      "sha256": "288ab6a68f48276d62d5eb3824a601e5726f19dc8a43e9ac36f41aeb547470b2"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Quando no paiz, que o Senhor teu Deos te dará"
+  },
+  "ultimo": {
+    "versiculo": 23,
+    "trecho": "que o Senhor teu Deos te dará em possessão."
+  },
+  "recorte_sha256": "b23cd72676c9d85a6e9c750dcb3f934e3cd4896cffdfc968c35001a15d3e634b",
+  "observacao": "A nota (b) de 21:23 termina na página impressa 386, antes do capítulo XXII. A página impressa 385 reúne o discurso dos pais no versículo 19 e segue diretamente para o 21, sem imprimir o número 20.",
+  "ocr_sha256": "bd959537ccfa7149092d4813de6eb05e50af2b8d16d79dc326f0a488e7a006a5"
+}

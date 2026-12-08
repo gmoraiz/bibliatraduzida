@@ -1,0 +1,65 @@
+{
+  "num": 34,
+  "sumario": "<em>Morte de Moysés. Sua sepultura desconhecida. Josué lhe succede. Elogio de Moysés.</em>",
+  "versiculos": [
+    {
+      "n": 1,
+      "texto": "Subio pois Moysés da campina de Moab ao monte Nebo, no alto de Fasga, defronte de Jericó. E o Senhor lhe mostrou todo o paiz de Galaad até Dan,",
+      "margem": "Anno antes da Era christã 1451."
+    },
+    {
+      "n": 2,
+      "texto": "todo o Neftali, toda a terra de Efraim, e de Manassés, e todo o paiz de Juda até o mar occidental;"
+    },
+    {
+      "n": 3,
+      "texto": "toda a banda do Meio dia, e toda a extensão do campo de Jericó, <sup data-nota=\"fn34_1\"><em>(a)</em></sup> e a da Cidade das palmeiras até Segor."
+    },
+    {
+      "n": 4,
+      "texto": "E o Senhor lhe disse: Eis-ahi a terra, pela qual jurei a Abrahão, Isaac, e Jacob, dizendo-lhes: Eu a darei á vossa posteridade. Tu a viste com os teus olhos, e não passarás a ella."
+    },
+    {
+      "n": 5,
+      "texto": "<sup data-nota=\"fn34_2\"><em>(b)</em></sup> E morreo alli Moysés, servo do Senhor, na terra de Moab, por mandado do Senhor:"
+    },
+    {
+      "n": 6,
+      "texto": "E o sepultou no valle de Moab, defronte de Fogor: e nenhum homem tem sabido até hoje o lugar, onde elle foi sepultado."
+    },
+    {
+      "n": 7,
+      "texto": "Tinha Moysés cento e vinte annos, quando morreo: nunca a vista se lhe diminuio, nem os dentes se lhe abalárão."
+    },
+    {
+      "n": 8,
+      "texto": "Os filhos d’Israel o chorárão na planice de Moab por trinta dias: e depois finalizou-se o dó dos que o pranteavão."
+    },
+    {
+      "n": 9,
+      "texto": "Josué porém, filho de Nun, foi cheio do espirito de sabedoria, porque Moysés lhe tinha imposto as suas mãos. E os filhos d’Israel lhe obedeçêrão, e fizerão o que o Senhor tinha mandado a Moysés."
+    },
+    {
+      "n": 10,
+      "texto": "Não se levantou mais em Israel Profeta semelhante a Moysés, a quem o Senhor conhecesse face a face:"
+    },
+    {
+      "n": 11,
+      "texto": "nem que tenha feito milagres, e prodigios, como os que o Senhor mandou fazer a Moysés no Egypto nos olhos de Faraó, nos de todos os seus servos, e de todo o seu Reino:"
+    },
+    {
+      "n": 12,
+      "texto": "nem que tenha obrado com tanto poder, feito obras tão grandes, e tão maravilhosas, como as que Moysés fez diante de todo o Israel."
+    }
+  ],
+  "notas": {
+    "fn34_1": {
+      "rotulo": "<em>(a) E a da Cidade das palmeiras, &amp;c.</em>",
+      "texto": "Como a Vulgata diz sem metter conjunção, <em>&amp; latitudinem campi Jericho Civitatis palmarum usque Segor</em>, julgárão alguns, que era huma mesma a Cidade de Jericó, e a das palmeiras: sentimento, que de Carrieres abraçou na sua Versão. Eu suppuz com Calmet que erão duas, e tenho por Cidade das palmeiras a de Engaddi. Pereira."
+    },
+    "fn34_2": {
+      "rotulo": "<em>(b) E morreo alli Moysés, &amp;c.</em>",
+      "texto": "Tudo o que neste Capitulo se diz que se passou depois da morte de Moysés, o incognito da sua sepultura, o nojo, que tomou o Povo, o seu elogio, tudo isto assentão os Modernos com S. Jeronymo, que foi escrito, e accrescentado ou por Josué, ou por Esdras. Porque a opinião de Filo, de José, e de Origenes, que Moysés o escrevêra em sua vida por espirito profetico, he commummente rejeitada dos Interpretes. Pereira."
+    }
+  }
+}

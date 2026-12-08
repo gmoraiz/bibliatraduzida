@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-02.pdf",
+      "paginas": [
+        192,
+        196
+      ],
+      "sha256": "f13458ab608159cda4947bc31c77505c5aeaf2c3a6594516b953d3376c5c858b"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Êstes são os preceitos e juízos"
+  },
+  "ultimo": {
+    "versiculo": 32,
+    "trecho": "sem ajuntar, nem tirar nada."
+  },
+  "recorte_sha256": "ae819be7d61844d361b6a71c878ee16a7711ca958a695424c76c13b4c2c7a91c",
+  "observacao": "A página 192 também contém o fim do capítulo 11. A página 196 também contém o início do capítulo 13.",
+  "ocr_sha256": "ada550b7eff6dda311d1a18cff209ef3f1a3fbad851c4b26dc5931fd38e06aaa"
+}

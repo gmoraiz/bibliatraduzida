@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-03.pdf",
+      "paginas": [
+        459,
+        466
+      ],
+      "sha256": "288ab6a68f48276d62d5eb3824a601e5726f19dc8a43e9ac36f41aeb547470b2"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Foi Moysés pois declarar todas estas cousas"
+  },
+  "ultimo": {
+    "versiculo": 30,
+    "trecho": "ouvindo-o todo o Ajuntamento d’Israel."
+  },
+  "recorte_sha256": "648fb7d1f67225e917910cfd53d2bc399fdcc5c965cb2aeed3e419fe5778687b",
+  "observacao": "A página física 466 traz o número impresso 450. Continua o versículo 28 e contém o fim do capítulo e o início do XXXII.",
+  "ocr_sha256": "7876d5e2ea7229693304186f3c241da67488ee575ee7aa85d5497ae451834681"
+}

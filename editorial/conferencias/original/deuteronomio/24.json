@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-03.pdf",
+      "paginas": [
+        417,
+        422
+      ],
+      "sha256": "288ab6a68f48276d62d5eb3824a601e5726f19dc8a43e9ac36f41aeb547470b2"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Se hum homem tomar huma mulher"
+  },
+  "ultimo": {
+    "versiculo": 22,
+    "trecho": "e por isso te mando que faças isto."
+  },
+  "recorte_sha256": "29b4cdfc77b8d37a7780d7fc068b1456551b87b321c1f037243127cf1f114277",
+  "observacao": "O versículo 22 ocupa o alto da página impressa 404.",
+  "ocr_sha256": "a2473e0566b6bde32a5d9f9003f9ebc7cc0289842e95ab9794f73b3142e72d62"
+}

@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-02.pdf",
+      "paginas": [
+        188,
+        192
+      ],
+      "sha256": "f13458ab608159cda4947bc31c77505c5aeaf2c3a6594516b953d3376c5c858b"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Ama pois ao Senhor teu Deus"
+  },
+  "ultimo": {
+    "versiculo": 32,
+    "trecho": "que eu hoje porei à vossa vista."
+  },
+  "recorte_sha256": "1e814383bf93656e8c48cd78563a1f3a34aa50e6cca2a8ac2523e30b73d9839a",
+  "observacao": "A página 188 também contém o fim do capítulo 10. A página 192 também contém o início do capítulo 12.",
+  "ocr_sha256": "02e49b66321cf318dcb5410fb10a46103ed17c89db0c2e57b5d17706c912bdf5"
+}

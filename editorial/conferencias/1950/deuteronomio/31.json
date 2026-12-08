@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-02.pdf",
+      "paginas": [
+        254,
+        259
+      ],
+      "sha256": "f13458ab608159cda4947bc31c77505c5aeaf2c3a6594516b953d3376c5c858b"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Foi Moisés pois e declarou"
+  },
+  "ultimo": {
+    "versiculo": 30,
+    "trecho": "todo o ajuntamento de Israel."
+  },
+  "recorte_sha256": "c272769f17fc13487aa47a582ca358deace9c6925a74886e801c240cf70a0479",
+  "observacao": "A página 254 também contém o fim do capítulo 30. A página 259 também contém o início do capítulo 32.",
+  "ocr_sha256": "0e3a1823765e878147b9e592b09e6edcafadfeb6c1568046ce8abd1d08a544c4"
+}

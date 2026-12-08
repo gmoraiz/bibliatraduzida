@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-03.pdf",
+      "paginas": [
+        348,
+        356
+      ],
+      "sha256": "288ab6a68f48276d62d5eb3824a601e5726f19dc8a43e9ac36f41aeb547470b2"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Ora eis-aqui os preceitos, e as ordenações"
+  },
+  "ultimo": {
+    "versiculo": 32,
+    "trecho": "sem tirar, nem pôr."
+  },
+  "recorte_sha256": "b46a5e245167fc7bd89c72719fcd495889a106b494e35105fcd84cf6ba27e863",
+  "observacao": "As páginas impressas 330 e 338 são compartilhadas com os capítulos vizinhos. A nota (a) atravessa as páginas 330 e 331.",
+  "ocr_sha256": "ee4cd7c62e17437c4ce9f5e021f55cb9680c6450f390a9937353a266d3798a6c"
+}

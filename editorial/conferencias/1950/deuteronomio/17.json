@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-02.pdf",
+      "paginas": [
+        207,
+        210
+      ],
+      "sha256": "f13458ab608159cda4947bc31c77505c5aeaf2c3a6594516b953d3376c5c858b"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Não imolarás ao Senhor teu Deus"
+  },
+  "ultimo": {
+    "versiculo": 20,
+    "trecho": "êle, e seus filhos. (5)"
+  },
+  "recorte_sha256": "1fce71a98b04983ca8f11898825303735ddc23b413a1e921c62a113586b0c73b",
+  "observacao": "A página 207 também contém o fim do capítulo 16. A página 210 também contém o início do capítulo 18.",
+  "ocr_sha256": "1ffbb2c47d45da8ed1733cf773d1cf4408e8761ee1291b021cd5c0a2b2948130"
+}

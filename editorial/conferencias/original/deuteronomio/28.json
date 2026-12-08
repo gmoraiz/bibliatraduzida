@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-03.pdf",
+      "paginas": [
+        435,
+        447
+      ],
+      "sha256": "288ab6a68f48276d62d5eb3824a601e5726f19dc8a43e9ac36f41aeb547470b2"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Se tu porém ouvires a voz do Senhor teu Deos"
+  },
+  "ultimo": {
+    "versiculo": 68,
+    "trecho": "e não haverá quem vos compre."
+  },
+  "recorte_sha256": "2919c5e55af5511d2f669ab0a53e75b878ea16ec1af89ea587c4de003762d1c4",
+  "observacao": "A nota (e) termina na página impressa 429. O capítulo seguinte começa em nova página.",
+  "ocr_sha256": "d412402b65d273d1095552d2db7461c7dc08826e5224ae7ea482d11c792dc768"
+}

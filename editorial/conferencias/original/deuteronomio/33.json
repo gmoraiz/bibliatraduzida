@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-03.pdf",
+      "paginas": [
+        476,
+        484
+      ],
+      "sha256": "288ab6a68f48276d62d5eb3824a601e5726f19dc8a43e9ac36f41aeb547470b2"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Eis-aqui a benção, que deo Moysés"
+  },
+  "ultimo": {
+    "versiculo": 29,
+    "trecho": "mas tu lhes porás o pé no pescoço."
+  },
+  "recorte_sha256": "c77d97a04b24147f276df02cf41ca99d0267ea38df0accc1dd04fe511f145055",
+  "observacao": "A última página é compartilhada com o capítulo XXXIV.",
+  "ocr_sha256": "ae84be9ef1632a3e96514a2aec46b6484077a47da53657e33c3c107b7458ae6a"
+}

@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-02.pdf",
+      "paginas": [
+        196,
+        199
+      ],
+      "sha256": "f13458ab608159cda4947bc31c77505c5aeaf2c3a6594516b953d3376c5c858b"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Se se levantar no meio de ti"
+  },
+  "ultimo": {
+    "versiculo": 18,
+    "trecho": "aos olhos do Senhor teu Deus."
+  },
+  "recorte_sha256": "cb880dcc975a8fc35a4d33c1f7e5fca372df191bc366060ab9c59788b2ec7662",
+  "observacao": "A página 196 também contém o fim do capítulo 12. A página 199 também contém o início do capítulo 14.",
+  "ocr_sha256": "60947de55ed901363ae844b1ec4391457e49a82a6d02548779a7e152ce7cbd41"
+}

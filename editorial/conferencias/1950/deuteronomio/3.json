@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-02.pdf",
+      "paginas": [
+        159,
+        162
+      ],
+      "sha256": "f13458ab608159cda4947bc31c77505c5aeaf2c3a6594516b953d3376c5c858b"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Tendo pois voltado tomamos o caminho"
+  },
+  "ultimo": {
+    "versiculo": 29,
+    "trecho": "defronte do templo de Fogor."
+  },
+  "recorte_sha256": "e21c7f4bc349177df89e29313fb43a0b620b134e5a47dc32768d88265b70d827",
+  "observacao": "A página 159 também contém o fim do capítulo 2.",
+  "ocr_sha256": "21c5954f2a2958ce8b3cbec9eedd2274d479c8a283e68851d01100cf1d51c5ef"
+}

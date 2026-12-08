@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-03.pdf",
+      "paginas": [
+        431,
+        434
+      ],
+      "sha256": "288ab6a68f48276d62d5eb3824a601e5726f19dc8a43e9ac36f41aeb547470b2"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Outrosi mandou Moysés"
+  },
+  "ultimo": {
+    "versiculo": 26,
+    "trecho": "E todo o Povo responderá: Amen."
+  },
+  "recorte_sha256": "3914ae8b312dc5f6477fdf96ba9c84a0eb2c5f7ac39d351e25fd4489750be412",
+  "observacao": "A página impressa 413 repete 2 entre os versículos 2 e 4.",
+  "ocr_sha256": "6a317fcf11830df628a8d23810ca83bd10bb2401d593c143b5b5f97d3256972d"
+}

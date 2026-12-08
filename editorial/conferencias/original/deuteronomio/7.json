@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-03.pdf",
+      "paginas": [
+        315,
+        321
+      ],
+      "sha256": "288ab6a68f48276d62d5eb3824a601e5726f19dc8a43e9ac36f41aeb547470b2"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Quando o Senhor teu Deos te tiver introduzido"
+  },
+  "ultimo": {
+    "versiculo": 26,
+    "trecho": "porque isto he hum anathema."
+  },
+  "recorte_sha256": "e81a5c5bba378e1f8ecbb54afa763500cd99a1ae0d0c55b51983dcf6ba3a9ba0",
+  "observacao": "O rodapé (b) termina na página impressa 303. O capítulo 8 começa na página seguinte.",
+  "ocr_sha256": "1b574e872822a9a5fe3a08b7c908415709986a62b8322b8e43508a62c4c214f7"
+}

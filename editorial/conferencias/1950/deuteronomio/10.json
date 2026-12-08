@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-02.pdf",
+      "paginas": [
+        185,
+        188
+      ],
+      "sha256": "f13458ab608159cda4947bc31c77505c5aeaf2c3a6594516b953d3376c5c858b"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Naquele tempo me disse o Senhor"
+  },
+  "ultimo": {
+    "versiculo": 22,
+    "trecho": "como as estrêlas do céu."
+  },
+  "recorte_sha256": "e36b36f7ff5ef1f26bd25d6266244b9c5a6adadd97bb0691a2a4d9804bdbe6ae",
+  "observacao": "A página 185 também contém o fim do capítulo 9. A página 188 também contém o início do capítulo 11.",
+  "ocr_sha256": "42b4a10722597eb95433707633959953ede2c1c3bae2738c4bd788acfb1d3a49"
+}

@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-03.pdf",
+      "paginas": [
+        293,
+        304
+      ],
+      "sha256": "288ab6a68f48276d62d5eb3824a601e5726f19dc8a43e9ac36f41aeb547470b2"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Agora, ó Israel, ouve os preceitos"
+  },
+  "ultimo": {
+    "versiculo": 49,
+    "trecho": "e até as faldas do monte Fasga."
+  },
+  "recorte_sha256": "61d2271e0705af9d93b7688dea4c05ebaa22f14a774ac03bb1fd310a2d949e88",
+  "observacao": "A página 304 inclui o rodapé (c) e o início do capítulo 5.",
+  "ocr_sha256": "1eade7f0b7efb8fd0218d4bda6d8770e3f393811f9b07c2e80b9bf97f12c7900"
+}

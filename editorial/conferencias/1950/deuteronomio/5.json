@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-02.pdf",
+      "paginas": [
+        169,
+        172
+      ],
+      "sha256": "f13458ab608159cda4947bc31c77505c5aeaf2c3a6594516b953d3376c5c858b"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Convocou pois Moisés a todo o Israel"
+  },
+  "ultimo": {
+    "versiculo": 33,
+    "trecho": "na terra da vossa possessão."
+  },
+  "recorte_sha256": "0f2c6fafd14baaa60c438daf545591d4ad4cb2a15612140183cca1db8f0faeb0",
+  "observacao": "A página 169 também contém o fim do capítulo 4.",
+  "ocr_sha256": "5c9b8797b33260de8f8b7b0f563e7525f2239b4eb59a8453d13de3e1aac4a293"
+}

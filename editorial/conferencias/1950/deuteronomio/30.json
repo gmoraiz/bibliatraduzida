@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-02.pdf",
+      "paginas": [
+        252,
+        254
+      ],
+      "sha256": "f13458ab608159cda4947bc31c77505c5aeaf2c3a6594516b953d3376c5c858b"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Quando pois vierem sôbre ti"
+  },
+  "ultimo": {
+    "versiculo": 20,
+    "trecho": "que lhes havia de dar."
+  },
+  "recorte_sha256": "73cfe0cef1475a5fd5c7d04b4d7cfeaef23f75385a5e0752caf479a50a058804",
+  "observacao": "A página 254 também contém o início do capítulo 31.",
+  "ocr_sha256": "0c8b86555c60be13114ceb6e085635ebc9d7e1ea4140bf41ff2a14cf1eba1335"
+}

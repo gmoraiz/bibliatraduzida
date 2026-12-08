@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-02.pdf",
+      "paginas": [
+        204,
+        207
+      ],
+      "sha256": "f13458ab608159cda4947bc31c77505c5aeaf2c3a6594516b953d3376c5c858b"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Observa o mês dos frutos novos"
+  },
+  "ultimo": {
+    "versiculo": 22,
+    "trecho": "que o Senhor teu Deus aborrece:"
+  },
+  "recorte_sha256": "4964a753239e147db47a77ebd878153d4ae1736b9eddf948dc93b139413bf14a",
+  "observacao": "A página 204 também contém o fim do capítulo 15. A página 207 também contém o início do capítulo 17.",
+  "ocr_sha256": "ab6d23122d5295a6649612fc6b7d221e12a813fd8727762ab45a236482edca74"
+}

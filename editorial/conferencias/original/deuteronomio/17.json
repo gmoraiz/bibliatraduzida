@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-03.pdf",
+      "paginas": [
+        377,
+        385
+      ],
+      "sha256": "288ab6a68f48276d62d5eb3824a601e5726f19dc8a43e9ac36f41aeb547470b2"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Não immolarás ao Senhor teu Deos ovelha"
+  },
+  "ultimo": {
+    "versiculo": 20,
+    "trecho": "sobre Israel, elle, e seus filhos."
+  },
+  "recorte_sha256": "dec6d33acbdd33ad0ed6425161422c02f52849236ca9c78d09243d12b92a126f",
+  "observacao": "As páginas impressas 359 e 367 também contêm trechos dos capítulos vizinhos.",
+  "ocr_sha256": "e817d6f6a349aa373eeed004d7213f2f5c47f71df331342d40e4cf9809589aff"
+}

@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-02.pdf",
+      "paginas": [
+        217,
+        220
+      ],
+      "sha256": "f13458ab608159cda4947bc31c77505c5aeaf2c3a6594516b953d3376c5c858b"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Se saindo a fazer guerra contra"
+  },
+  "ultimo": {
+    "versiculo": 20,
+    "trecho": "que peleja contra ti."
+  },
+  "recorte_sha256": "fb0442af72cc497ab1f81ae36359570e323b54805bfc0f8efe19437a82df73ad",
+  "observacao": "A página 217 também contém o fim do capítulo 19. A página 220 também contém o início do capítulo 21.",
+  "ocr_sha256": "65385793719194ba170b8275fb30b5aeb07172f41a230c243464c6fdfca937c0"
+}

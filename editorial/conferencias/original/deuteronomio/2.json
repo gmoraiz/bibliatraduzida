@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-03.pdf",
+      "paginas": [
+        279,
+        286
+      ],
+      "sha256": "288ab6a68f48276d62d5eb3824a601e5726f19dc8a43e9ac36f41aeb547470b2"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Partidos dalli, viemos ao deserto"
+  },
+  "ultimo": {
+    "versiculo": 37,
+    "trecho": "nos prohibio que não entrassemos."
+  },
+  "recorte_sha256": "2a0a1ed35cb753ec8d424ed0608599c107d43e3c507d46e2c2dc4591a3dfb724",
+  "observacao": "A página física 279, impressa 261, contém também o final do capítulo I.",
+  "ocr_sha256": "b4b15fce217699680aa52ecffb5acc80d5b3953ae3584f9e52a956b13f6318d6"
+}

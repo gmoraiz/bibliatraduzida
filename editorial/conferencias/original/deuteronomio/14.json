@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-03.pdf",
+      "paginas": [
+        361,
+        366
+      ],
+      "sha256": "288ab6a68f48276d62d5eb3824a601e5726f19dc8a43e9ac36f41aeb547470b2"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Sede filhos do Senhor vosso Deos."
+  },
+  "ultimo": {
+    "versiculo": 29,
+    "trecho": "que tu fizeste com as tuas mãos."
+  },
+  "recorte_sha256": "0619dafed8d18a80239674eedca3bfb2cea49a8a7068e569c281c28e44c9e3b5",
+  "observacao": "O capítulo seguinte começa na página impressa 348, após o versículo 29.",
+  "ocr_sha256": "04e3f8cc95ccdac461773785f880fef6155fd9cd5e421197755fca1adcc0552c"
+}

@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-02.pdf",
+      "paginas": [
+        199,
+        201
+      ],
+      "sha256": "f13458ab608159cda4947bc31c77505c5aeaf2c3a6594516b953d3376c5c858b"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Sêde filhos do Senhor vosso Deus"
+  },
+  "ultimo": {
+    "versiculo": 29,
+    "trecho": "que trabalhares com as tuas mãos."
+  },
+  "recorte_sha256": "b770b2946ac0cc38cfc1f682d0aea04eeb9795cb0581832352c6b2b886e14289",
+  "observacao": "A página 199 também contém o fim do capítulo 13. A página 201 também contém o início do capítulo 15.",
+  "ocr_sha256": "be19ac5fc96663f3ca11aa68b42e9fcd757a5d481e3786a02fcf5ef531ad12b1"
+}
