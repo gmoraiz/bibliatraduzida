@@ -1,0 +1,22 @@
+{
+  "fontes": [
+    {
+      "volume": "at-13.pdf",
+      "paginas": [
+        127,
+        134
+      ],
+      "sha256": "32e120be0d0c86d90ec67afa1efac582b7d4b44e2e5c21ff5851e6e6450b4033"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "(a) E Sahirá huma vara do tronco"
+  },
+  "ultimo": {
+    "versiculo": 16,
+    "trecho": "em que sahio da Terra do Egypto."
+  },
+  "recorte_sha256": "daa5a8002c04769bd03c79bf335f3b90f6c62dd4d7a24d0d387ac0a3977142ce",
+  "observacao": "Páginas impressas 89–96. O recorte antigo terminava a meio da palavra «resto» em 11:16. A página 96 completa o versículo e também abre Is 12."
+}

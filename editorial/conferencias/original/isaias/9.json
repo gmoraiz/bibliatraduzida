@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-13.pdf",
+      "paginas": [
+        108,
+        116
+      ],
+      "sha256": "32e120be0d0c86d90ec67afa1efac582b7d4b44e2e5c21ff5851e6e6450b4033"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "(a) No primeiro tempo foi levemente combatida"
+  },
+  "ultimo": {
+    "versiculo": 21,
+    "trecho": "mas ainda está alçada a sua mão."
+  },
+  "recorte_sha256": "aed170f2f71fcaab823dcc8e03228bbaef481c1a45c72764c21ae5cf16b55cdb",
+  "observacao": "Páginas impressas 70–78. O final de Is 9 e o início de Is 10 partilham a página 78.",
+  "ocr_sha256": "9c3b1fc458aaf2874e59b85e57611f8ddb1b2da6a0e68b108af02f848396cd81"
+}

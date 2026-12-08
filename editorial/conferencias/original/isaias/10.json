@@ -1,0 +1,22 @@
+{
+  "fontes": [
+    {
+      "volume": "at-13.pdf",
+      "paginas": [
+        116,
+        126
+      ],
+      "sha256": "32e120be0d0c86d90ec67afa1efac582b7d4b44e2e5c21ff5851e6e6450b4033"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Ai dos que estabelecem leis iniquas"
+  },
+  "ultimo": {
+    "versiculo": 34,
+    "trecho": "e o Libano cahirá com os seus altos."
+  },
+  "recorte_sha256": "d7f0f0c28217d5cb4ccbe4a2dcbd7f9526f8ad00e62c0c3d097150e2a8249a6e",
+  "observacao": "Páginas impressas 78–88. Na página 88 terminam 10:34 e as notas (bb), (cc) e (dd)."
+}
