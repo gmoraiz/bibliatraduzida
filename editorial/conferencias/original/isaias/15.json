@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-13.pdf",
+      "paginas": [
+        152,
+        155
+      ],
+      "sha256": "32e120be0d0c86d90ec67afa1efac582b7d4b44e2e5c21ff5851e6e6450b4033"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "(a) Pezo de Moab."
+  },
+  "ultimo": {
+    "versiculo": 9,
+    "trecho": "e contra as reliquias da terra."
+  },
+  "recorte_sha256": "20a95948bb4c384c7e0bfb3684ed28b598585d11eb6216fb53d5e7fc7e68e49d",
+  "observacao": "Páginas impressas 114–117. O recorte antigo parava em 15:8. A p. 117 completa esse versículo e contém 15:9, a nota (l) e a abertura de Is 16.",
+  "ocr_sha256": "acbcdb5624e6793976875c036469d577d9ba90048e57aedfc774aafdea4711c6"
+}

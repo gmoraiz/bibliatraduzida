@@ -1,0 +1,22 @@
+{
+  "fontes": [
+    {
+      "volume": "at-13.pdf",
+      "paginas": [
+        155,
+        160
+      ],
+      "sha256": "32e120be0d0c86d90ec67afa1efac582b7d4b44e2e5c21ff5851e6e6450b4033"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Envia, Senhor, o Cordeiro"
+  },
+  "ultimo": {
+    "versiculo": 14,
+    "trecho": "de nenhum modo grande."
+  },
+  "recorte_sha256": "93e132df2e4ca795ff4f96313518717cfc6d11b34aca787c8ea86590ca04db2c",
+  "observacao": "Páginas impressas 117–122. A p. 117 partilha o final de Is 15. A p. 122 contém o final de 16:14, a conclusão da nota de Calmet e a abertura de Is 17."
+}

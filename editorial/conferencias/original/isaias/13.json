@@ -1,0 +1,22 @@
+{
+  "fontes": [
+    {
+      "volume": "at-13.pdf",
+      "paginas": [
+        136,
+        142
+      ],
+      "sha256": "32e120be0d0c86d90ec67afa1efac582b7d4b44e2e5c21ff5851e6e6450b4033"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "(a) Pezo de Babylonia"
+  },
+  "ultimo": {
+    "versiculo": 22,
+    "trecho": "nos templos do deleite."
+  },
+  "recorte_sha256": "785e601062b10b8cd77b705918603012770c8c548aafabfa8d02f8fa9cd46fd1",
+  "observacao": "Páginas impressas 98–104. A p. 104 termina Is 13 com as notas (o) e (p) e abre Is 14."
+}

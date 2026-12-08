@@ -1,0 +1,22 @@
+{
+  "fontes": [
+    {
+      "volume": "at-13.pdf",
+      "paginas": [
+        142,
+        151
+      ],
+      "sha256": "32e120be0d0c86d90ec67afa1efac582b7d4b44e2e5c21ff5851e6e6450b4033"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "(a) O Seu tempo está proximo a vir"
+  },
+  "ultimo": {
+    "versiculo": 32,
+    "trecho": "os pobres do seu Povo."
+  },
+  "recorte_sha256": "619491b52e0f3e40b4081dbdf692cf877a8e0ba193fc23a451acfc7cff662925",
+  "observacao": "Páginas impressas 104–113. O rodapé (x) termina na p. 113."
+}

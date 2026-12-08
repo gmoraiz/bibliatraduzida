@@ -1,0 +1,22 @@
+{
+  "fontes": [
+    {
+      "volume": "at-13.pdf",
+      "paginas": [
+        193,
+        200
+      ],
+      "sha256": "32e120be0d0c86d90ec67afa1efac582b7d4b44e2e5c21ff5851e6e6450b4033"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "(a) Pezo do Valle da Visão."
+  },
+  "ultimo": {
+    "versiculo": 25,
+    "trecho": "porque o Senhor fallou."
+  },
+  "recorte_sha256": "921347928e95bc89e7bbf7145daafba7167c615ede4e4eaf0faa788a7b13f51f",
+  "observacao": "Páginas impressas 155–162. O sinal (a) precede o número do primeiro versículo. A p. 162 conclui a nota (q) antes do título de Is 23."
+}

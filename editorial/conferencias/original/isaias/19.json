@@ -1,0 +1,22 @@
+{
+  "fontes": [
+    {
+      "volume": "at-13.pdf",
+      "paginas": [
+        173,
+        183
+      ],
+      "sha256": "32e120be0d0c86d90ec67afa1efac582b7d4b44e2e5c21ff5851e6e6450b4033"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Pezo do Egypto."
+  },
+  "ultimo": {
+    "versiculo": 25,
+    "trecho": "porém a minha herança he Israel."
+  },
+  "recorte_sha256": "0c7b19c6bb1ca2db0ed729761417fe5e4f4117f82b6e65cf8aabfbf51fd5fff6",
+  "observacao": "Páginas impressas 135–145. A p. 145 termina as notas (aa) e (bb) antes de abrir Is 20."
+}

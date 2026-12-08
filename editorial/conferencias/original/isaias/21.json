@@ -1,0 +1,22 @@
+{
+  "fontes": [
+    {
+      "volume": "at-13.pdf",
+      "paginas": [
+        187,
+        192
+      ],
+      "sha256": "32e120be0d0c86d90ec67afa1efac582b7d4b44e2e5c21ff5851e6e6450b4033"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "(a) Pezo do deserto do mar."
+  },
+  "ultimo": {
+    "versiculo": 17,
+    "trecho": "porque o Senhor Deos d’Israel (r) fallou."
+  },
+  "recorte_sha256": "853ce0737413a3671faa7690a263fb93a285419fb608915b02c00d95a80b6e4c",
+  "observacao": "Páginas impressas 149–154. O sinal (a) precede o número do primeiro versículo. A p. 154 encerra os rodapés (q) e (r)."
+}

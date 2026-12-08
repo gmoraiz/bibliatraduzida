@@ -29,7 +29,7 @@ A tabela registra as páginas físicas do volume e os rodapés impressos dos cap
 | 12 | [VII, 5](../conferencias/1950/isaias/12.json) · 6 versículos, 1 rodapé | [XIII, 134–135](../conferencias/original/isaias/12.json) · 6 versículos, 6 rodapés |
 | 13 | [VII, 6–9](../conferencias/1950/isaias/13.json) · 22 versículos, 8 rodapés | Pendente |
 | 14 | [VII, 10–13](../conferencias/1950/isaias/14.json) · 32 versículos, 6 rodapés | Pendente |
-| 15 | [VII, 14–15](../conferencias/1950/isaias/15.json) · 9 versículos, 4 rodapés | Pendente |
+| 15 | [VII, 14–15](../conferencias/1950/isaias/15.json) · 9 versículos, 4 rodapés | [XIII, 152–155](../conferencias/original/isaias/15.json) · 9 versículos, 10 rodapés |
 | 16 | [VII, 16–18](../conferencias/1950/isaias/16.json) · 14 versículos, 6 rodapés | Pendente |
 | 17 | [VII, 18–20](../conferencias/1950/isaias/17.json) · 14 versículos, 5 rodapés | [XIII, 160–164](../conferencias/original/isaias/17.json) · 14 versículos, 12 rodapés |
 | 18 | [VII, 20–23](../conferencias/1950/isaias/18.json) · 7 versículos, 4 rodapés | Pendente |
@@ -38,14 +38,18 @@ A tabela registra as páginas físicas do volume e os rodapés impressos dos cap
 | 21 | [VII, 31–35](../conferencias/1950/isaias/21.json) · 17 versículos, 11 rodapés | Pendente |
 | 22 | [VII, 35–39](../conferencias/1950/isaias/22.json) · 25 versículos, 8 rodapés | Pendente |
 | 23 | [VII, 39–42](../conferencias/1950/isaias/23.json) · 18 versículos, 6 rodapés | Pendente |
+| 24 | [VII, 42–46](../conferencias/1950/isaias/24.json) · 23 versículos, 9 rodapés | Pendente |
+| 25 | [VII, 47–49](../conferencias/1950/isaias/25.json) · 12 versículos, 7 rodapés | Pendente |
 
-Em 1950, faltam os capítulos 24–66. Na original, faltam os capítulos 13–16, 18–19, 21–66 e a prefação do tomo XIII. O cotejo da original começa após o aceite integral do capítulo correspondente de 1950. [Volume VI](../../material/biblia-figueiredo-1950/volume-06.pdf) · [Volume VII](../../material/biblia-figueiredo-1950/volume-07.pdf) · [Tomo XIII](../../material/biblia-figueiredo-original/at-13.pdf)
+Em 1950, faltam os capítulos 26–66. Na original, faltam os capítulos 13–14, 16, 18–19, 21–66 e a prefação do tomo XIII. O cotejo da original começa após o aceite integral do capítulo correspondente de 1950. [Volume VI](../../material/biblia-figueiredo-1950/volume-06.pdf) · [Volume VII](../../material/biblia-figueiredo-1950/volume-07.pdf) · [Tomo XIII](../../material/biblia-figueiredo-original/at-13.pdf)
 
 Na original, em 2:20, a impressão perdeu o início de «[si]mulacros». No rodapé (h) de 4:5, a palavra aparece como «to[d]os». [Is 2:20](original-isaias-2-20.md) · [Is 4:5, nota (h)](original-isaias-4-5-nota-h.md)
 
 No tomo XIII da original, o recorte de Is 6 terminava no meio de 6:13. A página física 89 (impressa 51) completa o versículo, a nota (q) e a nota (r). Essa página também abre Is 7. O recorte de Is 7 terminava no versículo 22. A página física 101 (impressa 63) completa o capítulo com os versículos 23–25. [Is 6, página final](../../edicoes/figueiredo-original/isaias/6.pdf#page=8) · [Is 7, página final](../../edicoes/figueiredo-original/isaias/7.pdf#page=13). Em Is 11, a última palavra da página impressa 95 continua na 96, que completa 11:16. [Is 11, página final](../../edicoes/figueiredo-original/isaias/11.pdf#page=8)
 
 O sumário de Is 5 na original conserva «pade[c]er», com uma letra apagada. Em 1950, o rodapé (11) de 3:22 perdeu uma palavra no fim da página 407. O rodapé (s) da original fundamenta a leitura «[seu]». Em 7:14 de 1950, uma falha de impressão atingiu «[mesmo]», «[conceberá]» e «[nome]». Os cartões reúnem a fotografia e o fundamento de cada leitura. [Original, sumário de Is 5](original-isaias-5-sumario.md) · [1950, Is 3:22](1950-isaias-3-22-nota-11.md) · [1950, Is 7:14](1950-isaias-7-14.md)
+
+Em Is 15, o recorte da original parava na primeira linha de 15:8. A página impressa 117 completa esse versículo e traz 15:9 com a nota (l). [Is 15, página recuperada](../../edicoes/figueiredo-original/isaias/15.pdf#page=4)
 
 ## Inglês e latim
 
