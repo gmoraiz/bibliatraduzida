@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-01.pdf",
+      "paginas": [
+        403,
+        405
+      ],
+      "sha256": "0a44ed6fed04906c105badef0a5fb4515dbfd63276c30badb12e69d48b9cd484"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Então Nadab, e Abiu, filhos de Aarão"
+  },
+  "ultimo": {
+    "versiculo": 20,
+    "trecho": "O que, ouvindo Moisés, admitiu a escusa."
+  },
+  "recorte_sha256": "b80377052a3a677fb1d93f8d21c3bdbfafe9ae9d0c2d32fbaa8210c15971e9dd",
+  "observacao": "A página 405 também contém o início de Lv 11.",
+  "ocr_sha256": "6a5f2ed4ef6ee0750cd8ff06e3b2442c09e5fabaf078b4fc27b097d8cd4de538"
+}

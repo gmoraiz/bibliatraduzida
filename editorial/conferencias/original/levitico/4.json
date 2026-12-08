@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-02.pdf",
+      "paginas": [
+        291,
+        298
+      ],
+      "sha256": "4feeb12d779d66f64693a14d1f0db7f939117def668b6a634683ee2c40a78762"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Tornou o Senhor a fallar a Moysés"
+  },
+  "ultimo": {
+    "versiculo": 35,
+    "trecho": "e este se lhe perdoará."
+  },
+  "observacao": "A página 291 inclui o fim de Lv 3 e sua nota (f). O capítulo V começa na página 299.",
+  "recorte_sha256": "520d2202489948f59d60ab84c0d5398ef0a3549bdc571c2cd51d875d4ffb7e06",
+  "ocr_sha256": "5c1cb1823ac17fa0f25f9f7c2dfd257f108eaa068cff6f4c975c270a48d88020"
+}

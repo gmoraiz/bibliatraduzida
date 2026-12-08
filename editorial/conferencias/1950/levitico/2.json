@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-01.pdf",
+      "paginas": [
+        378,
+        379
+      ],
+      "sha256": "0a44ed6fed04906c105badef0a5fb4515dbfd63276c30badb12e69d48b9cd484"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Quando qualquer pessoa fizer ao Senhor"
+  },
+  "ultimo": {
+    "versiculo": 16,
+    "trecho": "e todo o incenso."
+  },
+  "recorte_sha256": "c3ac95c877acd6662aa8252eeabae6920e8f60b176ec73019a2001cdf17a20c4",
+  "observacao": "O capítulo ocupa as páginas 378 a 379.",
+  "ocr_sha256": "c0cefd1062e74d7b58c3b2bfd85ae6a1829c2d34fe7a0b40f9e66a6f3aa2f072"
+}

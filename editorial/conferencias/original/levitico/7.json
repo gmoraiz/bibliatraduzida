@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-02.pdf",
+      "paginas": [
+        311,
+        317
+      ],
+      "sha256": "4feeb12d779d66f64693a14d1f0db7f939117def668b6a634683ee2c40a78762"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Eis-aqui a Lei da hostia"
+  },
+  "ultimo": {
+    "versiculo": 38,
+    "trecho": "as suas oblações ao Senhor no deserto de Sinai."
+  },
+  "observacao": "O capítulo VII começa na página 311, sob o cabeçalho corrente «Capitulo VI.». O capítulo VIII começa na página 318.",
+  "recorte_sha256": "764e9deaada65b4fe4c1da262a9705ed523e844ecd14aa425447327a0f6b42ea",
+  "ocr_sha256": "e37e8b1295b0010515ffb1fde010cbb34ed838344e755a0fe1db29cb50d7d13a"
+}

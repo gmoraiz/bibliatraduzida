@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-02.pdf",
+      "paginas": [
+        370,
+        376
+      ],
+      "sha256": "4feeb12d779d66f64693a14d1f0db7f939117def668b6a634683ee2c40a78762"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Fallou mais o Senhor a Moysés"
+  },
+  "ultimo": {
+    "versiculo": 33,
+    "trecho": "que dormir com ella."
+  },
+  "observacao": "A página 376 encerra Lv 15 e o rodapé de Theodoreto antes do capítulo XVI.",
+  "recorte_sha256": "68c43bbb5bce10af2fa4969b5134d9a48f8eeee979277140f8ede6d2e92a3dfa",
+  "ocr_sha256": "73dacfa2df40ef81c571154e7bc4719480d13425fcbf0a1f097e0b8867cd4f60"
+}

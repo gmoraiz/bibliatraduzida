@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-02.pdf",
+      "paginas": [
+        330,
+        336
+      ],
+      "sha256": "4feeb12d779d66f64693a14d1f0db7f939117def668b6a634683ee2c40a78762"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Então Nadab, e Ahiu"
+  },
+  "ultimo": {
+    "versiculo": 20,
+    "trecho": "admittio a escusa."
+  },
+  "observacao": "A página 336 encerra o capítulo X e já inicia o XI.",
+  "recorte_sha256": "fd86c358d4ce1bc05af5c96688bab42c3387abd01c6c0cef74bcf4a29c5d5b6d",
+  "ocr_sha256": "8e2e01f523df4dae2f3798d397075cdd45565b79839f059014d9ff25e1ac5226"
+}

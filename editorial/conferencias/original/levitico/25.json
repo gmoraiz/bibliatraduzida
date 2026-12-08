@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-02.pdf",
+      "paginas": [
+        439,
+        450
+      ],
+      "sha256": "4feeb12d779d66f64693a14d1f0db7f939117def668b6a634683ee2c40a78762"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Fallou outrosi o Senhor a Moysés"
+  },
+  "ultimo": {
+    "versiculo": 55,
+    "trecho": "que eu tirei do Egypto."
+  },
+  "observacao": "As páginas 439 e 450 são compartilhadas com os capítulos XXIV e XXVI.",
+  "recorte_sha256": "b4a60d0b6af170cc93097e655df449df6307ffc0da5729fb35b0ebd88d8481b1",
+  "ocr_sha256": "7c01531580d5337a7cb66a6d27af06ad824c21f7822ab895af8fa9f0b156455e"
+}

@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-02.pdf",
+      "paginas": [
+        407,
+        413
+      ],
+      "sha256": "4feeb12d779d66f64693a14d1f0db7f939117def668b6a634683ee2c40a78762"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Fallou mais o Senhor a Moysés"
+  },
+  "ultimo": {
+    "versiculo": 27,
+    "trecho": "e o seu sangue recaia sobrelles."
+  },
+  "observacao": "O capítulo XXI começa na página 413.",
+  "recorte_sha256": "f7b856d299ab85259d7947fee48df5464d214a7491b85fffe12eb249dc9885fa",
+  "ocr_sha256": "19215953b7241c5e9ead6ed3adffb6c357022185c728e5357129b545ea0ed82a"
+}

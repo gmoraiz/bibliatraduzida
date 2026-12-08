@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-01.pdf",
+      "paginas": [
+        445,
+        447
+      ],
+      "sha256": "0a44ed6fed04906c105badef0a5fb4515dbfd63276c30badb12e69d48b9cd484"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Disse também o Senhor a Moisés"
+  },
+  "ultimo": {
+    "versiculo": 24,
+    "trecho": "tudo o que lhe havia sido mandado."
+  },
+  "recorte_sha256": "defed732bef4897997a6e220f217a8855e1f2315966e3341d5241e5b4a0a8fec",
+  "observacao": "A página 445 também contém o fim de Lv 20. A página 447 também contém o início de Lv 22.",
+  "ocr_sha256": "1bf251b84893fa36af36d98a5980cb13e5eb4b47315192d31e113b083184a902"
+}

@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-01.pdf",
+      "paginas": [
+        389,
+        392
+      ],
+      "sha256": "0a44ed6fed04906c105badef0a5fb4515dbfd63276c30badb12e69d48b9cd484"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Tornou o Senhor a falar a Moisés"
+  },
+  "ultimo": {
+    "versiculo": 30,
+    "trecho": "mas será queimada no fogo."
+  },
+  "recorte_sha256": "a35e544614affd0012a223e313c5ef4f50820cfd2e664c12d436905eb144c258",
+  "observacao": "A página 389 também contém o fim de Lv 5. A página 392 também contém o início de Lv 7.",
+  "ocr_sha256": "29211bf82841e610a7cfc221cbac56da68f40fa04193967179e703995b746517"
+}

@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-01.pdf",
+      "paginas": [
+        447,
+        451
+      ],
+      "sha256": "0a44ed6fed04906c105badef0a5fb4515dbfd63276c30badb12e69d48b9cd484"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Falou também o Senhor a Moisés"
+  },
+  "ultimo": {
+    "versiculo": 33,
+    "trecho": "Eu sou o Senhor."
+  },
+  "recorte_sha256": "549134325559c7142dbcad3aa94427cfdcf3f4b0495fd0746886ec3cf1ff27be",
+  "observacao": "A página 447 também contém o fim de Lv 21. A página 451 também contém o início de Lv 23.",
+  "ocr_sha256": "c084adce5621d154195ef23cdf1068f27ab3b97399a626a021fbc12cfc50a52f"
+}

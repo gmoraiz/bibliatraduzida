@@ -4,11 +4,11 @@
   "versiculos": [
     {
       "n": 1,
-      "texto": "Depois falou o Senhor a Moisés, e a Aarão, e lhesdisse:"
+      "texto": "Depois falou o Senhor a Moisés, e a Aarão, e lhes disse:"
     },
     {
       "n": 2,
-      "texto": "Declarai aòs filhos de Israel o seguinte: De todosos animais da terra, eis-aqui os de que vós podereis comer."
+      "texto": "Declarai aos filhos de Israel o seguinte: De todos os animais da terra, eis-aqui os de que vós podereis comer."
     },
     {
       "n": 3,
@@ -16,25 +16,23 @@
     },
     {
       "n": 4,
-      "texto": "Quanto aos que remoem, mas não têm a unha rachada, como são os camelos e outros animais, não comereis d.êles, e reputá-los-eis imundos."
+      "texto": "Quanto aos que remoem, mas não têm a unha rachada, como são os camelos e outros animais, não comereis dêles, e reputá-los-eis imundos."
     },
     {
       "n": 5,
-      "texto": "O querogrilo, que remói mas não tem a unha rachada, é imundo.",
-      "nota": "fn11_1"
+      "texto": "O querogrilo, que remói mas não tem a unha rachada, é imundo. <sup data-nota=\"fn11_1\">(1)</sup>"
     },
     {
       "n": 6,
-      "texto": "A lebre também é imunda, porque ainda que remói, não tem a unha rachada.",
-      "nota": "fn11_2"
+      "texto": "A lebre também é imunda, porque ainda que remói, não tem a unha rachada. <sup data-nota=\"fn11_2\">(2)</sup>"
     },
     {
       "n": 7,
-      "texto": "O porco também é imundo, porque ainda que tema unha rachada, não remói."
+      "texto": "O porco também é imundo, porque ainda que tem a unha rachada, não remói."
     },
     {
       "n": 8,
-      "texto": "Não comereis carne de nenhum dêstes animais, nem tocareis os seus cadáveres, porque os deveis ter porimundos."
+      "texto": "Não comereis carne de nenhum dêstes animais, nem tocareis os seus cadáveres, porque os deveis ter por imundos."
     },
     {
       "n": 9,
@@ -42,11 +40,11 @@
     },
     {
       "n": 10,
-      "texto": "Mas tudo o que se move, e vive nas águas semter barbatana, nem escamas, será para vós abominável, eexecrando."
+      "texto": "Mas tudo o que se move, e vive nas águas sem ter barbatana, nem escamas, será para vós abominável, e execrando."
     },
     {
       "n": 11,
-      "texto": "Não comereis da carne dêstes aquáticos, nem ostocareis,, quando estiverem mortos."
+      "texto": "Não comereis da carne dêstes aquáticos, nem os tocareis, quando estiverem mortos."
     },
     {
       "n": 12,
@@ -54,8 +52,7 @@
     },
     {
       "n": 13,
-      "texto": "Das aves, eis-aqui as de que vós não comereis, e as que deveis evitar: a águia, o grifo, o falcão,",
-      "nota": "fn11_3"
+      "texto": "Das aves, eis-aqui as de que vós não comereis, e as que deveis evitar: a águia, o grifo, o falcão, <sup data-nota=\"fn11_3\">(3)</sup>"
     },
     {
       "n": 14,
@@ -67,17 +64,15 @@
     },
     {
       "n": 16,
-      "texto": "o avestruz, a coruja, a garça, o açor, e tudo ò que é da sua espécie;"
+      "texto": "o avestruz, a coruja, a garça, o açor, e tudo o que é da sua espécie;"
     },
     {
       "n": 17,
-      "texto": "o mòcho, a gaivota, o íbis,",
-      "nota": "fn11_4"
+      "texto": "o môcho, a gaivota, o íbis, <sup data-nota=\"fn11_4\">(4)</sup>"
     },
     {
       "n": 18,
-      "texto": "o cisne, o onocrótalo, o porfirião,",
-      "nota": "fn11_5"
+      "texto": "o cisne, o onocrótalo, o porfirião, <sup data-nota=\"fn11_5\">(5)</sup>"
     },
     {
       "n": 19,
@@ -85,7 +80,7 @@
     },
     {
       "n": 20,
-      "texto": "Tudo o que voa, e anda sôbre quatro pés, serápara vós abominável."
+      "texto": "Tudo o que voa, e anda sôbre quatro pés, será para vós abominável."
     },
     {
       "n": 21,
@@ -93,8 +88,7 @@
     },
     {
       "n": 22,
-      "texto": "podeis comer dêle: Como é o brugo segundo asua espécie, o ataco, o ofiômaco, e o gafanhoto, cada umsegundo a sua espécie.",
-      "nota": "fn11_6"
+      "texto": "podeis comer dêle: Como é o brugo segundo a sua espécie, o ataco, o ofiômaco, e o gafanhoto, cada um segundo a sua espécie. <sup data-nota=\"fn11_6\">(6)</sup>"
     },
     {
       "n": 23,
@@ -102,20 +96,19 @@
     },
     {
       "n": 24,
-      "texto": "Todp o que tocar, estando mortos, será poluto, eficará imundo até à tarde."
+      "texto": "Todo o que tocar, estando mortos, será poluto, e ficará imundo até à tarde."
     },
     {
       "n": 25,
-      "texto": "Se lhe fôr necessário pegar em algum dêstesanimais depois de mortos, lavará os seus vestidos, e ficará imundo até o pôr do sol."
+      "texto": "Se lhe fôr necessário pegar em algum dêstes animais depois de mortos, lavará os seus vestidos, e ficará imundo até o pôr do sol."
     },
     {
       "n": 26,
-      "texto": "Todo o animal, que tem unha mas sem ser rachada, e que não remói, será imundo; e aquêle que o tocar, ficará contaminado. Levílico 11, 27-34"
+      "texto": "Todo o animal, que tem unha mas sem ser rachada, e que não remói, será imundo; e aquêle que o tocar, ficará contaminado."
     },
     {
       "n": 27,
-      "texto": "De todos os animais quadrúpedes, aqueles queandam sôbre as quatro mãos serão imundos: aquêle, que os tocar mortos, ficará imundo até à tarde.",
-      "nota": "fn11_7"
+      "texto": "De todos os animais quadrúpedes, aquêles que andam sôbre as quatro mãos serão imundos: aquêle, que os tocar mortos, ficará imundo até à tarde. <sup data-nota=\"fn11_7\">(7)</sup>"
     },
     {
       "n": 28,
@@ -123,21 +116,19 @@
     },
     {
       "n": 29,
-      "texto": "Também entre os animais, que se movem sôbre a terra, deveis vós reputar imundos êstes: a doninha, orato, o crocodilo, cada um na sua espécie;",
-      "nota": "fn11_8"
+      "texto": "Também entre os animais, que se movem sôbre a terra, deveis vós reputar imundos êstes: a doninha, o rato, o crocodilo, cada um na sua espécie; <sup data-nota=\"fn11_8\">(8)</sup>"
     },
     {
       "n": 30,
-      "texto": "o musaranho, o cameleão, o estelião, a lagartixa, a toupeira.",
-      "nota": "fn11_9"
+      "texto": "o musaranho, o cameleão, o estelião, a lagartixa, a toupeira. <sup data-nota=\"fn11_9\">(9)</sup>"
     },
     {
       "n": 31,
-      "texto": "Todos êstes animais são imundos. Aquêle quetocar os seus cadáveres, ficará imundo até à tarde."
+      "texto": "Todos êstes animais são imundos. Aquêle que tocar os seus cadáveres, ficará imundo até à tarde."
     },
     {
       "n": 32,
-      "texto": "E tudo sôbre que cair alguma coisa dos seus cadáveres, ficará poluto; ou seja um vaso de pau, ou sejaum vestido, ou sejam peles, e cilícios. Todos os vasos, emque se faz qualquer coisa, serão lavados em água: êlesficarão polutos até à tarde, e depois disto ficarão limpos."
+      "texto": "E tudo sôbre que cair alguma coisa dos seus cadáveres, ficará poluto; ou seja um vaso de pau, ou seja um vestido, ou sejam peles, e cilícios. Todos os vasos, em que se faz qualquer coisa, serão lavados em água: êles ficarão polutos até à tarde, e depois disto ficarão limpos."
     },
     {
       "n": 33,
@@ -145,12 +136,11 @@
     },
     {
       "n": 34,
-      "texto": "Se se derramar alguma água em cima de qualquer comer vosso, ficará êste imundo: e todo o líquido, que sebebe de qualquer dêstes vasos, será imundo.",
-      "nota": "fn11_10"
+      "texto": "Se se derramar alguma água em cima de qualquer comer vosso, ficará êste imundo: e todo o líquido, que se bebe de qualquer dêstes vasos, será imundo. <sup data-nota=\"fn11_10\">(10)</sup>"
     },
     {
       "n": 35,
-      "texto": "Se clêstes animais mortos cair alguma coisa sôbre o que quer que fôr, ficará isso imundo: ou o sôbre quecaiu seja um forno, ou seja uma marmita, estas coisas se devem reputar imundas, e se devem desfazer."
+      "texto": "Se dêstes animais mortos cair alguma coisa sôbre o que quer que fôr, ficará isso imundo: ou o sôbre que caiu seja um forno, ou seja uma marmita, estas coisas se devem reputar imundas, e se devem desfazer."
     },
     {
       "n": 36,
@@ -158,7 +148,7 @@
     },
     {
       "n": 37,
-      "texto": "Se dêles cair alguma coisa sôbre a semente, nãoficará por isso imunda."
+      "texto": "Se dêles cair alguma coisa sôbre a semente, não ficará por isso imunda."
     },
     {
       "n": 38,
@@ -166,86 +156,85 @@
     },
     {
       "n": 39,
-      "texto": "Se morreu algum daqueles animais, de que vosé lícito comer, aquêle que tocar o seu cadáver,, ficará imundo, até à tarde."
+      "texto": "Se morreu algum daqueles animais, de que vos é lícito comer, aquêle que tocar o seu cadáver, ficará imundo, até à tarde."
     },
     {
       "n": 40,
-      "texto": "O que comer alguma coisa dêle, ou tiver carre gado com êle, lavará os seus vestidos, e ficará imundo até a tarde."
+      "texto": "O que comer alguma coisa dêle, ou tiver carregado com êle, lavará os seus vestidos, e ficará imundo até a tarde."
     },
     {
       "n": 41,
-      "texto": "Tudo o que anda de rastos sôbre a terra, seráabominável, e não se comerá dêle."
+      "texto": "Tudo o que anda de rastos sôbre a terra, será abominável, e não se comerá dêle."
     },
     {
       "n": 42,
-      "texto": "Não comereis nada de todo aquêle animal quetendo quatro pés, anda sôbre o peito; nem do que temmuitos pés, ou que se arrasta pela terra: porque êstes animais são abomináveis."
+      "texto": "Não comereis nada de todo aquêle animal que tendo quatro pés, anda sôbre o peito; nem do que tem muitos pés, ou que se arrasta pela terra: porque êstes animais são abomináveis."
     },
     {
       "n": 43,
-      "texto": "Guardai-vos de contaminardes as vossas almas, enão toqueis nenhuma destas coisas, para não ficardes manchados."
+      "texto": "Guardai-vos de contaminardes as vossas almas, e não toqueis nenhuma destas coisas, para não ficardes manchados."
     },
     {
       "n": 44,
-      "texto": "Porque eu sou o Senhor vosso Deus. Sêde santos, porque eu sou santo. Não mancheis as vossas almas com o toque de algum dos répteis, que se movem sôbre aterra."
+      "texto": "Porque eu sou o Senhor vosso Deus. Sêde santos, porque eu sou santo. Não mancheis as vossas almas com o toque de algum dos répteis, que se movem sôbre a terra."
     },
     {
       "n": 45,
-      "texto": "Porque eu sou o Senhor, que vos tirei do Egito, para ser o vosso Deus. Vós sereis santos, porque eu sousanto.",
-      "nota": "fn11_11"
+      "texto": "Porque eu sou o Senhor, que vos tirei do Egito, para ser o vosso Deus. Vós sereis santos, porque eu sou santo. <sup data-nota=\"fn11_11\">(11)</sup>"
     },
     {
       "n": 46,
-      "texto": "Esta é a lei sôbre as bêstas, sôbre as aves, sôbre todo o animal vivente, que se move na água, ou que andade rôjo pela terra;"
+      "texto": "Esta é a lei sôbre as bêstas, sôbre as aves, sôbre todo o animal vivente, que se move na água, ou que anda de rôjo pela terra;"
     },
     {
       "n": 47,
-      "texto": "para que vós conheçais a diferença do que é limpo, ou imundo; e para que saibais que é o que deveis comer oú rejeitar."
+      "texto": "para que vós conheçais a diferença do que é limpo, ou imundo; e para que saibais que é o que deveis comer ou rejeitar."
     }
   ],
   "notas": {
     "fn11_1": {
-      "rotulo": "NÃO TOCARA COISA ALGUMA SANTA",
-      "texto": "Neste período a impureza era menos rigorosa, e a parturiente podia tocar coisas profanas; ara-lhe defeso tomar parte nas cerimónias santas."
+      "rotulo": "O QUEROGRILO",
+      "texto": "E’, segundo os melhores exegetas, o porco espinho, Calmet, Vigouroux, etc., embora os Setenta traduzissem por lebre."
     },
     "fn11_2": {
       "rotulo": "AINDA QUE REMÓI",
-      "texto": "Não se quer dizer que a lebre seja um animal ruminante no sentido científico da palavra, que sóconvém aos animais de quatro estômagos, mas toma o hagiógrafo esta expressão no sentido lato, para indicar o animal que mastiga sem comer. — AQ6 —"
+      "texto": "Não se quer dizer que a lebre seja um animal ruminante no sentido científico da palavra, que só convém aos animais de quatro estômagos, mas toma o hagiógrafo esta expressão no sentido lato, para indicar o animal que mastiga sem comer."
     },
     "fn11_3": {
       "rotulo": "GRIFO",
-      "texto": "A águia marinha,"
+      "texto": "A águia marinha."
     },
     "fn11_4": {
-      "rotulo": "BBIS",
-      "texto": "Uma espécie de môcho, a Que os franceses cnaimam gran duc."
+      "rotulo": "IBIS",
+      "texto": "Uma espécie de môcho, a que os franceses chamam gran duc."
     },
     "fn11_5": {
       "rotulo": "O ONOCRÓTALO",
-      "texto": "O pelicano. O PORFIRIÃO — O íalcfio egípcio."
+      "texto": "O pelicano.<br>O PORFIRIÃO — O falcão egípcio."
     },
     "fn11_6": {
-      "rotulo": "BRUGO, ATACO, OFIÔMACO",
-      "texto": "Segundo Vigouroux, sâ6variedades dos gafanhotos. 4Q7"
+      "rotulo": "BRUGO, ATACO, OFIOMACO",
+      "texto": "Segundo Vigouroux, são variedades dos gafanhotos."
     },
     "fn11_7": {
-      "rotulo": "QUE ANUAM SÔBRE QUATRO MAOS",
-      "texto": "O cão, o gato, o macaco, porque os pés têm quase a mesma configuração que asmãos."
+      "rotulo": "QUE ANDAM SOBRE QUATRO MÃOS",
+      "texto": "O cão, o gato, o macaco, porque os pés têm quase a mesma configuração que as mãos."
     },
     "fn11_8": {
       "rotulo": "O CROCODILO",
-      "texto": "Êste animal era muito conhecido doshebreus, que o viram adorado pelos egípcios; na Palestina eram tãofreqiientes, que havia um rio chamado o rio dos crocodilos, hoje Narez Zeska."
+      "texto": "Êste animal era muito conhecido dos hebreus, que o viram adorado pelos egípcios; na Palestina eram tão freqüentes, que havia um rio chamado o rio dos crocodilos, hoje Narez Zeska."
     },
     "fn11_9": {
       "rotulo": "MUSARANHO",
-      "texto": "E’ o lagarto. O ESTELIÃO — E’ uma variedade do lagarto."
+      "texto": "E’ o lagarto.<br>O ESTELIÃO — E’ uma variedade do lagarto."
     },
     "fn11_10": {
-      "rotulo": "SE SE DERRAMAR ALGUMA AGUA",
-      "texto": "A água qutes Uver nos vasos poluídos."
+      "rotulo": "SE SE DERRAMAR ALGUMA ÁGUA",
+      "texto": "A água que estiver nos vasos poluídos."
     },
     "fn11_11": {
-      "rotulo": "QTJE VOS TEREI DO EGITO",
-      "texto": "Mais uma vez o Senhor lhes lembra a libertação e o cativeiro, para que êles não esquecessemo que deviam a Deus."
+      "rotulo": "QUE VOS TIREI DO EGITO",
+      "texto": "Mais uma vez o Senhor lhes lembra a libertação e o cativeiro, para que êles não esquecessem o que deviam a Deus."
     }
   }
 }

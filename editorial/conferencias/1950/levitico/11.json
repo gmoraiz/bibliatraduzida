@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-01.pdf",
+      "paginas": [
+        405,
+        410
+      ],
+      "sha256": "0a44ed6fed04906c105badef0a5fb4515dbfd63276c30badb12e69d48b9cd484"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Depois falou o Senhor a Moisés"
+  },
+  "ultimo": {
+    "versiculo": 47,
+    "trecho": "que deveis comer ou rejeitar."
+  },
+  "recorte_sha256": "b9144f87418bcac95552896c8b72e6a8c50966e92a1b0e5f73c530e59e2644aa",
+  "observacao": "A página 405 também contém o fim de Lv 10. A página 410 também contém o início de Lv 12.",
+  "ocr_sha256": "a3feeb049e3b50d0f3ea8c968a8c08e97514d45c7da645b5ffd264ff4d835c8f"
+}

@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-02.pdf",
+      "paginas": [
+        318,
+        324
+      ],
+      "sha256": "4feeb12d779d66f64693a14d1f0db7f939117def668b6a634683ee2c40a78762"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Fallou ainda o Senhor a Moysés"
+  },
+  "ultimo": {
+    "versiculo": 36,
+    "trecho": "tudo o que o Senhor lhes tinha mandado por Moysés."
+  },
+  "observacao": "A página 324, com o cabeçalho corrente «Exodo.», traz o final de Lv 8 e da nota que vem da página anterior. Lv 9 começa na página 325.",
+  "recorte_sha256": "6c0d2fe02f20a048ce666985cbd83737cd2b02009e8c40f596382a9efe1c26a2",
+  "ocr_sha256": "80b1f9d9829bb8a9ffe9a2386e9cc23f702d6ec3d3d206716282af11c722ba52"
+}

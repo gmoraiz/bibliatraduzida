@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-01.pdf",
+      "paginas": [
+        433,
+        437
+      ],
+      "sha256": "0a44ed6fed04906c105badef0a5fb4515dbfd63276c30badb12e69d48b9cd484"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Falou o Senhor a Moisés, dizendo:"
+  },
+  "ultimo": {
+    "versiculo": 30,
+    "trecho": "Eu sou o Senhor vosso Deus."
+  },
+  "recorte_sha256": "66e57cef0aa50560a1cf23779f94c5a9720b7c499f401192c641a24bf52c075d",
+  "observacao": "A página 433 também contém o fim de Lv 17. A página 437 também contém o início de Lv 19.",
+  "ocr_sha256": "670e37104427b1ea7fe007651dd358923b8c026685d8657c93750a8a23f2b6ba"
+}

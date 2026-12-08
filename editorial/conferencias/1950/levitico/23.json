@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-01.pdf",
+      "paginas": [
+        451,
+        457
+      ],
+      "sha256": "0a44ed6fed04906c105badef0a5fb4515dbfd63276c30badb12e69d48b9cd484"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Tornou o Senhor a falar a Moisés"
+  },
+  "ultimo": {
+    "versiculo": 44,
+    "trecho": "tocantes às solenidades do Senhor."
+  },
+  "recorte_sha256": "d1f8da43960f168433204abf6aa681153f74c805840f603e67d53d37c9b94d34",
+  "observacao": "A página 451 também contém o fim de Lv 22. A página 457 também contém o início de Lv 24.",
+  "ocr_sha256": "bc0bea5741f112b9d279dd7fdebb08c7b6c5423b23e0674a55ec66796eef5bcf"
+}

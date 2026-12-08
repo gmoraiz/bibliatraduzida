@@ -1,0 +1,49 @@
+{
+  "num": 12,
+  "sumario": "<em>Leis sobre a purificação das mulheres recem-paridas.</em>",
+  "versiculos": [
+    {
+      "n": 1,
+      "texto": "Tornou o Senhor a fallar a Moysés, e lhe disse:",
+      "margem": "Anno antes da Era christã 1490."
+    },
+    {
+      "n": 2,
+      "texto": "Falla aos filhos d’Israel, e dize-lhes: Se huma mulher <sup data-nota=\"fn12_1\"><em>(a)</em></sup> tendo usado do matrimonio, parir macho, será immunda sete dias, e estará separada da mesma sorte, que nas suas purgações menstruas."
+    },
+    {
+      "n": 3,
+      "texto": "Ao oitavo dia será o menino circumcidado."
+    },
+    {
+      "n": 4,
+      "texto": "E ella ficará ainda trinta e tres dias a purificar-se das consequencias do seu parto. Não tocará cousa alguma santa, nem entrará no Santuario, até se acabarem os dias da sua purificação."
+    },
+    {
+      "n": 5,
+      "texto": "Se ella parir femea, será immunda duas semanas, como nas suas purgações menstruas; e ficará ainda sessenta e seis dias a purificar-se das consequencias do seu parto."
+    },
+    {
+      "n": 6,
+      "texto": "Completos que forem os dias da sua purificação, ou por filho, ou por filha, levará ella á porta do Tabernaculo do testemunho hum cordeiro d’hum anno, para ser offerecido em holocausto, e offerecerá pelo peccado hum pombinho, ou huma rola, que entregará ao Sacerdote,"
+    },
+    {
+      "n": 7,
+      "texto": "o qual os offerecerá diante do Senhor, e rogará por ella. E assim será ella purificada das consequencias do seu parto. Esta he a Lei, que deve observar a que pare macho, ou pare femea."
+    },
+    {
+      "n": 8,
+      "texto": "Se ella porém não teve modo de poder offerecer hum cordeiro, tomará duas rolas, ou dous pombinhos, hum para ser offerecido em holocausto, outro pelo peccado; <sup data-nota=\"fn12_2\"><em>(b)</em></sup> e o Sacerdote orará por ella, e ella será assim purificada."
+    }
+  ],
+  "notas": {
+    "fn12_1": {
+      "rotulo": "<em>(a) Tendo usado do matrimonio, &amp;c.</em>",
+      "texto": "Isso querem dizer as palavras da Vulgata, <em>si suscepto semine</em>. Com a qual frase crêrão muitos Santos Padres antigos, e modernos, que quiz Deos mostrar por hum modo profetico, que Maria Santissima, Mãi de Christo, não estava sujeita a esta Lei, porque não concebeo por concurso de varão, mas por obra do Espirito Santo. Assim Origenes, S. Basilio, S. Chrysostomo, S. Cyrillo Alexandrino, o Veneravel Beda, S. Bernardo, Santo Thomaz. Pereira."
+    },
+    "fn12_2": {
+      "rotulo": "<em>(b) E o Sacerdote rogará por ella, &amp;c.</em>",
+      "texto": "Como para significar, diz Origenes, que o nascimento de todos os homens he manchado, e que ninguem nasce izento de falta. A mesma mãi, que dá á luz o menino, he obrigada a offerecer hostias pelo seu peccado; isto he, pelo labéo da concupiscencia carnal, que acompanha a conceição de cada homem. Pereira."
+    }
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-01.pdf",
+      "paginas": [
+        380,
+        381
+      ],
+      "sha256": "0a44ed6fed04906c105badef0a5fb4515dbfd63276c30badb12e69d48b9cd484"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Se alguém quiser oferecer uma hóstia pacífica"
+  },
+  "ultimo": {
+    "versiculo": 17,
+    "trecho": "jamais sangue, nem gordura. (2)"
+  },
+  "recorte_sha256": "10281129b009f3a1ae4dfd83e074b6753b656136201224163244dd831469383d",
+  "observacao": "O capítulo ocupa as páginas 380 a 381.",
+  "ocr_sha256": "511b5c535e1dfab10156ea3489efcac7b6c4af17daa5aff437dec44a350cf49a"
+}

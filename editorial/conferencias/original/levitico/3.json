@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-02.pdf",
+      "paginas": [
+        287,
+        291
+      ],
+      "sha256": "4feeb12d779d66f64693a14d1f0db7f939117def668b6a634683ee2c40a78762"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Se algum quizer offerecer"
+  },
+  "ultimo": {
+    "versiculo": 17,
+    "trecho": "jámais sangue, nem gordura."
+  },
+  "observacao": "O versículo 17 e a nota (f) terminam na página física 291, antes do título do capítulo IV. O cabeçalho corrido dessa página traz «Capitulo V.»",
+  "recorte_sha256": "9229d2b484a79df97319b78c5ef9ab88981bcf6eddc969f877e08c66ce0b3424",
+  "ocr_sha256": "7c8beeb800bed4b41710d858e8b00edb9006b866c8e4392139c8c643b8f24df3"
+}

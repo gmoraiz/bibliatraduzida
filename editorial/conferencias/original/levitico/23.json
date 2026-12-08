@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-02.pdf",
+      "paginas": [
+        426,
+        434
+      ],
+      "sha256": "4feeb12d779d66f64693a14d1f0db7f939117def668b6a634683ee2c40a78762"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Tornou o Senhor a fallar a Moysés"
+  },
+  "ultimo": {
+    "versiculo": 44,
+    "trecho": "tocantes ás Solemnidades do Senhor."
+  },
+  "observacao": "O rodapé da chamada (d) de 23:42 termina na página 434.",
+  "recorte_sha256": "aed9d86abdc83d4d43218c39cafdf29db70b6e854fde34ed5af45557ffaaa52c",
+  "ocr_sha256": "dfcfe536b2a988601eaed2a700f704dfa2f702b9c9c102907700e7c9c32f28b6"
+}

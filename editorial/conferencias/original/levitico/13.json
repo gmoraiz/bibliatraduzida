@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-02.pdf",
+      "paginas": [
+        348,
+        359
+      ],
+      "sha256": "4feeb12d779d66f64693a14d1f0db7f939117def668b6a634683ee2c40a78762"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Fallou mais o Senhor a Moysés"
+  },
+  "ultimo": {
+    "versiculo": 59,
+    "trecho": "o tal vestido se deve julgar limpo, ou immundo."
+  },
+  "observacao": "As páginas 348 e 359 são compartilhadas com os capítulos XII e XIV, respectivamente.",
+  "recorte_sha256": "dfdb1f84bb399dc5aa8ef33f535dc51430d4e96476692dfa2209c9dfc9a79d30",
+  "ocr_sha256": "f533e5defa413d953ab531524e27af20189152b89d1b82c16853835a2e558de2"
+}

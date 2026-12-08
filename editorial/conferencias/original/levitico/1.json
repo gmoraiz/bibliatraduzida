@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-02.pdf",
+      "paginas": [
+        279,
+        283
+      ],
+      "sha256": "4feeb12d779d66f64693a14d1f0db7f939117def668b6a634683ee2c40a78762"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Chamou o Senhor a Moysés"
+  },
+  "ultimo": {
+    "versiculo": 17,
+    "trecho": "huma oblação de suavissimo cheiro."
+  },
+  "observacao": "A prefação está na página física 277. A nota (g) termina na página 283.",
+  "recorte_sha256": "7b38f22028ab61a2d4664c6b8c96074dec4cb371165e2cd09bc82630119dd874",
+  "ocr_sha256": "f7ba09f5c77b191d9355667af1b72d1ffcd6d7647c80c2c69e159b11830faf91"
+}

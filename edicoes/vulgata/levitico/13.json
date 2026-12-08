@@ -4,11 +4,11 @@
   "versiculos": [
     {
       "n": 1,
-      "texto": "Locutusque est Dominus ad Moysen et Aaron, dicens :"
+      "texto": "Locutusque est Dominus ad Moysen, et Aaron, dicens :"
     },
     {
       "n": 2,
-      "texto": "Homo, in cujus cute et carne ortus fuerit diversus color sive pustula, aut quasi lucens quippiam, id est plaga lepræ, adducetur ad Aaron sacerdotem, vel ad unum quemlibet filiorum ejus."
+      "texto": "Homo, in cujus cute et carne ortus fuerit diversus color, sive pustula, aut quasi lucens quippiam, id est, plaga lepræ, adducetur ad Aaron sacerdotem, vel ad unum quemlibet filiorum ejus."
     },
     {
       "n": 3,
@@ -16,7 +16,7 @@
     },
     {
       "n": 4,
-      "texto": "Sin autem lucens candor fuerit in cute, nec humilior carne reliqua, et pili coloris pristini, recludet eum sacerdos septem diebus,"
+      "texto": "Sin autem lucens candor fuerit in cute, nec humilior carne reliqua, et pili coloris pristini, recludet eum sacerdos septem diebus :"
     },
     {
       "n": 5,
@@ -28,7 +28,7 @@
     },
     {
       "n": 7,
-      "texto": "Quod si postquam a sacerdote visus est, et redditus munditiæ, iterum lepra creverit, adducetur ad eum,"
+      "texto": "Quod si postquam a sacerdote visus est, et redditus munditiæ, iterum lepra creverit : adducetur ad eum,"
     },
     {
       "n": 8,
@@ -72,15 +72,15 @@
     },
     {
       "n": 18,
-      "texto": "Caro autem et cutis in qua ulcus natum est et sanatum,"
+      "texto": "Caro autem et cutis in qua ulcus natum est, et sanatum,"
     },
     {
       "n": 19,
-      "texto": "et in loco ulceris cicatrix alba apparuerit, sive subrufa, adducetur homo ad sacerdotem :"
+      "texto": "et in loco ulceris cicatrix alba apparuerit, sive subrufa, adducetur homo ad sacerdotem."
     },
     {
       "n": 20,
-      "texto": "qui cum viderit locum lepræ humiliorem carne reliqua, et pilos versos in candorem, contaminabit eum : plaga enim lepræ orta est in ulcere."
+      "texto": "Qui cum viderit locum lepræ humiliorem carne reliqua, et pilos versos in candorem, contaminabit eum : plaga enim lepræ orta est in ulcere."
     },
     {
       "n": 21,
@@ -88,7 +88,7 @@
     },
     {
       "n": 22,
-      "texto": "et si quidem creverit, adjudicabit eum lepræ :"
+      "texto": "et si quidem creverit, adjudicabit eum lepræ ;"
     },
     {
       "n": 23,
@@ -96,7 +96,7 @@
     },
     {
       "n": 24,
-      "texto": "Caro autem, et cutis quam ignis exusserit, et sanata albam sive rufam habuerit cicatricem,"
+      "texto": "Caro autem et cutis, quam ignis exusserit, et sanata albam sive rufam habuerit cicatricem,"
     },
     {
       "n": 25,
@@ -120,7 +120,7 @@
     },
     {
       "n": 30,
-      "texto": "Et siquidem humilior fuerit locus carne reliqua, et capillus flavus, solitoque subtilior : contaminabit eos, quia lepra capitis ac barbæ est."
+      "texto": "Et siquidem humilior fuerit locus carne reliqua, et capillus flavus, solitoque subtilior, contaminabit eos, quia lepra capitis ac barbæ est."
     },
     {
       "n": 31,
@@ -144,11 +144,11 @@
     },
     {
       "n": 36,
-      "texto": "non quæret amplius utrum capillus in flavum colorem sit mutatus, quia aperte immundus est."
+      "texto": "non quæret amplius utrum capillus in flavum colorem sit immutatus, quia aperte immundus est."
     },
     {
       "n": 37,
-      "texto": "Porro si steterit macula, et capilli nigri fuerint, noverit hominem sanatum, et confidenter eum pronuntiet mundum."
+      "texto": "Porro si steterit macula, et capilli nigri fuerint, noverit hominem sanatum esse, et confidenter eum pronuntiet mundum."
     },
     {
       "n": 38,
@@ -168,11 +168,11 @@
     },
     {
       "n": 42,
-      "texto": "Sin autem in calvitio, sive in recalvatione, albus vel rufus color fuerit exortus,"
+      "texto": "Sin autem in calvitio sive in recalvatione albus vel rufus color fuerit exortus,"
     },
     {
       "n": 43,
-      "texto": "et hoc sacerdos viderit, condemnabit eum haud dubiæ lepræ, quæ orta est in calvitio."
+      "texto": "et hoc sacerdos viderit, condemnabit eum haud dubie lepræ, quæ orta est in calvitio."
     },
     {
       "n": 44,
@@ -188,7 +188,7 @@
     },
     {
       "n": 47,
-      "texto": "Vestis lanea sive linea quæ lepram habuerit,"
+      "texto": "Vestis lanea sive linea, quæ lepram habuerit,"
     },
     {
       "n": 48,
@@ -196,15 +196,15 @@
     },
     {
       "n": 49,
-      "texto": "si alba vel rufa macula fuerit infecta, lepra reputabitur, ostendeturque sacerdoti."
+      "texto": "si alba vel rufa macula fuerit infecta, lepra reputabitur, ostendeturque sacerdoti :"
     },
     {
       "n": 50,
-      "texto": "Qui consideratam recludet septem diebus :"
+      "texto": "qui consideratam recludet septem diebus :"
     },
     {
       "n": 51,
-      "texto": "et die septimo rursus aspiciet. Si deprehenderit crevisse, lepra perseverans est : polluet vestimentum et omne in quo fuerit inventa :"
+      "texto": "et die septimo rursus aspiciens, si deprehenderit crevisse, lepra perseverans est : pollutum judicabit vestimentum, et omne in quo fuerit inventa :"
     },
     {
       "n": 52,
@@ -220,7 +220,7 @@
     },
     {
       "n": 55,
-      "texto": "Et cum viderit faciem quidem pristinam non reversam, nec tamen crevisse lepram, immundum judicabit, et igni comburet, eo quod infusa sit in superficie vestimenti, vel per totum, lepra."
+      "texto": "Et cum viderit faciem quidem pristinam non reversam, nec tamen crevisse lepram, immundum judicabit, et igne comburet, eo quod infusa sit in superficie vestimenti, vel per totum, lepra."
     },
     {
       "n": 56,
@@ -228,15 +228,15 @@
     },
     {
       "n": 57,
-      "texto": "Quod si ultra apparuerit in his locis, quæ prius immaculata erant, lepra volatilis et vaga, debet igni comburi."
+      "texto": "Quod si ultra apparuerit in his locis, quæ prius immaculata erant, lepra volatilis et vaga, debet igne comburi."
     },
     {
       "n": 58,
-      "texto": "Si cessaverit, lavabit aqua ea quæ munda sunt, secundo, et munda erunt."
+      "texto": "Si cessaverit, lavabit aqua ea, quæ pura sunt, secundo, et munda erunt."
     },
     {
       "n": 59,
-      "texto": "Ista est lex lepræ vestimenti lanei et linei, staminis atque subtegminis, omnisque supellectilis pelliceæ, quomodo mundari debeat, vel contaminari."
+      "texto": "Ista est lex lepræ vestimenti lanei et linei, staminis, atque subtegminis, omnisque supellectilis pelliceæ, quomodo mundari debeat, vel contaminari."
     }
   ],
   "notas": {},

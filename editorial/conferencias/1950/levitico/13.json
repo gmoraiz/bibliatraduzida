@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-01.pdf",
+      "paginas": [
+        411,
+        416
+      ],
+      "sha256": "0a44ed6fed04906c105badef0a5fb4515dbfd63276c30badb12e69d48b9cd484"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Falou mais o Senhor a Moisés"
+  },
+  "ultimo": {
+    "versiculo": 59,
+    "trecho": "limpo, ou imundo."
+  },
+  "recorte_sha256": "4b45fd7e0a8768fb93c93d5f4b261ae3bd8d59a587e96e546d424fc2b2c19c9e",
+  "observacao": "A página 411 também contém o fim de Lv 12. A página 416 também contém o início de Lv 14.",
+  "ocr_sha256": "ea0b4fdfd8cc6fb03d8168ae97a5a3bfc8a65085ea8b9d2587bea65c228d57ce"
+}

@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-02.pdf",
+      "paginas": [
+        359,
+        369
+      ],
+      "sha256": "4feeb12d779d66f64693a14d1f0db7f939117def668b6a634683ee2c40a78762"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Fallou mais o Senhor a Moysés"
+  },
+  "ultimo": {
+    "versiculo": 57,
+    "trecho": "que huma cousa está limpa, ou immunda."
+  },
+  "observacao": "O capítulo XIV começa na página que encerra o XIII. O capítulo XV começa na página 370.",
+  "recorte_sha256": "c7d895485597ae8b6e13c247fa5e9e32c99a14c190a059c1f10a3c2a44acfdbd",
+  "ocr_sha256": "afc9c143e6fa6b7538c6f41b4a4d3fc1f01459ae9931bc5b3de34825f26094ea"
+}

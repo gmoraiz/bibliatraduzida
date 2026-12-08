@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-01.pdf",
+      "paginas": [
+        382,
+        386
+      ],
+      "sha256": "0a44ed6fed04906c105badef0a5fb4515dbfd63276c30badb12e69d48b9cd484"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Tornou o Senhor a falar a Moisés"
+  },
+  "ultimo": {
+    "versiculo": 35,
+    "trecho": "e êsse se lhe perdoará."
+  },
+  "recorte_sha256": "61105319418bad87eff7cec121aaf596ede1753f75bd2501da6da55f96055897",
+  "observacao": "A página 386 também contém o início de Lv 5.",
+  "ocr_sha256": "f254a94bb342f76b90971d2ff33bf3bdb4b1ea008b76fa09debe81c8d5304818"
+}

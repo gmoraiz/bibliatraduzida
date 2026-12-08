@@ -1,6 +1,6 @@
 {
   "num": 7,
-  "sumario": "CERIMÓNIAS DOS SACRIFÍCIOS PELO DELITO, E. DOS SACRI FÍCIOS PACÍFICOS. PROIBIÇÃO DE COMER SANGUE E GORDURA.",
+  "sumario": "CERIMÔNIAS DOS SACRIFÍCIOS PELO DELITO, E DOS SACRIFÍCIOS PACÍFICOS. PROIBIÇÃO DE COMER SANGUE E GORDURA.",
   "versiculos": [
     {
       "n": 1,
@@ -12,11 +12,11 @@
     },
     {
       "n": 3,
-      "texto": "Ofcrecer-se-á dela a cauda, e a gordura, que cobre as entranhas;"
+      "texto": "Oferecer-se-á dela a cauda, e a gordura, que cobre as entranhas;"
     },
     {
       "n": 4,
-      "texto": "os dois rins; a gordura, que está ao pé dos flancos, e o redenho do fígado com os rins."
+      "texto": "os dois rins: a gordura, que está ao pé dos flancos, e o redenho do fígado com os rins."
     },
     {
       "n": 5,
@@ -28,7 +28,7 @@
     },
     {
       "n": 7,
-      "texto": "Bem como se oferece a hóstia pelo pecado, assim se oferece ela pelo delito. Uma mesma lei regulará asduas hóstias: Uma e outra pertencerá ao sacerdote, quea tiver oferecido."
+      "texto": "Bem como se oferece a hóstia pelo pecado, assim se oferece ela pelo delito. Uma mesma lei regulará as duas hóstias: Uma e outra pertencerá ao sacerdote, que a tiver oferecido."
     },
     {
       "n": 8,
@@ -36,7 +36,7 @@
     },
     {
       "n": 9,
-      "texto": "Tôda a oferta de flor de farinha, que se coze noforno, ou que se torra na grelha, ou que se prepara nafrigideira, será do sacerdote, que a tiver oferecido."
+      "texto": "Tôda a oferta de flor de farinha, que se coze no forno, ou que se torra na grelha, ou que se prepara na frigideira, será do sacerdote, que a tiver oferecido."
     },
     {
       "n": 10,
@@ -48,45 +48,43 @@
     },
     {
       "n": 12,
-      "texto": "Se a oferta é em ação de graças, oferecer-se-ão uns pães asmos amassados em azeite; umas empanadasasmas borrifadas de azeite por cima, da farinha cozida mais pura; umas tortinhas borrifadas, e misturadas deazeite."
+      "texto": "Se a oferta é em ação de graças, oferecer-se-ão uns pães asmos amassados em azeite; umas empanadas asmas borrifadas de azeite por cima, da farinha cozida mais pura; umas tortinhas borrifadas, e misturadas de azeite."
     },
     {
       "n": 13,
-      "texto": "Oferecer-se-ão também pães fermentados coma hóstia das ações de graças, que se imola por sacrifí cio pacífico.",
-      "nota": "fn7_1"
+      "texto": "Oferecer-se-ão também pães fermentados com a hóstia das ações de graças, que se imola por sacrifício pacífico. <sup data-nota=\"fn7_1\">(1)</sup>"
     },
     {
       "n": 14,
-      "texto": "Dos quais pães se oferecerá um ao Senhor pelas primícias, e êste pertencerá ao sacerdote, que entornaro sangue da hóstia."
+      "texto": "Dos quais pães se oferecerá um ao Senhor pelas primícias, e êste pertencerá ao sacerdote, que entornar o sangue da hóstia."
     },
     {
       "n": 15,
-      "texto": "A carne da vítima comer-se-á no mesmo dia, enão ficará dela nada para o outro."
+      "texto": "A carne da vítima comer-se-á no mesmo dia, e não ficará dela nada para o outro."
     },
     {
       "n": 16,
-      "texto": "Se alguém oferecer uma hóstia por voto, quefêz, ou a oferecer espontâneamente, também esta serácomida no mesmo dia: e quando dela fique algum resto para o outro dia, será lícito comê-lo."
+      "texto": "Se alguém oferecer uma hóstia por voto, que fêz, ou a oferecer espontâneamente, também esta será comida no mesmo dia: e quando dela fique algum resto para o outro dia, será lícito comê-lo."
     },
     {
       "n": 17,
-      "texto": "Mas tudo o que se achar de resto ao terceiro dia,será consumido no fogo."
+      "texto": "Mas tudo o que se achar de resto ao terceiro dia, será consumido no fogo."
     },
     {
       "n": 18,
-      "texto": "Se alguém comer da carne da hóstia pacífica aoterceiro dia, ficará sendo inútil a oferta, e não servirá denada a quem a tiver oferecido: antes pelo contrário todoo que se contaminar, comendo assim desta hóstia, seráréu de prevaricação.",
-      "nota": "fn7_2"
+      "texto": "Se alguém comer da carne da hóstia pacífica ao terceiro dia, ficará sendo inútil a oferta, e não servirá de nada a quem a tiver oferecido: antes pelo contrário todo o que se contaminar, comendo assim desta hóstia, será réu de prevaricação. <sup data-nota=\"fn7_2\">(2)</sup>"
     },
     {
       "n": 19,
-      "texto": "A carne, que tiver tocado alguma coisa imunda, não se comerá, mas será consumida no fogo. Aquêle queestiver limpo, poderá comer dela."
+      "texto": "A carne, que tiver tocado alguma coisa imunda, não se comerá, mas será consumida no fogo. Aquêle que estiver limpo, poderá comer dela."
     },
     {
       "n": 20,
-      "texto": "O homem, que estando sujo, comer da carne dashóstias pacíficas, que foram oferecidas ao Senhor, perecerá do meio do seu povo."
+      "texto": "O homem, que estando sujo, comer da carne das hóstias pacíficas, que foram oferecidas ao Senhor, perecerá do meio do seu povo."
     },
     {
       "n": 21,
-      "texto": "E o que tendo tocado qualquer coisa imunda, ouseja cle homem ou seja de besta, ou geralmente de tôdaoutra coisa, que possa sujar, não deixa de comer desta carne, perecerá do meio do seu povo."
+      "texto": "E o que tendo tocado qualquer coisa imunda, ou seja de homem ou seja de bêsta, ou geralmente de tôda outra coisa, que possa sujar, não deixa de comer desta carne, perecerá do meio do seu povo."
     },
     {
       "n": 22,
@@ -94,25 +92,23 @@
     },
     {
       "n": 23,
-      "texto": "Dize aos filhos de Israel: Não comereis gordura de ovelha, nem de boi, nem de cabra.",
-      "nota": "fn7_3"
+      "texto": "Dize aos filhos de Israel: Não comereis gordura de ovelha, nem de boi, nem de cabra. <sup data-nota=\"fn7_3\">(3)</sup>"
     },
     {
       "n": 24,
-      "texto": "Podereis servir-vos para diversos usos da gordura duma besta, que morresse por si mesma, ou da quefôsse tomada por outra besta."
+      "texto": "Podereis servir-vos para diversos usos da gordura duma bêsta, que morresse por si mesma, ou da que fôsse tomada por outra bêsta."
     },
     {
       "n": 25,
-      "texto": "Se alguém comer da gordura, que se deve ofere cer, e queimar diante do Senhor, será exterminado domeio do seu povo."
+      "texto": "Se alguém comer da gordura, que se deve oferecer, e queimar diante do Senhor, será exterminado do meio do seu povo."
     },
     {
       "n": 26,
-      "texto": "Não tomareis, para sustento vosso, sangue deanimal algum, tanto das aves, como dos rebanhos.",
-      "nota": "fn7_4"
+      "texto": "Não tomareis, para sustento vosso, sangue de animal algum, tanto das aves, como dos rebanhos. <sup data-nota=\"fn7_4\">(4)</sup>"
     },
     {
       "n": 27,
-      "texto": "Tôda pessoa, que comer do sangue, perecerá domeio do seu povo."
+      "texto": "Tôda pessoa, que comer do sangue, perecerá do meio do seu povo."
     },
     {
       "n": 28,
@@ -120,15 +116,15 @@
     },
     {
       "n": 29,
-      "texto": "Fala aos filhos de Israel, e dize-lhes: Aquêle, queoferece ao Senhor uma hóstia pacífica, oferece-lhe aomesmo tempo o sacrifício, isto é, as libações, de que eladeve ir acompanhada."
+      "texto": "Fala aos filhos de Israel, e dize-lhes: Aquêle, que oferece ao Senhor uma hóstia pacífica, oferece-lhe ao mesmo tempo o sacrifício, isto é, as libações, de que ela deve ir acompanhada."
     },
     {
       "n": 30,
-      "texto": "Terá na mão a gordura, e o peito da hóstia; edepois que tiver consagrado uma, e outra coisa ao Senhor, entregá-las-á ao sacerdote."
+      "texto": "Terá na mão a gordura, e o peito da hóstia; e depois que tiver consagrado uma, e outra coisa ao Senhor, entregá-las-á ao sacerdote."
     },
     {
       "n": 31,
-      "texto": "que fará queimar a gordura sôbre o altar; e opeito será para. Aarão, e seus filhos."
+      "texto": "que fará queimar a gordura sôbre o altar; e o peito será para Aarão, e seus filhos."
     },
     {
       "n": 32,
@@ -136,45 +132,45 @@
     },
     {
       "n": 33,
-      "texto": "Aquêle dentre os filhos de Aarão, que oferecero sangue, e a gordura, terá também à sua parte a espádua direita."
+      "texto": "Aquêle dentre os filhos de Aarão, que oferecer o sangue, e a gordura, terá também à sua parte a espádua direita."
     },
     {
       "n": 34,
-      "texto": "Porque eu reservei para mim da carne das hóstias pacíficas, oferecidas pelos filhos de Israel, o peito, que se tirou delas, e a espádua que dêle foi separada: e eu as dei ao sacerdote Aarão, e a seus filhos por uma lei,que será perpètuamente observada por todo o povo de Israel"
+      "texto": "Porque eu reservei para mim da carne das hóstias pacíficas, oferecidas pelos filhos de Israel, o peito, que se tirou delas, e a espádua que dêle foi separada: e eu as dei ao sacerdote Aarão, e a seus filhos por uma lei, que será perpètuamente observada por todo o povo de Israel."
     },
     {
       "n": 35,
-      "texto": "Êste é o direito da unção de Aarão, e de seus filhos, nas cerimónias do Senhor, o qual direito êles adqui riram no dia, em que Moisés lhos apresentou, para exercerem as funções do sacerdócio."
+      "texto": "Êste é o direito da unção de Aarão, e de seus filhos, nas cerimônias do Senhor, o qual direito êles adquiriram no dia, em que Moisés lhos apresentou, para exercerem as funções do sacerdócio."
     },
     {
       "n": 36,
-      "texto": "E isto é o que o Senhor mandou que lhes dessemos filhos de Israel por uma religiosa observância, quedeve passar de idade em idade a todos os seus descendentes."
+      "texto": "E isto é o que o Senhor mandou que lhes dessem os filhos de Israel por uma religiosa observância, que deve passar de idade em idade a todos os seus descendentes."
     },
     {
       "n": 37,
-      "texto": "Eis-aqui a lei do holocausto, e do sacrifício pelopecado, e pelo delito das consagrações, e das vítimas pacíficas,"
+      "texto": "Eis-aqui a lei do holocausto, e do sacrifício pelo pecado, e pelo delito das consagrações, e das vítimas pacíficas,"
     },
     {
       "n": 38,
-      "texto": "a qual o Senhor deu a Moisés no Monte Sinai, quando ordenou aos filhos de Israel, que oferecessem assuas oblações ao Senhor no deserto de Sinai."
+      "texto": "a qual o Senhor deu a Moisés no Monte Sinai, quando ordenou aos filhos de Israel, que oferecessem as suas oblações ao Senhor no deserto de Sinai."
     }
   ],
   "notas": {
     "fn7_1": {
       "rotulo": "PÃES FERMENTADOS",
-      "texto": "Êste pão não figurava no sacrifício pròpriamente dito; aparecia sòmente para se comer com acarne das vítimas, na refeição que se seguia ao sacrifício."
+      "texto": "Êste pão não figurava no sacrifício prôpriamente dito; aparecia sòmente para se comer com a carne das vítimas, na refeição que se seguia ao sacrifício."
     },
     "fn7_2": {
       "rotulo": "NO TERCEIRO DIA",
-      "texto": "A ciência médica justifica, sob oponto de vista higiénico, esta prescrição de Moisés e outras domesmo gênero, relativas à carne dos animais. No clima ardente da Síria, a carne sofre uma decomposição rápida; deixando-a corrom per, injuriava-se a Deus, porque se tratava duma carne santificada .e prejudicava-se o homem que ingeria um veneno."
+      "texto": "A ciência médica justifica, sob o ponto de vista higiênico, esta prescrição de Moisés e outras do mesmo gênero, relativas à carne dos animais. No clima ardente da Síria, a carne sofre uma decomposição rápida; deixando-a corromper, injuriava-se a Deus, porque se tratava duma carne santificada e prejudicava-se o homem que ingeria um veneno."
     },
     "fn7_3": {
-      "rotulo": "NAO COMEREIS GORDURA",
-      "texto": "Esta proibição é de caráter higiénico. “ A gordura é um alimento pouco digerível, e queperturba muitos estômagos: manda Moisés queimar sôbre o altar dos holocaustos a gordura que reveste os órgãos abdominais, e comrazão, porque esta envolve os g&nglios linfáticos, onde se encontram gérmens parasitários.” (Gueneau de Muny, Êtude sur 1’hygiène de Molse, pág. 8, 9)."
+      "rotulo": "NÃO COMEREIS GORDURA",
+      "texto": "Esta proibição é de caráter higiênico. “A gordura é um alimento pouco digerível, e que perturba muitos estômagos: manda Moisés queimar sôbre o altar dos holocaustos a gordura que reveste os órgãos abdominais, e com razão, porque esta envolve os gânglios linfáticos, onde se encontram gérmens parasitários.” (Gueneau de Muny, Étude sur l’hygiène de Moïse, pág. 8, 9)."
     },
     "fn7_4": {
       "rotulo": "SANGUE DE ANIMAL ALGUM",
-      "texto": "E’ no sangue, diz omesmo autor, citado na nota antecedente, que circulam os gérmens dum grande número de moléstias infecdosas."
+      "texto": "E’ no sangue, diz o mesmo autor, citado na nota antecedente, que circulam os gérmens dum grande número de moléstias infecciosas."
     }
   }
 }

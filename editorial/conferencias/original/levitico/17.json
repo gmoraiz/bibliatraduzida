@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-02.pdf",
+      "paginas": [
+        386,
+        391
+      ],
+      "sha256": "4feeb12d779d66f64693a14d1f0db7f939117def668b6a634683ee2c40a78762"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Fallou mais o Senhor a Moysés"
+  },
+  "ultimo": {
+    "versiculo": 16,
+    "trecho": "levará a pena da sua iniquidade."
+  },
+  "observacao": "A página 391 também traz o início do capítulo XVIII. No lugar do versículo 13, a página 390 imprime 23.",
+  "recorte_sha256": "cbf05f9634c249cc00825e9155a6c9f17d3585283bc054d63d89b574dd81016b",
+  "ocr_sha256": "8cf4cf794a17f600175fdbd65eecc66f1cb25b9c54e1cd738a69c8aeb9056623"
+}

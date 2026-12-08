@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-02.pdf",
+      "paginas": [
+        398,
+        406
+      ],
+      "sha256": "4feeb12d779d66f64693a14d1f0db7f939117def668b6a634683ee2c40a78762"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Fallou o Senhor a Moysés"
+  },
+  "ultimo": {
+    "versiculo": 37,
+    "trecho": "e executai-as. Eu sou o Senhor."
+  },
+  "observacao": "A página 406 conserva os últimos versículos e os rodapés (l) e (m). No lugar do versículo 13, a página 400 (374 impressa) traz 14. O versículo seguinte também traz 14.",
+  "recorte_sha256": "f9b90819614fc184c9da94d435e6feea48ca73f0b1c8d6669dd4ea56c18dba76",
+  "ocr_sha256": "fa827ad47f97ae3db4379be643a8cab6e09497301a3ef41c2e58d2029424c5aa"
+}

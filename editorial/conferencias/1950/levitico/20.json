@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-01.pdf",
+      "paginas": [
+        441,
+        445
+      ],
+      "sha256": "0a44ed6fed04906c105badef0a5fb4515dbfd63276c30badb12e69d48b9cd484"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Falou mais o Senhor a Moisés, dizendo:"
+  },
+  "ultimo": {
+    "versiculo": 27,
+    "trecho": "o seu sangue recaia sôbre êles."
+  },
+  "recorte_sha256": "bbd4c93794e065ef231abf9937e9bf8b95a7cd1a328edc4ce3d54df3c19332ab",
+  "observacao": "A página 441 também contém o fim de Lv 19. A página 445 também contém o início de Lv 21.",
+  "ocr_sha256": "3e46443aa5a11eeba8f378d064cba2fe681e0232a7cec03e61c06561a038b81b"
+}

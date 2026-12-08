@@ -4,7 +4,7 @@
   "versiculos": [
     {
       "n": 1,
-      "texto": "Ego Dominus Deus vester : Non facietis vobis idolum et sculptile, nec titulos erigetis, nec insignem lapidem ponetis in terra vestra, ut adoretis eum. Ego enim sum Dominus Deus vester."
+      "texto": "Ego Dominus Deus vester : non facietis vobis idolum, et sculptile, nec titulos erigetis, nec insignem lapidem ponetis in terra vestra, ut adoretis eum. Ego enim sum Dominus Deus vester."
     },
     {
       "n": 2,
@@ -48,11 +48,11 @@
     },
     {
       "n": 12,
-      "texto": "Ambulabo inter vos, et ero vester Deus, vosque eritis populus meus."
+      "texto": "Ambulabo inter vos, et ero Deus vester, vosque eritis populus meus."
     },
     {
       "n": 13,
-      "texto": "Ego Dominus Deus vester, qui eduxi vos de terra Ægyptiorum, ne serviretis eis, et qui confregi catenas cervicum vestrarum, ut incederetis erecti."
+      "texto": "Ego Dominus Deus vester, qui eduxi vos de terra Ægyptiorum, ne serviretis eis : et qui confregi catenas cervicum vestrarum, ut incederetis erecti."
     },
     {
       "n": 14,
@@ -60,11 +60,11 @@
     },
     {
       "n": 15,
-      "texto": "si spreveritis leges meas, et judicia mea contemnatis, ut non faciatis ea quæ a me constituta sunt, et ad irritum perducatis pactum meum :"
+      "texto": "si spreveritis leges meas, et judicia mea contempseritis, ut non faciatis ea quæ a me constituta sunt, et ad irritum perducatis pactum meum :"
     },
     {
       "n": 16,
-      "texto": "ego quoque hæc faciam vobis : visitabo vos velociter in egestate et ardore, qui conficiat oculos vestros, et consumat animas vestras. Frustra seretis sementem, quæ ab hostibus devorabitur."
+      "texto": "ego quoque hæc faciam vobis : visitabo vos velociter in egestate, et ardore, qui conficiat oculos vestros, et consumat animas vestras. Frustra seretis sementem, quæ ab hostibus devorabitur."
     },
     {
       "n": 17,
@@ -88,7 +88,7 @@
     },
     {
       "n": 22,
-      "texto": "immittamque in vos bestias agri, quæ consumant et vos et pecora vestra, et ad paucitatem cuncta redigant, desertæque fiant viæ vestræ."
+      "texto": "immittamque in vos bestias agri, quæ consumant vos, et pecora vestra, et ad paucitatem cuncta redigant, desertæque fiant viæ vestræ."
     },
     {
       "n": 23,
@@ -96,11 +96,11 @@
     },
     {
       "n": 24,
-      "texto": "ego quoque contra vos adversus incedam, et percutiam vos septies propter peccata vestra."
+      "texto": "ego quoque contra vos adversus incedam, et percutiam vos septies propter peccata vestra,"
     },
     {
       "n": 25,
-      "texto": "Inducamque super vos gladium ultorem fœderis mei. Cumque confugeritis in urbes, mittam pestilentiam in medio vestri, et trademini in manibus hostium,"
+      "texto": "inducamque super vos gladium ultorem fœderis mei. Cumque confugeritis in urbes, mittam pestilentiam in medio vestri, et trademini in manibus hostium,"
     },
     {
       "n": 26,
@@ -112,7 +112,7 @@
     },
     {
       "n": 28,
-      "texto": "et ego incedam adversus vos in furore contrario, et corripiam vos septem plagis propter peccata vestra,"
+      "texto": "et ego incedam adversus vos in furore contrario, et corripiam vos septem plagis propter peccata vestra :"
     },
     {
       "n": 29,
@@ -148,7 +148,7 @@
     },
     {
       "n": 37,
-      "texto": "et corruent singuli super fratres suos quasi bella fugientes, nemo vestrum inimicis audebit resistere."
+      "texto": "et corruent singuli super fratres suos, quasi bella fugientes, nemo vestrum inimicis audebit resistere."
     },
     {
       "n": 38,
@@ -176,15 +176,11 @@
     },
     {
       "n": 44,
-      "texto": "Et tamen etiam cum essent in terra hostili, non penitus abjeci eos, neque sic despexi ut consumerentur, et irritum facerem pactum meum cum eis. Ego enim sum Dominus Deus eorum,"
+      "texto": "Et tamen etiam cum essent in terra hostili, non penitus abjeci eos, neque sic despexi ut consumerentur, et irritum facerent pactum meum cum eis. Ego enim sum Dominus Deus eorum,"
     },
     {
       "n": 45,
-      "texto": "et recordabor fœderis mei pristini, quando eduxi eos de terra Ægypti in conspectu gentium, ut essem Deus eorum. Ego Dominus."
-    },
-    {
-      "n": 46,
-      "texto": "Hæc sunt judicia, atque præcepta, et leges, quas dedit Dominus inter se et filios Israël in monte Sinai per manum Moysi."
+      "texto": "et recordabor fœderis mei pristini, quando eduxi eos de terra Ægypti in conspectu gentium, ut essem Deus eorum. Ego Dominus. Hæc sunt judicia atque præcepta et leges quas dedit Dominus inter se et filios Israël in monte Sinai per manum Moysi."
     }
   ],
   "notas": {},

@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-01.pdf",
+      "paginas": [
+        426,
+        431
+      ],
+      "sha256": "0a44ed6fed04906c105badef0a5fb4515dbfd63276c30badb12e69d48b9cd484"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Falou o Senhor a Moisés depois da morte"
+  },
+  "ultimo": {
+    "versiculo": 34,
+    "trecho": "conforme o Senhor lho tinha ordenado."
+  },
+  "recorte_sha256": "a6140bf6723d0041eeae6ad7fee76e57772fb8ad34ff107124f5f927cf233d3e",
+  "observacao": "A página 431 também contém o início de Lv 17.",
+  "ocr_sha256": "54163f061c86cff5b3b21449a4a32b5eb485eb8f7b9de5f5508ddf62bf216c93"
+}

@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-01.pdf",
+      "paginas": [
+        460,
+        467
+      ],
+      "sha256": "0a44ed6fed04906c105badef0a5fb4515dbfd63276c30badb12e69d48b9cd484"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Falou outrossim o Senhor a Moisés"
+  },
+  "ultimo": {
+    "versiculo": 55,
+    "trecho": "que eu tirei do Egito."
+  },
+  "recorte_sha256": "9c4b8428af4b2a41a832e23e5f5d3c5e42f0abc9815c36b855cb0722dfdcea78",
+  "observacao": "A página 460 também contém o fim de Lv 24. A página 467 também contém o início de Lv 26.",
+  "ocr_sha256": "09e5a05f83f199775948c94c2a0f86c1249bf56371e595a671197fd7a4ec50c8"
+}

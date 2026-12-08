@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-02.pdf",
+      "paginas": [
+        336,
+        346
+      ],
+      "sha256": "4feeb12d779d66f64693a14d1f0db7f939117def668b6a634683ee2c40a78762"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Depois fallou o Senhor a Moysés"
+  },
+  "ultimo": {
+    "versiculo": 47,
+    "trecho": "que deveis comer, ou rejeitar."
+  },
+  "observacao": "A página 336 traz o final do capítulo X. A página 346 também traz o começo do capítulo XII.",
+  "recorte_sha256": "058294844a3e2fe3238c050676a594d2c7872964591015f59d669c9081294b5a",
+  "ocr_sha256": "d79f55473dd055e8eaec715ae9ec5d59536c3057b57699b66559683255e5abf2"
+}

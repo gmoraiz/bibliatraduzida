@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-02.pdf",
+      "paginas": [
+        460,
+        467
+      ],
+      "sha256": "4feeb12d779d66f64693a14d1f0db7f939117def668b6a634683ee2c40a78762"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Fallou mais o Senhor a Moysés"
+  },
+  "ultimo": {
+    "versiculo": 34,
+    "trecho": "para os filhos d’Israel no monte Sinai."
+  },
+  "observacao": "A página física 467, impressa 441, termina com «Fim do Livro do Levitico.».",
+  "recorte_sha256": "643c01668fa4556c991be9e30a35a7832b8cd97536a9d4366cc7e669eb5614d2",
+  "ocr_sha256": "d34b792cc58f165b44f228d09414f86a485a0198dee0c7bca695e28930c50b1e"
+}

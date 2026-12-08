@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-01.pdf",
+      "paginas": [
+        386,
+        389
+      ],
+      "sha256": "0a44ed6fed04906c105badef0a5fb4515dbfd63276c30badb12e69d48b9cd484"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Se um homem pecou, porque ouvindo fazer"
+  },
+  "ultimo": {
+    "versiculo": 19,
+    "trecho": "porque delinquiu por ignorância contra o Senhor."
+  },
+  "recorte_sha256": "4cb4a3ec876fa780ed1212f3ac3da9f5daec21a3085e7358e9d721d2b1c71903",
+  "observacao": "A página 386 também contém o fim de Lv 4. A página 389 também contém o início de Lv 6.",
+  "ocr_sha256": "d34b5c3ea5faf056918f33ac7be0566c24ee804777a6229723e522d355c1329b"
+}

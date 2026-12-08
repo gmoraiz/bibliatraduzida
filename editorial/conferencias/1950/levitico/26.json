@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-01.pdf",
+      "paginas": [
+        467,
+        472
+      ],
+      "sha256": "0a44ed6fed04906c105badef0a5fb4515dbfd63276c30badb12e69d48b9cd484"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Eu sou o Senhor vosso Deus."
+  },
+  "ultimo": {
+    "versiculo": 45,
+    "trecho": "entre êle, e os filhos de Israel."
+  },
+  "recorte_sha256": "e1914fd16a8af8aa8a9e535a07df7016ad9d0b6b99d13de68708bc3951145e48",
+  "observacao": "A página 467 também contém o fim de Lv 25. A página 472 também contém o início de Lv 27.",
+  "ocr_sha256": "aebf888520b20b49c62041fd9d7d5a921137b63c83fbe06d24e003ac5ce4dbea"
+}

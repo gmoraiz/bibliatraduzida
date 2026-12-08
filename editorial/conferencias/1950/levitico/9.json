@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-01.pdf",
+      "paginas": [
+        400,
+        402
+      ],
+      "sha256": "0a44ed6fed04906c105badef0a5fb4515dbfd63276c30badb12e69d48b9cd484"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Ao oitavo dia chamou Moisés a Aarão"
+  },
+  "ultimo": {
+    "versiculo": 24,
+    "trecho": "com o rosto em terra. (3)"
+  },
+  "recorte_sha256": "8c714e98b6e44bf9000924206d7d1797fb56d66102552f7f1c70b02feb99b4a1",
+  "observacao": "A página 400 também contém o fim de Lv 8.",
+  "ocr_sha256": "ffda960ef0f41602a5687f4c046e90dfc15fd99944027d02a99b2c3e9fc90230"
+}

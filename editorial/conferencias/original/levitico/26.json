@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-02.pdf",
+      "paginas": [
+        450,
+        459
+      ],
+      "sha256": "4feeb12d779d66f64693a14d1f0db7f939117def668b6a634683ee2c40a78762"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Eu sou o Senhor vosso Deos."
+  },
+  "ultimo": {
+    "versiculo": 45,
+    "trecho": "entre elle, e os filhos d’Israel."
+  },
+  "observacao": "O último versículo, 45, inclui a frase «Estas são as ordenações».",
+  "recorte_sha256": "3b6f6a52bc8f12660c42066b7c381ddafbc98a4cf6c04915ce1e9672aad799b3",
+  "ocr_sha256": "bedf71eca69e51362265915a19d83c6128bd30004ca09cc57adb24233556c8b8"
+}

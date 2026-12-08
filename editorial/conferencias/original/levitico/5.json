@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-02.pdf",
+      "paginas": [
+        299,
+        304
+      ],
+      "sha256": "4feeb12d779d66f64693a14d1f0db7f939117def668b6a634683ee2c40a78762"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Se hum homem peccou"
+  },
+  "ultimo": {
+    "versiculo": 19,
+    "trecho": "porque delinquio por ignorancia contra o Senhor."
+  },
+  "observacao": "A página 304 contém o início de Lv 6. A nota (c) de Lv 5:15 termina na página 303.",
+  "recorte_sha256": "f198040df0013666382c2fcdc909c13d2ebec589a9564f61e65b2b22b51c1561",
+  "ocr_sha256": "de3af14f59bf1fde07098384af72ef4a67088b577d3ffec83180d59926ec82ad"
+}

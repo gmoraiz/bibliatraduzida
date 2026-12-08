@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-01.pdf",
+      "paginas": [
+        410,
+        411
+      ],
+      "sha256": "0a44ed6fed04906c105badef0a5fb4515dbfd63276c30badb12e69d48b9cd484"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Tornou o Senhor a falar a Moisés"
+  },
+  "ultimo": {
+    "versiculo": 8,
+    "trecho": "e ela será assim purificada. (2)"
+  },
+  "recorte_sha256": "2c7c29aec2cbd1f9a51c712a65083c5e30cfc04407df92fca3c42ce3bdd929e2",
+  "observacao": "A página 410 também contém o fim de Lv 11. A página 411 também contém o início de Lv 13.",
+  "ocr_sha256": "cb8e559c898b6f2f109f9746e3133197f59ad43b1d6193a1df2de4af59e9e88c"
+}

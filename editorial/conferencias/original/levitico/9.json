@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-02.pdf",
+      "paginas": [
+        325,
+        329
+      ],
+      "sha256": "4feeb12d779d66f64693a14d1f0db7f939117def668b6a634683ee2c40a78762"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Ao oitavo dia chamou Moysés"
+  },
+  "ultimo": {
+    "versiculo": 24,
+    "trecho": "prostrando-se com o rosto em terra."
+  },
+  "observacao": "A página 329 encerra o versículo 24 e a continuação do seu rodapé. O capítulo X começa na página 330.",
+  "recorte_sha256": "b66d377d3d31a9743c0d485ff5d7d9e32c6a8afb68f46d10e61363721c8e1416",
+  "ocr_sha256": "b63a2dc0af986fa6de4c607564504efadfd51adf1fb981bdf932ce57702eba4c"
+}

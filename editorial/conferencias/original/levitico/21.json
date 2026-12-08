@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-02.pdf",
+      "paginas": [
+        413,
+        418
+      ],
+      "sha256": "4feeb12d779d66f64693a14d1f0db7f939117def668b6a634683ee2c40a78762"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Disse tambem o Senhor a Moysés"
+  },
+  "ultimo": {
+    "versiculo": 24,
+    "trecho": "tudo o que lhe havia sido mandado."
+  },
+  "observacao": "A data marginal acompanha o primeiro versículo na página 413. Na página 414 (388 impressa), tanto o quarto como o quinto versículo trazem o número 5.",
+  "recorte_sha256": "40c7470cf8f2880fd8878a77327f09f127bdb1f758f59f59851563e57ceadd6a",
+  "ocr_sha256": "46990e7e06d561f046d2e03e1fb5c3a46ace52e68870c5910de30d16442ab9df"
+}

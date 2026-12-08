@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-02.pdf",
+      "paginas": [
+        284,
+        287
+      ],
+      "sha256": "4feeb12d779d66f64693a14d1f0db7f939117def668b6a634683ee2c40a78762"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Quando qualquer pessoa fizer ao Senhor"
+  },
+  "ultimo": {
+    "versiculo": 16,
+    "trecho": "e todo o incenso."
+  },
+  "observacao": "A página 287 contém o início de Lv 3 e os rodapés desse capítulo.",
+  "recorte_sha256": "12dc691342d3c4a578e9893d9dd2c6e1bd364a9e2ea74e8b5bc1ad495904a597",
+  "ocr_sha256": "f6e7ab11f97f063a5c8c795be9bac1b547642e90a2eb29996a82f9f829cb5617"
+}

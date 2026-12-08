@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-01.pdf",
+      "paginas": [
+        375,
+        377
+      ],
+      "sha256": "0a44ed6fed04906c105badef0a5fb4515dbfd63276c30badb12e69d48b9cd484"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Chamou o Senhor a Moisés"
+  },
+  "ultimo": {
+    "versiculo": 17,
+    "trecho": "uma oblação de suavíssimo cheiro."
+  },
+  "recorte_sha256": "1e3924382d6ebf363289f82efcb3381b24c5ae52f957dd90f8c3a0f383672a60",
+  "observacao": "O capítulo ocupa as páginas 375 a 377.",
+  "ocr_sha256": "b62eef518e04275a3605ef649bfa7d0451c4348fe0a847495141801927f92927"
+}

@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-02.pdf",
+      "paginas": [
+        419,
+        425
+      ],
+      "sha256": "4feeb12d779d66f64693a14d1f0db7f939117def668b6a634683ee2c40a78762"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Fallou tambem o Senhor a Moysés"
+  },
+  "ultimo": {
+    "versiculo": 33,
+    "trecho": "Eu sou o Senhor."
+  },
+  "observacao": "Da abertura na página impressa 393 ao final na 399.",
+  "recorte_sha256": "962d9e3b938c4a3b8e23a078a799dbacaf25c3c7c3caf510efe37be76ac97633",
+  "ocr_sha256": "723938f2015c90d32d855107f92a2abba094809f330f7c26ebcf5214f9b1ed49"
+}

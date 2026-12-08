@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-02.pdf",
+      "paginas": [
+        391,
+        398
+      ],
+      "sha256": "4feeb12d779d66f64693a14d1f0db7f939117def668b6a634683ee2c40a78762"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Fallou o Senhor a Moysés"
+  },
+  "ultimo": {
+    "versiculo": 30,
+    "trecho": "Eu sou o Senhor vosso Deos."
+  },
+  "observacao": "As páginas inicial e final são compartilhadas com os capítulos XVII e XIX.",
+  "recorte_sha256": "29ad26614d67fa5b416cd55d8ead0f1cd4c4969c9e2ab98c44b08478456e3d76",
+  "ocr_sha256": "2fb0b6709acba9a89fc9126a8947ff9c2c6daed1d37ec84135196d128f930092"
+}

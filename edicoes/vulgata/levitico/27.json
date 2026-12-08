@@ -20,15 +20,15 @@
     },
     {
       "n": 5,
-      "texto": "A quinto autem anno usque ad vigesimum, masculus dabit viginti siclos : femina decem."
+      "texto": "A quinto autem anno usque ad vigesimum, masculus dabit viginti siclos : femina, decem."
     },
     {
       "n": 6,
-      "texto": "Ab uno mense usque ad annum quintum, pro masculo dabuntur quinque sicli : pro femina tres."
+      "texto": "Ab uno mense usque ad annum quintum, pro masculo dabuntur quinque sicli : pro femina, tres."
     },
     {
       "n": 7,
-      "texto": "Sexagenarius et ultra masculus dabit quindecim siclos : femina decem."
+      "texto": "Sexagenarius et ultra masculus dabit quindecim siclos : femina, decem."
     },
     {
       "n": 8,
@@ -48,7 +48,7 @@
     },
     {
       "n": 12,
-      "texto": "qui dijudicans utrum bonum an malum sit, statuet pretium."
+      "texto": "qui judicans utrum bonum an malum sit, statuet pretium."
     },
     {
       "n": 13,
@@ -64,11 +64,11 @@
     },
     {
       "n": 16,
-      "texto": "Quod si agrum possessionis suæ voverit, et consecraverit Domino, juxta mensuram sementis æstimabitur pretium : si triginta modiis hordei seritur terra, quinquaginta siclis veniet argenti."
+      "texto": "Quod si agrum possessionis suæ voverit, et consecraverit Domino, juxta mensuram sementis æstimabitur pretium : si triginta modiis hordei seritur terra, quinquaginta siclis venundetur argenti."
     },
     {
       "n": 17,
-      "texto": "Si statim ab anno jubilæi incipientis voverit agrum, quanto valere potest, tanto æstimabitur."
+      "texto": "Si statim ab anno incipientis jubilæi voverit agrum, quanto valere potest, tanto æstimabitur."
     },
     {
       "n": 18,
@@ -80,11 +80,11 @@
     },
     {
       "n": 20,
-      "texto": "Sin autem noluerit redimere, sed alteri cuilibet fuerit venundatus, ultra eum qui voverat redimere non poterit :"
+      "texto": "Sin autem noluerit redimere, sed alteri cuilibet fuerit venundatus, ultra eum qui voverat redimere non poterit."
     },
     {
       "n": 21,
-      "texto": "quia cum jubilæi venerit dies, sanctificatus erit Domino, et possessio consecrata ad jus pertinet sacerdotum."
+      "texto": "Quia cum jubilæi venerit dies, sanctificatus erit Domino, et possessio consecrata ad jus pertinet sacerdotum."
     },
     {
       "n": 22,
@@ -112,11 +112,11 @@
     },
     {
       "n": 28,
-      "texto": "Omne quod Domino consecratur, sive homo fuerit, sive animal, sive ager, non vendetur, nec redimi poterit. Quidquid semel fuerit consecratum, Sanctum sanctorum erit Domino."
+      "texto": "Omne quod Domino consecratur, sive homo fuerit, sive animal, sive ager, non vendetur, nec redimi poterit. Quidquid semel fuerit consecratum, Sanctum sanctorum erit Domino :"
     },
     {
       "n": 29,
-      "texto": "Et omnis consecratio, quæ offertur ab homine, non redimetur, sed morte morietur."
+      "texto": "et omnis consecratio, quæ offertur ab homine, non redimetur, sed morte morietur."
     },
     {
       "n": 30,
@@ -128,11 +128,11 @@
     },
     {
       "n": 32,
-      "texto": "Omnium decimarum bovis et ovis et capræ, quæ sub pastoris virga transeunt, quidquid decimo loco venerit, sanctificabitur Domino."
+      "texto": "Omnium decimarum bovis et ovis et capræ, quæ sub pastoris virga transeunt, quidquid decimum venerit, sanctificabitur Domino."
     },
     {
       "n": 33,
-      "texto": "Non eligetur nec bonum nec malum, nec altero commutabitur : si quis mutaverit, et quod mutatum est, et pro quo mutatum est, sanctificabitur Domino, et non redimetur."
+      "texto": "Non eligetur nec bonum nec malum, nec altero commutabitur, si quis mutaverit : et quod mutatum est, et pro quo mutatum est, sanctificabitur Domino, et non redimetur."
     },
     {
       "n": 34,

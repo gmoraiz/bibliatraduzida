@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-02.pdf",
+      "paginas": [
+        376,
+        385
+      ],
+      "sha256": "4feeb12d779d66f64693a14d1f0db7f939117def668b6a634683ee2c40a78762"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Fallou o Senhor a Moysés"
+  },
+  "ultimo": {
+    "versiculo": 34,
+    "trecho": "conforme o Senhor lho tinha ordenado."
+  },
+  "observacao": "A página 385 encerra o último versículo e as notas (i) e (l). O capítulo XVII começa na página 386. No lugar do versículo 7, a página 378 imprime 5.",
+  "recorte_sha256": "ae0b5af15392906bf4c14a89b229e540b09127a1e46950c218d7d48e150c324f",
+  "ocr_sha256": "c08e0613654704b558662aacc27545a40c8815cfb86e6fde5465f05261734a40"
+}

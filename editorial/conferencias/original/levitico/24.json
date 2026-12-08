@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-02.pdf",
+      "paginas": [
+        435,
+        439
+      ],
+      "sha256": "4feeb12d779d66f64693a14d1f0db7f939117def668b6a634683ee2c40a78762"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Fallou mais o Senhor a Moysés"
+  },
+  "ultimo": {
+    "versiculo": 23,
+    "trecho": "o que o Senhor havia ordenado a Moysés."
+  },
+  "observacao": "A página 439 contém o fim de XXIV e o começo de XXV.",
+  "recorte_sha256": "06284d425f2b21dd08d8c66425f1f1d89ebc582b5a0948c587bfe6676a67f49c",
+  "ocr_sha256": "e2c2e80413e64f21d30639f6bbe0941d75416cacb5d05e7c954e3c6a65d76a96"
+}

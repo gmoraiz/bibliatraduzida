@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-02.pdf",
+      "paginas": [
+        304,
+        310
+      ],
+      "sha256": "4feeb12d779d66f64693a14d1f0db7f939117def668b6a634683ee2c40a78762"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Tornou o Senhor a fallar a Moysés"
+  },
+  "ultimo": {
+    "versiculo": 30,
+    "trecho": "mas será queimada no fogo."
+  },
+  "observacao": "A página 304 também contém o fim de Lv 5. O capítulo VII começa na página 311.",
+  "recorte_sha256": "0c44bab3bc50a84c36613dbd338a7daa0ad83d419e7d01d9e6e9fb5191c68799",
+  "ocr_sha256": "dcb03cf1bc7c2b02f4e75c08ef5b0cc5a1bd6c0a6131f9392e3f6d4cb6b7588f"
+}

@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-02.pdf",
+      "paginas": [
+        346,
+        348
+      ],
+      "sha256": "4feeb12d779d66f64693a14d1f0db7f939117def668b6a634683ee2c40a78762"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Tornou o Senhor a fallar a Moysés"
+  },
+  "ultimo": {
+    "versiculo": 8,
+    "trecho": "e ella será assim purificada."
+  },
+  "observacao": "A página 348 encerra o último versículo e a nota (b), antes do início do capítulo XIII.",
+  "recorte_sha256": "9c7b0ae91d37697f396c9c0fe5623b7543ac0557dc7b4fb7473d6ff1daae7588",
+  "ocr_sha256": "628773817a3b53214347c4b5d1ffbec4d7c4aa6703a7c58d0e9eb4da53dd14b3"
+}

@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-01.pdf",
+      "paginas": [
+        392,
+        396
+      ],
+      "sha256": "0a44ed6fed04906c105badef0a5fb4515dbfd63276c30badb12e69d48b9cd484"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Eis-aqui a lei da hóstia"
+  },
+  "ultimo": {
+    "versiculo": 38,
+    "trecho": "ao Senhor no deserto de Sinai."
+  },
+  "recorte_sha256": "73c4a597846b5cbaaddc8349966eb5c387e3925d9a67c50cd47870d8beabee92",
+  "observacao": "A página 392 também contém o fim de Lv 6. A página 396 também contém o início de Lv 8.",
+  "ocr_sha256": "3a07e7c356b10604d1b391a189ba48ded237695bd8c8ed08326f78cf300d40be"
+}
