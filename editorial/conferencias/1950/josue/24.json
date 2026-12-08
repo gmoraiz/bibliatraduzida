@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-02.pdf",
+      "paginas": [
+        351,
+        356
+      ],
+      "sha256": "f13458ab608159cda4947bc31c77505c5aeaf2c3a6594516b953d3376c5c858b"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "E Josué reuniu tôdas as tribos de Israel"
+  },
+  "ultimo": {
+    "versiculo": 33,
+    "trecho": "que lhe foi dada no monte Efraim. (6)"
+  },
+  "recorte_sha256": "c6786a88241ecd48f859bc16336b3fede3a2400c20f28a67fecf252739b35ed5",
+  "observacao": "A p. 351 também contém o fim de Josué 23. A nota (5) atravessa as pp. 355–356 e a nota (6) termina na p. 356. A página seguinte inicia Juízes.",
+  "ocr_sha256": "f37c7e29688e60b49f7ea1536e8c3caeb93138c32e5a4a9af81390f644784e8b"
+}

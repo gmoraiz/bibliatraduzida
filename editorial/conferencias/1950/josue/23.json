@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-02.pdf",
+      "paginas": [
+        349,
+        351
+      ],
+      "sha256": "f13458ab608159cda4947bc31c77505c5aeaf2c3a6594516b953d3376c5c858b"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Passado pois muito tempo"
+  },
+  "ultimo": {
+    "versiculo": 16,
+    "trecho": "desta excelente terra, que vos deu. (5)"
+  },
+  "recorte_sha256": "ee04154edbe75567bf1fb3588b5a5c3122f334440543c2d7b0cc8244be5eae5a",
+  "observacao": "Começa na p. 349 depois de 22:34. A nota (2) atravessa as pp. 349–350. A p. 351 contém as notas (3)–(5) e o começo de Josué 24.",
+  "ocr_sha256": "d7eaa7e2b8d202420e36a9b3350c79dd9d0c1ad5497a4fcaead5d75881dbaa87"
+}

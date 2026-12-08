@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-02.pdf",
+      "paginas": [
+        316,
+        318
+      ],
+      "sha256": "f13458ab608159cda4947bc31c77505c5aeaf2c3a6594516b953d3376c5c858b"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Êstes são os reis,"
+  },
+  "ultimo": {
+    "versiculo": 24,
+    "trecho": "Por todos trinta e um reis."
+  },
+  "recorte_sha256": "e28ea43eb59480e0d596014fe49bf31a3c4e9e6ea84875f15dfd544e7cf7c4ce",
+  "observacao": "A recapitulação começa na página de 11:23. Na última página a lista termina em Tersa, antes do capítulo 13 e de sua primeira nota.",
+  "ocr_sha256": "7eb64661f1d1378342f2d173694fd4876808b98f1b9c028317057f32e3c303c4"
+}

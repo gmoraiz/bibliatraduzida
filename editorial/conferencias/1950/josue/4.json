@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-02.pdf",
+      "paginas": [
+        285,
+        287
+      ],
+      "sha256": "f13458ab608159cda4947bc31c77505c5aeaf2c3a6594516b953d3376c5c858b"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Depois que êles passaram"
+  },
+  "ultimo": {
+    "versiculo": 25,
+    "trecho": "temais o Senhor vosso Deus."
+  },
+  "recorte_sha256": "fb50b92908c8e74a6a9e446fb1a842346e399510b85811777e80e70710a40fb6",
+  "observacao": "Título e primeiro versículo na página 285. A página 287 contém 4:18–25 e o início do capítulo 5.",
+  "ocr_sha256": "49d1ba1b1166e12cdb3c2c40c450cb1e806e48935028c320e24fa9ec652ee9dc"
+}

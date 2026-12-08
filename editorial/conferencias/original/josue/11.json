@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-04.pdf",
+      "paginas": [
+        87,
+        93
+      ],
+      "sha256": "020e8202d54ce05e37266724765da096cb5139ede583a57655e9423197752c82"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Tendo Jabin, Rei d’Asor,"
+  },
+  "ultimo": {
+    "versiculo": 23,
+    "trecho": "e cessou a terra de ter guerras."
+  },
+  "recorte_sha256": "5fb750fff54123ee477c2f7bc5815a676a833ded661fd6f0214daa597b4bfce0",
+  "observacao": "Páginas impressas 69–75. Os dois últimos rodapés, (g) e (h), estão na última página. A página física 94 começa com o capítulo XII.",
+  "ocr_sha256": "b13afc6e8150736187640fa371e48300776a601881c52c2b529aa0e5b776ea42"
+}

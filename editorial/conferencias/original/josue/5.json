@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-04.pdf",
+      "paginas": [
+        41,
+        44
+      ],
+      "sha256": "020e8202d54ce05e37266724765da096cb5139ede583a57655e9423197752c82"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Mas todos os Reis dos Amorrheos,"
+  },
+  "ultimo": {
+    "versiculo": 16,
+    "trecho": "fez o que se lhe mandára."
+  },
+  "recorte_sha256": "b3ee121db43020ff8a691afd685e8d463230043198c4672e6e83319f2cf06493",
+  "observacao": "Páginas impressas 23–26. A nota (b) atravessa as páginas 25 e 26 e termina antes de (c). O capítulo VI começa na página física 45.",
+  "ocr_sha256": "b73ee86342f9b693fed255cd81e0b247da30eb0dd08af72faa6e3c0782d2798f"
+}

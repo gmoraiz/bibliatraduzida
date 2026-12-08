@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-02.pdf",
+      "paginas": [
+        331,
+        335
+      ],
+      "sha256": "f13458ab608159cda4947bc31c77505c5aeaf2c3a6594516b953d3376c5c858b"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "E todos os filhos de Israel se ajuntaram em Silo"
+  },
+  "ultimo": {
+    "versiculo": 28,
+    "trecho": "de Benjamim segundo as suas famílias."
+  },
+  "recorte_sha256": "95c85819a715a95e580003c996f3bf28f7bfe17ffdab4ba5ea8535696e0ebb92",
+  "observacao": "A p. 331 abre o capítulo após 17:18. A nota (1) de 18:1 continua na p. 332. A p. 335 traz 18:28 antes do capítulo 19.",
+  "ocr_sha256": "002c19168df3c2b98a9fce055e763adb41c4907a24bf8484bb8d912881986d48"
+}

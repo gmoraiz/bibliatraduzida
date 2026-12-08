@@ -4,8 +4,8 @@ Em 8 de dezembro de 2026, o catálogo e os índices de 1950 previam 1.334 capít
 
 | Edição | PDFs de capítulo presentes | PDFs a recortar | PDFs com OCR a fazer | Capítulos com JSON |
 | --- | ---: | ---: | ---: | ---: |
-| 1950 | 1.334 | 0 | 412 | 922 |
-| Original | 1.334 | 0 | 478 | 856 |
+| 1950 | 1.334 | 0 | 388 | 946 |
+| Original | 1.334 | 0 | 454 | 880 |
 
 Os 27 livros do Novo Testamento têm 260 capítulos com transcrição e ficha de conferência em cada edição portuguesa. As leituras conjecturais permanecem identificadas nas respectivas fichas e nos cartões de cada livro. [Fichas de 1950](conferencias/1950/) · [Fichas da original](conferencias/original/)
 

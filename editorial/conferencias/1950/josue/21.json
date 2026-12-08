@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-02.pdf",
+      "paginas": [
+        340,
+        344
+      ],
+      "sha256": "f13458ab608159cda4947bc31c77505c5aeaf2c3a6594516b953d3376c5c858b"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "E os príncipes das famílias de Levi"
+  },
+  "ultimo": {
+    "versiculo": 43,
+    "trecho": "mas tudo se cumpriu por obra."
+  },
+  "recorte_sha256": "ecb74667886e38c5e00add5fea4b93b0c4acb143843446129d7cc7cd665197f9",
+  "observacao": "A p. 340 é compartilhada com Josué 20. A nota (6) é de 21:42 na p. 344, onde também aparecem 21:43, o começo de Josué 22 e suas duas primeiras notas.",
+  "ocr_sha256": "174bdd4ed45400cb1c615f5e93a9be3c4b70cae695b2508041369db6cf839d85"
+}

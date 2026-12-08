@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-04.pdf",
+      "paginas": [
+        109,
+        119
+      ],
+      "sha256": "020e8202d54ce05e37266724765da096cb5139ede583a57655e9423197752c82"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "A sorte pois dos filhos de Juda"
+  },
+  "ultimo": {
+    "versiculo": 63,
+    "trecho": "até o dia d’hoje."
+  },
+  "recorte_sha256": "68668de3bc3e40e50948f5dbf956aa65770be56a899ef1b7fbffbbabee491f86",
+  "observacao": "Páginas impressas 91–101. O último versículo e os rodapés (h) e (i) terminam na p. 119 física antes do início de Josué 16. A nota (a) das pp. 119–120 pertence ao capítulo seguinte.",
+  "ocr_sha256": "de71bb18f0d9b0ff52a54fe976fe581a18d42cab25fb9f408cc367a39e042b17"
+}

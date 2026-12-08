@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-02.pdf",
+      "paginas": [
+        339,
+        340
+      ],
+      "sha256": "f13458ab608159cda4947bc31c77505c5aeaf2c3a6594516b953d3376c5c858b"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "E falou o Senhor a Josué"
+  },
+  "ultimo": {
+    "versiculo": 9,
+    "trecho": "e defender a sua causa."
+  },
+  "recorte_sha256": "a78a2f32dfc9de91c1c9867b1901e916212792c04695cc0ec5155d67056571fe",
+  "observacao": "A p. 339 contém o fim de Josué 19 e a nota (1) de 20:4. Na p. 340, o texto de 20:9 termina antes de Josué 21.",
+  "ocr_sha256": "737f25b28e751dcec559fe6b6b1896440c457ccb2f5d766fee7857c8115cab8d"
+}

@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-02.pdf",
+      "paginas": [
+        328,
+        329
+      ],
+      "sha256": "f13458ab608159cda4947bc31c77505c5aeaf2c3a6594516b953d3376c5c858b"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Caiu a sorte aos filhos de José"
+  },
+  "ultimo": {
+    "versiculo": 10,
+    "trecho": "no meio de Efraim sendo-lhe tributários."
+  },
+  "recorte_sha256": "59c9447ace0cbbc2d625bb01358019e4f74197ceb10f7e5ee689a2f09a4f9d9f",
+  "observacao": "A p. 328 abre com o título e contém a nota (1). Na p. 329, 16:10 termina antes do título do capítulo 17.",
+  "ocr_sha256": "374c67a62090a279caaa76705119cdf110435e8faa62d2ed560af99cfff00b9e"
+}

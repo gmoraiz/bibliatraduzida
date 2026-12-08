@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-02.pdf",
+      "paginas": [
+        335,
+        339
+      ],
+      "sha256": "f13458ab608159cda4947bc31c77505c5aeaf2c3a6594516b953d3376c5c858b"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "E saiu a segunda sorte aos filhos de Simeão"
+  },
+  "ultimo": {
+    "versiculo": 51,
+    "trecho": "e repartiram a terra."
+  },
+  "recorte_sha256": "356ba0969d95fd0abacc7e704730df25c8efc00a3daf84c3f66928bb0af3f984",
+  "observacao": "A primeira página também contém 18:28. A nota (2) atravessa as pp. 335–336 e a (5) as pp. 336–337. Na p. 339 termina 19:50, segue 19:51 e começa Josué 20. A nota (8) pertence a 19:50.",
+  "ocr_sha256": "13f2bbb7530547b30404f659690c4b87ba9af8611243cc0045846e12b0ecd160"
+}

@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-02.pdf",
+      "paginas": [
+        277,
+        281
+      ],
+      "sha256": "f13458ab608159cda4947bc31c77505c5aeaf2c3a6594516b953d3376c5c858b"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Enviou pois Josué filho de Nun"
+  },
+  "ultimo": {
+    "versiculo": 24,
+    "trecho": "estão consternados de mêdo."
+  },
+  "recorte_sha256": "4982ff885d53ef11d7e1e4117e91c38dcef95b875cce9f7e90a98a157433cff7",
+  "observacao": "Páginas 277 e 281 compartilhadas com os capítulos 1 e 3. A nota (5) que termina no alto do rodapé da página 278 pertence ao capítulo 1.",
+  "ocr_sha256": "8395a7ae26aa29f92893e44e686110ba8e3590a5dbb478f5549812d4fd4a87c2"
+}

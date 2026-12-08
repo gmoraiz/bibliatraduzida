@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-02.pdf",
+      "paginas": [
+        306,
+        313
+      ],
+      "sha256": "f13458ab608159cda4947bc31c77505c5aeaf2c3a6594516b953d3376c5c858b"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Adonisedec, rei de Jerusalém,"
+  },
+  "ultimo": {
+    "versiculo": 43,
+    "trecho": "para o acampamento de Galgala."
+  },
+  "recorte_sha256": "5dae6a6ce7b43bc6e0b5bc7d4843ffa0506e0a0880909a43c95413d66afeb5e8",
+  "observacao": "As duas páginas extremas são compartilhadas. O rodapé (8), sobre Dabir, precede o rodapé (1) de 11:1 na página 313.",
+  "ocr_sha256": "5c64adaaf6e5870fe5d3625c529fa4142723ff4ac2b2fb32f6555ef7d64818ea"
+}

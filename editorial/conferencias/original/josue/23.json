@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-04.pdf",
+      "paginas": [
+        159,
+        162
+      ],
+      "sha256": "020e8202d54ce05e37266724765da096cb5139ede583a57655e9423197752c82"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Passado muito tempo"
+  },
+  "ultimo": {
+    "versiculo": 16,
+    "trecho": "desta excellente terra, que vos deo."
+  },
+  "recorte_sha256": "ebedd01984e7fbb4f14478312f660f547f1a1dd4a61c58064e8afb0f06df3516",
+  "observacao": "O capítulo começa após as últimas palavras de 22:34. Na página física 162 terminam 23:16 e a nota (e) de 23:14. O capítulo XXIV abre a página seguinte.",
+  "ocr_sha256": "b8dcc97a935c5ad01d1a2fdbc88bf144bc6920511e8e7b56dc40bef64e6037c2"
+}

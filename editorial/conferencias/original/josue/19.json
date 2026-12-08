@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-04.pdf",
+      "paginas": [
+        132,
+        140
+      ],
+      "sha256": "020e8202d54ce05e37266724765da096cb5139ede583a57655e9423197752c82"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "A segunda sorte, que sahio"
+  },
+  "ultimo": {
+    "versiculo": 51,
+    "trecho": "e repartírão a terra."
+  },
+  "recorte_sha256": "fb0c4cedcf5c265dc6a5ecdd19b3c57641c6d2f8e90f5cf03752c672a10a9a07",
+  "observacao": "Páginas impressas 114–122. Começa após Josué 18:28 na p. 132. As notas (b), (e), (f), (g) e (h) atravessam páginas. A nota (i) termina na p. 140. A página seguinte começa com Josué 20.",
+  "ocr_sha256": "1bc26e2b7995d38d5e20a3c118ac58b5f07c098e8abf81f8f0d7355797a9e67c"
+}

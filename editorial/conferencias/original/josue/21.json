@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-04.pdf",
+      "paginas": [
+        143,
+        150
+      ],
+      "sha256": "020e8202d54ce05e37266724765da096cb5139ede583a57655e9423197752c82"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Então os Principes das familias de Levi"
+  },
+  "ultimo": {
+    "versiculo": 43,
+    "trecho": "mas tudo se cumprio por obra."
+  },
+  "recorte_sha256": "bb3662157f21ba79cd3d14193ec9083b2df787d11c0b8ef53c3baa4e91a7fd81",
+  "observacao": "Páginas impressas 125–132. O capítulo começa depois do final de 20:9 na p. 143. As notas (a), (b) e (e) continuam nas páginas seguintes. A nota (e) termina na p. 150, após o último versículo.",
+  "ocr_sha256": "4238c26eb493b5a6545051f454b61147e7ebd2f7e0d916dee08d4dd465f0e468"
+}

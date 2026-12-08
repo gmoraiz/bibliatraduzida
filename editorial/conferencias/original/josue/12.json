@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-04.pdf",
+      "paginas": [
+        94,
+        97
+      ],
+      "sha256": "020e8202d54ce05e37266724765da096cb5139ede583a57655e9423197752c82"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Eis-aqui os Reis,"
+  },
+  "ultimo": {
+    "versiculo": 24,
+    "trecho": "Fazem por todos trinta e hum Reis."
+  },
+  "recorte_sha256": "fc8c2e94c1f71d6dfbb6e588115d898942d7e9a8bdf867c1338131ad845bbba0",
+  "observacao": "Páginas impressas 76–79. O versículo 24 termina na página física 97 e o capítulo XIII começa na 98.",
+  "ocr_sha256": "a91bd5f1b0d347f30c2312944dfef21741333b08a84d31e0794c58990858cf92"
+}

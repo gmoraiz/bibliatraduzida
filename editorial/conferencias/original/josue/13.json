@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-04.pdf",
+      "paginas": [
+        98,
+        103
+      ],
+      "sha256": "020e8202d54ce05e37266724765da096cb5139ede583a57655e9423197752c82"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Achando-se Josué velho"
+  },
+  "ultimo": {
+    "versiculo": 33,
+    "trecho": "como elle lho tinha dito."
+  },
+  "recorte_sha256": "5083d122f32a957902976f6345358a37d4bfe524991f861e1707ee439a17c0c8",
+  "observacao": "Páginas impressas 80–85. A p. 103 física traz os números 30, 35, 32 e 33 nesta ordem. O 35 identifica a passagem habitualmente designada 13:31. Duas notas, (a) na p. 98 e (b) na p. 101.",
+  "ocr_sha256": "0a11ddf6088aa024c3fc2408dc27683968d787f90b1a5196a5862042043ab221"
+}

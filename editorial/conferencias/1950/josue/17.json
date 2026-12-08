@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-02.pdf",
+      "paginas": [
+        329,
+        331
+      ],
+      "sha256": "f13458ab608159cda4947bc31c77505c5aeaf2c3a6594516b953d3376c5c858b"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Caiu também a sorte à tribo de Manassés"
+  },
+  "ultimo": {
+    "versiculo": 18,
+    "trecho": "e que são uma gente fortíssima."
+  },
+  "recorte_sha256": "4566c227c1879586914264042bfba686bf310a04490210489916158b8aae7fd9",
+  "observacao": "A p. 329 contém 16:9–10 e a nota de 17:1. Na p. 331 começa o capítulo 18 depois de 17:18.",
+  "ocr_sha256": "38992402b9c2e449dd42f768a94dec23a46259971666c97718f268aa617dfc96"
+}

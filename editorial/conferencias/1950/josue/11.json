@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-02.pdf",
+      "paginas": [
+        313,
+        316
+      ],
+      "sha256": "f13458ab608159cda4947bc31c77505c5aeaf2c3a6594516b953d3376c5c858b"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Tendo Jabin rei de Asor ouvido estas novas,"
+  },
+  "ultimo": {
+    "versiculo": 23,
+    "trecho": "e a terra cessou de ter guerras."
+  },
+  "recorte_sha256": "a44f6d7b624351af572488be6d548ad91fe101f53d06a0d42b5628a0b7c3cdc3",
+  "observacao": "A página 313 traz o final de Josué 10, e a página 316 contém o final de 11:23 e o início de Josué 12.",
+  "ocr_sha256": "a2f31eb014aac5f3649cf05f88656b3f12ac8970d937be0e016bf772db761e74"
+}
