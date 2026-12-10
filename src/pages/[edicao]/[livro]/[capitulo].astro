@@ -4,6 +4,7 @@ import Base from '../../../layouts/Base.astro';
 import { getChapterAssets, renderChapterHtml, renderChapterSummary } from '../../../utils/render.js';
 import { getEditionStartUrl } from '../../../utils/chapter.js';
 import { CANONICAL_BOOK_CATALOG } from '../../../data/catalog.js';
+import { chaptersByBook } from '../../../utils/books.js';
 
 export async function getStaticPaths() {
   const editions = JSON.parse(readFileSync('edicoes/index.json', 'utf-8'));
@@ -99,6 +100,7 @@ const summaryText = (chapterData.sumario || '').replace(/<\/?(?:em|strong|i|b)>/
 const description = summaryText.slice(0, 160) || `${bookIndex.titulo}, capítulo ${capitulo} — ${edition.edicao}.`;
 const summaryHtml = renderChapterSummary(chapterData, 'main');
 const canonical = `https://bibliatraduzida.com/${edicao}/${livro}/${capitulo}/`;
+const canCompare = !isPdfFallback && allEditions.length > 1;
 
 const hreflang = allEditions
   .filter(e => e.hasBook && e.id !== edition.id)
@@ -122,6 +124,13 @@ const jsonLd = {
     } : {}),
   },
 };
+
+// Paginação do rodapé: no fim do livro, segue para o livro seguinte.
+const bookName = id => CANONICAL_BOOK_CATALOG.find(b => b.id === id)?.tituloIndice || id;
+const prevHref = prevCap !== null ? `/${edicao}/${livro}/${prevCap}/` : prevBookId ? `/${edicao}/${prevBookId}/1/` : null;
+const prevLabel = prevCap !== null ? `Capítulo ${prevCap}` : prevBookId ? bookName(prevBookId) : '';
+const nextHref = nextCap !== null ? `/${edicao}/${livro}/${nextCap}/` : nextBookId ? `/${edicao}/${nextBookId}/1/` : null;
+const nextLabel = nextCap !== null ? `Capítulo ${nextCap}` : nextBookId ? bookName(nextBookId) : '';
 
 const booksByTestamentAndGroup = new Map();
 for (const cat of CANONICAL_BOOK_CATALOG) {
@@ -153,7 +162,7 @@ const pageDataJson = JSON.stringify({
   introducao: bookIndex.introducao || null,
 });
 ---
-<Base {title} {description} {canonical} lang={edition.idioma} {hreflang} {jsonLd}>
+<Base {title} {description} {canonical} lang={edition.idioma} {hreflang} {jsonLd} themeFab={false}>
 
 <div id="review-popup" class="review-popup" role="dialog" aria-live="polite" aria-label="Aviso de revisão" hidden>
   <div class="review-popup-content">
@@ -178,61 +187,67 @@ const pageDataJson = JSON.stringify({
 <div id="page-layout">
 <div id="content-wrapper">
 
-<div id="topbar">
-  <a href="/" class="topbar-home-btn" title="Ir para a página inicial"><svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="15 18 9 12 15 6"/></svg></a>
-  <button class="link-btn" onclick="openBooks()">Alterar livro</button>
-  <span id="topbar-edition-label">{edition.edicao}</span>
-  <div id="edition-selector">
-    <label for="sel-edition">Edição:</label>
-    <select id="sel-edition" onchange="onEditionChange(this.value)">
+<header id="topbar">
+  <details id="edition-picker" class="tool-menu edition-picker">
+    <summary title="Trocar de edição">
+      <span class="edition-caption">Edição</span>
+      <span class="edition-current"><span>{edition.edicao}</span><svg class="chev" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="6 9 12 15 18 9"/></svg></span>
+    </summary>
+    <div class="edition-options" role="group" aria-label="Edições">
       {allEditions.map(e => (
-        <option value={e.id} selected={e.id === edition.id}>{e.edicao}</option>
+        <a class="edition-option"
+          href={e.hasBook ? `/${e.id}/${livro}/${capitulo}/` : e.startUrl}
+          aria-current={e.id === edition.id ? 'true' : undefined}
+          onclick={e.id === edition.id ? 'return false;' : `onEditionChange('${e.id}'); return false;`}>{e.edicao}</a>
       ))}
-    </select>
-  </div>
-</div>
+    </div>
+  </details>
+  <button id="theme-toggle-btn" class="icon-btn" type="button" onclick="toggleDarkMode()" aria-pressed="false" aria-label="Alternar modo noturno" title="Ativar modo noturno"></button>
+</header>
 
-<div id="nav">
-  <div class="nav-row">
-    {prevBookId
-      ? <a href={`/${edicao}/${prevBookId}/1/`}>&lt; livro ant.</a>
-      : <span class="dimmed">&lt; livro ant.</span>
-    }
-    <h2 class="book-title" id="nav-book-title">{bookIndex.titulo}</h2>
-    {nextBookId
-      ? <a href={`/${edicao}/${nextBookId}/1/`}>próx. livro &gt;</a>
-      : <span class="dimmed">próx. livro &gt;</span>
-    }
-  </div>
-  <div class="nav-row" id="nav-chapter-row">
-    {prevCap !== null
-      ? <a id="nav-prev-ch" href={`/${edicao}/${livro}/${prevCap}/`}>&lt; cap. ant.</a>
-      : <span class="dimmed" id="nav-prev-ch">&lt; cap. ant.</span>
-    }
-    <h3 class="book-title">Capítulo <span id="nav-ch-num">{capitulo}</span></h3>
-    {nextCap !== null
-      ? <a id="nav-next-ch" href={`/${edicao}/${livro}/${nextCap}/`}>próx. cap. &gt;</a>
-      : <span class="dimmed" id="nav-next-ch">próx. cap. &gt;</span>
-    }
-  </div>
-  <div class="chapter-links" id="chapter-links">
-    <span class="label">Capítulos:</span>
-    {bookIndex.introducao && (
-      <a href="#" onclick="openIntro(); return false;">Introdução</a>
-    )}
-    {bookIndex.capitulos.map(n => (
-      n === parseInt(capitulo)
-        ? <a class="current" href={`/${edicao}/${livro}/${n}/`}>{n}</a>
-        : <a href={`/${edicao}/${livro}/${n}/`}>{n}</a>
-    ))}
-  </div>
-  {!isPdfFallback && allEditions.length > 1 && (
-    <details id="compare-picker">
-      <summary class="compare-toggle-btn">Comparar com</summary>
-      <div class="compare-options" role="group" aria-label="Edições para comparação"></div>
-    </details>
+<nav id="nav" aria-label="Navegação do capítulo">
+  <button type="button" class="book-switch" onclick="openBooks()" aria-haspopup="dialog" title="Escolher outro livro">
+    <span id="nav-book-title">{bookIndex.titulo}</span>
+    <svg class="chev" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="6 9 12 15 18 9"/></svg>
+  </button>
+  <details id="chapter-picker" class="tool-menu chapter-picker">
+    <summary title="Escolher outro capítulo">
+      <h1>Capítulo <span id="nav-ch-num">{capitulo}</span></h1>
+      <svg class="chev" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="6 9 12 15 18 9"/></svg>
+    </summary>
+    <div class="chapter-links" id="chapter-links">
+      {bookIndex.introducao && (
+        <a href="#" class="intro-link" onclick="openIntro(); return false;">Introdução</a>
+      )}
+      {bookIndex.capitulos.map(n => (
+        n === parseInt(capitulo)
+          ? <a class="current" aria-current="page" href={`/${edicao}/${livro}/${n}/`}>{n}</a>
+          : <a href={`/${edicao}/${livro}/${n}/`}>{n}</a>
+      ))}
+    </div>
+  </details>
+  {!isPdfFallback && summaryHtml && (
+    <div class="nav-summary">
+      <hr class="heading-rule" />
+      <div class="summary" set:html={summaryHtml} />
+    </div>
   )}
-</div>
+</nav>
+
+{!isPdfFallback && (canCompare || chapterData.link || hasPdf) && (
+  /* Ações do capítulo: linha discreta no computador, barra fixa no celular */
+  <div id="action-bar" role="toolbar" aria-label="Ações do capítulo">
+    {canCompare && (
+      <details id="compare-picker" class="tool-menu action-menu">
+        <summary class="action-btn compare-toggle-btn">Comparar<span class="compare-count" aria-label="edições em comparação"></span></summary>
+        <div class="compare-options" role="group" aria-label="Edições para comparação"></div>
+      </details>
+    )}
+    {chapterData.link && <button type="button" class="action-btn" onclick={`openPdfPanel('${chapterData.link}', 'Ver no Wikisource', 'link')`}><span class="long">Ver no </span>Wikisource</button>}
+    {hasPdf && <button type="button" class="action-btn" onclick={`openPdfPanel('${pdfOldUrl}', 'Ver PDF original', 'original')`}><span class="long">Ver </span>PDF original</button>}
+    {hasPdf && <button type="button" class="action-btn" onclick={`openPdfPanel('${pdfUrl}', 'Ver PDF 1950', 'recent')`}><span class="long">Ver </span>PDF 1950</button>}
+  </div>
+)}
 
 <div id="main-area" class="single">
   <div id="col-primary">
@@ -240,7 +255,6 @@ const pageDataJson = JSON.stringify({
       {isPdfFallback ? (
         /* ── PDF FALLBACK: capítulo sem transcrição ── */
         <div class="chapter-header pdf-fallback-header">
-          <h1>Capítulo {capitulo}</h1>
           <div class="summary">Texto deste capítulo ainda não foi transcrito. Exibindo o PDF do capítulo.</div>
           <div class="inline-pdf-toolbar chapter-header-actions">
             <button class:list={['ver-original-btn inline-pdf-toggle', { active: !isOriginal }]} data-pdf-type="recent"
@@ -273,15 +287,6 @@ const pageDataJson = JSON.stringify({
       ) : (
         /* ── TEXTO NORMAL ── */
         <>
-          <div class="chapter-header">
-            <h1>Capítulo {capitulo}</h1>
-            {summaryHtml && <div class="summary" set:html={summaryHtml} />}
-            <div class="chapter-header-actions">
-              {chapterData.link && <button class="ver-original-btn" onclick={`openPdfPanel('${chapterData.link}', 'Ver no Wikisource', 'link')`}>Ver no Wikisource</button>}
-              {hasPdf && <button class="ver-original-btn" onclick={`openPdfPanel('${pdfOldUrl}', 'Ver PDF original', 'original')`}>Ver PDF original</button>}
-              {hasPdf && <button class="ver-original-btn" onclick={`openPdfPanel('${pdfUrl}', 'Ver PDF 1950', 'recent')`}>Ver PDF 1950</button>}
-            </div>
-          </div>
           <hr class="section-rule" />
           <Fragment set:html={chapterHtml} />
         </>
@@ -295,28 +300,33 @@ const pageDataJson = JSON.stringify({
   <div id="compare-grid"></div>
 </div>
 
-<div id="bottomnav">
-  <div class="nav-row">
-    {prevCap !== null
-      ? <a id="bot-prev" href={`/${edicao}/${livro}/${prevCap}/`}>&lt; cap. ant.</a>
-      : <span class="dimmed" id="bot-prev">&lt; cap. ant.</span>
+<nav id="bottomnav" aria-label="Capítulo anterior e próximo">
+  <div class="pager">
+    {prevHref
+      ? <a id="bot-prev" class="pager-link pager-prev" href={prevHref}><small>Anterior</small><span>‹ {prevLabel}</span></a>
+      : <span id="bot-prev" class="pager-link pager-prev dimmed" aria-hidden="true"></span>
     }
-    <h2 class="book-title" id="bot-book-title">{bookIndex.titulo}</h2>
-    {nextCap !== null
-      ? <a id="bot-next" href={`/${edicao}/${livro}/${nextCap}/`}>próx. cap. &gt;</a>
-      : <span class="dimmed" id="bot-next">próx. cap. &gt;</span>
+    {nextHref
+      ? <a id="bot-next" class="pager-link pager-next" href={nextHref}><small>Próximo</small><span>{nextLabel} ›</span></a>
+      : <span id="bot-next" class="pager-link pager-next dimmed" aria-hidden="true"></span>
     }
   </div>
-  <div>
-    <a href="#" style="font-size:13px;color:#00c;" onclick="window.scrollTo(0,0);return false;">↑ topo</a>
+  <p class="page-footer">
+    <a href="#" onclick="window.scrollTo(0,0);return false;">Voltar ao topo</a>
     <span aria-hidden="true"> · </span>
-    <a href="mailto:gmoraizsilva@gmail.com" style="font-size:13px;color:#00c;">reporte um problema</a>
-  </div>
-</div>
+    <a href="/">Página inicial</a>
+    <span aria-hidden="true"> · </span>
+    <a href="mailto:gmoraizsilva@gmail.com">Reportar um problema</a>
+  </p>
+</nav>
 
 <div id="book-selector" onclick="closeBooksOverlay(event)">
   <div id="book-panel">
-    <h2>Selecione um livro<button class="close-btn" onclick="closeBooks()">&#x2715;</button></h2>
+    <h2>
+      <button type="button" class="book-back" onclick="showBookList()" aria-label="Voltar aos livros" hidden>‹</button>
+      <span id="book-panel-title">Selecione um livro</span>
+      <button class="close-btn" onclick="closeBooks()" aria-label="Fechar">&#x2715;</button>
+    </h2>
     <div id="book-list-content">
       {Array.from(booksByTestamentAndGroup.entries()).map(([testamento, grupoMap]) => (
         <div class="testament-section">
@@ -336,8 +346,13 @@ const pageDataJson = JSON.stringify({
         </div>
       ))}
     </div>
+    <div id="book-chapters" hidden>
+      <div class="chapter-links book-chapter-grid" id="book-chapter-grid"></div>
+    </div>
   </div>
 </div>
+
+<script id="book-chapters-data" type="application/json" set:html={JSON.stringify(chaptersByBook(edition.id))}></script>
 
 <div id="intro-modal" onclick="closeIntroOverlay(event)">
   <div id="intro-panel">

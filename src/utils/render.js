@@ -174,6 +174,7 @@ let activeCorrection;
 
 function setCorrectionExpanded(panel, expanded) {
   panel.hidden = !expanded;
+  updateSheetScroll(panel.closest('.fn-popup'));
   for (const button of document.querySelectorAll(`.fn-correction[aria-controls="${CSS.escape(panel.id)}"]`)) {
     button.setAttribute('aria-expanded', String(expanded));
   }
@@ -195,6 +196,35 @@ function openFootnote(popup) {
   if (evidenceImage) evidenceImage.loading = 'eager';
   popup.querySelector('.fn-body').scrollTop = 0;
   positionFootnote(popup);
+  updateSheetScroll(popup);
+}
+
+// Indicador de rolagem próprio: as barras nativas do celular somem
+// quando o texto está parado e não avisam que a nota continua.
+function updateSheetScroll(popup) {
+  const body = popup?.querySelector('.fn-body');
+  if (!body) return;
+  const overflow = body.scrollHeight - body.clientHeight;
+  popup.classList.toggle('is-scrollable', overflow > 1);
+  if (overflow <= 1) return;
+  popup.classList.toggle('at-end', body.scrollTop >= overflow - 1);
+  let bar = popup.querySelector(':scope > .fn-scrollbar');
+  if (!bar) {
+    bar = document.createElement('span');
+    bar.className = 'fn-scrollbar';
+    bar.setAttribute('aria-hidden', 'true');
+    bar.innerHTML = '<span class="fn-scrollthumb"></span>';
+    popup.append(bar);
+  }
+  // A trilha começa abaixo do botão de fechar.
+  const close = popup.querySelector(':scope > .fn-close');
+  const top = Math.max(body.offsetTop + 10, close ? close.offsetTop + close.offsetHeight + 6 : 0);
+  const track = Math.max(0, body.offsetTop + body.clientHeight - 12 - top);
+  const thumb = Math.min(track, Math.max(32, track * body.clientHeight / body.scrollHeight));
+  bar.style.top = `${top}px`;
+  bar.style.height = `${track}px`;
+  bar.firstChild.style.height = `${thumb}px`;
+  bar.firstChild.style.transform = `translateY(${(track - thumb) * body.scrollTop / overflow}px)`;
 }
 
 function positionFootnote(popup) {
@@ -245,8 +275,51 @@ export function bindFootnotes() {
   }, true);
   window.addEventListener('resize', () => {
     const popup = document.querySelector('.fn-popup.active');
-    if (popup) positionFootnote(popup);
+    if (popup) {
+      positionFootnote(popup);
+      updateSheetScroll(popup);
+    }
   });
+  // Eventos de rolagem e de carga de imagem não sobem: capturados no documento.
+  const refreshScroll = event => {
+    const popup = event.target.closest?.('.fn-popup.active');
+    if (popup) updateSheetScroll(popup);
+  };
+  document.addEventListener('scroll', refreshScroll, true);
+  document.addEventListener('load', refreshScroll, true);
+  bindSheetDrag();
+}
+
+// No celular a nota abre como painel inferior: arrastar para baixo fecha.
+const SHEET_MEDIA = '(max-width: 600px)';
+const SHEET_CLOSE_DISTANCE = 80;
+
+function bindSheetDrag() {
+  let drag = null;
+  document.addEventListener('touchstart', event => {
+    const popup = event.target.closest('.fn-popup.active');
+    if (!popup || event.touches.length !== 1 || !window.matchMedia(SHEET_MEDIA).matches) return;
+    // Enquanto o texto da nota estiver rolado, o gesto rola o texto.
+    const scroller = event.target.closest('.fn-body, .fn-evidence');
+    if (scroller && scroller.scrollTop > 0) return;
+    drag = { popup, startY: event.touches[0].clientY, distance: 0 };
+  }, { passive: true });
+  document.addEventListener('touchmove', event => {
+    if (!drag) return;
+    drag.distance = Math.max(0, event.touches[0].clientY - drag.startY);
+    drag.popup.style.transition = 'none';
+    drag.popup.style.transform = drag.distance ? `translateY(${drag.distance}px)` : '';
+  }, { passive: true });
+  const end = () => {
+    if (!drag) return;
+    const { popup, distance } = drag;
+    drag = null;
+    popup.style.transition = '';
+    popup.style.transform = '';
+    if (distance > SHEET_CLOSE_DISTANCE) dismissFootnote();
+  };
+  document.addEventListener('touchend', end);
+  document.addEventListener('touchcancel', end);
 }
 
 export function versePlainText(verse, notes = {}) {

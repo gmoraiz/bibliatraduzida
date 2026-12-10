@@ -8,6 +8,8 @@ import { bindFootnotes, getChapterAssets, numberedNotes, readingVerses, renderCh
 import { addRemoveComparisonButton, configureComparisonPicker, parseComparison } from '../utils/comparison.js';
 
 const THEME_STORAGE_KEY = 'biblia:theme';
+const THEME_ICON_MOON = '<svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.5 13.2A8.5 8.5 0 1 1 10.8 3.5a6.6 6.6 0 0 0 9.7 9.7z"/></svg>';
+const THEME_ICON_SUN = '<svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2.5v2M12 19.5v2M4.6 4.6l1.4 1.4M18 18l1.4 1.4M2.5 12h2M19.5 12h2M4.6 19.4L6 18M18 6l1.4-1.4"/></svg>';
 const REVIEW_POPUP_STORAGE_KEY = 'biblia:hide-review-popup';
 const INSTALL_POPUP_STORAGE_KEY = 'biblia:hide-install-popup-until';
 const NAV_STORAGE_KEY = 'biblia:last-navigation';
@@ -45,7 +47,7 @@ function applyTheme(theme) {
   document.body.classList.toggle('dark-mode', isDark);
   const btn = document.getElementById('theme-toggle-btn');
   if (!btn) return;
-  btn.textContent = isDark ? '☀️' : '🌙';
+  btn.innerHTML = isDark ? THEME_ICON_SUN : THEME_ICON_MOON;
   btn.setAttribute('aria-pressed', String(isDark));
   btn.title = isDark ? 'Ativar modo claro' : 'Ativar modo noturno';
 }
@@ -296,7 +298,63 @@ function onEditionChange(editionId) {
 // ── BOOK SELECTOR ─────────────────────────────────────────────
 
 function openBooks() {
+  setBookPanelView('list');
   document.getElementById('book-selector')?.classList.add('open');
+}
+
+// Escolher um livro mostra a grade de capítulos antes de abrir a leitura.
+let bookChaptersData = null;
+
+function setBookPanelView(view, title) {
+  const list = document.getElementById('book-list-content');
+  const chapters = document.getElementById('book-chapters');
+  if (list) list.hidden = view !== 'list';
+  if (chapters) chapters.hidden = view !== 'chapters';
+  const back = document.querySelector('#book-panel .book-back');
+  if (back) back.hidden = view !== 'chapters' || !list;
+  const heading = document.getElementById('book-panel-title');
+  if (heading) heading.textContent = title || 'Selecione um livro';
+  document.getElementById('book-panel')?.scrollTo(0, 0);
+}
+
+function showBookChapters(link) {
+  if (!bookChaptersData) {
+    try { bookChaptersData = JSON.parse(document.getElementById('book-chapters-data')?.textContent || '{}'); }
+    catch (_) { bookChaptersData = {}; }
+  }
+  const chapters = bookChaptersData[link.dataset.bookId];
+  const grid = document.getElementById('book-chapter-grid');
+  // Livros de um só capítulo (ou sem dados) abrem direto.
+  if (!grid || !chapters || chapters.length < 2) return false;
+  const target = new URL(link.href, window.location.href);
+  const [editionId, bookId] = target.pathname.split('/').filter(Boolean);
+  const current = pageData.book === bookId && pageData.edition === editionId ? pageData.chapter : null;
+  grid.replaceChildren(...chapters.map(n => {
+    const a = document.createElement('a');
+    a.href = `/${editionId}/${bookId}/${n}/${target.search}`;
+    a.textContent = String(n);
+    if (n === current) {
+      a.className = 'current';
+      a.setAttribute('aria-current', 'page');
+    }
+    return a;
+  }));
+  setBookPanelView('chapters', link.textContent.trim());
+  document.getElementById('book-selector').classList.add('open');
+  return true;
+}
+
+function showBookList() {
+  setBookPanelView('list');
+}
+
+function initBookChapterLinks() {
+  document.addEventListener('click', event => {
+    const link = event.target.closest('a[data-book-id]');
+    if (!link || event.button !== 0 || event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
+    if (link.classList.contains('unavailable') || link.getAttribute('aria-disabled') === 'true') return;
+    if (showBookChapters(link)) event.preventDefault();
+  });
 }
 
 function closeBooks() {
@@ -370,6 +428,10 @@ function renderCompareGrid(ch1, bookDir1, compareEntries) {
   );
 
   const allNums = [...new Set(allVersesList.flatMap(vs => vs.map(v => v.n)))].sort((a, b) => a - b);
+  // No celular os cabeçalhos somem; cada versículo leva o nome da sua edição.
+  const labeledColumns = new Set();
+  const editionLabels = [currentEdition, ...compareEntries.map(entry =>
+    (pageData.editions || []).find(e => e.id === entry.editionId))].map(ed => ed?.edicao || '');
 
   for (const num of allNums) {
     for (let col = 0; col < numCols; col++) {
@@ -380,7 +442,13 @@ function renderCompareGrid(ch1, bookDir1, compareEntries) {
       const item = verses.find(v => v.n === num);
       const cell = document.createElement('div');
       cell.className = 'cg-cell';
+      cell.dataset.col = String(col);
       if (item) {
+        // O nome da edição aparece só no primeiro versículo de cada coluna.
+        if (!labeledColumns.has(col)) {
+          cell.dataset.edicao = editionLabels[col];
+          labeledColumns.add(col);
+        }
         comparisonVerses.set(cell, { item, notas });
         cell.innerHTML = `<p class="verse compare-verse" data-v="${item.n}">${renderVerseHtml(item, notas, notaKeys, `cg${col + 1}`, true)}</p>`;
       }
@@ -447,6 +515,8 @@ function removeComparison(id) {
 function setComparison(ids) {
   compareEditionIds = ids;
   syncComparisonPicker(ids);
+  const count = document.querySelector('#compare-picker .compare-count');
+  if (count) count.textContent = ids.length ? String(ids.length) : '';
   const area = document.getElementById('main-area');
   area.classList.toggle('compare', ids.length > 0);
   area.classList.toggle('single', ids.length === 0);
@@ -918,6 +988,7 @@ function switchInlinePdfFallback(type) {
 
 window.toggleDarkMode = toggleDarkMode;
 window.openBooks = openBooks;
+window.showBookList = showBookList;
 window.closeBooks = closeBooks;
 window.closeBooksOverlay = closeBooksOverlay;
 window.onVerseNumberClick = onVerseNumberClick;
@@ -990,8 +1061,58 @@ async function initVerseAndCompareFromUrl() {
 // Usar DOMContentLoaded garante que o DOM está pronto mesmo em
 // dev mode (Vite pode executar módulos antes de DOMContentLoaded).
 
+// Menus suspensos (Capítulos, Comparar): só um aberto por vez; fecham com
+// clique fora ou Esc.
+function initToolMenus() {
+  const menus = () => document.querySelectorAll('details.tool-menu[open]');
+  document.addEventListener('click', event => {
+    for (const menu of menus()) {
+      if (!menu.contains(event.target)) menu.open = false;
+    }
+  });
+  document.addEventListener('keydown', event => {
+    if (event.key !== 'Escape') return;
+    for (const menu of menus()) {
+      menu.open = false;
+      menu.querySelector('summary')?.focus();
+    }
+  });
+}
+
+// No celular, livros e introdução abrem como painel inferior: arrastar para baixo fecha.
+function initSheetDrag(panel, close) {
+  if (!panel) return;
+  let drag = null;
+  panel.addEventListener('touchstart', event => {
+    if (!window.matchMedia('(max-width: 600px)').matches || panel.scrollTop > 0 || event.touches.length !== 1) return;
+    drag = { startY: event.touches[0].clientY, distance: 0 };
+  }, { passive: true });
+  panel.addEventListener('touchmove', event => {
+    if (!drag) return;
+    drag.distance = Math.max(0, event.touches[0].clientY - drag.startY);
+    panel.style.transition = 'none';
+    panel.style.transform = drag.distance ? `translateY(${drag.distance}px)` : '';
+  }, { passive: true });
+  const end = () => {
+    if (!drag) return;
+    const { distance } = drag;
+    drag = null;
+    panel.style.transition = '';
+    panel.style.transform = '';
+    if (distance > 80) close();
+  };
+  panel.addEventListener('touchend', end);
+  panel.addEventListener('touchcancel', end);
+}
+
 function runInit() {
   bindFootnotes();
+  try { initToolMenus(); } catch (_) {}
+  try { initBookChapterLinks(); } catch (_) {}
+  try {
+    initSheetDrag(document.getElementById('book-panel'), closeBooks);
+    initSheetDrag(document.getElementById('intro-panel'), closeIntro);
+  } catch (_) {}
   try { initTheme(); } catch (_) {}
   try { initFabScrollBehavior(); } catch (_) {}
   try { initReviewPopup(); } catch (_) {}
