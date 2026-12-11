@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-16.pdf",
+      "paginas": [
+        475,
+        478
+      ],
+      "sha256": "969a20bff96798ad67e5ebb1cae207bc9ca283c0da419fa10780a40021cea149"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "(a) No segundo anno do Reinado de Dario,"
+  },
+  "ultimo": {
+    "versiculo": 14,
+    "trecho": "na Casa do Senhor dos Exercitos seu Deos."
+  },
+  "recorte_sha256": "392a02b3c56b8f0416d91eede46f6668a432fcc430727bd18c051fd6ea7f09f3",
+  "observacao": "Aggeo. Prefação na p. 473, verso em branco na 474. O capítulo ocupa as pp. impressas 441–444. As chamadas (a) e (b) estão em 1:1, a (c) em 1:13. A foto do rodapé da p. 475 documenta a letra quase perdida em vin[d]ima, proposta pelo paralelo de 1950. A restituição é conjectural.",
+  "ocr_sha256": "e5d70df8def27219025bd535be674963b125e28f7a4c25b9c9ad6e6c6cb6efdd"
+}

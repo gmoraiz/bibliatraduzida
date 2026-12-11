@@ -1,0 +1,94 @@
+{
+  "num": 2,
+  "sumario": "<em>O Senhor tomará á sua conta defender a Casa de Jacob, e tomará vingança dos Ninivitas. Tomada, ruina, e desolação de Ninive.</em>",
+  "versiculos": [
+    {
+      "n": 1,
+      "texto": "<sup data-nota=\"fn2_1\"><em>(a)</em></sup> Eis-ahi vem aquelle, que te ha de destruir tudo á tua vista, o que te ha de pôr em apertado sitio: reconhece o caminho, conforta os lombos, accrescenta mui alentados brios ao teu valor."
+    },
+    {
+      "n": 2,
+      "texto": "Porque o Senhor vai a castigar a soberba que se usou com Jacob, bem como a soberba que se usou com Israel: <sup data-nota=\"fn2_2\"><em>(b)</em></sup> quando os seus inimigos os saqueárão, e lhes deitárão a perder os seus arrebentos."
+    },
+    {
+      "n": 3,
+      "texto": "<sup data-nota=\"fn2_3\"><em>(c)</em></sup> O escudo dos seus valentes lança chammas de fogo, os combatentes do exercito estão vestidos de purpura: as redeas das suas carroças de guerra despedem resplandores no dia do seu apercebimento para a guerra, e os seus carroceiros se achão adormecidos."
+    },
+    {
+      "n": 4,
+      "texto": "Nas marchas se desordenárão: as carroças se collidírão humas com as outras nas ruas: a vista delles he como alampadas ardentes, como relampagos que discorrem d’huma parte para a outra."
+    },
+    {
+      "n": 5,
+      "texto": "Elle se lembrará dos seus valentes, elles cahiráõ de tropel nos seus caminhos: denodadamente escalaráõ os seus muros, e se aparelhará a coberta."
+    },
+    {
+      "n": 6,
+      "texto": "Em fim as portas se abrírão pela inundação dos rios, e o Templo foi destruido até ficar por terra."
+    },
+    {
+      "n": 7,
+      "texto": "<sup data-nota=\"fn2_4\"><em>(d)</em></sup> E os soldados da Guarda forão levados prisioneiros: e as suas escravas erão levadas cativas, gemendo como pombas, rosnando nos seus corações."
+    },
+    {
+      "n": 8,
+      "texto": "<sup data-nota=\"fn2_5\"><em>(e)</em></sup> E Ninive ficou toda coberta d’agua, como hum tanque: mas os seus Cidadãos fugírão: parai, parai, mas nenhum ha que volte."
+    },
+    {
+      "n": 9,
+      "texto": "Saqueai a prata, saqueai o ouro: e não ha fim das riquezas de todo o genero de moveis appeteciveis."
+    },
+    {
+      "n": 10,
+      "texto": "Ninive está destruida, e rasgada, e dilacerada: e nella se encontrão corações desmaiados, e desconjuntamento de joelhos, e desfalecimento em todos os rins: e o rosto de todos elles he como a tisnadura da panella."
+    },
+    {
+      "n": 11,
+      "texto": "Onde está agora a habitação dos leões, e as pastagens dos leõesinhos, para onde se hião alli recolher o leão, e o cachorro do leão, sem haver ninguem que os espantasse?"
+    },
+    {
+      "n": 12,
+      "texto": "O leão tomou o que bastava para os seus cachorros, e matou caça para as suas leòas: e encheo as suas covas de preza, e a sua caverna de rapinas."
+    },
+    {
+      "n": 13,
+      "texto": "Eis-ahi venho eu a ti, diz o Senhor dos Exercitos, e porei fogo ás tuas carroças até as reduzir a fumo, e a espada devorará os teus leõesinhos: e arrancarei da terra a tua preza, e não se ouvirá mais a voz dos teus Embaixadores."
+    }
+  ],
+  "notas": {
+    "fn2_1": {
+      "rotulo": "<em>(a) Eis-ahi vem aquelle, que, &c.</em>",
+      "texto": "Eis-ahi vem Nabopolassar Rei de Babylonia, pai de Nabucodonosor o Grande, acompanhado de Cyaxares, filho de Fraortes Rei dos Médos, sitiar-te, ó Ninive. Pereira."
+    },
+    "fn2_2": {
+      "rotulo": "<em>(b) Quando os seus inimigos os saqueárão, &c.</em>",
+      "texto": "A’ letra, <em>porque os seus devastadores os dissipárão.</em> Por estes devastadores, ou inimigos de Jacob e d’Israel se devem entender Ful, Theglathfalasar, Salmanasar, e Sennaquerib, Reis dos Assyrios, que por diversas vezes successivamente vierão contra o Povo de Deos, como lemos no quarto Livro dos Reis. Pereira."
+    },
+    "fn2_3": {
+      "rotulo": "<em>(c) O escudo dos seus valentes, &c.</em>",
+      "texto": "Tanto neste verso, como nos dous que se seguem, não he facil distinguir, quando he que se falla dos Assyrios, quando dos Baby[l]onios. Por isso cingindo-me á letra da Vulgata, deixo ao juizo dos Leitores a escolha da applicação. Pereira.",
+      "correcoes": [
+        {
+          "imagem": "/edicoes/figueiredo-original/naum/2-nota-c.png",
+          "descricao": "Nota (c) de Nahum 2:3 com falha depois de «Baby».",
+          "local": "Figueiredo, tomo XVI, p. 393, Naum 2:3, nota (c).",
+          "explicacao": "Resta parte da haste da letra. A nota (a) conserva a grafia «Babylonia».",
+          "sugestao": "l",
+          "fonte": {
+            "titulo": "Nahum 2:1, nota (a), tomo XVI, p. 392.",
+            "url": "/edicoes/figueiredo-original/naum/2.pdf#page=1"
+          },
+          "pdf": "/edicoes/figueiredo-original/naum/2.pdf#page=2"
+        }
+      ]
+    },
+    "fn2_4": {
+      "rotulo": "<em>(d) E os soldados da Guarda, &c.</em>",
+      "texto": "He conforme o Hebreo: porque a Vulgata não exprime a classe dos soldados. Pereira."
+    },
+    "fn2_5": {
+      "rotulo": "<em>(e) E Ninive ficou toda coberta d’agua, &c.</em>",
+      "texto": "Deste lugar do verso 8., e do outro que precedeo no verso 6. se confirma a opinião de Calmet, referida já nas Notas do Capitulo passado, que esta inundação não foi metaforica, mas real. Pereira."
+    }
+  }
+}

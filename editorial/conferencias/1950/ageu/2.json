@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-09.pdf",
+      "paginas": [
+        115,
+        119
+      ],
+      "sha256": "5fee455fedb7b7347fff5c722cc331a21cd7a52aab459e8e982815674ce6e50c"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Aos vinte e quatro dias do mês"
+  },
+  "ultimo": {
+    "versiculo": 24,
+    "trecho": "porque te escolhi, diz o Senhor dos exércitos. (5)"
+  },
+  "recorte_sha256": "0016bd82ada12ea3f4c61b3e7951a2675e5482b454f659fc98b0a811b7ffdf07",
+  "observacao": "A data na p. 115 é o v. 1 do capítulo 2, com nota própria. O v. 4 termina na p. 116 e o v. 23 na p. 119. Cinco notas no recorte.",
+  "ocr_sha256": "a64984dd48c1d4d12a86d9a30ea29b09e6d99c279d9d14791fbba40919ac4aa2"
+}

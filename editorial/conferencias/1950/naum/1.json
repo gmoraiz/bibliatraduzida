@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-09.pdf",
+      "paginas": [
+        79,
+        81
+      ],
+      "sha256": "5fee455fedb7b7347fff5c722cc331a21cd7a52aab459e8e982815674ce6e50c"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Desgraça de Nínive: Livro da visão"
+  },
+  "ultimo": {
+    "versiculo": 15,
+    "trecho": "Êle inteiramente pereceu. (4)"
+  },
+  "recorte_sha256": "2b9fccbf2cb764bf28a8f2f5ccbd6e0c95cc5313d39988231bcb2d08cf0c34e3",
+  "observacao": "Introdução nas pp. 77–78. O v. 14 continua na p. 81, que traz o v. 15, a nota (4) e o início do capítulo 2. Quatro notas.",
+  "ocr_sha256": "33f36652b347da2380d7829b53f7dd27e4e04b7babaa8cc09ea2a3d9839cccca"
+}

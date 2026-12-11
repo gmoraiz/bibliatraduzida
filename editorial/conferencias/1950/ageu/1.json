@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-09.pdf",
+      "paginas": [
+        113,
+        115
+      ],
+      "sha256": "5fee455fedb7b7347fff5c722cc331a21cd7a52aab459e8e982815674ce6e50c"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "No segundo ano do reinado de Dario"
+  },
+  "ultimo": {
+    "versiculo": 14,
+    "trecho": "na casa do Senhor dos exércitos, seu Deus."
+  },
+  "recorte_sha256": "30f3dee406e3aa837dea325ea235b2c1657dbfb2941f189691d0733c60873e49",
+  "observacao": "Introdução nas pp. 111–112. O v. 4 atravessa as pp. 113–114. A p. 115 traz os vv. 13–14 e a nota (4) antes do rodapé de 2:1.",
+  "ocr_sha256": "7c4da86e13d6b1e4d995707595eda82f7227d7d45b3eb2113be691d34ac92e65"
+}

@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-09.pdf",
+      "paginas": [
+        45,
+        48
+      ],
+      "sha256": "5fee455fedb7b7347fff5c722cc331a21cd7a52aab459e8e982815674ce6e50c"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Visão de Abdias. Isto diz"
+  },
+  "ultimo": {
+    "versiculo": 21,
+    "trecho": "E ficará o reino ao Senhor. (8)"
+  },
+  "recorte_sha256": "b7db1ba50f9678f265d22697467d33d1e93e559131aa46df4747ba200f835399",
+  "observacao": "Introdução nas pp. 43–44. O capítulo único ocupa as pp. 45–48. O v. 10 passa da p. 46 à 47 e o v. 18 da p. 47 à 48. Oito notas, todas no recorte.",
+  "ocr_sha256": "fd0dc6902ed6cdcbcb2fb85af42307f12daaa50e47a33ad75e8286e6f238a9ce"
+}

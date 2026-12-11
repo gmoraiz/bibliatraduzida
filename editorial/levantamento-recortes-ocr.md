@@ -1,13 +1,15 @@
 # Levantamento de recortes e OCR por livro
 
-Em 8 de dezembro de 2026, o catálogo e os índices de 1950 previam 1.334 capítulos em 73 livros. A contagem reúne, para cada edição, os PDFs numerados publicados e as cópias locais em `material/extracoes/`, contando cada capítulo uma vez. A última coluna conta as transcrições com versículos em `edicoes/`. Introduções, índices e volumes inteiros ficam fora dos totais. [Catálogo](../src/data/catalog.js) · [Guia dos volumes](../material/README.md)
+Em 11 de dezembro de 2026, o catálogo e os índices de 1950 previam 1.334 capítulos em 73 livros. A contagem reúne, para cada edição, os PDFs numerados publicados e as cópias locais em `material/extracoes/`, contando cada capítulo uma vez. A última coluna conta as transcrições com versículos em `edicoes/`. Introduções, índices e volumes inteiros ficam fora dos totais. [Catálogo](../src/data/catalog.js) · [Guia dos volumes](../material/README.md)
 
 | Edição | PDFs de capítulo presentes | PDFs a recortar | PDFs com OCR a fazer | Capítulos com JSON |
 | --- | ---: | ---: | ---: | ---: |
-| 1950 | 1.334 | 0 | 388 | 946 |
-| Original | 1.334 | 0 | 419 | 915 |
+| 1950 | 1.334 | 0 | 382 | 952 |
+| Original | 1.334 | 0 | 413 | 921 |
 
 Os 27 livros do Novo Testamento têm 260 capítulos com transcrição e ficha de conferência em cada edição portuguesa. As leituras conjecturais permanecem identificadas nas respectivas fichas e nos cartões de cada livro. [Fichas de 1950](conferencias/1950/) · [Fichas da original](conferencias/original/)
+
+[Abdias](pendencias/ocr-abdias-duas-edicoes.md), [Naum](pendencias/ocr-naum-duas-edicoes.md) e [Ageu](pendencias/ocr-ageu-duas-edicoes.md) têm seis capítulos e 106 versículos por edição, com as introduções de 1950 e as prefações da original. A revisão abrangeu 28 rodapés de 1950 e 23 da original. Na original, as 12 letras de leitura conjectural têm fotografias e fontes acessíveis pelos colchetes.
 
 Os 66 capítulos de Isaías foram conferidos nas quatro edições. Cada edição portuguesa traz 1.293 versículos. A Douay-Rheims e a Vulgata trazem 1.292 cada. A introdução de 1950 e a prefação da original acompanham os respectivos fac-símiles. [Transcrições portuguesas, leituras conjecturais e fontes do Wikisource](pendencias/ocr-isaias-duas-edicoes.md)
 
@@ -94,13 +96,13 @@ Na original, a liberação é por capítulo. Com o recorte e o OCR integral de 1
 | Oseias | [1–14](pendencias/ocr-oseias-duas-edicoes.md) | [1–14](pendencias/ocr-oseias-duas-edicoes.md) |
 | Joel | [1–3](pendencias/ocr-joel-duas-edicoes.md) | [1–3](pendencias/ocr-joel-duas-edicoes.md) |
 | Amós | [1–9](pendencias/ocr-amos-duas-edicoes.md) | [1–9](pendencias/ocr-amos-duas-edicoes.md) |
-| Abdias | [1](pendencias/ocr-abdias-duas-edicoes.md) | [1](pendencias/ocr-abdias-duas-edicoes.md) |
+| Abdias | [Concluído](conferencias/1950/abdias/) | [Concluído](pendencias/ocr-abdias-duas-edicoes.md) |
 | Jonas | [1–4](pendencias/ocr-jonas-duas-edicoes.md) | [1–4](pendencias/ocr-jonas-duas-edicoes.md) |
 | Miqueias | [1–7](pendencias/ocr-miqueias-duas-edicoes.md) | [1–7](pendencias/ocr-miqueias-duas-edicoes.md) |
-| Naum | [1–3](pendencias/ocr-naum-duas-edicoes.md) | [1–3](pendencias/ocr-naum-duas-edicoes.md) |
+| Naum | [Concluído](conferencias/1950/naum/) | [Concluído](pendencias/ocr-naum-duas-edicoes.md) |
 | Habacuc | [1–3](pendencias/ocr-habacuc-duas-edicoes.md) | [1–3](pendencias/ocr-habacuc-duas-edicoes.md) |
 | Sofonias | [1–3](pendencias/ocr-sofonias-duas-edicoes.md) | [1–3](pendencias/ocr-sofonias-duas-edicoes.md) |
-| Ageu | [1–2](pendencias/ocr-ageu-duas-edicoes.md) | [1–2](pendencias/ocr-ageu-duas-edicoes.md) |
+| Ageu | [Concluído](conferencias/1950/ageu/) | [Concluído](pendencias/ocr-ageu-duas-edicoes.md) |
 | Zacarias | [1–14](pendencias/ocr-zacarias-duas-edicoes.md) | [1–14](pendencias/ocr-zacarias-duas-edicoes.md) |
 | Malaquias | [1–4](pendencias/ocr-malaquias-duas-edicoes.md) | [1–4](pendencias/ocr-malaquias-duas-edicoes.md) |
 | Mateus | [Concluído](conferencias/1950/mateus/) | [Concluído](pendencias/original-mateus-livro-ocr.md) |

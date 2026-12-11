@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-16.pdf",
+      "paginas": [
+        355,
+        360
+      ],
+      "sha256": "969a20bff96798ad67e5ebb1cae207bc9ca283c0da419fa10780a40021cea149"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Visão de Abdias. Isto diz"
+  },
+  "ultimo": {
+    "versiculo": 21,
+    "trecho": "e ficará o Reino ao Senhor."
+  },
+  "recorte_sha256": "0843ecec4f38fc51eedb9d88b72e08c67533bf88bc67fcc7e93ad3643d6dc278",
+  "observacao": "A prefação das pp. 353–354 foi separada do capítulo único, que ocupa as pp. impressas 321–326. Nota (a) nas pp. 355–356, (b) na 359 e (c) na 360. Em 1:3, a fotografia da p. 356 documenta a perda parcial da vogal em «d[o]s». A restituição é conjectural, apoiada pelo v. 3 de 1950. Em 1:4 lê-se «tinho» no impresso.",
+  "ocr_sha256": "6d614c0e13c23f156d206a403419e5af54fd895a04e619abfcc758f9e0a8cf34"
+}

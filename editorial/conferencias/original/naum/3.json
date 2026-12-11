@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-16.pdf",
+      "paginas": [
+        430,
+        435
+      ],
+      "sha256": "969a20bff96798ad67e5ebb1cae207bc9ca283c0da419fa10780a40021cea149"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Ai de ti, Cidade de sangues"
+  },
+  "ultimo": {
+    "versiculo": 19,
+    "trecho": "sempre a tua malicia?"
+  },
+  "recorte_sha256": "4bb6dd9bad737982aa5129d0b7615a9e359b3b6291f6bfc1cde1b92d1805ff6e",
+  "observacao": "Páginas impressas 396–401. O capítulo começa após 2:13. O v. 8 e a nota (b) atravessam as pp. 432–433. Restituições conjecturais em fund[o]u e A[l]to, com fotos da p. 432. O v. 18 continua na p. 435, onde termina o livro. Excluída a p. 436, em branco.",
+  "ocr_sha256": "7ba7e50931fe325e6d6abccce1002e344353ab21e9be03bfc861a1a3af6b847d"
+}

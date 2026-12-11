@@ -1,13 +1,27 @@
-# Transcrever Ageu em 1950 e na original
+# Ageu em 1950 e na original
 
-- Estado: backlog
+- Estado: concluido
 - Prioridade: normal
 - Livro: ageu
 - Capítulos: 1-2
 
-Os capítulos 1–2 têm PDF nas duas edições. Falta o JSON de cada capítulo nas duas pastas. [PDFs de 1950](../../edicoes/figueiredo/ageu/) · [PDFs da original](../../edicoes/figueiredo-original/ageu/)
+As duas edições têm 14 versículos no capítulo 1 e 24 no capítulo 2. A revisão inclui os dois sumários de cada edição, nove rodapés de 1950 e oito da original.
 
-1. **1950.** Conferir o recorte no exemplar, registrar as páginas na ficha do capítulo e transcrever os versículos, o sumário e os rodapés. Fonte de 1950 em [volume-09.pdf](../../material/biblia-figueiredo-1950/volume-09.pdf).
-2. **Original.** Para cada capítulo N, consultar `python scripts/conferencia.py ocr 1950 ageu N`. Com a base aceita, conferir o PDF da original na própria fonte, registrar a ficha e transcrever o texto e as notas conforme o impresso. Fonte da original em [at-16.pdf](../../material/biblia-figueiredo-original/at-16.pdf).
+## Páginas físicas
 
-Concluir quando os capítulos 1–2 tiverem JSON nas duas edições, com segunda leitura e evidência integral por capítulo. Validar com `python scripts/conferir_ocr.py 1950 ageu` e `python scripts/conferir_ocr.py original ageu`. Ao publicar o primeiro texto da original, cadastrar o livro no índice da edição. [rotina editorial](../../AGENTS.md) · [ficha de conferência](../conferencias/README.md)
+- **1950, volume IX.** [Introdução](../../edicoes/figueiredo/ageu/introducao.pdf) nas pp. 111–112, [capítulo 1](../../edicoes/figueiredo/ageu/1.pdf) nas pp. 113–115 e [capítulo 2](../../edicoes/figueiredo/ageu/2.pdf) nas pp. 115–119. Na p. 115, a nota (4) pertence ao capítulo 1. A data e a nota (1) pertencem a 2:1.
+- **Original, tomo XVI.** O impresso traz «Aggeo». A [prefação](../../edicoes/figueiredo-original/ageu/introducao.pdf) ocupa a p. 473 e a p. 474 está em branco. O [capítulo 1](../../edicoes/figueiredo-original/ageu/1.pdf) ocupa as pp. 475–478 e o [capítulo 2](../../edicoes/figueiredo-original/ageu/2.pdf) as pp. 479–484. As três chamadas de 2:8 distribuem-se pelas pp. 480–481.
+
+## Leituras conjecturais da original
+
+- **1:1, nota (b), p. 475.** Em [«vin[d]ima»](../../edicoes/figueiredo-original/ageu/1-nota-b.png), resta a base da letra. A [nota (1) de 1950](../../edicoes/figueiredo/ageu/1.pdf#page=1) traz «colheita da vindima».
+- **2:8, nota (c), p. 481.** Em [«Je[s]u»](../../edicoes/figueiredo-original/ageu/2-nota-c.png), a sugestão segue a grafia de «Jesu Christo» na nota (d) da mesma página.
+- **2:8, nota (d), p. 481.** O [rodapé](../../edicoes/figueiredo-original/ageu/2-nota-d.png) conserva «gloria» no título, o que sustenta «gl[o]ria». A [nota (2) de 1950](../../edicoes/figueiredo/ageu/2.pdf#page=2) identifica a cidade como Jerusalém. A original conserva vestígios da inicial e da vogal em «[J]erus[a]lem».
+
+Os colchetes indicam sugestões de leitura. A fotografia documenta o dano. Se surgir um exemplar mais legível, reabrir este cartão para conferir a leitura.
+
+## Conferência
+
+As duas leituras incluíram todas as páginas e os rodapés, sem necessidade de páginas suplementares. As fichas e a estrutura dos JSONs passaram na validação. O teste no leitor conferiu os sinais, a posição das chamadas, os rodapés e as fotografias na leitura e na comparação.
+
+[Texto de 1950](../../edicoes/figueiredo/ageu/) · [Fichas de 1950](../conferencias/1950/ageu/) · [Texto da original](../../edicoes/figueiredo-original/ageu/) · [Fichas da original](../conferencias/original/ageu/)

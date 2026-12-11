@@ -1,0 +1,90 @@
+{
+  "num": 1,
+  "sumario": "<em>Tempo da Profecia d’Aggeo. O Senhor estranha aos Judeos a negligencia em reedificar o Templo; declarando-lhes ser esta a causa da esterilidade que tinhão padecido. Elles põe mãos á obra.</em>",
+  "versiculos": [
+    {
+      "n": 1,
+      "texto": "<sup data-nota=\"fn1_1\"><em>(a)</em></sup> No segundo anno do Reinado de Dario, <sup data-nota=\"fn1_2\"><em>(b)</em></sup> no sexto mez, no primeiro dia do mez, foi dirigida a palavra do Senhor por mão do Profeta Aggeo a Zorobabel filho de Salathiel, Chefe de Judá, e a Jesus, Summo Sacerdote, filho de Josedec, a qual dizia:"
+    },
+    {
+      "n": 2,
+      "texto": "Isto profere o Senhor dos exercitos, dizendo: Este Povo diz: Ainda não he chegado o tempo de reedificar a Casa do Senhor."
+    },
+    {
+      "n": 3,
+      "texto": "E foi dirigida a palavra do Senhor por mão do Profeta Aggeo, a qual dizia:"
+    },
+    {
+      "n": 4,
+      "texto": "Não he assim, que tendes vós tempo opportuno para habitardes em casas forradas de laçaria, e esta Casa será deserta?"
+    },
+    {
+      "n": 5,
+      "texto": "E isto diz agora o Senhor dos Exercitos: Applicai os vossos corações a considerar os vossos caminhos."
+    },
+    {
+      "n": 6,
+      "texto": "Vós semeastes muito, e recolhestes pouco: comestes, e não ficastes fartos: bebestes, e não matastes a sede: cobristes-vos, e não ficastes quentes: e o que ajuntou muitos ganhos, metteo-os num sacco roto."
+    },
+    {
+      "n": 7,
+      "texto": "Isto diz o Senhor dos Exercitos: Applicai os vossos corações a considerar os vossos caminhos:"
+    },
+    {
+      "n": 8,
+      "texto": "subi ao monte, levai madeira, e edificai huma casa: e ella me será agradavel, e eu serei nella glorificado, diz o Senhor."
+    },
+    {
+      "n": 9,
+      "texto": "Vós esperastes o mais, e eis que vos veio o menos: e o mettestes em vossa casa, e eu o dissipei com hum assôpro: porque causa, diz o Senhor dos Exercitos? porque a minha Casa está deserta, e vós vos apressais cada hum em cuidar da sua casa."
+    },
+    {
+      "n": 10,
+      "texto": "Por isso he que forão prohibidos os Ceos de darem orvalho sobre vós, e a terra foi prohibida de dar o seu germe:"
+    },
+    {
+      "n": 11,
+      "texto": "e chamei a secca sobre a terra, e sobre os montes, e sobre o trigo, e sobre o vinho, e sobre o azeite, sobre tudo o que a terra produz, e sobre os homens, e sobre os animaes, e sobre todo o trabalho das vossas mãos."
+    },
+    {
+      "n": 12,
+      "texto": "Então Zorobabel filho de Salathiel, e Jesus Summo Sacerdote filho de Josedec, e todos os que tinhão restado do Povo, ouvírão a voz do Senhor seu Deos, e as palavras do Profeta Aggeo, assim como o Senhor seu Deos o enviou a elles: e o Povo temeo diante da face do Senhor."
+    },
+    {
+      "n": 13,
+      "texto": "E Aggeo <sup data-nota=\"fn1_3\"><em>(c)</em></sup> hum dos Enviados do Senhor fallou, dizendo ao Povo: Eu sou comvosco, diz o Senhor."
+    },
+    {
+      "n": 14,
+      "texto": "Ao mesmo tempo suscitou o Senhor o espirito de Zorobabel filho de Salathiel, Chefe de Judá, e o espirito de Jesus Summo Sacerdote, filho de Josedec, e o espirito do resto de todo o Povo: e vierão, e se pozerão ao trabalho na Casa do Senhor dos Exercitos seu Deos."
+    }
+  ],
+  "notas": {
+    "fn1_1": {
+      "rotulo": "<em>(a) No segundo anno do Reinado, &c.</em>",
+      "texto": "He Dario filho de Hystaspis, quarto Rei dos Persas, cujo anno segundo coincide com o anno quinhentos e vinte antes da Era de Christo. Pereira."
+    },
+    "fn1_2": {
+      "rotulo": "<em>(b) No sexto mez, &c.</em>",
+      "texto": "Sexto do anno Santo, e ultimo do anno commum, que correspondia ao nosso Setembro: e isto era depois da colheita da vin[d]ima. Pereira.",
+      "correcoes": [
+        {
+          "imagem": "/edicoes/figueiredo-original/ageu/1-nota-b.png",
+          "descricao": "Fim da nota (b), com uma falha entre «vin» e «ima».",
+          "local": "Figueiredo, tomo XVI, p. 441, Ageu 1:1, nota (b).",
+          "explicacao": "Resta a base da letra. A nota de 1950 traz a mesma expressão «colheita da vindima».",
+          "sugestao": "d",
+          "fonte": {
+            "titulo": "Figueiredo, 1950, vol. IX, p. 113, Ageu 1:1, nota (1).",
+            "url": "/edicoes/figueiredo/ageu/1.pdf#page=1"
+          },
+          "pdf": "/edicoes/figueiredo-original/ageu/1.pdf#page=1"
+        }
+      ]
+    },
+    "fn1_3": {
+      "rotulo": "<em>(c) Hum dos Enviados do Senhor, &c.</em>",
+      "texto": "A’ letra: <em>Hum Enviado do Senhor d’entre os Enviados do Senhor.</em> O Hebreo diz: <em>Hum Embaixador de Jehová na Embaixada de Jehová.</em> Pereira."
+    }
+  }
+}

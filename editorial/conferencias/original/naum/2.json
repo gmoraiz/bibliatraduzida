@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-16.pdf",
+      "paginas": [
+        426,
+        430
+      ],
+      "sha256": "969a20bff96798ad67e5ebb1cae207bc9ca283c0da419fa10780a40021cea149"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "(a) Eis-ahi vem aquelle"
+  },
+  "ultimo": {
+    "versiculo": 13,
+    "trecho": "a voz dos teus Embaixadores."
+  },
+  "recorte_sha256": "ad690bf0aa32f2bf485bd9117a601b4eebf4457959d0eb5817d5e1aec2f29668",
+  "observacao": "Páginas impressas 392–396. O v. 1 começa na p. 426 depois de 1:15. O v. 12 termina na p. 430, que traz o v. 13 e o início do capítulo 3. Cinco notas. A foto da p. 427 mostra a falha na nota (c) em Baby[l]onios, com sugestão apoiada em Babylonia da nota (a). A restituição é conjectural.",
+  "ocr_sha256": "9c9789762527ec72dd1718002cc34c9fd00afd36a236985410e756746819823e"
+}

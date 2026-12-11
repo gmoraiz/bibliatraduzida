@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-16.pdf",
+      "paginas": [
+        479,
+        484
+      ],
+      "sha256": "969a20bff96798ad67e5ebb1cae207bc9ca283c0da419fa10780a40021cea149"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "(a) Aos vinte e quatro dias do mez"
+  },
+  "ultimo": {
+    "versiculo": 24,
+    "trecho": "porque te escolhi, diz o Senhor dos Exercitos."
+  },
+  "recorte_sha256": "e5d338f517b907abded1327f4dfffc143b04e077f0e6eee1cb5dd15a3aba6f5f",
+  "observacao": "Páginas impressas 445–450. O v. 8 começa na p. 480 com (b) e continua na 481 com (c) e (d). A chamada (e) em 2:12 remete à p. 482. As fotografias da p. 481 documentam perdas em Je[s]u, gl[o]ria e [J]erus[a]lem. As restituições são conjecturais. A p. 485 abre a prefação a Zaccarias.",
+  "ocr_sha256": "761e6b091820d1ef5b8f0fa952e9e105aba7811b96affebd494a29aa3e5e121f"
+}

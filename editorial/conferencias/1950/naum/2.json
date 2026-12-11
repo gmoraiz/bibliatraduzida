@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-09.pdf",
+      "paginas": [
+        81,
+        82
+      ],
+      "sha256": "5fee455fedb7b7347fff5c722cc331a21cd7a52aab459e8e982815674ce6e50c"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Eis-aí vem aquêle"
+  },
+  "ultimo": {
+    "versiculo": 13,
+    "trecho": "a voz dos teus embaixadores."
+  },
+  "recorte_sha256": "713562bd8f7965bb09da673487f1b04174b7e5fbed5067398133d87319f6b520",
+  "observacao": "A p. 81 é comum com o capítulo 1. A nota (1) pertence a 2:3 e a nota (2) a 2:8. A p. 82 contém o final completo e o capítulo 3 começa na seguinte.",
+  "ocr_sha256": "dd16bf4823e99ea557b7a26de3463e7a03b572694595fa3d47bbb838f67fa3d9"
+}
