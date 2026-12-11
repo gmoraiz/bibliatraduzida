@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-09.pdf",
+      "paginas": [
+        101,
+        103
+      ],
+      "sha256": "5fee455fedb7b7347fff5c722cc331a21cd7a52aab459e8e982815674ce6e50c"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Palavra do Senhor que foi dirigida a Sofonias"
+  },
+  "ultimo": {
+    "versiculo": 18,
+    "trecho": "todos os habitantes da mesma terra."
+  },
+  "recorte_sha256": "ddab440a73ba7869d9a16a1533796142ff0b0dd11c7ef4a64536a01981d10d04",
+  "observacao": "Introdução nas pp. 99–100. Cinco notas. A última, sobre Pila, termina na p. 103.",
+  "ocr_sha256": "19ef7c766507dae8733464a1c44e91f1d702fb28b9c72fe5040ea57437fa7873"
+}

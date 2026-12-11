@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-09.pdf",
+      "paginas": [
+        9,
+        13
+      ],
+      "sha256": "5fee455fedb7b7347fff5c722cc331a21cd7a52aab459e8e982815674ce6e50c"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Fazei retumbar a trombeta em Sião"
+  },
+  "ultimo": {
+    "versiculo": 32,
+    "trecho": "que o Senhor tiver chamado. (8)"
+  },
+  "recorte_sha256": "a70eb2e6a260cfc4d00fe08795c5cd8b7dc783da8466e87950c3f09f506c9028",
+  "observacao": "A p. 9 traz também o fim de 1. A nota (8) de 2:32 começa na p. 13 e continua na p. suplementar 14 do volume IX, antes da nota de 3:2. A foto documenta a falha de impressão em «1[2].13» (p. 14). A leitura entre colchetes é conjectural.",
+  "ocr_sha256": "4a241cdbef47857cf7079540823f48c20a7ed2bd23687a706166dce3d2867d7c"
+}

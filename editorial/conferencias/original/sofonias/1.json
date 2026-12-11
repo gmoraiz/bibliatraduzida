@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-16.pdf",
+      "paginas": [
+        457,
+        462
+      ],
+      "sha256": "969a20bff96798ad67e5ebb1cae207bc9ca283c0da419fa10780a40021cea149"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Palavra do Senhor, que foi dirigida a Sofonias"
+  },
+  "ultimo": {
+    "versiculo": 18,
+    "trecho": "os habitantes da mesma terra."
+  },
+  "recorte_sha256": "1af46470da1a811f7187badedd0133297691ea2607c5387fdeec586e8b520ca1",
+  "observacao": "Prefação nas pp. 455–456. A nota (d) continua na p. 460. Seis rodapés, com (e) e (f) em 1:11. O v. 18 divide página com 2:1–2. A foto documenta a falha de impressão em «buscá[r]ão» (p. 458). A leitura entre colchetes é conjectural.",
+  "ocr_sha256": "38cbcb922de47f51c6fed601dd6c59d7808be65b0daa65a67bbf738b52408f21"
+}

@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-16.pdf",
+      "paginas": [
+        289,
+        297
+      ],
+      "sha256": "969a20bff96798ad67e5ebb1cae207bc9ca283c0da419fa10780a40021cea149"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Fazei retumbar a trombeta em Sião"
+  },
+  "ultimo": {
+    "versiculo": 32,
+    "trecho": "que o Senhor tiver chamado."
+  },
+  "recorte_sha256": "052eeec849716d8d6ec8beca32a2cc5c0f5ab0004254eaa654c14d2feee66e6b",
+  "observacao": "Onze chamadas de (a) a (l), sem (j). O v. 30 e a nota (i) terminam na p. 297. As notas (k) e (l) pertencem ambas ao v. 32. As fotos documentam as falhas de impressão em «mul[t]us» (p. 289), «palavr[a]s», «Pau[l]o», «E[s]coliaste» (p. 297). As leituras entre colchetes são conjecturais.",
+  "ocr_sha256": "ba9332d0600f0d0943f8b0e233dff4659a0c1da8317f1e20f2b69cef782ccb12"
+}

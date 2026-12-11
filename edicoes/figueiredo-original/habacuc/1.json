@@ -1,0 +1,106 @@
+{
+  "num": 1,
+  "sumario": "<em>Queixas do Profeta sobre a corrupção de Judá. Vinganças do Senhor executadas pelos Caldeos. Castigo de Nabucodonosor. Deos não deixa impunida a oppressão.</em>",
+  "versiculos": [
+    {
+      "n": 1,
+      "texto": "Pezo, que vio o Profeta Hábacuc."
+    },
+    {
+      "n": 2,
+      "texto": "Até quando, Senhor, clamarei eu, e tu me não escutarás? até quando levantarei a minha voz a ti, padecendo força, e tu me não salvarás?"
+    },
+    {
+      "n": 3,
+      "texto": "Porque me mostraste tu iniquidades, e trabalhos, reduzindo-me a ver eu diante de mim roubos, e injustiças? e decidio-se huma causa em juizo, e a contradicção he que prevaleceo."
+    },
+    {
+      "n": 4,
+      "texto": "Por esta causa he quebrantada a Lei, e o juizo não chega até o fim: porque o ímpio prevalece contra o justo, por isso sahe o juizo transtornado."
+    },
+    {
+      "n": 5,
+      "texto": "Ponde os olhos nas gentes, e vede: admirai vos, e pasmai: porque se fez huma cousa em vossos dias, que ninguem acreditará, quando lhe for contada."
+    },
+    {
+      "n": 6,
+      "texto": "<sup data-nota=\"fn1_1\"><em>(a)</em></sup> Porque eis-ahi vou eu a suscitar os Caldeos, essa nação cruel, e veloz, que anda sobre a largura da terra, para se apoderar das tendas que não são suas."
+    },
+    {
+      "n": 7,
+      "texto": "Ella he horrivel e espantosa: <sup data-nota=\"fn1_2\"><em>(b)</em></sup> della mesma sahirá o juizo, e o seu pezo."
+    },
+    {
+      "n": 8,
+      "texto": "Os seus cavallos são mais ligeiros que os leopardos, e mais velozes que os lobos á tarde; e a sua cavallaria se diffundirá por toda a parte: porque os seus cavalleiros virão de longe, elles voarão, como huma aguia, que se appressa a empolgar a prêza."
+    },
+    {
+      "n": 9,
+      "texto": "Elles todos virão á prêza, o seu rosto he como hum vento abrazador: e elle ajuntará trópas de cativos, como montões d’arêa."
+    },
+    {
+      "n": 10,
+      "texto": "O mesmo triunfará tambem dos Reis, e se rirá dos Tyrannos: elle zombará de todas as Fortificações, e lhes opporá os seus marachões, e as tomará."
+    },
+    {
+      "n": 11,
+      "texto": "<sup data-nota=\"fn1_3\"><em>(c)</em></sup> Então se mudará o seu espirito, e elle passará, e cahirá: esta he a fortaleza <sup data-nota=\"fn1_4\"><em>(d)</em></sup> daquelle seu Deos."
+    },
+    {
+      "n": 12,
+      "texto": "Porém não és tu, Senhor, o que és des do principio o meu Deos, ó Santo meu, tanto assim que por tua intervenção não morreremos? Tu, Senhor, estabeleceste este Principe, para elle exercer os teus juizos: e tu o fizeste forte, para nos castigares."
+    },
+    {
+      "n": 13,
+      "texto": "Os teus olhos são limpos, para não veres o mal, e tu não poderás olhar para a iniquidade: porque razão olhas tu para os que commettem injustiças, e te conservas em silencio, entretanto que o ímpio devora os que são mais justos que elle?"
+    },
+    {
+      "n": 14,
+      "texto": "E farás que os homens sejão como huns peixes do mar, e como huns reptís que não tem Principe."
+    },
+    {
+      "n": 15,
+      "texto": "Tudo levantou com o anzol, arrastou isso na sua varredoura, e o ajuntou na sua rede. Por isto elle se alegrará e exultará:"
+    },
+    {
+      "n": 16,
+      "texto": "por isso elle offerecerá hostias á sua varredoura, e sacrificará á sua rede: porque por ellas he que foi engrossada a sua porção, e o seu manjar he escolhido."
+    },
+    {
+      "n": 17,
+      "texto": "Por isto he que elle tem pois estendida a sua rede varredoura, e não cessará de derramar sempre o sangue das Gentes."
+    }
+  ],
+  "notas": {
+    "fn1_1": {
+      "rotulo": "<em>(a) Porque eis-ahi vou eu a suscitar os Caldeos.</em>",
+      "texto": "Até este tempo tinhão sido os Syros e os Assyrios os principaes instrumentos, de que Deos se tinha servido para castigar o seu Povo. A estes succedêrão agora os Caldeos ou Babylonios, sendo Nabucodono[s]or filho de Nabopolassar o primeiro, que veio contra a Judéa. Pereira.",
+      "correcoes": [
+        {
+          "imagem": "/edicoes/figueiredo-original/habacuc/1-fn1_1.png",
+          "descricao": "Habacuc 1:6, nota (a). Linha com a perda em «Nabucodono[s]or».",
+          "local": "Figueiredo, tomo XVI, p. física 440, Habacuc 1:6, nota (a).",
+          "explicacao": "Resta um pequeno traço entre os dois «o». O mesmo nome está inteiro no rodapé (c) da página seguinte. A leitura entre colchetes é conjectural.",
+          "sugestao": "s",
+          "fonte": {
+            "titulo": "Hábacuc 1:11, nota (c), tomo XVI, p. 407.",
+            "url": "/edicoes/figueiredo-original/habacuc/1.pdf#page=3"
+          },
+          "pdf": "/edicoes/figueiredo-original/habacuc/1.pdf#page=2"
+        }
+      ]
+    },
+    "fn1_2": {
+      "rotulo": "<em>(b) Della mesma, &c.</em>",
+      "texto": "A unica Lei que ha de consultar em todas as suas emprezas será a sua propria vontade, pondo-a em execução pela força e poder do seu braço. Pereira."
+    },
+    "fn1_3": {
+      "rotulo": "<em>(c) Então se mudará o seu espirito, &c.</em>",
+      "texto": "Allude á metamorfose de Nabucodonosor em bruto, que se lê mais expressa e individualmente na Profecia de Daniel, Cap. IV. Pereira."
+    },
+    "fn1_4": {
+      "rotulo": "<em>(d) Daquelle seu Deos.</em>",
+      "texto": "O seu Deos Bélo, como explica S. Jeronymo. Pereira."
+    }
+  }
+}

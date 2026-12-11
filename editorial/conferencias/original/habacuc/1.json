@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-16.pdf",
+      "paginas": [
+        439,
+        443
+      ],
+      "sha256": "969a20bff96798ad67e5ebb1cae207bc9ca283c0da419fa10780a40021cea149"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Pezo, que vio o Profeta Hábacuc."
+  },
+  "ultimo": {
+    "versiculo": 17,
+    "trecho": "derramar sempre o sangue das Gentes."
+  },
+  "recorte_sha256": "05384001ed7140a0592d11c4482c45dbb97e81d48ec8dfc4a0bcdda87539e531",
+  "observacao": "Prefação nas pp. 437–438. A nota (b) de 1:7 passa à p. 441. As chamadas (c) e (d) de 1:11 ficam em páginas distintas. A p. 443 contém também 2:1. A foto documenta a falha de impressão em «Nabucodono[s]or» (p. 440). A leitura entre colchetes é conjectural.",
+  "ocr_sha256": "faf7b4c6e82e6abfe8b3159e8c58ee8487fa8bba2b0df2f736345ff91f979ef9"
+}

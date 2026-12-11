@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-09.pdf",
+      "paginas": [
+        14,
+        16
+      ],
+      "sha256": "5fee455fedb7b7347fff5c722cc331a21cd7a52aab459e8e982815674ce6e50c"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Porquanto eis-ai está que naqueles dias"
+  },
+  "ultimo": {
+    "versiculo": 21,
+    "trecho": "o Senhor morará para sempre em Sião."
+  },
+  "recorte_sha256": "2d07842140404ec0ecf24d9bfdb924d3a89af48b188ee6942d46b5ebe7b4e379",
+  "observacao": "A p. 14 contém a continuação da nota (8) de 2:32 e o rodapé (1) de 3:2. A p. 16 encerra o v. 21 e as notas (3) e (4). As fotos documentam as falhas de impressão em «Isra[e]l», «la[n]çaram» (p. 14). As leituras entre colchetes são conjecturais.",
+  "ocr_sha256": "077139ea362c06a14d5ab14b76bdd41b6576bc3184f374eb1cf828f2a64fad13"
+}

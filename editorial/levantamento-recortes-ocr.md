@@ -4,10 +4,12 @@ Em 11 de dezembro de 2026, o catálogo e os índices de 1950 previam 1.334 capí
 
 | Edição | PDFs de capítulo presentes | PDFs a recortar | PDFs com OCR a fazer | Capítulos com JSON |
 | --- | ---: | ---: | ---: | ---: |
-| 1950 | 1.334 | 0 | 382 | 952 |
-| Original | 1.334 | 0 | 413 | 921 |
+| 1950 | 1.334 | 0 | 373 | 961 |
+| Original | 1.334 | 0 | 404 | 930 |
 
 Os 27 livros do Novo Testamento têm 260 capítulos com transcrição e ficha de conferência em cada edição portuguesa. As leituras conjecturais permanecem identificadas nas respectivas fichas e nos cartões de cada livro. [Fichas de 1950](conferencias/1950/) · [Fichas da original](conferencias/original/)
+
+[Habacuc](pendencias/ocr-habacuc-duas-edicoes.md), [Sofonias](pendencias/ocr-sofonias-duas-edicoes.md) e [Joel](pendencias/ocr-joel-duas-edicoes.md) somam nove capítulos e 182 versículos por edição. A conferência abrangeu as introduções, as prefações, os sumários, 45 rodapés de 1950 e 56 da original. Os cartões identificam as 22 leituras conjecturais e dão acesso às fotografias das linhas danificadas.
 
 [Abdias](pendencias/ocr-abdias-duas-edicoes.md), [Naum](pendencias/ocr-naum-duas-edicoes.md) e [Ageu](pendencias/ocr-ageu-duas-edicoes.md) têm seis capítulos e 106 versículos por edição, com as introduções de 1950 e as prefações da original. A revisão abrangeu 28 rodapés de 1950 e 23 da original. Na original, as 12 letras de leitura conjectural têm fotografias e fontes acessíveis pelos colchetes.
 
@@ -94,14 +96,14 @@ Na original, a liberação é por capítulo. Com o recorte e o OCR integral de 1
 | Ezequiel | [1–48](pendencias/ocr-ezequiel-duas-edicoes.md) | [1–48](pendencias/ocr-ezequiel-duas-edicoes.md) |
 | Daniel | [1–14](pendencias/ocr-daniel-duas-edicoes.md) | [1–14](pendencias/ocr-daniel-duas-edicoes.md) |
 | Oseias | [1–14](pendencias/ocr-oseias-duas-edicoes.md) | [1–14](pendencias/ocr-oseias-duas-edicoes.md) |
-| Joel | [1–3](pendencias/ocr-joel-duas-edicoes.md) | [1–3](pendencias/ocr-joel-duas-edicoes.md) |
+| Joel | [Concluído](conferencias/1950/joel/) | [Concluído](pendencias/ocr-joel-duas-edicoes.md) |
 | Amós | [1–9](pendencias/ocr-amos-duas-edicoes.md) | [1–9](pendencias/ocr-amos-duas-edicoes.md) |
 | Abdias | [Concluído](conferencias/1950/abdias/) | [Concluído](pendencias/ocr-abdias-duas-edicoes.md) |
 | Jonas | [1–4](pendencias/ocr-jonas-duas-edicoes.md) | [1–4](pendencias/ocr-jonas-duas-edicoes.md) |
 | Miqueias | [1–7](pendencias/ocr-miqueias-duas-edicoes.md) | [1–7](pendencias/ocr-miqueias-duas-edicoes.md) |
 | Naum | [Concluído](conferencias/1950/naum/) | [Concluído](pendencias/ocr-naum-duas-edicoes.md) |
-| Habacuc | [1–3](pendencias/ocr-habacuc-duas-edicoes.md) | [1–3](pendencias/ocr-habacuc-duas-edicoes.md) |
-| Sofonias | [1–3](pendencias/ocr-sofonias-duas-edicoes.md) | [1–3](pendencias/ocr-sofonias-duas-edicoes.md) |
+| Habacuc | [Concluído](conferencias/1950/habacuc/) | [Concluído](pendencias/ocr-habacuc-duas-edicoes.md) |
+| Sofonias | [Concluído](conferencias/1950/sofonias/) | [Concluído](pendencias/ocr-sofonias-duas-edicoes.md) |
 | Ageu | [Concluído](conferencias/1950/ageu/) | [Concluído](pendencias/ocr-ageu-duas-edicoes.md) |
 | Zacarias | [1–14](pendencias/ocr-zacarias-duas-edicoes.md) | [1–14](pendencias/ocr-zacarias-duas-edicoes.md) |
 | Malaquias | [1–4](pendencias/ocr-malaquias-duas-edicoes.md) | [1–4](pendencias/ocr-malaquias-duas-edicoes.md) |

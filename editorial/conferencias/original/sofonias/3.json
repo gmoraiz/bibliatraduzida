@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-16.pdf",
+      "paginas": [
+        466,
+        472
+      ],
+      "sha256": "969a20bff96798ad67e5ebb1cae207bc9ca283c0da419fa10780a40021cea149"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Ai da Cidade provocadora"
+  },
+  "ultimo": {
+    "versiculo": 20,
+    "trecho": "dos vossos cativos, diz o Senhor."
+  },
+  "recorte_sha256": "021a51e15ec6a97ce70af640b3da8e3a97165ca3e47ab445b429715598b118fc",
+  "observacao": "Início na última página de 2. Tanto o v. 17 como o rodapé (e) continuam na p. 471, que contém também a nota (f). A p. 472 traz o v. 20 e o fim do livro. As fotos documentam as falhas de impressão em «trab[a]lhas», «Me[n]oquio» (p. 471). As leituras entre colchetes são conjecturais.",
+  "ocr_sha256": "9f3c8748d01341dd17588c1b3eb3e903474d8d3f67919d55ed264fcf4fb21d45"
+}

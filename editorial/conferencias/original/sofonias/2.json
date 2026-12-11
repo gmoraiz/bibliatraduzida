@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-16.pdf",
+      "paginas": [
+        462,
+        466
+      ],
+      "sha256": "969a20bff96798ad67e5ebb1cae207bc9ca283c0da419fa10780a40021cea149"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Vinde todos, ajuntai-vos, Póvos"
+  },
+  "ultimo": {
+    "versiculo": 15,
+    "trecho": "com gestos de mãos a desprezará."
+  },
+  "recorte_sha256": "fd254b0249b551f2591ee8971c57103239b0e952ca6007209784695076bc8494",
+  "observacao": "Páginas compartilhadas com 1 e 3. O v. 6 continua na p. 464, o v. 14 na p. 466. A nota (c) refere-se a 2:13. Três notas.",
+  "ocr_sha256": "d91aea23cd0bb2ad4216becee132eaa74f27e4f516d9f959425d02fab13bcb93"
+}

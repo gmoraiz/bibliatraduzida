@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-09.pdf",
+      "paginas": [
+        91,
+        94
+      ],
+      "sha256": "5fee455fedb7b7347fff5c722cc331a21cd7a52aab459e8e982815674ce6e50c"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Eu estarei pôsto no lugar"
+  },
+  "ultimo": {
+    "versiculo": 20,
+    "trecho": "tôda a terra diante dêle."
+  },
+  "recorte_sha256": "fa8b88d189f9adcbaa117551ab94ace0f0b5a2efb1176d7aa17dd53aa83e2c14",
+  "observacao": "Páginas 91 e 94 compartilhadas com 1 e 3. O v. 18 acaba na p. 94. Três notas na p. 92.",
+  "ocr_sha256": "09b87d98cbd0b47a1242bf830f90a055aed4c282f715e67f86f8d803d9c6734d"
+}

@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-16.pdf",
+      "paginas": [
+        443,
+        448
+      ],
+      "sha256": "969a20bff96798ad67e5ebb1cae207bc9ca283c0da419fa10780a40021cea149"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Eu estarei posto no lugar"
+  },
+  "ultimo": {
+    "versiculo": 20,
+    "trecho": "toda a terra diante delle."
+  },
+  "recorte_sha256": "1b34c66018b1bc079ca0dbdb9eba7570da47e839f6f66f2dcb381ad85d35d39a",
+  "observacao": "Início na p. final de 1. A nota (e) de 2:17 continua na p. 448, onde termina o capítulo. Cinco notas.",
+  "ocr_sha256": "10b7de29475418d41ddcc6617ef03762bcaeaa1bba6f5f2e1499d172e66c8ff5"
+}

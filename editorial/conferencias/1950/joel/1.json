@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-09.pdf",
+      "paginas": [
+        7,
+        9
+      ],
+      "sha256": "5fee455fedb7b7347fff5c722cc331a21cd7a52aab459e8e982815674ce6e50c"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Palavra do Senhor que foi dirigida a Joel"
+  },
+  "ultimo": {
+    "versiculo": 20,
+    "trecho": "tudo o que havia de belo no deserto."
+  },
+  "recorte_sha256": "d2e45fa5c7b508c42ab6da2c24ef5f020180dd753f10f3507a6d5c221a710c4d",
+  "observacao": "Introdução nas pp. 5–6. O v. 7 continua na p. 8, com dois rodapés. A p. 9 é comum aos capítulos 1 e 2.",
+  "ocr_sha256": "81d5bf93daf8b50173a80b11f29df630a548fd76a435ead226770112afaf8a8b"
+}

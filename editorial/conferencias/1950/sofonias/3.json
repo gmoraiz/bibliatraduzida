@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-09.pdf",
+      "paginas": [
+        106,
+        109
+      ],
+      "sha256": "5fee455fedb7b7347fff5c722cc331a21cd7a52aab459e8e982815674ce6e50c"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Ai da cidade provocadora"
+  },
+  "ultimo": {
+    "versiculo": 20,
+    "trecho": "dos vossos cativos, diz o Senhor."
+  },
+  "recorte_sha256": "435380d0f73aa2538d51a955e0f76d43267b4d06f897755a5e565df748a2a9a7",
+  "observacao": "Início na página compartilhada com 2. A p. 109 contém os vv. 19–20 e a última das seis notas. Removida a p. 110 em branco.",
+  "ocr_sha256": "7dcd4e7a488c0c39ca28adf8240537a74b1291ef04a5397dfe0929e99fe0ef8e"
+}

@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-09.pdf",
+      "paginas": [
+        89,
+        91
+      ],
+      "sha256": "5fee455fedb7b7347fff5c722cc331a21cd7a52aab459e8e982815674ce6e50c"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Desgraça que viu o profeta Habacuc."
+  },
+  "ultimo": {
+    "versiculo": 17,
+    "trecho": "sempre o sangue das gentes."
+  },
+  "recorte_sha256": "b0aa5b603a332c986fe700e4e66b4df37f1a0a56f00e1013e9666961bcc9a150",
+  "observacao": "Introdução nas pp. 87–88. O v. 12 passa de 90 a 91, que contém também o início do capítulo 2. Três rodapés na p. 90.",
+  "ocr_sha256": "270ef97064cf5871c34a7a84aaf19c81bdf418c67da97baabeaa9383c1b2b2ff"
+}

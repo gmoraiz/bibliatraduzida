@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-16.pdf",
+      "paginas": [
+        298,
+        303
+      ],
+      "sha256": "969a20bff96798ad67e5ebb1cae207bc9ca283c0da419fa10780a40021cea149"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Por quanto eis-ahi está que naquelles dias"
+  },
+  "ultimo": {
+    "versiculo": 21,
+    "trecho": "o Senhor morará para sempre em Sião."
+  },
+  "recorte_sha256": "300fdf269984d0e4e3cddcf30aefb233e15525d1009fee32fb30fb71cc93130d",
+  "observacao": "O v. 2 ocupa as pp. 298–300 e sua nota (a) ocupa quase toda a p. 299. A nota (b) termina na p. 302. A p. 303 traz o v. 21, a nota (e) e o fecho do livro. Removida a p. 304 em branco. As fotos documentam as falhas de impressão em «O[l]ivete», «Reprehen[s]ões», «Fili[s]teos» (p. 298), «ma[t]ança» (p. 299). As leituras entre colchetes são conjecturais.",
+  "ocr_sha256": "cc0f5fcde70036074e07886ebd3d6d21db7d98a65df1e9305c292679116445b1"
+}

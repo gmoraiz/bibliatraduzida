@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-16.pdf",
+      "paginas": [
+        283,
+        288
+      ],
+      "sha256": "969a20bff96798ad67e5ebb1cae207bc9ca283c0da419fa10780a40021cea149"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Palavra do Senhor, que foi dirigida a Joel"
+  },
+  "ultimo": {
+    "versiculo": 20,
+    "trecho": "tudo o que havia de bélo no deserto."
+  },
+  "recorte_sha256": "70979881a43a47836ca1c4087731ebb2da65cb008f5397f2bbde09d7fdf350a8",
+  "observacao": "Prefação nas pp. 281–282. O v. 6 e sua nota (c) prosseguem na p. 285, o v. 14 e a nota (d) na p. 287. Cinco rodapés. A fotografia da prefação na p. 281 documenta a vogal incompleta em «Ex[o]rdio». A leitura é conjectural. As fotos documentam as falhas de impressão em «pern[a]s» (p. 284), «co[e]lhos», «ves[t]ida» (p. 285), «chorá[r]ão», «pe[r]deo» (p. 286). As leituras entre colchetes são conjecturais.",
+  "ocr_sha256": "d5f747d7be2e0660e7b3c3a740e5b44cdeda1fc8e58555fe33e2957cde6f8f12"
+}

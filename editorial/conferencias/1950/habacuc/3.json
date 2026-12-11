@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-09.pdf",
+      "paginas": [
+        94,
+        97
+      ],
+      "sha256": "5fee455fedb7b7347fff5c722cc331a21cd7a52aab459e8e982815674ce6e50c"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "ORAÇÃO DO PROFETA HABACUC"
+  },
+  "ultimo": {
+    "versiculo": 19,
+    "trecho": "cantando eu salmos em seu obséquio. (11)"
+  },
+  "recorte_sha256": "5675bf5700331a6b72e65b466da92ae560863026a73ac4a0ad825b794bd08d83",
+  "observacao": "A p. 94 traz o fim de 2, a chamada (1) do sumário e a (2) de 3:1. O v. 16 prossegue na p. 97, onde terminam os onze rodapés.",
+  "ocr_sha256": "eb3ac3a8a100db70af10fca00aa7b4abdfe3ae562184b30fb22042bb224c3c10"
+}

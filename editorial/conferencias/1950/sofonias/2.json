@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-09.pdf",
+      "paginas": [
+        104,
+        106
+      ],
+      "sha256": "5fee455fedb7b7347fff5c722cc331a21cd7a52aab459e8e982815674ce6e50c"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Vinde todos, ajuntai-vos"
+  },
+  "ultimo": {
+    "versiculo": 15,
+    "trecho": "com gestos de mãos a desprezará."
+  },
+  "recorte_sha256": "a87411825633792a8b29f8e82651dd217d0f9cc9f5f7410daa06dc0bce35c6be",
+  "observacao": "Três notas. A p. 106 contém o final de 2:14, todo o v. 15 e o início do capítulo 3.",
+  "ocr_sha256": "4ce3bf0efea08d87a0b90f8a900c7df9b9743139b741c27dc4b11b2b101b7ade"
+}

@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-16.pdf",
+      "paginas": [
+        449,
+        454
+      ],
+      "sha256": "969a20bff96798ad67e5ebb1cae207bc9ca283c0da419fa10780a40021cea149"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "ORAÇÃO DO PROFETA HABACUC"
+  },
+  "ultimo": {
+    "versiculo": 19,
+    "trecho": "Salmos em seu obsequio."
+  },
+  "recorte_sha256": "7b84a317a2751a1225ffe5875b27e7916083ed977512b37c7bba6fc9453435c5",
+  "observacao": "Onze chamadas de (a) a (l), sem (j). As notas (b) e (e) continuam nas pp. 450 e 451. O v. 16 passa à p. 454, que encerra o livro e as notas. A foto documenta a falha de impressão em «Escol[i]aste» (p. 450). A leitura entre colchetes é conjectural.",
+  "ocr_sha256": "19849a6d377b9c075233e89b2728978ead75571a6f43e1ed7db38c8ecc421f17"
+}
