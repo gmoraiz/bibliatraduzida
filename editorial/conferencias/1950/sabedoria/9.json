@@ -18,5 +18,6 @@
     "trecho": "Senhor, desde o princípio."
   },
   "recorte_sha256": "2c0bf03721e2557b9c55b60822d87174524d1c85d3d3f41f2e17c6ffd0d12112",
-  "observacao": "Conferidas as imagens do volume VI e a sequência integral do recorte, da página 144 à 146. A página 146 abre também o capítulo 10."
+  "observacao": "Conferidas as imagens do volume VI e a sequência integral do recorte, da página 144 à 146. A página 146 abre também o capítulo 10. Em duas leituras foram cotejados o sumário, todos os versículos, as chamadas e os rodapés com as páginas do exemplar.",
+  "ocr_sha256": "fb11a09ca6bbec128d3d1460a89e4b5787fa22ce1897d88b8bbd08a11f775990"
 }
