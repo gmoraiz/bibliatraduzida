@@ -18,5 +18,6 @@
     "trecho": "esta prova da tua ira."
   },
   "recorte_sha256": "776f8da5872d060628427bc9dee2330c91660505bc7d0806f9186e6fa4a68019",
-  "observacao": "Conferidas as imagens do volume VI e a sequência integral do recorte, da página 173 à 177. A página 177 abre também o capítulo 19. O início do rodapé da página 173 pertence a 17,20."
+  "observacao": "Conferidas as imagens do volume VI e a sequência integral do recorte, da página 173 à 177. A página 177 abre também o capítulo 19. O início do rodapé da página 173 pertence a 17,20. Em duas leituras foram cotejados o sumário, todos os versículos, as chamadas e os rodapés com as páginas do exemplar.",
+  "ocr_sha256": "a1492843c0d964ca90dd85042edf93993cbd3d08a112cedfa260f755a2de2884"
 }

@@ -18,5 +18,6 @@
     "trecho": "em todo o tempo, e em todo o lugar."
   },
   "recorte_sha256": "517c479853b0f9d6dcd19c23b71e8b39eeb5b6f26554d5600d251c2cc05f9be4",
-  "observacao": "Conferidas as imagens do volume VI e a sequência integral do recorte, da página 177 à 181."
+  "observacao": "Conferidas as imagens do volume VI e a sequência integral do recorte, da página 177 à 181. Em duas leituras foram cotejados o sumário, todos os versículos, as chamadas e os rodapés com as páginas do exemplar.",
+  "ocr_sha256": "d158d0535f94760af89276ce2091f57175484cfb139873ec5188b325b51d9030"
 }
