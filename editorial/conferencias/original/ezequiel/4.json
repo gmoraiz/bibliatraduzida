@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-15.pdf",
+      "paginas": [
+        50,
+        60
+      ],
+      "sha256": "69400d3fe97fd5ceef7414bef62a2692af804c355104a5bbb6c3a91ed5323f2c"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "TU pois filho do homem"
+  },
+  "ultimo": {
+    "versiculo": 17,
+    "trecho": "de fome nas suas iniquidades."
+  },
+  "recorte_sha256": "27931669455a9b289d027e941e68c95e4c675dfbadfd66d50eebdfd6948f92a6",
+  "observacao": "Páginas impressas 24–34. O PDF anterior começava na 53. O v. 17 termina na página 60, compartilhada com Ez 5. O v. 6 passa da página 54 à 55, o v. 9 da 57 à 58, o v. 12 da 58 à 59 e o v. 14 da 59 à 60. A nota (h) ocupa as páginas 52–56, a (m) as páginas 56–57, a (o) as páginas 57–58 e a (s) as páginas 58–59. Duas fotografias documentam as leituras conjecturais «co[m]prehendião» na nota (h) e «h[u]m» na nota (o).",
+  "ocr_sha256": "f4d8e099e7c8453444cec066f697cff95927c0fce549fe75e52b72fc6457315a"
+}

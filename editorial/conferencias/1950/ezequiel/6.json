@@ -18,5 +18,6 @@
     "trecho": "eu sou o Senhor. (3)"
   },
   "recorte_sha256": "38097ba3a2c4e4e481159351b6677e58d389310adb6bce5e70e72bff8ecf0b39",
-  "observacao": "Recorte corrigido para terminar na página 72. Página 70 compartilhada com Ez 5. A nota (3) termina na página 72. Ez 7 começa no alto da página 73."
+  "observacao": "Recorte corrigido para terminar na página 72. Página 70 compartilhada com Ez 5. A nota (3) termina na página 72. Ez 7 começa no alto da página 73. A nota (1) prossegue na página 71 até «saiba o que o Senhor manda. — S. Jerônimo.». O v. 6 começa por «em» minúsculo, continuando o período do v. 5.",
+  "ocr_sha256": "d54c233b64925907258957b459ad023ac9568310be45cc397ef174bdf95eb81f"
 }

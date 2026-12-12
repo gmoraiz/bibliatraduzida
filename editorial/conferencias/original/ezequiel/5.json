@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-15.pdf",
+      "paginas": [
+        60,
+        66
+      ],
+      "sha256": "69400d3fe97fd5ceef7414bef62a2692af804c355104a5bbb6c3a91ed5323f2c"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "E Tu, filho do homem"
+  },
+  "ultimo": {
+    "versiculo": 17,
+    "trecho": "eu o Senhor o disse."
+  },
+  "recorte_sha256": "a9ce399f7dba23766aac1f1dc19aafdf8dc256822b9e13560164bd876870b3c1",
+  "observacao": "Páginas impressas 34–40. O PDF anterior começava na 63. A página 60 contém o fim de Ez 4. A nota (h) termina na página 66. Os vv. 1, 2, 7, 11 e 15 continuam nas páginas 61, 62, 64, 65 e 66. No v. 1 há uma chamada (a) e um pequeno traço depois do a no rótulo (a-) do rodapé. As fotografias das páginas 63 e 65 documentam as letras conjecturais em Theodor[e]to na nota (f) e [e]u no v. 12.",
+  "ocr_sha256": "b57a41dcf0a35247ad749525cac94ebf8ac9928a630046010023a4b5d36dacce"
+}

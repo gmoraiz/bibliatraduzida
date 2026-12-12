@@ -4,8 +4,8 @@ Em 12 de dezembro de 2026, o catálogo e os índices de 1950 previam 1.334 capí
 
 | Edição | PDFs de capítulo presentes | PDFs a recortar | PDFs com OCR a fazer | Capítulos com JSON |
 | --- | ---: | ---: | ---: | ---: |
-| 1950 | 1.334 | 0 | 285 | 1.049 |
-| Original | 1.334 | 0 | 376 | 958 |
+| 1950 | 1.334 | 0 | 282 | 1.052 |
+| Original | 1.334 | 0 | 373 | 961 |
 
 Os 27 livros do Novo Testamento têm 260 capítulos com transcrição e ficha de conferência em cada edição portuguesa. As leituras conjecturais permanecem identificadas nas respectivas fichas e nos cartões de cada livro. [Fichas de 1950](conferencias/1950/) · [Fichas da original](conferencias/original/)
 
@@ -103,7 +103,7 @@ Na original, a liberação é por capítulo. Com o recorte e o OCR integral de 1
 | Jeremias | [21–52](pendencias/ocr-jeremias-duas-edicoes.md) | [3–52](pendencias/ocr-jeremias-duas-edicoes.md) |
 | Lamentações | [Concluído](conferencias/1950/lamentacoes/) | [Concluído](pendencias/ocr-lamentacoes-duas-edicoes.md) |
 | Baruc | [Concluído](conferencias/1950/baruc/) | [Concluído](pendencias/ocr-baruc-duas-edicoes.md) |
-| Ezequiel | [4–48](pendencias/ocr-ezequiel-duas-edicoes.md) | [4–48](pendencias/ocr-ezequiel-duas-edicoes.md) |
+| Ezequiel | [7–48](pendencias/ocr-ezequiel-duas-edicoes.md) | [7–48](pendencias/ocr-ezequiel-duas-edicoes.md) |
 | Daniel | [1–14](pendencias/ocr-daniel-duas-edicoes.md) | [1–14](pendencias/ocr-daniel-duas-edicoes.md) |
 | Oseias | [1–14](pendencias/ocr-oseias-duas-edicoes.md) | [1–14](pendencias/ocr-oseias-duas-edicoes.md) |
 | Joel | [Concluído](conferencias/1950/joel/) | [Concluído](pendencias/ocr-joel-duas-edicoes.md) |

@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-15.pdf",
+      "paginas": [
+        67,
+        71
+      ],
+      "sha256": "69400d3fe97fd5ceef7414bef62a2692af804c355104a5bbb6c3a91ed5323f2c"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "E Foi-me dirigida a palavra"
+  },
+  "ultimo": {
+    "versiculo": 14,
+    "trecho": "e saberão que eu sou o Senhor."
+  },
+  "recorte_sha256": "0a717997a6a9aa041572574f1506218b4e70a0de2aaf674ba484e9b52fd40d20",
+  "observacao": "Páginas impressas 41–45. O PDF anterior começava na 69. A página 71 traz o fim de Deblatha e do v. 14, antes de Ez 7. Os vv. 2, 8, 12 e 14 continuam nas páginas 68, 69, 70 e 71. O rodapé (b) começa na página 69 e continua na 70. As fotografias das páginas 67 e 69 documentam as letras conjecturais em «ca[d]a» na nota (a) e «[e]u» no v. 10.",
+  "ocr_sha256": "3ad148e72c8252e5e6ec904cc8baeda00a822bb2ffe810a05ceadb83daf95b8d"
+}
