@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-09.pdf",
+      "paginas": [
+        54,
+        55
+      ],
+      "sha256": "5fee455fedb7b7347fff5c722cc331a21cd7a52aab459e8e982815674ce6e50c"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Ao mesmo tempo preparou"
+  },
+  "ultimo": {
+    "versiculo": 11,
+    "trecho": "a Jonas na praia. (2)"
+  },
+  "recorte_sha256": "b878427858087190bda404a28cde9c50e2730d2b8cd49610a0465cc1022f5be2",
+  "observacao": "Nota do v. 1 na p. 54 e do v. 11 na p. 55.",
+  "ocr_sha256": "6266b408457524e17abd9da489fddb86f248a11500431198be97f62eb0d45059"
+}

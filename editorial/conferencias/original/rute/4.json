@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-04.pdf",
+      "paginas": [
+        341,
+        347
+      ],
+      "sha256": "020e8202d54ce05e37266724765da096cb5139ede583a57655e9423197752c82"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Foi pois Booz"
+  },
+  "ultimo": {
+    "versiculo": 22,
+    "trecho": "Isai gérou a David."
+  },
+  "recorte_sha256": "83a6d7b24af0293cad3f7f87a1e9e757598ba8dd01b7ba06a4621dcdefce4239",
+  "observacao": "A nota (a) de 4,17 ocupa as pp. 344–347, com cronologia nas duas últimas. Conservados Aminadab e Aminabad em 4,19–20. O livro termina na p. impressa 329.",
+  "ocr_sha256": "f483114a71a766646af97221021ca0bafef442ff4609ebabbc963100bc90f37d"
+}

@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-04.pdf",
+      "paginas": [
+        325,
+        330
+      ],
+      "sha256": "020e8202d54ce05e37266724765da096cb5139ede583a57655e9423197752c82"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "No tempo que Israel"
+  },
+  "ultimo": {
+    "versiculo": 22,
+    "trecho": "a segar-se as cevadas."
+  },
+  "recorte_sha256": "76801f57e009be2d2da6e0c01d082e36f922d3c1428d47edf05dab8b0ee1b93d",
+  "observacao": "Prefação na p. física 323. Recorte encerrado no fim de 1,22, antes do cap. 2. A nota (a) atravessa as pp. 325–326.",
+  "ocr_sha256": "a687958384a3dd56df1147183691d3ee029454a839012d0e1a0c515d0fdb1d57"
+}

@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-02.pdf",
+      "paginas": [
+        447,
+        450
+      ],
+      "sha256": "f13458ab608159cda4947bc31c77505c5aeaf2c3a6594516b953d3376c5c858b"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "No tempo de um juiz"
+  },
+  "ultimo": {
+    "versiculo": 22,
+    "trecho": "segar as cevadas. (5)"
+  },
+  "recorte_sha256": "db748868a0463d52383c976a5b5113dc1ed22a6812a2128c49a8d8a3d37b7890",
+  "observacao": "Introdução nas pp. 445–446. O v. 14 continua na p. 449. A nota (5) está sob o início do cap. 2.",
+  "ocr_sha256": "9c6d044775ff789bc8361dda36533264ba9d69dea3496f8f9b40d5dbccf0e77e"
+}

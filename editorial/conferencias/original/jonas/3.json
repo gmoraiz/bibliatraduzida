@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-16.pdf",
+      "paginas": [
+        375,
+        378
+      ],
+      "sha256": "969a20bff96798ad67e5ebb1cae207bc9ca283c0da419fa10780a40021cea149"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "E Foi dirigida segunda vez"
+  },
+  "ultimo": {
+    "versiculo": 10,
+    "trecho": "com effeito lho não fez."
+  },
+  "recorte_sha256": "bba759d0eb76868ddd37cf9301384a3cb195b2a069483a1cd9058eaea2cb1bb2",
+  "observacao": "Rodapé inicial pertence a 2,11. O v. 7 e a chamada (d) atravessam as pp. 377–378.",
+  "ocr_sha256": "7b43b6dbd2840e83a113bc531994a0f4b90c388780c0fa50b2c3e36393ad22fd"
+}

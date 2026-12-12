@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-16.pdf",
+      "paginas": [
+        365,
+        370
+      ],
+      "sha256": "969a20bff96798ad67e5ebb1cae207bc9ca283c0da419fa10780a40021cea149"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "E Foi dirigida a palavra"
+  },
+  "ultimo": {
+    "versiculo": 16,
+    "trecho": "e lhe fizerão votos."
+  },
+  "recorte_sha256": "94c301c78c7acd53490b6c89642b15c57aeed3e804a336e1918103a897f2d310",
+  "observacao": "Prefação nas pp. físicas 361–363. P. 370 comum a 1 e 2. Mantidos «a navio», «eu eu» e «este homens» do impresso.",
+  "ocr_sha256": "c996aeecc0677a6a20f7aca6906ac9c170bbe3aa31f2549bb91fe05157e125b7"
+}

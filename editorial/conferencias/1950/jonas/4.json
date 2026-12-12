@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-09.pdf",
+      "paginas": [
+        57,
+        58
+      ],
+      "sha256": "5fee455fedb7b7347fff5c722cc331a21cd7a52aab459e8e982815674ce6e50c"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "E Jonas se angustiou"
+  },
+  "ultimo": {
+    "versiculo": 11,
+    "trecho": "e um grande número de animais? (1)"
+  },
+  "recorte_sha256": "ddd76f68dde4881f3539510082f35b5ca0913d9aa5e0472b58374c3775a037bb",
+  "observacao": "Começa após 3,10. O v. 5 atravessa a página. Nota final na p. 58.",
+  "ocr_sha256": "c408305f662ce5b5415aced094be25f195e4ab98c2638b1a32a7f97a65fecc83"
+}

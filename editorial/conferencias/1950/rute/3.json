@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-02.pdf",
+      "paginas": [
+        453,
+        454
+      ],
+      "sha256": "f13458ab608159cda4947bc31c77505c5aeaf2c3a6594516b953d3376c5c858b"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Tendo Rute voltado"
+  },
+  "ultimo": {
+    "versiculo": 18,
+    "trecho": "enquanto não cumprir o que disse."
+  },
+  "recorte_sha256": "4820ebaa5c9ccc379f792d432cd8966187e7b8ae96bb1026ab73dd95e3a22419",
+  "observacao": "O v. 9 passa à p. 454. Sem rodapés.",
+  "ocr_sha256": "7478a21958b42413c46f1b69f82d28ff0f6942b9d8558c2312c28e6fc12d7f19"
+}

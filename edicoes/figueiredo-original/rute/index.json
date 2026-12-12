@@ -1,0 +1,17 @@
+{
+  "id": "rute",
+  "titulo": "Rute",
+  "abreviacao": "Rt",
+  "testamento": "Antigo Testamento",
+  "edicao": "figueiredo-original",
+  "grupo": "Livros Históricos",
+  "totalCapitulos": 4,
+  "capitulos": [
+    1,
+    2,
+    3,
+    4
+  ],
+  "tituloIndice": "Rute",
+  "introducao": "<p>PREFAÇÃO AO LIVRO DE RUTH.</p>\n<p>O Livro de Ruth póde-se considerar como huma continuação do Livro dos Juizes, e como huma introducção aos Livros dos Reis. Elle ata com o Livro dos Juizes; porque a Historia que nelle se conta, succedeo em tempo d’hum dos Juizes. Elle diz relação aos Livros dos Reis, porque acaba com a Genealogia de David, que foi o Tronco da Familia Real de Juda.</p>\n<p>O Author deste Livro commummente se presume, que fora Samuel, a quem se attribue tambem o Livro dos Juizes, e a maior parte do primeiro dos Reis.</p>\n<p>He esta Historia de Ruth huma Historia ternissima em todos os seus passos: he hum tecido de circumstancias, que faz ver palpavelmente a sabedoria e suavidade, com que Deos para grandes fins dispõe cousas ao nosso parecer muito miudas.</p>"
+}

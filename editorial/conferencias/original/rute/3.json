@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-04.pdf",
+      "paginas": [
+        336,
+        340
+      ],
+      "sha256": "020e8202d54ce05e37266724765da096cb5139ede583a57655e9423197752c82"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Tendo Ruth voltado"
+  },
+  "ultimo": {
+    "versiculo": 18,
+    "trecho": "em quanto não cumprir o que disse."
+  },
+  "recorte_sha256": "8d755f25525ed4e138ce662f9a0363bd3094c8edd18e9092a6f61da3281249c3",
+  "observacao": "Nota (f) da p. 336 pertence a 2,20. Três notas nas pp. 338–339.",
+  "ocr_sha256": "e53815dfdd9c72cbac359cc7a8a86b46d71475c010f8e53a9f97a40a288ca8fc"
+}

@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-09.pdf",
+      "paginas": [
+        56,
+        57
+      ],
+      "sha256": "5fee455fedb7b7347fff5c722cc331a21cd7a52aab459e8e982815674ce6e50c"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "E foi dirigida segunda vez"
+  },
+  "ultimo": {
+    "versiculo": 10,
+    "trecho": "e com efeito lho não fêz."
+  },
+  "recorte_sha256": "8793e3110d806a44a149f8669ad925c39e8fc22fea7ef9f330838e1b5c4d0163",
+  "observacao": "O v. 7 continua na p. 57, comum ao cap. 4. Duas notas na p. 56.",
+  "ocr_sha256": "3a9398f195377116e86bb77661981b3552d6a2e78d8822996d409c7b9d9d30aa"
+}

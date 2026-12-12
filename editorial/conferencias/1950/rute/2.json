@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-02.pdf",
+      "paginas": [
+        450,
+        453
+      ],
+      "sha256": "f13458ab608159cda4947bc31c77505c5aeaf2c3a6594516b953d3376c5c858b"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Ora havia um homem"
+  },
+  "ultimo": {
+    "versiculo": 23,
+    "trecho": "se recolheram nos celeiros."
+  },
+  "recorte_sha256": "aedddd0dea39fc7b1480558fd4e0998f2d3201cd15636a5c8e3e3a71be0a5ced",
+  "observacao": "Os vv. 8, 15 e 22 continuam na folha seguinte. Três notas na p. 452. A p. 453 inclui o cap. 3.",
+  "ocr_sha256": "ac21aa62c437655c38717ee82c45d3a62aea2013949f1afdad49b0e8d4c5d351"
+}

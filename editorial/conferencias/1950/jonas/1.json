@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-09.pdf",
+      "paginas": [
+        51,
+        53
+      ],
+      "sha256": "5fee455fedb7b7347fff5c722cc331a21cd7a52aab459e8e982815674ce6e50c"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "E foi dirigida a palavra"
+  },
+  "ultimo": {
+    "versiculo": 16,
+    "trecho": "e lhes fizeram votos."
+  },
+  "recorte_sha256": "9e01fd04d70d752d59f14d188b5fbe70161ef252e05b558bba19e01a7535e734",
+  "observacao": "Introdução nas pp. 49–50. Os vv. 3 e 8 atravessam as páginas. Notas nas pp. 51–52.",
+  "ocr_sha256": "790a2eb30a400b81cc9833119417bf1fd96ec4975656fe8ee69e84542bf6aa0f"
+}

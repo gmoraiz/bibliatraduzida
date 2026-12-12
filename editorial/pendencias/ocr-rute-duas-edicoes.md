@@ -1,13 +1,13 @@
 # Transcrever Rute em 1950 e na original
 
-- Estado: backlog
+- Estado: concluido
 - Prioridade: normal
 - Livro: rute
 - Capítulos: 1-4
 
-Os capítulos 1–4 têm PDF nas duas edições. Falta o JSON de cada capítulo nas duas pastas. [PDFs de 1950](../../edicoes/figueiredo/rute/) · [PDFs da original](../../edicoes/figueiredo-original/rute/)
+Conferidos em duas leituras os capítulos 1–4, com 85 versículos por edição, sumários e notas. As fichas passaram na validação de recorte e OCR. As chamadas foram abertas na leitura e na comparação.
 
-1. **1950.** Conferir o recorte no exemplar, registrar as páginas na ficha do capítulo e transcrever os versículos, o sumário e os rodapés. Fonte de 1950 em [volume-02.pdf](../../material/biblia-figueiredo-1950/volume-02.pdf).
-2. **Original.** Para cada capítulo N, consultar `python scripts/conferencia.py ocr 1950 rute N`. Com a base aceita, conferir o PDF da original na própria fonte, registrar a ficha e transcrever o texto e as notas conforme o impresso. Fonte da original em [at-04.pdf](../../material/biblia-figueiredo-original/at-04.pdf).
+- [1950](../../edicoes/figueiredo/rute/) · [volume 02](../../material/biblia-figueiredo-1950/volume-02.pdf), pp. 445–457, incluindo introdução e 14 rodapés. [Fichas](../conferencias/1950/rute/)
+- [Original](../../edicoes/figueiredo-original/rute/) · [tomo 04](../../material/biblia-figueiredo-original/at-04.pdf), pp. físicas 323 e 325–347, incluindo prefação e 14 rodapés. [Fichas](../conferencias/original/rute/)
 
-Concluir quando os capítulos 1–4 tiverem JSON nas duas edições, com segunda leitura e evidência integral por capítulo. Validar com `python scripts/conferir_ocr.py 1950 rute` e `python scripts/conferir_ocr.py original rute`. Ao publicar o primeiro texto da original, cadastrar o livro no índice da edição. [rotina editorial](../../AGENTS.md) · [ficha de conferência](../conferencias/README.md)
+Na original, o primeiro PDF terminava em 2,17. Os recortes corrigidos abrangem as páginas físicas 325–330, 331–336, 336–340 e 341–347. A página 336 traz o fim do capítulo 2 e o começo do 3. A nota de 4,17 continua até a página 347. A genealogia traz «Aminadab» em 4,19 e «Aminabad» em 4,20. A cronologia do rodapé conserva as datas em linhas sucessivas. Em 2,20, a ordem de vivos e mortos difere nas edições.

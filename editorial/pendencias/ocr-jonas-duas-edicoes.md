@@ -1,13 +1,13 @@
 # Transcrever Jonas em 1950 e na original
 
-- Estado: backlog
+- Estado: concluido
 - Prioridade: normal
 - Livro: jonas
 - Capítulos: 1-4
 
-Os capítulos 1–4 têm PDF nas duas edições. Falta o JSON de cada capítulo nas duas pastas. [PDFs de 1950](../../edicoes/figueiredo/jonas/) · [PDFs da original](../../edicoes/figueiredo-original/jonas/)
+Conferidos em duas leituras os capítulos 1–4, com 48 versículos por edição, sumários e notas. As fichas passaram na validação de recorte e OCR. As chamadas foram abertas na leitura e na comparação.
 
-1. **1950.** Conferir o recorte no exemplar, registrar as páginas na ficha do capítulo e transcrever os versículos, o sumário e os rodapés. Fonte de 1950 em [volume-09.pdf](../../material/biblia-figueiredo-1950/volume-09.pdf).
-2. **Original.** Para cada capítulo N, consultar `python scripts/conferencia.py ocr 1950 jonas N`. Com a base aceita, conferir o PDF da original na própria fonte, registrar a ficha e transcrever o texto e as notas conforme o impresso. Fonte da original em [at-16.pdf](../../material/biblia-figueiredo-original/at-16.pdf).
+- [1950](../../edicoes/figueiredo/jonas/) · [volume 09](../../material/biblia-figueiredo-1950/volume-09.pdf), pp. 49–58, incluindo introdução e 7 rodapés. [Fichas](../conferencias/1950/jonas/)
+- [Original](../../edicoes/figueiredo-original/jonas/) · [tomo 16](../../material/biblia-figueiredo-original/at-16.pdf), pp. físicas 361–363 e 365–383, incluindo prefação e 21 rodapés. [Fichas](../conferencias/original/jonas/)
 
-Concluir quando os capítulos 1–4 tiverem JSON nas duas edições, com segunda leitura e evidência integral por capítulo. Validar com `python scripts/conferir_ocr.py 1950 jonas` e `python scripts/conferir_ocr.py original jonas`. Ao publicar o primeiro texto da original, cadastrar o livro no índice da edição. [rotina editorial](../../AGENTS.md) · [ficha de conferência](../conferencias/README.md)
+A página 370 é comum aos capítulos 1 e 2. A nota (g) de 2,11 termina na página física 375, impressa 341, sob o início do capítulo 3. Conservou-se a repetição «eu eu» em 1,9 da original.

@@ -1,0 +1,56 @@
+{
+  "num": 3,
+  "sumario": "SEGUNDA VEZ ORDENA O SENHOR A JONAS QUE VÁ A NÍNIVE. PREGAÇÃO DE JONAS NESTA CIDADE. OS NINIVITAS SE CONVERTEM E FAZEM PENITÊNCIA. DEUS LHES PERDOA.",
+  "versiculos": [
+    {
+      "n": 1,
+      "texto": "E foi dirigida segunda vez a Jonas a palavra do Senhor, a qual dizia:"
+    },
+    {
+      "n": 2,
+      "texto": "Levanta-te, e vai à grande cidade de Nínive: E prega nela o anúncio que eu te digo:"
+    },
+    {
+      "n": 3,
+      "texto": "Jonas se levantou e foi a Nínive segundo a ordem do Senhor: E Nínive era uma cidade grande, que eram necessários para se andar três dias de caminho."
+    },
+    {
+      "n": 4,
+      "texto": "E Jonas começou a entrar na cidade andando por ela um dia: E clamou e disse: Daqui a quarenta dias será Nínive subvertida. <sup data-nota=\"fn3_1\">(1)</sup>"
+    },
+    {
+      "n": 5,
+      "texto": "E creram os ninivitas em Deus: E ordenaram um público jejum e vestiram-se de saco desde o maior até ao menor."
+    },
+    {
+      "n": 6,
+      "texto": "E chegou esta nova ao rei de Nínive: E êle se levantou do seu trono, e tirou de si os seus vestidos e cobriu-se de saco e assentou-se sôbre a cinza. <sup data-nota=\"fn3_2\">(2)</sup>"
+    },
+    {
+      "n": 7,
+      "texto": "Depois fêz clamar por tôda a parte, e publicar em Nínive esta ordem, como vinda da bôca dêle rei, e da de seus príncipes dizendo: Os homens, e as alimárias, e os bois, e as ovelhas, não comam nada: E êles não sejam levados a pastar, nem se lhes dê a beber água."
+    },
+    {
+      "n": 8,
+      "texto": "E os homens e as alimárias, cubram-se de saco, e clamem ao Senhor com tôda a sua fôrça e cada um se converta do seu mau caminho, e da iniqüidade que há nas suas mãos."
+    },
+    {
+      "n": 9,
+      "texto": "Quem sabe se voltará Deus para nos perdoar: E se aplacará êle o furor da sua ira, de sorte que nós não pereçamos?"
+    },
+    {
+      "n": 10,
+      "texto": "E viu Deus as obras que êles fizeram como se converteram do seu mau caminho: E compadeceu-se dêles, para lhes não fazer o mal que tinha resolvido fazer-lhes, e com efeito lho não fêz."
+    }
+  ],
+  "notas": {
+    "fn3_1": {
+      "rotulo": "(1) DAQUI A QUARENTA DIAS",
+      "texto": "À letra: Ainda restam quarenta dias, e depois dêles “será Nínive subvertida”. Assim a Vulgata como o hebreu, siro, caldeu, e com todos os antigos intérpretes gregos, exceto os Setenta, que dizem “daqui a três dias, etc.” O que ainda que Santo Agostinho, no livro XVIII da Cidade de Deus, cap. 44, quis defender como misterioso, Teodoreto contudo o dá por um êrro dos primeiros amanuenses."
+    },
+    "fn3_2": {
+      "rotulo": "(2) E CHEGOU ESTA NOVA AO REI",
+      "texto": "O nome dêste rei é desconhecido ao certo, mas pode-se admitir que fôsse Ramanisar, contemporâneo de Jonas, que reinou de 810 a 782 antes da nossa era."
+    }
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-04.pdf",
+      "paginas": [
+        331,
+        336
+      ],
+      "sha256": "020e8202d54ce05e37266724765da096cb5139ede583a57655e9423197752c82"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Ora havia hum homem"
+  },
+  "ultimo": {
+    "versiculo": 23,
+    "trecho": "se recolhêrão nos celleiros."
+  },
+  "recorte_sha256": "c6090f3881e041dc434c725b6a85cbe110e38c4fa4748f20323f908e4c45f22e",
+  "observacao": "Restituídas as pp. 331–334. A nota (c) atravessa as pp. 333–334. A p. 336 também abre o cap. 3.",
+  "ocr_sha256": "da15b516ca718b473660f4b8a193c38b8b6b5eb03318f8523e2f5c94d9705145"
+}

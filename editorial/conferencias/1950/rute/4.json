@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-02.pdf",
+      "paginas": [
+        455,
+        457
+      ],
+      "sha256": "f13458ab608159cda4947bc31c77505c5aeaf2c3a6594516b953d3376c5c858b"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Foi pois Booz"
+  },
+  "ultimo": {
+    "versiculo": 22,
+    "trecho": "Isai gerou Davi."
+  },
+  "recorte_sha256": "fd8267f2ad2b9c9aa7b141ae3d9549c086c79d55a823c8aa834c453515ee9383",
+  "observacao": "Dois rodapés por página. Os últimos vêm após o fecho do volume.",
+  "ocr_sha256": "08ff69bc6f8010bca727bf982505b6b4e37cd6d16cf67624f46b8880dee8803f"
+}

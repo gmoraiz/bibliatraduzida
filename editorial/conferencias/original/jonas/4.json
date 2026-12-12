@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-16.pdf",
+      "paginas": [
+        379,
+        383
+      ],
+      "sha256": "969a20bff96798ad67e5ebb1cae207bc9ca283c0da419fa10780a40021cea149"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "E Jonas se angustiou"
+  },
+  "ultimo": {
+    "versiculo": 11,
+    "trecho": "e hum grande número d’animaes?"
+  },
+  "recorte_sha256": "b949915817fa646c053280cf51b2600b7daad24130d5a76adfa8dbe9c2455c3d",
+  "observacao": "Nota (a) nas pp. 380–381. O v. 11 termina na p. 383 com duas chamadas.",
+  "ocr_sha256": "108f60b9af906a97f6cc548909068f034342d598b073167c07e1aa28716b2c49"
+}

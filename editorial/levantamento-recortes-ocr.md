@@ -4,10 +4,12 @@ Em 11 de dezembro de 2026, o catálogo e os índices de 1950 previam 1.334 capí
 
 | Edição | PDFs de capítulo presentes | PDFs a recortar | PDFs com OCR a fazer | Capítulos com JSON |
 | --- | ---: | ---: | ---: | ---: |
-| 1950 | 1.334 | 0 | 373 | 961 |
-| Original | 1.334 | 0 | 404 | 930 |
+| 1950 | 1.334 | 0 | 365 | 969 |
+| Original | 1.334 | 0 | 396 | 938 |
 
 Os 27 livros do Novo Testamento têm 260 capítulos com transcrição e ficha de conferência em cada edição portuguesa. As leituras conjecturais permanecem identificadas nas respectivas fichas e nos cartões de cada livro. [Fichas de 1950](conferencias/1950/) · [Fichas da original](conferencias/original/)
+
+[Jonas](pendencias/ocr-jonas-duas-edicoes.md) e [Rute](pendencias/ocr-rute-duas-edicoes.md) somam oito capítulos e 133 versículos por edição. Foram conferidos os 21 rodapés de 1950 e os 35 da original. Os recortes da original de Rute foram corrigidos nos capítulos 1, 2 e 4.
 
 [Habacuc](pendencias/ocr-habacuc-duas-edicoes.md), [Sofonias](pendencias/ocr-sofonias-duas-edicoes.md) e [Joel](pendencias/ocr-joel-duas-edicoes.md) somam nove capítulos e 182 versículos por edição. A conferência abrangeu as introduções, as prefações, os sumários, 45 rodapés de 1950 e 56 da original. Os cartões identificam as 22 leituras conjecturais e dão acesso às fotografias das linhas danificadas.
 
@@ -68,7 +70,7 @@ Na original, a liberação é por capítulo. Com o recorte e o OCR integral de 1
 | Deuteronômio | [Concluído](conferencias/1950/deuteronomio/) | [Concluído](pendencias/original-deuteronomio-livro-ocr.md) |
 | Josué | [Concluído](conferencias/1950/josue/) | [Concluído](pendencias/ocr-josue-duas-edicoes.md) |
 | Juízes | [1–21](pendencias/ocr-juizes-duas-edicoes.md) | [1–21](pendencias/ocr-juizes-duas-edicoes.md) |
-| Rute | [1–4](pendencias/ocr-rute-duas-edicoes.md) | [1–4](pendencias/ocr-rute-duas-edicoes.md) |
+| Rute | [Concluído](conferencias/1950/rute/) | [Concluído](pendencias/ocr-rute-duas-edicoes.md) |
 | 1 Samuel | [Concluído](pendencias/1950-1-samuel-livro-ocr.md) | [Concluído](pendencias/original-1-samuel-livro-ocr.md) |
 | 2 Samuel | [Concluído](pendencias/1950-2-samuel-livro-ocr.md) | [Concluído](pendencias/original-2-samuel-livro-ocr.md) |
 | 1 Reis | [Concluído](conferencias/1950/1-reis/) | [Concluído](conferencias/original/1-reis/) |
@@ -99,7 +101,7 @@ Na original, a liberação é por capítulo. Com o recorte e o OCR integral de 1
 | Joel | [Concluído](conferencias/1950/joel/) | [Concluído](pendencias/ocr-joel-duas-edicoes.md) |
 | Amós | [1–9](pendencias/ocr-amos-duas-edicoes.md) | [1–9](pendencias/ocr-amos-duas-edicoes.md) |
 | Abdias | [Concluído](conferencias/1950/abdias/) | [Concluído](pendencias/ocr-abdias-duas-edicoes.md) |
-| Jonas | [1–4](pendencias/ocr-jonas-duas-edicoes.md) | [1–4](pendencias/ocr-jonas-duas-edicoes.md) |
+| Jonas | [Concluído](conferencias/1950/jonas/) | [Concluído](pendencias/ocr-jonas-duas-edicoes.md) |
 | Miqueias | [1–7](pendencias/ocr-miqueias-duas-edicoes.md) | [1–7](pendencias/ocr-miqueias-duas-edicoes.md) |
 | Naum | [Concluído](conferencias/1950/naum/) | [Concluído](pendencias/ocr-naum-duas-edicoes.md) |
 | Habacuc | [Concluído](conferencias/1950/habacuc/) | [Concluído](pendencias/ocr-habacuc-duas-edicoes.md) |

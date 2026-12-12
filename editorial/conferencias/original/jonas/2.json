@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-16.pdf",
+      "paginas": [
+        370,
+        374
+      ],
+      "sha256": "969a20bff96798ad67e5ebb1cae207bc9ca283c0da419fa10780a40021cea149"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Ao mesmo tempo preparou"
+  },
+  "ultimo": {
+    "versiculo": 11,
+    "trecho": "a Jonas na praia."
+  },
+  "recorte_sha256": "945536470a351c9b6b57d63a05d7d9c3d1712b93528104e8101f980bd336e943",
+  "observacao": "A nota (a) ocupa as pp. 370–372. O fim de (g) está na p. física 375, impressa 341, sob 3,3.",
+  "ocr_sha256": "ca3b44fa1261c6decbc01811b1dd6262500c905cceb34752a95d02edb6f75e8a"
+}
