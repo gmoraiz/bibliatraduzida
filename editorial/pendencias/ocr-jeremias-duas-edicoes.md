@@ -7,9 +7,9 @@
 
 ## Edição de 1950
 
-A [introdução](../../edicoes/figueiredo/jeremias/introducao.pdf) ocupa as páginas 198–204 do [volume VII](../../material/biblia-figueiredo-1950/volume-07.pdf). Os [52 recortes](../conferencias/1950/jeremias/) foram conferidos no volume, páginas 205–408. A nota (10) de [Jr 51,64](../conferencias/1950/jeremias/51.json) continua na página suplementar 404, depois do fim do versículo na 403.
+A [introdução](../../edicoes/figueiredo/jeremias/introducao.pdf) ocupa as páginas 198–204 do [volume VII](../../material/biblia-figueiredo-1950/volume-07.pdf). Os [52 recortes](../conferencias/1950/jeremias/) foram conferidos no volume, páginas 205–408. A nota (10) de [Jr 51,64](../conferencias/1950/jeremias/51.json) continua na [página suplementar 404](../../edicoes/figueiredo/jeremias/52.pdf#page=1), depois do fim do versículo na 403.
 
-A transcrição e a segunda leitura abrangem a introdução e [Jr 1–40](../../edicoes/figueiredo/jeremias/), com sumários e rodapés.
+A transcrição e a segunda leitura abrangem a introdução e [Jr 1–52](../../edicoes/figueiredo/jeremias/), com sumários e rodapés.
 
 | Capítulo | Páginas do PDF | Versículos | Notas impressas |
 | --- | --- | ---: | ---: |
@@ -53,9 +53,21 @@ A transcrição e a segunda leitura abrangem a introdução e [Jr 1–40](../../
 | [Jr 38](../conferencias/1950/jeremias/38.json) | 348–351 | 28 | 4 |
 | [Jr 39](../conferencias/1950/jeremias/39.json) | 352–355 | 18 | 7 |
 | [Jr 40](../conferencias/1950/jeremias/40.json) | 355–358 | 16 | 6 |
-| **Total** | | **1010** | **222** |
+| [Jr 41](../conferencias/1950/jeremias/41.json) | 358–361 | 18 | 8 |
+| [Jr 42](../conferencias/1950/jeremias/42.json) | 361–364 | 22 | 0 |
+| [Jr 43](../conferencias/1950/jeremias/43.json) | 364–366 | 13 | 3 |
+| [Jr 44](../conferencias/1950/jeremias/44.json) | 367–371 | 30 | 4 |
+| [Jr 45](../conferencias/1950/jeremias/45.json) | 372–372 | 5 | 0 |
+| [Jr 46](../conferencias/1950/jeremias/46.json) | 372–376 | 28 | 5 |
+| [Jr 47](../conferencias/1950/jeremias/47.json) | 376–378 | 7 | 4 |
+| [Jr 48](../conferencias/1950/jeremias/48.json) | 378–382 | 47 | 1 |
+| [Jr 49](../conferencias/1950/jeremias/49.json) | 382–388 | 39 | 20 |
+| [Jr 50](../conferencias/1950/jeremias/50.json) | 389–396 | 46 | 11 |
+| [Jr 51](../conferencias/1950/jeremias/51.json) | 396–403 | 64 | 10 |
+| [Jr 52](../conferencias/1950/jeremias/52.json) | 404–408 | 34 | 4 |
+| **Total** | | **1.363** | **292** |
 
-As fotografias mostram as letras de leitura conjectural em [Jr 2,7](1950-jeremias-2-7-letra.md), [Jr 4,13](1950-jeremias-4-13-letra.md), [nota (2) de Jr 5,2](1950-jeremias-5-2-nota-2.md), [Jr 6,8](1950-jeremias-6-8-letra.md), [nota (6) de Jr 16,18](1950-jeremias-16-18-nota-6.md) e [Jr 27,16](1950-jeremias-27-16-letra.md). Há mais três propostas de leitura nos [rodapés de Jr 31](1950-jeremias-31-notas.md).
+Dezesseis letras em 14 trechos têm leitura conjectural. As 13 fotografias mostram as falhas em [Jr 2,7](1950-jeremias-2-7-letra.md), [Jr 4,13](1950-jeremias-4-13-letra.md), [nota (2) de Jr 5,2](1950-jeremias-5-2-nota-2.md), [Jr 6,8](1950-jeremias-6-8-letra.md), [nota (6) de Jr 16,18](1950-jeremias-16-18-nota-6.md) e [Jr 27,16](1950-jeremias-27-16-letra.md). Três propostas estão nos [rodapés de Jr 31](1950-jeremias-31-notas.md). As demais estão em [Jr 42,10](1950-jeremias-42-10-linha.md), [Jr 44,26](1950-jeremias-44-26-letra.md), [Jr 48,31](1950-jeremias-48-31-letra.md) e na [nota (2) de Jr 50,2](1950-jeremias-50-notas.md).
 
 ## Edição original
 
@@ -71,9 +83,12 @@ O PDF de Jr 2 agora inclui a página 43, que completa o versículo 37. Jr 7 term
 
 Doze letras têm propostas de leitura entre colchetes e fotografias. Ver [nota (f) de Jr 1,5](original-jeremias-1-5-nota-f.md), [nota (l) de Jr 1,10](original-jeremias-1-10-nota-l.md), [Jr 2,35 e 37](original-jeremias-2-35-37.md) e [rodapés de Jr 2](original-jeremias-2-notas.md).
 
+## Verificação
+
+As fichas de OCR abrangem os 52 capítulos de 1950 e os dois primeiros da original. Na leitura e na comparação, foram conferidos os sumários, os versículos e as 325 chamadas impressas. As 26 chamadas editoriais abrem a fotografia, a explicação e a referência da respectiva leitura. As duas falhas de Jr 42,10 estão na mesma linha e compartilham uma fotografia.
+
 ## Continuação
 
-- Em 1950, transcrever Jr 41–52 e conferir cada capítulo em duas leituras.
 - Na original, transcrever Jr 3–52. Antes de preparar cada recorte a partir de Jr 11, validar a base com `python scripts/conferencia.py ocr 1950 jeremias N`. Conferir o recorte da própria edição antes de cotejar o texto.
 - Validar os capítulos com `python scripts/conferir_ocr.py 1950 jeremias` e `python scripts/conferir_ocr.py original jeremias`. Conferir as chamadas, os rodapés e as fotos na leitura e na comparação, como nos capítulos já publicados.
 
