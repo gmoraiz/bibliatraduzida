@@ -13,7 +13,7 @@
 
 ## Transcrição e segunda leitura
 
-A introdução de 1950 e a prefação da original constam dos respectivos índices. Em 1950 foram cotejados 1.107 versículos e 262 rodapés de Ez 1–42. Na original foram cotejados 243 versículos e 114 rodapés de Ez 1–12. Os intervalos indicam páginas físicas. O travessão indica transcrição pendente.
+A introdução de 1950 e a prefação da original constam dos respectivos índices. Em 1950 foram cotejados 1.272 versículos e 296 rodapés de Ez 1–48. Na original foram cotejados 243 versículos e 114 rodapés de Ez 1–12. Os intervalos indicam páginas físicas. O travessão indica transcrição pendente.
 
 | Capítulo | Versículos por edição | 1950 | Notas | Original | Notas |
 | --- | ---: | --- | ---: | --- | ---: |
@@ -59,6 +59,12 @@ A introdução de 1950 e a prefação da original constam dos respectivos índic
 | 40 | 49 | [212–219](../conferencias/1950/ezequiel/40.json) | 7 | — | — |
 | 41 | 26 | [219–222](../conferencias/1950/ezequiel/41.json) | 1 | — | — |
 | 42 | 20 | [222–225](../conferencias/1950/ezequiel/42.json) | 3 | — | — |
+| 43 | 27 | [225–229](../conferencias/1950/ezequiel/43.json) | 8 | — | — |
+| 44 | 31 | [230–234](../conferencias/1950/ezequiel/44.json) | 4 | — | — |
+| 45 | 25 | [234–238](../conferencias/1950/ezequiel/45.json) | 8 | — | — |
+| 46 | 24 | [238–241](../conferencias/1950/ezequiel/46.json) | 4 | — | — |
+| 47 | 23 | [242–246](../conferencias/1950/ezequiel/47.json) | 6 | — | — |
+| 48 | 35 | [246–250](../conferencias/1950/ezequiel/48.json) | 4 | — | — |
 
 Em Ez 3,20, [1950](../../edicoes/figueiredo/ezequiel/3.pdf#page=3) traz «porque tu lho advertiste» e a [original](../../edicoes/figueiredo-original/ezequiel/3.pdf#page=6) traz «porque tu lho não advertiste». Preservou-se a redação de cada exemplar.
 
@@ -80,9 +86,11 @@ Em 1950, a nota (1) de Ez 33,1 marca o início da segunda parte. As duas falhas 
 
 A primeira nota de Ez 37 estende-se pelas páginas 199–200. No sumário de Ez 38, uma mancha encobre a inicial em «[I]SRAEL». Os colchetes abrem a foto da página 203. A nota (1) de Ez 38,2 ocupa as páginas 203–205. O versículo 49 de Ez 40 termina na página 219, antes do título de Ez 41. Na página 224, a nota (3) de Ez 42,16 confronta as medidas em canas e em côvados.
 
+Na página 225, a última linha da nota (1) de Ez 43 é «9, 3.». A nota (2) de Ez 44,15 conserva no título a conjunção danificada no versículo. A nota (8) de Ez 45,25 está na página 238, sob o começo de Ez 46. A primeira nota de Ez 47 continua na página 243. O versículo 28 de Ez 48 termina na página 250 com a chamada (3), que remete a «MAR GRANDE». A nota (4) de Ez 48,35 termina nessa página, antes do quadro da divisão de Israel.
+
 ## Leituras conjecturais nos capítulos
 
-Na leitura individual e na comparação, foram abertas as 376 chamadas impressas e as fotografias dos 147 trechos entre colchetes, 85 em 1950 e 62 na original. Em Ez 1–12 o teste de comparação usou as duas edições portuguesas. Em Ez 13–42 usou 1950 e a Vulgata. Cada cartão identifica as leituras propostas e as passagens de apoio.
+Na leitura individual e na comparação, foram abertas as 410 chamadas impressas e as fotografias dos 162 trechos entre colchetes, 100 em 1950 e 62 na original. Em Ez 1–12 o teste de comparação usou as duas edições portuguesas. Em Ez 13–48 usou 1950 e a Vulgata. Cada cartão identifica as leituras propostas e as passagens de apoio.
 
 | Capítulo | 1950 | Original |
 | --- | --- | --- |
@@ -121,9 +129,17 @@ Na leitura individual e na comparação, foram abertas as 376 chamadas impressas
 | 39 | [39,13](1950-ezequiel-39-13.md) · [39,19](1950-ezequiel-39-19.md) · [39,21](1950-ezequiel-39-21.md) · [39,24](1950-ezequiel-39-24.md) · [39,25](1950-ezequiel-39-25.md) | — |
 | 41 | [41,18](1950-ezequiel-41-18.md) | — |
 | 42 | [42,11](1950-ezequiel-42-11.md) | — |
+| 43 | [43,7](1950-ezequiel-43-7.md) · [43,13 (3)](1950-ezequiel-43-13-nota-3.md) · [43,26 (7)](1950-ezequiel-43-26-nota-7.md) | — |
+| 44 | [44,3 (1)](1950-ezequiel-44-3-nota-1.md) · [44,15](1950-ezequiel-44-15.md) · [44,16](1950-ezequiel-44-16.md) | — |
+| 45 | [45,1 (1)](1950-ezequiel-45-1-nota-1.md) · [45,24](1950-ezequiel-45-24.md) · [45,25](1950-ezequiel-45-25.md) | — |
+| 46 | [46,5](1950-ezequiel-46-5.md) · [46,7](1950-ezequiel-46-7.md) | — |
+| 47 | [47,12](1950-ezequiel-47-12.md) | — |
+| 48 | [48,31](1950-ezequiel-48-31.md) | — |
 
 ## Retomada
 
-Faltam as transcrições de Ez 43–48 em 1950 e Ez 13–48 na original. Os fac-símiles da original desse intervalo ainda aguardam conferência. Para cada capítulo N, consultar a ficha com `python scripts/conferencia.py recorte 1950 ezequiel N`, cotejar o texto e registrar a segunda leitura. Verificar `python scripts/conferencia.py ocr 1950 ezequiel N` antes de conferir o recorte antigo da original no tomo XV. Registrar as páginas e validar o recorte da original antes de transcrevê-la.
+Os 48 capítulos de 1950 têm recorte e transcrição conferidos. A quantidade de versículos em cada capítulo coincide com a da Vulgata e da Douay-Rheims disponíveis no acervo.
+
+Na original faltam a conferência dos recortes e a transcrição de Ez 13–48. Para cada capítulo N, verificar `python scripts/conferencia.py ocr 1950 ezequiel N` antes de conferir o recorte no tomo XV. Registrar as páginas e validar a ficha com `python scripts/conferencia.py recorte original ezequiel N` antes da transcrição. Depois da segunda leitura, registrar a evidência e testar as chamadas nas duas telas de leitura.
 
 Validar com `python scripts/conferir_ocr.py 1950 ezequiel` e `python scripts/conferir_ocr.py original ezequiel`. [Rotina editorial](../../AGENTS.md) · [Ficha de conferência](../conferencias/README.md)

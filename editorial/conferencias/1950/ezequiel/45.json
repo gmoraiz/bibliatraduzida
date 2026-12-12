@@ -15,8 +15,9 @@
   },
   "ultimo": {
     "versiculo": 25,
-    "trecho": "e no azeite. (8)"
+    "trecho": "no azeite. (8)"
   },
   "recorte_sha256": "2626dfd256bbc3dda752ef1f9334c3db7e44e567c0007deda9090e3239093a31",
-  "observacao": "Página 234 compartilhada com Ez 44. Página 238 compartilhada com Ez 46. O rodapé (8) na página 238 pertence ao v. 25."
+  "observacao": "Página 234 compartilhada com Ez 44. Página 238 compartilhada com Ez 46. O rodapé (8) na página 238 pertence ao v. 25. Duas leituras do sumário, dos 25 versículos e dos oito rodapés. A nota (1) atravessa as pp. 234–235 e a (8) permanece sob o início de Ez 46. Fotos documentam duas letras na citação latina da nota (1) e duas nos vv. 24 e 25. A âncora final começa em «no azeite» depois da conjunção falhada. No v. 13 consta «tiráreis», na nota (7) «tirareis».",
+  "ocr_sha256": "06a57c6975f12d2d98a81b4fa55b777098be943267b799844a1af3ba6c2fe558"
 }
