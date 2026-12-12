@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-04.pdf",
+      "paginas": [
+        418,
+        421
+      ],
+      "sha256": "fad53e8049c9eedc2303199892c89996149946e6054e68efa096b4c8ce62bd94"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Cessaram porém êstes três homens"
+  },
+  "ultimo": {
+    "versiculo": 22,
+    "trecho": "me levará o meu Criador."
+  },
+  "recorte_sha256": "0864ccab5cd227324d85c04fe46df8c8f9c4ddb83269a6972ca90e78d9589094",
+  "observacao": "A p. 418 traz o fim de Jó 31 e o início de Jó 32. Jó 33 começa na p. 421, após o v. 22. A nota (2) continua sob o v. 18 na p. 420. Os vv. 19–22 estão no alto da p. 421.",
+  "ocr_sha256": "d0632b1c881fbd04fa5f71d2258b73459d51fe697c5c3d7d2765b87ef2548bcc"
+}

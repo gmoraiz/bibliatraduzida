@@ -4,10 +4,12 @@ Em 12 de dezembro de 2026, o catálogo e os índices de 1950 previam 1.334 capí
 
 | Edição | PDFs de capítulo presentes | PDFs a recortar | PDFs com OCR a fazer | Capítulos com JSON |
 | --- | ---: | ---: | ---: | ---: |
-| 1950 | 1.334 | 0 | 347 | 987 |
+| 1950 | 1.334 | 0 | 305 | 1.029 |
 | Original | 1.334 | 0 | 378 | 956 |
 
 Os 27 livros do Novo Testamento têm 260 capítulos com transcrição e ficha de conferência em cada edição portuguesa. As leituras conjecturais permanecem identificadas nas respectivas fichas e nos cartões de cada livro. [Fichas de 1950](conferencias/1950/) · [Fichas da original](conferencias/original/)
+
+Em [Jó](pendencias/ocr-jo-duas-edicoes.md), a edição de 1950 tem a introdução, 42 capítulos, 1.070 versículos e 263 chamadas impressas conferidas. As fotografias documentam três letras de leitura conjectural na [nota de Jó 2,8](pendencias/1950-jo-2-8-nota-4.md) e em [Jó 22,22](pendencias/1950-jo-22-22-letra.md).
 
 [Lamentações](pendencias/ocr-lamentacoes-duas-edicoes.md) tem 154 versículos em cada edição, 31 notas em 1950 e 49 na original. [Baruc](pendencias/ocr-baruc-duas-edicoes.md) tem 213 versículos e 34 notas em cada edição. Em Baruc, quatro letras de 1950 e seis da original têm leituras conjecturais entre colchetes, com fotografias das linhas afetadas.
 
@@ -88,7 +90,7 @@ Na original, a liberação é por capítulo. Com o recorte e o OCR integral de 1
 | Ester | [1–16](pendencias/ocr-ester-duas-edicoes.md) | [1–16](pendencias/ocr-ester-duas-edicoes.md) |
 | 1 Macabeus | [1–16](pendencias/ocr-1-macabeus-duas-edicoes.md) | [1–16](pendencias/ocr-1-macabeus-duas-edicoes.md) |
 | 2 Macabeus | [1–15](pendencias/ocr-2-macabeus-duas-edicoes.md) | [1–15](pendencias/ocr-2-macabeus-duas-edicoes.md) |
-| Jó | [1–42](pendencias/ocr-jo-duas-edicoes.md) | [1–42](pendencias/ocr-jo-duas-edicoes.md) |
+| Jó | [Concluído](conferencias/1950/jo/) | [1–42](pendencias/ocr-jo-duas-edicoes.md) |
 | Salmos | [Concluído](pendencias/1950-salmos-livro-ocr.md) | [Concluído](pendencias/original-salmos-livro-ocr.md) |
 | Provérbios | — | [1–31](pendencias/original-proverbios-livro-ocr.md) |
 | Eclesiastes | [1–12](pendencias/ocr-eclesiastes-duas-edicoes.md) | [1–12](pendencias/ocr-eclesiastes-duas-edicoes.md) |

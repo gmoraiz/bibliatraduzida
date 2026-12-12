@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-04.pdf",
+      "paginas": [
+        381,
+        383
+      ],
+      "sha256": "fad53e8049c9eedc2303199892c89996149946e6054e68efa096b4c8ce62bd94"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "E respondendo Baldad"
+  },
+  "ultimo": {
+    "versiculo": 21,
+    "trecho": "que não conhece a Deus."
+  },
+  "recorte_sha256": "d7a399a935d5a630666fabd36aa0f3c4353f56bd4b9923c2adb280cc0e80be67",
+  "observacao": "A p. 381 traz o fim de Jó 17 e o início de Jó 18. Jó 19 começa na p. 383, após o v. 21. A nota (2) passa à p. 382.",
+  "ocr_sha256": "e7ee528d63bd542fa8664de6654972e169ca60069e8f3404894f6fb41c951f8c"
+}

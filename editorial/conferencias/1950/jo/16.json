@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-04.pdf",
+      "paginas": [
+        377,
+        379
+      ],
+      "sha256": "fad53e8049c9eedc2303199892c89996149946e6054e68efa096b4c8ce62bd94"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Mas Jó respondendo, disse:"
+  },
+  "ultimo": {
+    "versiculo": 23,
+    "trecho": "pela qual não voltarei. (6)"
+  },
+  "recorte_sha256": "bbdaa911da064d49f60b5a0807cfd416907db59603245fb93f0b2815c3ffb956",
+  "observacao": "Jó 17 começa na p. 379, após o v. 23.",
+  "ocr_sha256": "79681f507ed141a0e297b9bebe325e0a148a36292f1626140ac03f965a396b72"
+}

@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-04.pdf",
+      "paginas": [
+        409,
+        411
+      ],
+      "sha256": "fad53e8049c9eedc2303199892c89996149946e6054e68efa096b4c8ce62bd94"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Acrescentou também Jó"
+  },
+  "ultimo": {
+    "versiculo": 25,
+    "trecho": "o consolador dos aflitos."
+  },
+  "recorte_sha256": "08e8442a2c3f6f97129983c4b6b92d306ba7fb59b7345ef7869eaf8ec6f9e115",
+  "observacao": "Jó 30 começa na p. 411, após o v. 25. A nota (6) está na p. 411, antes da nota (1) de Jó 30.",
+  "ocr_sha256": "d2b94b69c776d11f90b73f251c6274bcd66a56cae99c90a1bebb7fd6d12169bf"
+}

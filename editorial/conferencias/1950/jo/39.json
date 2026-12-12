@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-04.pdf",
+      "paginas": [
+        440,
+        443
+      ],
+      "sha256": "fad53e8049c9eedc2303199892c89996149946e6054e68efa096b4c8ce62bd94"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Porventura sabes o tempo"
+  },
+  "ultimo": {
+    "versiculo": 35,
+    "trecho": "nada mais acrescentarei. (6)"
+  },
+  "recorte_sha256": "840b4c5cf48d1dddf3789d6041a3215a2cf9e3cb7e9b1886522c3a5098dbf6ca",
+  "observacao": "A p. 440 traz o fim de Jó 38 e o início de Jó 39. Jó 40 começa na p. 443, após o v. 35. O v. 32 atravessa as pp. 442 e 443. A nota (6) está sob os sete primeiros versículos de Jó 40.",
+  "ocr_sha256": "db17cf5b65f2c280a2f985b0fe0615d5c913f85a50ea9c77720b4c8eff9daf52"
+}

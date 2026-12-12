@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-04.pdf",
+      "paginas": [
+        397,
+        400
+      ],
+      "sha256": "fad53e8049c9eedc2303199892c89996149946e6054e68efa096b4c8ce62bd94"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Ao Todo-Poderoso os tempos"
+  },
+  "ultimo": {
+    "versiculo": 25,
+    "trecho": "as minhas palavras diante de Deus?"
+  },
+  "recorte_sha256": "be58f7d57a6259a558daf2e63a9e2f79f6277feb2c1cfeb1d5fe72e00f009b09",
+  "observacao": "A p. 397 traz o fim de Jó 23 e o início de Jó 24. Jó 25 começa na p. 400, após o v. 25. O v. 12 continua na p. 399. A nota (9) traz dois lemas. Na p. 400, a nota (11) precede a de Jó 25.",
+  "ocr_sha256": "231a4405e127330edb712d80b2839fbcd33a6470d5438750c7eaeab7fae6b643"
+}

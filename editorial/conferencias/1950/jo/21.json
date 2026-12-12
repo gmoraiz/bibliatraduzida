@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-04.pdf",
+      "paginas": [
+        389,
+        392
+      ],
+      "sha256": "fad53e8049c9eedc2303199892c89996149946e6054e68efa096b4c8ce62bd94"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "E respondendo Jó, disse:"
+  },
+  "ultimo": {
+    "versiculo": 34,
+    "trecho": "se opõem à verdade?"
+  },
+  "recorte_sha256": "0257d576feadfff9c8ae99600c0a40a28b71dfbd763c26509f1625be889ad074",
+  "observacao": "A p. 389 traz o fim de Jó 20 e o início de Jó 21. Jó 22 começa na p. 392, após o v. 34.",
+  "ocr_sha256": "3fbe08a93bc6cc1311609ce3345ba1c2d86e2054af5e6cb05be685f71b796900"
+}

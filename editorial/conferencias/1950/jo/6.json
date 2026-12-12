@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-04.pdf",
+      "paginas": [
+        351,
+        354
+      ],
+      "sha256": "fad53e8049c9eedc2303199892c89996149946e6054e68efa096b4c8ce62bd94"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Jó pois respondendo, disse:"
+  },
+  "ultimo": {
+    "versiculo": 30,
+    "trecho": "soará estultícia alguma."
+  },
+  "recorte_sha256": "a2bdb3305e2986f8e27145f280c4c8784d4e5a1170c95788f03936dbcfec5f8e",
+  "observacao": "A p. 351 traz o fim de Jó 5 e o início de Jó 6. Jó 7 começa na p. 354, após o v. 30.",
+  "ocr_sha256": "f9ed62482dd7396d4249e16e08f391868a49aec72450a87d0ce59f7208b0a1a8"
+}

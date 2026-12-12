@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-04.pdf",
+      "paginas": [
+        443,
+        447
+      ],
+      "sha256": "fad53e8049c9eedc2303199892c89996149946e6054e68efa096b4c8ce62bd94"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "E respondendo o Senhor a Jó"
+  },
+  "ultimo": {
+    "versiculo": 28,
+    "trecho": "precipitado à vista de todos."
+  },
+  "recorte_sha256": "06110553bd651f5a880a535c4a0c31a2fe5d6589e2f2cfa5b8be7c6e8669fadf",
+  "observacao": "A p. 443 traz o fim de Jó 39 e o início de Jó 40. Jó 41 começa na p. 447, após o v. 28. Na p. 446, o v. 20 traz «Levitã». A nota (6) termina na p. 446 e a (10) na p. 447, antes das notas de Jó 41.",
+  "ocr_sha256": "6380ae4eeeefe14e4dea9194a64ed46620436a23de4da94bfebacc0bc3f39298"
+}

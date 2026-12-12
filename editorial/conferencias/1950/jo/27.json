@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-04.pdf",
+      "paginas": [
+        403,
+        406
+      ],
+      "sha256": "fad53e8049c9eedc2303199892c89996149946e6054e68efa096b4c8ce62bd94"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Acrescentou também Jó"
+  },
+  "ultimo": {
+    "versiculo": 23,
+    "trecho": "e assobiará sôbre êle. (9)"
+  },
+  "recorte_sha256": "66ce631e79bcd71f5160bfbcd3967b420f89536db60ac370303065a588f086c3",
+  "observacao": "A p. 403 traz o fim de Jó 26 e o início de Jó 27. Jó 28 começa na p. 406, após o v. 23. Os vv. 1–3 ficam na p. 403. O v. 13 passa à p. 405.",
+  "ocr_sha256": "62a78388b329f166bc5fd7586ab00b462baba9d5e222a801737eb46d82ee5253"
+}

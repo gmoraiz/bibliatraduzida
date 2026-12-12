@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-04.pdf",
+      "paginas": [
+        414,
+        418
+      ],
+      "sha256": "fad53e8049c9eedc2303199892c89996149946e6054e68efa096b4c8ce62bd94"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Fiz concêrto com os meus olhos"
+  },
+  "ultimo": {
+    "versiculo": 40,
+    "trecho": "Findaram as palavras de Jó. (8)"
+  },
+  "recorte_sha256": "703ca2fa5b8cae558781af714e8cb4a9d1c34289b7f05a2bce2bdfe4bd042950",
+  "observacao": "A p. 414 traz o fim de Jó 30 e o início de Jó 31. Jó 32 começa na p. 418, após o v. 40. A frase em itálico após o v. 40 tem a chamada (8). A nota (4) continua na p. 417. O texto em itálico e a chamada (8) foram mantidos no fim do v. 40.",
+  "ocr_sha256": "97a322e8cd874649f9ffabb90aad823e73d116ebe4f891c75d7488bc32acf294"
+}

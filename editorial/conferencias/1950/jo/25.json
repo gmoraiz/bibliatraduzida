@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-04.pdf",
+      "paginas": [
+        400,
+        401
+      ],
+      "sha256": "fad53e8049c9eedc2303199892c89996149946e6054e68efa096b4c8ce62bd94"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "E respondendo Baldad"
+  },
+  "ultimo": {
+    "versiculo": 6,
+    "trecho": "que é um bichinho?"
+  },
+  "recorte_sha256": "b232e1ecb24e186daf4c5541c005868d73b87277591669ed08f86e65ea1d6aed",
+  "observacao": "A p. 400 traz o fim de Jó 24 e o início de Jó 25. Jó 26 começa na p. 401, após o v. 6. A nota (1) começa na p. 400 e termina na p. 401, antes da nota (2).",
+  "ocr_sha256": "e64404ce2d1638d850b42620e191de4dbe739102e9b9fbb1462e86f3e9ed4bd1"
+}

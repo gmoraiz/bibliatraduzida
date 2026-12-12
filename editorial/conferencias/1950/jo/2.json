@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-04.pdf",
+      "paginas": [
+        341,
+        343
+      ],
+      "sha256": "fad53e8049c9eedc2303199892c89996149946e6054e68efa096b4c8ce62bd94"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "E sucedeu que em certo dia"
+  },
+  "ultimo": {
+    "versiculo": 13,
+    "trecho": "a dor era excessiva. (5)"
+  },
+  "recorte_sha256": "5692a54fbe626f816d2ccdb817043f10d6cf119146dd8264cc2fdf1978d9e4e7",
+  "observacao": "A p. 341 traz o fim de Jó 1 e o início de Jó 2. A nota (1) segue na p. 342 e a (4) na p. 343. Na primeira ocorrência de «méz[bl]é» as duas letras estão danificadas. A foto documenta a perda e a repetição na mesma nota fundamenta a leitura conjectural.",
+  "ocr_sha256": "332ee992659e99511f45da4ace3700b776262236748c9ec13f65c2ff078a4fd1"
+}

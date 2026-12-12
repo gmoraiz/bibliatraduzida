@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-04.pdf",
+      "paginas": [
+        395,
+        397
+      ],
+      "sha256": "fad53e8049c9eedc2303199892c89996149946e6054e68efa096b4c8ce62bd94"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "E respondendo Jó, disse:"
+  },
+  "ultimo": {
+    "versiculo": 17,
+    "trecho": "a escuridade cobriu meu rosto."
+  },
+  "recorte_sha256": "da888b807c0bf8fe3b5c392594dd10931ccecb09135246412474c006e64bbc61",
+  "observacao": "A p. 395 traz o fim de Jó 22 e o início de Jó 23. Jó 24 começa na p. 397, após o v. 17. A nota (1) está abaixo da última nota de Jó 22. O v. 2 continua na p. 396.",
+  "ocr_sha256": "b83290559ae3e5212021cac5b7932bb68821f6b49453c23a36f5cc1f9bb33d62"
+}

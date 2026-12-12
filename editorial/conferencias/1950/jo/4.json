@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-04.pdf",
+      "paginas": [
+        346,
+        348
+      ],
+      "sha256": "fad53e8049c9eedc2303199892c89996149946e6054e68efa096b4c8ce62bd94"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Então respondendo Elifaz de Teman"
+  },
+  "ultimo": {
+    "versiculo": 21,
+    "trecho": "Morrerão e não em sabedoria. (5)"
+  },
+  "recorte_sha256": "25f720db0219e6c0fb104840d71cae80e4b4a24d1695d2a740ff2b515a32ce6a",
+  "observacao": "A p. 346 traz o fim de Jó 3 e o início de Jó 4.",
+  "ocr_sha256": "03e9ef1c532bc003dc54ee2b8c2e599ef6a5ed4db58f5398aa2ca0f571fad953"
+}

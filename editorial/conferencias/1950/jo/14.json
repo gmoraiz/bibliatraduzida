@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-04.pdf",
+      "paginas": [
+        371,
+        373
+      ],
+      "sha256": "fad53e8049c9eedc2303199892c89996149946e6054e68efa096b4c8ce62bd94"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "O homem nascido da mulher"
+  },
+  "ultimo": {
+    "versiculo": 22,
+    "trecho": "chorará sôbre si mesmo. (6)"
+  },
+  "recorte_sha256": "2c42cb6ec536180b3732c1016516e621ebc0be0f7a7f77133ab28369f30f317d",
+  "observacao": "A p. 371 traz o fim de Jó 13 e o início de Jó 14. A nota (6) de Jó 14,22 termina na p. 374 do volume IV, antes das notas de Jó 15. No v. 12, a p. 372 traz «desper-» ao fim de uma linha e «pertará» no começo da seguinte. A nota (4) continua na p. 373.",
+  "ocr_sha256": "3670cdb30d02ee25456710f629497d1d83f7fdcf1e8cd3bf2731e1bdb08c1f61"
+}

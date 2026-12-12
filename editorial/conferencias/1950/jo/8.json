@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-04.pdf",
+      "paginas": [
+        356,
+        358
+      ],
+      "sha256": "fad53e8049c9eedc2303199892c89996149946e6054e68efa096b4c8ce62bd94"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Respondendo pois Baldad"
+  },
+  "ultimo": {
+    "versiculo": 22,
+    "trecho": "a casa dos ímpios não subsistirá."
+  },
+  "recorte_sha256": "a1eda7af560471804f284a759238b28377212bac56c06bef2562f614b6d762ec",
+  "observacao": "A p. 356 traz o fim de Jó 7 e o início de Jó 8. Jó 9 começa na p. 358, após o v. 22. A nota (1) continua na p. 357.",
+  "ocr_sha256": "8e39539919321d30d0045fa46da6cce56114abcf033591227367d2361e12e44f"
+}

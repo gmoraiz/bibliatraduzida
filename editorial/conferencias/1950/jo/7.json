@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-04.pdf",
+      "paginas": [
+        354,
+        356
+      ],
+      "sha256": "fad53e8049c9eedc2303199892c89996149946e6054e68efa096b4c8ce62bd94"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "A vida do homem sôbre a terra"
+  },
+  "ultimo": {
+    "versiculo": 21,
+    "trecho": "pela manhã, não subsistirei."
+  },
+  "recorte_sha256": "815a334127e0cff9775addad5314d10bc3365295ed2ce307b7716f6194281826",
+  "observacao": "A p. 354 traz o fim de Jó 6 e o início de Jó 7. Jó 8 começa na p. 356, após o v. 21. A nota (7) continua na p. 356.",
+  "ocr_sha256": "c6603ef590336f0b24dc1ce14ea29dee7cf8e41e8d918c4725f028da6d1f1033"
+}

@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-04.pdf",
+      "paginas": [
+        401,
+        403
+      ],
+      "sha256": "fad53e8049c9eedc2303199892c89996149946e6054e68efa096b4c8ce62bd94"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "E respondendo Jó, disse:"
+  },
+  "ultimo": {
+    "versiculo": 14,
+    "trecho": "o trovão da sua grandeza?"
+  },
+  "recorte_sha256": "c6132e29f559b37a7e40a7c9f93ac6b446e7cfe5e3c7c0bebefcdd4a48915add",
+  "observacao": "A p. 401 traz o fim de Jó 25 e o início de Jó 26. Jó 27 começa na p. 403, após o v. 14. A nota (1) continua na p. 402. Na p. 403, o rodapé sobre a cobra tortuosa pertence ao v. 13.",
+  "ocr_sha256": "43b0d1e9e265255d8c72a5ec625326852d06cf27700ffa40450a688add4ff15a"
+}

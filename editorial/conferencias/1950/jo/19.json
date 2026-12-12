@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-04.pdf",
+      "paginas": [
+        383,
+        386
+      ],
+      "sha256": "fad53e8049c9eedc2303199892c89996149946e6054e68efa096b4c8ce62bd94"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "E respondendo Jó, disse:"
+  },
+  "ultimo": {
+    "versiculo": 29,
+    "trecho": "E sabei que há juízo. (7)"
+  },
+  "recorte_sha256": "534043a8a5b04461968eeac066d7dd7c51adaf83fbcd833222f067a98233ed26",
+  "observacao": "A p. 383 traz o fim de Jó 18 e o início de Jó 19. Jó 20 começa na p. 386, após o v. 29. O v. 20 passa à p. 385 e a nota (5) à p. 386.",
+  "ocr_sha256": "21bd0c19fb6e676a347eb444d727c78d596ccff7bd1b1ad78c4c6b6257dd8fad"
+}

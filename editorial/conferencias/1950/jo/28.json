@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-04.pdf",
+      "paginas": [
+        406,
+        408
+      ],
+      "sha256": "fad53e8049c9eedc2303199892c89996149946e6054e68efa096b4c8ce62bd94"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "A prata tem um princípio"
+  },
+  "ultimo": {
+    "versiculo": 28,
+    "trecho": "apartar-se do mal, é a inteligência."
+  },
+  "recorte_sha256": "59f938f85539f2d2c8aabbf02ce165c374d40c2bd397178865a52c3de2aafa06",
+  "observacao": "A p. 406 traz o fim de Jó 27 e o início de Jó 28. O v. 4 continua na p. 407 e a nota (3) na p. 408. O impresso salta de (3) para (5), tanto na chamada do v. 23 como no rodapé.",
+  "ocr_sha256": "7c40ab23cf31ec590acc74c08088f25d053496ba8ecb38c996291b3557f859ba"
+}

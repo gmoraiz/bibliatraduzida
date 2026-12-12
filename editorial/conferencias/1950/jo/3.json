@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-04.pdf",
+      "paginas": [
+        344,
+        346
+      ],
+      "sha256": "fad53e8049c9eedc2303199892c89996149946e6054e68efa096b4c8ce62bd94"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Depois disto abriu Jó"
+  },
+  "ultimo": {
+    "versiculo": 26,
+    "trecho": "E veio sôbre mim a indignação."
+  },
+  "recorte_sha256": "9c20d4e6ac29b79064b234fe342b4eca50a6c6b03e309ad1d3f675d754d2379d",
+  "observacao": "Jó 4 começa na p. 346, após o v. 26.",
+  "ocr_sha256": "ef4d6c73439af9172a4d04b7ff357e202a7969fe3d1ae08b6b4438c62ecfc10a"
+}

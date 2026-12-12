@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-04.pdf",
+      "paginas": [
+        435,
+        440
+      ],
+      "sha256": "fad53e8049c9eedc2303199892c89996149946e6054e68efa096b4c8ce62bd94"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "E respondendo o Senhor a Jó"
+  },
+  "ultimo": {
+    "versiculo": 41,
+    "trecho": "por não terem que comer?"
+  },
+  "recorte_sha256": "7df75badfe3ea9e8405b887919ace7d08af478cf7398bebbdd9204eeb428c53a",
+  "observacao": "A p. 435 traz o fim de Jó 37 e o início de Jó 38. Jó 39 começa na p. 440, após o v. 41. A nota (3) continua na p. 436, o v. 12 na p. 437. A p. 440 começa com o v. 41 antes do título de Jó 39.",
+  "ocr_sha256": "3c3b035bc6feb9b17dc9a61c27ed2578e5ec08192bbf3dbc0f54ac3a7adca146"
+}

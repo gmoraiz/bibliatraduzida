@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-04.pdf",
+      "paginas": [
+        358,
+        362
+      ],
+      "sha256": "fad53e8049c9eedc2303199892c89996149946e6054e68efa096b4c8ce62bd94"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "E respondendo Jó, disse:"
+  },
+  "ultimo": {
+    "versiculo": 35,
+    "trecho": "cheio de mêdo responder."
+  },
+  "recorte_sha256": "bd45cc15e00f92ab7d02637af3277e83b603786aac64561e1ee39f9c3cf4cdbd",
+  "observacao": "A p. 358 traz o fim de Jó 8 e o início de Jó 9. Jó 10 começa na p. 362, após o v. 35. A nota (1) passa à p. 359 e a (4) à p. 360.",
+  "ocr_sha256": "72212705e5fa606d8fea0d1d2fc3053759aa50d4cb28661bc14232264b76ddec"
+}

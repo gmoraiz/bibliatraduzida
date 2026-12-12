@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-04.pdf",
+      "paginas": [
+        368,
+        371
+      ],
+      "sha256": "fad53e8049c9eedc2303199892c89996149946e6054e68efa096b4c8ce62bd94"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Eis-aqui tôdas estas coisas"
+  },
+  "ultimo": {
+    "versiculo": 28,
+    "trecho": "que é comido da traça."
+  },
+  "recorte_sha256": "56210f9e6604dd9f23cea663637e93fc48db07c24b99530f02faf9c11bb063fe",
+  "observacao": "A p. 368 traz o fim de Jó 12 e o início de Jó 13. Jó 14 começa na p. 371, após o v. 28.",
+  "ocr_sha256": "95ebb51f53bb92540d3eb73c13fff79ea18c122046bcf033702c87b46b2315ed"
+}

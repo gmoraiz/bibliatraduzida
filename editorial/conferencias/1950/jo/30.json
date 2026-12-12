@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-04.pdf",
+      "paginas": [
+        411,
+        414
+      ],
+      "sha256": "fad53e8049c9eedc2303199892c89996149946e6054e68efa096b4c8ce62bd94"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Porém agora zombam de mim"
+  },
+  "ultimo": {
+    "versiculo": 31,
+    "trecho": "nas vozes dos que choram."
+  },
+  "recorte_sha256": "af1f7605ccfb4cddb034e489ee369054afefcca205c340b391fd6776a9046d40",
+  "observacao": "A p. 411 traz o fim de Jó 29 e o início de Jó 30. Jó 31 começa na p. 414, após o v. 31. O v. 13 passa à p. 413. Conservada a grafia «Troglodnas» da nota (2), p. 412.",
+  "ocr_sha256": "1d6e49413ce9b0f40174a274fecf2615ee3ed4934c0f9e1ea9af18551fa84d2b"
+}

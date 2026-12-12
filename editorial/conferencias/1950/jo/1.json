@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-04.pdf",
+      "paginas": [
+        337,
+        341
+      ],
+      "sha256": "fad53e8049c9eedc2303199892c89996149946e6054e68efa096b4c8ce62bd94"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Havia um varão na terra de Hus"
+  },
+  "ultimo": {
+    "versiculo": 22,
+    "trecho": "coisa alguma indiscreta contra Deus."
+  },
+  "recorte_sha256": "cc726da48be2b2e1d32b9559c2c3530209b169bba2c8a335abbcb2509be7ea73",
+  "observacao": "Jó 2 começa na p. 341, após o v. 22. A introdução ocupa as pp. 329–336. As notas (1) e (2) continuam nas pp. 338 e 339. Em 1,6 lê-se «entre êle Satanaz», com chamada (3) e rótulo «(3» no rodapé da p. 339.",
+  "ocr_sha256": "9b696e6406ae34713499440ab507c70419059770baa00a83161ce8cca19cf62b"
+}

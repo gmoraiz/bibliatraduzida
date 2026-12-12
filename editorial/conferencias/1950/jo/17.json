@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-04.pdf",
+      "paginas": [
+        379,
+        381
+      ],
+      "sha256": "fad53e8049c9eedc2303199892c89996149946e6054e68efa096b4c8ce62bd94"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "O meu espírito se vai atenuando"
+  },
+  "ultimo": {
+    "versiculo": 16,
+    "trecho": "lugar terei eu descanso? (5)"
+  },
+  "recorte_sha256": "2e18735e0a1734aa9835bbd8e2f6a1b09ba419d680c85c06060620e067312716",
+  "observacao": "A p. 379 traz o fim de Jó 16 e o início de Jó 17. Jó 18 começa na p. 381, após o v. 16.",
+  "ocr_sha256": "8bf4a899ad13e099a97b76584c75e0d7b1d6085f07bbcd2e8165458b03bf5dc4"
+}

@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-04.pdf",
+      "paginas": [
+        364,
+        366
+      ],
+      "sha256": "fad53e8049c9eedc2303199892c89996149946e6054e68efa096b4c8ce62bd94"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Depois respondendo Sofar"
+  },
+  "ultimo": {
+    "versiculo": 20,
+    "trecho": "abominação da sua alma. (8)"
+  },
+  "recorte_sha256": "01998bf254102bc53f69258a22b7c0e6c6691def91d45bf753b82219edc11eab",
+  "observacao": "A p. 364 traz o fim de Jó 10 e o início de Jó 11. Jó 12 começa na p. 366, após o v. 20.",
+  "ocr_sha256": "820e63063b6a6ed9d100d304f6c4bd2429a962181e1f4ee46decbf8adacf961f"
+}

@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-04.pdf",
+      "paginas": [
+        428,
+        429
+      ],
+      "sha256": "fad53e8049c9eedc2303199892c89996149946e6054e68efa096b4c8ce62bd94"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Mas Eliú de novo falou"
+  },
+  "ultimo": {
+    "versiculo": 16,
+    "trecho": "sem ciência multiplica palavras."
+  },
+  "recorte_sha256": "afe69f2d4de86c7f59e315e54277bb4f83877dd826a86e7f84446d6c252431d7",
+  "observacao": "A p. 428 traz o fim de Jó 34 e o início de Jó 35. Jó 36 começa na p. 429, após o v. 16. A nota (1) segue o fim da nota (8) de Jó 34. A nota (2) precede a primeira de Jó 36.",
+  "ocr_sha256": "ffc4cf52d9d7af4443bfdf71e4b04ba03915f73254df821ae5f01faa06652462"
+}

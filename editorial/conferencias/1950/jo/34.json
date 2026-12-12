@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-04.pdf",
+      "paginas": [
+        424,
+        428
+      ],
+      "sha256": "fad53e8049c9eedc2303199892c89996149946e6054e68efa096b4c8ce62bd94"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Continuando pois Eliú"
+  },
+  "ultimo": {
+    "versiculo": 37,
+    "trecho": "de Deus nos seus discursos."
+  },
+  "recorte_sha256": "409256a1528be99b7df7732a2e7a07249457d51398489409b9e04371f25ddc13",
+  "observacao": "A p. 424 traz o fim de Jó 33 e o início de Jó 34. Jó 35 começa na p. 428, após o v. 37. A nota (1) está abaixo das de Jó 33 na p. 424. A nota (8) termina na p. 428, antes da primeira nota de Jó 35.",
+  "ocr_sha256": "22d0e68fc66c493433da211e459feb40c033e0d751d56be18a44fa6ebaff91a7"
+}

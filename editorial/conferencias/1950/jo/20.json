@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-04.pdf",
+      "paginas": [
+        386,
+        389
+      ],
+      "sha256": "fad53e8049c9eedc2303199892c89996149946e6054e68efa096b4c8ce62bd94"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "E respondendo Sofar"
+  },
+  "ultimo": {
+    "versiculo": 29,
+    "trecho": "do Senhor pelas suas palavras:"
+  },
+  "recorte_sha256": "f01d9cc3ada77724c778f352910ddcf537eda858d2fa87238abc8c5f13873aab",
+  "observacao": "A p. 386 traz o fim de Jó 19 e o início de Jó 20. Jó 21 começa na p. 389, após o v. 29. O v. 18 termina na p. 388. Na p. 389, o v. 29 termina com dois pontos.",
+  "ocr_sha256": "3a9cec74a41784a3c451d7473b64edb5fcf7d18c92d5f16dcd070c94211ace1b"
+}

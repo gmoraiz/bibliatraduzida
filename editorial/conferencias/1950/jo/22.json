@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-04.pdf",
+      "paginas": [
+        392,
+        395
+      ],
+      "sha256": "fad53e8049c9eedc2303199892c89996149946e6054e68efa096b4c8ce62bd94"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "E respondendo Elifaz de Teman"
+  },
+  "ultimo": {
+    "versiculo": 30,
+    "trecho": "pela pureza de suas mãos."
+  },
+  "recorte_sha256": "f4c6aabfff02d5d4bfb655cb82bb8aeb44d8fca3168bee359ee2e42eb0b46954",
+  "observacao": "A p. 392 traz o fim de Jó 21 e o início de Jó 22. Jó 23 começa na p. 395, após o v. 30. Em 22,22, a foto da p. 395 documenta uma letra falhada em «s[u]as». A leitura conjectural se apoia nos vestígios e no paralelo latino «sermones ejus».",
+  "ocr_sha256": "e8bc3dd6e3be40cbcb2e95eab4896e644c571da1ad6409aaa35f2815a7023c65"
+}

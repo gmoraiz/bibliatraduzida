@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-04.pdf",
+      "paginas": [
+        433,
+        435
+      ],
+      "sha256": "fad53e8049c9eedc2303199892c89996149946e6054e68efa096b4c8ce62bd94"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Sôbre isto se espantou"
+  },
+  "ultimo": {
+    "versiculo": 24,
+    "trecho": "que se persuadem ser sábios. (5)"
+  },
+  "recorte_sha256": "ba3ee584440765ce17ade83ec657111bf3ab3a5e8a037748f03871ddf64ad1df",
+  "observacao": "Jó 38 começa na p. 435, após o v. 24. Na p. 435, as notas (4) e (5) precedem as de Jó 38.",
+  "ocr_sha256": "e1b1398e2d9cd7628b46ea27339b406b70fd4179cce2041ac6e2697872e1399d"
+}

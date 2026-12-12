@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-04.pdf",
+      "paginas": [
+        429,
+        432
+      ],
+      "sha256": "fad53e8049c9eedc2303199892c89996149946e6054e68efa096b4c8ce62bd94"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "E acrescentou Eliú, e falou assim:"
+  },
+  "ultimo": {
+    "versiculo": 33,
+    "trecho": "que até ela pode subir."
+  },
+  "recorte_sha256": "501ae731f133166d4307c359a634994afcf1caaf6733d9070869f616582c0353",
+  "observacao": "A p. 429 traz o fim de Jó 35 e o início de Jó 36. Os vv. 14–16 encerram o corpo da p. 430. As notas (1), (3) e (7) prosseguem nas pp. 430, 431 e 432, respectivamente.",
+  "ocr_sha256": "40614e06448e9e1d231fd023805fa6067b60a670136cdd04605495aaf9df27e8"
+}

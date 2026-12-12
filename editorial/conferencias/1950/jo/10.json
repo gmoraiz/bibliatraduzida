@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-04.pdf",
+      "paginas": [
+        362,
+        364
+      ],
+      "sha256": "fad53e8049c9eedc2303199892c89996149946e6054e68efa096b4c8ce62bd94"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "A minha alma tem tédio"
+  },
+  "ultimo": {
+    "versiculo": 22,
+    "trecho": "senão um sempiterno horror."
+  },
+  "recorte_sha256": "c2b4158157278f815b9d864274cfcbce4ff840afc5dca98414464fa61ecb0417",
+  "observacao": "A p. 362 traz o fim de Jó 9 e o início de Jó 10. Jó 11 começa na p. 364, após o v. 22.",
+  "ocr_sha256": "83e0dcc32b36d5c53d10399a2b93c7e3a0e27731fa0c2fa6110395ab948cbf86"
+}

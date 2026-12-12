@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-04.pdf",
+      "paginas": [
+        366,
+        368
+      ],
+      "sha256": "fad53e8049c9eedc2303199892c89996149946e6054e68efa096b4c8ce62bd94"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Mas respondendo Jó, disse:"
+  },
+  "ultimo": {
+    "versiculo": 25,
+    "trecho": "os fará desatinar como bêbados."
+  },
+  "recorte_sha256": "9f285a203c753b39c457d0cbdaba1eb393b2605909193e4d06d27254ebec4ef4",
+  "observacao": "A p. 366 traz o fim de Jó 11 e o início de Jó 12. Jó 13 começa na p. 368, após o v. 25.",
+  "ocr_sha256": "8f41c34198800cff82f8552ee816267cebb4bba901db18c22a991c279224e67d"
+}

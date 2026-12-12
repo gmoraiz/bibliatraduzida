@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-04.pdf",
+      "paginas": [
+        450,
+        452
+      ],
+      "sha256": "fad53e8049c9eedc2303199892c89996149946e6054e68efa096b4c8ce62bd94"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "E respondendo Jó ao Senhor"
+  },
+  "ultimo": {
+    "versiculo": 16,
+    "trecho": "morreu velho e cheio de dias. (5)*"
+  },
+  "recorte_sha256": "41e4181c4f372ab221fb15c246ee2a30146178c4e95bf0c1ff5602ad8b287a58",
+  "observacao": "Na p. 450 termina a nota (6) de Jó 41. O recorte termina no v. 16, na p. 452. A nota com asterisco continua na p. 453 do volume IV, fora do recorte. A nota (2) termina na p. 452. As chamadas (5) e * do v. 16 têm textos distintos. Conservada a repetição «de que que» no início da nota com asterisco, lida até «Libri moralium.» na p. 453.",
+  "ocr_sha256": "ded39e2ed41574dc4dc2877e3387896b64d5f2f42c4860c25fab1ddfb2450d68"
+}

@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-04.pdf",
+      "paginas": [
+        349,
+        351
+      ],
+      "sha256": "fad53e8049c9eedc2303199892c89996149946e6054e68efa096b4c8ce62bd94"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Chama pois, se há alguém"
+  },
+  "ultimo": {
+    "versiculo": 27,
+    "trecho": "medita-o no entendimento."
+  },
+  "recorte_sha256": "600ecf4969184c19c29310cbd814e672c52205891378831c6605692ce9f171d7",
+  "observacao": "Jó 6 começa na p. 351, após o v. 27.",
+  "ocr_sha256": "c825a4ef1fdd1c24b0537f3fb1ca5b5142ba6bb6e09021f2047c0e23b1601623"
+}

@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-04.pdf",
+      "paginas": [
+        447,
+        449
+      ],
+      "sha256": "fad53e8049c9eedc2303199892c89996149946e6054e68efa096b4c8ce62bd94"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Não como cruel o despertarei eu"
+  },
+  "ultimo": {
+    "versiculo": 25,
+    "trecho": "todos os filhos da soberba. (6)"
+  },
+  "recorte_sha256": "bd60acec804b35f6ff031d4f3e3c237d1c3565d933726b5c5cd0f1917e25662f",
+  "observacao": "A p. 447 traz o fim de Jó 40 e o início de Jó 41. A nota (6) de Jó 41,25 termina na p. 450 do volume IV, antes da nota (1) de Jó 42. A nota (2) continua na p. 448. A nota (6) foi lida até a assinatura de Pereira na p. 450.",
+  "ocr_sha256": "8f04534e37202e450e6c07d7454924c0111f93f8cf0ff040108f8ff1ed19e262"
+}

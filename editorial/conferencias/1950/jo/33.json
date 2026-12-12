@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-04.pdf",
+      "paginas": [
+        421,
+        424
+      ],
+      "sha256": "fad53e8049c9eedc2303199892c89996149946e6054e68efa096b4c8ce62bd94"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Ouve pois. Jó, as minhas palavras"
+  },
+  "ultimo": {
+    "versiculo": 33,
+    "trecho": "te ensinarei a sabedoria."
+  },
+  "recorte_sha256": "0f41117335ce433968e4bd2f976f4bf9f10a8150ee03fa532114be5d7c3b0c8f",
+  "observacao": "A p. 421 traz o fim de Jó 32 e o início de Jó 33. Jó 34 começa na p. 424, após o v. 33. A nota (5) passa da p. 422 à 423. O v. 27 termina na p. 424, onde também estão os vv. 28–33 e as notas (8) e (9).",
+  "ocr_sha256": "da08b042ae92b4ff74378288a56595ab918985790fea5a200f093cc559443db6"
+}
