@@ -1,0 +1,48 @@
+{
+  "num": 47,
+  "sumario": "<em>Profecia da expedição de Nabucodonosor contra os Filistheos, depois da tomada de Jerusalem.</em>",
+  "versiculos": [
+    {
+      "n": 1,
+      "texto": "PAlavra do Senhor, que foi dirigida ao Profeta Jeremias contra os Palesthinos, antes que Faraó tomasse Gaza."
+    },
+    {
+      "n": 2,
+      "texto": "Isto diz o Senhor: Olha que se levantão as aguas do Aquilão, e serão como huma torrente, que innunda, e cobriráõ a terra, e quanto ha nella, a Cidade e os seus moradores: darão brados os homens, e uivaráõ todos os habitadores da terra"
+    },
+    {
+      "n": 3,
+      "texto": "por causa do estrondo pasmoso das armas, e dos seus combatentes, por causa do movimento de seus carros, e da multidão das suas rodas. Os pais não attendêrão aos filhos, perdido o vigor das mãos"
+    },
+    {
+      "n": 4,
+      "texto": "pela chegada do dia, em que serão destruidos todos os Filistheos, e será arruinada Tyro, e Sidonia com todo o resto dos seus soccorros: porque o Senhor entregou ao saque os Palestinos, <sup data-nota=\"fn47_a\"><em>(a)</em></sup> as reliquias da Ilha de Cappadocia."
+    },
+    {
+      "n": 5,
+      "texto": "A rapadura veio sobre Gaza: calou-se Ascalon, e as reliquias dos seus valles: <sup data-nota=\"fn47_b\"><em>(b)</em></sup> até quando te maltratarás?"
+    },
+    {
+      "n": 6,
+      "texto": "<sup data-nota=\"fn47_c\"><em>(c)</em></sup> O’ espada do Senhor, até quando deixarás de repousar? Entra na tua bainha, refresca-te, e põe-te em silencio."
+    },
+    {
+      "n": 7,
+      "texto": "Como descançará ella, se o Senhor lhe tem dado as suas ordens contra Ascalon, e contra as suas Provincias maritimas, e alli lho tem prescrito?"
+    }
+  ],
+  "notas": {
+    "fn47_a": {
+      "rotulo": "(a)",
+      "texto": "<em>As reliquias da Ilha de Cappadocia.</em> O Hebreo tem, <em>as reliquias da Ilha de Cafthor</em>, a qual julga Calmet ser a Ilha de Creta. PEREIRA."
+    },
+    "fn47_b": {
+      "rotulo": "(b)",
+      "texto": "<em>Até quando te maltratarás?</em> Este era o costume nas occasiões de dó: arranharem-se, ferirem-se, darem-se golpes. PEREIRA."
+    },
+    "fn47_c": {
+      "rotulo": "(c)",
+      "texto": "<em>O’ espada do Senhor, &c.</em> Chama Jeremias a Nabucodonosor espada do Senhor, do mesmo modo que no quinto seculo da Era Christã, foi Attila Rei dos Hunnos chamado vulgarmente o <em>Flagello de Deos.</em> PEREIRA."
+    }
+  }
+}
