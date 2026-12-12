@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-15.pdf",
+      "paginas": [
+        94,
+        100
+      ],
+      "sha256": "69400d3fe97fd5ceef7414bef62a2692af804c355104a5bbb6c3a91ed5323f2c"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "AO depois me elevou o espirito"
+  },
+  "ultimo": {
+    "versiculo": 25,
+    "trecho": "o Senhor me tinha mostrado."
+  },
+  "recorte_sha256": "2802079cc89a08dcb84c1977212c12e0744ede730b13f9390221b5be7c832265",
+  "observacao": "Páginas impressas 68–74. O PDF anterior ia da página 95 à 104. A 94 inclui o título e os vv. 1 a 3 até «tempo?». A 100 traz o fim do v. 21, os vv. 22–25 e o final das notas (g) e (h). O v. 3 continua na página física 95, o v. 10 na 96 e o v. 13 na 97. O v. 15 traz as chamadas (c), (d) e (e). O texto e a nota (e) continuam na 98. A nota (f) termina na 99. As fotografias conservam as lacunas nas notas (b), (c), (f), (g) e (h) e no v. 22. As sugestões entre colchetes abrangem «l[e]m», «d’Is[r]ael», «Sanct[i]fi[c]ationem», «co[m] tu[d]o», «s[a]ntificar», «pequ[e]no n[ú]m[e]ro», «Carrier[e]s», «p[o]dia», «m[a]ldades», «cabeç[as]», «[e] a gloria» e «f[a]llei». O v. 24 mantém o ponto de interrogação impresso em «restitu?o».",
+  "ocr_sha256": "0b5eac6895bc61fcefef0787e1f6453867cd5ae1eb17c22d3bdf0daa95ca65db"
+}

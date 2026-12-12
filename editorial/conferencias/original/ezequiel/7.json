@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-15.pdf",
+      "paginas": [
+        71,
+        77
+      ],
+      "sha256": "69400d3fe97fd5ceef7414bef62a2692af804c355104a5bbb6c3a91ed5323f2c"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "E Foi-me dirigida a palavra"
+  },
+  "ultimo": {
+    "versiculo": 27,
+    "trecho": "e saberão que eu sou o Senhor."
+  },
+  "recorte_sha256": "57a48e1b706c217d47efe502a4da6d0ef87116dac6bff0b5cf24de33a46f4b79",
+  "observacao": "Páginas impressas 45–51. O recorte anterior ia da página 77 à 82. O título e o início estão na página 71, logo depois do fim de Ez 6. O v. 27 e a nota (l) terminam na 77. O v. 4 passa da página 71 à 72, o v. 9 da 72 à 73, o v. 13 e a nota (e) da 73 à 74. Os vv. 16 e 24 continuam nas páginas 75 e 77. A fotografia da página 74 documenta o m conjectural da nota (f). Na página 76 há desgaste na nota (h) em «vi[o]laráõ», «en[tra]r», «s[e]não», «t[ã]o», «So[l]dados», «Antio[c]o», «Ma[c]edonios», «depo[i]s» e «[e]m». Na nota (i) lê-se «ju[i]zo», «[e]xpiados» e «inno[c]entes». As letras entre colchetes são conjecturais, com fotografias e referências de apoio.",
+  "ocr_sha256": "8705069c58010de67e082caa53e0511967671e0b9fdd3b4b6f3edf7c8bd45cfc"
+}

@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-15.pdf",
+      "paginas": [
+        78,
+        83
+      ],
+      "sha256": "69400d3fe97fd5ceef7414bef62a2692af804c355104a5bbb6c3a91ed5323f2c"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "E Aconteceo (a) no anno sexto"
+  },
+  "ultimo": {
+    "versiculo": 18,
+    "trecho": "eu os não attenderei."
+  },
+  "recorte_sha256": "42e2ce5feca9722dabeadbf6086c315ffbf3cc6de7bceecd4d6d5f3d77d0b6ed",
+  "observacao": "Páginas impressas 52–57. O PDF anterior continha as páginas 83 e 84. O v. 17 passa da 82 à 83. A nota (h) termina na página 83 e Ez 9 começa no alto da 84. A nota (a) remete ao «cativeiro do Rei Joaquim segundo». O v. 3 traz duas chamadas internas. O v. 6 e a nota (d) passam da página 79 à 80. O v. 11 e a nota (e) passam da 80 à 81, e o v. 14 da 81 à 82. A proposta sin[c]o no rodapé (g) tem fotografia da página 82 e apoio no v. 16 e na última linha da nota.",
+  "ocr_sha256": "8b65b4ca76b5b04841945cf20251f40bbc0711b896130551e61428b1c12381d9"
+}

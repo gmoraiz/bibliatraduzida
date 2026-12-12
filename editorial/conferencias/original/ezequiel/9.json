@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-15.pdf",
+      "paginas": [
+        84,
+        88
+      ],
+      "sha256": "69400d3fe97fd5ceef7414bef62a2692af804c355104a5bbb6c3a91ed5323f2c"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "E Com huma grande voz"
+  },
+  "ultimo": {
+    "versiculo": 11,
+    "trecho": "que tu ma déste."
+  },
+  "recorte_sha256": "4850562ac4f4135a75a98c4f9ec4710b329f35cc21266537108e69a6ecaf98a6",
+  "observacao": "Páginas impressas 58–62. Recorte existente íntegro. O v. 11 e a continuação do rodapé (f) terminam na página 88 antes do título de Ez 10. O v. 2 e o rodapé (b) passam de 84 a 85. O v. 4 e o rodapé (e) passam de 85 a 86. O v. 6 passa da página 86 à 87. No v. 9, «cheia de sangue» repete «sangue». O versículo e o rodapé (f) terminam na página 88. A fotografia da página 84 documenta as leituras m[o]rte, mach[a]di[n]ha, A[ss]im, a[l]guns e enten[d]em nos rodapés (a) e (b). Há fotografias para s[o]stido e Duh[a]mel na página 85, «Hebreos [e] os Gentios» na 86 e «D[e]os» no v. 8 da 87. Todas as restituições entre colchetes são conjecturais.",
+  "ocr_sha256": "c5118ac424d344824bc906fc88e0d9bf7cc52dccc4570eae4bb85d65ee6121e7"
+}

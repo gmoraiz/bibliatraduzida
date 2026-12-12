@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-15.pdf",
+      "paginas": [
+        101,
+        107
+      ],
+      "sha256": "69400d3fe97fd5ceef7414bef62a2692af804c355104a5bbb6c3a91ed5323f2c"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "E Foi-me dirigida a palavra"
+  },
+  "ultimo": {
+    "versiculo": 28,
+    "trecho": "se cumprirá, diz o Senhor Deos."
+  },
+  "recorte_sha256": "bfc50fd5578fb755d06eade3ce78785906bde8cddaff67f398709a53f63dbe68",
+  "observacao": "Páginas impressas 75–81. O recorte anterior ia da página 105 à 112. O v. 25 e a nota (m) passam da página 106 à 107. O v. 28 e o fim da nota (m) estão na 107. Ez 13 começa no alto da 108. O v. 6 passa da página física 102 à 103 com três chamadas, (d), (e) e (f). No v. 7 lê-se «para mim» e no v. 13 «na minha nassa». O v. 15 continua na 105. O v. 20 e a nota (l) continuam na 106. A p. 107 traz «e à cumprirei» no v. 25 e uma pequena marca sobre o primeiro e de «verteo» na nota (m). As fotos da página 102 conservam o desgaste da citação latina «hum[e]ris port[a]beris» e «effe[r]eris». Na página 104, «s[o]u o [q]ue» e «l[e]vado» têm falhas nas notas (h) e (i). Na página 106 há uma falha em «Sin[a]es» na nota (l). Os colchetes marcam as sugestões de leitura.",
+  "ocr_sha256": "08308c68035dcc2bee2f539172d93f5626077c8dd4b9ace2d94608c42395295f"
+}

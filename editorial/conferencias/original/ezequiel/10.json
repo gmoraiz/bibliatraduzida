@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-15.pdf",
+      "paginas": [
+        88,
+        94
+      ],
+      "sha256": "69400d3fe97fd5ceef7414bef62a2692af804c355104a5bbb6c3a91ed5323f2c"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "E Olhei, e eis-que no Firmamento"
+  },
+  "ultimo": {
+    "versiculo": 22,
+    "trecho": "com a mira posta adiante."
+  },
+  "recorte_sha256": "6492395ddf55b3a9d53ad59ea535d7106d70fcafab42d06edfd0db3809fe5ea2",
+  "observacao": "Páginas impressas 62–68. O recorte anterior começava na página 89. O v. 1 passa da página 88 à 89 e o v. 22 da 93 à 94. A página 88 é compartilhada com Ez 9, a 94 com Ez 11. O texto do v. 2 traz «das brazas» e o rodapé (a) «de brazas». Na página 90, o v. 9 apresenta um ponto em «huma. roda». No v. 11 lê-se «para trás». Os vv. 12 e 14 têm duas chamadas cada um. O v. 16 passa da página 92 à 93. As fotos das notas (c), (e) e (g) nas páginas 90–92 documentam as leituras conjecturais «qu[a]l», «e[l]le», «narr[a]ção», «[e] mãos» e «d[i]z».",
+  "ocr_sha256": "d5ea6ba5540193a48ca2f8028a536b4bc6d10898ff610699407815eecaba5a78"
+}

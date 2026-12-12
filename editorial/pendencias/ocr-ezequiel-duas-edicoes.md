@@ -9,11 +9,11 @@
 
 **1950.** No [volume VIII](../../material/biblia-figueiredo-1950/volume-08.pdf), a [introdução](../../edicoes/figueiredo/ezequiel/introducao.pdf) ocupa as páginas físicas 39–43. A página 44 está em branco. Os 48 capítulos ocupam as páginas 45–250. A conferência dos [recortes](../../edicoes/figueiredo/ezequiel/) resultou em correções nos capítulos 6, 11, 15, 31, 34, 36, 38, 43, 46 e 48. A página 251 traz o [quadro da divisão de Israel](../../edicoes/figueiredo/ezequiel/quadro-divisao-de-israel.pdf) referente a Ez 44–48. A página 252 está em branco. Na introdução, [a última letra de «Sem»](1950-ezequiel-introducao-autor.md) aguarda confirmação em outro exemplar. [Fichas dos 48 recortes](../conferencias/1950/ezequiel/)
 
-**Original.** No [tomo XV](../../material/biblia-figueiredo-original/at-15.pdf), a [prefação](../../edicoes/figueiredo-original/ezequiel/introducao.pdf) ocupa as páginas I–V, físicas 21–25. A página 26 está em branco. Os [recortes](../../edicoes/figueiredo-original/ezequiel/) de Ez 1–6 foram corrigidos para incluir os inícios e finais completos e as páginas compartilhadas. As páginas impressas 1–45 correspondem às físicas 27–71. [Fichas da original](../conferencias/original/ezequiel/)
+**Original.** No [tomo XV](../../material/biblia-figueiredo-original/at-15.pdf), a [prefação](../../edicoes/figueiredo-original/ezequiel/introducao.pdf) ocupa as páginas I–V, físicas 21–25. A página 26 está em branco. Os [recortes](../../edicoes/figueiredo-original/ezequiel/) de Ez 1–8 e 10–12 foram corrigidos para incluir os inícios e finais completos e as páginas compartilhadas. O de Ez 9 já estava íntegro. As páginas impressas 1–81 correspondem às físicas 27–107. [Fichas da original](../conferencias/original/ezequiel/)
 
 ## Transcrição e segunda leitura
 
-A introdução de 1950 e a prefação da original constam dos respectivos índices. Em 1950 foram cotejados 243 versículos e 71 rodapés. Na original foram cotejados 112 versículos e 62 rodapés. Os intervalos indicam páginas físicas. O travessão indica transcrição pendente.
+A introdução de 1950 e a prefação da original constam dos respectivos índices. Em Ez 1–12 foram cotejados 243 versículos por edição, com 71 rodapés em 1950 e 114 na original. Os intervalos indicam páginas físicas.
 
 | Capítulo | Versículos por edição | 1950 | Notas | Original | Notas |
 | --- | ---: | --- | ---: | --- | ---: |
@@ -23,12 +23,12 @@ A introdução de 1950 e a prefação da original constam dos respectivos índic
 | 4 | 17 | [61–67](../conferencias/1950/ezequiel/4.json) | 9 | [50–60](../conferencias/original/ezequiel/4.json) | 18 |
 | 5 | 17 | [67–70](../conferencias/1950/ezequiel/5.json) | 4 | [60–66](../conferencias/original/ezequiel/5.json) | 8 |
 | 6 | 14 | [70–72](../conferencias/1950/ezequiel/6.json) | 3 | [67–71](../conferencias/original/ezequiel/6.json) | 3 |
-| 7 | 27 | [73–76](../conferencias/1950/ezequiel/7.json) | 6 | — | — |
-| 8 | 18 | [76–80](../conferencias/1950/ezequiel/8.json) | 7 | — | — |
-| 9 | 11 | [80–83](../conferencias/1950/ezequiel/9.json) | 5 | — | — |
-| 10 | 22 | [83–86](../conferencias/1950/ezequiel/10.json) | 6 | — | — |
-| 11 | 25 | [86–88](../conferencias/1950/ezequiel/11.json) | 2 | — | — |
-| 12 | 28 | [89–92](../conferencias/1950/ezequiel/12.json) | 6 | — | — |
+| 7 | 27 | [73–76](../conferencias/1950/ezequiel/7.json) | 6 | [71–77](../conferencias/original/ezequiel/7.json) | 10 |
+| 8 | 18 | [76–80](../conferencias/1950/ezequiel/8.json) | 7 | [78–83](../conferencias/original/ezequiel/8.json) | 8 |
+| 9 | 11 | [80–83](../conferencias/1950/ezequiel/9.json) | 5 | [84–88](../conferencias/original/ezequiel/9.json) | 6 |
+| 10 | 22 | [83–86](../conferencias/1950/ezequiel/10.json) | 6 | [88–94](../conferencias/original/ezequiel/10.json) | 9 |
+| 11 | 25 | [86–88](../conferencias/1950/ezequiel/11.json) | 2 | [94–100](../conferencias/original/ezequiel/11.json) | 8 |
+| 12 | 28 | [89–92](../conferencias/1950/ezequiel/12.json) | 6 | [101–107](../conferencias/original/ezequiel/12.json) | 11 |
 
 Em Ez 3,20, [1950](../../edicoes/figueiredo/ezequiel/3.pdf#page=3) traz «porque tu lho advertiste» e a [original](../../edicoes/figueiredo-original/ezequiel/3.pdf#page=6) traz «porque tu lho não advertiste». Preservou-se a redação de cada exemplar.
 
@@ -36,9 +36,13 @@ Em Ez 4,5, a nota (5) de 1950 ocupa as páginas 63–65. A nota (h) da original 
 
 Em 1950 a nota (5) de Ez 7 termina na página 76, a nota (5) de Ez 8 na 79, a nota (4) de Ez 9 na 82 e a nota (5) de Ez 10 na 85. Em [Ez 8,4](1950-ezequiel-8-4-mancha.md), a mancha junto a «aparecia» não impede a leitura. Em [Ez 12](../../edicoes/figueiredo/ezequiel/12.pdf) conservaram-se «como lemas» na nota (3), «para mimi» no v. 7 e «na minha massa» no v. 13.
 
+Na nota sobre o sexto ano de Ez 8,1, [1950](../../edicoes/figueiredo/ezequiel/8.pdf#page=1) traz «cativeiro de Ezequias» e a [original](../../edicoes/figueiredo-original/ezequiel/8.pdf#page=1) traz «cativeiro do Rei Joaquim segundo». Em Ez 9,9, a cidade está [«cheia de gente» em 1950](../../edicoes/figueiredo/ezequiel/9.pdf#page=3) e [«cheia de sangue» na original](../../edicoes/figueiredo-original/ezequiel/9.pdf#page=4). Em Ez 10,11, lê-se [«para as três» em 1950](../../edicoes/figueiredo/ezequiel/10.pdf#page=2) e [«para trás» na original](../../edicoes/figueiredo-original/ezequiel/10.pdf#page=4).
+
+Em Ez 11,15 da original, a nota (e) começa na página 97 e termina na 98. A nota (f) do v. 16 passa da página 98 à 99. A [foto de Ez 11,24](original-ezequiel-11-24-sinal.md) documenta o sinal em «restitu?o». Em [Ez 12](../../edicoes/figueiredo-original/ezequiel/12.pdf#page=2), as três chamadas do v. 6 correspondem aos três comentários que 1950 reúne no rodapé (4). O v. 7 traz «para mim» e o v. 13 «na minha nassa». As notas (l) e (m) terminam nas páginas 106 e 107.
+
 ## Leituras conjecturais nos capítulos
 
-As 133 chamadas impressas e as 19 letras entre colchetes foram abertas na leitura individual e na comparação. Para Ez 1–6, a comparação reuniu as duas edições portuguesas. Para Ez 7–12, abriu-se a edição de 1950 ao lado da Vulgata. Cada cartão inclui uma fotografia e a passagem de apoio.
+Na leitura individual e na comparação entre as duas edições portuguesas, foram abertas as 185 chamadas impressas e as fotografias dos 71 trechos entre colchetes, 9 em 1950 e 62 na original. Cada cartão identifica as leituras propostas e as passagens de apoio.
 
 | Capítulo | 1950 | Original |
 | --- | --- | --- |
@@ -47,13 +51,15 @@ As 133 chamadas impressas e as 19 letras entre colchetes foram abertas na leitur
 | 4 | [4,3 (3)](1950-ezequiel-4-3-nota-3.md) · [4,9](1950-ezequiel-4-9.md) | [4,5 (h)](original-ezequiel-4-5-nota-h.md) · [4,9 (o)](original-ezequiel-4-9-nota-o.md) |
 | 5 | [5,13](1950-ezequiel-5-13.md) · [5,13 (4)](1950-ezequiel-5-13-nota-4.md) · [5,14](1950-ezequiel-5-14.md) | [5,5 (f)](original-ezequiel-5-5-nota-f.md) · [5,12](original-ezequiel-5-12.md) |
 | 6 | — | [6,2 (a)](original-ezequiel-6-2-nota-a.md) · [6,10](original-ezequiel-6-10.md) |
-| 8 | [8,3](1950-ezequiel-8-3.md) | — |
-| 9 | [9,4 (4)](1950-ezequiel-9-4-nota-4.md) | — |
-| 10 | [10,17](1950-ezequiel-10-17.md) | — |
-| 12 | [12,16](1950-ezequiel-12-16.md) | — |
+| 7 | — | [7,13 (f)](original-ezequiel-7-13-nota-f.md) · [7,22 (h)](original-ezequiel-7-22-nota-h.md) · [7,23 (i)](original-ezequiel-7-23-nota-i.md) |
+| 8 | [8,3](1950-ezequiel-8-3.md) | [8,16 (g)](original-ezequiel-8-16-nota-g.md) |
+| 9 | [9,4 (4)](1950-ezequiel-9-4-nota-4.md) | [9,1 (a)](original-ezequiel-9-1-nota-a.md) · [9,2 (b)](original-ezequiel-9-2-nota-b.md) · [9,3 (d)](original-ezequiel-9-3-nota-d.md) · [9,4 (e)](original-ezequiel-9-4-nota-e.md) · [9,8](original-ezequiel-9-8.md) |
+| 10 | [10,17](1950-ezequiel-10-17.md) | [10,7 (c)](original-ezequiel-10-7-nota-c.md) · [10,12 (e)](original-ezequiel-10-12-nota-e.md) · [10,13 (g)](original-ezequiel-10-13-nota-g.md) |
+| 11 | — | [11,12 (b)](original-ezequiel-11-12-nota-b.md) · [11,15 (c)](original-ezequiel-11-15-nota-c.md) · [11,16 (f)](original-ezequiel-11-16-nota-f.md) · [11,21 (g)](original-ezequiel-11-21-nota-g.md) · [11,22](original-ezequiel-11-22.md) · [11,25 (h)](original-ezequiel-11-25-nota-h.md) |
+| 12 | [12,16](1950-ezequiel-12-16.md) | [12,6 (d)](original-ezequiel-12-6-nota-d.md) · [12,11 (h)](original-ezequiel-12-11-nota-h.md) · [12,13 (i)](original-ezequiel-12-13-nota-i.md) · [12,18 (l)](original-ezequiel-12-18-nota-l.md) |
 
 ## Retomada
 
-Faltam as transcrições de Ez 13–48 em 1950 e Ez 7–48 na original. Para cada capítulo N, consultar a ficha com `python scripts/conferencia.py recorte 1950 ezequiel N`, cotejar o texto e registrar a segunda leitura. Verificar `python scripts/conferencia.py ocr 1950 ezequiel N` antes de conferir o recorte antigo da original no tomo XV. Registrar as páginas e validar o recorte da original antes de transcrevê-la.
+Faltam as transcrições de Ez 13–48 nas duas edições. Os fac-símiles da original desse intervalo ainda aguardam conferência. Para cada capítulo N, consultar a ficha com `python scripts/conferencia.py recorte 1950 ezequiel N`, cotejar o texto e registrar a segunda leitura. Verificar `python scripts/conferencia.py ocr 1950 ezequiel N` antes de conferir o recorte antigo da original no tomo XV. Registrar as páginas e validar o recorte da original antes de transcrevê-la.
 
 Validar com `python scripts/conferir_ocr.py 1950 ezequiel` e `python scripts/conferir_ocr.py original ezequiel`. [Rotina editorial](../../AGENTS.md) · [Ficha de conferência](../conferencias/README.md)
