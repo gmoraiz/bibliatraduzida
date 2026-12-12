@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-16.pdf",
+      "paginas": [
+        81,
+        94
+      ],
+      "sha256": "969a20bff96798ad67e5ebb1cae207bc9ca283c0da419fa10780a40021cea149"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "EU Nabucodonosor, (a) estava socegado"
+  },
+  "ultimo": {
+    "versiculo": 34,
+    "trecho": "humilhar os que andão na soberba."
+  },
+  "recorte_sha256": "745ca23a0f523cc641fb9b2797d5fbb188486103bc3d6927ade2a928bbda9c8f",
+  "observacao": "Páginas impressas 47–60. Repostas as páginas físicas 81 e 82, inclusive o início na página compartilhada com o capítulo 3. Retirada a 95, início do capítulo 5. A nota (a) termina na página 82, (g) na 89, (l) na 92 e (m) na 93. Mantidos «a mão Deos» no sumário, «axplicação» em 4,6, «asim» em 4,11 e «esrão» em 4,20. D[e]oses na nota (e), com foto e letra conjectural no cartão original-daniel-4-nota-e.",
+  "ocr_sha256": "e8a5595ecc4e9d63a380d5a317e034bb130da392f99d550a75bd8774ddc1514b"
+}

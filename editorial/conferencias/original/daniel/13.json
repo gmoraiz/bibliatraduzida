@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-16.pdf",
+      "paginas": [
+        185,
+        200
+      ],
+      "sha256": "969a20bff96798ad67e5ebb1cae207bc9ca283c0da419fa10780a40021cea149"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "(a) HAvia tambem hum homem"
+  },
+  "ultimo": {
+    "versiculo": 65,
+    "trecho": "Persa o seu Reino delle."
+  },
+  "recorte_sha256": "c3481b5f17f44d5094769cec966c6e1a3f22f08ef46ef82aa0f749ce1152644b",
+  "observacao": "Páginas impressas 151–166. A nota (f) continua na página 189, a (n) na 197 e a (o) na 200. O v. 65 termina na página 200, compartilhada com Dn 14. O v. 19 e as notas (a), (d), (e), (f), (n) e (o) têm conjecturas com fotos. Dois trechos da nota (f) permanecem apagados. Ver original-daniel-13-perdas.",
+  "ocr_sha256": "fd7ccf0e5b3dbfcec22651aa77121b49e18e9d75244ecb39925ce2315a2ddd52"
+}

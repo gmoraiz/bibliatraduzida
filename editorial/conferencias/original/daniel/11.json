@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-16.pdf",
+      "paginas": [
+        159,
+        180
+      ],
+      "sha256": "969a20bff96798ad67e5ebb1cae207bc9ca283c0da419fa10780a40021cea149"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "(a) EU porém des do primeiro anno de Dario Médo"
+  },
+  "ultimo": {
+    "versiculo": 45,
+    "trecho": "e ninguem lhe dará auxilio."
+  },
+  "recorte_sha256": "9b1b8959fd267cfc69337e29e6bd8fd6e3aa1f5e1064a91ceff3cbd36e17ece2",
+  "observacao": "Tomo XVI, páginas impressas 125–146. A página 180 contém o fim de Dn 11,45 e os dois últimos rodapés do capítulo antes do rodapé (a) de Dn 12. Leituras conjecturais com fotografias em Dn 11,2, nota (b): «Dani[e]l». Ver original-daniel-11-2-nota-b. Leituras conjecturais com fotografias em Dn 11,4, nota (e): «Anti[p]atro». Ver original-daniel-11-4-nota-e. Leituras conjecturais com fotografias em Dn 11,5: «Pri[n]cipes». Ver original-daniel-11-5. Leituras conjecturais com fotografias em Dn 11,7, nota (m): «Cil[i]cia». Ver original-daniel-11-7-nota-m. Leituras conjecturais com fotografias em Dn 11,10, nota (n): «Fi[l]opator», «PE[R]EIRA». Ver original-daniel-11-10-nota-n. Leituras conjecturais com fotografias em Dn 11,11, nota (o): «Filop[a]tor». Ver original-daniel-11-11-nota-o. Leituras conjecturais com fotografias em Dn 11,17: «ella não se[r]á». Ver original-daniel-11-17. Leituras conjecturais com fotografias em Dn 11,20, nota (t): «violen[t]e», «PEREI[R]A». Ver original-daniel-11-20-nota-t. Leituras conjecturais com fotografias em Dn 11,21, nota (u): «d[a]rá». Ver original-daniel-11-21-nota-u. Leituras conjecturais com fotografias em Dn 11,31, nota (aa): «abomina[ç]ão». Ver original-daniel-11-31-nota-aa. Leituras conjecturais com fotografias em Dn 11,38, nota (bb): «Inte[r]pretes». Ver original-daniel-11-38-nota-bb. Leituras conjecturais com fotografias em Dn 11,45, nota (dd): «Apadno in[t]er», «e[s]te sem». Ver original-daniel-11-45-nota-dd. Mantidos «preparaaá» no v. 11 e «a emprenderá» no v. 30. A nota (q) atravessa as páginas 167–169. Na nota (dd), o tradutor explica a omissão do nome de lugar no v. 45.",
+  "ocr_sha256": "e9d1b308ed00973c68304c34ac0a9111ce8b7c5adaff09509d6f987b530c9e9b"
+}

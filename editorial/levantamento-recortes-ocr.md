@@ -4,10 +4,12 @@ Em 12 de dezembro de 2026, o catálogo e os índices de 1950 previam 1.334 capí
 
 | Edição | PDFs de capítulo presentes | PDFs a recortar | PDFs com OCR a fazer | Capítulos com JSON |
 | --- | ---: | ---: | ---: | ---: |
-| 1950 | 1.334 | 0 | 179 | 1.155 |
-| Original | 1.334 | 0 | 223 | 1.111 |
+| 1950 | 1.334 | 0 | 167 | 1.167 |
+| Original | 1.334 | 0 | 211 | 1.123 |
 
 Os 27 livros do Novo Testamento têm 260 capítulos com transcrição e ficha de conferência em cada edição portuguesa. As leituras conjecturais permanecem identificadas nas respectivas fichas e nos cartões de cada livro. [Fichas de 1950](conferencias/1950/) · [Fichas da original](conferencias/original/)
+
+[Daniel](pendencias/ocr-daniel-duas-edicoes.md) tem 14 capítulos e 531 versículos em cada uma das quatro edições. As duas edições de Figueiredo incluem os textos introdutórios. Na original, dois trechos da [nota (f) de Dn 13,17](pendencias/original-daniel-13-perdas.md) permanecem apagados. A revisão registrou diferenças em [Dn 14,9 na Vulgata](pendencias/vulgata-daniel-14-9.md) e [Dn 14,42 na Douay-Rheims](pendencias/douay-rheims-daniel-14-42.md).
 
 [Ezequiel](pendencias/ocr-ezequiel-duas-edicoes.md) tem os 48 capítulos e 1.272 versículos conferidos em cada edição portuguesa. Em 1950 foram conferidos a introdução e 296 rodapés. A [página 251 do volume VIII](../edicoes/figueiredo/ezequiel/quadro-divisao-de-israel.pdf) traz o quadro da divisão de Israel. A [última letra de «Sem» na introdução](pendencias/1950-ezequiel-introducao-autor.md) aguarda confirmação. Na original, a conferência incluiu a prefação e 412 rodapés. O relatório reúne as fotografias e as justificativas das 183 leituras conjecturais da original.
 
@@ -108,7 +110,7 @@ Na original, a liberação é por capítulo. Com o recorte e o OCR integral de 1
 | Lamentações | [Concluído](conferencias/1950/lamentacoes/) | [Concluído](pendencias/ocr-lamentacoes-duas-edicoes.md) |
 | Baruc | [Concluído](conferencias/1950/baruc/) | [Concluído](pendencias/ocr-baruc-duas-edicoes.md) |
 | Ezequiel | [Concluído](pendencias/ocr-ezequiel-duas-edicoes.md) | [Concluído](pendencias/ocr-ezequiel-duas-edicoes.md) |
-| Daniel | [2–11, 13–14](pendencias/ocr-daniel-duas-edicoes.md) | [2–11, 13–14](pendencias/ocr-daniel-duas-edicoes.md) |
+| Daniel | [Concluído](pendencias/ocr-daniel-duas-edicoes.md) | [Concluído](pendencias/ocr-daniel-duas-edicoes.md) |
 | Oseias | [1–14](pendencias/ocr-oseias-duas-edicoes.md) | [1–14](pendencias/ocr-oseias-duas-edicoes.md) |
 | Joel | [Concluído](conferencias/1950/joel/) | [Concluído](pendencias/ocr-joel-duas-edicoes.md) |
 | Amós | [1–9](pendencias/ocr-amos-duas-edicoes.md) | [1–9](pendencias/ocr-amos-duas-edicoes.md) |

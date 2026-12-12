@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-16.pdf",
+      "paginas": [
+        43,
+        58
+      ],
+      "sha256": "969a20bff96798ad67e5ebb1cae207bc9ca283c0da419fa10780a40021cea149"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "NO segundo anno do Reinado"
+  },
+  "ultimo": {
+    "versiculo": 49,
+    "trecho": "estava ás portas do Rei."
+  },
+  "recorte_sha256": "6171ca09db28b4c9fd0116cf26f4ad8217afe2f24c06bf031bedc0df287963f3",
+  "observacao": "Páginas impressas 9–24. As notas (e), (i), (k) e (l) passam, respectivamente, pelas páginas físicas 47–48, 53–54, 55–56 e 56–57. A nota (n) termina fora do recorte, no início do rodapé da página física 59 (impressa 25) do tomo XVI, até a assinatura Pereira antes de (a) de Dn 3. intell[i]gencia na nota (c), com foto e letra conjectural no cartão original-daniel-2-nota-c. senten[t]ia na nota (c), com foto e letra conjectural no cartão original-daniel-2-nota-c. sabed[o]ria no v. 21, com foto e letra conjectural no cartão original-daniel-2-21. ficá[r]ão no v. 35, com foto e letra conjectural no cartão original-daniel-2-35. muit[o]s no v. 48, com foto e letra conjectural no cartão original-daniel-2-48. Magistrad[o]s no v. 48, com foto e letra conjectural no cartão original-daniel-2-48.",
+  "ocr_sha256": "8dc88648dc53d60b7ef14ec4e4d1f42382a50988319611033173fcf6ee82a5f0"
+}

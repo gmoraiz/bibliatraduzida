@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-16.pdf",
+      "paginas": [
+        200,
+        210
+      ],
+      "sha256": "969a20bff96798ad67e5ebb1cae207bc9ca283c0da419fa10780a40021cea149"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "(a) DAniel pois comia á meza"
+  },
+  "ultimo": {
+    "versiculo": 42,
+    "trecho": "livrou a Daniel do lago dos leões."
+  },
+  "recorte_sha256": "431a0980c4e9761541a49ca241972bd21ae21dd22c01455cca63a31e7858b6d9",
+  "observacao": "Páginas impressas 166–176. A página inicial encerra Dn 13 e a nota (o). A nota (a) continua na página 201. A página 210 contém o v. 42, a nota (h) e o fecho «Fim do Livro de Daniel.» Os vv. 1, 3, 8, 13, 19, 23, 27 e 35 atravessam páginas. A nota (a) termina na p. 167. A nota (e), p. 172, tem uma vogal parcialmente apagada em «arrebent[á]ra», com fotografia e sugestão. Conferidos os oito rodapés, as vírgulas finais dos vv. 11 e 16 e o colofão após o v. 42.",
+  "ocr_sha256": "f6109f43b9aabec10af25135eddda4cb988326c6189c1b087ece0227e4f5caf7"
+}

@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-16.pdf",
+      "paginas": [
+        137,
+        151
+      ],
+      "sha256": "969a20bff96798ad67e5ebb1cae207bc9ca283c0da419fa10780a40021cea149"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "(a) NO anno primeiro de Dario"
+  },
+  "ultimo": {
+    "versiculo": 27,
+    "trecho": "a consummação e até o fim."
+  },
+  "recorte_sha256": "b4a5b2c10715d8291c4208a9699f12f53ec314fd90fad5b5af568b255ff5a9ab",
+  "observacao": "Tomo XVI, páginas impressas 103–117. A página 137 inclui o fim de Dn 8. O v. 27 termina no alto de 151, antes de Dn 10. O rodapé de Dn 9 termina na mesma página antes da nota (a) de Dn 10. Retirada a página 152, exclusiva de Dn 10. Leituras conjecturais com fotografias em Dn 9,25, nota (i): «reedifica[r]em Jerusalem», «dos Ju[d]eos fizerão», «Nascimento de Jesu Christo Fi[l]ho», «Filho de Ma[r]ia Virgem, he», «Christo Fi[l]ho de Maria:», «id[ad]e morreo», «fez ce[s]sar», «foi sacrific[i]o de Deos». Ver original-daniel-9-25-nota-i. Leituras conjecturais com fotografias em Dn 9,27, nota (m): «n[o]vo Testamento», «pr[e]g[a]ção». Ver original-daniel-9-27-nota-m. As notas (a), (d), (h), (i), (l) e (n) atravessam as páginas físicas 137–138, 140–141, 144–145, 145–149, 149–150 e 150–151.",
+  "ocr_sha256": "c8fae5c2709ec16b77368a78e5b1d554fb6aa06b2ff5f8b464f347c02ff964d7"
+}

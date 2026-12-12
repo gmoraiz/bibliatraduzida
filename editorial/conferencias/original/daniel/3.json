@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-16.pdf",
+      "paginas": [
+        59,
+        81
+      ],
+      "sha256": "969a20bff96798ad67e5ebb1cae207bc9ca283c0da419fa10780a40021cea149"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "(a) FEz o Rei Nabucodonosor"
+  },
+  "ultimo": {
+    "versiculo": 100,
+    "trecho": "se estende de géração, em géração."
+  },
+  "recorte_sha256": "8449c0977aa9f696cf3a39b31ca818e82479d8663468586f7f7f956bd983fc5f",
+  "observacao": "Páginas impressas 25–47. A página 59 traz o fim da nota (n) de Dn 2. A página 81 é compartilhada com Dn 4. Excluída a página 82, já de Dn 4. A altura em Dn 3,1 é «sessenta covados», enquanto em 1950 se lê «setenta côvados». A nota (**) termina na página 77, a (k) na 78 e a (l) na 79. Na nota (i) lê-se «ou ambem». tod[o]s no v. 76, com foto e letra conjectural no cartão original-daniel-3-76. louvai-[o] no v. 84, com foto e letra conjectural no cartão original-daniel-3-84. Ig[r]eja na nota (**), com foto e letra conjectural no cartão original-daniel-3-nota-asteriscos.",
+  "ocr_sha256": "87ec815d8b2285131f06170da853d60bd26b3c43bcbf6f82cf9fabbf5999439b"
+}

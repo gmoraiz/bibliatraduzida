@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-16.pdf",
+      "paginas": [
+        114,
+        126
+      ],
+      "sha256": "969a20bff96798ad67e5ebb1cae207bc9ca283c0da419fa10780a40021cea149"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "(a) NO primeiro anno de Baltasar"
+  },
+  "ultimo": {
+    "versiculo": 28,
+    "trecho": "estes pensamentos no meu coração."
+  },
+  "recorte_sha256": "326aae65aa3252d883c1706682bb11365f10251bfc926076e55dd71a519d78a2",
+  "observacao": "Tomo XVI, páginas impressas 80–92. A página 114 é compartilhada com Dn 6. As notas (a), (c), (k), (n), (p) continuam nas páginas 115, 116, 118, 119, 120. A nota (t) termina na página 125 e o versículo 28 na 126. Retiradas as páginas 127 e 128, exclusivas de Dn 8. O cartão original-daniel-7-falhas reúne fotos de doze perdas de uma letra nas notas (a), (d), (h), (i) e (t), com sugestões entre colchetes.",
+  "ocr_sha256": "7a4e5216b0948f6dc0d1fe2b808a64ae93b84fa0ae38da26f746acfbf3c074f3"
+}

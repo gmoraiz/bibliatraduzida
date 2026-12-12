@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-16.pdf",
+      "paginas": [
+        127,
+        137
+      ],
+      "sha256": "969a20bff96798ad67e5ebb1cae207bc9ca283c0da419fa10780a40021cea149"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "NO terceiro anno do Reinado do Rei Baltasar"
+  },
+  "ultimo": {
+    "versiculo": 27,
+    "trecho": "que ma podesse interpretar."
+  },
+  "recorte_sha256": "b8dea7b03b080ef8b382b233ff6f1979d0d0ae1bd1deebd624b14cf3661af5a3",
+  "observacao": "Tomo XVI, páginas impressas 93–103. Repostos o sumário e o início do capítulo, nas páginas físicas 127 e 128 que estavam por engano no PDF de Dn 7. A página 137 é compartilhada com Dn 9. As notas (a), (c) e (m) continuam nas páginas 128, 129 e 134. O cartão original-daniel-8-falhas reúne fotos de doze perdas de uma letra nos versículos 5 e 25 e nas notas (b), (c), (d), (h), (i) e (k), com sugestões entre colchetes.",
+  "ocr_sha256": "e1245aa00f56adf893a312bd3714b7bd83ecd154fb1727145b4ba8cd53f2e8b9"
+}

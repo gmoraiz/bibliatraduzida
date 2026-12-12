@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-16.pdf",
+      "paginas": [
+        105,
+        114
+      ],
+      "sha256": "969a20bff96798ad67e5ebb1cae207bc9ca283c0da419fa10780a40021cea149"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "(a) FOi do agrado de Dario"
+  },
+  "ultimo": {
+    "versiculo": 28,
+    "trecho": "o Reinado de Cyro Persa."
+  },
+  "recorte_sha256": "6e4ad483683cafe18428dcb7b58985cb183d730c6cb0f9b48199c0200bbd4033",
+  "observacao": "Tomo XVI, páginas impressas 71–80. As notas (f), (g) e (i) atravessam as páginas 108–109, 110–111 e 113–114. O último versículo acaba na página 114, compartilhada com Dn 7. A nota (i) termina antes de (a) de Dn 7. Mantida a divergência «respeitão» no v. 5 e «respeito» no rodapé. O cartão original-daniel-6-falhas documenta com fotos as conjecturas in[i]migos (b), respondendo-[l]hes (v. 12), tinhã[o] (v. 24) e con[s]ta (i).",
+  "ocr_sha256": "f4eaf4b04ed165b176fb7367914ed195b83520d1f27fcf61a574863c9d3e9c58"
+}

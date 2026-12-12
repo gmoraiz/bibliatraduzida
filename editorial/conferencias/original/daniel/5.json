@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-16.pdf",
+      "paginas": [
+        95,
+        104
+      ],
+      "sha256": "969a20bff96798ad67e5ebb1cae207bc9ca283c0da419fa10780a40021cea149"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "O Rei Baltasar deo hum grande banquete"
+  },
+  "ultimo": {
+    "versiculo": 31,
+    "trecho": "sessenta e dous annos de idade."
+  },
+  "recorte_sha256": "bb5dd4af12558ea019eb4d9a9ba8d230da52753b4d30e30531cdfa30d3c1d116",
+  "observacao": "Tomo XVI, páginas impressas 61–70. Os vv. 2, 7, 21 e 25 atravessam páginas. A nota (a) passa da página 95 à 96 e a nota (g) da 103 à 104. A nota (i) termina antes do capítulo seguinte. Mantidos «e e seu» (v. 20) e «Grandee» (v. 23). A fotografia documenta cada perda na página 104. São conjecturas Bal[t]asar, assassin[a]to e Baby[l]onios (h) e Cy[r]o (i), registradas no cartão original-daniel-5-30-31.",
+  "ocr_sha256": "22dcb8ad0f0f5d83d47b20602af99620b04ef7b7c7442ee4594d306e2998b217"
+}

@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-16.pdf",
+      "paginas": [
+        151,
+        158
+      ],
+      "sha256": "969a20bff96798ad67e5ebb1cae207bc9ca283c0da419fa10780a40021cea149"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "(a) NO terceiro anno de Cyro"
+  },
+  "ultimo": {
+    "versiculo": 21,
+    "trecho": "Miguel que he o vosso Principe."
+  },
+  "recorte_sha256": "31f385f58967354a5a041e87551e67222ab80b5eb7954aa1117fab46bb594867",
+  "observacao": "Tomo XVI, páginas impressas 117–124. Restituídas as páginas 151 e 152, com título, sumário, início do v. 1 até parte do v. 6 e nota (a). A página 151 é compartilhada com Dn 9. O v. 21 e a nota (g) terminam na página 158. Leituras conjecturais com fotografias em Dn 10,3: «cumpris[s]em». Ver original-daniel-10-3. Leituras conjecturais com fotografias em Dn 10,7: «ví[r]ão». Ver original-daniel-10-7. Leituras conjecturais com fotografias em Dn 10,13, nota (d): «me[s]mo Povo», «contend[a]s», «preva[l]ecer», «desem[b]araçado». Ver original-daniel-10-13-nota-d. Leituras conjecturais com fotografias em Dn 10,16: «toc[o]u», «l[a]bios». Ver original-daniel-10-16. Leituras conjecturais com fotografias em Dn 10,20, nota (f): «Tut[e]lar». Ver original-daniel-10-20-nota-f. O rodapé (d) passa de 154 a 155, onde se lê «conservssse». O rodapé (f) passa de 157 a 158.",
+  "ocr_sha256": "3c47620afa00dc16deb89d90c2438b330ce8d55fe2ff0f4dfddc985f452dd573"
+}
