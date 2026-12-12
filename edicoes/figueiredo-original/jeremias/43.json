@@ -1,0 +1,170 @@
+{
+  "num": 43,
+  "sumario": "<em>Os Judeos accusão a Jeremias de mentiroso. Retirão-se para o Egypto contra a ordem do Senhor. Levão comsigo a Jeremias, e a Baruc. Profecia contra o Egypto.</em>",
+  "versiculos": [
+    {
+      "n": 1,
+      "texto": "E Aconteceo que tendo Jeremias acabado de fallar ao Povo todas as palavras do Senhor Deos delles, conforme o Senhor Deos delles lho havia enviado a elles, para que lhes dissesse todas estas palavras:"
+    },
+    {
+      "n": 2,
+      "texto": "fallou Azarias filho d’Osaias, e Johanan filho de Carée, e todos os homens soberbos, dizendo a Jeremias: Tu dizes mentiras: o Senhor nosso Deos não te enviou a dizer: Não entreis no Egypto para habitardes alli."
+    },
+    {
+      "n": 3,
+      "texto": "Mas Baruc filho de Nerias te incita contra nós, para nos entregar nas mãos dos Caldeos, para nos matar, e nos fazer levar a Babylonia."
+    },
+    {
+      "n": 4,
+      "texto": "E não escutou Johanan filho de Carée, e todos os Officiaes de guerra, e todo o Povo a voz do Senhor, para ficarem na Terra de Judá."
+    },
+    {
+      "n": 5,
+      "texto": "Mas Johanan filho de Carée, e todos os Officiaes de guerra tomárão a todos os restos dos de Judá, que havião voltado de todas as Nações, para onde antes havião sido dispersos, para habitarem na Terra de Judá:"
+    },
+    {
+      "n": 6,
+      "texto": "homens, e mulheres, e crianças, e as filhas do Rei, e a toda a alma que Nabuzardan General do exercito dos Caldeos tinha deixado com Godolias filho d’Ahicão filho de Safan, <sup data-nota=\"fn43_a\"><em>(a)</em></sup> e ao Profeta Jeremias, e a Baruc filho de Nerias."
+    },
+    {
+      "n": 7,
+      "texto": "E entrárão na Terra do Egypto, porque não obedecêrão á voz do Senhor: <sup data-nota=\"fn43_b\"><em>(b)</em></sup> e vierão até Tafnis."
+    },
+    {
+      "n": 8,
+      "texto": "E foi dirigida a palavra do Senhor a Jeremias em Tafnis, a qual dizia:"
+    },
+    {
+      "n": 9,
+      "texto": "Toma na tua mão pedras grandes, e esconde-as <sup data-nota=\"fn43_c\"><em>(c)</em></sup> na abobada, que está debaixo do muro de ladrilho á porta da casa de Faraó em Tafnis, á vista de homens Judeos:"
+    },
+    {
+      "n": 10,
+      "texto": "E lhes dirás: Isto diz o Senhor dos Exercitos, o Deos d’Israel: Eis-aqui estou eu que enviarei, e tomarei a Nabucodonosor Rei de Babylonia, meu servo: e porei o seu Throno sobre estas pedras que escondi, e elle estabelecerá o seu solio sobrellas."
+    },
+    {
+      "n": 11,
+      "texto": "E vindo ferirá a Terra do Egypto: os que eu destinei para a morte, entregará elle á morte: e os que para o cativeiro ao cativeiro: e os que para a espada á espada."
+    },
+    {
+      "n": 12,
+      "texto": "E fará pegar fogo nos Templos dos deoses do Egypto, e os queimará, <sup data-nota=\"fn43_d\"><em>(d)</em></sup> e levallos-ha cativos: e revestir-se-ha da Terra do Egypto, como se veste o pastor com a sua roupa: e sahirá dalli em paz."
+    },
+    {
+      "n": 13,
+      "texto": "<sup data-nota=\"fn43_e\"><em>(e)</em></sup> E quebrará as estatuas da casa do Sol, que ha na Terra do Egypto: e abrazará com o fogo os Templos dos deoses do Egypto."
+    }
+  ],
+  "notas": {
+    "fn43_a": {
+      "rotulo": "(a)",
+      "texto": "<em>E ao Profeta Jeremias.</em> Alguns são de parecer, que isto se fez por força, e por violencia, inferindo-o do verbo <em>tollens</em>; porém estendendo se igualmente a todos os que passárão ao Egypto, que pela maior parte forão não sómente sem violencia, senão por eleição propria, e capricho, devemos dizer, que Jeremias, e Baruc os acompanhárão por particular ordem, e inspiração do Senhor, para que no Egypto não lhes faltasse Doutor, e Profeta, que lhes fizesse conhecer a divina vontade, os apartasse da idolatria, e lhes désse na cara com as suas frequentes ingratidões, e rebeldias. PEREIRA."
+    },
+    "fn43_b": {
+      "rotulo": "(b)",
+      "texto": "<em>E vierão até Tafnis.</em> A qual conforme Grocio, era a mesma que a <em>Dafne de Pelusio</em>, de que faz menção Antonino no seu Itinerario, e a primeira Cidade que se offerecia aos que vinhão da Judéa: e em tempo de Jeremias era tambem a Cor[t]e dos Reis do Egypto. PEREIRA.",
+      "correcoes": [
+        {
+          "sugestao": "t",
+          "imagem": "/edicoes/figueiredo-original/jeremias/43-p303-1216.png",
+          "descricao": "O início da última linha conserva apenas dois fragmentos da consoante.",
+          "local": "Figueiredo, original, tomo XIV, p. 303, Jr 43,7, nota (b).",
+          "explicacao": "O início da última linha conserva apenas dois fragmentos da consoante. A mesma edição traz «Corte dos Reis» em Gênesis 41. A leitura proposta é conjectural.",
+          "fonte": {
+            "titulo": "Figueiredo, original, Gênesis 41",
+            "url": "/edicoes/figueiredo-original/genesis/41.json"
+          },
+          "pdf": "/edicoes/figueiredo-original/jeremias/43.pdf#page=3"
+        }
+      ]
+    },
+    "fn43_c": {
+      "rotulo": "(c)",
+      "texto": "<em>Na abobada, &c.</em> Lança o fundamento sobre que se ha de levantar o Palacio, em que Nabucodonosor ha de fixar o seu throno: O Hebreo: <em>E cobre-as de barro no forno do ladrilho, que está na porta</em>, perto, ou em fr[e]nte da porta <em>da casa de Parhoh</em>; querendo dar com isto a entender aos Judeos que serião entregues nas mãos de Nabucodonosor pelos mesmos meios, de que então se valião para [f]ugir delle. PEREIRA.",
+      "correcoes": [
+        {
+          "sugestao": "e",
+          "imagem": "/edicoes/figueiredo-original/jeremias/43-p304-1061.png",
+          "descricao": "Da vogal entre «r» e «n» restam dois fragmentos curvos.",
+          "local": "Figueiredo, original, tomo XIV, p. 304, Jr 43,9, nota (c).",
+          "explicacao": "Da vogal entre «r» e «n» restam dois fragmentos curvos. O Salmo 38 traz a locução «em frente». A leitura proposta é conjectural.",
+          "fonte": {
+            "titulo": "Figueiredo, original, Salmos 38",
+            "url": "/edicoes/figueiredo-original/salmos/38.json"
+          },
+          "pdf": "/edicoes/figueiredo-original/jeremias/43.pdf#page=4"
+        },
+        {
+          "sugestao": "f",
+          "imagem": "/edicoes/figueiredo-original/jeremias/43-p304-1189.png",
+          "descricao": "Falta a curva superior da primeira letra depois de «para».",
+          "local": "Figueiredo, original, tomo XIV, p. 304, Jr 43,9, nota (c).",
+          "explicacao": "Falta a curva superior da primeira letra depois de «para». A expressão «para fugir» ocorre em Jó 27. A leitura proposta é conjectural.",
+          "fonte": {
+            "titulo": "Figueiredo, original, Jó 27",
+            "url": "/edicoes/figueiredo-original/jo/27.json"
+          },
+          "pdf": "/edicoes/figueiredo-original/jeremias/43.pdf#page=4"
+        }
+      ]
+    },
+    "fn43_d": {
+      "rotulo": "(d)",
+      "texto": "<em>E levallos-ha cativos.</em> A esses deoses: ou tambem aos Egypcios, que implicitamente se contém na palavra Egypto, que precedeo. MENOQUIO."
+    },
+    "fn43_e": {
+      "rotulo": "(e)",
+      "texto": "<em>E quebrará as estatuas da casa do Sol.</em> Os Seten[t]a por <em>Estatuas</em> pozerão <em>Columnas</em>: e pelo nome de <em>Columnas</em> quizerão sem dúvida significar os famo[s]os Obelis[c]o[s], ou decantadas Pyramides, que no Templo do Sol tinha erigido o Rei Feron, successor de Sesostris, as quaes tinhão cem covados de altura, e oito em quadro de alto. PEREIRA.",
+      "correcoes": [
+        {
+          "sugestao": "t",
+          "imagem": "/edicoes/figueiredo-original/jeremias/43-p305-1045.png",
+          "descricao": "Só ficou a parte superior da haste antes da última vogal.",
+          "local": "Figueiredo, original, tomo XIV, p. 305, Jr 43,13, nota (e).",
+          "explicacao": "Só ficou a parte superior da haste antes da última vogal. A nota (3) de 1950 menciona os Setenta na mesma passagem. A leitura proposta é conjectural.",
+          "fonte": {
+            "titulo": "Figueiredo, 1950, vol. VII, p. 366, Jr 43",
+            "url": "/edicoes/figueiredo/jeremias/43.pdf#page=3"
+          },
+          "pdf": "/edicoes/figueiredo-original/jeremias/43.pdf#page=5"
+        },
+        {
+          "sugestao": "s",
+          "imagem": "/edicoes/figueiredo-original/jeremias/43-p305-1109.png",
+          "descricao": "O traço entre as vogais perdeu a curva superior.",
+          "local": "Figueiredo, original, tomo XIV, p. 305, Jr 43,13, nota (e).",
+          "explicacao": "O traço entre as vogais perdeu a curva superior. A nota (3) de 1950 traz «os famosos obeliscos». A leitura proposta é conjectural.",
+          "fonte": {
+            "titulo": "Figueiredo, 1950, vol. VII, p. 366, Jr 43",
+            "url": "/edicoes/figueiredo/jeremias/43.pdf#page=3"
+          },
+          "pdf": "/edicoes/figueiredo-original/jeremias/43.pdf#page=5"
+        },
+        {
+          "sugestao": "c",
+          "imagem": "/edicoes/figueiredo-original/jeremias/43-p305-1109.png",
+          "descricao": "Da letra depois do «s» longo sobrevive apenas a ponta inferior.",
+          "local": "Figueiredo, original, tomo XIV, p. 305, Jr 43,13, nota (e).",
+          "explicacao": "Da letra depois do «s» longo sobrevive apenas a ponta inferior. A nota (3) de 1950 traz «os famosos obeliscos». A leitura proposta é conjectural.",
+          "fonte": {
+            "titulo": "Figueiredo, 1950, vol. VII, p. 366, Jr 43",
+            "url": "/edicoes/figueiredo/jeremias/43.pdf#page=3"
+          },
+          "pdf": "/edicoes/figueiredo-original/jeremias/43.pdf#page=5"
+        },
+        {
+          "sugestao": "s",
+          "imagem": "/edicoes/figueiredo-original/jeremias/43-p305-1109.png",
+          "descricao": "A consoante antes da vírgula perdeu os traços à esquerda.",
+          "local": "Figueiredo, original, tomo XIV, p. 305, Jr 43,13, nota (e).",
+          "explicacao": "A consoante antes da vírgula perdeu os traços à esquerda. O plural «obeliscos» aparece na nota (3) de 1950, no mesmo contexto. A leitura proposta é conjectural.",
+          "fonte": {
+            "titulo": "Figueiredo, 1950, vol. VII, p. 366, Jr 43",
+            "url": "/edicoes/figueiredo/jeremias/43.pdf#page=3"
+          },
+          "pdf": "/edicoes/figueiredo-original/jeremias/43.pdf#page=5"
+        }
+      ]
+    }
+  }
+}
