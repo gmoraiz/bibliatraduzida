@@ -13,7 +13,7 @@
 
 ## Transcrição e segunda leitura
 
-A introdução de 1950 e a prefação da original constam dos respectivos índices. A tabela indica as páginas físicas dos capítulos com sumário, versículos e rodapés cotejados nas duas edições.
+A introdução de 1950 e a prefação da original constam dos respectivos índices. Em 1950 foram cotejados 243 versículos e 71 rodapés. Na original foram cotejados 112 versículos e 62 rodapés. Os intervalos indicam páginas físicas. O travessão indica transcrição pendente.
 
 | Capítulo | Versículos por edição | 1950 | Notas | Original | Notas |
 | --- | ---: | --- | ---: | --- | ---: |
@@ -23,15 +23,22 @@ A introdução de 1950 e a prefação da original constam dos respectivos índic
 | 4 | 17 | [61–67](../conferencias/1950/ezequiel/4.json) | 9 | [50–60](../conferencias/original/ezequiel/4.json) | 18 |
 | 5 | 17 | [67–70](../conferencias/1950/ezequiel/5.json) | 4 | [60–66](../conferencias/original/ezequiel/5.json) | 8 |
 | 6 | 14 | [70–72](../conferencias/1950/ezequiel/6.json) | 3 | [67–71](../conferencias/original/ezequiel/6.json) | 3 |
-| Total | 112 | | 39 | | 62 |
+| 7 | 27 | [73–76](../conferencias/1950/ezequiel/7.json) | 6 | — | — |
+| 8 | 18 | [76–80](../conferencias/1950/ezequiel/8.json) | 7 | — | — |
+| 9 | 11 | [80–83](../conferencias/1950/ezequiel/9.json) | 5 | — | — |
+| 10 | 22 | [83–86](../conferencias/1950/ezequiel/10.json) | 6 | — | — |
+| 11 | 25 | [86–88](../conferencias/1950/ezequiel/11.json) | 2 | — | — |
+| 12 | 28 | [89–92](../conferencias/1950/ezequiel/12.json) | 6 | — | — |
 
 Em Ez 3,20, [1950](../../edicoes/figueiredo/ezequiel/3.pdf#page=3) traz «porque tu lho advertiste» e a [original](../../edicoes/figueiredo-original/ezequiel/3.pdf#page=6) traz «porque tu lho não advertiste». Preservou-se a redação de cada exemplar.
 
 Em Ez 4,5, a nota (5) de 1950 ocupa as páginas 63–65. A nota (h) da original estende-se pelas páginas 52–56 e termina com a discussão das variantes de contagem dos dias. Em Ez 5,1 da original, a chamada (a) abre o rodapé com o pequeno traço ao lado da letra (a-).
 
+Em 1950 a nota (5) de Ez 7 termina na página 76, a nota (5) de Ez 8 na 79, a nota (4) de Ez 9 na 82 e a nota (5) de Ez 10 na 85. Em [Ez 8,4](1950-ezequiel-8-4-mancha.md), a mancha junto a «aparecia» não impede a leitura. Em [Ez 12](../../edicoes/figueiredo/ezequiel/12.pdf) conservaram-se «como lemas» na nota (3), «para mimi» no v. 7 e «na minha massa» no v. 13.
+
 ## Leituras conjecturais nos capítulos
 
-As 101 chamadas impressas e as 15 letras entre colchetes foram abertas na leitura individual e na comparação. Cada cartão inclui uma fotografia e a passagem de apoio.
+As 133 chamadas impressas e as 19 letras entre colchetes foram abertas na leitura individual e na comparação. Para Ez 1–6, a comparação reuniu as duas edições portuguesas. Para Ez 7–12, abriu-se a edição de 1950 ao lado da Vulgata. Cada cartão inclui uma fotografia e a passagem de apoio.
 
 | Capítulo | 1950 | Original |
 | --- | --- | --- |
@@ -40,9 +47,13 @@ As 101 chamadas impressas e as 15 letras entre colchetes foram abertas na leitur
 | 4 | [4,3 (3)](1950-ezequiel-4-3-nota-3.md) · [4,9](1950-ezequiel-4-9.md) | [4,5 (h)](original-ezequiel-4-5-nota-h.md) · [4,9 (o)](original-ezequiel-4-9-nota-o.md) |
 | 5 | [5,13](1950-ezequiel-5-13.md) · [5,13 (4)](1950-ezequiel-5-13-nota-4.md) · [5,14](1950-ezequiel-5-14.md) | [5,5 (f)](original-ezequiel-5-5-nota-f.md) · [5,12](original-ezequiel-5-12.md) |
 | 6 | — | [6,2 (a)](original-ezequiel-6-2-nota-a.md) · [6,10](original-ezequiel-6-10.md) |
+| 8 | [8,3](1950-ezequiel-8-3.md) | — |
+| 9 | [9,4 (4)](1950-ezequiel-9-4-nota-4.md) | — |
+| 10 | [10,17](1950-ezequiel-10-17.md) | — |
+| 12 | [12,16](1950-ezequiel-12-16.md) | — |
 
 ## Retomada
 
-Faltam as transcrições de Ez 7–48 nas duas edições. Para cada capítulo N, consultar a ficha com `python scripts/conferencia.py recorte 1950 ezequiel N`, cotejar o texto e registrar a segunda leitura. Verificar `python scripts/conferencia.py ocr 1950 ezequiel N` antes de conferir o recorte antigo da original no tomo XV. Registrar as páginas e validar o recorte da original antes de transcrevê-la.
+Faltam as transcrições de Ez 13–48 em 1950 e Ez 7–48 na original. Para cada capítulo N, consultar a ficha com `python scripts/conferencia.py recorte 1950 ezequiel N`, cotejar o texto e registrar a segunda leitura. Verificar `python scripts/conferencia.py ocr 1950 ezequiel N` antes de conferir o recorte antigo da original no tomo XV. Registrar as páginas e validar o recorte da original antes de transcrevê-la.
 
 Validar com `python scripts/conferir_ocr.py 1950 ezequiel` e `python scripts/conferir_ocr.py original ezequiel`. [Rotina editorial](../../AGENTS.md) · [Ficha de conferência](../conferencias/README.md)
