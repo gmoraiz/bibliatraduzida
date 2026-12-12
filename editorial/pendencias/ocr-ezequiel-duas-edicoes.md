@@ -13,7 +13,7 @@
 
 ## Transcrição e segunda leitura
 
-A introdução de 1950 e a prefação da original constam dos respectivos índices. Em Ez 1–12 foram cotejados 243 versículos por edição, com 71 rodapés em 1950 e 114 na original. Os intervalos indicam páginas físicas.
+A introdução de 1950 e a prefação da original constam dos respectivos índices. Em 1950 foram cotejados 416 versículos e 116 rodapés de Ez 1–18. Na original foram cotejados 243 versículos e 114 rodapés de Ez 1–12. Os intervalos indicam páginas físicas. O travessão indica transcrição pendente.
 
 | Capítulo | Versículos por edição | 1950 | Notas | Original | Notas |
 | --- | ---: | --- | ---: | --- | ---: |
@@ -29,6 +29,12 @@ A introdução de 1950 e a prefação da original constam dos respectivos índic
 | 10 | 22 | [83–86](../conferencias/1950/ezequiel/10.json) | 6 | [88–94](../conferencias/original/ezequiel/10.json) | 9 |
 | 11 | 25 | [86–88](../conferencias/1950/ezequiel/11.json) | 2 | [94–100](../conferencias/original/ezequiel/11.json) | 8 |
 | 12 | 28 | [89–92](../conferencias/1950/ezequiel/12.json) | 6 | [101–107](../conferencias/original/ezequiel/12.json) | 11 |
+| 13 | 23 | [92–95](../conferencias/1950/ezequiel/13.json) | 2 | — | — |
+| 14 | 23 | [95–99](../conferencias/1950/ezequiel/14.json) | 5 | — | — |
+| 15 | 8 | [99–100](../conferencias/1950/ezequiel/15.json) | 3 | — | — |
+| 16 | 63 | [101–112](../conferencias/1950/ezequiel/16.json) | 22 | — | — |
+| 17 | 24 | [112–117](../conferencias/1950/ezequiel/17.json) | 8 | — | — |
+| 18 | 32 | [117–121](../conferencias/1950/ezequiel/18.json) | 5 | — | — |
 
 Em Ez 3,20, [1950](../../edicoes/figueiredo/ezequiel/3.pdf#page=3) traz «porque tu lho advertiste» e a [original](../../edicoes/figueiredo-original/ezequiel/3.pdf#page=6) traz «porque tu lho não advertiste». Preservou-se a redação de cada exemplar.
 
@@ -40,9 +46,11 @@ Na nota sobre o sexto ano de Ez 8,1, [1950](../../edicoes/figueiredo/ezequiel/8.
 
 Em Ez 11,15 da original, a nota (e) começa na página 97 e termina na 98. A nota (f) do v. 16 passa da página 98 à 99. A [foto de Ez 11,24](original-ezequiel-11-24-sinal.md) documenta o sinal em «restitu?o». Em [Ez 12](../../edicoes/figueiredo-original/ezequiel/12.pdf#page=2), as três chamadas do v. 6 correspondem aos três comentários que 1950 reúne no rodapé (4). O v. 7 traz «para mim» e o v. 13 «na minha nassa». As notas (l) e (m) terminam nas páginas 106 e 107.
 
+Em [Ez 16,26](../../edicoes/figueiredo/ezequiel/16.pdf#page=5), o rodapé (8) explica a mudança de expressões da tradução e cita Voltaire em francês. A página 107 tem cortes horizontais nos vv. 34–38. A [página 112](../../edicoes/figueiredo/ezequiel/17.pdf#page=1) reúne os últimos três rodapés de Ez 16 e o começo da nota (1) do sumário de Ez 17. Na página 113 a segunda letra de [«A[f]res»](1950-ezequiel-17-3-nota-2.md) também pode parecer um i. A nota (4) de [Ez 18,20](../../edicoes/figueiredo/ezequiel/18.pdf#page=3) continua na página 120.
+
 ## Leituras conjecturais nos capítulos
 
-Na leitura individual e na comparação entre as duas edições portuguesas, foram abertas as 185 chamadas impressas e as fotografias dos 71 trechos entre colchetes, 9 em 1950 e 62 na original. Cada cartão identifica as leituras propostas e as passagens de apoio.
+Na leitura individual e na comparação, foram abertas as 230 chamadas impressas e as fotografias dos 88 trechos entre colchetes, 26 em 1950 e 62 na original. Em Ez 1–12 o teste de comparação usou as duas edições portuguesas. Em Ez 13–18 usou 1950 e a Vulgata. Cada cartão identifica as leituras propostas e as passagens de apoio.
 
 | Capítulo | 1950 | Original |
 | --- | --- | --- |
@@ -57,9 +65,14 @@ Na leitura individual e na comparação entre as duas edições portuguesas, for
 | 10 | [10,17](1950-ezequiel-10-17.md) | [10,7 (c)](original-ezequiel-10-7-nota-c.md) · [10,12 (e)](original-ezequiel-10-12-nota-e.md) · [10,13 (g)](original-ezequiel-10-13-nota-g.md) |
 | 11 | — | [11,12 (b)](original-ezequiel-11-12-nota-b.md) · [11,15 (c)](original-ezequiel-11-15-nota-c.md) · [11,16 (f)](original-ezequiel-11-16-nota-f.md) · [11,21 (g)](original-ezequiel-11-21-nota-g.md) · [11,22](original-ezequiel-11-22.md) · [11,25 (h)](original-ezequiel-11-25-nota-h.md) |
 | 12 | [12,16](1950-ezequiel-12-16.md) | [12,6 (d)](original-ezequiel-12-6-nota-d.md) · [12,11 (h)](original-ezequiel-12-11-nota-h.md) · [12,13 (i)](original-ezequiel-12-13-nota-i.md) · [12,18 (l)](original-ezequiel-12-18-nota-l.md) |
+| 13 | [13,13](1950-ezequiel-13-13.md) | — |
+| 14 | [14,3 (1)](1950-ezequiel-14-3-nota-1.md) · [14,17](1950-ezequiel-14-17.md) | — |
+| 16 | [16,17 (6)](1950-ezequiel-16-17-nota-6.md) · [16,24](1950-ezequiel-16-24.md) · [16,26 (8)](1950-ezequiel-16-26-nota-8.md) · [16,41](1950-ezequiel-16-41.md) · [16,46 (15)](1950-ezequiel-16-46-nota-15.md) · [16,53 (17)](1950-ezequiel-16-53-nota-17.md) · [16,63](1950-ezequiel-16-63.md) | — |
+| 17 | [17,3](1950-ezequiel-17-3.md) · [17,3 (2)](1950-ezequiel-17-3-nota-2.md) | — |
+| 18 | [18,27](1950-ezequiel-18-27.md) · [18,29](1950-ezequiel-18-29.md) | — |
 
 ## Retomada
 
-Faltam as transcrições de Ez 13–48 nas duas edições. Os fac-símiles da original desse intervalo ainda aguardam conferência. Para cada capítulo N, consultar a ficha com `python scripts/conferencia.py recorte 1950 ezequiel N`, cotejar o texto e registrar a segunda leitura. Verificar `python scripts/conferencia.py ocr 1950 ezequiel N` antes de conferir o recorte antigo da original no tomo XV. Registrar as páginas e validar o recorte da original antes de transcrevê-la.
+Faltam as transcrições de Ez 19–48 em 1950 e Ez 13–48 na original. Os fac-símiles da original desse intervalo ainda aguardam conferência. Para cada capítulo N, consultar a ficha com `python scripts/conferencia.py recorte 1950 ezequiel N`, cotejar o texto e registrar a segunda leitura. Verificar `python scripts/conferencia.py ocr 1950 ezequiel N` antes de conferir o recorte antigo da original no tomo XV. Registrar as páginas e validar o recorte da original antes de transcrevê-la.
 
 Validar com `python scripts/conferir_ocr.py 1950 ezequiel` e `python scripts/conferir_ocr.py original ezequiel`. [Rotina editorial](../../AGENTS.md) · [Ficha de conferência](../conferencias/README.md)

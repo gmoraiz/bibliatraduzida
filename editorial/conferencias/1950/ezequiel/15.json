@@ -18,5 +18,6 @@
     "trecho": "diz o Senhor Deus. (3)"
   },
   "recorte_sha256": "902b3bfed20e6e600310bd3ac06afdbadd5c9351b3c1a963a5e272cf7992dcff",
-  "observacao": "Recorte corrigido para terminar na página 100. Página 99 compartilhada com Ez 14. A nota (3) termina na página 100. Ez 16 começa no alto da página 101."
+  "observacao": "Recorte corrigido para terminar na página 100. Página 99 compartilhada com Ez 14. A nota (3) termina na página 100. Ez 16 começa no alto da página 101. A nota (1) é do v. 2 na página 99. Na página 100, o v. 8 começa em minúscula e continua a frase do v. 7 após a chamada (2).",
+  "ocr_sha256": "3b5ac512a8505f4a56f85e0ad6f1eb094907aabad982a135c1e66818ca74611a"
 }
