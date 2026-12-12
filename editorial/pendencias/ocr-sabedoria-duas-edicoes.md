@@ -8,7 +8,7 @@
 ## Figueiredo
 
 - **1950, volume VI.** [Recortes 1–19](../conferencias/1950/sabedoria/) conferidos nas páginas físicas 123–181. A nota (9) de 17,20 continua na página 173, no início do rodapé do capítulo 18. [Introdução e capítulos 1–6](../../edicoes/figueiredo/sabedoria/) cotejados em duas leituras nas páginas 119–137, com 131 versículos e 15 chamadas. Falta o OCR conferido de 7–19.
-- **Original, tomo XII.** [Prefação e capítulo 1](../../edicoes/figueiredo-original/sabedoria/) cotejados nas páginas físicas 23–32, impressas 1–10. O capítulo tem 16 versículos e 17 chamadas. [Recortes 1–6](../conferencias/original/sabedoria/) conferidos. Repostas as páginas 27–28 no início de 1, a página 40 ao fim de 2 e a página 45 ao fim de 3. Faltam as transcrições de 2–19 e a conferência dos recortes 7–19 após validar o OCR correspondente de 1950.
+- **Original, tomo XII.** [Prefação e capítulos 1–3](../../edicoes/figueiredo-original/sabedoria/) cotejados nas páginas físicas 23–45, impressas 1–23. Os capítulos têm 60 versículos e 47 chamadas. [Recortes 1–6](../conferencias/original/sabedoria/) conferidos. Repostas as páginas 27–28 no início de 1, a página 40 ao fim de 2 e a página 45 ao fim de 3. Faltam as transcrições de 4–19 e a conferência dos recortes 7–19 após validar o OCR correspondente de 1950.
 
 ## Revisão do Wikisource
 

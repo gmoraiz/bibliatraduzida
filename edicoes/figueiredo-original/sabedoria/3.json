@@ -1,0 +1,128 @@
+{
+  "num": 3,
+  "sumario": "<em>Felicidade dos justos, e desgraça dos máos depois da morte. Premio da Castidade. Consequencias funestas do adulterio.</em>",
+  "versiculos": [
+    {
+      "n": 1,
+      "texto": "Mas as almas dos justos estão na mão de Deos, e não as tocará o tormento <sup data-nota=\"fn3_a\"><em>(a)</em></sup> da morte."
+    },
+    {
+      "n": 2,
+      "texto": "Pareceo aos olhos dos insensatos que morrião: e o seu transito foi reputado por afflicção;"
+    },
+    {
+      "n": 3,
+      "texto": "e a jornada, que fazem, separando-se de nós, <sup data-nota=\"fn3_b\"><em>(b)</em></sup> exterminio: mas elles estão em paz."
+    },
+    {
+      "n": 4,
+      "texto": "E se elles soffrérão tormentos diante dos homens, a sua esperança está cheia d’immortalidade."
+    },
+    {
+      "n": 5,
+      "texto": "Vexados em poucas cousas, em muitas lhes será bem retribuido: porque Deos os tentou, e os achou dignos de si."
+    },
+    {
+      "n": 6,
+      "texto": "Elle os provou como ouro na fornalha, e os recebeo como huma hostia d’holocausto, <sup data-nota=\"fn3_c\"><em>(c)</em></sup> e a seu tempo haverá delles consideração."
+    },
+    {
+      "n": 7,
+      "texto": "<sup data-nota=\"fn3_d\"><em>(d)</em></sup> Os justos resplandecerão, e como faiscas por hum canaveal discorrerão."
+    },
+    {
+      "n": 8,
+      "texto": "Elles julgarão as nações, e dominarão os póvos, <sup data-nota=\"fn3_e\"><em>(e)</em></sup> e seu Senhor reinará para sempre."
+    },
+    {
+      "n": 9,
+      "texto": "Aquelles, que confião nelle, terão intelligencia da verdade: e os que lhe são fiéis no seu amor, descançarão unidos a elle: <sup data-nota=\"fn3_f\"><em>(f)</em></sup> porque o dom, e a paz he para os seus escolhidos."
+    },
+    {
+      "n": 10,
+      "texto": "Mas os impios terão o castigo á proporção do que pensárão: <sup data-nota=\"fn3_g\"><em>(g)</em></sup> os que não fizerão caso do justo, e se apartárão do Senhor."
+    },
+    {
+      "n": 11,
+      "texto": "Porque desgraçado he o que rejeita a sabedoria, e a instrucção: e a esperança delles he vã, e os trabalhos sem fructo, e inuteis as suas obras."
+    },
+    {
+      "n": 12,
+      "texto": "As suas mulheres são insensatas, e os seus filhos perversissimos."
+    },
+    {
+      "n": 13,
+      "texto": "<sup data-nota=\"fn3_h\"><em>(h)</em></sup> Maldita a raça delles, porque feliz he a esteril: e a incontaminada, que não conheceo thálamo com delicto, terá o seu fructo, quando se attender ás almas santas:"
+    },
+    {
+      "n": 14,
+      "texto": "e o eunuco, que não obrou iniquidade por suas mãos, nem forjou pensamentos perversissimos contra Deos: porque lhe será dado hum dom escolhido de fé, <sup data-nota=\"fn3_i\"><em>(i)</em></sup> e huma sorte mui agradavel no Templo de Deos."
+    },
+    {
+      "n": 15,
+      "texto": "Porque o fructo dos bons trabalhos he glorioso, e a raiz da sabedoria he tal que se não secca."
+    },
+    {
+      "n": 16,
+      "texto": "Porém os filhos dos adulteros <sup data-nota=\"fn3_l\"><em>(l)</em></sup> serão por acabar, e a linhagem do thálamo iniquo será exterminada."
+    },
+    {
+      "n": 17,
+      "texto": "E ainda quando forem de larga vida, serão reputados como cousa de nenhuma entidade, e a sua ultima velhice será sem honra."
+    },
+    {
+      "n": 18,
+      "texto": "E se mais depressa morrerem, não terão esperança, <sup data-nota=\"fn3_m\"><em>(m)</em></sup> nem palavras de consolação no dia do reconhecimento."
+    },
+    {
+      "n": 19,
+      "texto": "Porque os fins da descendencia iniqua são crueis."
+    }
+  ],
+  "notas": {
+    "fn3_a": {
+      "rotulo": "<em>(a) Da morte.</em>",
+      "texto": "Eterna. Pereira."
+    },
+    "fn3_b": {
+      "rotulo": "<em>(b) Exterminio.</em>",
+      "texto": "O Grego diz <em>quebra</em>, ou <em>esmigalhadura</em>, tomada a translação dos vasos de barro, que huma vez despedaçados, por nenhum modo se podem soldar. Menoquio."
+    },
+    "fn3_c": {
+      "rotulo": "<em>(c) E a seu tempo haverá delles consideração.</em>",
+      "texto": "Isto he, olhará Deos por elles, dando aos Martyres a recompensa dos tormentos, a que se sacrificárão; e aos justos a das tribulações, que padecêrão. Pereira."
+    },
+    "fn3_d": {
+      "rotulo": "<em>(d) Os justos resplandecerão, &amp;c.</em>",
+      "texto": "Deste lugar se provão os dotes da claridade, e agilidade dos bemaventurados. Pereira."
+    },
+    "fn3_e": {
+      "rotulo": "<em>(e) E seu Senhor reinará para sempre.</em>",
+      "texto": "E elles reinarão com o Senhor. Menoquio."
+    },
+    "fn3_f": {
+      "rotulo": "<em>(f) Porque o dom, e a paz, &amp;c.</em>",
+      "texto": "O Grego diz: <em>Porque a graça e a misericordia, &amp;c.</em> Pereira."
+    },
+    "fn3_g": {
+      "rotulo": "<em>(g) Os que não fizerão caso do justo.</em>",
+      "texto": "Isto he, do que era justo, da justiça. Pereira."
+    },
+    "fn3_h": {
+      "rotulo": "<em>(h) Maldita a raça, &amp;c.</em>",
+      "texto": "Como entre os Hebreos era opprobrio a esterilidade, por isso aqui se vem a dizer, que melhor he ser esteril sem mancha de culpa, do que ter filhos de adulterio contra a lei de Deos. Pereira."
+    },
+    "fn3_i": {
+      "rotulo": "<em>(i) E huma sorte, &amp;c.</em>",
+      "texto": "Destes eunucos falla São Mattheus no Cap. XIX. 12. Aos que o são em espirito dar se-ha hum estupendo premio pela fiel observancia da lei, e huma entrada gloriosa no templo da celestial Jerusalem, do qual nunca já mais serão excluidos, como os que o erão no corpo, que estavão pela lei do Deuteronomio Cap. XXIII. 1. separados da corporação do povo Israelitico, e do serviço do templo, a que parece alludir. Confira-se o Apocalypse Cap. III. 12. Pereira."
+    },
+    "fn3_l": {
+      "rotulo": "<em>(l) Serão por acabar.</em>",
+      "texto": "Ou, <em>não chegarão ao estado de perfeição.</em> He como me pareceo que se traduzia bem á letra o que diz a Vulgata: <em>in inconsummatione erunt</em>: onde o Grego tem: <em>inconsummati</em>. No que o Sabio quer dizer, que os taes filhos serão como hum aborto, impuros, e imperfeitos. Os Francezes com tudo vertem assim: <em>Mais les enfans des adulteres n’auront point une vie heureuse.</em> Pereira."
+    },
+    "fn3_m": {
+      "rotulo": "<em>(m) Nem palavras de consolação, &amp;c.</em>",
+      "texto": "Onde a Vulgata diz: <em>nec in die agnitionis allocutionem</em>, tem o Grego: <em>nec in die agnitionis consolationem.</em> Já se vê que o <em>dia do reconhecimento</em>, he o dia do juizo, em que se averiguão, examinão, e recenseão as contas de toda a vida do homem. Pereira."
+    }
+  }
+}
