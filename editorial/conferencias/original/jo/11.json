@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-08.pdf",
+      "paginas": [
+        466,
+        469
+      ],
+      "sha256": "9bf5b1be66890eb068dbf6d261a5609df7e686fd576c24f21adfd04be059f558"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "DEpois (a) respondendo Sofar"
+  },
+  "ultimo": {
+    "versiculo": 20,
+    "trecho": "abominação da sua alma."
+  },
+  "recorte_sha256": "7d07b8a82f396acb3583ab6bbeaa6a4c1d883a288f50f2d14747c6f040451933",
+  "observacao": "Páginas impressas 426–429. A página física 466 contém também o fim do capítulo X. Em 11,17, o verso traz «E se levantará» e o lema da nota (d), «E te levantará».",
+  "ocr_sha256": "1197cd4fceff4007959fd8aa8e28f90bfaeeea26669f106c2eda3b0cc101844c"
+}

@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-08.pdf",
+      "paginas": [
+        613,
+        617
+      ],
+      "sha256": "9bf5b1be66890eb068dbf6d261a5609df7e686fd576c24f21adfd04be059f558"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "E Respondendo Job ao Senhor"
+  },
+  "ultimo": {
+    "versiculo": 16,
+    "trecho": "e morreo velho e cheio de dias. (*)"
+  },
+  "observacao": "Tomo VIII, pp. 583–587. A p. 583 traz também o fim de XLI. O v. 16 termina na p. 587. A nota (*) continua em at-08.pdf, página física 618 (impressa 588), até a indicação de fim do livro. Na continuação da nota (*) de 42:16, a fotografia da p. 588 documenta a perda parcial de uma letra em «Ausi[t]ide». A sugestão é conjectural e se apoia na nota (a) de 1:1. Ver original-jo-42-16-nota-ast. O fac-símile 42-nota-final.pdf reproduz a p. 588 do tomo com o fim da nota e o colofão «Fim do Livro de Job.»",
+  "recorte_sha256": "1b7d3da0719a4953a2267d6ee82dedc80e1d245e124b87d493cc98a09f8e1ea9",
+  "ocr_sha256": "359f6956509aac1b1d9b3ebe5ae08cd5735cb1b96e684de1a2f24872eef030df"
+}

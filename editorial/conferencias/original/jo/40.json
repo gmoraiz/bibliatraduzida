@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-08.pdf",
+      "paginas": [
+        601,
+        608
+      ],
+      "sha256": "9bf5b1be66890eb068dbf6d261a5609df7e686fd576c24f21adfd04be059f558"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "E Respondendo o Senhor a Job"
+  },
+  "ultimo": {
+    "versiculo": 28,
+    "trecho": "será precipitado á vista de todos."
+  },
+  "observacao": "Tomo VIII, pp. 571–578. A p. 571 contém o fim de XXXIX e a p. 578 o início de XLI. A nota (a) ocupa as pp. 572–574.",
+  "recorte_sha256": "00fdf7919739ff0d6d5468e44e14c4d92f04118288a4025bdb06e4f1f1de6efd",
+  "ocr_sha256": "40be6b4b8171f7ef55b0345c70e540a88e9f503fd5b775412d21bda3f3f5ca6e"
+}

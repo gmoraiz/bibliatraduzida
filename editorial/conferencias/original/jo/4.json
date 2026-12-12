@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-08.pdf",
+      "paginas": [
+        437,
+        440
+      ],
+      "sha256": "9bf5b1be66890eb068dbf6d261a5609df7e686fd576c24f21adfd04be059f558"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "ENtão respondendo Elifaz"
+  },
+  "ultimo": {
+    "versiculo": 21,
+    "trecho": "e não em sabedoria."
+  },
+  "recorte_sha256": "2034121e03ffc20d9bfe963efa109273979ec1f3ea12a6b6e82749b7caded86a",
+  "observacao": "Tomo VIII, páginas impressas 397–400. Do título na p. física 437 ao v. 21 e à nota (e) na p. física 440.",
+  "ocr_sha256": "c5466a254d7e64c09bba950033aa63f3c2977e956c2d6e23a10d8217fb35469e"
+}

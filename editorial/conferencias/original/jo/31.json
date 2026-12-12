@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-08.pdf",
+      "paginas": [
+        553,
+        559
+      ],
+      "sha256": "9bf5b1be66890eb068dbf6d261a5609df7e686fd576c24f21adfd04be059f558"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "(a) FIz concerto com os meus"
+  },
+  "ultimo": {
+    "versiculo": 40,
+    "trecho": "Findárão as palavras de Job. (*)"
+  },
+  "recorte_sha256": "2ff6cf6d5f4e61dc1fd12082c8fc4387d04585d13d891f01e25d7e8405bc9312",
+  "observacao": "A p. 513 começa com o final de Jó 30. A nota (d) termina na p. 517. Na p. 518, o campo numeroImpresso preserva o segundo 25, entre o 34 e o 36. A cláusula final após o versículo 40 tem rodapé próprio, com asterisco, na p. 519. Duas leituras do sumário, dos 40 versículos e das 8 notas.",
+  "ocr_sha256": "2f6a6ae802cfe2fef1c881aa706236d8c54ade2059492f4cd1eabd0821cefafb"
+}

@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-08.pdf",
+      "paginas": [
+        441,
+        444
+      ],
+      "sha256": "9bf5b1be66890eb068dbf6d261a5609df7e686fd576c24f21adfd04be059f558"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "CHama pois, se ha alguem"
+  },
+  "ultimo": {
+    "versiculo": 27,
+    "trecho": "medita-o no entendimento."
+  },
+  "recorte_sha256": "0c7a0a28e4c2c00cb785a7f5e85549bba3976219bc42d2956877ff79e3cc023a",
+  "observacao": "Tomo VIII, páginas impressas 401–404. Na p. física 444 o v. 27 e o final do rodapé precedem o título de Job VI.",
+  "ocr_sha256": "9cfa992403809b1d200955f1e09ff4eacbfda3c05be9c322f5dc368cd35d57c6"
+}

@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-08.pdf",
+      "paginas": [
+        608,
+        613
+      ],
+      "sha256": "9bf5b1be66890eb068dbf6d261a5609df7e686fd576c24f21adfd04be059f558"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "(a) NÃo como cruel o despertarei eu"
+  },
+  "ultimo": {
+    "versiculo": 25,
+    "trecho": "he o Rei de todos os filhos da soberba."
+  },
+  "observacao": "Tomo VIII, pp. 578–583. A p. 578 traz também o fim de XL e a p. 583 o início de XLII, após o fim do v. 25 e da nota (f). Em 41:16, nota (c), a fotografia da p. 580 documenta o apagamento parcial da letra final em «peccado[s]». O «s» proposto com apoio em 34:37 é conjectural. Ver original-jo-41-16-nota-c.",
+  "recorte_sha256": "d04ad142b1c9d330df6514527d0dfdb1aafa016d85d89c0a3918d09a9b4783d9",
+  "ocr_sha256": "e6979bf2fc52bdf7f8ec4a7bcd711ae797f442f0438b13b3f2e7c977f717fd86"
+}

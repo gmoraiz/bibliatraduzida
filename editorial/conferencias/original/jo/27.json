@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-08.pdf",
+      "paginas": [
+        532,
+        536
+      ],
+      "sha256": "9bf5b1be66890eb068dbf6d261a5609df7e686fd576c24f21adfd04be059f558"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "ACcrescentou tambem Job"
+  },
+  "ultimo": {
+    "versiculo": 23,
+    "trecho": "e assobiará sobrelle."
+  },
+  "recorte_sha256": "b02ba62cdcebc9f5a92927432010196d8e45533cdf05702c880ba247b1d8f623",
+  "observacao": "O versículo 4 continua na p. 493. A nota (e) continua na p. 494. O versículo 20 termina na p. 496, que contém os dois últimos rodapés. Duas leituras do sumário, dos 23 versículos e das 10 notas.",
+  "ocr_sha256": "d47d4626faa454be4c03ed5209dee05b5eb5539dc9acfc1e1d4bc78619995ed6"
+}

@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-08.pdf",
+      "paginas": [
+        488,
+        492
+      ],
+      "sha256": "9bf5b1be66890eb068dbf6d261a5609df7e686fd576c24f21adfd04be059f558"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "MAs Job respondendo, disse:"
+  },
+  "ultimo": {
+    "versiculo": 23,
+    "trecho": "pela qual não voltarei."
+  },
+  "recorte_sha256": "a9c19ef919b2c0a80120a746810e673d99c91b2ccac136d676dcf4f78408831f",
+  "observacao": "Páginas impressas 448–452. O versículo 23 e a nota (f) antecedem o capítulo XVII na página física 492. A nota (c) continua na página física 490. Em 16:8 lê-se «membos». Na nota (a) a 16:4 a fotografia 16-nota-a.png documenta a perda parcial de uma letra. A sugestão «mal[e]volencia» é conjectural e se apoia na nota (1) de 1950, volume IV, p. 377. Cartão original-jo-16-4-nota-a.",
+  "ocr_sha256": "a879e523ad21cd75c0c49b89e60e0f2f35f3fb3900535bcd81c1471cfef0c08f"
+}

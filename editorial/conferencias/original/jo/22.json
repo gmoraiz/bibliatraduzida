@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-08.pdf",
+      "paginas": [
+        514,
+        519
+      ],
+      "sha256": "9bf5b1be66890eb068dbf6d261a5609df7e686fd576c24f21adfd04be059f558"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "E Respondendo Elifaz de Theman"
+  },
+  "ultimo": {
+    "versiculo": 30,
+    "trecho": "pela pureza de suas mãos."
+  },
+  "recorte_sha256": "ce29358291c2fd6aa4bc9763fc677ef9dabba93540ac1ec3da35423feccfd76e",
+  "observacao": "A nota (f) continua na p. 477 e a (k) na p. 479, compartilhada com o início de Jó 23. Duas leituras do sumário, dos 30 versículos e das 10 notas.",
+  "ocr_sha256": "f495dc19548182f7c8977a481293ee928570c2d328ff31310418e67b896bf79a"
+}

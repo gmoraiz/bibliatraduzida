@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-08.pdf",
+      "paginas": [
+        575,
+        577
+      ],
+      "sha256": "9bf5b1be66890eb068dbf6d261a5609df7e686fd576c24f21adfd04be059f558"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "MAs Eliú de novo fallou"
+  },
+  "ultimo": {
+    "versiculo": 16,
+    "trecho": "e sem sciencia multiplica palavras."
+  },
+  "observacao": "Tomo VIII, pp. 535–537. O capítulo começa na p. 535 após a nota (i) de XXXIV. A nota (a) passa para a p. 536.",
+  "recorte_sha256": "df24510d28d4dc898d064b90b0f2742419de702430e403c48f635fa02f532065",
+  "ocr_sha256": "e59ae55583a47c066014a4679ab588693dec36cd4622e0221c512060d45db05b"
+}

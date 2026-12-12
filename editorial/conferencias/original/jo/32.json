@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-08.pdf",
+      "paginas": [
+        560,
+        563
+      ],
+      "sha256": "9bf5b1be66890eb068dbf6d261a5609df7e686fd576c24f21adfd04be059f558"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "CEssárão porém estes tres homens"
+  },
+  "ultimo": {
+    "versiculo": 22,
+    "trecho": "me levará o meu Creador."
+  },
+  "recorte_sha256": "41ffeba998d1cf0ae27e3e1dac78b6c6759723d56cdae13a169ffbd0f0054820",
+  "observacao": "O versículo 4 passa para a p. 521. A p. 523 encerra Jó 32 e inicia Jó 33. Duas leituras do sumário, dos 22 versículos e das 2 notas.",
+  "ocr_sha256": "21255331c47e2a7a23fb3f68999112109bce37eb27ceb8b8eba6c640965167f5"
+}

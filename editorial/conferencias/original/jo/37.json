@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-08.pdf",
+      "paginas": [
+        584,
+        587
+      ],
+      "sha256": "9bf5b1be66890eb068dbf6d261a5609df7e686fd576c24f21adfd04be059f558"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "SObre isto se espantou o meu coração"
+  },
+  "ultimo": {
+    "versiculo": 24,
+    "trecho": "que se persuadem ser sabios."
+  },
+  "observacao": "Tomo VIII, pp. 544–546 e 557. A numeração impressa passa de 546 para 557 nas páginas físicas consecutivas 586 e 587. O v. 20 termina na primeira e o v. 21 abre a segunda.",
+  "recorte_sha256": "93f86c7315acc11d8a9477ddd20fca53e9a83beaf078e23f1f9779e909a7bfe4",
+  "ocr_sha256": "4e8fcdc244d60b8be61122b9b9adc83d55829e44a370e0074aa630e32615d61c"
+}

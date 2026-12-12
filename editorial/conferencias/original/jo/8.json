@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-08.pdf",
+      "paginas": [
+        453,
+        456
+      ],
+      "sha256": "9bf5b1be66890eb068dbf6d261a5609df7e686fd576c24f21adfd04be059f558"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "REspondendo pois (a) Baldad"
+  },
+  "ultimo": {
+    "versiculo": 22,
+    "trecho": "não subsistirá."
+  },
+  "recorte_sha256": "930260e53762738b436a8d49e305b9f3847db6bd4aade58080083f06ae0b9403",
+  "observacao": "Tomo VIII, páginas impressas 413–416. O título segue o último rodapé de Job VII na p. física 453. O v. 22 encerra a p. física 456.",
+  "ocr_sha256": "72159c564b85fe1268c9d08b1af1a566e6629065f0ad9c7785915dbaf0404c75"
+}

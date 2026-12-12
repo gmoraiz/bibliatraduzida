@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-08.pdf",
+      "paginas": [
+        432,
+        436
+      ],
+      "sha256": "9bf5b1be66890eb068dbf6d261a5609df7e686fd576c24f21adfd04be059f558"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "DEpois disto abrio Job"
+  },
+  "ultimo": {
+    "versiculo": 26,
+    "trecho": "e veio sobre mim a indignação."
+  },
+  "recorte_sha256": "815a6164f895caddf42d942b0cfe8e0c4a93e7055e3e0752ab5cc04c5f7b6976",
+  "observacao": "Tomo VIII, páginas impressas 392–396. O título segue o v. 13 de Job II na p. física 432. O v. 26 e a nota (f) encerram o capítulo na p. física 436.",
+  "ocr_sha256": "a77a7f36974a16e2a36a9c9a5df7f70b37c24dcd97fa0508ff05dc165fa06b06"
+}

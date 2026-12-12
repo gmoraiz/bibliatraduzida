@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-08.pdf",
+      "paginas": [
+        457,
+        462
+      ],
+      "sha256": "9bf5b1be66890eb068dbf6d261a5609df7e686fd576c24f21adfd04be059f558"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "E Respondendo Job"
+  },
+  "ultimo": {
+    "versiculo": 35,
+    "trecho": "cheio de medo responder."
+  },
+  "recorte_sha256": "0bd87b99e73533beea1b9ee0d51d55f186f0e8e67f4176d60fbc361efb0d9ac2",
+  "observacao": "Tomo VIII, páginas impressas 417–422. Do título na p. física 457 ao v. 35 e à nota (i) na p. física 462.",
+  "ocr_sha256": "bb93dc2576751e5ff6c1e1b37222106bef6e236f8ea197720a1f6b554b5a962c"
+}

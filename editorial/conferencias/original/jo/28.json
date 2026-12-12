@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-08.pdf",
+      "paginas": [
+        537,
+        541
+      ],
+      "sha256": "9bf5b1be66890eb068dbf6d261a5609df7e686fd576c24f21adfd04be059f558"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "(a) A Prata tem hum principio"
+  },
+  "ultimo": {
+    "versiculo": 28,
+    "trecho": "he a intelligencia."
+  },
+  "recorte_sha256": "fc9b4ca6b9ec443fa28dff50454a62662d127d012272081dec1dd0e57b92c851",
+  "observacao": "O versículo 3 continua na p. 498 e o 18 na p. 500. A p. 501 traz também o início de Jó 29. Duas leituras do sumário, dos 28 versículos e das 4 notas.",
+  "ocr_sha256": "069f51b4a6bbebd9d24393a286c9c8988fcadf0527048f6e17d987e5e93fd07d"
+}

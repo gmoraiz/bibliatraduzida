@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-08.pdf",
+      "paginas": [
+        519,
+        521
+      ],
+      "sha256": "9bf5b1be66890eb068dbf6d261a5609df7e686fd576c24f21adfd04be059f558"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "(a) E Respondendo Job"
+  },
+  "ultimo": {
+    "versiculo": 17,
+    "trecho": "nem a escuridade cubrio meu rosto."
+  },
+  "recorte_sha256": "fb1e05fe80092a6edb863ded8a47145d6384c39c01ed0073fba82f3ef6b69537",
+  "observacao": "A p. 479 traz o fim de Jó 22 antes do título de Jó 23. O versículo 10 passa da p. 480 à 481. Duas leituras do sumário, dos 17 versículos e das 5 notas.",
+  "ocr_sha256": "5fed3ea1e5e8ead23d95dff2f6cc0f50a579383a993c5130a712bf45c52ea5df"
+}

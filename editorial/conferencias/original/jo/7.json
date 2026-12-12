@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-08.pdf",
+      "paginas": [
+        449,
+        453
+      ],
+      "sha256": "9bf5b1be66890eb068dbf6d261a5609df7e686fd576c24f21adfd04be059f558"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "(a) A Vida do homem"
+  },
+  "ultimo": {
+    "versiculo": 21,
+    "trecho": "não subsistirei."
+  },
+  "recorte_sha256": "eca68af9c273312344baf5bf68e6d9911bcfc920e0a59912b7bdb139794a34f0",
+  "observacao": "Tomo VIII, páginas impressas 409–413. A p. física 449 contém o fim de Job VI. O v. 21 e o final do rodapé precedem Job VIII na p. física 453.",
+  "ocr_sha256": "eb7111854ddaa2f8d68b4d85ec9a5ecb071ddedae786df426c06cff881c42e7f"
+}

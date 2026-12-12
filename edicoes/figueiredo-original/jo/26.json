@@ -1,0 +1,90 @@
+{
+  "num": 26,
+  "sumario": "<em>Job exalta a grandeza, e poder do Senhor.</em>",
+  "versiculos": [
+    {
+      "n": 1,
+      "texto": "E Respondendo Job, disse:"
+    },
+    {
+      "n": 2,
+      "texto": "De quem es tu ajudador? Por ventura do fraco? e sustentas o braço daquelle, que não tem força?"
+    },
+    {
+      "n": 3,
+      "texto": "A quem déste conselho? talvez áquelle que não tem sabedoria, e fazes alarde da tua grande prudencia."
+    },
+    {
+      "n": 4,
+      "texto": "A quem quizeste tu ensinar? não he áquelle, que fez a respiração?"
+    },
+    {
+      "n": 5,
+      "texto": "Eis-ahi <sup data-nota=\"fn1_a\"><em>(a)</em></sup> os mesmos gigantes gemem debaixo das agoas, e os que habitão com elles."
+    },
+    {
+      "n": 6,
+      "texto": "Aberto está o inferno diante delle, e não ha véo algum que cubra a perdição."
+    },
+    {
+      "n": 7,
+      "texto": "<sup data-nota=\"fn2_b\"><em>(b)</em></sup> Elle he o que estende o Pólo Septentrional sobre o vasio, e o que suspende a terra sobre o nada."
+    },
+    {
+      "n": 8,
+      "texto": "Elle he o que prende as agoas nas suas nuvens, para que todas á huma se não precipitem para baixo."
+    },
+    {
+      "n": 9,
+      "texto": "O que esconde á vista o seu Throno, e espalha sobre elle as suas nuvens."
+    },
+    {
+      "n": 10,
+      "texto": "Poz em roda limites ás agoas, até que se acabe a luz e as trévas."
+    },
+    {
+      "n": 11,
+      "texto": "As columnas do Ceo estremecem, e tremem ao seu aceno."
+    },
+    {
+      "n": 12,
+      "texto": "Com a sua fortaleza de repente se congregárão os mares, e a sua sabedoria ferio ao soberbo."
+    },
+    {
+      "n": 13,
+      "texto": "O seu Espirito adornou os Ceos: e por obra da sua mão, foi tirada á luz <sup data-nota=\"fn3_c\"><em>(c)</em></sup> a cobra tortuosa."
+    },
+    {
+      "n": 14,
+      "texto": "Eis-aqui, isto he huma parte dos seus caminhos; e se apenas temos ouvido huma pequena gota do que delle se póde dizer, quem poderá comprehender o torvão da sua grandeza?"
+    }
+  ],
+  "notas": {
+    "fn1_a": {
+      "rotulo": "(a)",
+      "texto": "<em>Os mesmos gigantes, &c.</em> Aqui se vê a antiga tradição que ensina, que os gigantes (chamados em Hebreo <em>Rephains</em>) forão sepultados nas agoas. Ou ella fosse tirada das Santas Escrituras, que nos informa, que os gigantes ficárão affogados nas agoas do diluvio; ou se derivasse doutra alguma fonte: ella se acha muito bem expressa nos Poetas, e Historiadores profanos. Como quando Apollonio põe o gigante Tyfon sepultado debaixo das agoas do Lago Sirbonico. E quando Virgilio representa os Titanos mettidos no fundo dos abysmos. Salamão nos Proverbios chama ao inferno <em>o ajuntamento dos gigantes.</em> Isaias fallando do Rei de Babylonia, e Ezequiel fallando dos Reis de Tyro, e do Egypto, os ameação, que na sua chegada ao inferno os hão de vir cortejar, e receber os gigantes. CALMET."
+    },
+    "fn2_b": {
+      "rotulo": "(b)",
+      "texto": "<em>Elle he o que estende o Pólo Septentrional sobre o vasio.</em> Job considera o Ceo suspenso sobre a terra, como hum vasto pavilhão, sustentado pelo Pólo Septentrional, como por hum ponto immovel, dirigido ao seu centro, em quanto todos os Astros, que ornão esta magnifica concavidade, tem cada hum o seu movimento regular, e uniforme. E o fazer elle só menção do Pólo Septentrional, he porque da Iduméa, onde elle vivia, não se via outro. Quanto á terra, Job a concebe como hum corpo sólido, e macisso, a quem nada sustenta. Que he o mesmo que depois disse Ovidio nos Fastos, comparando a terra a huma péla. <em>Terra pil[æ] similis, nullo fulcimine nixa.</em> CALMET.",
+      "correcoes": [
+        {
+          "imagem": "/edicoes/figueiredo-original/jo/26-nota-b.png",
+          "descricao": "Última linha da citação de Ovídio com traços incompletos entre «pil» e «similis».",
+          "local": "Figueiredo, edição original, tomo VIII, p. 490, Jó 26:7, nota (b).",
+          "explicacao": "Depois de «pil» resta parte de um caráter. A edição de 1950 traz «pilæ» na mesma citação. A ligatura na original permanece conjectural.",
+          "sugestao": "æ",
+          "fonte": {
+            "titulo": "Figueiredo, 1950, volume IV, p. 402, Jó 26:7, nota (2).",
+            "url": "/edicoes/figueiredo/jo/26.pdf#page=2"
+          },
+          "pdf": "/edicoes/figueiredo-original/jo/26.pdf#page=3"
+        }
+      ]
+    },
+    "fn3_c": {
+      "rotulo": "(c)",
+      "texto": "<em>A cobra tortuosa.</em> Sobre qual seja esta serpente tortuosa, formada nos Ceos, ha grande variedade de pareceres. Huns querem que seja o demonio, que Deos creou pelo seu poder, e precipitou pela sua justiça. Assim os Setenta Interpretes, e S. Gregorio Magno. Outros que seja o Dragão, ou monstro marinho. Assim Calmet, segundo a Malvenda. Outros que seja aquelle complexo de certas estrellas, que chamão <em>Via Lactea,</em> e que fórma a figura d’huma serpente. Assim o Padre de Carrieres. Outros outras cousas mui diversas. PEREIRA."
+    }
+  }
+}

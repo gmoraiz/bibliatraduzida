@@ -1,0 +1,138 @@
+{
+  "num": 16,
+  "sumario": "<em>Job se lamenta da dureza de seus amigos. Repete os seus males, e põe sua confiança em Deos, que he testemunha da sua innocencia.</em>",
+  "versiculos": [
+    {
+      "n": 1,
+      "texto": "MAs Job respondendo, disse:"
+    },
+    {
+      "n": 2,
+      "texto": "Eu tenho ouvido muitas vezes semelhantes discursos, todos vós sois huns consoladores importunos."
+    },
+    {
+      "n": 3,
+      "texto": "Acaso não se acabarão nunca estes discursos de vento? ou te dá alguma molestia o fallar?"
+    },
+    {
+      "n": 4,
+      "texto": "Eu tambem pudéra fallar como vós: <sup data-nota=\"fn1_a\"><em>(a)</em></sup> e oxalá que a vossa alma estivera em lugar da minha."
+    },
+    {
+      "n": 5,
+      "texto": "Eu tambem vos consolaria c’os meus discursos, e mostraria c’o movimento da minha cabeça o que sentia de vós."
+    },
+    {
+      "n": 6,
+      "texto": "Eu vos fortaleceria com as minhas palavras, e moveria os meus labios, como compadecendo-me de vós."
+    },
+    {
+      "n": 7,
+      "texto": "Mas que farei? Se eu fallar, nem por isso se aplacará a minha dor: e se eu me calar, nem por isso me deixará ella."
+    },
+    {
+      "n": 8,
+      "texto": "Mas agora me aperta a minha dor, e todos os meus membos estão reduzidos a nada."
+    },
+    {
+      "n": 9,
+      "texto": "<sup data-nota=\"fn2_b\"><em>(b)</em></sup> As minhas rugas dão testemunho contra mim, e se levanta hum calumniador para me contradizer na minha cara."
+    },
+    {
+      "n": 10,
+      "texto": "<sup data-nota=\"fn3_c\"><em>(c)</em></sup> Recolheo o seu furor contra mim, e ameaçando-me, rangeo os seus dentes contra mim: com olhos terriveis me olhou o meu inimigo."
+    },
+    {
+      "n": 11,
+      "texto": "Abrírão as suas bocas contra mim, e cubrindo-me d’opprobrios me ferírão no queixo, e se fartárão das minhas penas."
+    },
+    {
+      "n": 12,
+      "texto": "Deos me fechou debaixo do poder do injusto, e me entregou nas mãos dos ímpios."
+    },
+    {
+      "n": 13,
+      "texto": "Eu aquelle em outro tempo tão opulento de repente fui reduzido a pó: tomou-me pelo pescoço, quebrantou-me, e poz-me por alvo dos seus tiros."
+    },
+    {
+      "n": 14,
+      "texto": "<sup data-nota=\"fn4_d\"><em>(d)</em></sup> Cercou-me com as suas lanças, atravessou-me os rins, não me perdoou, e derramou sobre a terra as minhas entranhas."
+    },
+    {
+      "n": 15,
+      "texto": "Despedaçou-me com feridas sobre feridas: lançou-se a mim como hum gigante."
+    },
+    {
+      "n": 16,
+      "texto": "Levo hum cilicio cozido sobre a minha pelle, e cubri de cinza a minha carne."
+    },
+    {
+      "n": 17,
+      "texto": "O meu rosto inchou á força de chorar, e as minhas palpebras se escurecêrão."
+    },
+    {
+      "n": 18,
+      "texto": "Padeci isto sem maldade das minhas mãos, quando eu offerecia a Deos puras rogativas."
+    },
+    {
+      "n": 19,
+      "texto": "<sup data-nota=\"fn5_e\"><em>(e)</em></sup> Terra, não cubras o meu sangue, nem os meus clamores achem lugar de se esconderem no teu seio."
+    },
+    {
+      "n": 20,
+      "texto": "Porque eis-aqui a minha testemunha está no Ceo, e nas alturas o que me conhece."
+    },
+    {
+      "n": 21,
+      "texto": "Os meus amigos se desfazem em fallar: mas o meu olho se desfaz em lagrimas diante de Deos."
+    },
+    {
+      "n": 22,
+      "texto": "E oxalá se fizera o juizo entre Deos, e o homem, como se faz o de hum filho do homem com o seu vizinho."
+    },
+    {
+      "n": 23,
+      "texto": "Vê pois que passão os meus breves annos, <sup data-nota=\"fn6_f\"><em>(f)</em></sup> e eu caminho por huma varéda, pela qual não voltarei."
+    }
+  ],
+  "notas": {
+    "fn1_a": {
+      "rotulo": "(a)",
+      "texto": "<em>E oxalá que a vossa alma estivera em lugar da minha, &c</em> Job não falla assim por espirito de vingança ou mal[e]volencia, antes quer dizer que se elle visse os seus amigos no estado em que elle se achava, não obraria, nem fallaria como elles. PEREIRA.",
+      "correcoes": [
+        {
+          "imagem": "/edicoes/figueiredo-original/jo/16-nota-a.png",
+          "descricao": "Linha da nota (a) com a letra quase apagada entre «mal» e «volencia».",
+          "local": "Figueiredo, tomo VIII, p. 448, nota (a) a Jó 16:4.",
+          "explicacao": "Resta parte da letra depois de «mal». A nota (1) de 1950 traz «malevolência» no mesmo trecho e sustenta a leitura proposta.",
+          "sugestao": "e",
+          "fonte": {
+            "titulo": "Jó 16:4, nota (1), edição de 1950, volume IV, p. 377.",
+            "url": "/edicoes/figueiredo/jo/16.pdf#page=1"
+          },
+          "pdf": "/edicoes/figueiredo-original/jo/16.pdf#page=1"
+        }
+      ]
+    },
+    "fn2_b": {
+      "rotulo": "(b)",
+      "texto": "<em>As minhas rugas, &c.</em> Isto he, o meu semblante macilento, e afflicto, parece favorecer aos meus calumniadores, e mostrar que sou castigado pelos meus delictos; porém a prova disto he a multidão das minhas dores, e os mesmos de quem eu esperava consolação me contradizem na minha cara, o que se deve applicar a Elifaz. PEREIRA."
+    },
+    "fn3_c": {
+      "rotulo": "(c)",
+      "texto": "<em>Recolheo o seu furor contra mim, &c.</em> Job começa aqui a fazer huma forte e pathetica relação dos males que padecia. Alguns Interpretes julgão que Elifaz he o cruel inimigo, de quem se falla; mas parece que deve estender-se á multidão de afflicções, com que o demonio por permissão de Deos o affligia, valendo-se para isso até de seus maiores amigos. E assim se entende, porque humas vezes falla no singular, e outras no plural, tanto neste verso, como nos seguintes. PEREIRA."
+    },
+    "fn4_d": {
+      "rotulo": "(d)",
+      "texto": "<em>Cercou-me com as suas lanças.</em> Isto he, com dores agudas. PEREIRA."
+    },
+    "fn5_e": {
+      "rotulo": "(e)",
+      "texto": "<em>Terra, não cubras o meu sangue, &c.</em> Este sangue he o que corria das suas chagas, testemunho dos seus males e das suas dores, por isso rogava á terra de o não seccar, nem cobrir, para que, diz Job, as minhas afflicções não sejão desconhecidas dos homens, pois não me basta que Deos só seja sabedor dos meus males. SACI."
+    },
+    "fn6_f": {
+      "rotulo": "(f)",
+      "texto": "<em>E eu caminho por huma vareda, &c.</em> Isto he, caminho para a morte, e o tempo passado não volta. SACI."
+    }
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-08.pdf",
+      "paginas": [
+        528,
+        531
+      ],
+      "sha256": "9bf5b1be66890eb068dbf6d261a5609df7e686fd576c24f21adfd04be059f558"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "E Respondendo Job"
+  },
+  "ultimo": {
+    "versiculo": 14,
+    "trecho": "o torvão da sua grandeza?"
+  },
+  "recorte_sha256": "a3313d94559ff5ea8a1780c728c76240608a309c7cf191af5fcee44527cbda1f",
+  "observacao": "A p. 488 contém o final de Jó 25 e o início de Jó 26. A nota (b) continua na p. 490. A fotografia documenta o final danificado de «pil[æ]». A ligatura sugerida a partir da nota (2) de 1950 permanece conjectural. O versículo 13 termina na p. 491, onde se lê «torvão» no versículo 14. Duas leituras do sumário, dos 14 versículos e das 3 notas.",
+  "ocr_sha256": "e872dd6c9a2a96f39bae803b16b58701dec3e8f588393da535176997af084e01"
+}

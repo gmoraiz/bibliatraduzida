@@ -1,0 +1,40 @@
+{
+  "num": 25,
+  "sumario": "<em>Baldad sustenta que o homem não póde sem presumpção pertender justificar-se diante de Deos.</em>",
+  "versiculos": [
+    {
+      "n": 1,
+      "texto": "E Respondendo Baldad Suhita, disse:"
+    },
+    {
+      "n": 2,
+      "texto": "O poder e o terror estão na mão daquelle, <sup data-nota=\"fn1_a\"><em>(a)</em></sup> que mantem a concordia nas suas alturas."
+    },
+    {
+      "n": 3,
+      "texto": "Por ventura tem número <sup data-nota=\"fn2_b\"><em>(b)</em></sup> os seus soldados? e sobre quem não surgirá a sua luz?"
+    },
+    {
+      "n": 4,
+      "texto": "Acaso póde justificar-se o homem, comparado com Deos, ou apparecer puro o que nasceo da mulher?"
+    },
+    {
+      "n": 5,
+      "texto": "Eis-ahi que a mesma Lua não resplandece, e as mesmas estrellas não são limpas na sua presença:"
+    },
+    {
+      "n": 6,
+      "texto": "Quanto menos o homem que he podridão, e o filho do homem que he hum bichinho?"
+    }
+  ],
+  "notas": {
+    "fn1_a": {
+      "rotulo": "(a)",
+      "texto": "<em>Que mantem a concordia, &c.</em> Esta concordia e harmonia se entende dos corpos celestes, pelo que respeita a ordem, e concerto dos seus movimentos, e alterações. ESTIO."
+    },
+    "fn2_b": {
+      "rotulo": "(b)",
+      "texto": "<em>Os seus soldados.</em> Alguns Interpretes entendem que se falla das Estrellas que são tantas, que não he possivel contarem-se: outros com S. Gregorio o entendem dos Anjos, que são milhares de milhares. Apoc. V. 12. E outros o entendem de todas as creaturas que são executoras das ordens da Divina Providencia. SACI."
+    }
+  }
+}

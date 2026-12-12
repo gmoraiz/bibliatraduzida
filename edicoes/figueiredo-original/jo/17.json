@@ -1,0 +1,92 @@
+{
+  "num": 17,
+  "sumario": "<em>Job se queixa dos insultos de seus amigos, e os exhorta a que entrem em si.</em>",
+  "versiculos": [
+    {
+      "n": 1,
+      "texto": "O Meu espirito se vai attenuando, os meus dias se abbrevião, e só me resta o sepulcro."
+    },
+    {
+      "n": 2,
+      "texto": "Não pequei, <sup data-nota=\"fn1_a\"><em>(a)</em></sup> e em amarguras se demorão os meus olhos."
+    },
+    {
+      "n": 3,
+      "texto": "Livra-me, Senhor, e põe-me junto a ti, e arme-se contra mim a mão de quem quer que for."
+    },
+    {
+      "n": 4,
+      "texto": "Tu alongaste da intelligencia o coração delles, por isso não serão exaltados."
+    },
+    {
+      "n": 5,
+      "texto": "<sup data-nota=\"fn2_b\"><em>(b)</em></sup> Elle promette a preza aos companheiros, e os olhos de seus filhos desfalecerão."
+    },
+    {
+      "n": 6,
+      "texto": "Elle me reduzio a ser como a fabula do povo, e estou feito diante delles hum exemplo."
+    },
+    {
+      "n": 7,
+      "texto": "Escurecêrão-se de indignação meus olhos, e os meus membros forão como reduzidos a nada."
+    },
+    {
+      "n": 8,
+      "texto": "Os justos pasmarão disto, e o innocente se levantará contra o hypocrita."
+    },
+    {
+      "n": 9,
+      "texto": "E o justo persistirá no seu caminho, <sup data-nota=\"fn3_c\"><em>(c)</em></sup> e ás mãos puras accrescentará fortaleza."
+    },
+    {
+      "n": 10,
+      "texto": "Voltai por tanto vós todos, e vinde, e não acharei entre vós nenhum sabio."
+    },
+    {
+      "n": 11,
+      "texto": "Os meus dias passárão, os meus pensamentos se desvanecêrão, sendo verdugos do meu coração."
+    },
+    {
+      "n": 12,
+      "texto": "<sup data-nota=\"fn4_d\"><em>(d)</em></sup> Trocárão a noite em dia, e de novo depois das trévas espero a luz."
+    },
+    {
+      "n": 13,
+      "texto": "Se eu supportar, o sepulcro será a minha casa, e eu tenho preparado o meu leito nas trévas."
+    },
+    {
+      "n": 14,
+      "texto": "Eu disse á podridão: Tu es meu pai, e aos bichos, vós sois minha mãi, e minha irmã."
+    },
+    {
+      "n": 15,
+      "texto": "Onde está logo agora a minha esperança, e quem considera a minha paciencia?"
+    },
+    {
+      "n": 16,
+      "texto": "<sup data-nota=\"fn5_e\"><em>(e)</em></sup> Todas as minhas cousas descêrão ao mais profundo do sepulcro: e acaso crês tu que ao menos neste lugar terei eu descanço?"
+    }
+  ],
+  "notas": {
+    "fn1_a": {
+      "rotulo": "(a)",
+      "texto": "<em>Em amarguras se demorão os meus olhos, &c.</em> Quer dizer: E em roda de mim não vejo senão quem escarneça de mim, e me moleste, e he o que se colhe do Hebreo que diz: <em>Não ha comigo senão escarnecedores, e os meus olhos se empregão em ver as suas contradicções, ou ultrajes.</em> SACI."
+    },
+    "fn2_b": {
+      "rotulo": "(b)",
+      "texto": "<em>Elle promette a preza, &c.</em> Parece que se deve entender de Elifaz, e que o sentido he este: Assim como os Guerreiros promettem repartir a preza com seus filhos, e amigos, e ficão muitas vezes frustradas as suas esperanças, do mesmo modo succederá a Elifaz, e a seus companheiros, que esperando alcançarem victoria contra mim, ficarão vencidos, e confusos. PEREIRA."
+    },
+    "fn3_c": {
+      "rotulo": "(c)",
+      "texto": "<em>E ás mãos puras accrescentará fortaleza.</em> Quer dizer, o justo com as tribulações se fortificará mais na virtude. Alguns em lugar do <em>mundis</em> da Vulgata, lem <em>mundus.</em> PEREIRA."
+    },
+    "fn4_d": {
+      "rotulo": "(d)",
+      "texto": "<em>Trocárão a noite em dia.</em> Assim em termos a Vulgata Latina: <em>Noctem verterunt in diem.</em> Mas parece que Job deveria dizer pelo contrario: <em>Elles trocárão o dia em noite.</em> E assim com effeito o traz o Hebreo. PEREIRA."
+    },
+    "fn5_e": {
+      "rotulo": "(e)",
+      "texto": "<em>Todas as minhas cousas descêrão ao mais profundo do sepulcro.</em> Alguns Interpretes entendem que Job falla aqui do Limbo, onde as almas dos Santos Padres estavão esperando pelo Messias, para onde havia de ir com todas as suas cousas, isto he, com todas as boas, ou más obras que tivesse feito. SACI."
+    }
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-08.pdf",
+      "paginas": [
+        508,
+        513
+      ],
+      "sha256": "9bf5b1be66890eb068dbf6d261a5609df7e686fd576c24f21adfd04be059f558"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "E Respondendo Job, disse:"
+  },
+  "ultimo": {
+    "versiculo": 34,
+    "trecho": "oppõem á verdade?"
+  },
+  "recorte_sha256": "abced5345d1a69bf9c9340692fa55379ed4e386641a7967e08420e8bec659f45",
+  "observacao": "Páginas impressas 468–473. A página física 508 contém também o fim do capítulo XX. Em 21:17 aparecem as chamadas (b) e (c). Em 21:33 o texto traz «arêas» e o lema da nota (h), «aréas».",
+  "ocr_sha256": "4874f14ecd9b914d60ddc6085fa5c943d4df538772395a0ad057855af0c74e16"
+}

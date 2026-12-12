@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-08.pdf",
+      "paginas": [
+        503,
+        508
+      ],
+      "sha256": "9bf5b1be66890eb068dbf6d261a5609df7e686fd576c24f21adfd04be059f558"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "E Respondendo Sofar de Naamath"
+  },
+  "ultimo": {
+    "versiculo": 29,
+    "trecho": "pelas suas palavras."
+  },
+  "recorte_sha256": "32236923c7381d68a052ce5da4842b30af5eb1220805e802cb82522f47a247cc",
+  "observacao": "Páginas impressas 463–468. A página física 503 contém também o fim do capítulo XIX e a 508 o início do XXI. A nota (a) continua na página física 505. Em 20:17 os parênteses abrangem a chamada (d) e o versículo. A fotografia 20-nota-f.png mostra a inicial incompleta de «[d]eixou» na nota (f) a 20:21. A sugestão é conjectural e se apoia na nota (6) de 1950, volume IV, p. 388. Cartão original-jo-20-21-nota-f.",
+  "ocr_sha256": "d1bbcc73b211317abbb1c399dd662c17cdb32ef8245710fe4a8dcc51bbacb68d"
+}

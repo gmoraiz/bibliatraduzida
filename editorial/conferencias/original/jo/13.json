@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-08.pdf",
+      "paginas": [
+        473,
+        477
+      ],
+      "sha256": "9bf5b1be66890eb068dbf6d261a5609df7e686fd576c24f21adfd04be059f558"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "EIs-aqui todas estas cousas"
+  },
+  "ultimo": {
+    "versiculo": 28,
+    "trecho": "he comido da traça."
+  },
+  "recorte_sha256": "2c5c5bed355374139ae7413c6674e590b41d0d58904217ac54ccd13823b21ba8",
+  "observacao": "Páginas impressas 433–437. A página física 473 contém também o fim do capítulo XII. O versículo 8 e a nota (b) continuam na página física 475.",
+  "ocr_sha256": "f814ccdffb3646acc10b16d9612e96aa29325928d29cdcf855693b3ef5748624"
+}

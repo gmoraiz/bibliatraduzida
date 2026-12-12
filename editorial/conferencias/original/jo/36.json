@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-08.pdf",
+      "paginas": [
+        578,
+        583
+      ],
+      "sha256": "9bf5b1be66890eb068dbf6d261a5609df7e686fd576c24f21adfd04be059f558"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "E Accrescentou Eliú, e fallou"
+  },
+  "ultimo": {
+    "versiculo": 33,
+    "trecho": "e que até ella póde subir."
+  },
+  "observacao": "Tomo VIII, pp. 538–543. As notas (a), (e) e (h) continuam nas pp. 539, 541 e 542, respectivamente.",
+  "recorte_sha256": "0f53148161305d7b488fa06fd2ffc4b671cac15621633a1f9208987d852a253d",
+  "ocr_sha256": "d8e29f85dcf8a4a890b5487c0b1aa78a2cc907b4b6afa3673bad9b85d72f38da"
+}

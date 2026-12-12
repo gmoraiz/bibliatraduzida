@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-08.pdf",
+      "paginas": [
+        463,
+        466
+      ],
+      "sha256": "9bf5b1be66890eb068dbf6d261a5609df7e686fd576c24f21adfd04be059f558"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "(a) A Minha alma"
+  },
+  "ultimo": {
+    "versiculo": 22,
+    "trecho": "senão hum sempiterno horror."
+  },
+  "recorte_sha256": "96653ec3e5c2843abd2784bbfa6d94b5e33b3d009ecaa17e96c8662b46ef827c",
+  "observacao": "Tomo VIII, páginas impressas 423–426. Do título na p. física 463 ao v. 22, antes do título de Job XI na p. física 466.",
+  "ocr_sha256": "77f380de92cf6a7c49dae41ec7408dff2b185ef05262022a9aa5ab5de37ac40f"
+}

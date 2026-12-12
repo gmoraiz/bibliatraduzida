@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-08.pdf",
+      "paginas": [
+        444,
+        449
+      ],
+      "sha256": "9bf5b1be66890eb068dbf6d261a5609df7e686fd576c24f21adfd04be059f558"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "JOb pois respondendo"
+  },
+  "ultimo": {
+    "versiculo": 30,
+    "trecho": "soará estulticia alguma."
+  },
+  "recorte_sha256": "631bbd1bebfd3f5230688d1317d950095e082f1151859be811dc4b0c7027a88a",
+  "observacao": "Tomo VIII, páginas impressas 404–409. Começa após o fim da nota de Job V na p. física 444. Na p. física 449 o v. 30 precede o título de Job VII. Manchas nas pp. impressas 405 e 406 atingem as notas (a) do v. 2 e (c) do v. 10. As fotografias das linhas documentam o dano. As leituras «[cul]pas» e «Jo[b, o]ppôr-me» são conjecturais, com apoio na edição de 1950, pp. 351–352.",
+  "ocr_sha256": "0bd09b5c2e9c4dea8b8d4f918e20e61b7bc3529c1ee05b4c15944b0c8a680093"
+}

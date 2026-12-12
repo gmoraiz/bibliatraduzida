@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-08.pdf",
+      "paginas": [
+        588,
+        595
+      ],
+      "sha256": "9bf5b1be66890eb068dbf6d261a5609df7e686fd576c24f21adfd04be059f558"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "E Respondendo o Senhor a Job"
+  },
+  "ultimo": {
+    "versiculo": 41,
+    "trecho": "por não terem que comer?"
+  },
+  "observacao": "Tomo VIII, pp. 558–565. A última página encerra o v. 41 e a nota (n) do v. 36. Em 38:14, nota (g), a fotografia da p. 561 documenta uma letra apagada. O «i» em «cont[i]núa» é conjectural, com apoio no sumário de XXXVII, p. 544. Ver original-jo-38-14-nota-g.",
+  "recorte_sha256": "32ebd36d3048276f95fa916945619b7e5ae60aa0d626c7681ba68e11564e5f87",
+  "ocr_sha256": "c8bd61783f2ff37e0d50e7a81c07ce090e71481170b1ea2cabe332fc22c4e45c"
+}

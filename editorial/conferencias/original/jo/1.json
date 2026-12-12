@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-08.pdf",
+      "paginas": [
+        424,
+        429
+      ],
+      "sha256": "9bf5b1be66890eb068dbf6d261a5609df7e686fd576c24f21adfd04be059f558"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "(a) HAVIA hum Varão"
+  },
+  "ultimo": {
+    "versiculo": 22,
+    "trecho": "cousa alguma indiscreta contra Deos."
+  },
+  "recorte_sha256": "14d3eaebed69a570f584ff1256fc69d51aac518cddf6738dc5d13acbf8b2120f",
+  "observacao": "Tomo VIII, páginas impressas 384–389. A Prefação ocupa as pp. físicas 420–423. A p. física 424 traz a data à margem do v. 1. A p. física 429 contém o v. 22 e o início de Job II.",
+  "ocr_sha256": "837a6861ad12b2dc99d3af1404ba66aaa4dd81723fd10811a9e05536b7825451"
+}

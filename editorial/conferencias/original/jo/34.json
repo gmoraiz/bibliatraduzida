@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-08.pdf",
+      "paginas": [
+        569,
+        575
+      ],
+      "sha256": "9bf5b1be66890eb068dbf6d261a5609df7e686fd576c24f21adfd04be059f558"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "COntinuando pois Eliú o seu discurso"
+  },
+  "ultimo": {
+    "versiculo": 37,
+    "trecho": "para o juizo de Deos nos seus discursos."
+  },
+  "observacao": "Tomo VIII, pp. 529–535. A p. 529 traz também o fim de XXXIII e a p. 535 o início de XXXV, após a conclusão da nota (i).",
+  "recorte_sha256": "9ddc9fd88044854e6b56c525ff9c86eb5f5529d832b6de915134a238ecea3ef9",
+  "ocr_sha256": "3df66a2ca65c4f156911e7b9a1f7c51646f695e92c492af0e14ea3f6d3242bc1"
+}

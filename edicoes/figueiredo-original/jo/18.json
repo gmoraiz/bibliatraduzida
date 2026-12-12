@@ -1,0 +1,153 @@
+{
+  "num": 18,
+  "sumario": "<em>Baldad accusa a Job de desesperação, e exaggera as infelicidades, e o desgraçado fim dos máos.</em>",
+  "versiculos": [
+    {
+      "n": 1,
+      "texto": "E Respondendo Baldad Suhita, disse:"
+    },
+    {
+      "n": 2,
+      "texto": "Até quando direis palavras vans? entendei primeiro, e depois fallaremos."
+    },
+    {
+      "n": 3,
+      "texto": "Porque havemos nós sido reputados por animaes, e sordidos nos vossos olhos?"
+    },
+    {
+      "n": 4,
+      "texto": "Tu que no teu furor perdes a tua alma, por ventura por amor de ti se despovoará a terra, e serão transferidos os rochedos do seu lugar?"
+    },
+    {
+      "n": 5,
+      "texto": "Por ventura <sup data-nota=\"fn1_a\"><em>(a)</em></sup> a luz do ímpio não se apagará, e não resplendecerá a chamma do seu fogo?"
+    },
+    {
+      "n": 6,
+      "texto": "A luz se obscurecerá na sua casa, e a alampada que está sobre elle, se apagará."
+    },
+    {
+      "n": 7,
+      "texto": "Estreitar-se-hão os passos do seu poder, e o seu conselho o precipitará."
+    },
+    {
+      "n": 8,
+      "texto": "Porque metteo os seus pés na rede, <sup data-nota=\"fn2_b\"><em>(b)</em></sup> e anda entre as suas malhas."
+    },
+    {
+      "n": 9,
+      "texto": "O seu pé ficará prezo pelo laço, e incender-se-ha sede <sup data-nota=\"fn3_c\"><em>(c)</em></sup> contra elle."
+    },
+    {
+      "n": 10,
+      "texto": "Está escondido debaixo da terra o seu laço, e ao longo da vareda a armadilha."
+    },
+    {
+      "n": 11,
+      "texto": "De todas as partes o amedrontarão temores, e lhe enredarão os pés."
+    },
+    {
+      "n": 12,
+      "texto": "Pela fome se enfranquecerá sua robustez, e a falta de alimento accometterá o seu estomago."
+    },
+    {
+      "n": 13,
+      "texto": "A morte a mais terrivel devorará o nédio da sua pelle, e consumirá os seus braços."
+    },
+    {
+      "n": 14,
+      "texto": "<sup data-nota=\"fn4_d\"><em>(d)</em></sup> A sua confiança será arrancada da sua casa, e o calcará, como Rei, a morte."
+    },
+    {
+      "n": 15,
+      "texto": "Os companheiros de quem já não he, habitarão na casa delle, a sua tenda <sup data-nota=\"fn5_e\"><em>(e)</em></sup> será defumada d’enxofre."
+    },
+    {
+      "n": 16,
+      "texto": "Por baixo as suas raizes seccarão, e por cima a sua seára será destruida."
+    },
+    {
+      "n": 17,
+      "texto": "A sua memoria perecerá da terra, e não será celebrado seu nome em as praças."
+    },
+    {
+      "n": 18,
+      "texto": "<sup data-nota=\"fn6_f\"><em>(f)</em></sup> Lança-lo-ha da luz para as trévas, e do mundo o transportará."
+    },
+    {
+      "n": 19,
+      "texto": "Não subsistirá a sua linhagem, nem a sua posteridade no seu Povo, nem reliquia alguma no seu paiz."
+    },
+    {
+      "n": 20,
+      "texto": "<sup data-nota=\"fn7_g\"><em>(g)</em></sup> No seu dia pasmarão os u[l]timos, e aos anciãos invadirá o horror.",
+      "notaEditorial": "ed18_1"
+    },
+    {
+      "n": 21,
+      "texto": "Taes pois serão as moradas do iniquo, e tal o paradeiro daquelle, que não conhece a Deos."
+    }
+  ],
+  "notas": {
+    "fn1_a": {
+      "rotulo": "(a)",
+      "texto": "<em>A luz do ímpio.</em> Isto he, a felicidade temporal dos ímpios. PEREIRA."
+    },
+    "fn2_b": {
+      "rotulo": "(b)",
+      "texto": "<em>E anda entre as suas malhas.</em> Segue-se huma comparação com as aves, ou animaes que se apanhão em redes, os quaes querendo livrar-se de huma malha, cahem noutra, e ficão mais embaraçados: assim tambem o ímpio huma vez entregue á concupiscencia, acostumado ao peccado, cada vez mais se entrega aos vicios. TIRINO."
+    },
+    "fn3_c": {
+      "rotulo": "(c)",
+      "texto": "<em>Contra elle.</em> O Hebreo tem: <em>Esforçará contra elle aos sequiosos</em>; aos ladrões, que desejão, e como que tem sede de vel-lo arruinado; ou aos que hão de entrar a possuir os seus bens, que se lançarão sobre elle, como o caçador sobre a preza que cahio no laço. PEREIRA."
+    },
+    "fn4_d": {
+      "rotulo": "(d)",
+      "texto": "<em>A sua confiança, &c.</em> Isto he, as suas riquezas, honras, e familia. Alguns entendem pela palavra <em>tabernaculo</em> o corpo, e assim a confiança de que aqui se falla, he a saude, e robustez do corpo, pois sobre ella he que o ímpio funda a esperança de huma dilatada, e feliz vida. PEREIRA."
+    },
+    "fn5_e": {
+      "rotulo": "(e)",
+      "texto": "<em>Será defumada d’enxofre.</em> Em sinal de maldição. PEREIRA."
+    },
+    "fn6_f": {
+      "rotulo": "(f)",
+      "texto": "<em>Lança-lo-ha da luz para as trévas.</em> Isto he; da vida para a morte. SACI."
+    },
+    "fn7_g": {
+      "rotulo": "(g)",
+      "texto": "<em>No seu dia, &c.</em> Isto he, da sua calamidade, e perdição. <em>Primi</em> são os mais anciãos, que cotejan[d]o o passado com o presente se horrorizarão. PEREIRA.",
+      "correcoes": [
+        {
+          "imagem": "/edicoes/figueiredo-original/jo/18-nota-g.png",
+          "descricao": "Trecho da nota (g) com um traço vertical entre «cotejan» e «o».",
+          "local": "Figueiredo, tomo VIII, p. 458, nota (g) a Jó 18:20.",
+          "explicacao": "A haste está visível, mas a parte curva da letra desapareceu. A nota (6) de 1950 traz «cotejando o passado com o presente».",
+          "sugestao": "d",
+          "fonte": {
+            "titulo": "Jó 18:20, nota (6), edição de 1950, volume IV, p. 383.",
+            "url": "/edicoes/figueiredo/jo/18.pdf#page=3"
+          },
+          "pdf": "/edicoes/figueiredo-original/jo/18.pdf#page=4"
+        }
+      ]
+    },
+    "ed18_1": {
+      "rotulo": "Nota editorial",
+      "texto": "A letra após «u» ficou parcialmente apagada na mudança de linha.",
+      "correcoes": [
+        {
+          "imagem": "/edicoes/figueiredo-original/jo/18-20-ultimos.png",
+          "descricao": "Fim da linha de Jó 18:20 junto à margem direita e continuação de «u[l]timos».",
+          "local": "Figueiredo, tomo VIII, p. 458, Jó 18:20.",
+          "explicacao": "Restam o topo e a base da letra depois de «u». A edição de 1950 traz «últimos» na mesma passagem.",
+          "sugestao": "l",
+          "fonte": {
+            "titulo": "Jó 18:20, edição de 1950, volume IV, p. 383.",
+            "url": "/edicoes/figueiredo/jo/18.pdf#page=3"
+          },
+          "pdf": "/edicoes/figueiredo-original/jo/18.pdf#page=4"
+        }
+      ]
+    }
+  }
+}

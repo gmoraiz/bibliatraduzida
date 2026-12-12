@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-08.pdf",
+      "paginas": [
+        522,
+        527
+      ],
+      "sha256": "9bf5b1be66890eb068dbf6d261a5609df7e686fd576c24f21adfd04be059f558"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "AO Todo-poderoso os tempos"
+  },
+  "ultimo": {
+    "versiculo": 25,
+    "trecho": "as minhas palavras diante de Deos?"
+  },
+  "recorte_sha256": "274f7e0f2773ca25e60324930f8ec695b213f84cce093359fa4eda7dd57ef578",
+  "observacao": "O versículo 23 termina na p. 487, que traz também os versículos 24 e 25 e o início de Jó 25. Duas leituras do sumário, dos 25 versículos e das 11 notas.",
+  "ocr_sha256": "930624b68d864409033faef956a12916fe4a27b600340fb341d08569ccb778cb"
+}

@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-08.pdf",
+      "paginas": [
+        548,
+        553
+      ],
+      "sha256": "9bf5b1be66890eb068dbf6d261a5609df7e686fd576c24f21adfd04be059f558"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "POrém agora zombão de mim"
+  },
+  "ultimo": {
+    "versiculo": 31,
+    "trecho": "nas vozes dos que chorão."
+  },
+  "recorte_sha256": "c3d6aad93ac6ce99a365a576d0a82c822e39513d1d4e59e4c158ee0ea1a02e2c",
+  "observacao": "O versículo 11 e a nota (c) passam para a p. 510. A p. 513 contém o fim do versículo 30, o versículo 31 e o início de Jó 31. Em 30:9, nota (b), a fotografia da p. 509 mostra a falha em «Trogl[o]ditas». A vogal proposta com base em «Troglodnas» na nota (2) de 1950 permanece conjectural. Duas leituras do sumário, dos 31 versículos e das 8 notas.",
+  "ocr_sha256": "96621ee2cdbe0e8b06a0172ab354881bf937f5026f2fe3fa5889ccb361af55e6"
+}

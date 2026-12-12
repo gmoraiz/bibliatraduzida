@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-08.pdf",
+      "paginas": [
+        563,
+        569
+      ],
+      "sha256": "9bf5b1be66890eb068dbf6d261a5609df7e686fd576c24f21adfd04be059f558"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "OUve pois, Job, as minhas palavras"
+  },
+  "ultimo": {
+    "versiculo": 33,
+    "trecho": "e eu te ensinarei a sabedoria."
+  },
+  "observacao": "Tomo VIII, pp. 523–529. A p. 523 traz também o fim de XXXII e a p. 529 o início de XXXIV.",
+  "recorte_sha256": "25c3f5634d4800942a6e07bb101bf4fdc9394944892d502eded37191681decec",
+  "ocr_sha256": "dc9cc56155b82dbca9a9dced1ebea52b664ced564574aeb4e6d2ec481ba48e34"
+}

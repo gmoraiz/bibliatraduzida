@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-08.pdf",
+      "paginas": [
+        541,
+        547
+      ],
+      "sha256": "9bf5b1be66890eb068dbf6d261a5609df7e686fd576c24f21adfd04be059f558"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "ACcrescentou tambem Job"
+  },
+  "ultimo": {
+    "versiculo": 25,
+    "trecho": "era todavia o consolador dos afflictos."
+  },
+  "recorte_sha256": "15161ba75e17ca1dcd30498fe907a49248b5b70858030d02062245f69d4e508e",
+  "observacao": "A p. 501 contém o final de Jó 28. A nota (b) continua na p. 503. A nota (e) de 29:18 começa na p. 503 e vai até a p. 507. Duas leituras do sumário, dos 25 versículos e das 6 notas.",
+  "ocr_sha256": "8c4bf8abb19a450f8c8f8fba4e723000cd5b96a7521730c4affefddf614fa02e"
+}

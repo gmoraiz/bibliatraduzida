@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-08.pdf",
+      "paginas": [
+        527,
+        528
+      ],
+      "sha256": "9bf5b1be66890eb068dbf6d261a5609df7e686fd576c24f21adfd04be059f558"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "E Respondendo Baldad Suhita"
+  },
+  "ultimo": {
+    "versiculo": 6,
+    "trecho": "que he hum bichinho?"
+  },
+  "recorte_sha256": "488009265e5f3e88c100c9416a7b9355d0595c85bc49d78a490a831a0f438720",
+  "observacao": "O capítulo começa depois de Jó 24 na p. 487. O versículo 3 e a nota (b) continuam na p. 488, compartilhada com Jó 26. Duas leituras do sumário, dos 6 versículos e das 2 notas.",
+  "ocr_sha256": "33ccb188837082d28d1b307ae9c96072196b50e24463345ae7836327016eca26"
+}

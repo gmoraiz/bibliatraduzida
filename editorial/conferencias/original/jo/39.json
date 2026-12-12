@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-08.pdf",
+      "paginas": [
+        596,
+        601
+      ],
+      "sha256": "9bf5b1be66890eb068dbf6d261a5609df7e686fd576c24f21adfd04be059f558"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "(a) POr ventura sabes o tempo"
+  },
+  "ultimo": {
+    "versiculo": 35,
+    "trecho": "ás quaes nada mais accrescentarei."
+  },
+  "observacao": "Tomo VIII, pp. 566–571. A p. 571 traz também o início de XL depois da nota (g).",
+  "recorte_sha256": "42b13e0ffe913849964246625eaf748320540384ed710bd28784184514298898",
+  "ocr_sha256": "1d5149147030d962c1af996a244cb416763c3df56cce4ce5e481dc71ddf3d7fc"
+}

@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-08.pdf",
+      "paginas": [
+        495,
+        498
+      ],
+      "sha256": "9bf5b1be66890eb068dbf6d261a5609df7e686fd576c24f21adfd04be059f558"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "E Respondendo Baldad"
+  },
+  "ultimo": {
+    "versiculo": 21,
+    "trecho": "não conhece a Deos."
+  },
+  "recorte_sha256": "548a359fcfcd2f9608ce938b77e890246fbbe4db1102c1f098f9f1b70d475945",
+  "observacao": "Páginas impressas 455–458. A página física 495 contém também o fim do capítulo XVII e a 498 o início do XIX. Em 18:12 lê-se «enfranquecerá». As fotografias de 18:20 e da nota (g) mostram a perda parcial de duas letras. As sugestões «u[l]timos» e «cotejan[d]o» são conjecturais e se apoiam no versículo 20 e na nota (6) de 1950, volume IV, p. 383. Cartão original-jo-18-20.",
+  "ocr_sha256": "3e26b2e4231bbb35967e9bd4fecb54d46e697e75fc6c07a3dc83463c94353731"
+}

@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-08.pdf",
+      "paginas": [
+        429,
+        432
+      ],
+      "sha256": "9bf5b1be66890eb068dbf6d261a5609df7e686fd576c24f21adfd04be059f558"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "E Succedeo que em certo dia"
+  },
+  "ultimo": {
+    "versiculo": 13,
+    "trecho": "a dor era excessiva."
+  },
+  "recorte_sha256": "cf1d25a92f82f74f28f789d2e6fc12ede08c03e0090f62b4d57232f6a6ff9c24",
+  "observacao": "Tomo VIII, páginas impressas 389–392. Começa após o rodapé (g) de Job I na p. física 429. O v. 13 termina antes do título de Job III na p. física 432.",
+  "ocr_sha256": "4f94c2432a1471f7856cbb5f27dbb31903781cca96cb92314b5572e0d261411c"
+}

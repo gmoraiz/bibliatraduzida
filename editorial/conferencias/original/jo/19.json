@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-08.pdf",
+      "paginas": [
+        498,
+        503
+      ],
+      "sha256": "9bf5b1be66890eb068dbf6d261a5609df7e686fd576c24f21adfd04be059f558"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "E Respondendo Job, disse:"
+  },
+  "ultimo": {
+    "versiculo": 29,
+    "trecho": "e sabei que ha juizo."
+  },
+  "recorte_sha256": "7f70029fccc2d48e8beede3ba705ee2a545ad2e822b395c84b2dceea96fb6c8e",
+  "observacao": "Páginas impressas 458–463. A página física 498 contém também o fim do capítulo XVIII e a 503 o início do XX. As notas (a), (b) e (f) continuam nas páginas físicas 500, 501 e 503, respectivamente. Em 19:24 há duas chamadas, (d) e (e).",
+  "ocr_sha256": "f93b6dedeb31dd318a9051fa4cfb1e729aabe817339ddeafba4809fcc38f93fb"
+}

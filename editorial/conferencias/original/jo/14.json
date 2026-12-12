@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-08.pdf",
+      "paginas": [
+        478,
+        482
+      ],
+      "sha256": "9bf5b1be66890eb068dbf6d261a5609df7e686fd576c24f21adfd04be059f558"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "O Homem nascido da mulher"
+  },
+  "ultimo": {
+    "versiculo": 22,
+    "trecho": "chorará sobre si mesmo."
+  },
+  "recorte_sha256": "3ab6820640bfc2054bea28a45a1e8a6a042ffcb343f09a5a5d7bcc66518c0ba9",
+  "observacao": "Páginas impressas 438–442. O versículo 4 tem duas chamadas. A nota (a) passa da página física 478 à 479, onde também se lê a nota (b).",
+  "ocr_sha256": "710b89b85d2b7f3babf712f36e6509428c171895db885d9761f7edead7e999ca"
+}

@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-08.pdf",
+      "paginas": [
+        483,
+        487
+      ],
+      "sha256": "9bf5b1be66890eb068dbf6d261a5609df7e686fd576c24f21adfd04be059f558"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "MAs respondendo Elifaz de Theman"
+  },
+  "ultimo": {
+    "versiculo": 35,
+    "trecho": "o seu coração inventa enganos."
+  },
+  "recorte_sha256": "9ea035fdd5c27cbca375f42af17b33cec8b5332ca5dfed11d2319b19bc1acd9c",
+  "observacao": "Páginas impressas 443–447. A nota (e) principia na página física 485 e termina na 486.",
+  "ocr_sha256": "8558642310ff7ab912fb0e672245f194dc6538a2733bbba1377a323c0ad5daf9"
+}

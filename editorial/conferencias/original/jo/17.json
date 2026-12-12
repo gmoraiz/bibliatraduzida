@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-08.pdf",
+      "paginas": [
+        492,
+        495
+      ],
+      "sha256": "9bf5b1be66890eb068dbf6d261a5609df7e686fd576c24f21adfd04be059f558"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "O Meu espirito"
+  },
+  "ultimo": {
+    "versiculo": 16,
+    "trecho": "terei eu descanço?"
+  },
+  "recorte_sha256": "d1bc676bb3a06b51a939ff961238f3d32dc7d5bcc496594cb6bb8f905b875dba",
+  "observacao": "Páginas impressas 452–455. A página física 492 contém também o fim do capítulo XVI e a 495 o início do XVIII. A nota (e) continua na página física 495, antes do capítulo XVIII.",
+  "ocr_sha256": "cc1f3b108899f86ddecbfe0ea759de7ef55fe5ea964352b45f3baf34f437d277"
+}

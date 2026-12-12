@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-08.pdf",
+      "paginas": [
+        470,
+        473
+      ],
+      "sha256": "9bf5b1be66890eb068dbf6d261a5609df7e686fd576c24f21adfd04be059f558"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "MAs respondendo Job, disse:"
+  },
+  "ultimo": {
+    "versiculo": 25,
+    "trecho": "desatinar como bebedos."
+  },
+  "recorte_sha256": "6366a49144282c52a964c1df68567ae00426e6c3f24c188a10bccbc459936266",
+  "observacao": "Páginas impressas 430–433. A página física 473 contém também o início do capítulo XIII. A nota (b) continua na página física 471. Em 12,11 lê-se «pádar».",
+  "ocr_sha256": "3e5bcf70db03c3560f402c60ca3008cfc2582d6b6ca329447cf9cfedebe356f3"
+}
