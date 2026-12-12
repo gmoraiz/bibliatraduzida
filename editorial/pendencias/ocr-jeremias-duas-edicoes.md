@@ -75,7 +75,7 @@ A [prefação](../../edicoes/figueiredo-original/jeremias/introducao.pdf) ocupa 
 
 Foram corrigidos os limites de Jr 2, 7, 8, 10, 11, 18, 20, 21, 26, 28, 31, 34–43, 46, 48 e 52. O recorte de [Jr 21](../conferencias/original/jeremias/21.json) tinha apenas os vv. 11–14. A [página 392](../../edicoes/figueiredo-original/jeremias/52.pdf#page=1) reúne a conclusão de Jr 51,64 e a nota (r), o título de Jr 52 com a chamada (a), a data à margem e o começo do v. 1.
 
-A transcrição e a segunda leitura abrangem a prefação e [Jr 1–4](../../edicoes/figueiredo-original/jeremias/), incluindo sumários, notas e anotações marginais. O trecho «E vio a prevaricadora Judá sua irmã» abre o v. 8 de Jr 3 na original e termina o v. 7 em 1950.
+A transcrição e a segunda leitura abrangem a prefação e [Jr 1–10](../../edicoes/figueiredo-original/jeremias/), incluindo sumários, notas e anotações marginais. O trecho «E vio a prevaricadora Judá sua irmã» abre o v. 8 de Jr 3 na original e termina o v. 7 em 1950.
 
 | Capítulo | Páginas do PDF | Versículos | Notas impressas |
 | --- | --- | ---: | ---: |
@@ -83,22 +83,34 @@ A transcrição e a segunda leitura abrangem a prefação e [Jr 1–4](../../edi
 | [Jr 2](../conferencias/original/jeremias/2.json) | 32–43 | 37 | 20 |
 | [Jr 3](../conferencias/original/jeremias/3.json) | 43–52 | 25 | 17 |
 | [Jr 4](../conferencias/original/jeremias/4.json) | 53–62 | 31 | 21 |
-| **Total** | | **112** | **71** |
+| [Jr 5](../conferencias/original/jeremias/5.json) | 63–70 | 31 | 12 |
+| [Jr 6](../conferencias/original/jeremias/6.json) | 71–79 | 30 | 13 |
+| [Jr 7](../conferencias/original/jeremias/7.json) | 80–89 | 34 | 13 |
+| [Jr 8](../conferencias/original/jeremias/8.json) | 89–95 | 22 | 11 |
+| [Jr 9](../conferencias/original/jeremias/9.json) | 96–104 | 26 | 15 |
+| [Jr 10](../conferencias/original/jeremias/10.json) | 105–113 | 25 | 12 |
+| **Total** | | **280** | **147** |
 
-As 50 fotografias documentam 61 propostas de leitura entre colchetes. Cada cartão identifica as linhas afetadas e as fontes consultadas.
+As 86 fotografias documentam 103 propostas de leitura entre colchetes. Cada cartão identifica as linhas afetadas e as fontes consultadas.
 
 - [Nota (f) de Jr 1,5](original-jeremias-1-5-nota-f.md) e [nota (l) de Jr 1,10](original-jeremias-1-10-nota-l.md).
 - [Jr 2,35 e 37](original-jeremias-2-35-37.md) e [rodapés de Jr 2](original-jeremias-2-notas.md).
 - [Jr 3](original-jeremias-3-letras.md).
 - [Jr 4](original-jeremias-4-letras.md).
+- [Jr 5](original-jeremias-5-letras.md).
+- [Jr 6](original-jeremias-6-letras.md).
+- [Jr 7](original-jeremias-7-letras.md).
+- [Jr 8](original-jeremias-8-letras.md).
+- [Jr 9](original-jeremias-9-letras.md).
+- [Jr 10](original-jeremias-10-letras.md).
 
 ## Verificação
 
-As fichas de OCR abrangem os 52 capítulos de 1950 e Jr 1–4 da original. Na leitura e na comparação foram conferidos os sumários, os versículos, os 71 rodapés impressos da original e os 292 de 1950. As chamadas editoriais abrem a fotografia e a explicação da respectiva leitura.
+As fichas de OCR abrangem os 52 capítulos de 1950 e Jr 1–10 da original. Na leitura e na comparação foram conferidos os sumários, os versículos, os 147 rodapés impressos da original e os 292 de 1950. As chamadas editoriais abrem a fotografia e a explicação da respectiva leitura.
 
 ## Continuação
 
-- Transcrever e cotejar Jr 5–52 na original, com duas leituras das páginas de cada capítulo. Validar a base de 1950 e a ficha do recorte da original antes do cotejo.
+- Transcrever e cotejar Jr 11–52 na original, com duas leituras das páginas de cada capítulo. Validar a base de 1950 e a ficha do recorte da original antes do cotejo.
 - Validar os JSONs e as fichas. Conferir as chamadas, os rodapés e as fotos na leitura e na comparação.
 
 [Rotina editorial](../../AGENTS.md) · [Ficha de conferência](../conferencias/README.md)
