@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-12.pdf",
+      "paginas": [
+        93,
+        102
+      ],
+      "sha256": "3c0a36bfa26ec6f74b68f79d67a88ec8b521c69d3f36b163af7a85b61d00b518"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Oh quão bom e suave"
+  },
+  "ultimo": {
+    "versiculo": 27,
+    "trecho": "o remate da sua condemnação."
+  },
+  "recorte_sha256": "321c44bd64e24b066dbf41c1e8da50ed6eeffac34824b292099d4ad3d23b098e",
+  "observacao": "Conferidas as imagens e a sequência completa do tomo XII nas páginas físicas 93–102, impressas 71–80. A nota (s) de 12,27 termina na página física 103, impressa 81, antes da nota (a) de 13,1. Em duas leituras foram cotejados o sumário, todos os versículos, as chamadas e os rodapés com as páginas do exemplar.",
+  "ocr_sha256": "794798833ab320ac044292e8bba2e1610768a19085eb8f05801c5a7195070422"
+}

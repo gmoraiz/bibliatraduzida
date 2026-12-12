@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-12.pdf",
+      "paginas": [
+        87,
+        93
+      ],
+      "sha256": "3c0a36bfa26ec6f74b68f79d67a88ec8b521c69d3f36b163af7a85b61d00b518"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Ella he a que dirigio"
+  },
+  "ultimo": {
+    "versiculo": 27,
+    "trecho": "que amas as almas."
+  },
+  "recorte_sha256": "1344df13c998d02dd5c95138fce1b79851a378a300d6fc0080016a59d38e801d",
+  "observacao": "Conferidas as imagens e a sequência completa do tomo XII nas páginas físicas 87–93, impressas 65–71. Em duas leituras foram cotejados o sumário, todos os versículos, as chamadas e os rodapés com as páginas do exemplar.",
+  "ocr_sha256": "15aee7af697d1a3989334952f80a421571759a6c4b55e617e24d1d3c5e691fdd"
+}

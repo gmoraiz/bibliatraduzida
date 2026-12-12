@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-12.pdf",
+      "paginas": [
+        81,
+        87
+      ],
+      "sha256": "3c0a36bfa26ec6f74b68f79d67a88ec8b521c69d3f36b163af7a85b61d00b518"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Esta guardou aquelle"
+  },
+  "ultimo": {
+    "versiculo": 21,
+    "trecho": "as linguas dos infantes."
+  },
+  "recorte_sha256": "f44a5357eb8ba7a8f1a4479a5dfc4bc1c0d4e7853736017dcf7f05315183c214",
+  "observacao": "Conferidas as imagens e a sequência completa do tomo XII nas páginas físicas 81–87, impressas 59–65. Em duas leituras foram cotejados o sumário, todos os versículos, as chamadas e os rodapés com as páginas do exemplar.",
+  "ocr_sha256": "b91ee21dade5605a4d1f00996a34d44e7f446eb805a088aa2a92414263baba2a"
+}
