@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-06.pdf",
+      "paginas": [
+        125,
+        128
+      ],
+      "sha256": "addd7af5bd175a522cceb9108079c389b561a0ae4d7f024a30174e1556179486"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Disseram pois discorrendo consigo"
+  },
+  "ultimo": {
+    "versiculo": 25,
+    "trecho": "os que são do seu partido. (7)"
+  },
+  "recorte_sha256": "4259964ab0372a167cb935307d7bbe72af0c7c5180754aa87b0c19d40d6a0587",
+  "observacao": "Conferidas as imagens do volume VI e a sequência integral do recorte, da página 125 à 128. Em duas leituras foram cotejados o sumário, todos os versículos, as chamadas e os rodapés com as páginas do exemplar.",
+  "ocr_sha256": "5535d84064ae9faed7d4c0ee7af4de13e40a8328e73368557b065f6c4a897d3f"
+}

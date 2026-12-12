@@ -1,0 +1,22 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-06.pdf",
+      "paginas": [
+        173,
+        177
+      ],
+      "sha256": "addd7af5bd175a522cceb9108079c389b561a0ae4d7f024a30174e1556179486"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Mas os teus santos tinham uma luz grandíssima"
+  },
+  "ultimo": {
+    "versiculo": 25,
+    "trecho": "esta prova da tua ira."
+  },
+  "recorte_sha256": "776f8da5872d060628427bc9dee2330c91660505bc7d0806f9186e6fa4a68019",
+  "observacao": "Conferidas as imagens do volume VI e a sequência integral do recorte, da página 173 à 177. A página 177 abre também o capítulo 19. O início do rodapé da página 173 pertence a 17,20."
+}

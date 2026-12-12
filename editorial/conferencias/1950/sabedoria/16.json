@@ -1,0 +1,22 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-06.pdf",
+      "paginas": [
+        164,
+        169
+      ],
+      "sha256": "addd7af5bd175a522cceb9108079c389b561a0ae4d7f024a30174e1556179486"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Por amor destas coisas e por outras"
+  },
+  "ultimo": {
+    "versiculo": 29,
+    "trecho": "como uma água inútil."
+  },
+  "recorte_sha256": "66cdc636aa64ba97d396184b9e60dee1a16df9a1a81214fc25f1c8561c192b81",
+  "observacao": "Conferidas as imagens do volume VI e a sequência integral do recorte, da página 164 à 169. A página 169 abre também o capítulo 17."
+}

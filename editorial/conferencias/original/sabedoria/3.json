@@ -1,0 +1,22 @@
+{
+  "fontes": [
+    {
+      "volume": "at-12.pdf",
+      "paginas": [
+        40,
+        45
+      ],
+      "sha256": "3c0a36bfa26ec6f74b68f79d67a88ec8b521c69d3f36b163af7a85b61d00b518"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Mas as almas dos justos"
+  },
+  "ultimo": {
+    "versiculo": 19,
+    "trecho": "iniqua são crueis."
+  },
+  "recorte_sha256": "28c01369cf8c26d254dc2e8a09be4ab5829a87adb95770af41141fcccb285e40",
+  "observacao": "Reposta a página 45, com o fim de 3,18, o versículo 19, o fim da nota (m) e a abertura do capítulo 4."
+}

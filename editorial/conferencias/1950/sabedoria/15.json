@@ -1,0 +1,22 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-06.pdf",
+      "paginas": [
+        161,
+        164
+      ],
+      "sha256": "addd7af5bd175a522cceb9108079c389b561a0ae4d7f024a30174e1556179486"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Mas tu, ó Deus nosso, és suave e verdadeiro"
+  },
+  "ultimo": {
+    "versiculo": 19,
+    "trecho": "do louvor de Deus: E da sua bênção. (4)"
+  },
+  "recorte_sha256": "cc69219510cbe091ff0513efbb8d978cb5daf5aaee6e37e39a374580180b8f20",
+  "observacao": "Conferidas as imagens do volume VI e a sequência integral do recorte, da página 161 à 164. A página 164 abre também o capítulo 16."
+}

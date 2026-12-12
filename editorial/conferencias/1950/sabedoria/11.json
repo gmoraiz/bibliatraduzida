@@ -1,0 +1,22 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-06.pdf",
+      "paginas": [
+        149,
+        151
+      ],
+      "sha256": "addd7af5bd175a522cceb9108079c389b561a0ae4d7f024a30174e1556179486"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Ela é a que dirigiu as suas obras"
+  },
+  "ultimo": {
+    "versiculo": 27,
+    "trecho": "Senhor, que amas as almas."
+  },
+  "recorte_sha256": "6b113427535ff57fda0fcd7777673bd1d308fb97a3b73d93bcba6772be3ef310",
+  "observacao": "Conferidas as imagens do volume VI e a sequência integral do recorte, da página 149 à 151. A página 151 abre também o capítulo 12."
+}

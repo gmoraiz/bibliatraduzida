@@ -1,0 +1,22 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-06.pdf",
+      "paginas": [
+        144,
+        146
+      ],
+      "sha256": "addd7af5bd175a522cceb9108079c389b561a0ae4d7f024a30174e1556179486"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Deus de meus pais, e Senhor de misericórdia"
+  },
+  "ultimo": {
+    "versiculo": 19,
+    "trecho": "Senhor, desde o princípio."
+  },
+  "recorte_sha256": "2c0bf03721e2557b9c55b60822d87174524d1c85d3d3f41f2e17c6ffd0d12112",
+  "observacao": "Conferidas as imagens do volume VI e a sequência integral do recorte, da página 144 à 146. A página 146 abre também o capítulo 10."
+}

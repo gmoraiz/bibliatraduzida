@@ -1,0 +1,22 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-06.pdf",
+      "paginas": [
+        135,
+        137
+      ],
+      "sha256": "addd7af5bd175a522cceb9108079c389b561a0ae4d7f024a30174e1556179486"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "A sabedoria é mais estimável"
+  },
+  "ultimo": {
+    "versiculo": 27,
+    "trecho": "e ela vos será proveitosa."
+  },
+  "recorte_sha256": "0f1b591a86f51bca946c91274caa5729aeda4ad8400bdfc018f1c82d1839c07f",
+  "observacao": "Conferidas as imagens do volume VI e a sequência integral do recorte, da página 135 à 137. A página 137 abre também o capítulo 7."
+}

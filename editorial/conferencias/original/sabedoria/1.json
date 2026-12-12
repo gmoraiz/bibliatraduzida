@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-12.pdf",
+      "paginas": [
+        27,
+        32
+      ],
+      "sha256": "3c0a36bfa26ec6f74b68f79d67a88ec8b521c69d3f36b163af7a85b61d00b518"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "(a) Amai a justiça"
+  },
+  "ultimo": {
+    "versiculo": 16,
+    "trecho": "do partido della."
+  },
+  "recorte_sha256": "97723bae3d6aed9d29401086f65511bc64196a920803adabd618a58145862c9c",
+  "observacao": "Páginas impressas 5–10. Repostas as páginas físicas 27–28, ausentes do recorte anterior. As notas (a), (i) e (q) continuam nas páginas 28, 30 e 32. Em duas leituras foram cotejados o sumário, todos os versículos, as chamadas e os rodapés com as páginas do exemplar.",
+  "ocr_sha256": "3c26849bff5b0ddf515ccc27dfb6ca77d2688ff5c390fe7a80ee70f6cbcd8154"
+}

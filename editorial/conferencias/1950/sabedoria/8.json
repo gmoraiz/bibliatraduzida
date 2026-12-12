@@ -1,0 +1,22 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-06.pdf",
+      "paginas": [
+        141,
+        144
+      ],
+      "sha256": "addd7af5bd175a522cceb9108079c389b561a0ae4d7f024a30174e1556179486"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "A sabedoria pois toca desde uma extremidade"
+  },
+  "ultimo": {
+    "versiculo": 21,
+    "trecho": "de todo o meu coração. (2)"
+  },
+  "recorte_sha256": "5b4c54e7f3816ed56f2a4229aa323bfa31fff36f8e3087730bcb11940eae7709",
+  "observacao": "Conferidas as imagens do volume VI e a sequência integral do recorte, da página 141 à 144. A página 144 abre também o capítulo 9. O versículo 21 começa na página 143 e termina na 144."
+}

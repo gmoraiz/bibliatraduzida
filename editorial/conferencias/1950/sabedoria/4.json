@@ -1,0 +1,22 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-06.pdf",
+      "paginas": [
+        130,
+        132
+      ],
+      "sha256": "addd7af5bd175a522cceb9108079c389b561a0ae4d7f024a30174e1556179486"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "O’ quão formosa é a geração casta e gloriosa"
+  },
+  "ultimo": {
+    "versiculo": 20,
+    "trecho": "contra êles as suas iniqüidades."
+  },
+  "recorte_sha256": "adec8dca04f736ac39cfa495bc42fd41cfcbceb10ffd5ac66847898fe4c3537b",
+  "observacao": "Conferidas as imagens do volume VI e a sequência integral do recorte, da página 130 à 132. A página 132 abre também o capítulo 5."
+}

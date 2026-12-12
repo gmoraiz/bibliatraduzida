@@ -1,0 +1,22 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-06.pdf",
+      "paginas": [
+        146,
+        148
+      ],
+      "sha256": "addd7af5bd175a522cceb9108079c389b561a0ae4d7f024a30174e1556179486"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Esta guardou aquêle, que foi por Deus formado"
+  },
+  "ultimo": {
+    "versiculo": 21,
+    "trecho": "as línguas dos infantes."
+  },
+  "recorte_sha256": "8d6bff9d4c321e8400796737a64c040107bcae18467b0aecfe596457d2710814",
+  "observacao": "Conferidas as imagens do volume VI e a sequência integral do recorte, da página 146 à 148."
+}

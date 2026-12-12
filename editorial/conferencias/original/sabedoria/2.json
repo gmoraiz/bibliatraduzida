@@ -1,0 +1,22 @@
+{
+  "fontes": [
+    {
+      "volume": "at-12.pdf",
+      "paginas": [
+        33,
+        40
+      ],
+      "sha256": "3c0a36bfa26ec6f74b68f79d67a88ec8b521c69d3f36b163af7a85b61d00b518"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "(a) Disserão pois"
+  },
+  "ultimo": {
+    "versiculo": 25,
+    "trecho": "os que são do seu partido."
+  },
+  "recorte_sha256": "fc0e36c9f3c1453b0c5e1f34365049f942308b79a4997a47baef0c32c8003fb7",
+  "observacao": "Reposta a página 40, com o fim da nota (t), o versículo 25, a nota (u) e a abertura do capítulo 3."
+}

@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-06.pdf",
+      "paginas": [
+        123,
+        125
+      ],
+      "sha256": "addd7af5bd175a522cceb9108079c389b561a0ae4d7f024a30174e1556179486"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Amai a justiça, vós os que julgais a terra."
+  },
+  "ultimo": {
+    "versiculo": 16,
+    "trecho": "do partido dela. (4)"
+  },
+  "recorte_sha256": "b72460fd117abedc168613a3bb0a12e962e9c2b7a69ba8a8135dca5cee23c91b",
+  "observacao": "Conferidas as imagens do volume VI e a sequência integral do recorte, da página 123 à 125. A página 125 abre também o capítulo 2. Em duas leituras foram cotejados o sumário, todos os versículos, as chamadas e os rodapés com as páginas do exemplar.",
+  "ocr_sha256": "0417a62653349fb9f440d342cb0f3d11504bc67a56c4330a740e9a80e88f7ea3"
+}

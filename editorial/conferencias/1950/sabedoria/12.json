@@ -1,0 +1,22 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-06.pdf",
+      "paginas": [
+        151,
+        155
+      ],
+      "sha256": "addd7af5bd175a522cceb9108079c389b561a0ae4d7f024a30174e1556179486"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "O’ quão bom e suave é, Senhor"
+  },
+  "ultimo": {
+    "versiculo": 27,
+    "trecho": "o remate da sua condenação."
+  },
+  "recorte_sha256": "ad3786252322801825dc18d53bc1477454a2be0ec9d81f4b03c14766f7eb397b",
+  "observacao": "Conferidas as imagens do volume VI e a sequência integral do recorte, da página 151 à 155. A página 155 abre também o capítulo 13."
+}

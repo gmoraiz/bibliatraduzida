@@ -1,0 +1,22 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-06.pdf",
+      "paginas": [
+        132,
+        135
+      ],
+      "sha256": "addd7af5bd175a522cceb9108079c389b561a0ae4d7f024a30174e1556179486"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Então se levantarão os justos"
+  },
+  "ultimo": {
+    "versiculo": 24,
+    "trecho": "os assentos dos poderosos."
+  },
+  "recorte_sha256": "d8726a334eb1c359b1ec5bc260c7a8b8e3848c386f7edfd56cb310ab3163629a",
+  "observacao": "Conferidas as imagens do volume VI e a sequência integral do recorte, da página 132 à 135. A página 135 abre também o capítulo 6."
+}
