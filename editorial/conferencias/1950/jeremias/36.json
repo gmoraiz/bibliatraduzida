@@ -1,0 +1,22 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-07.pdf",
+      "paginas": [
+        340,
+        344
+      ],
+      "sha256": "4aae758c79c7dc1d33b60eaafe744bb8e812f811c6ca10e4fb49d5455b0bad4f"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "E aconteceu isto no quarto ano de Joaquim,"
+  },
+  "ultimo": {
+    "versiculo": 32,
+    "trecho": "que as que tinha havido no primeiro."
+  },
+  "recorte_sha256": "c3e28d7d87b928951856142256811fb73b03ae1aa5911009122beba89722af5f",
+  "observacao": "A página 340 contém também o final de Jr 35. O rodapé (6) termina na 344. Jr 37 abre a 345."
+}

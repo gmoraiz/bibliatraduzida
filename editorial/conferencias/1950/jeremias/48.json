@@ -1,0 +1,22 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-07.pdf",
+      "paginas": [
+        378,
+        382
+      ],
+      "sha256": "4aae758c79c7dc1d33b60eaafe744bb8e812f811c6ca10e4fb49d5455b0bad4f"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Isto diz a Moab o Senhor dos exércitos,"
+  },
+  "ultimo": {
+    "versiculo": 47,
+    "trecho": "Até aqui os juízos contra Moab."
+  },
+  "recorte_sha256": "17eace83bb8ca95447666a23f089a5605f863f88b28b0365c2122857cb8f3a9e",
+  "observacao": "A página 378 contém também o final de Jr 47. A página 382 traz também o início de Jr 49. A nota (1) da 382 pertence a Jr 49."
+}

@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-14.pdf",
+      "paginas": [
+        25,
+        32
+      ],
+      "sha256": "2444d81c0fe533ebb906c98f23560dc0264dcbb47cb9d82c8fac384224d4e6a3"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "PALAVRAS de Jeremias filho d’Helcias"
+  },
+  "ultimo": {
+    "versiculo": 19,
+    "trecho": "para te livrar, diz o Senhor."
+  },
+  "recorte_sha256": "145ee9bfb43dfaa5c4eb752859c52c4f0be33904e591e6eb18e8c4e2764f6e84",
+  "observacao": "Páginas impressas 1–8. Data marginal em 1,1. O v. 5 atravessa as páginas 26–28. Continuam as notas (e) na 27, (i) na 29, (l) na 30 e (n) na 31. A 32 é compartilhada com Jr 2. As fotografias das páginas impressas 3 e 5 mostram perdas em «obrig[a]toria», «p[a]lavras» e «senti[d]o» na nota (f), e em «Un[a]m» na nota (l). As quatro letras são conjecturais.",
+  "ocr_sha256": "13af88222fa6976a1364bd2e646273f2f3371f4d716d79549f507aef8752467c"
+}

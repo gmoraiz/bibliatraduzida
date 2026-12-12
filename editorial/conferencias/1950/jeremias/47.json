@@ -1,0 +1,22 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-07.pdf",
+      "paginas": [
+        376,
+        378
+      ],
+      "sha256": "4aae758c79c7dc1d33b60eaafe744bb8e812f811c6ca10e4fb49d5455b0bad4f"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Palavra do Senhor, que foi dirigida ao profeta"
+  },
+  "ultimo": {
+    "versiculo": 7,
+    "trecho": "e ali lho tem prescrito?"
+  },
+  "recorte_sha256": "4d3c5415168bfa186b07e29282193bd5602b7ab7fd9769d349cf762b1c579486",
+  "observacao": "A página 376 contém também o final de Jr 46. A página 378 traz também o início de Jr 48. O rodapé (1) de Jr 47,1 continua na 377. O da 378 é de Jr 48."
+}

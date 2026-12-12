@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-07.pdf",
+      "paginas": [
+        239,
+        241
+      ],
+      "sha256": "4aae758c79c7dc1d33b60eaafe744bb8e812f811c6ca10e4fb49d5455b0bad4f"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Naquele tempo, disse o Senhor:"
+  },
+  "ultimo": {
+    "versiculo": 22,
+    "trecho": "da filha do meu povo? (3)"
+  },
+  "recorte_sha256": "a4a8e17440a67add0a663396a8128e1b8f11569215f22fea19b70b9d0cb12208",
+  "observacao": "A página 239 contém também o final de Jr 7. A nota (3) termina na página 241. Jr 9 começa na 242.",
+  "ocr_sha256": "ea69d0c745a1d9154347c74fb9ca54fb9f3f4d38b6ab7b41469da750200dadae"
+}

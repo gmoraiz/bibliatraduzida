@@ -1,0 +1,22 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-07.pdf",
+      "paginas": [
+        311,
+        315
+      ],
+      "sha256": "4aae758c79c7dc1d33b60eaafe744bb8e812f811c6ca10e4fb49d5455b0bad4f"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "E estas são as palavras da carta,"
+  },
+  "ultimo": {
+    "versiculo": 32,
+    "trecho": "Porque falou a prevaricação contra o Senhor."
+  },
+  "recorte_sha256": "a9fac567ba907d31161c8c7f6d1f544626d335e752c611b3d17727c878c6c7a4",
+  "observacao": "A página 311 contém também o final de Jr 28. A página 315 traz também o início de Jr 30. A nota (1) na 315 é de Jr 30,2."
+}

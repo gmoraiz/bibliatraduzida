@@ -1,0 +1,22 @@
+{
+  "fontes": [
+    {
+      "volume": "at-14.pdf",
+      "paginas": [
+        105,
+        113
+      ],
+      "sha256": "2444d81c0fe533ebb906c98f23560dc0264dcbb47cb9d82c8fac384224d4e6a3"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "OUvi a palavra que fallou o Senhor"
+  },
+  "ultimo": {
+    "versiculo": 25,
+    "trecho": "e dissipárão a sua gloria."
+  },
+  "recorte_sha256": "23a4de57f55dc0ff0629d5c720c627352588abab1b823d6bc3e96cef1a260906",
+  "observacao": "Páginas impressas 81–89. A página 112 traz a nota (n) e o início do v. 25. O fim está acima do título de Jr 11 na 113. A nota (a) da página 113 e toda a 114, antes incluída no PDF, são de Jr 11."
+}

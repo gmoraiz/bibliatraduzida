@@ -1,0 +1,22 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-07.pdf",
+      "paginas": [
+        302,
+        305
+      ],
+      "sha256": "4aae758c79c7dc1d33b60eaafe744bb8e812f811c6ca10e4fb49d5455b0bad4f"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "No princípio do reinado de Joaquim,"
+  },
+  "ultimo": {
+    "versiculo": 24,
+    "trecho": "nas mãos do povo, e o matassem."
+  },
+  "recorte_sha256": "c383e30d938e1b8f923594f16afe9c9f8f808bc0f7319873a83b85cbead5f3bb",
+  "observacao": "A página 305 encerra o relato sobre Aicam e o rodapé (5)."
+}

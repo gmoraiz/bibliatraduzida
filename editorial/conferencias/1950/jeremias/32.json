@@ -1,0 +1,22 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-07.pdf",
+      "paginas": [
+        325,
+        330
+      ],
+      "sha256": "4aae758c79c7dc1d33b60eaafe744bb8e812f811c6ca10e4fb49d5455b0bad4f"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Palavra que pelo Senhor foi dirigida a Jeremias"
+  },
+  "ultimo": {
+    "versiculo": 44,
+    "trecho": "os cativos dêles, diz o Senhor. (6)"
+  },
+  "recorte_sha256": "609deeedea2d9ab562861c213055fa3b4817ab6374c7d9e577e7872b65eda94c",
+  "observacao": "A página 325 contém também o final de Jr 31. A página 330 traz também o início de Jr 33. A nota (6) da página 330 comenta as cidades das planícies."
+}

@@ -1,0 +1,22 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-07.pdf",
+      "paginas": [
+        352,
+        355
+      ],
+      "sha256": "4aae758c79c7dc1d33b60eaafe744bb8e812f811c6ca10e4fb49d5455b0bad4f"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "O nono ano de Sedecias, rei de Judá,"
+  },
+  "ultimo": {
+    "versiculo": 18,
+    "trecho": "confiança em mim, diz o Senhor."
+  },
+  "recorte_sha256": "8c50f83f89171f4f2e8a82b6daa4acbbcdc1eb5cc0308af374b55455cd17d8e0",
+  "observacao": "A página 355 traz também o início de Jr 40. A nota (1) da página 355 pertence a Jr 40."
+}

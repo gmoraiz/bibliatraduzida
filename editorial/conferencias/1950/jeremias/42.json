@@ -1,0 +1,22 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-07.pdf",
+      "paginas": [
+        361,
+        364
+      ],
+      "sha256": "4aae758c79c7dc1d33b60eaafe744bb8e812f811c6ca10e4fb49d5455b0bad4f"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "E vieram todos os oficiais de guerra,"
+  },
+  "ultimo": {
+    "versiculo": 22,
+    "trecho": "onde quisestes entrar para ali viver."
+  },
+  "recorte_sha256": "20b53c04f5ce6d1674b8dabeba2b3c749663e62e32b6afca03cfc74316bf3d23",
+  "observacao": "A página 361 contém também o final de Jr 41. A página 364 traz também o início de Jr 43. Jr 42,1 ocupa as últimas linhas da página 361. Jr 43 começa depois de 42,22 na 364."
+}

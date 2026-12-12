@@ -1,0 +1,22 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-07.pdf",
+      "paginas": [
+        367,
+        371
+      ],
+      "sha256": "4aae758c79c7dc1d33b60eaafe744bb8e812f811c6ca10e4fb49d5455b0bad4f"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Palavra que foi dirigida por Jeremias"
+  },
+  "ultimo": {
+    "versiculo": 30,
+    "trecho": "e que procurava a sua alma. (4)"
+  },
+  "recorte_sha256": "d64e7d352f684c9892317fa8d1c5f6f58047a2bb3695fadcb3cdfb919376f6a9",
+  "observacao": "A nota (4) termina na 371 e Jr 45 abre a página 372."
+}

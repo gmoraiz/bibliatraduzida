@@ -1,0 +1,22 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-07.pdf",
+      "paginas": [
+        389,
+        396
+      ],
+      "sha256": "4aae758c79c7dc1d33b60eaafe744bb8e812f811c6ca10e4fb49d5455b0bad4f"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Palavra que o Senhor falou acêrca de Babilônia,"
+  },
+  "ultimo": {
+    "versiculo": 46,
+    "trecho": "o seu clamor foi ouvido entre as gentes."
+  },
+  "recorte_sha256": "2c088ef5097d1098d30728df5bafc2ecdcf42ed0ef56aebc486b23f618317d62",
+  "observacao": "A página 396 traz também o início de Jr 51. A nota (11) na 396 pertence a Jr 50,45. A nota (1) é de Jr 51."
+}

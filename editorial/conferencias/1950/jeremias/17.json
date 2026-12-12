@@ -1,0 +1,22 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-07.pdf",
+      "paginas": [
+        271,
+        275
+      ],
+      "sha256": "4aae758c79c7dc1d33b60eaafe744bb8e812f811c6ca10e4fb49d5455b0bad4f"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "O pecado de Judá está escrito"
+  },
+  "ultimo": {
+    "versiculo": 27,
+    "trecho": "Jerusalém e não se apagará."
+  },
+  "recorte_sha256": "4fb08dda944cd13bf6624834f2b06d37ac9143e51ec24b3fec63781654c52d97",
+  "observacao": "A página 271 contém também o final de Jr 16. A página 275 traz também o início de Jr 18. Na 275 o comentário sobre o Austro termina antes da nota (1) de Jr 18."
+}

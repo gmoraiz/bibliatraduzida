@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-07.pdf",
+      "paginas": [
+        226,
+        230
+      ],
+      "sha256": "4aae758c79c7dc1d33b60eaafe744bb8e812f811c6ca10e4fb49d5455b0bad4f"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Dai volta às ruas de Jerusalém,"
+  },
+  "ultimo": {
+    "versiculo": 31,
+    "trecho": "sôbre esta gente no seu último fim?"
+  },
+  "recorte_sha256": "a2a9b1a80a8f6b5882ae3b036cb5dd1f336323f701890d843b8ec830de447bc0",
+  "observacao": "A página 226 contém também o final de Jr 4. A página 230 traz também o início de Jr 6. A fotografia da página 227 documenta a falha em «verda[d]e» na nota (2). O segundo «d» é conjectural.",
+  "ocr_sha256": "29ba0d68f377b708f81ea7dc29dfdf69eae6faa75406a2744b27d619cd9ae62f"
+}

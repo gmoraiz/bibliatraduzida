@@ -1,0 +1,22 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-07.pdf",
+      "paginas": [
+        364,
+        366
+      ],
+      "sha256": "4aae758c79c7dc1d33b60eaafe744bb8e812f811c6ca10e4fb49d5455b0bad4f"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "E, aconteceu que, tendo Jeremias acabado"
+  },
+  "ultimo": {
+    "versiculo": 13,
+    "trecho": "os templos dos deuses do Egito. (3)"
+  },
+  "recorte_sha256": "e6a1d3167c181362e903545f87bc0d410439828882b2a4ea6c9dd4629960ff9a",
+  "observacao": "A página 364 contém também o final de Jr 42. O rodapé (3) termina na 366. Jr 44 abre a 367."
+}

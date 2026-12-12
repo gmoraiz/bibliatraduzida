@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-14.pdf",
+      "paginas": [
+        32,
+        43
+      ],
+      "sha256": "2444d81c0fe533ebb906c98f23560dc0264dcbb47cb9d82c8fac384224d4e6a3"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "E Me foi dirigida a mim a palavra"
+  },
+  "ultimo": {
+    "versiculo": 37,
+    "trecho": "e nada favoravel acharás nelle."
+  },
+  "recorte_sha256": "d9a1d2b3fc9e6df7c06e10e8e57bb057d67d9ca3b20e02e85339f6044af8d3f9",
+  "observacao": "Páginas impressas 8–19. A 32 contém o final de Jr 1. O PDF anterior terminava na 42, em «sahirás,». A 43 completa Jr 2,37 antes do título de Jr 3. As notas (a), (f), (p) e (u) continuam nas páginas físicas 33, 36, 39 e 41. As fotografias documentam perdas em «vir[t]ude» (n), «bech[a]rab» e «Vu[l]gata» (p), «ain[d]a» (q), «lançan[d]o-vos» (u), «caus[a]» e «juiz[o]» (v. 35) e «tu[a]» (v. 37), nas páginas impressas 14–15 e 17–19. As oito letras entre colchetes são conjecturais.",
+  "ocr_sha256": "d927711efdb615a86402f2653899e8f6badba7cdbb062417c7e177d835e30183"
+}

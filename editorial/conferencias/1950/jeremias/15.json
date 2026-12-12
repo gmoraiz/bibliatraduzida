@@ -1,0 +1,22 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-07.pdf",
+      "paginas": [
+        263,
+        267
+      ],
+      "sha256": "4aae758c79c7dc1d33b60eaafe744bb8e812f811c6ca10e4fb49d5455b0bad4f"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "E o Senhor me disse: Ainda que Moisés,"
+  },
+  "ultimo": {
+    "versiculo": 21,
+    "trecho": "e redimir-te-ei da mão dos fortes."
+  },
+  "recorte_sha256": "8512258759dd1fd1fe843e63316972e8b9e9481ca018cefeeccfa88a2d72d659",
+  "observacao": "A página 263 contém também o final de Jr 14. A página 267 traz também o início de Jr 16. O comentário sobre a conversão termina na 267 antes da nota (1) de Jr 16."
+}

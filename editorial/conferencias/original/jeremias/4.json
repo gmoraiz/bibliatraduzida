@@ -1,0 +1,22 @@
+{
+  "fontes": [
+    {
+      "volume": "at-14.pdf",
+      "paginas": [
+        53,
+        62
+      ],
+      "sha256": "2444d81c0fe533ebb906c98f23560dc0264dcbb47cb9d82c8fac384224d4e6a3"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "(a) SE tu, Israel, voltares,"
+  },
+  "ultimo": {
+    "versiculo": 31,
+    "trecho": "a minha alma por causa dos mortos."
+  },
+  "recorte_sha256": "165cede9957eb315e3d3c86f687f62e40f3aa404f7af9e37cce69c3dcf20b5ce",
+  "observacao": "Páginas impressas 29–38. O v. 1 passa da página 53 à 54. A 62 traz o final de Jr 4,30, o v. 31 e a continuação da nota de Jr 4,30."
+}

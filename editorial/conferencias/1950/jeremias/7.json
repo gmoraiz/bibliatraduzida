@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-07.pdf",
+      "paginas": [
+        234,
+        239
+      ],
+      "sha256": "4aae758c79c7dc1d33b60eaafe744bb8e812f811c6ca10e4fb49d5455b0bad4f"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Palavra que pelo Senhor foi dirigida a Jeremias,"
+  },
+  "ultimo": {
+    "versiculo": 34,
+    "trecho": "Porque a terra será posta em desolação."
+  },
+  "recorte_sha256": "7b98893ffc44232e5af3c81ef9fc5f7c9b0b4333831f949f1667b75ebdb103de",
+  "observacao": "A página 234 contém também o final de Jr 6. A página 239 traz também o início de Jr 8. O v. 34 iniciado na 238 termina antes do título de Jr 8 na 239, apesar do cabeçalho da página.",
+  "ocr_sha256": "bc4c5eeb67afd07c6edc02a497ce70b7369d0223d1f26d28f8d9203051e2ac7c"
+}

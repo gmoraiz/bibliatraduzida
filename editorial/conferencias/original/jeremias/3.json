@@ -1,0 +1,22 @@
+{
+  "fontes": [
+    {
+      "volume": "at-14.pdf",
+      "paginas": [
+        43,
+        52
+      ],
+      "sha256": "2444d81c0fe533ebb906c98f23560dc0264dcbb47cb9d82c8fac384224d4e6a3"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "VUlgarmente se diz:"
+  },
+  "ultimo": {
+    "versiculo": 25,
+    "trecho": "não ouvimos a voz do Senhor nosso Deos."
+  },
+  "recorte_sha256": "766948a7aabe40c93e80f68f6fd325ce3ca43487f74628598bf6aa106889c093",
+  "observacao": "Páginas impressas 19–28. O v. 1 começa após Jr 2,37 e continua na 44. Na página 52 terminam os vv. 24–25 e as notas (r) e (s)."
+}

@@ -1,0 +1,22 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-07.pdf",
+      "paginas": [
+        345,
+        347
+      ],
+      "sha256": "4aae758c79c7dc1d33b60eaafe744bb8e812f811c6ca10e4fb49d5455b0bad4f"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "E reinou o rei Sedecias,"
+  },
+  "ultimo": {
+    "versiculo": 20,
+    "trecho": "E ficou Jeremias no vestíbulo do cárcere."
+  },
+  "recorte_sha256": "e0f63de27bf1cac9094dc398738a9e232bcc8c669878f445bd091be1e65877b3",
+  "observacao": "O rodapé (3) da 347 encerra o capítulo. A página 348 abre Jr 38."
+}

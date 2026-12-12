@@ -1,0 +1,22 @@
+{
+  "fontes": [
+    {
+      "volume": "at-14.pdf",
+      "paginas": [
+        63,
+        70
+      ],
+      "sha256": "2444d81c0fe533ebb906c98f23560dc0264dcbb47cb9d82c8fac384224d4e6a3"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "DAi volta ás ruas de Jerusalem,"
+  },
+  "ultimo": {
+    "versiculo": 31,
+    "trecho": "sobre esta gente no seu ultimo fim?"
+  },
+  "recorte_sha256": "be4e34fdb7d67ee16bfc3a1750a7c495227ac342515bf6742295bc8e83f136ec",
+  "observacao": "Páginas impressas 39–46. A nota (a) de Jr 5,1 continua na página 64. A 70 começa no meio do v. 26 e vai até o final do v. 31."
+}

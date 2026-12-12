@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-07.pdf",
+      "paginas": [
+        245,
+        250
+      ],
+      "sha256": "4aae758c79c7dc1d33b60eaafe744bb8e812f811c6ca10e4fb49d5455b0bad4f"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Ouvi a palavra que falou o Senhor"
+  },
+  "ultimo": {
+    "versiculo": 25,
+    "trecho": "e dissiparam a sua glória."
+  },
+  "recorte_sha256": "937d791195544dfb85ee235c2c978411bb296b19cd18c57abf3de73e0a2034fb",
+  "observacao": "A página 245 contém também o final de Jr 9. A página 250 traz também o início de Jr 11. A nota (9) de Jr 10,23 passa da 249 à 250.",
+  "ocr_sha256": "e7985fdfe572623713fe43bc155e78a52cfc703938d10d846c032757ef29a921"
+}

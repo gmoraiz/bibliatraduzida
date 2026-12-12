@@ -1,0 +1,22 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-07.pdf",
+      "paginas": [
+        355,
+        358
+      ],
+      "sha256": "4aae758c79c7dc1d33b60eaafe744bb8e812f811c6ca10e4fb49d5455b0bad4f"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Palavra que foi dirigida pelo Senhor a Jeremias,"
+  },
+  "ultimo": {
+    "versiculo": 16,
+    "trecho": "de Ismael é falso. (6)"
+  },
+  "recorte_sha256": "1b1a7578e07deb4a82019bfbb676537bf77428329695a7a9d6fde22f3ab2bc12",
+  "observacao": "A página 355 contém também o final de Jr 39. A página 358 traz também o início de Jr 41. Na 358, os rodapés (5) e (6) são de Jr 40."
+}

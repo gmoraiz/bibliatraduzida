@@ -1,0 +1,22 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-07.pdf",
+      "paginas": [
+        290,
+        295
+      ],
+      "sha256": "4aae758c79c7dc1d33b60eaafe744bb8e812f811c6ca10e4fb49d5455b0bad4f"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Ai dos pastôres, que perdem"
+  },
+  "ultimo": {
+    "versiculo": 40,
+    "trecho": "que nunca se apagará da memória."
+  },
+  "recorte_sha256": "b9c72ec7883658770724945d1f33c863016ad3caab283c5308a7b20729d2eba0",
+  "observacao": "A página 290 contém também o final de Jr 22. A página 295 traz também o início de Jr 24. A nota (1) da 295 pertence a Jr 24,1."
+}

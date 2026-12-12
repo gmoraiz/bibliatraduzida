@@ -1,0 +1,22 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-07.pdf",
+      "paginas": [
+        396,
+        403
+      ],
+      "sha256": "4aae758c79c7dc1d33b60eaafe744bb8e812f811c6ca10e4fb49d5455b0bad4f"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Isto diz o Senhor: Eis-aí levantarei"
+  },
+  "ultimo": {
+    "versiculo": 64,
+    "trecho": "Até aqui as palavras de Jeremias. (10)"
+  },
+  "recorte_sha256": "1e93a439e7e47ecb95260e38aed4db3cef683fde951ef23e504c66943573f2fa",
+  "observacao": "A página 396 contém também o final de Jr 50. O versículo termina na página 403. A nota (10) continua no volume VII, página física suplementar 404, de «esta mesma instrução» até «no capítulo 28. — Calmet.», antes da nota (1) de Jr 52."
+}

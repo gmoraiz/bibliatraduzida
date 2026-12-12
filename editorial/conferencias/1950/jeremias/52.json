@@ -1,0 +1,22 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-07.pdf",
+      "paginas": [
+        404,
+        408
+      ],
+      "sha256": "4aae758c79c7dc1d33b60eaafe744bb8e812f811c6ca10e4fb49d5455b0bad4f"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Filho de vinte e um anos era Sedecias,"
+  },
+  "ultimo": {
+    "versiculo": 34,
+    "trecho": "para todos os dias da sua vida."
+  },
+  "recorte_sha256": "44282cf407c5f06974d1a2361cc3008a0769b7892dc3c4e77b251d0a320bebe2",
+  "observacao": "A página 404 traz a continuação da nota (10) de Jr 51 antes da nota (1) de Jr 52. O v. 34 e a nota (4) terminam na 408. Na 409 abre-se a introdução das Lamentações."
+}

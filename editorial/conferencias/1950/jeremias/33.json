@@ -1,0 +1,22 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-07.pdf",
+      "paginas": [
+        330,
+        333
+      ],
+      "sha256": "4aae758c79c7dc1d33b60eaafe744bb8e812f811c6ca10e4fb49d5455b0bad4f"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "E foi dirigida a palavra do Senhor a Jeremias"
+  },
+  "ultimo": {
+    "versiculo": 26,
+    "trecho": "e me compadecerei dêles."
+  },
+  "recorte_sha256": "69091030037bbf650d3824cc120db8457b7d6e72724b56b562901ac7e62ccdd8",
+  "observacao": "A página 330 contém também o final de Jr 32. A nota (4) termina na 333. Jr 34 começa na 334."
+}

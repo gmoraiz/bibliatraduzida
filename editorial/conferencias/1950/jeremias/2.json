@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-07.pdf",
+      "paginas": [
+        209,
+        216
+      ],
+      "sha256": "4aae758c79c7dc1d33b60eaafe744bb8e812f811c6ca10e4fb49d5455b0bad4f"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "E me foi dirigida a palavra do Senhor,"
+  },
+  "ultimo": {
+    "versiculo": 37,
+    "trecho": "nada favorável acharás nêle."
+  },
+  "recorte_sha256": "5b353068e621f27671306d5455e1c2bb26cce3c444291ca06b19f1c59ee8325a",
+  "observacao": "A página 209 contém também o final de Jr 1. A página 216 traz também o início de Jr 3. Na página 209 a nota (1) de Jr 2 começa depois da (9) de Jr 1. O rodapé (1) da 216 já pertence a Jr 3. A fotografia 2-7-l.png documenta a falha na haste de uma letra em Jr 2,7, p. 210. Em «de[l]a», o l é conjectural. A nota (1) passa da 209 à 210.",
+  "ocr_sha256": "1cf8242ebe50cbe58cf5b62e8c38214ac0c6a6be190c0afff42b48a63b156253"
+}

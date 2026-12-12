@@ -1,0 +1,22 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-07.pdf",
+      "paginas": [
+        284,
+        286
+      ],
+      "sha256": "4aae758c79c7dc1d33b60eaafe744bb8e812f811c6ca10e4fb49d5455b0bad4f"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Palavra, que foi dirigida pelo Senhor a Jeremias,"
+  },
+  "ultimo": {
+    "versiculo": 14,
+    "trecho": "E tudo devorará em roda dela."
+  },
+  "recorte_sha256": "33e02c5c27e907d5b79881e4781950c1a3cf5803963e71efff6a7bbba2912681",
+  "observacao": "A página 284 contém também o final de Jr 20. A página 286 traz também o início de Jr 22. Na página 286 o título de Jr 22 segue o v. 14."
+}

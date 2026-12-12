@@ -1,0 +1,22 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-07.pdf",
+      "paginas": [
+        348,
+        351
+      ],
+      "sha256": "4aae758c79c7dc1d33b60eaafe744bb8e812f811c6ca10e4fb49d5455b0bad4f"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "E ouviu Safacias, filho de Matan,"
+  },
+  "ultimo": {
+    "versiculo": 28,
+    "trecho": "E de fato foi tomada Jerusalém. (4)"
+  },
+  "recorte_sha256": "a7976ac42391701ee264ec0c64a215f217b682bcff4c2e6f41fc48991839fa99",
+  "observacao": "A nota (4) encerra a página 351. Jr 39 começa na 352."
+}

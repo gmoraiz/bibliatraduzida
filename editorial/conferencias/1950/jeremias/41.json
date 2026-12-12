@@ -1,0 +1,22 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-07.pdf",
+      "paginas": [
+        358,
+        361
+      ],
+      "sha256": "4aae758c79c7dc1d33b60eaafe744bb8e812f811c6ca10e4fb49d5455b0bad4f"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "E aconteceu no mês sétimo, que veio Ismael,"
+  },
+  "ultimo": {
+    "versiculo": 18,
+    "trecho": "pôsto por governador na terra de Judá."
+  },
+  "recorte_sha256": "eac895474744fb1ac559bf9d6e5007d0a9352a32932587e69d050fe7e496f552",
+  "observacao": "A página 358 contém também o final de Jr 40. A página 361 traz também o início de Jr 42. O primeiro versículo passa da página 358 à 359."
+}

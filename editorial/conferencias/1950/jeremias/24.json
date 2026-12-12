@@ -1,0 +1,22 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-07.pdf",
+      "paginas": [
+        295,
+        297
+      ],
+      "sha256": "4aae758c79c7dc1d33b60eaafe744bb8e812f811c6ca10e4fb49d5455b0bad4f"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Mostrou-me o Senhor a seguinte visão:"
+  },
+  "ultimo": {
+    "versiculo": 10,
+    "trecho": "que lhes dei a êles, e a seus pais."
+  },
+  "recorte_sha256": "b536cfc7875c30b956811aaa54b8d655459692a608bf48891050887781b9f8dc",
+  "observacao": "A página 295 contém também o final de Jr 23. A página 297 traz também o início de Jr 25. O v. 10 passa da 296 à 297, cujo cabeçalho só menciona Jr 25."
+}

@@ -1,0 +1,22 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-07.pdf",
+      "paginas": [
+        309,
+        311
+      ],
+      "sha256": "4aae758c79c7dc1d33b60eaafe744bb8e812f811c6ca10e4fb49d5455b0bad4f"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "E naquele ano no princípio do reinado"
+  },
+  "ultimo": {
+    "versiculo": 17,
+    "trecho": "àquele ano, no sétimo mês."
+  },
+  "recorte_sha256": "b5098fa5dd0c04cfe34d97439592f95fef6f9ed0f7552e5915a628d65072526b",
+  "observacao": "A página 309 contém também o final de Jr 27. A página 311 traz também o início de Jr 29. Os rodapés da 311 já pertencem a Jr 29."
+}

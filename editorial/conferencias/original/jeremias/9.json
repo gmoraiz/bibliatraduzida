@@ -1,0 +1,22 @@
+{
+  "fontes": [
+    {
+      "volume": "at-14.pdf",
+      "paginas": [
+        96,
+        104
+      ],
+      "sha256": "2444d81c0fe533ebb906c98f23560dc0264dcbb47cb9d82c8fac384224d4e6a3"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "(a) QUem dará agua á minha cabeça,"
+  },
+  "ultimo": {
+    "versiculo": 26,
+    "trecho": "huns incircumcisos de coração."
+  },
+  "recorte_sha256": "a1477d423717ee581c15115b4b6161ad700bc0a5cbed942a14a288edcb92dc5a",
+  "observacao": "Páginas impressas 72–80. O v. 25 continua na página 104, onde terminam o v. 26 e as notas (p) e (q)."
+}

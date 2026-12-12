@@ -1,0 +1,22 @@
+{
+  "fontes": [
+    {
+      "volume": "at-14.pdf",
+      "paginas": [
+        80,
+        89
+      ],
+      "sha256": "2444d81c0fe533ebb906c98f23560dc0264dcbb47cb9d82c8fac384224d4e6a3"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "PAlavra que pelo Senhor foi dirigida a Jeremias,"
+  },
+  "ultimo": {
+    "versiculo": 34,
+    "trecho": "porque a terra será posta em desolação."
+  },
+  "recorte_sha256": "510ac91435e04b84604d5f80dd5cc38f6dd58d00a67483ca47d3cad5554300a5",
+  "observacao": "Páginas impressas 56–65. A página 89 contém os vv. 33–34 antes de Jr 8. A nota (a) dessa página já pertence a Jr 8,1. Retirada a página 90, exclusiva de Jr 8."
+}

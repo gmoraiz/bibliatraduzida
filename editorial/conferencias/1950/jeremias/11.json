@@ -1,0 +1,22 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-07.pdf",
+      "paginas": [
+        250,
+        253
+      ],
+      "sha256": "4aae758c79c7dc1d33b60eaafe744bb8e812f811c6ca10e4fb49d5455b0bad4f"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Palavra que foi dirigida pelo Senhor a Jerusalém,"
+  },
+  "ultimo": {
+    "versiculo": 23,
+    "trecho": "ano de visitação para êles."
+  },
+  "recorte_sha256": "5e18ad309c80d2ea173e228a7af11a19378300173de4a7fd00f7dd391b2c0cfd",
+  "observacao": "A página 250 contém também o final de Jr 10. O comentário que termina na página 253 trata do pão e da carne. Jr 12 começa na 254."
+}

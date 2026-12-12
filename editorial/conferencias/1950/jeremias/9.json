@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-07.pdf",
+      "paginas": [
+        242,
+        245
+      ],
+      "sha256": "4aae758c79c7dc1d33b60eaafe744bb8e812f811c6ca10e4fb49d5455b0bad4f"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Quem dará água à minha cabeça,"
+  },
+  "ultimo": {
+    "versiculo": 26,
+    "trecho": "uns incircuncisos de coração."
+  },
+  "recorte_sha256": "0d0259e20ad51456e07aa05c0b5803d22a7e596392fe5ed7f95308d86e54b56d",
+  "observacao": "A página 245 traz também o início de Jr 10. A nota (1) da 245 pertence a Jr 10,2.",
+  "ocr_sha256": "19a356ae489eddc2a14ce2210cd3e80bbba9615c0f6ca905cfe13264f16a42f3"
+}

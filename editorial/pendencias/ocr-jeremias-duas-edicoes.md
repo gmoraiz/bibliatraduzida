@@ -1,13 +1,50 @@
 # Transcrever Jeremias em 1950 e na original
 
-- Estado: backlog
+- Estado: em-andamento
 - Prioridade: normal
 - Livro: jeremias
 - Capítulos: 1-52
 
-Os capítulos 1–52 têm PDF nas duas edições. Falta o JSON de cada capítulo nas duas pastas. [PDFs de 1950](../../edicoes/figueiredo/jeremias/) · [PDFs da original](../../edicoes/figueiredo-original/jeremias/)
+## Edição de 1950
 
-1. **1950.** Conferir o recorte no exemplar, registrar as páginas na ficha do capítulo e transcrever os versículos, o sumário e os rodapés. Fonte de 1950 em [volume-07.pdf](../../material/biblia-figueiredo-1950/volume-07.pdf).
-2. **Original.** Para cada capítulo N, consultar `python scripts/conferencia.py ocr 1950 jeremias N`. Com a base aceita, conferir o PDF da original na própria fonte, registrar a ficha e transcrever o texto e as notas conforme o impresso. Fonte da original em [at-14.pdf](../../material/biblia-figueiredo-original/at-14.pdf).
+A [introdução](../../edicoes/figueiredo/jeremias/introducao.pdf) ocupa as páginas 198–204 do [volume VII](../../material/biblia-figueiredo-1950/volume-07.pdf). Os [52 recortes](../conferencias/1950/jeremias/) foram conferidos no volume, páginas 205–408. A nota (10) de [Jr 51,64](../conferencias/1950/jeremias/51.json) continua na página suplementar 404, depois do fim do versículo na 403.
 
-Concluir quando os capítulos 1–52 tiverem JSON nas duas edições, com segunda leitura e evidência integral por capítulo. Validar com `python scripts/conferir_ocr.py 1950 jeremias` e `python scripts/conferir_ocr.py original jeremias`. Ao publicar o primeiro texto da original, cadastrar o livro no índice da edição. [rotina editorial](../../AGENTS.md) · [ficha de conferência](../conferencias/README.md)
+A transcrição e a segunda leitura abrangem a introdução e [Jr 1–10](../../edicoes/figueiredo/jeremias/), com sumários e rodapés.
+
+| Capítulo | Páginas do PDF | Versículos | Notas impressas |
+| --- | --- | ---: | ---: |
+| [Jr 1](../conferencias/1950/jeremias/1.json) | 205–209 | 19 | 9 |
+| [Jr 2](../conferencias/1950/jeremias/2.json) | 209–216 | 37 | 16 |
+| [Jr 3](../conferencias/1950/jeremias/3.json) | 216–221 | 25 | 12 |
+| [Jr 4](../conferencias/1950/jeremias/4.json) | 221–226 | 31 | 11 |
+| [Jr 5](../conferencias/1950/jeremias/5.json) | 226–230 | 31 | 6 |
+| [Jr 6](../conferencias/1950/jeremias/6.json) | 230–234 | 30 | 4 |
+| [Jr 7](../conferencias/1950/jeremias/7.json) | 234–239 | 34 | 7 |
+| [Jr 8](../conferencias/1950/jeremias/8.json) | 239–241 | 22 | 3 |
+| [Jr 9](../conferencias/1950/jeremias/9.json) | 242–245 | 26 | 3 |
+| [Jr 10](../conferencias/1950/jeremias/10.json) | 245–250 | 25 | 9 |
+| **Total** | | **280** | **80** |
+
+As fotografias mostram as letras de leitura conjectural em [Jr 2,7](1950-jeremias-2-7-letra.md), [Jr 4,13](1950-jeremias-4-13-letra.md), [nota (2) de Jr 5,2](1950-jeremias-5-2-nota-2.md) e [Jr 6,8](1950-jeremias-6-8-letra.md).
+
+## Edição original
+
+A [prefação](../../edicoes/figueiredo-original/jeremias/introducao.pdf) ocupa as páginas 21–24 do [tomo XIV](../../material/biblia-figueiredo-original/at-14.pdf). Com a base correspondente de 1950 validada, foram conferidos os [recortes de Jr 1–10](../conferencias/original/jeremias/), páginas físicas 25–113, impressas 1–89. A transcrição e a segunda leitura abrangem a prefação e [Jr 1–2](../../edicoes/figueiredo-original/jeremias/), com a data marginal, os sumários e os rodapés.
+
+| Capítulo | Páginas do PDF | Versículos | Notas impressas |
+| --- | --- | ---: | ---: |
+| [Jr 1](../conferencias/original/jeremias/1.json) | 25–32 | 19 | 13 |
+| [Jr 2](../conferencias/original/jeremias/2.json) | 32–43 | 37 | 20 |
+| **Total** | | **56** | **33** |
+
+O PDF de Jr 2 agora inclui a página 43, que completa o versículo 37. Jr 7 termina na 89. Jr 8 recuperou as páginas 89–90, com o sumário, o início do texto e a nota (a). Jr 10 termina na 113. As páginas 90 e 114 pertencem integralmente a Jr 8 e Jr 11, respectivamente.
+
+Doze letras têm propostas de leitura entre colchetes e fotografias. Ver [nota (f) de Jr 1,5](original-jeremias-1-5-nota-f.md), [nota (l) de Jr 1,10](original-jeremias-1-10-nota-l.md), [Jr 2,35 e 37](original-jeremias-2-35-37.md) e [rodapés de Jr 2](original-jeremias-2-notas.md).
+
+## Continuação
+
+- Em 1950, transcrever Jr 11–52 e conferir cada capítulo em duas leituras.
+- Na original, transcrever Jr 3–52. Antes de preparar cada recorte a partir de Jr 11, validar a base com `python scripts/conferencia.py ocr 1950 jeremias N`. Conferir o recorte da própria edição antes de cotejar o texto.
+- Validar os capítulos com `python scripts/conferir_ocr.py 1950 jeremias` e `python scripts/conferir_ocr.py original jeremias`. Conferir as chamadas, os rodapés e as fotos na leitura e na comparação, como nos capítulos já publicados.
+
+[Rotina editorial](../../AGENTS.md) · [Ficha de conferência](../conferencias/README.md)

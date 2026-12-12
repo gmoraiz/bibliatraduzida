@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-07.pdf",
+      "paginas": [
+        221,
+        226
+      ],
+      "sha256": "4aae758c79c7dc1d33b60eaafe744bb8e812f811c6ca10e4fb49d5455b0bad4f"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Se tu, Israel, voltares,"
+  },
+  "ultimo": {
+    "versiculo": 31,
+    "trecho": "a minha alma por causa dos mortos."
+  },
+  "recorte_sha256": "588abf4488f8a8cee6ea6960c50a4689f27d60cb02782742a028f1f2da1cb4dd",
+  "observacao": "A página 221 contém também o final de Jr 3. A página 226 traz também o início de Jr 5. Na página 226 a nota (11) de Jr 4,30 precede a (1) de Jr 5. A fotografia da página 224 documenta a interrupção dos traços em «so[m]os» no v. 13. O «m» é conjectural. A nota (9) continua na página 225.",
+  "ocr_sha256": "427672361a9963f432ead8d6b49529680815240013376fdf1cb48f4ff209942a"
+}

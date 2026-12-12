@@ -1,0 +1,22 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-07.pdf",
+      "paginas": [
+        382,
+        388
+      ],
+      "sha256": "4aae758c79c7dc1d33b60eaafe744bb8e812f811c6ca10e4fb49d5455b0bad4f"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Para os filhos de Amon. Isto diz o Senhor:"
+  },
+  "ultimo": {
+    "versiculo": 39,
+    "trecho": "de Elam, diz o Senhor. (20)"
+  },
+  "recorte_sha256": "cd0882705be1daad041d4ecc70c16caafdb48b0c80b3f21d8d74b4c5ff372158",
+  "observacao": "A página 382 contém também o final de Jr 48. O rodapé (20) encerra a 388. Jr 50 começa na 389."
+}

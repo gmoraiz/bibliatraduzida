@@ -1,0 +1,22 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-07.pdf",
+      "paginas": [
+        286,
+        290
+      ],
+      "sha256": "4aae758c79c7dc1d33b60eaafe744bb8e812f811c6ca10e4fb49d5455b0bad4f"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Isto diz o Senhor: Vai à casa do rei de Judá,"
+  },
+  "ultimo": {
+    "versiculo": 30,
+    "trecho": "tenha poder soberano em Judá. (7)"
+  },
+  "recorte_sha256": "ef61541de83af08a4321882a5ca1ee8e6fceb0674170f03f8d254d210168ad3f",
+  "observacao": "A página 286 contém também o final de Jr 21. A página 290 traz também o início de Jr 23. A nota (7) da 290 comenta a linhagem de Jeconias."
+}

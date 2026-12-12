@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-07.pdf",
+      "paginas": [
+        205,
+        209
+      ],
+      "sha256": "4aae758c79c7dc1d33b60eaafe744bb8e812f811c6ca10e4fb49d5455b0bad4f"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Palavras de Jeremias, filho de Helcias:"
+  },
+  "ultimo": {
+    "versiculo": 19,
+    "trecho": "eu sou contigo para te livrar, diz o Senhor."
+  },
+  "recorte_sha256": "947bb6622a6d1c43c187b39f785a3553ce2e3293f9d090f6942e533cc05af7ab",
+  "observacao": "A página 209 traz também o início de Jr 2. A nota (4) de Jr 1,5 passa da página 206 à 207. Na 209, o rodapé (9) pertence a Jr 1,17 e o (1) a Jr 2,2.",
+  "ocr_sha256": "57195677255c675d58f3ce0aec6706c7c81f24ada6a90e00c0bb5bd0c314c2a9"
+}

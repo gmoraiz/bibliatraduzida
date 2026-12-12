@@ -1,0 +1,22 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-07.pdf",
+      "paginas": [
+        279,
+        281
+      ],
+      "sha256": "4aae758c79c7dc1d33b60eaafe744bb8e812f811c6ca10e4fb49d5455b0bad4f"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Isto diz o Senhor: Vai, e toma uma botija"
+  },
+  "ultimo": {
+    "versiculo": 15,
+    "trecho": "para não ouvirem os meus discursos. (5)"
+  },
+  "recorte_sha256": "5dbddc129f7895d7ea207c6561cf82fe9e6c3c1740fcbd184e45ab20a416c047",
+  "observacao": "A página 281 traz também o início de Jr 20. O rodapé (5) de Jr 19 termina antes da nota (1) de Jr 20."
+}

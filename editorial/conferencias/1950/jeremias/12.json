@@ -1,0 +1,22 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-07.pdf",
+      "paginas": [
+        254,
+        256
+      ],
+      "sha256": "4aae758c79c7dc1d33b60eaafe744bb8e812f811c6ca10e4fb49d5455b0bad4f"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Justo na verdade és tu, Senhor,"
+  },
+  "ultimo": {
+    "versiculo": 17,
+    "trecho": "com extermínio aquela gente, diz o Senhor."
+  },
+  "recorte_sha256": "7ca8e095797ac564c310e7db13b98e65b5ca75c514baf8a0ddaf160afc298c84",
+  "observacao": "O rodapé (4) termina na 256 e Jr 13 abre a página 257."
+}

@@ -1,0 +1,22 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-07.pdf",
+      "paginas": [
+        281,
+        284
+      ],
+      "sha256": "4aae758c79c7dc1d33b60eaafe744bb8e812f811c6ca10e4fb49d5455b0bad4f"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "E Fassur, filho de Emer,"
+  },
+  "ultimo": {
+    "versiculo": 18,
+    "trecho": "e consumirem-se os meus dias na confusão?"
+  },
+  "recorte_sha256": "586f5491b2949972d636ba9717a54541aeabffb3b692b45b4b94dd4f3a927176",
+  "observacao": "A página 281 contém também o final de Jr 19. A página 284 traz também o início de Jr 21. A nota (1) passa da 281 à 282. As notas (1) e (2) da 284 são de Jr 21."
+}

@@ -1,0 +1,22 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-07.pdf",
+      "paginas": [
+        297,
+        301
+      ],
+      "sha256": "4aae758c79c7dc1d33b60eaafe744bb8e812f811c6ca10e4fb49d5455b0bad4f"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Palavra, que foi dirigida a Jeremias"
+  },
+  "ultimo": {
+    "versiculo": 38,
+    "trecho": "à vista da ira do furor do Senhor. (8)"
+  },
+  "recorte_sha256": "9c70446f887482dd9c3a3a819b484215a581ce98bf9a1b175313050145f99e73",
+  "observacao": "A página 297 contém também o final de Jr 24. A nota (8) termina na 301. Jr 26 abre a 302."
+}

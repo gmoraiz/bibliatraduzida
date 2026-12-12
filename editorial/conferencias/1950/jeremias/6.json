@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-07.pdf",
+      "paginas": [
+        230,
+        234
+      ],
+      "sha256": "4aae758c79c7dc1d33b60eaafe744bb8e812f811c6ca10e4fb49d5455b0bad4f"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Armai-vos de fortaleza, filhos de Benjamim,"
+  },
+  "ultimo": {
+    "versiculo": 30,
+    "trecho": "porque o Senhor os rejeitou."
+  },
+  "recorte_sha256": "362a5d939a0c0f67ce489445138ed9fdc011cfdbf4aa4177dbf9ba67e5bdae56",
+  "observacao": "A página 230 contém também o final de Jr 5. A página 234 traz também o início de Jr 7. O primeiro versículo passa da 230 à 231. A nota (4) da 234 é de Jr 6,29. A fotografia da página 231 mostra a interrupção da haste em «a[l]ma» no v. 8. O «l» é conjectural.",
+  "ocr_sha256": "ceef607aea4a3886c9e5965557c4619f3f045f90ac3ba289027e840709cdf346"
+}

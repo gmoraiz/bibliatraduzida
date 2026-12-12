@@ -1,0 +1,22 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-07.pdf",
+      "paginas": [
+        334,
+        337
+      ],
+      "sha256": "4aae758c79c7dc1d33b60eaafe744bb8e812f811c6ca10e4fb49d5455b0bad4f"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Palavra que foi dirigida pelo Senhor a Jeremias,"
+  },
+  "ultimo": {
+    "versiculo": 22,
+    "trecho": "de maneira que não haja habitador."
+  },
+  "recorte_sha256": "c3974bc0bb91c512b9665f0e443f1a8bae23d1bde26c9130844ac3a9aa0aa077",
+  "observacao": "A página 337 traz também o início de Jr 35. O rodapé (1) da 337 pertence a Jr 35."
+}

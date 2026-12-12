@@ -1,0 +1,22 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-07.pdf",
+      "paginas": [
+        315,
+        319
+      ],
+      "sha256": "4aae758c79c7dc1d33b60eaafe744bb8e812f811c6ca10e4fb49d5455b0bad4f"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Esta é a palavra, que foi dirigida pelo Senhor"
+  },
+  "ultimo": {
+    "versiculo": 24,
+    "trecho": "No último dos dias entendereis estas coisas."
+  },
+  "recorte_sha256": "8cf02e73befd325a23e128d554ddb34887d9792815f1807172e5575f1cb73ad9",
+  "observacao": "A página 315 contém também o final de Jr 29. A página 319 traz também o início de Jr 31. Os rodapés da 319 pertencem a Jr 31."
+}

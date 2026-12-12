@@ -1,0 +1,22 @@
+{
+  "fontes": [
+    {
+      "volume": "at-14.pdf",
+      "paginas": [
+        71,
+        79
+      ],
+      "sha256": "2444d81c0fe533ebb906c98f23560dc0264dcbb47cb9d82c8fac384224d4e6a3"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "ARmai-vos de fortaleza,"
+  },
+  "ultimo": {
+    "versiculo": 30,
+    "trecho": "porque o Senhor os rejeitou."
+  },
+  "recorte_sha256": "aa6c975a1bfeabf6280d49870aa89317386cf9706d9ac34693d4ab20fde79530",
+  "observacao": "Páginas impressas 47–55. Na página 79 terminam os vv. 27–30 e a nota (o) de Jr 6,29."
+}

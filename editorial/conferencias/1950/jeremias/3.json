@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-07.pdf",
+      "paginas": [
+        216,
+        221
+      ],
+      "sha256": "4aae758c79c7dc1d33b60eaafe744bb8e812f811c6ca10e4fb49d5455b0bad4f"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Vulgarmente se diz:"
+  },
+  "ultimo": {
+    "versiculo": 25,
+    "trecho": "não ouvimos a voz do Senhor nosso Deus."
+  },
+  "recorte_sha256": "1ad6fb6f3b7db63e61375ee2da8e724874b558d696ff886be1f7682400ba7018",
+  "observacao": "A página 216 contém também o final de Jr 2. A página 221 traz também o início de Jr 4. A nota (1) da página 221 pertence a Jr 4.",
+  "ocr_sha256": "40b1350f387c9e4cae78d9ea0553dc3aa44b7d35a07fbca85ede0c042c1cdad7"
+}

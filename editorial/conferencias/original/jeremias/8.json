@@ -1,0 +1,22 @@
+{
+  "fontes": [
+    {
+      "volume": "at-14.pdf",
+      "paginas": [
+        89,
+        95
+      ],
+      "sha256": "2444d81c0fe533ebb906c98f23560dc0264dcbb47cb9d82c8fac384224d4e6a3"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "NAquelle tempo, diz o Senhor:"
+  },
+  "ultimo": {
+    "versiculo": 22,
+    "trecho": "a cicatriz da filha do meu Povo?"
+  },
+  "recorte_sha256": "4f971915f64ec0c093ddb422fde1e106861779a37e319e0176ee83a5b8422d23",
+  "observacao": "Páginas impressas 65–71. O PDF anterior começava na página 91, durante o v. 5. Foram repostas as páginas 89 e 90, com título, sumário, começo do capítulo e nota (a). A página 89 contém também o final de Jr 7. A 95 traz os vv. 20–22 e termina com a nota (m)."
+}

@@ -1,0 +1,22 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-07.pdf",
+      "paginas": [
+        275,
+        278
+      ],
+      "sha256": "4aae758c79c7dc1d33b60eaafe744bb8e812f811c6ca10e4fb49d5455b0bad4f"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Palavra, que foi dirigida pelo Senhor a Jeremias,"
+  },
+  "ultimo": {
+    "versiculo": 23,
+    "trecho": "com severidade no tempo do teu furor."
+  },
+  "recorte_sha256": "73d26920920a2d15ef13fa8273435351590d7f8bfca0a704b9d66f81ad87b068",
+  "observacao": "A página 275 contém também o final de Jr 17. O rodapé (8) encerra a página 278. Jr 19 abre a 279."
+}

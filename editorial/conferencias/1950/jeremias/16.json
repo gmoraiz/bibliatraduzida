@@ -1,0 +1,22 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-07.pdf",
+      "paginas": [
+        267,
+        271
+      ],
+      "sha256": "4aae758c79c7dc1d33b60eaafe744bb8e812f811c6ca10e4fb49d5455b0bad4f"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "E me foi dirigida a palavra do Senhor,"
+  },
+  "ultimo": {
+    "versiculo": 21,
+    "trecho": "o meu nome é o do Senhor."
+  },
+  "recorte_sha256": "bc9927d9b143223bf585a22f6a63363d944d59d01584a7292601e1d4d6681672",
+  "observacao": "A página 267 contém também o final de Jr 15. A página 271 traz também o início de Jr 17. Na página 271, «DA TERRA» precede a nota (1) de Jr 17."
+}

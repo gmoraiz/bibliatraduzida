@@ -1,0 +1,22 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-07.pdf",
+      "paginas": [
+        319,
+        325
+      ],
+      "sha256": "4aae758c79c7dc1d33b60eaafe744bb8e812f811c6ca10e4fb49d5455b0bad4f"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Naquele tempo, diz o Senhor:"
+  },
+  "ultimo": {
+    "versiculo": 40,
+    "trecho": "nem destruído dali por diante para sempre. (10)"
+  },
+  "recorte_sha256": "844976114321a1f5a1668625d3d7ea447ff68f80968c75acd1179be9f5f6ba01",
+  "observacao": "A página 319 contém também o final de Jr 30. A página 325 traz também o início de Jr 32. O v. 40 começa na 324 e termina na 325, cujo cabeçalho só menciona Jr 32. A nota (10) na 325 é de Jr 31."
+}

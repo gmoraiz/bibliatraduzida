@@ -1,0 +1,22 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-07.pdf",
+      "paginas": [
+        372,
+        372
+      ],
+      "sha256": "4aae758c79c7dc1d33b60eaafe744bb8e812f811c6ca10e4fb49d5455b0bad4f"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Palavra que falou Jeremias profeta a Baruc,"
+  },
+  "ultimo": {
+    "versiculo": 5,
+    "trecho": "para onde tu fôres."
+  },
+  "recorte_sha256": "ef2b157c88375ae4aa86e6ade278095f6897866b14d1cb651c3a0bdef31de23d",
+  "observacao": "A página 372 traz também o início de Jr 46. Os cinco versículos estão na página 372, entre os títulos dos capítulos 45 e 46."
+}

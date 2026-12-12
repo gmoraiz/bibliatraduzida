@@ -1,0 +1,22 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-07.pdf",
+      "paginas": [
+        306,
+        309
+      ],
+      "sha256": "4aae758c79c7dc1d33b60eaafe744bb8e812f811c6ca10e4fb49d5455b0bad4f"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "No princípio do reinado de Joaquim,"
+  },
+  "ultimo": {
+    "versiculo": 22,
+    "trecho": "restituir a êste lugar. (3)"
+  },
+  "recorte_sha256": "d8902e93beb1bd1f33b3bdc530529b9cc65d2d8f6295875045cf22f78d8d8968",
+  "observacao": "A página 309 traz também o início de Jr 28. A nota (3) termina na 309 antes da nota (1) de Jr 28."
+}
