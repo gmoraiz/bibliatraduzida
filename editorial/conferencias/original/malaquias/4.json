@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-16.pdf",
+      "paginas": [
+        577,
+        579
+      ],
+      "sha256": "969a20bff96798ad67e5ebb1cae207bc9ca283c0da419fa10780a40021cea149"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "(a) Porque eis-ahi"
+  },
+  "ultimo": {
+    "versiculo": 6,
+    "trecho": "terra com anáthema."
+  },
+  "recorte_sha256": "dd860e26a9fad734f28c301e6d40a0f23a227043b9f664e64022f285f62fdbc2",
+  "observacao": "O v. 6 passa da p. 578 à 579, onde se lê o fim do livro. As fotos documentam as falhas. Leituras conjecturais: pri[m]eira, [f]ornalha.",
+  "ocr_sha256": "2e19b3ac32108e9f2a9d9a0e0eaa32c219a5c83bd1a2493105793b6717ec33ba"
+}

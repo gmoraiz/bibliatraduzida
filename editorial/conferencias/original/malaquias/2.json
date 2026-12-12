@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-16.pdf",
+      "paginas": [
+        566,
+        571
+      ],
+      "sha256": "969a20bff96798ad67e5ebb1cae207bc9ca283c0da419fa10780a40021cea149"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "E Agora esta he"
+  },
+  "ultimo": {
+    "versiculo": 17,
+    "trecho": "Deos de justiça?"
+  },
+  "recorte_sha256": "33e4ef9e9a4fbffab0ebe330461fd51f04e441b3569a5d846c8fa4e6cc1ec3cf",
+  "observacao": "Notas (a), (d) e (f) continuam nas pp. 567, 570 e 571. P. 571 compartilhada com 3. As fotos documentam as falhas. Leituras conjecturais: r[e]pudiavão, e[s]posas, Jerusa[l]em.",
+  "ocr_sha256": "aa6f0b47926c6486412c3337d028e31061f02355ef7020ad45993f26032dae74"
+}

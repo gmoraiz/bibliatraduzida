@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-09.pdf",
+      "paginas": [
+        169,
+        170
+      ],
+      "sha256": "5fee455fedb7b7347fff5c722cc331a21cd7a52aab459e8e982815674ce6e50c"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Porque eis-aí virá"
+  },
+  "ultimo": {
+    "versiculo": 6,
+    "trecho": "a terra com anátema."
+  },
+  "recorte_sha256": "d8ca804873d3800a88c5ca868a2c4e2d43b6fb8023a62d485a4ba18e3b9460c2",
+  "observacao": "P. 169 compartilhada com 3. Nota (1) de 4:1. Fim do livro após 4:6.",
+  "ocr_sha256": "cf9322ff0202f174fd93aaec11a3bb2abec689e6f56a0198f0b34f31ad06051d"
+}

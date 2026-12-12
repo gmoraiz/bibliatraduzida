@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-09.pdf",
+      "paginas": [
+        163,
+        166
+      ],
+      "sha256": "5fee455fedb7b7347fff5c722cc331a21cd7a52aab459e8e982815674ce6e50c"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "E agora, esta é"
+  },
+  "ultimo": {
+    "versiculo": 17,
+    "trecho": "Deus de justiça?"
+  },
+  "recorte_sha256": "eba6220ca1f715fc0fda88eeff7367b1d0cac36e138f58a69c879d8ea0a7e221",
+  "observacao": "Páginas 163 e 166 compartilhadas com 1 e 3. Na p. 166, (5) pertence a 2:16.",
+  "ocr_sha256": "079ca3dd8af0fa2a2015837d78b3bce7f3da5e184e533f4e441152f9888312c2"
+}

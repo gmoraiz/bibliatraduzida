@@ -4,10 +4,12 @@ Em 11 de dezembro de 2026, o catálogo e os índices de 1950 previam 1.334 capí
 
 | Edição | PDFs de capítulo presentes | PDFs a recortar | PDFs com OCR a fazer | Capítulos com JSON |
 | --- | ---: | ---: | ---: | ---: |
-| 1950 | 1.334 | 0 | 365 | 969 |
-| Original | 1.334 | 0 | 396 | 938 |
+| 1950 | 1.334 | 0 | 361 | 973 |
+| Original | 1.334 | 0 | 392 | 942 |
 
 Os 27 livros do Novo Testamento têm 260 capítulos com transcrição e ficha de conferência em cada edição portuguesa. As leituras conjecturais permanecem identificadas nas respectivas fichas e nos cartões de cada livro. [Fichas de 1950](conferencias/1950/) · [Fichas da original](conferencias/original/)
+
+[Malaquias](pendencias/ocr-malaquias-duas-edicoes.md) tem 55 versículos em cada edição, 14 notas em 1950 e 20 na original. Sete letras danificadas na original têm fotografias e propostas de leitura entre colchetes.
 
 [Jonas](pendencias/ocr-jonas-duas-edicoes.md) e [Rute](pendencias/ocr-rute-duas-edicoes.md) somam oito capítulos e 133 versículos por edição. Foram conferidos os 21 rodapés de 1950 e os 35 da original. Os recortes da original de Rute foram corrigidos nos capítulos 1, 2 e 4.
 
@@ -108,7 +110,7 @@ Na original, a liberação é por capítulo. Com o recorte e o OCR integral de 1
 | Sofonias | [Concluído](conferencias/1950/sofonias/) | [Concluído](pendencias/ocr-sofonias-duas-edicoes.md) |
 | Ageu | [Concluído](conferencias/1950/ageu/) | [Concluído](pendencias/ocr-ageu-duas-edicoes.md) |
 | Zacarias | [1–14](pendencias/ocr-zacarias-duas-edicoes.md) | [1–14](pendencias/ocr-zacarias-duas-edicoes.md) |
-| Malaquias | [1–4](pendencias/ocr-malaquias-duas-edicoes.md) | [1–4](pendencias/ocr-malaquias-duas-edicoes.md) |
+| Malaquias | [Concluído](conferencias/1950/malaquias/) | [Concluído](pendencias/ocr-malaquias-duas-edicoes.md) |
 | Mateus | [Concluído](conferencias/1950/mateus/) | [Concluído](pendencias/original-mateus-livro-ocr.md) |
 | Marcos | [Concluído](conferencias/1950/marcos/) | [Concluído](pendencias/original-marcos-livro-ocr.md) |
 | Lucas | [Concluído](conferencias/1950/lucas/) | [Concluído](pendencias/original-lucas-livro-ocr.md) |

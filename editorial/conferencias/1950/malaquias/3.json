@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-09.pdf",
+      "paginas": [
+        166,
+        169
+      ],
+      "sha256": "5fee455fedb7b7347fff5c722cc331a21cd7a52aab459e8e982815674ce6e50c"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Eis-aí mando eu"
+  },
+  "ultimo": {
+    "versiculo": 18,
+    "trecho": "não o serve."
+  },
+  "recorte_sha256": "7b42fceadbe2872a4dd8227e80732bd8f3df13e39dbb2f59c221625edb4b9c34",
+  "observacao": "Páginas 166 e 169 compartilhadas com 2 e 4. O v. 17 termina com (2) na p. 169.",
+  "ocr_sha256": "6bddcb65dbbdd76c4a8459a99ca792920e8a2faa17cfa9a682a51530d713a654"
+}

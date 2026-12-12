@@ -1,0 +1,73 @@
+{
+  "num": 4,
+  "sumario": "<em>Dia de vingança contra os máos, e de salvação para os justos. Vinda de Elias. Conversão futura dos Judeos.</em>",
+  "versiculos": [
+    {
+      "n": 1,
+      "texto": "<sup data-nota=\"fn4_1\"><em>(a)</em></sup> Porque eis-ahi virá hum dia semelhante a huma [f]ornalha acceza: e todos os soberbos, e todos os que commettem a impiedade, serão como a palha: e este dia que está para vir os abrazará, diz o Senhor dos Exercitos, sem lhes deixar nem raiz, nem germe.",
+      "notaEditorial": "ed4_1"
+    },
+    {
+      "n": 2,
+      "texto": "Mas para vós os que temeis o meu Nome, nascerá o Sol da justiça, e estará a salvação nas suas azas: vós sahireis então, e saltareis, como os novilhos d’huma manada."
+    },
+    {
+      "n": 3,
+      "texto": "E vós pizareis aos pés os impios, quando estes estiverem feitos como cinza debaixo da planta de vossos pés nesse dia, em que eu hei de obrar, diz o Senhor dos Exercitos,"
+    },
+    {
+      "n": 4,
+      "texto": "Lembrai-vos da Lei de Moysés meu servo, a qual eu lhe dei em Horeb, para levar a todo o Israel os meus preceitos, e as minhas ordenanças."
+    },
+    {
+      "n": 5,
+      "texto": "<sup data-nota=\"fn4_2\"><em>(b)</em></sup> Eis-ahi vos enviarei eu o Profeta Elias, antes que venha o dia grande, e horrivel do Senhor."
+    },
+    {
+      "n": 6,
+      "texto": "E elle converterá o coração dos pais aos filhos, e o coração dos filhos a seus pais: para não succeder, que eu venha, e que fira a terra com anáthema."
+    }
+  ],
+  "notas": {
+    "fn4_1": {
+      "rotulo": "(a) <em>Porque eis-ahi virá hum dia, &c.</em>",
+      "texto": "A maior parte dos Interpretes entendem isto do dia do Juizo final, no qual Jesu Christo descerá do Ceo, precedido d’hum fogo vingador. (<em>II. Thessal. I.</em> 8.) Pereira."
+    },
+    "fn4_2": {
+      "rotulo": "(b) <em>Eis-ahi vos enviarei eu o Profeta Elias.</em>",
+      "texto": "He huma tradição constante da Synagoga, e da Igreja Christã, que o Profeta Elias ha de vir realmente, e em pessoa antes do fim do mundo, para se oppôr ao Anti-Christo, e para chamar a Christo os Judeos. Assim como no Capitulo precedente prometteo o Senhor, que havia de enviar <em>o seu Anjo</em> a preparar os homens para a pri[m]eira vinda de Christo: assim agora promette enviar-lhes <em>o Profeta Elias</em>, a preparallos para a segunda. Pereira.",
+      "correcoes": [
+        {
+          "imagem": "/edicoes/figueiredo-original/malaquias/4-5.png",
+          "descricao": "Malaquias 4:5, nota (b). Linha com falha em «pri[m]eira».",
+          "local": "Figueiredo, tomo XVI, p. 544, Malaquias 4:5, nota (b).",
+          "explicacao": "A letra depois de «pri» perdeu parte das hastes. A nota contrapõe esta vinda à «segunda», e a prefação descreve as duas vindas. A letra proposta é conjectural.",
+          "sugestao": "m",
+          "fonte": {
+            "titulo": "Figueiredo, Tomo XVI, p. 526, Prefação a Malaquias.",
+            "url": "/edicoes/figueiredo-original/malaquias/introducao.pdf#page=2"
+          },
+          "pdf": "/edicoes/figueiredo-original/malaquias/4.pdf#page=2"
+        }
+      ]
+    },
+    "ed4_1": {
+      "rotulo": "Malaquias 4:1",
+      "texto": "Leitura conjectural em «[f]ornalha».",
+      "correcoes": [
+        {
+          "imagem": "/edicoes/figueiredo-original/malaquias/4-1.png",
+          "descricao": "Malaquias 4:1. Linha com falha em «[f]ornalha».",
+          "local": "Figueiredo, tomo XVI, p. 543, Malaquias 4:1.",
+          "explicacao": "Só restam dois traços da inicial. A edição de 1950 traz «fornalha acesa». A letra proposta é conjectural.",
+          "sugestao": "f",
+          "fonte": {
+            "titulo": "Figueiredo, 1950, vol. IX, p. 169, Malaquias 4:1.",
+            "url": "/edicoes/figueiredo/malaquias/4.pdf#page=1"
+          },
+          "pdf": "/edicoes/figueiredo-original/malaquias/4.pdf#page=1"
+        }
+      ]
+    }
+  }
+}

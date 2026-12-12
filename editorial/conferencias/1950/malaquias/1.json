@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-09.pdf",
+      "paginas": [
+        161,
+        163
+      ],
+      "sha256": "5fee455fedb7b7347fff5c722cc331a21cd7a52aab459e8e982815674ce6e50c"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Desgraça opressora"
+  },
+  "ultimo": {
+    "versiculo": 14,
+    "trecho": "entre as gentes. (6)"
+  },
+  "recorte_sha256": "6ca6d099369814e5b3f316e331d2b93f17cee6a5e1961c8937044cb888327802",
+  "observacao": "Introdução nas pp. 159–160. O v. 11 continua na p. 163, compartilhada com o capítulo 2. Seis notas.",
+  "ocr_sha256": "418b9a427dd450fc587a5a55169d028c2d702f2b2d15394bf907bc29e42e32c9"
+}

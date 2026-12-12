@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-16.pdf",
+      "paginas": [
+        561,
+        565
+      ],
+      "sha256": "969a20bff96798ad67e5ebb1cae207bc9ca283c0da419fa10780a40021cea149"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Pezo da palavra"
+  },
+  "ultimo": {
+    "versiculo": 14,
+    "trecho": "entre as Gentes."
+  },
+  "recorte_sha256": "64e5f754c8f320d6bf19dae95baed816807a5b06db9aa17c5edbe76db888e4d9",
+  "observacao": "Prefação nas pp. 559–560. Nota (b) nas pp. 561–562. Duas chamadas no v. 11.",
+  "ocr_sha256": "ac0ec9d147a993c141a600e2566a39e2bd6037eda31d62616b789aca164b0071"
+}

@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-16.pdf",
+      "paginas": [
+        571,
+        576
+      ],
+      "sha256": "969a20bff96798ad67e5ebb1cae207bc9ca283c0da419fa10780a40021cea149"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "(a) Eis-ahi mando"
+  },
+  "ultimo": {
+    "versiculo": 18,
+    "trecho": "não no serve."
+  },
+  "recorte_sha256": "b8be1fcef1aa530a04170c6e4c05d9a83c2c9dfdc3cd56375f5b358f9027766a",
+  "observacao": "P. 571 compartilhada com 2. A nota (a) termina na p. 572 e (c) na p. 574. As fotos documentam as falhas. Leituras conjecturais: exp[l]icárão, respo[s]ta.",
+  "ocr_sha256": "33e39779577e7af80f3147860b6368a531eda01830918fa2b2278ad3c11a9b3b"
+}
