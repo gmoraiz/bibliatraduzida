@@ -4,12 +4,12 @@ Em 12 de dezembro de 2026, o catálogo e os índices de 1950 previam 1.334 capí
 
 | Edição | PDFs de capítulo presentes | PDFs a recortar | PDFs com OCR a fazer | Capítulos com JSON |
 | --- | ---: | ---: | ---: | ---: |
-| 1950 | 1.334 | 0 | 266 | 1.068 |
+| 1950 | 1.334 | 0 | 256 | 1.078 |
 | Original | 1.334 | 0 | 373 | 961 |
 
 Os 27 livros do Novo Testamento têm 260 capítulos com transcrição e ficha de conferência em cada edição portuguesa. As leituras conjecturais permanecem identificadas nas respectivas fichas e nos cartões de cada livro. [Fichas de 1950](conferencias/1950/) · [Fichas da original](conferencias/original/)
 
-Em [Jeremias](pendencias/ocr-jeremias-duas-edicoes.md), os 52 recortes de 1950 foram conferidos. A transcrição de 1950 cobre Jr 1–30, com 745 versículos e 170 notas. Na original, os recortes de Jr 1–10 foram conferidos e Jr 1–2 têm 56 versículos e 33 notas transcritos. As duas edições incluem os textos introdutórios e as fotos das leituras conjecturais.
+Em [Jeremias](pendencias/ocr-jeremias-duas-edicoes.md), os 52 recortes de 1950 foram conferidos. A transcrição de 1950 cobre Jr 1–40, com 1010 versículos e 222 notas. Na original, os recortes de Jr 1–10 foram conferidos e Jr 1–2 têm 56 versículos e 33 notas transcritos. As duas edições incluem os textos introdutórios e as fotos das leituras conjecturais.
 
 Em [Jó](pendencias/ocr-jo-duas-edicoes.md), a edição de 1950 tem a introdução, 42 capítulos, 1.070 versículos e 263 chamadas impressas conferidas. As fotografias documentam três letras de leitura conjectural na [nota de Jó 2,8](pendencias/1950-jo-2-8-nota-4.md) e em [Jó 22,22](pendencias/1950-jo-22-22-letra.md).
 
@@ -100,7 +100,7 @@ Na original, a liberação é por capítulo. Com o recorte e o OCR integral de 1
 | Sabedoria | [1–19](pendencias/ocr-sabedoria-duas-edicoes.md) | [1–19](pendencias/ocr-sabedoria-duas-edicoes.md) |
 | Eclesiástico | [Concluído](pendencias/1950-eclesiastico-livro-ocr.md) | [Concluído com uma letra restituída](pendencias/original-eclesiastico-livro-ocr.md) |
 | Isaías | [Concluído](conferencias/1950/isaias/) | [Concluído](pendencias/ocr-isaias-duas-edicoes.md) |
-| Jeremias | [31–52](pendencias/ocr-jeremias-duas-edicoes.md) | [3–52](pendencias/ocr-jeremias-duas-edicoes.md) |
+| Jeremias | [41–52](pendencias/ocr-jeremias-duas-edicoes.md) | [3–52](pendencias/ocr-jeremias-duas-edicoes.md) |
 | Lamentações | [Concluído](conferencias/1950/lamentacoes/) | [Concluído](pendencias/ocr-lamentacoes-duas-edicoes.md) |
 | Baruc | [Concluído](conferencias/1950/baruc/) | [Concluído](pendencias/ocr-baruc-duas-edicoes.md) |
 | Ezequiel | [13–48](pendencias/ocr-ezequiel-duas-edicoes.md) | [7–48](pendencias/ocr-ezequiel-duas-edicoes.md) |

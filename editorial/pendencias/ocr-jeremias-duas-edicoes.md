@@ -9,7 +9,7 @@
 
 A [introdução](../../edicoes/figueiredo/jeremias/introducao.pdf) ocupa as páginas 198–204 do [volume VII](../../material/biblia-figueiredo-1950/volume-07.pdf). Os [52 recortes](../conferencias/1950/jeremias/) foram conferidos no volume, páginas 205–408. A nota (10) de [Jr 51,64](../conferencias/1950/jeremias/51.json) continua na página suplementar 404, depois do fim do versículo na 403.
 
-A transcrição e a segunda leitura abrangem a introdução e [Jr 1–30](../../edicoes/figueiredo/jeremias/), com sumários e rodapés.
+A transcrição e a segunda leitura abrangem a introdução e [Jr 1–40](../../edicoes/figueiredo/jeremias/), com sumários e rodapés.
 
 | Capítulo | Páginas do PDF | Versículos | Notas impressas |
 | --- | --- | ---: | ---: |
@@ -43,9 +43,19 @@ A transcrição e a segunda leitura abrangem a introdução e [Jr 1–30](../../
 | [Jr 28](../conferencias/1950/jeremias/28.json) | 309–311 | 17 | 1 |
 | [Jr 29](../conferencias/1950/jeremias/29.json) | 311–315 | 32 | 6 |
 | [Jr 30](../conferencias/1950/jeremias/30.json) | 315–319 | 24 | 6 |
-| **Total** | | **745** | **170** |
+| [Jr 31](../conferencias/1950/jeremias/31.json) | 319–325 | 40 | 10 |
+| [Jr 32](../conferencias/1950/jeremias/32.json) | 325–330 | 44 | 6 |
+| [Jr 33](../conferencias/1950/jeremias/33.json) | 330–333 | 26 | 4 |
+| [Jr 34](../conferencias/1950/jeremias/34.json) | 334–337 | 22 | 3 |
+| [Jr 35](../conferencias/1950/jeremias/35.json) | 337–340 | 19 | 3 |
+| [Jr 36](../conferencias/1950/jeremias/36.json) | 340–344 | 32 | 6 |
+| [Jr 37](../conferencias/1950/jeremias/37.json) | 345–347 | 20 | 3 |
+| [Jr 38](../conferencias/1950/jeremias/38.json) | 348–351 | 28 | 4 |
+| [Jr 39](../conferencias/1950/jeremias/39.json) | 352–355 | 18 | 7 |
+| [Jr 40](../conferencias/1950/jeremias/40.json) | 355–358 | 16 | 6 |
+| **Total** | | **1010** | **222** |
 
-As fotografias mostram as letras de leitura conjectural em [Jr 2,7](1950-jeremias-2-7-letra.md), [Jr 4,13](1950-jeremias-4-13-letra.md), [nota (2) de Jr 5,2](1950-jeremias-5-2-nota-2.md), [Jr 6,8](1950-jeremias-6-8-letra.md), [nota (6) de Jr 16,18](1950-jeremias-16-18-nota-6.md) e [Jr 27,16](1950-jeremias-27-16-letra.md).
+As fotografias mostram as letras de leitura conjectural em [Jr 2,7](1950-jeremias-2-7-letra.md), [Jr 4,13](1950-jeremias-4-13-letra.md), [nota (2) de Jr 5,2](1950-jeremias-5-2-nota-2.md), [Jr 6,8](1950-jeremias-6-8-letra.md), [nota (6) de Jr 16,18](1950-jeremias-16-18-nota-6.md) e [Jr 27,16](1950-jeremias-27-16-letra.md). Há mais três propostas de leitura nos [rodapés de Jr 31](1950-jeremias-31-notas.md).
 
 ## Edição original
 
@@ -63,7 +73,7 @@ Doze letras têm propostas de leitura entre colchetes e fotografias. Ver [nota (
 
 ## Continuação
 
-- Em 1950, transcrever Jr 31–52 e conferir cada capítulo em duas leituras.
+- Em 1950, transcrever Jr 41–52 e conferir cada capítulo em duas leituras.
 - Na original, transcrever Jr 3–52. Antes de preparar cada recorte a partir de Jr 11, validar a base com `python scripts/conferencia.py ocr 1950 jeremias N`. Conferir o recorte da própria edição antes de cotejar o texto.
 - Validar os capítulos com `python scripts/conferir_ocr.py 1950 jeremias` e `python scripts/conferir_ocr.py original jeremias`. Conferir as chamadas, os rodapés e as fotos na leitura e na comparação, como nos capítulos já publicados.
 
