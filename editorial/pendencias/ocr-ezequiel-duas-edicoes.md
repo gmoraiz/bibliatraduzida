@@ -13,7 +13,7 @@
 
 ## Transcrição e segunda leitura
 
-A introdução de 1950 e a prefação da original constam dos respectivos índices. Em 1950 foram cotejados 932 versículos e 237 rodapés de Ez 1–36. Na original foram cotejados 243 versículos e 114 rodapés de Ez 1–12. Os intervalos indicam páginas físicas. O travessão indica transcrição pendente.
+A introdução de 1950 e a prefação da original constam dos respectivos índices. Em 1950 foram cotejados 1.107 versículos e 262 rodapés de Ez 1–42. Na original foram cotejados 243 versículos e 114 rodapés de Ez 1–12. Os intervalos indicam páginas físicas. O travessão indica transcrição pendente.
 
 | Capítulo | Versículos por edição | 1950 | Notas | Original | Notas |
 | --- | ---: | --- | ---: | --- | ---: |
@@ -53,6 +53,12 @@ A introdução de 1950 e a prefação da original constam dos respectivos índic
 | 34 | 31 | [187–191](../conferencias/1950/ezequiel/34.json) | 3 | — | — |
 | 35 | 15 | [192–193](../conferencias/1950/ezequiel/35.json) | 0 | — | — |
 | 36 | 38 | [193–198](../conferencias/1950/ezequiel/36.json) | 7 | — | — |
+| 37 | 28 | [199–203](../conferencias/1950/ezequiel/37.json) | 4 | — | — |
+| 38 | 23 | [203–208](../conferencias/1950/ezequiel/38.json) | 6 | — | — |
+| 39 | 29 | [209–212](../conferencias/1950/ezequiel/39.json) | 4 | — | — |
+| 40 | 49 | [212–219](../conferencias/1950/ezequiel/40.json) | 7 | — | — |
+| 41 | 26 | [219–222](../conferencias/1950/ezequiel/41.json) | 1 | — | — |
+| 42 | 20 | [222–225](../conferencias/1950/ezequiel/42.json) | 3 | — | — |
 
 Em Ez 3,20, [1950](../../edicoes/figueiredo/ezequiel/3.pdf#page=3) traz «porque tu lho advertiste» e a [original](../../edicoes/figueiredo-original/ezequiel/3.pdf#page=6) traz «porque tu lho não advertiste». Preservou-se a redação de cada exemplar.
 
@@ -72,9 +78,11 @@ Em 1950, o rodapé de Ez 26,14 conserva a citação em francês e latim com as f
 
 Em 1950, a nota (1) de Ez 33,1 marca o início da segunda parte. As duas falhas na página 188, Ez 34,4, foram cotejadas com Ez 34,16 e Is 1,5 da mesma edição. Ez 35 não tem rodapés. A nota (6) de Ez 36,15 passa da página 195 para a 196 com perda parcial de três letras antes da quebra.
 
+A primeira nota de Ez 37 estende-se pelas páginas 199–200. No sumário de Ez 38, uma mancha encobre a inicial em «[I]SRAEL». Os colchetes abrem a foto da página 203. A nota (1) de Ez 38,2 ocupa as páginas 203–205. O versículo 49 de Ez 40 termina na página 219, antes do título de Ez 41. Na página 224, a nota (3) de Ez 42,16 confronta as medidas em canas e em côvados.
+
 ## Leituras conjecturais nos capítulos
 
-Na leitura individual e na comparação, foram abertas as 351 chamadas impressas e as fotografias dos 131 trechos entre colchetes, 69 em 1950 e 62 na original. Em Ez 1–12 o teste de comparação usou as duas edições portuguesas. Em Ez 13–36 usou 1950 e a Vulgata. Cada cartão identifica as leituras propostas e as passagens de apoio.
+Na leitura individual e na comparação, foram abertas as 376 chamadas impressas e as fotografias dos 147 trechos entre colchetes, 85 em 1950 e 62 na original. Em Ez 1–12 o teste de comparação usou as duas edições portuguesas. Em Ez 13–42 usou 1950 e a Vulgata. Cada cartão identifica as leituras propostas e as passagens de apoio.
 
 | Capítulo | 1950 | Original |
 | --- | --- | --- |
@@ -108,9 +116,14 @@ Na leitura individual e na comparação, foram abertas as 351 chamadas impressas
 | 33 | [33,24](1950-ezequiel-33-24.md) | — |
 | 34 | [34,4](1950-ezequiel-34-4.md) | — |
 | 36 | [36,6 (2)](1950-ezequiel-36-6-nota-2.md) · [36,15 (6)](1950-ezequiel-36-15-nota-6.md) | — |
+| 37 | [37,1 (1)](1950-ezequiel-37-1-nota-1.md) | — |
+| 38 | [38, sumário](1950-ezequiel-38-sumario.md) · [38,2 (1)](1950-ezequiel-38-2-nota-1.md) · [38,5 (2)](1950-ezequiel-38-5-nota-2.md) · [38,6](1950-ezequiel-38-6.md) | — |
+| 39 | [39,13](1950-ezequiel-39-13.md) · [39,19](1950-ezequiel-39-19.md) · [39,21](1950-ezequiel-39-21.md) · [39,24](1950-ezequiel-39-24.md) · [39,25](1950-ezequiel-39-25.md) | — |
+| 41 | [41,18](1950-ezequiel-41-18.md) | — |
+| 42 | [42,11](1950-ezequiel-42-11.md) | — |
 
 ## Retomada
 
-Faltam as transcrições de Ez 37–48 em 1950 e Ez 13–48 na original. Os fac-símiles da original desse intervalo ainda aguardam conferência. Para cada capítulo N, consultar a ficha com `python scripts/conferencia.py recorte 1950 ezequiel N`, cotejar o texto e registrar a segunda leitura. Verificar `python scripts/conferencia.py ocr 1950 ezequiel N` antes de conferir o recorte antigo da original no tomo XV. Registrar as páginas e validar o recorte da original antes de transcrevê-la.
+Faltam as transcrições de Ez 43–48 em 1950 e Ez 13–48 na original. Os fac-símiles da original desse intervalo ainda aguardam conferência. Para cada capítulo N, consultar a ficha com `python scripts/conferencia.py recorte 1950 ezequiel N`, cotejar o texto e registrar a segunda leitura. Verificar `python scripts/conferencia.py ocr 1950 ezequiel N` antes de conferir o recorte antigo da original no tomo XV. Registrar as páginas e validar o recorte da original antes de transcrevê-la.
 
 Validar com `python scripts/conferir_ocr.py 1950 ezequiel` e `python scripts/conferir_ocr.py original ezequiel`. [Rotina editorial](../../AGENTS.md) · [Ficha de conferência](../conferencias/README.md)
