@@ -1,0 +1,95 @@
+{
+  "num": 24,
+  "sumario": "<em>Visão de dous cabazes, hum cheio de bons figos, que representão os Judeos levados cativos para Babylonia; outro cheio de máos figos, que representão os Judeos, que ficárão na Judéa, ou forão para o Egypto.</em>",
+  "versiculos": [
+    {
+      "n": 1,
+      "texto": "MOstrou-me o Senhor a seguinte visão: e eis-que estavão alli dous cabazes cheios de figos <sup data-nota=\"fn24_a\"><em>(a)</em></sup> postos diante do Templo do Senhor, depois que transportou Nabucodonosor Rei de Babylonia a Jeconias filho de Joaquim Rei de Judá, e os seus Principes, e os artifices, <sup data-nota=\"fn24_b\"><em>(b)</em></sup> e os lapidarios de Jerusalem, e os levou a Babylonia.",
+      "margem": "Anno do M. 3405. ant. de J. C. 599."
+    },
+    {
+      "n": 2,
+      "texto": "Hum dos cabazes tinha huns figos excellentes em extremo, <sup data-nota=\"fn24_c\"><em>(c)</em></sup> quaes são de ordinario os figos da primeira sazão: e o outro cabaz tinha huns figos muito máos, que se não podião comer, de máos que erão."
+    },
+    {
+      "n": 3,
+      "texto": "E me disse a mim o Senhor: Que vês tu Jeremias? E eu disse: Figos, figos bons, mui bons: e máos, muito máos: que não se podem comer, porque são máos."
+    },
+    {
+      "n": 4,
+      "texto": "E me foi dirigida a palavra do Senhor, a qual dizia:"
+    },
+    {
+      "n": 5,
+      "texto": "Isto diz o Senhor Deos d’Israel: Assim como estes figos são bons: <sup data-nota=\"fn24_d\"><em>(d)</em></sup> assim conhecerei eu para bem aos desterrados de Judá, que eu mandei para fóra deste lugar, para a Terra dos Caldeos."
+    },
+    {
+      "n": 6,
+      "texto": "E porei sobrelles favoravelmente os meus olhos, e restituillos-hei a este paiz: e eu os edificarei, e não os destruirei, e plantallos-hei, e não os arrancarei."
+    },
+    {
+      "n": 7,
+      "texto": "E dar-lhes-hei coração para que me conheção, sabendo que eu sou o Senhor: e serão para mim o meu Povo, e eu serei para elles o seu Deos: porque se converteráõ a mim de todo o seu coração."
+    },
+    {
+      "n": 8,
+      "texto": "E assim como se rejeitão os figos muito máos, que se não podem comer, porque são máos: isto diz o Senhor, assim desprezarei eu a Sedecias Rei de Judá, e a seus Principes, e aos restantes de Jerusalem, que ficárão nesta Cidade, e aos que morão na Terra do Egypto."
+    },
+    {
+      "n": 9,
+      "texto": "E entregallos-hei á vexação, e á afflicção em todos os Reinos da terra: em opprobrio, e para exemplo, e proverbio, e maldição em todos os lugares, para onde eu os arrojei."
+    },
+    {
+      "n": 10,
+      "texto": "E enviarei sobrelles a espada, e a fome, e a peste: até que sejão consumidos da terra, que lhes dei a elles, <sup data-nota=\"fn24_e\"><em>(e)</em></sup> e a seus pais."
+    }
+  ],
+  "notas": {
+    "fn24_a": {
+      "rotulo": "(a)",
+      "texto": "<em>Postos diante do Templo do Senhor.</em> Isto he, no Atrio dos Sacerdotes diante da porta do Santuario. Alli he que se depunhão as Primicias diante do Altar do Senhor. Deuter. XXVI. 4. PEREIRA."
+    },
+    "fn24_b": {
+      "rotulo": "(b)",
+      "texto": "<em>E os lapidarios de Jerusalem.</em> Confira-se o quarto Livro dos Reis XXIV. 16. PEREIRA."
+    },
+    "fn24_c": {
+      "rotulo": "(c)",
+      "texto": "<em>Quaes são de ordinario, &c.</em> Nestes figos da primeira sazão, diz S. Jeronymo, que se symbolizavão os Santos do tempo antigo, Abrahão, Isaac, Jacob, Job, Moysés, Arão. PEREIRA."
+    },
+    "fn24_d": {
+      "rotulo": "(d)",
+      "texto": "<em>Assim conhecerei eu para bem, &c.</em> A Sagrada Historia mostra verificado este bom tratamento nos que obedecendo aos conselhos de Jeremias se entregárão com conformidade ao cativeiro. Porque Daniel, e seus companheiros forão elevados a grandes Postos. (Dan. II. 48.) Morto Nabucodonosor, mandou Evilmerodac tirar do carcere a Jeconias, e tratallo na sua Corte com toda a honra. (IV. Reg. [XX]V. 27.) Ao Povo permittio-se-lhe fazer casas, cultivar a terra, e plantar hortas. (Jerem. XXIX. 5.) Não succedeo assim a Sedeci[a]s, que contra a vontade do Senhor se rebelou da obediencia de Nabucodonosor, e por isso lhe matárão os filhos, e a elle lhe tirárão os olhos: nem aos que por não servirem aos Caldeos fugirão para o Egypto, que todos lá padecêrão extremos males. IV. Reg. XXV. 7. Jerem. XLII. 22. PEREIRA.",
+      "correcoes": [
+        {
+          "sugestao": "XX",
+          "imagem": "/edicoes/figueiredo-original/jeremias/24-p175-1158.png",
+          "descricao": "Faltam trechos das diagonais nos dois algarismos antes do V.",
+          "local": "Figueiredo, original, tomo XIV, p. 175, Jr 24,5, nota (d).",
+          "explicacao": "Faltam trechos das diagonais nos dois algarismos antes do V. O v. 27 do capítulo XXV no quarto Livro dos Reis narra a libertação do rei por Evilmerodach. A leitura proposta é conjectural.",
+          "fonte": {
+            "titulo": "Figueiredo, original, 2 Reis 25",
+            "url": "/edicoes/figueiredo-original/2-reis/25.json"
+          },
+          "pdf": "/edicoes/figueiredo-original/jeremias/24.pdf#page=2"
+        },
+        {
+          "sugestao": "a",
+          "imagem": "/edicoes/figueiredo-original/jeremias/24-p175-1226.png",
+          "descricao": "A curva da penúltima letra do nome ficou interrompida.",
+          "local": "Figueiredo, original, tomo XIV, p. 175, Jr 24,5, nota (d).",
+          "explicacao": "A curva da penúltima letra do nome ficou interrompida. O v. 8 traz «Sedecias Rei de Judá». A leitura proposta é conjectural.",
+          "fonte": {
+            "titulo": "Figueiredo, original, tomo XIV, p. 176",
+            "url": "/edicoes/figueiredo-original/jeremias/24.pdf#page=3"
+          },
+          "pdf": "/edicoes/figueiredo-original/jeremias/24.pdf#page=2"
+        }
+      ]
+    },
+    "fn24_e": {
+      "rotulo": "(e)",
+      "texto": "<em>E a seus pais.</em> Se se quer seguir a ordem dos tempos, parece que se deve passar daqui aos Capitulos XXIX. XXX. e XXXI. ESCOLIASTE DE DE CARRIERES. Porém S. Jeronymo segunda vez adverte, que os Profetas não cuidavão em guardar os tempos, como fazem os Historiadores; mas escrever, fosse quando fosse, o que achavão ser util aos ouvintes, ou aos leitores. PEREIRA."
+    }
+  }
+}
