@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-16.pdf",
+      "paginas": [
+        35,
+        42
+      ],
+      "sha256": "969a20bff96798ad67e5ebb1cae207bc9ca283c0da419fa10780a40021cea149"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "(a) NO anno terceiro do Reinado"
+  },
+  "ultimo": {
+    "versiculo": 21,
+    "trecho": "primeiro anno do Rei Cyro."
+  },
+  "recorte_sha256": "33afc64a81030f9334a20349ccc48d873e1692e16f5474bbf4d55f7983a0f203",
+  "observacao": "Páginas impressas 1–8. A prefação (23–34, última em branco) foi separada do capítulo, excluindo as páginas 17–22 do índice do volume. As notas (a), (f) e (h) continuam nas páginas 36, 38 e 40. O reclamo CA- na página 42 não pertence ao v. 21.",
+  "ocr_sha256": "e5ef55db3f8f8fe8a7f012241c650d9b15657f69ba5991e4d3292aa28cbf1e49"
+}

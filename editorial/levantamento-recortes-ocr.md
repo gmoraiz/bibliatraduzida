@@ -106,7 +106,7 @@ Na original, a liberação é por capítulo. Com o recorte e o OCR integral de 1
 | Lamentações | [Concluído](conferencias/1950/lamentacoes/) | [Concluído](pendencias/ocr-lamentacoes-duas-edicoes.md) |
 | Baruc | [Concluído](conferencias/1950/baruc/) | [Concluído](pendencias/ocr-baruc-duas-edicoes.md) |
 | Ezequiel | [Concluído](pendencias/ocr-ezequiel-duas-edicoes.md) | [Concluído](pendencias/ocr-ezequiel-duas-edicoes.md) |
-| Daniel | [1–14](pendencias/ocr-daniel-duas-edicoes.md) | [1–14](pendencias/ocr-daniel-duas-edicoes.md) |
+| Daniel | [2–11, 13–14](pendencias/ocr-daniel-duas-edicoes.md) | [2–11, 13–14](pendencias/ocr-daniel-duas-edicoes.md) |
 | Oseias | [1–14](pendencias/ocr-oseias-duas-edicoes.md) | [1–14](pendencias/ocr-oseias-duas-edicoes.md) |
 | Joel | [Concluído](conferencias/1950/joel/) | [Concluído](pendencias/ocr-joel-duas-edicoes.md) |
 | Amós | [1–9](pendencias/ocr-amos-duas-edicoes.md) | [1–9](pendencias/ocr-amos-duas-edicoes.md) |

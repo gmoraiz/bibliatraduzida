@@ -1,0 +1,22 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-08.pdf",
+      "paginas": [
+        320,
+        328
+      ],
+      "sha256": "18eb0e5c21905f369d22bc362f5671ab1705c19cdd4ecf91a91392cf16d757d2"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Eu porém desde o primeiro ano"
+  },
+  "ultimo": {
+    "versiculo": 45,
+    "trecho": "ninguém lhe dará auxílio. (15)"
+  },
+  "recorte_sha256": "c72a771e089e36bb31350bb01aad98414df44eeec2386d854d31715918448990",
+  "observacao": "Páginas compartilhadas com os capítulos vizinhos, 320 e 328. A nota (15) sobre Apsadue antecede a nota (1) de Dn 12."
+}

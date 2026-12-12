@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-16.pdf",
+      "paginas": [
+        180,
+        184
+      ],
+      "sha256": "969a20bff96798ad67e5ebb1cae207bc9ca283c0da419fa10780a40021cea149"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "(a) NAquelle tempo porém"
+  },
+  "ultimo": {
+    "versiculo": 13,
+    "trecho": "até o fim dos dias. (*) Atéqui lemo-lo nós no Texto Hebreo de Daniel. O que se segue até o fim deste Livro, foi traduzido na Edição de Theodocião."
+  },
+  "recorte_sha256": "8d018065384c83b14c32a86cd3ab41e62a8ea9968fcea76d6dc0053f8d6acd1c",
+  "observacao": "Páginas impressas 146–150. A página 180 é compartilhada com Dn 11, inclusive a nota (ee). A nota (a) continua na página 181. A chamada (*) antecede a observação em itálico após o v. 13. No v. 13, po[r]ém tem uma letra quase apagada. A foto comprova a perda e o paralelo do v. 4 fundamenta a conjectura. Ver original-daniel-12-13.",
+  "ocr_sha256": "9bb728e99ca9f234cae08220cc753869e433fb0f9d455c6623e2de3ef4c488bc"
+}

@@ -1,0 +1,22 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-08.pdf",
+      "paginas": [
+        265,
+        272
+      ],
+      "sha256": "18eb0e5c21905f369d22bc362f5671ab1705c19cdd4ecf91a91392cf16d757d2"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "No segundo ano do reinado de Nabucodonosor"
+  },
+  "ultimo": {
+    "versiculo": 49,
+    "trecho": "estava às portas do rei."
+  },
+  "recorte_sha256": "8c2980187c950e2965096a4a2b886c051f92aa256e70dde5eb68d042dc440c44",
+  "observacao": "Página 272 compartilhada com o capítulo seguinte. O rodapé de Dn 2 termina antes da nota (1) de Dn 3."
+}

@@ -1,0 +1,22 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-08.pdf",
+      "paginas": [
+        283,
+        289
+      ],
+      "sha256": "18eb0e5c21905f369d22bc362f5671ab1705c19cdd4ecf91a91392cf16d757d2"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Eu, Nabucodonosor, estava sossegado"
+  },
+  "ultimo": {
+    "versiculo": 34,
+    "trecho": "os que andam na soberba."
+  },
+  "recorte_sha256": "ae49c98baf4b567f6d4b4f67ac067cfaee04196e9fdc11d9204ff759b27162f7",
+  "observacao": "Página 283 compartilhada com o capítulo anterior. O rodapé termina na página 289. A página 290 começa com o título de Dn 5 e foi retirada."
+}

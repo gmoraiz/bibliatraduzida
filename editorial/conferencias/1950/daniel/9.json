@@ -1,0 +1,22 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-08.pdf",
+      "paginas": [
+        309,
+        316
+      ],
+      "sha256": "18eb0e5c21905f369d22bc362f5671ab1705c19cdd4ecf91a91392cf16d757d2"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "No ano primeiro de Dario"
+  },
+  "ultimo": {
+    "versiculo": 27,
+    "trecho": "e até o fim. (9)"
+  },
+  "recorte_sha256": "926f929002d2dadc3f1273de567a2ef412d7fea1d46a80a6efa6b26639c24354",
+  "observacao": "Páginas compartilhadas com os capítulos vizinhos, 309 e 316. O rodapé da página 316 inclui a nota (9) de Dn 9, abaixo do início de Dn 10."
+}

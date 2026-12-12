@@ -1,0 +1,22 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-08.pdf",
+      "paginas": [
+        272,
+        283
+      ],
+      "sha256": "18eb0e5c21905f369d22bc362f5671ab1705c19cdd4ecf91a91392cf16d757d2"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Fêz o rei Nabucodonosor uma estátua"
+  },
+  "ultimo": {
+    "versiculo": 100,
+    "trecho": "de geração em geração."
+  },
+  "recorte_sha256": "e9d7688aab24e7b6590f9bfaf652c8c40de72df4c2f412eed375a0494f645c86",
+  "observacao": "Páginas compartilhadas com os capítulos vizinhos, 272 e 283. A nota (7) da página 283 trata dos três versículos finais de Dn 3."
+}

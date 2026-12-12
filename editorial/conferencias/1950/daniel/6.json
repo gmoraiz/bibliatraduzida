@@ -1,0 +1,22 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-08.pdf",
+      "paginas": [
+        295,
+        299
+      ],
+      "sha256": "18eb0e5c21905f369d22bc362f5671ab1705c19cdd4ecf91a91392cf16d757d2"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Foi do agrado de Dario"
+  },
+  "ultimo": {
+    "versiculo": 28,
+    "trecho": "o reinado de Ciro persa."
+  },
+  "recorte_sha256": "1f3b1af9095ac0cea1a133210c1208ba9eb13f6f130c55ab204b84fbcdf8c11d",
+  "observacao": "Páginas compartilhadas com os capítulos vizinhos, 295 e 299. As notas (1) e (2) na página 299 pertencem a Dn 7."
+}

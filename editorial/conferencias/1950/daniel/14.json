@@ -1,0 +1,22 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-08.pdf",
+      "paginas": [
+        338,
+        342
+      ],
+      "sha256": "18eb0e5c21905f369d22bc362f5671ab1705c19cdd4ecf91a91392cf16d757d2"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Daniel pois comia à mesa do rei"
+  },
+  "ultimo": {
+    "versiculo": 42,
+    "trecho": "do lago dos leões."
+  },
+  "recorte_sha256": "dd4be91da007f95035036da7a7c4b00ca871cc4b877d6f61764b97feca28a077",
+  "observacao": "Página 338 compartilhada com o capítulo anterior. O livro termina na página 342, com filete após o v. 42."
+}

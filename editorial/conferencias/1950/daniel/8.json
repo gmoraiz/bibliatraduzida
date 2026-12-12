@@ -1,0 +1,22 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-08.pdf",
+      "paginas": [
+        304,
+        309
+      ],
+      "sha256": "18eb0e5c21905f369d22bc362f5671ab1705c19cdd4ecf91a91392cf16d757d2"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "No terceiro ano do reinado do rei Baltasar"
+  },
+  "ultimo": {
+    "versiculo": 27,
+    "trecho": "que ma pudesse interpretar,"
+  },
+  "recorte_sha256": "02a76f34911a1121a8979827199cb7ad1d82ab70857446e25b24203568457b50",
+  "observacao": "Páginas compartilhadas com os capítulos vizinhos, 304 e 309. O primeiro trecho do rodapé da página 305 conclui a nota (8) de Dn 7. O v. 27 termina com vírgula."
+}

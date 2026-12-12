@@ -1,0 +1,22 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-08.pdf",
+      "paginas": [
+        330,
+        338
+      ],
+      "sha256": "18eb0e5c21905f369d22bc362f5671ab1705c19cdd4ecf91a91392cf16d757d2"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Havia também um homem"
+  },
+  "ultimo": {
+    "versiculo": 65,
+    "trecho": "o seu reino dêle. (11)"
+  },
+  "recorte_sha256": "669e9b124fefca969fef0e7c074783d0d96c8e323e6778907607f7dd43e55c73",
+  "observacao": "Páginas compartilhadas com os capítulos vizinhos, 330 e 338. A nota (11) discute a atribuição do v. 65 ao capítulo seguinte. O impresso conserva o versículo em Dn 13."
+}

@@ -1,0 +1,22 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-08.pdf",
+      "paginas": [
+        299,
+        304
+      ],
+      "sha256": "18eb0e5c21905f369d22bc362f5671ab1705c19cdd4ecf91a91392cf16d757d2"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "No primeiro ano de Baltasar"
+  },
+  "ultimo": {
+    "versiculo": 28,
+    "trecho": "êstes pensamentos no meu coração."
+  },
+  "recorte_sha256": "2d71b29226c0566e0b8b1554babf24e7fddf79b13cade77c3bbb776f762dea02",
+  "observacao": "Páginas compartilhadas com os capítulos vizinhos, 299 e 304. A nota (8) continua fora do recorte, no alto do rodapé da página 305 do volume VIII, até a assinatura Pereira antes da nota (1) de Dn 8."
+}

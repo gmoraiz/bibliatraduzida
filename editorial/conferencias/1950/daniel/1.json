@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-08.pdf",
+      "paginas": [
+        261,
+        264
+      ],
+      "sha256": "18eb0e5c21905f369d22bc362f5671ab1705c19cdd4ecf91a91392cf16d757d2"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "No ano terceiro do reinado de Joaquim"
+  },
+  "ultimo": {
+    "versiculo": 21,
+    "trecho": "até o primeiro ano do rei Ciro."
+  },
+  "recorte_sha256": "f979632377f40db32805161510abb5fe99428d81fa38ae12ab26438ebe221aa6",
+  "observacao": "A introdução precede o capítulo nas páginas 253–260. A nota (4) passa da página 262 à 263. A página 265 começa diretamente com o capítulo 2 e foi retirada do recorte.",
+  "ocr_sha256": "8b871ced03b2f7ed479703d8e11fcc7d019fd78f2984e7b41ff2ddf7e5238d3f"
+}

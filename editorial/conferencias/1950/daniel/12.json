@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-08.pdf",
+      "paginas": [
+        328,
+        330
+      ],
+      "sha256": "18eb0e5c21905f369d22bc362f5671ab1705c19cdd4ecf91a91392cf16d757d2"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Naquele tempo porém se levantará"
+  },
+  "ultimo": {
+    "versiculo": 13,
+    "trecho": "até o fim dos dias. Até aqui lemo-lo nós do texto hebreu de Daniel. O que se segue até o fim dêste livro, foi traduzido da edição de Teodocião. *"
+  },
+  "recorte_sha256": "269b1b3a8eebbb31163dab47a9cc6019626c4022786b418bdd1dc83a06065d8b",
+  "observacao": "Páginas compartilhadas com os capítulos vizinhos, 328 e 330. Após o v. 13 há um texto em itálico sobre a edição de Teodocião, com chamada * e rodapé (*) entre as notas (3) e (1). A nota (1) termina na página 329. O v. 9 passa à página 330.",
+  "ocr_sha256": "08aa96fb306137c9cc3e3673603eeacc1509dd30a043dc79bfa64479c4d4f66a"
+}
