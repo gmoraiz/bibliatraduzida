@@ -339,9 +339,20 @@ function escapeHtmlAttr(str) {
 
 export { getChapterAssets } from './chapter.js';
 
-export function renderChapterSummary(chapter, prefix) {
-  const summaryHtml = escapeHtmlAttr(chapter.sumario)
+function headingMarkup(text) {
+  return escapeHtmlAttr(text)
     .replace(/&lt;(\/?(?:em|strong|i|b))&gt;/g, '<$1>');
+}
+
+export function renderChapterTitleNote(chapter, prefix) {
+  const note = chapter.tituloNota && chapter.notas?.[chapter.tituloNota];
+  if (!note) return '';
+  const label = headingMarkup(chapter.tituloNotaSinal || note.rotulo);
+  return renderFootnote(note, label, `popup_${prefix}_tituloNota`, true);
+}
+
+export function renderChapterSummary(chapter, prefix) {
+  const summaryHtml = headingMarkup(chapter.sumario);
   const note = chapter.notas?.[chapter.sumarioNota];
   if (!note) return summaryHtml;
   if (legacyEditorialCall(chapter.sumarioNotaSinal, note, chapter.sumario)) {

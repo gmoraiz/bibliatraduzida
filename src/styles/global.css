@@ -446,6 +446,15 @@ a { color: var(--accent); text-underline-offset: .15em; }
 }
 
 .chapter-picker { position: relative; margin-top: 2px; }
+.chapter-heading:has(> .fnref) {
+  display: flex;
+  position: relative;
+  justify-content: center;
+  align-items: center;
+  gap: 6px;
+}
+.chapter-heading:has(> .fnref) .chapter-picker { position: static; }
+body:has(#main-area.compare) .chapter-heading > .fnref { display: none; }
 .chapter-picker > summary { padding: 2px 4px; color: var(--ink); }
 .chapter-picker > summary .chev { width: 16px; height: 16px; color: var(--accent); }
 .chapter-picker h1 {
@@ -1513,9 +1522,11 @@ body.pdf-modal-open {
   #main-area.compare #compare-grid.cg-cols-3,
   #main-area.compare #compare-grid.cg-cols-4 { grid-template-columns: 1fr; }
 
-  /* Comparação no celular: só versículos, cada um com o nome da edição */
+  /* No celular, preservar a identificação da edição junto à nota do título. */
   #compare-grid .cg-header-cell,
   #compare-grid .cg-rule { display: none; }
+  #compare-grid .cg-header-cell:has(.cg-chapter-title .fnref) { display: block; }
+  #compare-grid .cg-header-cell :is(.cg-summary-text, .chapter-header-actions) { display: none; }
   #main-area.compare #compare-grid { margin-top: 22px; border-top: 1px solid var(--rule-strong); }
   #compare-grid .cg-cell[data-edicao] { padding: 8px 0 10px; }
   #compare-grid .cg-cell[data-edicao]::before {
@@ -1638,7 +1649,8 @@ body.pdf-modal-open {
     -webkit-mask-image: linear-gradient(to bottom, #000 calc(100% - 48px), transparent);
     mask-image: linear-gradient(to bottom, #000 calc(100% - 48px), transparent);
   }
-  .fn-close { top: 12px; right: 10px; min-width: 40px; min-height: 40px; font-size: 16px; color: var(--muted); }
+  /* A máscara do texto rolável cria uma camada sobre o botão. */
+  .fn-close { z-index: 1; top: 12px; right: 10px; min-width: 40px; min-height: 40px; font-size: 16px; color: var(--muted); }
   .fn-editorial:not([hidden]) { height: min(34vh, 22rem); }
   body.dark-mode .fn-popup { border-top: 1px solid var(--rule-strong); }
 

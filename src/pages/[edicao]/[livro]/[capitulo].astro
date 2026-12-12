@@ -1,7 +1,7 @@
 ---
 import { readFileSync } from 'fs';
 import Base from '../../../layouts/Base.astro';
-import { getChapterAssets, renderChapterHtml, renderChapterSummary } from '../../../utils/render.js';
+import { getChapterAssets, renderChapterHtml, renderChapterSummary, renderChapterTitleNote } from '../../../utils/render.js';
 import { getEditionStartUrl } from '../../../utils/chapter.js';
 import { CANONICAL_BOOK_CATALOG } from '../../../data/catalog.js';
 import { chaptersByBook } from '../../../utils/books.js';
@@ -210,22 +210,25 @@ const pageDataJson = JSON.stringify({
     <span id="nav-book-title">{bookIndex.titulo}</span>
     <svg class="chev" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="6 9 12 15 18 9"/></svg>
   </button>
-  <details id="chapter-picker" class="tool-menu chapter-picker">
-    <summary title="Escolher outro capítulo">
-      <h1>Capítulo <span id="nav-ch-num">{capitulo}</span></h1>
-      <svg class="chev" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="6 9 12 15 18 9"/></svg>
-    </summary>
-    <div class="chapter-links" id="chapter-links">
-      {bookIndex.introducao && (
-        <a href="#" class="intro-link" onclick="openIntro(); return false;">Introdução</a>
-      )}
-      {bookIndex.capitulos.map(n => (
-        n === parseInt(capitulo)
-          ? <a class="current" aria-current="page" href={`/${edicao}/${livro}/${n}/`}>{n}</a>
-          : <a href={`/${edicao}/${livro}/${n}/`}>{n}</a>
-      ))}
-    </div>
-  </details>
+  <div class="chapter-heading">
+    <details id="chapter-picker" class="tool-menu chapter-picker">
+      <summary title="Escolher outro capítulo">
+        <h1>Capítulo <span id="nav-ch-num">{capitulo}</span></h1>
+        <svg class="chev" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="6 9 12 15 18 9"/></svg>
+      </summary>
+      <div class="chapter-links" id="chapter-links">
+        {bookIndex.introducao && (
+          <a href="#" class="intro-link" onclick="openIntro(); return false;">Introdução</a>
+        )}
+        {bookIndex.capitulos.map(n => (
+          n === parseInt(capitulo)
+            ? <a class="current" aria-current="page" href={`/${edicao}/${livro}/${n}/`}>{n}</a>
+            : <a href={`/${edicao}/${livro}/${n}/`}>{n}</a>
+        ))}
+      </div>
+    </details>
+    <Fragment set:html={renderChapterTitleNote(chapterData, 'main')} />
+  </div>
   {!isPdfFallback && summaryHtml && (
     <div class="nav-summary">
       <hr class="heading-rule" />

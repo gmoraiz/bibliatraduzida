@@ -181,6 +181,15 @@ def verificar_json(arquivo, numero):
         yield "notas precisa ser um objeto"
         return
     referencias = set()
+    if "tituloNota" in capitulo:
+        if texto(capitulo["tituloNota"]):
+            referencias.add(capitulo["tituloNota"])
+        else:
+            yield "referência tituloNota inválida"
+    if "tituloNotaSinal" in capitulo:
+        sinal = capitulo["tituloNotaSinal"]
+        if "tituloNota" not in capitulo or not texto(sinal) or not texto(re.sub(r"<[^>]*>", "", sinal)):
+            yield "sinal de nota de título inválido"
     blocos = [capitulo]
     if "bis" in capitulo:
         blocos.append(capitulo["bis"])

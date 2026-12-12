@@ -12,6 +12,8 @@ Uma ficha por capítulo identifica o exemplar e os arquivos que alguém de fato 
 
 Acrescente `ocr_sha256` à ficha **somente depois** das duas leituras previstas no [AGENTS.md](../../AGENTS.md), do cotejo integral de versículos e notas e da resolução das dúvidas que bloqueiam a etapa. O comando `assinaturas` apenas informa os valores atuais. A assinatura do JSON identifica seu conteúdo e preserva a ordem dos versículos mesmo quando o Git muda os finais de linha. Uma revisão de trecho atesta apenas aquele trecho.
 
+Quando a chamada estiver no título do capítulo, use `tituloNota` para a chave em `notas` e `tituloNotaSinal` para o sinal impresso, com a ênfase do exemplar. Em [Jeremias 52 da original](../../edicoes/figueiredo-original/jeremias/52.json), a chamada `<em>(a)</em>` precede o sumário e o rodapé continua na página seguinte. Confira o vínculo na leitura e na comparação.
+
 ## Trechos danificados
 
 Fotografe ou recorte a linha diretamente da página da edição afetada. Inclua as palavras imediatamente anteriores e posteriores, ainda que estejam na linha de cima ou de baixo. Guarde a imagem em PNG ou JPEG junto ao JSON do capítulo em `edicoes/`. Conserve os traços que sobreviveram ao dano.

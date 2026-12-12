@@ -3,7 +3,7 @@
 //  Adapted from app.js - reads pageData embedded in page
 // ══════════════════════════════════════════════════════════════
 
-import { bindFootnotes, getChapterAssets, numberedNotes, readingVerses, renderChapterSummary, renderVerseHtml, versePlainText } from '../utils/render.js';
+import { bindFootnotes, getChapterAssets, numberedNotes, readingVerses, renderChapterSummary, renderChapterTitleNote, renderVerseHtml, versePlainText } from '../utils/render.js';
 
 import { addRemoveComparisonButton, configureComparisonPicker, parseComparison } from '../utils/comparison.js';
 
@@ -394,7 +394,9 @@ function renderCompareGrid(ch1, bookDir1, compareEntries) {
       div.innerHTML = `<div class="cg-edition-label">${ed?.edicao || ''}</div><div class="cg-summary-text compare-unavailable">Não disponível nesta edição</div>`;
       return div;
     }
-    const chapterSummary = renderChapterSummary(ch, `cg_${ed?.id || 'main'}_${ch.num}`);
+    const prefix = `cg_${ed?.id || 'main'}_${ch.num}`;
+    const titleNote = renderChapterTitleNote(ch, prefix);
+    const chapterSummary = renderChapterSummary(ch, prefix);
     const { hasPdf, pdfUrl, pdfOldUrl } = getChapterAssets(`/${bookDir}`, ch.num);
     let buttonsHtml = '';
     if (ch.link) {
@@ -405,7 +407,7 @@ function renderCompareGrid(ch1, bookDir1, compareEntries) {
       buttonsHtml += `<button class="ver-original-btn" onclick="openPdfPanel('${pdfOldUrl}', 'Ver PDF original', 'original')">Ver PDF original</button>`;
     }
     const actionsHtml = buttonsHtml ? `<div class="chapter-header-actions">${buttonsHtml}</div>` : '';
-    div.innerHTML = `<div class="cg-edition-label">${ed?.edicao || ''}</div><div class="cg-chapter-title">Capítulo ${ch.num}</div><div class="cg-summary-text">${chapterSummary}</div>${actionsHtml}`;
+    div.innerHTML = `<div class="cg-edition-label">${ed?.edicao || ''}</div><div class="cg-chapter-title">Capítulo ${ch.num}${titleNote ? ' ' + titleNote : ''}</div><div class="cg-summary-text">${chapterSummary}</div>${actionsHtml}`;
     return div;
   };
 

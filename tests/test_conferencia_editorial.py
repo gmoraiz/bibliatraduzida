@@ -105,6 +105,22 @@ class ConferenciaEditorialTest(unittest.TestCase):
         with self.assertRaisesRegex(ValueError, "ilegível"):
             self.exigir()
 
+    def test_nota_do_titulo_exige_rodape_e_sinal_visivel(self):
+        self.capitulo.update(tituloNota="a", tituloNotaSinal="<em>(a)</em>")
+        self.gravar(self.json, self.capitulo)
+        self.registrar_ocr()
+        with self.assertRaisesRegex(ValueError, "nota referenciada e ausente"):
+            self.exigir()
+        self.capitulo["notas"] = {"a": {"rotulo": "(a)", "texto": "Nota de título."}}
+        self.gravar(self.json, self.capitulo)
+        self.registrar_ocr()
+        self.exigir()
+        self.capitulo["tituloNotaSinal"] = "<em></em>"
+        self.gravar(self.json, self.capitulo)
+        self.registrar_ocr()
+        with self.assertRaisesRegex(ValueError, "sinal de nota de título inválido"):
+            self.exigir()
+
     def test_sugestao_editorial_exige_fotografia_e_fonte(self):
         self.capitulo["versiculos"][0]["nota"] = "n"
         correcao = {

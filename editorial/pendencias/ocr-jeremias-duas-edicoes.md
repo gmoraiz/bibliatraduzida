@@ -1,6 +1,6 @@
 # Transcrever Jeremias em 1950 e na original
 
-- Estado: em-andamento
+- Estado: concluido
 - Prioridade: normal
 - Livro: jeremias
 - Capítulos: 1-52
@@ -75,7 +75,9 @@ A [prefação](../../edicoes/figueiredo-original/jeremias/introducao.pdf) ocupa 
 
 Foram corrigidos os limites de Jr 2, 7, 8, 10, 11, 18, 20, 21, 26, 28, 31, 34–43, 46, 48 e 52. O recorte de [Jr 21](../conferencias/original/jeremias/21.json) tinha apenas os vv. 11–14. A [página 392](../../edicoes/figueiredo-original/jeremias/52.pdf#page=1) reúne a conclusão de Jr 51,64 e a nota (r), o título de Jr 52 com a chamada (a), a data à margem e o começo do v. 1.
 
-A transcrição e a segunda leitura abrangem a prefação e [Jr 1–49](../../edicoes/figueiredo-original/jeremias/), incluindo sumários, notas e anotações marginais. O trecho «E vio a prevaricadora Judá sua irmã» abre o v. 8 de Jr 3 na original e termina o v. 7 em 1950.
+A transcrição e a segunda leitura abrangem a prefação e [Jr 1–52](../../edicoes/figueiredo-original/jeremias/), incluindo sumários, 431 notas impressas e 26 datas à margem. O trecho «E vio a prevaricadora Judá sua irmã» abre o v. 8 de Jr 3 na original e termina o v. 7 em 1950.
+
+Em [Jr 52](../conferencias/original/jeremias/52.json), a nota (a) do título começa na página impressa 368 e termina na 369. Em 1950, a chamada correspondente está no fim do primeiro versículo. A data marginal do v. 12 da original traz «688» na página 371. Para o mesmo ano 3416, [Jr 39,1](../conferencias/original/jeremias/39.json) traz «588». Ambas as datas seguem o impresso.
 
 | Capítulo | Páginas do PDF | Versículos | Notas impressas |
 | --- | --- | ---: | ---: |
@@ -128,9 +130,12 @@ A transcrição e a segunda leitura abrangem a prefação e [Jr 1–49](../../ed
 | [Jr 47](../conferencias/original/jeremias/47.json) | 346–348 | 7 | 3 |
 | [Jr 48](../conferencias/original/jeremias/48.json) | 348–356 | 47 | 5 |
 | [Jr 49](../conferencias/original/jeremias/49.json) | 356–366 | 39 | 17 |
-| **Total** | | **1219** | **399** |
+| [Jr 50](../conferencias/original/jeremias/50.json) | 367–377 | 46 | 9 |
+| [Jr 51](../conferencias/original/jeremias/51.json) | 378–392 | 64 | 16 |
+| [Jr 52](../conferencias/original/jeremias/52.json) | 392–401 | 34 | 7 |
+| **Total** | | **1.363** | **431** |
 
-As 208 fotografias documentam 239 propostas de leitura entre colchetes. Cada cartão identifica as linhas afetadas e as fontes consultadas.
+As 227 fotografias documentam 261 propostas de leitura entre colchetes. Cada cartão identifica as linhas afetadas e as fontes consultadas.
 
 - [Nota (f) de Jr 1,5](original-jeremias-1-5-nota-f.md) e [nota (l) de Jr 1,10](original-jeremias-1-10-nota-l.md).
 - [Jr 2,35 e 37](original-jeremias-2-35-37.md) e [rodapés de Jr 2](original-jeremias-2-notas.md).
@@ -176,14 +181,12 @@ As 208 fotografias documentam 239 propostas de leitura entre colchetes. Cada car
 - [Jr 46](original-jeremias-46-letras.md).
 - [Jr 48](original-jeremias-48-letras.md).
 - [Jr 49](original-jeremias-49-letras.md).
+- [Jr 50](original-jeremias-50-letras.md).
+- [Jr 51](original-jeremias-51-letras.md).
+- [Jr 52](original-jeremias-52-letras.md).
 
 ## Verificação
 
-As fichas de OCR abrangem os 52 capítulos de 1950 e Jr 1–49 da original. Na leitura e na comparação foram conferidos os sumários, os versículos, os 399 rodapés impressos da original e os 292 de 1950. As chamadas editoriais abrem a fotografia e a explicação da respectiva leitura.
-
-## Continuação
-
-- Transcrever e cotejar Jr 50–52 na original, com duas leituras das páginas de cada capítulo. Validar a base de 1950 e a ficha do recorte da original antes do cotejo.
-- Validar os JSONs e as fichas. Conferir as chamadas, os rodapés e as fotos na leitura e na comparação.
+As duas edições têm fichas de OCR para os 52 capítulos. Na leitura e na comparação foram conferidos os sumários, os versículos, os 431 rodapés impressos da original e os 292 de 1950. As chamadas editoriais abrem a fotografia e a explicação da respectiva leitura.
 
 [Rotina editorial](../../AGENTS.md) · [Ficha de conferência](../conferencias/README.md)
