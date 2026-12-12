@@ -18,5 +18,6 @@
     "trecho": "e ella vos será proveitosa."
   },
   "recorte_sha256": "e36fde47818d5da0b0f111d80ca2cb7d9bec0ba6cd8df99a356345989998a798",
-  "observacao": "A página 55 encerra o capítulo 5 e a página 60 abre o capítulo 7. Os rodapés dessas duas páginas pertencem aos capítulos vizinhos."
+  "observacao": "A página 55 encerra o capítulo 5 e a página 60 abre o capítulo 7. Os rodapés dessas duas páginas pertencem aos capítulos vizinhos. Em duas leituras foram cotejados o sumário, todos os versículos, as chamadas e os rodapés com as páginas do exemplar.",
+  "ocr_sha256": "b13640a80cd8da09458e7b335069aba205f87181bbda81de57aea0c218058a9d"
 }
