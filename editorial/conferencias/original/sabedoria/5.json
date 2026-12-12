@@ -1,0 +1,22 @@
+{
+  "fontes": [
+    {
+      "volume": "at-12.pdf",
+      "paginas": [
+        50,
+        55
+      ],
+      "sha256": "3c0a36bfa26ec6f74b68f79d67a88ec8b521c69d3f36b163af7a85b61d00b518"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "(a) Então se levantarão"
+  },
+  "ultimo": {
+    "versiculo": 24,
+    "trecho": "os assentos dos poderosos."
+  },
+  "recorte_sha256": "04f4ac7e2345389f33f1f6c4f698b378b45a6bc6f32368766a4e1d540eebc302",
+  "observacao": "A página 50 encerra o capítulo 4. A página 55 traz o fim de 5,23, a conclusão do rodapé até a assinatura de Bossuet e a abertura do capítulo 6."
+}

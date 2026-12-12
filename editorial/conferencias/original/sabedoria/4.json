@@ -1,0 +1,22 @@
+{
+  "fontes": [
+    {
+      "volume": "at-12.pdf",
+      "paginas": [
+        45,
+        50
+      ],
+      "sha256": "3c0a36bfa26ec6f74b68f79d67a88ec8b521c69d3f36b163af7a85b61d00b518"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Oh quão formosa he a geração"
+  },
+  "ultimo": {
+    "versiculo": 20,
+    "trecho": "contra elles as suas iniquidades."
+  },
+  "recorte_sha256": "853eb518ee183922d2f05a2eaec1261bc6df5a0e10e377cadc0abdc6cdbe80ce",
+  "observacao": "A página 45 encerra o capítulo 3 e a nota (m) de 3,18. A página 50 contém as notas (l) e (m) de 4,19 e abre o capítulo 5."
+}

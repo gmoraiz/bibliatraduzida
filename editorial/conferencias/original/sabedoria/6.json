@@ -1,0 +1,22 @@
+{
+  "fontes": [
+    {
+      "volume": "at-12.pdf",
+      "paginas": [
+        55,
+        60
+      ],
+      "sha256": "3c0a36bfa26ec6f74b68f79d67a88ec8b521c69d3f36b163af7a85b61d00b518"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "A Sabedoria he mais estimavel"
+  },
+  "ultimo": {
+    "versiculo": 27,
+    "trecho": "e ella vos será proveitosa."
+  },
+  "recorte_sha256": "e36fde47818d5da0b0f111d80ca2cb7d9bec0ba6cd8df99a356345989998a798",
+  "observacao": "A página 55 encerra o capítulo 5 e a página 60 abre o capítulo 7. Os rodapés dessas duas páginas pertencem aos capítulos vizinhos."
+}
