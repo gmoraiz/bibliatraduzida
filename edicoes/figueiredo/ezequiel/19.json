@@ -1,0 +1,103 @@
+{
+  "num": 19,
+  "sumario": "CÂNTICO LÚGUBRE SÔBRE A DESGRAÇA DOS PRÍNCIPES DE JUDÁ, REPRESENTADOS DEBAIXO DO SÍMBOLO DE DOIS LEÕEZINHOS, E SÔBRE A DESTRUIÇÃO DE JERUSALÉM, REPRESENTADA DEBAIXO DO SÍMBOLO DE UMA VINHA.",
+  "versiculos": [
+    {
+      "n": 1,
+      "texto": "E tu desfaze-te em pranto, sôbre os príncipes de Israel. <sup data-nota=\"fn1\">(1)</sup>"
+    },
+    {
+      "n": 2,
+      "texto": "E dirás: Por que razão a leoa tua mãe repousou entre os leões, criou ela os seus cachorros no meio dos leõezinhos? <sup data-nota=\"fn2\">(2)</sup>"
+    },
+    {
+      "n": 3,
+      "texto": "E produziu um dos seus leõezinhos, [e] êle se fêz leão: E aprendeu a apanhar a prêsa, e a tragar os homens. <sup data-nota=\"fn3\">(3)</sup>",
+      "notaEditorial": "editorial3"
+    },
+    {
+      "n": 4,
+      "texto": "E as gentes ouviram falar dêle, e o tomaram, não sem receber dêle muitas feridas: E o levaram prêso em cadeias para a terra do Egito. <sup data-nota=\"fn4\">(4)</sup>"
+    },
+    {
+      "n": 5,
+      "texto": "Porém a mãe, vendo que estava sem fôrça, e que as suas esperanças se tinham malogrado, pegou noutro dos seus leõezinhos, ela o constituiu leão. <sup data-nota=\"fn5\">(5)</sup>"
+    },
+    {
+      "n": 6,
+      "texto": "Êle andava entre os leões, e fêz-se leão: E aprendeu a apanhar a prêsa, e a devorar os homens:"
+    },
+    {
+      "n": 7,
+      "texto": "Aprendeu a fazer viúvas, e a tornar em deserto as cidades dêles: E ficou desolada a terra, e quanto nela havia ao ouvir o seu rugido."
+    },
+    {
+      "n": 8,
+      "texto": "E se ajuntaram contra êle as gentes de tôdas as partes das províncias, e estenderam sôbre êle a sua rêde; foi apanhado ficando elas com feridas."
+    },
+    {
+      "n": 9,
+      "texto": "E meteram-no numa gaiola, levaram-no ao rei de Babilônia carregado de cadeias: E fecharam-no num cárcere, para que mais se não tornasse a ouvir o seu rugido sôbre os montes de Israel."
+    },
+    {
+      "n": 10,
+      "texto": "Tua mãe, sendo como uma vinha, foi plantada no teu sangue à borda das águas: Os seus frutos, e as suas fôlhas cresceram pelas muitas águas."
+    },
+    {
+      "n": 11,
+      "texto": "E se lhe vieram a fazer sólidas as suas varas para ceptros de soberanos, e foi exaltada a sua estatura entre as suas fôlhas: E viu a sua altura na multidão dos seus lançamentos."
+    },
+    {
+      "n": 12,
+      "texto": "Mas ao depois ela foi arrancada com ira, e lançada por terra, e um vento abrasador secou o seu fruto: Murcharam-se, e secaram-se as varas da sua fortaleza: O fogo a devorou."
+    },
+    {
+      "n": 13,
+      "texto": "E agora ela se acha transplantada num deserto, numa terra sem caminho, e sem água."
+    },
+    {
+      "n": 14,
+      "texto": "E da vara dos seus ramos saiu uma chama, que devorou o seu fruto: E não houve nela vara forte, ceptro de soberanos. Tudo isto é digno de lágrimas, e será para o futuro um motivo de pranto."
+    }
+  ],
+  "notas": {
+    "fn1": {
+      "rotulo": "(1)",
+      "texto": "SÔBRE OS PRÍNCIPES DE ISRAEL — Filhos e netos do rei Josias."
+    },
+    "fn2": {
+      "rotulo": "(2)",
+      "texto": "A LEOA TUA MÃE — Jerusalém, furiosa e cruel, como uma leoa. LEÕEZINHOS — Os príncipes sucessores do rei Josias. 4 Rs 23, 34."
+    },
+    "fn3": {
+      "rotulo": "(3)",
+      "texto": "UM DOS SEUS LEÕEZINHOS — Produziu a Joacaz, que saiu em breve um príncipe tão cruel e sangüinário, que figuradamente se compara a um leão costumado a viver das prêsas."
+    },
+    "fn4": {
+      "rotulo": "(4)",
+      "texto": "PARA A TERRA DO EGITO — Para o Egito levou o rei Necau prêso e manietado a Joacaz. 4 Rs 23, 34."
+    },
+    "fn5": {
+      "rotulo": "(5)",
+      "texto": "PEGOU NOUTRO DOS SEUS LEÕEZINHOS — Por êste segundo entendem uns a Jeconias, filho de Joaquim e neto de Josias; outros a Sedecias, seu tio, que era irmão do mesmo Joacaz, e do mesmo Joaquim."
+    },
+    "editorial3": {
+      "rotulo": "Nota editorial",
+      "texto": "Na mesma página o v. 6 traz «e fêz-se leão». Essa construção paralela e o contorno curvo no v. 3 apoiam a sugestão e.",
+      "correcoes": [
+        {
+          "sugestao": "e",
+          "imagem": "/edicoes/figueiredo/ezequiel/19-3.png",
+          "descricao": "Não se vê a barra da letra entre «leõezinhos,» e «êle».",
+          "local": "Figueiredo, 1950, volume VIII, p. 122, Ez 19,3.",
+          "explicacao": "Na mesma página o v. 6 traz «e fêz-se leão». Essa construção paralela e o contorno curvo no v. 3 apoiam a sugestão e.",
+          "fonte": {
+            "titulo": "Figueiredo, 1950, vol. VIII, p. 122, Ez 19,6",
+            "url": "/edicoes/figueiredo/ezequiel/19.pdf#page=2"
+          },
+          "pdf": "/edicoes/figueiredo/ezequiel/19.pdf#page=2"
+        }
+      ]
+    }
+  }
+}
