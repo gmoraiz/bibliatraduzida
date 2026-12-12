@@ -240,6 +240,13 @@ a { color: var(--accent); text-underline-offset: .15em; }
 #topbar { position: relative; }
 #topbar #theme-toggle-btn { margin-left: auto; margin-right: -8px; }
 
+/* No iPhone, a barra de status desfoca uma faixa logo abaixo dela
+   (efeito de borda do Safari e dos apps da tela inicial). O cabeçalho
+   desce um pouco para que "Edição" não fique sob esse desfoque. */
+@media (max-width: 600px) {
+  #topbar { padding-top: 14px; }
+}
+
 .edition-picker { position: static; min-width: 0; }
 .edition-picker > summary {
   display: flex;
