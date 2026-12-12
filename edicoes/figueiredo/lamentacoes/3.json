@@ -1,0 +1,622 @@
+{
+  "num": 3,
+  "sumario": "JEREMIAS DEPLORA A SUA PRÓPRIA MISÉRIA. EXORTA OS FILHOS DE JUDÁ A VOLTAREM-SE PARA O SENHOR. EXPÕE AO SENHOR AS SUAS PENAS, E ANUNCIA A RUÍNA DE SEUS INIMIGOS.",
+  "versiculos": [
+    {
+      "tipo": "estrofe",
+      "titulo": "ALEPH",
+      "texto": ""
+    },
+    {
+      "n": 1,
+      "texto": "Homem sou eu que vejo a minha pobreza debaixo da vara da sua indignação. <sup data-nota=\"fn3_1\">(1)</sup>"
+    },
+    {
+      "tipo": "estrofe",
+      "titulo": "ALEPH",
+      "texto": ""
+    },
+    {
+      "n": 2,
+      "texto": "Conduziu-me, e levou-me às trevas, e não à luz."
+    },
+    {
+      "tipo": "estrofe",
+      "titulo": "ALEPH",
+      "texto": ""
+    },
+    {
+      "n": 3,
+      "texto": "Não fêz senão virar e revirar contra mim a sua mão todo o dia."
+    },
+    {
+      "tipo": "estrofe",
+      "titulo": "BETH",
+      "texto": ""
+    },
+    {
+      "n": 4,
+      "texto": "Fêz envelhecer a minha pele, e a minha carne, quebrantou os meus ossos."
+    },
+    {
+      "tipo": "estrofe",
+      "titulo": "BETH",
+      "texto": ""
+    },
+    {
+      "n": 5,
+      "texto": "Edificou ao redor de mim, e me cercou de fel, e de trabalho."
+    },
+    {
+      "tipo": "estrofe",
+      "titulo": "BETH",
+      "texto": ""
+    },
+    {
+      "n": 6,
+      "texto": "Pôs-me em lugares tenebrosos, como os que estão mortos para sempre."
+    },
+    {
+      "tipo": "estrofe",
+      "titulo": "GHIMEL",
+      "texto": ""
+    },
+    {
+      "n": 7,
+      "texto": "Edificou à roda contra mim, para que eu não saia: Agravou os meus grilhões."
+    },
+    {
+      "tipo": "estrofe",
+      "titulo": "GHIMEL",
+      "texto": ""
+    },
+    {
+      "n": 8,
+      "texto": "E ainda quando eu clamar, e rogar, êle excluiu a minha oração."
+    },
+    {
+      "tipo": "estrofe",
+      "titulo": "GHIMEL",
+      "texto": ""
+    },
+    {
+      "n": 9,
+      "texto": "Fechou os meus caminhos com pedras de silharia, soverteu as minhas veredas."
+    },
+    {
+      "tipo": "estrofe",
+      "titulo": "DALETH",
+      "texto": ""
+    },
+    {
+      "n": 10,
+      "texto": "Fêz-se-me como urso de emboscada: Um leão em esconderijo."
+    },
+    {
+      "tipo": "estrofe",
+      "titulo": "DALETH",
+      "texto": ""
+    },
+    {
+      "n": 11,
+      "texto": "Soverteu as minhas veredas, e quebrantou-me: Pôs-me em desolação."
+    },
+    {
+      "tipo": "estrofe",
+      "titulo": "DALETH",
+      "texto": ""
+    },
+    {
+      "n": 12,
+      "texto": "Armou o seu arco, e me pôs como alvo à seta."
+    },
+    {
+      "tipo": "estrofe",
+      "titulo": "HE",
+      "texto": ""
+    },
+    {
+      "n": 13,
+      "texto": "Meteu nos meus rins as setas da sua aljava."
+    },
+    {
+      "tipo": "estrofe",
+      "titulo": "HE",
+      "texto": ""
+    },
+    {
+      "n": 14,
+      "texto": "Estou feito um objeto de escárnio para todo o meu povo, o assunto da sua cantilena todo o dia."
+    },
+    {
+      "tipo": "estrofe",
+      "titulo": "HE",
+      "texto": ""
+    },
+    {
+      "n": 15,
+      "texto": "Encheu-me de amargura, embriagou-me de absíntio."
+    },
+    {
+      "tipo": "estrofe",
+      "titulo": "VAU",
+      "texto": ""
+    },
+    {
+      "n": 16,
+      "texto": "E quebrou os meus dentes a um e um, deu-me a comer cinza."
+    },
+    {
+      "tipo": "estrofe",
+      "titulo": "VAU",
+      "texto": ""
+    },
+    {
+      "n": 17,
+      "texto": "E está desterrada da minha alma a paz, perdi a memória de todo o bem."
+    },
+    {
+      "tipo": "estrofe",
+      "titulo": "VAU",
+      "texto": ""
+    },
+    {
+      "n": 18,
+      "texto": "E eu disse: Pereceu o meu fim, e a esperança que eu tinha no Senhor."
+    },
+    {
+      "tipo": "estrofe",
+      "titulo": "ZAIN",
+      "texto": ""
+    },
+    {
+      "n": 19,
+      "texto": "Lembra-te da minha pobreza, e do excesso dela, do absíntio, e do fel."
+    },
+    {
+      "tipo": "estrofe",
+      "titulo": "ZAIN",
+      "texto": ""
+    },
+    {
+      "n": 20,
+      "texto": "Eu me lembrarei muito bem disto, e a minha alma se definhará dentro de mim. <sup data-nota=\"fn3_2\">(2)</sup>"
+    },
+    {
+      "tipo": "estrofe",
+      "titulo": "ZAIN",
+      "texto": ""
+    },
+    {
+      "n": 21,
+      "texto": "Por eu recordar estas coisas no meu coração, por isso esperarei."
+    },
+    {
+      "tipo": "estrofe",
+      "titulo": "HETH",
+      "texto": ""
+    },
+    {
+      "n": 22,
+      "texto": "Misericórdias são do Senhor o não têrmos sido consumidos: Porque as suas comiserações nunca faltaram."
+    },
+    {
+      "tipo": "estrofe",
+      "titulo": "HETH",
+      "texto": ""
+    },
+    {
+      "n": 23,
+      "texto": "Elas se renovam cada manhã, grande é a tua fidelidade."
+    },
+    {
+      "tipo": "estrofe",
+      "titulo": "HETH",
+      "texto": ""
+    },
+    {
+      "n": 24,
+      "texto": "A minha porção é o Senhor, disse a minha alma: Portanto eu o esperarei a êle."
+    },
+    {
+      "tipo": "estrofe",
+      "titulo": "TETH",
+      "texto": ""
+    },
+    {
+      "n": 25,
+      "texto": "Bom é o Senhor para os que nêle esperam, para a alma que o busca."
+    },
+    {
+      "tipo": "estrofe",
+      "titulo": "TETH",
+      "texto": ""
+    },
+    {
+      "n": 26,
+      "texto": "Boa coisa é esperar em silêncio a salvação de Deus."
+    },
+    {
+      "tipo": "estrofe",
+      "titulo": "TETH",
+      "texto": ""
+    },
+    {
+      "n": 27,
+      "texto": "Bom é para o varão o ter levado o jugo desde a sua mocidade."
+    },
+    {
+      "tipo": "estrofe",
+      "titulo": "IOD",
+      "texto": ""
+    },
+    {
+      "n": 28,
+      "texto": "Assentar-se-á solitário, e ficará em silêncio: Porque levou êste jugo sôbre si. <sup data-nota=\"fn3_3\">(3)</sup>"
+    },
+    {
+      "tipo": "estrofe",
+      "titulo": "IOD",
+      "texto": ""
+    },
+    {
+      "n": 29,
+      "texto": "Porá a sua bôca no pó, a ver se acaso há esperança."
+    },
+    {
+      "tipo": "estrofe",
+      "titulo": "IOD",
+      "texto": ""
+    },
+    {
+      "n": 30,
+      "texto": "Oferecerá a face ao que o ferir, fartar-se-á de opróbrios. <sup data-nota=\"fn3_4\">(4)</sup>"
+    },
+    {
+      "tipo": "estrofe",
+      "titulo": "CAPH",
+      "texto": ""
+    },
+    {
+      "n": 31,
+      "texto": "Porque o Senhor não nos rejeitará para sempre."
+    },
+    {
+      "tipo": "estrofe",
+      "titulo": "CAPH",
+      "texto": ""
+    },
+    {
+      "n": 32,
+      "texto": "Porque se êle nos rejeitou, êle também se compadecerá, segundo a multidão das suas misericórdias."
+    },
+    {
+      "tipo": "estrofe",
+      "titulo": "CAPH",
+      "texto": ""
+    },
+    {
+      "n": 33,
+      "texto": "Porque êle não humilhou, nem rejeitou por seu gôsto os filhos dos homens."
+    },
+    {
+      "tipo": "estrofe",
+      "titulo": "LAMED",
+      "texto": ""
+    },
+    {
+      "n": 34,
+      "texto": "Para pisar aos seus pés todos os cativos da terra."
+    },
+    {
+      "tipo": "estrofe",
+      "titulo": "LAMED",
+      "texto": ""
+    },
+    {
+      "n": 35,
+      "texto": "Para desviar o juízo do varão ante a presença do Altíssimo."
+    },
+    {
+      "tipo": "estrofe",
+      "titulo": "LAMED",
+      "texto": ""
+    },
+    {
+      "n": 36,
+      "texto": "Para perverter ao homem no seu juízo, o Senhor nunca tal soube fazer."
+    },
+    {
+      "tipo": "estrofe",
+      "titulo": "MEM",
+      "texto": ""
+    },
+    {
+      "n": 37,
+      "texto": "Quem é o que disse, que se fizesse uma coisa, sem que o Senhor mandasse?"
+    },
+    {
+      "tipo": "estrofe",
+      "titulo": "MEM",
+      "texto": ""
+    },
+    {
+      "n": 38,
+      "texto": "Não sairão da bôca do Altíssimo nem os males, nem os bens?"
+    },
+    {
+      "tipo": "estrofe",
+      "titulo": "MEM",
+      "texto": ""
+    },
+    {
+      "n": 39,
+      "texto": "Por que murmurou sempre o homem vivendo, o varão pelo castigo de seus pecados?"
+    },
+    {
+      "tipo": "estrofe",
+      "titulo": "NUN",
+      "texto": ""
+    },
+    {
+      "n": 40,
+      "texto": "Esquadrinhemos os nossos caminhos, e investiguemo-los, e voltemos ao Senhor."
+    },
+    {
+      "tipo": "estrofe",
+      "titulo": "NUN",
+      "texto": ""
+    },
+    {
+      "n": 41,
+      "texto": "Levantemos ao Senhor os nossos corações com as mãos para os céus."
+    },
+    {
+      "tipo": "estrofe",
+      "titulo": "NUN",
+      "texto": ""
+    },
+    {
+      "n": 42,
+      "texto": "Nós obramos injustamente, e te provocamos a ira: Por isso tu te mostras inexorável."
+    },
+    {
+      "tipo": "estrofe",
+      "titulo": "SAMECH",
+      "texto": ""
+    },
+    {
+      "n": 43,
+      "texto": "Tu te encobriste no teu furor e nos feriste: Mataste-nos, e não nos perdoaste. <sup data-nota=\"fn3_5\">(5)</sup>"
+    },
+    {
+      "tipo": "estrofe",
+      "titulo": "SAMECH",
+      "texto": ""
+    },
+    {
+      "n": 44,
+      "texto": "Tens pôsto uma nuvem diante de ti, para que a nossa oração não passe."
+    },
+    {
+      "tipo": "estrofe",
+      "titulo": "SAMECH",
+      "texto": ""
+    },
+    {
+      "n": 45,
+      "texto": "Como planta desarraigada, e abjeta me puseste no meio dos povos."
+    },
+    {
+      "tipo": "estrofe",
+      "titulo": "PHE",
+      "texto": ""
+    },
+    {
+      "n": 46,
+      "texto": "Todos os inimigos abriram contra nós a sua bôca."
+    },
+    {
+      "tipo": "estrofe",
+      "titulo": "PHE",
+      "texto": ""
+    },
+    {
+      "n": 47,
+      "texto": "A profecia veio a ser o nosso mêdo e o nosso laço, e a nossa ruína."
+    },
+    {
+      "tipo": "estrofe",
+      "titulo": "PHE",
+      "texto": ""
+    },
+    {
+      "n": 48,
+      "texto": "O meu ôlho derramou rios de lágrimas, vendo o quebrantamento da filha do meu povo."
+    },
+    {
+      "tipo": "estrofe",
+      "titulo": "AIN",
+      "texto": ""
+    },
+    {
+      "n": 49,
+      "texto": "O meu ôlho se afligiu, e não se calou, porque não havia descanso."
+    },
+    {
+      "tipo": "estrofe",
+      "titulo": "AIN",
+      "texto": ""
+    },
+    {
+      "n": 50,
+      "texto": "Até que olhasse e visse o Senhor desde os céus."
+    },
+    {
+      "tipo": "estrofe",
+      "titulo": "AIN",
+      "texto": ""
+    },
+    {
+      "n": 51,
+      "texto": "O meu ôlho quase me roubou a vida, chorando sôbre tôdas as filhas da minha cidade."
+    },
+    {
+      "tipo": "estrofe",
+      "titulo": "SADE",
+      "texto": ""
+    },
+    {
+      "n": 52,
+      "texto": "Como ave na caça me prenderam os meus inimigos sem causa."
+    },
+    {
+      "tipo": "estrofe",
+      "titulo": "SADE",
+      "texto": ""
+    },
+    {
+      "n": 53,
+      "texto": "A minha alma caiu no lago, e êles puseram sôbre mim uma pedra."
+    },
+    {
+      "tipo": "estrofe",
+      "titulo": "SADE",
+      "texto": ""
+    },
+    {
+      "n": 54,
+      "texto": "Um dilúvio de águas veio sôbre a minha cabeça: Eu disse: Pereci."
+    },
+    {
+      "tipo": "estrofe",
+      "titulo": "COPH",
+      "texto": ""
+    },
+    {
+      "n": 55,
+      "texto": "Invoquei, Senhor, o teu nome desde o profundo do lago."
+    },
+    {
+      "tipo": "estrofe",
+      "titulo": "COPH",
+      "texto": ""
+    },
+    {
+      "n": 56,
+      "texto": "Tu ouviste a minha voz: Não apartes o teu ouvido dos meus soluços, e dos meus clamores."
+    },
+    {
+      "tipo": "estrofe",
+      "titulo": "COPH",
+      "texto": ""
+    },
+    {
+      "n": 57,
+      "texto": "Tu te chegaste no dia em que eu te invoquei: Disseste: Não temas."
+    },
+    {
+      "tipo": "estrofe",
+      "titulo": "RES",
+      "texto": ""
+    },
+    {
+      "n": 58,
+      "texto": "Tu, Senhor, julgaste a causa da minha alma, Redentor da minha vida."
+    },
+    {
+      "tipo": "estrofe",
+      "titulo": "RES",
+      "texto": ""
+    },
+    {
+      "n": 59,
+      "texto": "Viste, Senhor, a iniqüidade dêles contra mim, julga tu a minha causa."
+    },
+    {
+      "tipo": "estrofe",
+      "titulo": "RES",
+      "texto": ""
+    },
+    {
+      "n": 60,
+      "texto": "Viste todo o seu furor, todos os pensamentos dêles contra mim."
+    },
+    {
+      "tipo": "estrofe",
+      "titulo": "SIN",
+      "texto": ""
+    },
+    {
+      "n": 61,
+      "texto": "Ouviste, Senhor, os vitupérios que me dizem, todos os desígnios que êles formam contra mim."
+    },
+    {
+      "tipo": "estrofe",
+      "titulo": "SIN",
+      "texto": ""
+    },
+    {
+      "n": 62,
+      "texto": "As palavras daqueles que me fazem guerra: E que maquinam contra mim todo o dia."
+    },
+    {
+      "tipo": "estrofe",
+      "titulo": "SIN",
+      "texto": ""
+    },
+    {
+      "n": 63,
+      "texto": "Observa-os a êles ao assentarem-se, e ao levantarem-se: Eu sou a sua canção."
+    },
+    {
+      "tipo": "estrofe",
+      "titulo": "THAU",
+      "texto": ""
+    },
+    {
+      "n": 64,
+      "texto": "Tu, Senhor, lhes darás o pago, como merecem as obras das suas mãos."
+    },
+    {
+      "tipo": "estrofe",
+      "titulo": "THAU",
+      "texto": ""
+    },
+    {
+      "n": 65,
+      "texto": "Dar-lhes-ás por escudo do seu coração o trabalho que lhes hás de enviar."
+    },
+    {
+      "tipo": "estrofe",
+      "titulo": "THAU",
+      "texto": ""
+    },
+    {
+      "n": 66,
+      "texto": "Tu os perseguirás no teu furor, e tu os farás em pó, Senhor, debaixo dos céus."
+    }
+  ],
+  "notas": {
+    "fn3_1": {
+      "rotulo": "(1) DA SUA INDIGNAÇÃO",
+      "texto": "Isto é, a indignação do Senhor."
+    },
+    "fn3_2": {
+      "rotulo": "(2) E A MINHA ALMA SE DEFINHARÁ DENTRO DE MIM",
+      "texto": "Sacy e de Carrières preferiram: “e a minha se aniquilará em si mesma”. O hebreu e os Setenta oferecem outros sentidos. Porque aquêle diz: “A minha alma recordar-se-á destas coisas, e considerará em si.” Êstes vertem: “Eu recordar-me-ei destas coisas, e a minha alma as considerará consigo mesma.”"
+    },
+    "fn3_3": {
+      "rotulo": "(3) PORQUE LEVOU ÊSTE JUGO SÔBRE SI",
+      "texto": "Em prova de que o acusativo do verbo levavit se deve aqui entender jugum, liam Teodoreto e Santo Agostinho nas suas Bíblias: accepit super se onus grave: tomou sôbre si êste grave pêso. O que por nenhuma outra coisa julguei que devia advertir nesta nota, senão porque alguns exemplares latinos, em lugar de: quia levavit super se, trazem erradamente, quia levavit se super se."
+    },
+    "fn3_4": {
+      "rotulo": "(4) OFERECERÁ A FACE AO QUE O FERIR",
+      "texto": "Não sabemos que isto se cumprisse à letra em Jeremias; mas é de fé que se cumpriu em Jesus Cristo no tempo da sua Paixão Sacratíssima. Mt 26, 67. Mc 14, 65."
+    },
+    "fn3_5": {
+      "rotulo": "(5) TU TE ENCOBRISTE NO TEU FUROR",
+      "texto": "Tu te escondeste e te ausentaste de nós, para nos não socorreres em nossas desgraças. Ou noutro sentido: tu te cegaste no teu furor, e puseste um como véu diante dos teus olhos, para te não enterneceres vendo as nossas desgraças, nem dares atenção aos rogos de quem intentasse propiciar a tua misericórdia, tudo para continuares com o castigo das nossas iniqüidades."
+    }
+  }
+}

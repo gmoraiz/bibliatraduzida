@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-07.pdf",
+      "paginas": [
+        424,
+        432
+      ],
+      "sha256": "4aae758c79c7dc1d33b60eaafe744bb8e812f811c6ca10e4fb49d5455b0bad4f"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Homem sou eu"
+  },
+  "ultimo": {
+    "versiculo": 66,
+    "trecho": "Senhor, debaixo dos céus."
+  },
+  "recorte_sha256": "eb29e58b783c81869aa8812481d9fe7762fd39c47a578911156d3c192d194dcd",
+  "observacao": "Três ocorrências de cada letra, uma por versículo. Nota (4) de 3:30 nas pp. 427–428. Cinco notas. P. 432 compartilhada com 4.",
+  "ocr_sha256": "e3fc72a20f47d395d45f5cfabbbeb945c8b128964bc47883df83360f11525c9e"
+}

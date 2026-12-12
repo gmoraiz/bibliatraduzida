@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-14.pdf",
+      "paginas": [
+        412,
+        419
+      ],
+      "sha256": "2444d81c0fe533ebb906c98f23560dc0264dcbb47cb9d82c8fac384224d4e6a3"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "ALEPH. Como cobrio"
+  },
+  "ultimo": {
+    "versiculo": 22,
+    "trecho": "o meu inimigo os acabou."
+  },
+  "recorte_sha256": "c2d3158caa857a0468c3665376f007d6e0b5142b4c871ba36236baefa4a94aa9",
+  "observacao": "As pp. 412 e 419 também trazem 1:20–22 e 3:1. A nota (d) antes de PHE continua na p. 417. O v. 20 termina na p. 419. Seis notas.",
+  "ocr_sha256": "a133d4de8e2c41b615fde3482610a437a18bba0ff057a694eb1fded65f5afb93"
+}

@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-07.pdf",
+      "paginas": [
+        419,
+        423
+      ],
+      "sha256": "4aae758c79c7dc1d33b60eaafe744bb8e812f811c6ca10e4fb49d5455b0bad4f"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Como cobriu o Senhor"
+  },
+  "ultimo": {
+    "versiculo": 22,
+    "trecho": "o meu inimigo os acabou."
+  },
+  "recorte_sha256": "6e2166864f6fb5f94d5e28c528a58084b202ef9b347aa0680b1ddf5bd4208563",
+  "observacao": "Início após 1:22 na p. 419. Os vv. 10, 14 e 18 atravessam páginas. Quatro notas nas pp. 421–422. PHE antes de AIN.",
+  "ocr_sha256": "e57bd6b4592f408a4ce287d4e977269a22449ba612748db004ff07e9bd5033a7"
+}

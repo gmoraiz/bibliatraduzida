@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-08.pdf",
+      "paginas": [
+        20,
+        24
+      ],
+      "sha256": "18eb0e5c21905f369d22bc362f5671ab1705c19cdd4ecf91a91392cf16d757d2"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "E agora, Senhor Todo-poderoso"
+  },
+  "ultimo": {
+    "versiculo": 38,
+    "trecho": "e conversou com os homens. (7)"
+  },
+  "recorte_sha256": "1a2e17af913b3503552abcb633fdea5ef2dea4c3348f87b0ec26131592678298",
+  "observacao": "Abertura após Br 2 e encerramento antes de Br 4. O v. 2 passa à p. 21, a nota (2) à p. 22, o v. 23 à p. 23 e o v. 32 à p. 24. A nota (7) fica abaixo de Br 4:2. No v. 7 preservou-se a forma impressa «Noíne», conferida em ampliação.",
+  "ocr_sha256": "e16e6620513d9f9121b8d0407bb22bb77f2db455934b72e3d95cc9bfc037c404"
+}

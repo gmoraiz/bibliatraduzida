@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-07.pdf",
+      "paginas": [
+        437,
+        439
+      ],
+      "sha256": "4aae758c79c7dc1d33b60eaafe744bb8e812f811c6ca10e4fb49d5455b0bad4f"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Lembra-te, Senhor"
+  },
+  "ultimo": {
+    "versiculo": 22,
+    "trecho": "te iraste contra nós àsperamente."
+  },
+  "recorte_sha256": "04c0336e384df665eb48e09ea1a3504a18b5157d6a0ee7d227532bf12575fb92",
+  "observacao": "Oração de Jeremias Profeta, com a chamada (1) no título. A nota (3) continua na p. 438. Fim do livro e nota (8) na p. 439.",
+  "ocr_sha256": "ac917dd16bfca410a1e14b6e269ee81abb32b7635bfa08aa7bfc3607910d43fa"
+}

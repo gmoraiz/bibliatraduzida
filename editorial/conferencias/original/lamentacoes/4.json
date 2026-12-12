@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-14.pdf",
+      "paginas": [
+        429,
+        435
+      ],
+      "sha256": "2444d81c0fe533ebb906c98f23560dc0264dcbb47cb9d82c8fac384224d4e6a3"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "ALEPH. Como assim se escureceo"
+  },
+  "ultimo": {
+    "versiculo": 22,
+    "trecho": "descobrio os teus peccados."
+  },
+  "recorte_sha256": "0f9c36159625255971075cc55b7cdec33ac4217c61cfe37046f79613125b2ece",
+  "observacao": "As notas (a), (b), (h) e (i) continuam nas pp. 430, 431, 434 e 435. O v. 16 traz THE. e o v. 19, silladas. A nota (l) termina a p. 435.",
+  "ocr_sha256": "f52d774c71ea597c8fbef4a4d89612ac49cbd61d4e52c335751fa8089425ef42"
+}

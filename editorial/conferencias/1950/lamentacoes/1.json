@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-07.pdf",
+      "paginas": [
+        413,
+        419
+      ],
+      "sha256": "4aae758c79c7dc1d33b60eaafe744bb8e812f811c6ca10e4fb49d5455b0bad4f"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Como assim solitária"
+  },
+  "ultimo": {
+    "versiculo": 22,
+    "trecho": "o meu coração está magoado."
+  },
+  "recorte_sha256": "5b4c5a78461a93084a5abcd3ea18d75dacfc20d88a84878ff6446a094ca865a9",
+  "observacao": "Proêmio e ALEPH com as chamadas (1) e (2) na p. 413. Notas (2), (4) e (5) continuam nas pp. 414, 415 e 416. O v. 22 termina na p. 419, compartilhada com 2.",
+  "ocr_sha256": "8c4909a03af780bd8cfca23135bf68682767c15421fda8035beeea27eab91746"
+}

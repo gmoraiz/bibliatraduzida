@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-14.pdf",
+      "paginas": [
+        473,
+        475
+      ],
+      "sha256": "2444d81c0fe533ebb906c98f23560dc0264dcbb47cb9d82c8fac384224d4e6a3"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Larga, ó Jerusalem"
+  },
+  "ultimo": {
+    "versiculo": 9,
+    "trecho": "e justiça, que delle vem."
+  },
+  "recorte_sha256": "841b04a7dbaedce5539f7a08f03a89f876c4bbb41feb7aa52a9d288bb4cbe3e6",
+  "observacao": "Páginas impressas 449–451. Duas chamadas do v. 2 na 449 e uma do v. 6 na 450. A 451 termina o capítulo e inicia Br 6. Excluída a página 452, inteiramente de Br 6.",
+  "ocr_sha256": "06e13e80e42ee85fd2baca1457b6cde356a81820ad7876a8392c813200396fac"
+}

@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-08.pdf",
+      "paginas": [
+        29,
+        37
+      ],
+      "sha256": "18eb0e5c21905f369d22bc362f5671ab1705c19cdd4ecf91a91392cf16d757d2"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "POR CAUSA dos pecados"
+  },
+  "ultimo": {
+    "versiculo": 72,
+    "trecho": "Porque estará longe de opróbrios."
+  },
+  "recorte_sha256": "2def0cbbae20c722344702168b22118992edf8b4737530021e8e1880f2fa9894",
+  "observacao": "A epígrafe após Br 5 recebe a chamada (1). A nota (4) continua da página 32 à 33. Os versículos 3, 46 e 56 passam de página. A página 37 contém o fim do texto e a nota (9). Excluída a página 38 em branco. A margem da página 32 perdeu letras em Br 6:29–31. Quatro fotos documentam os danos. As sugestões [e], [t], [d] e [s] baseadas nos vestígios e na Vulgata são conjecturais.",
+  "ocr_sha256": "431dc2079d6196d173551242d020529938316a9a8fbe0dff3e1d935f5e81e367"
+}

@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-08.pdf",
+      "paginas": [
+        24,
+        27
+      ],
+      "sha256": "18eb0e5c21905f369d22bc362f5671ab1705c19cdd4ecf91a91392cf16d757d2"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Êste é o livro dos mandamentos de Deus"
+  },
+  "ultimo": {
+    "versiculo": 37,
+    "trecho": "do santo para honra de Deus."
+  },
+  "recorte_sha256": "61237c2575fb4bd6e12c6d94f74c253fd987625571ad203b7764aeb17b558f10",
+  "observacao": "Início após Br 3:38. Notas (1) a (4) nas páginas 25–27. O v. 27 passa da página 26 à 27, onde termina o capítulo.",
+  "ocr_sha256": "9eefd378e0263e2b9b43c8fb23f28b8314bac891079b4773a134b6e7e7acc632"
+}

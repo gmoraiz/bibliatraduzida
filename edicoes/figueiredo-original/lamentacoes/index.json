@@ -1,0 +1,18 @@
+{
+  "id": "lamentacoes",
+  "titulo": "Lamentações de Jeremias",
+  "abreviacao": "Lm",
+  "testamento": "Antigo Testamento",
+  "edicao": "figueiredo-original",
+  "grupo": "Profetas Maiores",
+  "totalCapitulos": 5,
+  "capitulos": [
+    1,
+    2,
+    3,
+    4,
+    5
+  ],
+  "tituloIndice": "Lamentações",
+  "introducao": "<p>LAMENTAÇÕES DE JEREMIAS, Chamadas em Hebreo Cinnoth, em Grego Threnos.</p>"
+}

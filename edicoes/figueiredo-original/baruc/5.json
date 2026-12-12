@@ -1,0 +1,56 @@
+{
+  "num": 5,
+  "sumario": "<em>Exhorta o Profeta a Jerusalem a que deixe o seu luto, e se vista de gala, porque vê a seus filhos tornando do cativeiro cheios de gloria.</em>",
+  "versiculos": [
+    {
+      "n": 1,
+      "texto": "Larga, ó Jerusalem, os vestidos do teu luto, e da tua vexação: e enfeita-te de gala, e da magestade daquella gloria sempiterna, que te vem de Deos."
+    },
+    {
+      "n": 2,
+      "texto": "Revestir-te-ha Deos <sup data-nota=\"fn5_a\"><em>(a)</em></sup> do forrado manto da justiça, e porá sobre a tua cabeça <sup data-nota=\"fn5_b\"><em>(b)</em></sup> huma mitra de eterna honra."
+    },
+    {
+      "n": 3,
+      "texto": "Porque Deos mostrará em ti o seu resplandor a todo aquelle, que está debaixo do Ceo."
+    },
+    {
+      "n": 4,
+      "texto": "Porque o nome que por Deos te será posto para sempre, virá a ser: Paz da justiça, e Honra da piedade."
+    },
+    {
+      "n": 5,
+      "texto": "Levanta-te, ó Jerusalem, e põe-te no alto: e olha para o Oriente, e vê teus filhos congregados, des do Sol Oriente até ao Occidente, regozijando-se na palavra do Santo com a lembrança de Deos."
+    },
+    {
+      "n": 6,
+      "texto": "Porque sahírão de ti a pé levados pelos inimigos: mas o Senhor os trará a ti conduzidos com honra, <sup data-nota=\"fn5_c\"><em>(c)</em></sup> como filhos do Reino."
+    },
+    {
+      "n": 7,
+      "texto": "Porque Deos tem determinado applanar todos os montes altos, e os rochedos immóveis, e encher os valles para igualarem com a terra: a fim de que Israel ande com diligencia para honra de Deos."
+    },
+    {
+      "n": 8,
+      "texto": "Assim os bosques, como todas as arvores de suave fragancia fizerão huma sombra agradavel a Israel por ordem de Deos."
+    },
+    {
+      "n": 9,
+      "texto": "Porque trará Deos a Israel com jubilo na luz da sua magestade, com a misericordia, e justiça, que delle vem."
+    }
+  ],
+  "notas": {
+    "fn5_a": {
+      "rotulo": "(a)",
+      "texto": "<em>Do forrado manto da justiça.</em> <em>Diplois</em> era huma tunica, ou vestido talar, propria das mulheres, e forrada de preciosas pelles, que por esta razão se póde chamar tambem <em>dobrada.</em> Falla aqui o Profeta de Jerusalem, como de huma grave matrona. PEREIRA."
+    },
+    "fn5_b": {
+      "rotulo": "(b)",
+      "texto": "<em>Huma mitra.</em> Toucado, que levavão as mulheres Orientaes na cabeça, como as coifas que agora se usão. PEREIRA."
+    },
+    "fn5_c": {
+      "rotulo": "(c)",
+      "texto": "<em>Como filhos do Reino.</em> O Grego diz: <em>Serão trazidos magnificamente como o Throno do Reino.</em> PEREIRA."
+    }
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-14.pdf",
+      "paginas": [
+        454,
+        460
+      ],
+      "sha256": "2444d81c0fe533ebb906c98f23560dc0264dcbb47cb9d82c8fac384224d4e6a3"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Por isso verificou o Senhor"
+  },
+  "ultimo": {
+    "versiculo": 35,
+    "trecho": "da terra que lhes dei."
+  },
+  "recorte_sha256": "0dc2f8d5c6be3ce22c3bb61ee4361a0c2ae88506c9b261774d51edd697500bc9",
+  "observacao": "Páginas impressas 430–436. Começa após Br 1:22. Recorte corrigido para encerrar nas notas (b) e (c) de Br 2. As páginas físicas 461 e 462 pertencem a Br 3. Fotografias registram três falhas nas páginas impressas 431–432. Em 2:10 e na nota (a) de 2:12, as letras [a], [o] e [e] são sugestões conjecturais apoiadas pela edição de 1950.",
+  "ocr_sha256": "39aebc76d871b7d6038b5f38a0a09515fcb0c662040e295219e2ed8453363d04"
+}

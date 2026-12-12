@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-14.pdf",
+      "paginas": [
+        467,
+        472
+      ],
+      "sha256": "2444d81c0fe533ebb906c98f23560dc0264dcbb47cb9d82c8fac384224d4e6a3"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Este he o Livro dos mandamentos"
+  },
+  "ultimo": {
+    "versiculo": 37,
+    "trecho": "do Santo para honra de Deos."
+  },
+  "recorte_sha256": "b26ab7d9512d1a870b4e9475f9ab097b524954f98b7dec79f718ccba9517b47d",
+  "observacao": "Páginas impressas 443–448. Recorte corrigido com as duas páginas iniciais, antes ausentes, e sem o começo de Br 5. A nota (a) e o v. 12 passam da página 444 à 445. Notas (b) e (c) na 448.",
+  "ocr_sha256": "a4eeaed6bf0ca44f64f61e60a3ea456d052a45aeb0209670dc5f4662eca3ff2e"
+}

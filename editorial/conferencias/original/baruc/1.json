@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-14.pdf",
+      "paginas": [
+        447,
+        454
+      ],
+      "sha256": "2444d81c0fe533ebb906c98f23560dc0264dcbb47cb9d82c8fac384224d4e6a3"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "(a) E ESTAS são as palavras"
+  },
+  "ultimo": {
+    "versiculo": 22,
+    "trecho": "ante os olhos do Senhor nosso Deos."
+  },
+  "recorte_sha256": "d8a03dcaa3fee7742a0606b6906b1469c988016c85c9df7c4a30d1afc740c382",
+  "observacao": "Páginas impressas 423–430. Notas (d) e (g) continuam nas páginas 425 e 427. Duas chamadas no v. 11. O v. 22 termina antes de Br 2 na página 430.",
+  "ocr_sha256": "348ac8fa1ea4ef2d33ca8df367a2e0a5f9e2b0a37f9820ffb151d089593207dd"
+}

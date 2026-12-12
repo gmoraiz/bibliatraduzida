@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-14.pdf",
+      "paginas": [
+        402,
+        412
+      ],
+      "sha256": "2444d81c0fe533ebb906c98f23560dc0264dcbb47cb9d82c8fac384224d4e6a3"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Como assim solitaria"
+  },
+  "ultimo": {
+    "versiculo": 22,
+    "trecho": "o meu coração está magoado."
+  },
+  "recorte_sha256": "7bec73d7f8cd4f55ace799d7df791aa1dbfd11cb8927b3473a9b4ed1df6cc36a",
+  "observacao": "Título e proêmio nas pp. 402–403. ALEPH e v. 1 na p. 404. Rodapés (a), (b), (g), (l) e (m) continuam em página seguinte. P. 412 compartilhada com 2.",
+  "ocr_sha256": "66468b612f14763e27ae3cea5e7c5081c1194cafbcb8c3c78a6e4e8564578db0"
+}

@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-08.pdf",
+      "paginas": [
+        16,
+        20
+      ],
+      "sha256": "18eb0e5c21905f369d22bc362f5671ab1705c19cdd4ecf91a91392cf16d757d2"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Por isso verificou o Senhor nosso Deus"
+  },
+  "ultimo": {
+    "versiculo": 35,
+    "trecho": "da terra que lhes dei. (3)"
+  },
+  "recorte_sha256": "7d998f66f093677cbc34ba982b82efbfecc9842b31a070440f152469cb6615db",
+  "observacao": "A página 16 traz o fim de Br 1 e a 20 inicia Br 3. Notas nas páginas 18–20. O v. 20 atravessa as páginas 18–19. Mantido «os nosso juízes» do v. 1.",
+  "ocr_sha256": "3264ccf5e466cb19b7461f46a7c300496d6727e7815ab476f3afe58f0c00c549"
+}

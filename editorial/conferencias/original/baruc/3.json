@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-14.pdf",
+      "paginas": [
+        461,
+        467
+      ],
+      "sha256": "2444d81c0fe533ebb906c98f23560dc0264dcbb47cb9d82c8fac384224d4e6a3"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "E Agora, Senhor Todo poderoso"
+  },
+  "ultimo": {
+    "versiculo": 38,
+    "trecho": "na terra, e conversou com os homens."
+  },
+  "recorte_sha256": "66f5c3ba188852f19609588f7d4fa406ee6f0255bfc759aa47d170b9fb33124e",
+  "observacao": "Páginas impressas 437–443. O recorte agora inclui 3:1–10 nas páginas 437–438 e termina na 443, onde concluem o v. 38 e a nota (d) antes de Br 4. A foto da nota (c) da página 441 registra as falhas em Agost[i]nho, Max[i]mo e D[e]os. As três letras são conjecturais.",
+  "ocr_sha256": "68e4f450a89b9df1d66c01bbee90b833b616575503cea6018dc88861b396e330"
+}

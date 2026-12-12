@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-07.pdf",
+      "paginas": [
+        432,
+        436
+      ],
+      "sha256": "4aae758c79c7dc1d33b60eaafe744bb8e812f811c6ca10e4fb49d5455b0bad4f"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Como assim se escureceu"
+  },
+  "ultimo": {
+    "versiculo": 22,
+    "trecho": "descobriu os teus pecados."
+  },
+  "recorte_sha256": "b3e75d22965065b677462bf8d929b9a1459af989f14e1efb8413011b327f9dfd",
+  "observacao": "Início depois de 3:66 na p. 432. O v. 1 continua na p. 433 e o v. 18 na p. 436. Sete notas.",
+  "ocr_sha256": "b3e58d9ec5081ae0316ab4d66f99d6c90ed95e4cd184272da8c40746a5bec436"
+}

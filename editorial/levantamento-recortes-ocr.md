@@ -4,10 +4,12 @@ Em 11 de dezembro de 2026, o catálogo e os índices de 1950 previam 1.334 capí
 
 | Edição | PDFs de capítulo presentes | PDFs a recortar | PDFs com OCR a fazer | Capítulos com JSON |
 | --- | ---: | ---: | ---: | ---: |
-| 1950 | 1.334 | 0 | 361 | 973 |
-| Original | 1.334 | 0 | 392 | 942 |
+| 1950 | 1.334 | 0 | 350 | 984 |
+| Original | 1.334 | 0 | 381 | 953 |
 
 Os 27 livros do Novo Testamento têm 260 capítulos com transcrição e ficha de conferência em cada edição portuguesa. As leituras conjecturais permanecem identificadas nas respectivas fichas e nos cartões de cada livro. [Fichas de 1950](conferencias/1950/) · [Fichas da original](conferencias/original/)
+
+[Lamentações](pendencias/ocr-lamentacoes-duas-edicoes.md) tem 154 versículos em cada edição, 31 notas em 1950 e 49 na original. [Baruc](pendencias/ocr-baruc-duas-edicoes.md) tem 213 versículos e 34 notas em cada edição. Em Baruc, quatro letras de 1950 e seis da original têm leituras conjecturais entre colchetes, com fotografias das linhas afetadas.
 
 [Malaquias](pendencias/ocr-malaquias-duas-edicoes.md) tem 55 versículos em cada edição, 14 notas em 1950 e 20 na original. Sete letras danificadas na original têm fotografias e propostas de leitura entre colchetes.
 
@@ -95,8 +97,8 @@ Na original, a liberação é por capítulo. Com o recorte e o OCR integral de 1
 | Eclesiástico | [Concluído](pendencias/1950-eclesiastico-livro-ocr.md) | [Concluído com uma letra restituída](pendencias/original-eclesiastico-livro-ocr.md) |
 | Isaías | [Concluído](conferencias/1950/isaias/) | [Concluído](pendencias/ocr-isaias-duas-edicoes.md) |
 | Jeremias | [1–52](pendencias/ocr-jeremias-duas-edicoes.md) | [1–52](pendencias/ocr-jeremias-duas-edicoes.md) |
-| Lamentações | [1–5](pendencias/ocr-lamentacoes-duas-edicoes.md) | [1–5](pendencias/ocr-lamentacoes-duas-edicoes.md) |
-| Baruc | [1–6](pendencias/ocr-baruc-duas-edicoes.md) | [1–6](pendencias/ocr-baruc-duas-edicoes.md) |
+| Lamentações | [Concluído](conferencias/1950/lamentacoes/) | [Concluído](pendencias/ocr-lamentacoes-duas-edicoes.md) |
+| Baruc | [Concluído](conferencias/1950/baruc/) | [Concluído](pendencias/ocr-baruc-duas-edicoes.md) |
 | Ezequiel | [1–48](pendencias/ocr-ezequiel-duas-edicoes.md) | [1–48](pendencias/ocr-ezequiel-duas-edicoes.md) |
 | Daniel | [1–14](pendencias/ocr-daniel-duas-edicoes.md) | [1–14](pendencias/ocr-daniel-duas-edicoes.md) |
 | Oseias | [1–14](pendencias/ocr-oseias-duas-edicoes.md) | [1–14](pendencias/ocr-oseias-duas-edicoes.md) |

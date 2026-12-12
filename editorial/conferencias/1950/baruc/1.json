@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-08.pdf",
+      "paginas": [
+        13,
+        16
+      ],
+      "sha256": "18eb0e5c21905f369d22bc362f5671ab1705c19cdd4ecf91a91392cf16d757d2"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "E estas são as palavras do livro"
+  },
+  "ultimo": {
+    "versiculo": 22,
+    "trecho": "ante os olhos do Senhor nosso Deus."
+  },
+  "recorte_sha256": "90a4e84af8ea12946891a61fd87e236ce34b9e45a30265211e6140c4155102b1",
+  "observacao": "Recorte corrigido para iniciar no capítulo, preservando as páginas 5–12 em introducao.pdf. A nota (2) continua na 14, o v. 15 passa à 16, compartilhada com Br 2. A nota (8) encerra os rodapés de Br 1.",
+  "ocr_sha256": "61e877885e301d0ca7c35edefc0e6960f90c47dca9939e3e263f6d68d9184c7f"
+}

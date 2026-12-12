@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-14.pdf",
+      "paginas": [
+        436,
+        441
+      ],
+      "sha256": "2444d81c0fe533ebb906c98f23560dc0264dcbb47cb9d82c8fac384224d4e6a3"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Lembra-te, Senhor"
+  },
+  "ultimo": {
+    "versiculo": 22,
+    "trecho": "tu te iraste contra nós asperamente."
+  },
+  "recorte_sha256": "19ff3a7fcf22ed41583aaa0f4f229cd697562bb4521d2fa305685a95a5f6bbd9",
+  "observacao": "Tomo XIV, pp. impressas 412–417. A chamada (a) antecede o título da oração. A nota (d) passa da p. 413 à 414, e o v. 13 e a nota (g) passam à p. 416. A nota (m) termina na p. 417. Excluída a p. física 442 em branco.",
+  "ocr_sha256": "457f01975bc39e448111342f40c30c02ea1be73798c39efd755080f8610c578c"
+}

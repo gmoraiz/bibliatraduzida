@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-14.pdf",
+      "paginas": [
+        475,
+        489
+      ],
+      "sha256": "2444d81c0fe533ebb906c98f23560dc0264dcbb47cb9d82c8fac384224d4e6a3"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "POR CAUSA dos peccados"
+  },
+  "ultimo": {
+    "versiculo": 72,
+    "trecho": "porque estará longe d’opprobrios."
+  },
+  "recorte_sha256": "1164db6e4dbf44396c67aa085cc9c9f2f8443e6096389aee7dd136ef7b8b1880",
+  "observacao": "Tomo XIV, pp. impressas 451–465. Início compartilhado com Br 5:9. Epígrafe com data marginal e (a). As notas (b), (d) e (e) continuam nas pp. 452, 457 e 459. Os vv. 2, 7, 26, 42, 50, 67 e 71 passam de página. Fim do Livro de Baruch após o v. 72.",
+  "ocr_sha256": "cfaed64ba9bcf01b208730a766d5bd7a32c9df861a15a0aa167b877bccf18519"
+}

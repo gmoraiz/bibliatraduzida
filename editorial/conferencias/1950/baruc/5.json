@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-08.pdf",
+      "paginas": [
+        28,
+        29
+      ],
+      "sha256": "18eb0e5c21905f369d22bc362f5671ab1705c19cdd4ecf91a91392cf16d757d2"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Larga, ó Jerusalém"
+  },
+  "ultimo": {
+    "versiculo": 9,
+    "trecho": "e justiça que dêle vem."
+  },
+  "recorte_sha256": "0b65fe93e79f8b5bb01f4c09a1e141416862246931253518da8108546644ceb4",
+  "observacao": "As três notas de Br 5 estão na página 28. O v. 7 termina na 29, compartilhada com a epígrafe da carta e os primeiros versículos de Br 6.",
+  "ocr_sha256": "9eb3be98b9c55572945b6c58df36b820c87ff0944d1cb259ec4b68f5802b7184"
+}

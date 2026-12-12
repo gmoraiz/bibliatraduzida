@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-14.pdf",
+      "paginas": [
+        419,
+        428
+      ],
+      "sha256": "2444d81c0fe533ebb906c98f23560dc0264dcbb47cb9d82c8fac384224d4e6a3"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "ALEPH. Homem sou eu"
+  },
+  "ultimo": {
+    "versiculo": 66,
+    "trecho": "Senhor, debaixo dos Ceos."
+  },
+  "recorte_sha256": "58d1aec61c98724078bcc5b4d2f234178d8673e1c97eacf6c44d776721bc180a",
+  "observacao": "Início na p. 419 após 2:22. Sessenta e seis versículos. Notas (e) e (l) continuam nas pp. 423 e 426. O v. 43 traz matastes-nos. Fim na p. 428.",
+  "ocr_sha256": "cfb7024bcc9fdd8502f58d8d4c6a22b0c544c945b678b7f50852dd4b92727997"
+}
