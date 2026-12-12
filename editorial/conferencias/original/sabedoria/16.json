@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-12.pdf",
+      "paginas": [
+        124,
+        133
+      ],
+      "sha256": "3c0a36bfa26ec6f74b68f79d67a88ec8b521c69d3f36b163af7a85b61d00b518"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Por amor destas cousas"
+  },
+  "ultimo": {
+    "versiculo": 29,
+    "trecho": "e se perderá como huma agua inutil."
+  },
+  "recorte_sha256": "ff1086f59295eea95b3f2a52d7a464d868a7333d0f7da8a9777d1a6ebd71da97",
+  "observacao": "Conferidas as imagens e a sequência completa do tomo XII nas páginas físicas 124–133, impressas 102–111. Em duas leituras foram cotejados o sumário, todos os versículos, as chamadas e os rodapés com as páginas do exemplar.",
+  "ocr_sha256": "b73bad0e109ac262d09fa1a2a0747815bade94884945b79abfb076bf1bcfc229"
+}

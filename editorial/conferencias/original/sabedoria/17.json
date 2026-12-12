@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-12.pdf",
+      "paginas": [
+        133,
+        140
+      ],
+      "sha256": "3c0a36bfa26ec6f74b68f79d67a88ec8b521c69d3f36b163af7a85b61d00b518"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Grandes são pois"
+  },
+  "ultimo": {
+    "versiculo": 20,
+    "trecho": "do que as proprias trévas."
+  },
+  "recorte_sha256": "138b3d1de5201116fd5b3ce86820b0765ea665463e74c86b13f92b49feed918d",
+  "observacao": "Conferidas as imagens e a sequência completa do tomo XII nas páginas físicas 133–140, impressas 111–118. Em duas leituras foram cotejados o sumário, todos os versículos, as chamadas e os rodapés com as páginas do exemplar.",
+  "ocr_sha256": "b246d8fb129de6ebd9ea34a149d16df1b13385aade2a642ec85edda6c486708e"
+}

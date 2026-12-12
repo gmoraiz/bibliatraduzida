@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-12.pdf",
+      "paginas": [
+        150,
+        158
+      ],
+      "sha256": "3c0a36bfa26ec6f74b68f79d67a88ec8b521c69d3f36b163af7a85b61d00b518"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Mas sobre os ímpios"
+  },
+  "ultimo": {
+    "versiculo": 20,
+    "trecho": "e em todo o lugar."
+  },
+  "recorte_sha256": "579135b629e30cd8f95bd187c97012222c6c94dbb3cb2d8518efecc722cbb89b",
+  "observacao": "Conferidas as imagens e a sequência completa do tomo XII nas páginas físicas 150–158, impressas 128–136. Reposta a página impressa 128 com o sumário, 19,1–2 e as notas (a) e (b). A página 136 contém o fim do livro e a nota (x). Em duas leituras foram cotejados o sumário, todos os versículos, as chamadas e os rodapés com as páginas do exemplar.",
+  "ocr_sha256": "e6fb347cd271414e2dc94516497195e6535686309b67e03d86613bb5ba70bafa"
+}

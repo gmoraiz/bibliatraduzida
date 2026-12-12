@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-12.pdf",
+      "paginas": [
+        141,
+        149
+      ],
+      "sha256": "3c0a36bfa26ec6f74b68f79d67a88ec8b521c69d3f36b163af7a85b61d00b518"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Mas os teus Santos"
+  },
+  "ultimo": {
+    "versiculo": 25,
+    "trecho": "esta prova da tua ira."
+  },
+  "recorte_sha256": "cd1f385344a06323d5577fb8cfde765b22b8c9fc0e9e3b45178afed17eac488a",
+  "observacao": "Conferidas as imagens e a sequência completa do tomo XII nas páginas físicas 141–149, impressas 119–127. A página impressa 128 abria o capítulo 19 e foi transferida para esse recorte. Em duas leituras foram cotejados o sumário, todos os versículos, as chamadas e os rodapés com as páginas do exemplar.",
+  "ocr_sha256": "d1c1bb5d722a29125f4e70a590d00ef7770181123774d3ba476e15808d38780a"
+}
