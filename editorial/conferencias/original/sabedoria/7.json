@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-12.pdf",
+      "paginas": [
+        60,
+        68
+      ],
+      "sha256": "3c0a36bfa26ec6f74b68f79d67a88ec8b521c69d3f36b163af7a85b61d00b518"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Tambem eu por certo sou hum"
+  },
+  "ultimo": {
+    "versiculo": 30,
+    "trecho": "a malicia não vence a sabedoria."
+  },
+  "recorte_sha256": "c6decff40ccd485fcc9f99251ba7baf8de4b509f13fbde89fa5531a951bb495d",
+  "observacao": "Conferidas as imagens e a sequência completa do tomo XII nas páginas físicas 60–68, impressas 38–46. Em duas leituras foram cotejados o sumário, todos os versículos, as chamadas e os rodapés com as páginas do exemplar.",
+  "ocr_sha256": "499b1214ced83041533b174b7dbf487b53fc8d97690b49dee721447302546f97"
+}

@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-12.pdf",
+      "paginas": [
+        68,
+        76
+      ],
+      "sha256": "3c0a36bfa26ec6f74b68f79d67a88ec8b521c69d3f36b163af7a85b61d00b518"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Ella pois toca des de huma"
+  },
+  "ultimo": {
+    "versiculo": 21,
+    "trecho": "de todo o meu coração."
+  },
+  "recorte_sha256": "1827d5d78d38f9008bf95c6016603e2e3edbe9f23da8b1f72098c1e8d4342622",
+  "observacao": "Conferidas as imagens e a sequência completa do tomo XII nas páginas físicas 68–76, impressas 46–54. A nota (o) de 8,21 termina na página física 77, impressa 55, antes da nota (a) de 9,1. Em duas leituras foram cotejados o sumário, todos os versículos, as chamadas e os rodapés com as páginas do exemplar.",
+  "ocr_sha256": "0f4344d865fd95971cba2539a6ffdd83ab3a512be51c57444d3916a561cd6514"
+}

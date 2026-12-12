@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-12.pdf",
+      "paginas": [
+        77,
+        81
+      ],
+      "sha256": "3c0a36bfa26ec6f74b68f79d67a88ec8b521c69d3f36b163af7a85b61d00b518"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Deos de meus pais"
+  },
+  "ultimo": {
+    "versiculo": 19,
+    "trecho": "Senhor, des do principio."
+  },
+  "recorte_sha256": "c9a1ff0bb5b513ed50e8631cbfeb137396e94e3e17db7a627e53d37b79582abc",
+  "observacao": "Conferidas as imagens e a sequência completa do tomo XII nas páginas físicas 77–81, impressas 55–59. Em duas leituras foram cotejados o sumário, todos os versículos, as chamadas e os rodapés com as páginas do exemplar.",
+  "ocr_sha256": "da328568f468ffaaf2ab07a8309fcd385481e20566335f019448dece3f2c0297"
+}
