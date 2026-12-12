@@ -1,0 +1,22 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-08.pdf",
+      "paginas": [
+        219,
+        222
+      ],
+      "sha256": "18eb0e5c21905f369d22bc362f5671ab1705c19cdd4ecf91a91392cf16d757d2"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Depois me introduziu êle no templo"
+  },
+  "ultimo": {
+    "versiculo": 26,
+    "trecho": "e a largura das paredes."
+  },
+  "recorte_sha256": "b9ef54d8d63fc63ba316c1a0a5afd361e279460703580d39d403ec1bae03e5d6",
+  "observacao": "Página 219 compartilhada com Ez 40. Página 222 compartilhada com Ez 42."
+}

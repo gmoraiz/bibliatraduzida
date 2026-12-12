@@ -1,0 +1,22 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-08.pdf",
+      "paginas": [
+        178,
+        182
+      ],
+      "sha256": "18eb0e5c21905f369d22bc362f5671ab1705c19cdd4ecf91a91392cf16d757d2"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "E aconteceu que, no ano duodécimo"
+  },
+  "ultimo": {
+    "versiculo": 32,
+    "trecho": "diz o Senhor Deus."
+  },
+  "recorte_sha256": "8cad1787b3f979c877076cf1bbbef8bd008d29b28ba5b546dbecad5cefebcb3d",
+  "observacao": "Página 182 compartilhada com Ez 33."
+}

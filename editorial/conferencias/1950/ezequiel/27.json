@@ -1,0 +1,22 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-08.pdf",
+      "paginas": [
+        156,
+        161
+      ],
+      "sha256": "18eb0e5c21905f369d22bc362f5671ab1705c19cdd4ecf91a91392cf16d757d2"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "E foi-me dirigida a palavra"
+  },
+  "ultimo": {
+    "versiculo": 36,
+    "trecho": "não serás jamais restabelecida."
+  },
+  "recorte_sha256": "c8cb6421ef04874490175d0d97a16ad7a0f6b997fcabe23cf2ef526c2926f6d3",
+  "observacao": "Página 156 compartilhada com Ez 26. Página 161 compartilhada com Ez 28."
+}

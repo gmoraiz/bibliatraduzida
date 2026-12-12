@@ -1,0 +1,22 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-08.pdf",
+      "paginas": [
+        80,
+        83
+      ],
+      "sha256": "18eb0e5c21905f369d22bc362f5671ab1705c19cdd4ecf91a91392cf16d757d2"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "E com uma grande voz"
+  },
+  "ultimo": {
+    "versiculo": 11,
+    "trecho": "que tu ma deste."
+  },
+  "recorte_sha256": "3b3809495bda8e475adbeb3e51fcdbd0c5eb44dc5fb309fad7f8f82ab3153e80",
+  "observacao": "Página 80 compartilhada com Ez 8. Página 83 compartilhada com Ez 10. O v. 11 começa na página 82 e termina antes do título de Ez 10."
+}

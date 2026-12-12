@@ -1,0 +1,22 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-08.pdf",
+      "paginas": [
+        174,
+        177
+      ],
+      "sha256": "18eb0e5c21905f369d22bc362f5671ab1705c19cdd4ecf91a91392cf16d757d2"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "E aconteceu no ano undécimo"
+  },
+  "ultimo": {
+    "versiculo": 18,
+    "trecho": "diz o Senhor Deus. (10)"
+  },
+  "recorte_sha256": "73b16ed9a0be7ef4c78cef93a511ed3b03713c237949adae8871afcc8b0a6f6c",
+  "observacao": "Recorte corrigido para terminar na página 177. Página 174 compartilhada com Ez 30. A nota (10) termina na página 177. Ez 32 começa no alto da página 178."
+}

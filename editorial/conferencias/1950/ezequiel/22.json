@@ -1,0 +1,22 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-08.pdf",
+      "paginas": [
+        135,
+        139
+      ],
+      "sha256": "18eb0e5c21905f369d22bc362f5671ab1705c19cdd4ecf91a91392cf16d757d2"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Foi-me dirigida a palavra"
+  },
+  "ultimo": {
+    "versiculo": 31,
+    "trecho": "diz o Senhor Deus."
+  },
+  "recorte_sha256": "5375c84264b6c696fa2696ac86f1b12610c077eca006f97a5fa27cc4a546887a",
+  "observacao": "Página 135 compartilhada com Ez 21. Página 139 compartilhada com Ez 23. O v. 31 começa na página 138."
+}

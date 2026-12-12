@@ -1,0 +1,22 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-08.pdf",
+      "paginas": [
+        187,
+        191
+      ],
+      "sha256": "18eb0e5c21905f369d22bc362f5671ab1705c19cdd4ecf91a91392cf16d757d2"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "E foi-me dirigida a palavra"
+  },
+  "ultimo": {
+    "versiculo": 31,
+    "trecho": "diz o Senhor Deus."
+  },
+  "recorte_sha256": "5bacd99e1cfb9811a93d2b923b301d121596311e630105e829d389138bd4ff7e",
+  "observacao": "Recorte corrigido para terminar na página 191. Página 187 compartilhada com Ez 33. Ez 35 começa no alto da página 192."
+}

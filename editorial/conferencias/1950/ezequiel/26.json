@@ -1,0 +1,22 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-08.pdf",
+      "paginas": [
+        152,
+        156
+      ],
+      "sha256": "18eb0e5c21905f369d22bc362f5671ab1705c19cdd4ecf91a91392cf16d757d2"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "E aconteceu no ano undécimo"
+  },
+  "ultimo": {
+    "versiculo": 21,
+    "trecho": "diz o Senhor Deus."
+  },
+  "recorte_sha256": "f00754c06bf4456d5aa47ff69b30824de689f330475061e6b167ba4ef7de173b",
+  "observacao": "Página 152 compartilhada com Ez 25. Página 156 compartilhada com Ez 27."
+}

@@ -1,0 +1,22 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-08.pdf",
+      "paginas": [
+        242,
+        246
+      ],
+      "sha256": "18eb0e5c21905f369d22bc362f5671ab1705c19cdd4ecf91a91392cf16d757d2"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Depois êle me fêz tornar"
+  },
+  "ultimo": {
+    "versiculo": 23,
+    "trecho": "diz o Senhor Deus."
+  },
+  "recorte_sha256": "53e4f10094fe9e1df1e889ccf4d2f5a5fe36fa3cb4070b37d28057da9a247ff8",
+  "observacao": "Página 246 compartilhada com Ez 48."
+}

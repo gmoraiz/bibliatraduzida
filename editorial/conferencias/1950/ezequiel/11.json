@@ -1,0 +1,22 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-08.pdf",
+      "paginas": [
+        86,
+        88
+      ],
+      "sha256": "18eb0e5c21905f369d22bc362f5671ab1705c19cdd4ecf91a91392cf16d757d2"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Ao depois me elevou o espírito"
+  },
+  "ultimo": {
+    "versiculo": 25,
+    "trecho": "o Senhor me tinha mostrado."
+  },
+  "recorte_sha256": "3e7e7c86f6dbfb5eedc871065256532ca1de0703e547fd3d4254ceb0d03090ee",
+  "observacao": "Recorte corrigido para terminar na página 88. Página 86 compartilhada com Ez 10. Ez 12 começa no alto da página 89."
+}

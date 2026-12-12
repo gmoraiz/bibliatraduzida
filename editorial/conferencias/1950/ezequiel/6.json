@@ -1,0 +1,22 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-08.pdf",
+      "paginas": [
+        70,
+        72
+      ],
+      "sha256": "18eb0e5c21905f369d22bc362f5671ab1705c19cdd4ecf91a91392cf16d757d2"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "E foi-me dirigida a palavra"
+  },
+  "ultimo": {
+    "versiculo": 14,
+    "trecho": "eu sou o Senhor. (3)"
+  },
+  "recorte_sha256": "38097ba3a2c4e4e481159351b6677e58d389310adb6bce5e70e72bff8ecf0b39",
+  "observacao": "Recorte corrigido para terminar na página 72. Página 70 compartilhada com Ez 5. A nota (3) termina na página 72. Ez 7 começa no alto da página 73."
+}

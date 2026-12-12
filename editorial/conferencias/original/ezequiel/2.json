@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-15.pdf",
+      "paginas": [
+        39,
+        42
+      ],
+      "sha256": "69400d3fe97fd5ceef7414bef62a2692af804c355104a5bbb6c3a91ed5323f2c"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "ESta foi a visão da semelhança"
+  },
+  "ultimo": {
+    "versiculo": 9,
+    "trecho": "lamentações, e canticos, e ais."
+  },
+  "recorte_sha256": "7eaf1ecaabfe213874417aa2388a35950a29d7af5d370d09b83860ffa0989bcc",
+  "observacao": "Páginas impressas 13–16. O recorte antigo começava na página 41. Páginas 39 e 42 compartilhadas com Ez 1 e 3. O rodapé (c) na página 42 encerra Ez 2. Os vv. 1, 5 e 9 continuam nas páginas 40, 41 e 42. A citação latina da nota (b) começa no fim da página 40 e termina na 41.",
+  "ocr_sha256": "56a71d245cccab24a77a9daac88e6489f323f28b1802789e4b165e9adf30ba00"
+}

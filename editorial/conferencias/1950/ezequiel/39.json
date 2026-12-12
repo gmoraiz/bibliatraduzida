@@ -1,0 +1,22 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-08.pdf",
+      "paginas": [
+        209,
+        212
+      ],
+      "sha256": "18eb0e5c21905f369d22bc362f5671ab1705c19cdd4ecf91a91392cf16d757d2"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Tu pois, filho do homem"
+  },
+  "ultimo": {
+    "versiculo": 29,
+    "trecho": "diz o Senhor Deus."
+  },
+  "recorte_sha256": "d9bbbbd5235d133b6979b2f2682f532d1d79cf0ef0a8f57d2444c2b3ec746eff",
+  "observacao": "Página 212 compartilhada com Ez 40."
+}

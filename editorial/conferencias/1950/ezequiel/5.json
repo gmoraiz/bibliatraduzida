@@ -1,0 +1,22 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-08.pdf",
+      "paginas": [
+        67,
+        70
+      ],
+      "sha256": "18eb0e5c21905f369d22bc362f5671ab1705c19cdd4ecf91a91392cf16d757d2"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "E tu, filho do homem"
+  },
+  "ultimo": {
+    "versiculo": 17,
+    "trecho": "Eu, o Senhor, o disse."
+  },
+  "recorte_sha256": "d3850fded8877cd836af3339d40bf41b53df1b39210dea462adac2bc7b32721a",
+  "observacao": "Página 67 compartilhada com Ez 4. Página 70 compartilhada com Ez 6."
+}

@@ -1,0 +1,22 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-08.pdf",
+      "paginas": [
+        225,
+        229
+      ],
+      "sha256": "18eb0e5c21905f369d22bc362f5671ab1705c19cdd4ecf91a91392cf16d757d2"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Depois me levou êle à porta"
+  },
+  "ultimo": {
+    "versiculo": 27,
+    "trecho": "diz o Senhor Deus. (8)"
+  },
+  "recorte_sha256": "44e13e3344b50e0c9144f90aed11e231cec57ab4717cbf9b300c3c7b5487bc4e",
+  "observacao": "Recorte corrigido para terminar na página 229. Página 225 compartilhada com Ez 42. A nota (8) termina na página 229. Ez 44 começa no alto da página 230."
+}

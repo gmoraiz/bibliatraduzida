@@ -1,0 +1,22 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-08.pdf",
+      "paginas": [
+        95,
+        99
+      ],
+      "sha256": "18eb0e5c21905f369d22bc362f5671ab1705c19cdd4ecf91a91392cf16d757d2"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "E vieram ter comigo"
+  },
+  "ultimo": {
+    "versiculo": 23,
+    "trecho": "que fiz, diz o Senhor Deus."
+  },
+  "recorte_sha256": "709da7b32811a4cc70a906a7d90866c01e7aa101bc446ae35aa019b810487cac",
+  "observacao": "Página 95 compartilhada com Ez 13. Página 99 compartilhada com Ez 15."
+}

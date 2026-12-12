@@ -1,0 +1,22 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-08.pdf",
+      "paginas": [
+        182,
+        187
+      ],
+      "sha256": "18eb0e5c21905f369d22bc362f5671ab1705c19cdd4ecf91a91392cf16d757d2"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Foi-me dirigida a palavra"
+  },
+  "ultimo": {
+    "versiculo": 33,
+    "trecho": "houve um profeta entre êles."
+  },
+  "recorte_sha256": "8b765a28be2996e0365bdcea9c623b00bf88a38688f86194dfca9842bc122658",
+  "observacao": "Página 182 compartilhada com Ez 32. Página 187 compartilhada com Ez 34."
+}

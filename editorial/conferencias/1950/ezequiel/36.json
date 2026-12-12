@@ -1,0 +1,22 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-08.pdf",
+      "paginas": [
+        193,
+        198
+      ],
+      "sha256": "18eb0e5c21905f369d22bc362f5671ab1705c19cdd4ecf91a91392cf16d757d2"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Tu porém, filho do homem"
+  },
+  "ultimo": {
+    "versiculo": 38,
+    "trecho": "que eu sou o Senhor."
+  },
+  "recorte_sha256": "ea56faff865df124b020c011c7ace4188bed65f6f360a0cf2bc6eeeb935f4f50",
+  "observacao": "Recorte corrigido para terminar na página 198. Página 193 compartilhada com Ez 35. Ez 37 começa no alto da página 199."
+}

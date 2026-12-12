@@ -1,0 +1,22 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-08.pdf",
+      "paginas": [
+        101,
+        112
+      ],
+      "sha256": "18eb0e5c21905f369d22bc362f5671ab1705c19cdd4ecf91a91392cf16d757d2"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "E foi-me dirigida a palavra"
+  },
+  "ultimo": {
+    "versiculo": 63,
+    "trecho": "diz o Senhor Deus. (22)"
+  },
+  "recorte_sha256": "3f710ea928bfb104ebe5139d53c7b84f7b2f4c5443f23ec6938348da93a6aa9a",
+  "observacao": "Página 112 compartilhada com Ez 17."
+}

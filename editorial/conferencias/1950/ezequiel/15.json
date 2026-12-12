@@ -1,0 +1,22 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-08.pdf",
+      "paginas": [
+        99,
+        100
+      ],
+      "sha256": "18eb0e5c21905f369d22bc362f5671ab1705c19cdd4ecf91a91392cf16d757d2"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "E foi-me dirigida a palavra"
+  },
+  "ultimo": {
+    "versiculo": 8,
+    "trecho": "diz o Senhor Deus. (3)"
+  },
+  "recorte_sha256": "902b3bfed20e6e600310bd3ac06afdbadd5c9351b3c1a963a5e272cf7992dcff",
+  "observacao": "Recorte corrigido para terminar na página 100. Página 99 compartilhada com Ez 14. A nota (3) termina na página 100. Ez 16 começa no alto da página 101."
+}

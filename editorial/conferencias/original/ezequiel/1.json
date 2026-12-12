@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-15.pdf",
+      "paginas": [
+        27,
+        39
+      ],
+      "sha256": "69400d3fe97fd5ceef7414bef62a2692af804c355104a5bbb6c3a91ed5323f2c"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "(a) E ACONTECEO aos trinta annos"
+  },
+  "ultimo": {
+    "versiculo": 28,
+    "trecho": "do resplandor em roda."
+  },
+  "recorte_sha256": "14b54401865b68a6d628cb799ba71e35fb6c1193e7542ac95d43dd4e3cad9c5a",
+  "observacao": "Páginas impressas 1–13. O recorte antigo começava na página 33. A prefação está nas páginas 21–25, seguidas da 26 em branco. O v. 27 passa da 38 à 39, compartilhada com Ez 2. As notas (a), (d), (g) e (u) continuam nas páginas físicas 28, 29, 30–31 e 38. O v. 1 traz cinco chamadas. Fotografias documentam falhas nas notas (e), (s) e (t), páginas 29, 36 e 37. As letras em visõ[e]s, anima[d]as e n[ã]o são conjecturais.",
+  "ocr_sha256": "d96313954d8f03676c6754af11ad7b9fbcaaced6b440827073e84d38e063a94d"
+}

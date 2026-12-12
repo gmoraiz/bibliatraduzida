@@ -1,0 +1,22 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-08.pdf",
+      "paginas": [
+        222,
+        225
+      ],
+      "sha256": "18eb0e5c21905f369d22bc362f5671ab1705c19cdd4ecf91a91392cf16d757d2"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Depois me tirou o homem"
+  },
+  "ultimo": {
+    "versiculo": 20,
+    "trecho": "e o lugar do povo."
+  },
+  "recorte_sha256": "09159a827fc33abaadfb7a69798933e18e0b15ba721c1774ffb2c57679852dbb",
+  "observacao": "Página 222 compartilhada com Ez 41. Página 225 compartilhada com Ez 43."
+}

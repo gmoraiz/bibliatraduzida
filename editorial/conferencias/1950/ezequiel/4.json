@@ -1,0 +1,22 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-08.pdf",
+      "paginas": [
+        61,
+        67
+      ],
+      "sha256": "18eb0e5c21905f369d22bc362f5671ab1705c19cdd4ecf91a91392cf16d757d2"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Tu pois, filho do homem"
+  },
+  "ultimo": {
+    "versiculo": 17,
+    "trecho": "de fome nas suas iniqüidades."
+  },
+  "recorte_sha256": "f0101d5bf86d5305dcacf89d8325beb0e880ed202f1ab945a98e3f65967a1ba0",
+  "observacao": "Página 61 compartilhada com Ez 3. Página 67 compartilhada com Ez 5."
+}

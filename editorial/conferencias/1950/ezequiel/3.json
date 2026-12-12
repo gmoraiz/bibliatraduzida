@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-08.pdf",
+      "paginas": [
+        58,
+        61
+      ],
+      "sha256": "18eb0e5c21905f369d22bc362f5671ab1705c19cdd4ecf91a91392cf16d757d2"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "E êle me disse"
+  },
+  "ultimo": {
+    "versiculo": 27,
+    "trecho": "Porque é casa que exaspera."
+  },
+  "recorte_sha256": "f4d5b87cf439c7949ab613e48a749e73a6139e308f6c799ac00c7c07cbf363ab",
+  "observacao": "Página 61 compartilhada com Ez 4. A nota (4) passa da página 58 à 59. O v. 15 continua na 60. Na 61, a nota (6) pertence a Ez 3 e a nota (1) a Ez 4.",
+  "ocr_sha256": "a0a69c9f5490922aa629501b55f0300bbdfc68bedb8f5b28cfce078dce2c2f52"
+}

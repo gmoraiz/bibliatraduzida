@@ -1,0 +1,22 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-08.pdf",
+      "paginas": [
+        117,
+        121
+      ],
+      "sha256": "18eb0e5c21905f369d22bc362f5671ab1705c19cdd4ecf91a91392cf16d757d2"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "E foi-me dirigida a palavra"
+  },
+  "ultimo": {
+    "versiculo": 32,
+    "trecho": "convertei-vos, e vivei."
+  },
+  "recorte_sha256": "e48cac6ac41f627ff18c900408d2760c5fdfc690f486150600d528beaa98a198",
+  "observacao": "Página 117 compartilhada com Ez 17. Página 121 compartilhada com Ez 19."
+}

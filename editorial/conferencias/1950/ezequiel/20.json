@@ -1,0 +1,22 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-08.pdf",
+      "paginas": [
+        123,
+        130
+      ],
+      "sha256": "18eb0e5c21905f369d22bc362f5671ab1705c19cdd4ecf91a91392cf16d757d2"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "E aconteceu no ano sétimo"
+  },
+  "ultimo": {
+    "versiculo": 49,
+    "trecho": "senão por parábolas?"
+  },
+  "recorte_sha256": "fceec6364a3fc5ee6029ee14594cdc48667be18c92a1c534961071b24011cc59",
+  "observacao": "Página 123 compartilhada com Ez 19. Página 130 compartilhada com Ez 21."
+}

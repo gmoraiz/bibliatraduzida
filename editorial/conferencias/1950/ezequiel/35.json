@@ -1,0 +1,22 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-08.pdf",
+      "paginas": [
+        192,
+        193
+      ],
+      "sha256": "18eb0e5c21905f369d22bc362f5671ab1705c19cdd4ecf91a91392cf16d757d2"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "E foi-me dirigida a palavra"
+  },
+  "ultimo": {
+    "versiculo": 15,
+    "trecho": "que eu sou o Senhor."
+  },
+  "recorte_sha256": "3c9882170cd9ee65e49d9673966c18ddad6205d8a2b39ef548cf77c093c98eef",
+  "observacao": "Página 193 compartilhada com Ez 36."
+}

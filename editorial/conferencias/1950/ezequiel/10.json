@@ -1,0 +1,22 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-08.pdf",
+      "paginas": [
+        83,
+        86
+      ],
+      "sha256": "18eb0e5c21905f369d22bc362f5671ab1705c19cdd4ecf91a91392cf16d757d2"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "E olhei, e eis-que"
+  },
+  "ultimo": {
+    "versiculo": 22,
+    "trecho": "com a mira posta adiante."
+  },
+  "recorte_sha256": "048cca5e2e302134656663822736bbadbc75173b9269cef3665802a593dd809b",
+  "observacao": "Página 83 compartilhada com Ez 9. Página 86 compartilhada com Ez 11."
+}

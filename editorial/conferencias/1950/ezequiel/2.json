@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-08.pdf",
+      "paginas": [
+        56,
+        57
+      ],
+      "sha256": "18eb0e5c21905f369d22bc362f5671ab1705c19cdd4ecf91a91392cf16d757d2"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Esta foi a visão da semelhança"
+  },
+  "ultimo": {
+    "versiculo": 9,
+    "trecho": "e cânticos, e desgraças. (3)"
+  },
+  "recorte_sha256": "c52e4d7a40400f264b856bbe890244c7771b30327442793453deec14cd2958e9",
+  "observacao": "Página 56 compartilhada com Ez 1. O v. 4 continua na página 57. A nota (3) encerra o capítulo. Na nota (2) lê-se «Fzequiel» no impresso. A nota (3) tem duas entradas, ENROLADO e DESGRAÇAS.",
+  "ocr_sha256": "6c3c0acc02d13e214e198259799de6607c97db07d73f283b9674a79393079066"
+}

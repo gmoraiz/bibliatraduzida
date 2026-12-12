@@ -1,0 +1,22 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-08.pdf",
+      "paginas": [
+        238,
+        241
+      ],
+      "sha256": "18eb0e5c21905f369d22bc362f5671ab1705c19cdd4ecf91a91392cf16d757d2"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Isto diz o Senhor Deus"
+  },
+  "ultimo": {
+    "versiculo": 24,
+    "trecho": "destinadas para o povo."
+  },
+  "recorte_sha256": "3308f1e5e69ca6f2c54e4ce95dc67fcdbb25703489b4e1a4f27596b267183ca9",
+  "observacao": "Recorte corrigido para terminar na página 241. Página 238 compartilhada com Ez 45. Ez 47 começa no alto da página 242."
+}

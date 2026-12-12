@@ -1,0 +1,22 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-08.pdf",
+      "paginas": [
+        212,
+        219
+      ],
+      "sha256": "18eb0e5c21905f369d22bc362f5671ab1705c19cdd4ecf91a91392cf16d757d2"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "No ano vinte e cinco"
+  },
+  "ultimo": {
+    "versiculo": 49,
+    "trecho": "e outra da outra."
+  },
+  "recorte_sha256": "534886e9053ff3800289e225d0788753ccdf53d885822019c45b530ba4217df5",
+  "observacao": "Página 212 compartilhada com Ez 39. Página 219 compartilhada com Ez 41. O v. 49 começa na página 218."
+}

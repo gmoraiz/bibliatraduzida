@@ -1,0 +1,22 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-08.pdf",
+      "paginas": [
+        92,
+        95
+      ],
+      "sha256": "18eb0e5c21905f369d22bc362f5671ab1705c19cdd4ecf91a91392cf16d757d2"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Foi-me dirigida a palavra"
+  },
+  "ultimo": {
+    "versiculo": 23,
+    "trecho": "que eu sou o Senhor."
+  },
+  "recorte_sha256": "c13dab21f07f55b7f96c86259faba9ccdea21f2eec9b201c51a892a32a96c948",
+  "observacao": "Página 92 compartilhada com Ez 12. Página 95 compartilhada com Ez 14."
+}

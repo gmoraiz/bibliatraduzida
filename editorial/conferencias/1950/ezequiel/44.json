@@ -1,0 +1,22 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-08.pdf",
+      "paginas": [
+        230,
+        234
+      ],
+      "sha256": "18eb0e5c21905f369d22bc362f5671ab1705c19cdd4ecf91a91392cf16d757d2"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "O homem me fêz voltar"
+  },
+  "ultimo": {
+    "versiculo": 31,
+    "trecho": "por qualquer alimária."
+  },
+  "recorte_sha256": "274f755c15484592584ea2b540ef75e875cc29af9595a75f593dc8f7bbfe7f29",
+  "observacao": "Página 234 compartilhada com Ez 45."
+}

@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-15.pdf",
+      "paginas": [
+        42,
+        49
+      ],
+      "sha256": "69400d3fe97fd5ceef7414bef62a2692af804c355104a5bbb6c3a91ed5323f2c"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "E Elle me disse"
+  },
+  "ultimo": {
+    "versiculo": 27,
+    "trecho": "porque he Casa que exaspera."
+  },
+  "recorte_sha256": "85e6ac9d48b0bd8e3bc5cde75c7382f578820ac4f981c51df09f9138036cc7c1",
+  "observacao": "Páginas impressas 16–23. O recorte antigo começava na página 49. A página 42 também contém o fim de Ez 2. O rodapé (l) termina na página 49, antes de Ez 4 na página 50. A nota (a) traz L[i]vro com fotografia da linha na página 42. A letra sugerida é conjectural. As notas (c), (e), (h) e (i) continuam nas páginas físicas 44, 45, 47 e 48. No v. 20 lê-se «porque tu lho não advertiste».",
+  "ocr_sha256": "6bb62fcfc35d13b3e4b9082f525758fae563271cff2079225eea17a031075734"
+}

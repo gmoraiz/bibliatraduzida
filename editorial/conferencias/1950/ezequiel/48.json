@@ -1,0 +1,22 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-08.pdf",
+      "paginas": [
+        246,
+        250
+      ],
+      "sha256": "18eb0e5c21905f369d22bc362f5671ab1705c19cdd4ecf91a91392cf16d757d2"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "E êstes são os nomes"
+  },
+  "ultimo": {
+    "versiculo": 35,
+    "trecho": "O Senhor nela mesma. (4)"
+  },
+  "recorte_sha256": "b9bc17432c247b58c16cf7d60e48daaeb135219eb0bf9cae222d39a82aef574f",
+  "observacao": "Recorte corrigido para terminar na página 250. Página 246 compartilhada com Ez 47. A nota (4) termina na página 250. O quadro da divisão da terra de Israel, referente a Ez 44–48, está na página 251, preservada em quadro-divisao-de-israel.pdf. Página 252 em branco."
+}

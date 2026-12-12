@@ -1,0 +1,22 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-08.pdf",
+      "paginas": [
+        130,
+        135
+      ],
+      "sha256": "18eb0e5c21905f369d22bc362f5671ab1705c19cdd4ecf91a91392cf16d757d2"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "E foi-me dirigida a palavra"
+  },
+  "ultimo": {
+    "versiculo": 32,
+    "trecho": "eu, o Senhor, é que falei."
+  },
+  "recorte_sha256": "19d083edd91c8ec687cd31d01008515c5d7b8f4e09edec37b43abe74030c8fa9",
+  "observacao": "Página 130 compartilhada com Ez 20. Página 135 compartilhada com Ez 22."
+}

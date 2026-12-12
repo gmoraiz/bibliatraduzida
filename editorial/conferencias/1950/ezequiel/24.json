@@ -1,0 +1,22 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-08.pdf",
+      "paginas": [
+        145,
+        149
+      ],
+      "sha256": "18eb0e5c21905f369d22bc362f5671ab1705c19cdd4ecf91a91392cf16d757d2"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "E no ano nono"
+  },
+  "ultimo": {
+    "versiculo": 27,
+    "trecho": "que eu sou o Senhor."
+  },
+  "recorte_sha256": "99ecfde3b60578e9da442eda9d75d7e6519a8ad75fd09a15e795f195aa6b5c83",
+  "observacao": "Página 145 compartilhada com Ez 23. Página 149 compartilhada com Ez 25."
+}

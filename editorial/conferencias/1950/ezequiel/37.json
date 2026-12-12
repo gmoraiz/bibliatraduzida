@@ -1,0 +1,22 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-08.pdf",
+      "paginas": [
+        199,
+        203
+      ],
+      "sha256": "18eb0e5c21905f369d22bc362f5671ab1705c19cdd4ecf91a91392cf16d757d2"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "A mão do Senhor veio"
+  },
+  "ultimo": {
+    "versiculo": 28,
+    "trecho": "para sempre no meio dêles."
+  },
+  "recorte_sha256": "c48189ce77e0ac532d2c5fa0ba29e15287ce3af7f43567e23cbae4865846b1b5",
+  "observacao": "Página 203 compartilhada com Ez 38."
+}

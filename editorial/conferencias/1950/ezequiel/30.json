@@ -1,0 +1,22 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-08.pdf",
+      "paginas": [
+        170,
+        174
+      ],
+      "sha256": "18eb0e5c21905f369d22bc362f5671ab1705c19cdd4ecf91a91392cf16d757d2"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "E foi-me dirigida a palavra"
+  },
+  "ultimo": {
+    "versiculo": 26,
+    "trecho": "que eu sou o Senhor."
+  },
+  "recorte_sha256": "c10d676f7203320a99773140874313eeb94a30f7f06d53eb22c5c439d17ac525",
+  "observacao": "Página 170 compartilhada com Ez 29. Página 174 compartilhada com Ez 31."
+}

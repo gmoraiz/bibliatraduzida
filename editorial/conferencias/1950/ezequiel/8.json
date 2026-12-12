@@ -1,0 +1,22 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-08.pdf",
+      "paginas": [
+        76,
+        80
+      ],
+      "sha256": "18eb0e5c21905f369d22bc362f5671ab1705c19cdd4ecf91a91392cf16d757d2"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "E aconteceu no ano sexto"
+  },
+  "ultimo": {
+    "versiculo": 18,
+    "trecho": "eu não os atenderei."
+  },
+  "recorte_sha256": "429a5ea76500ecd877fe951369a6fd4a813aab2aca41210c8158e2ca6e8ea3be",
+  "observacao": "Página 76 compartilhada com Ez 7. Página 80 compartilhada com Ez 9."
+}

@@ -1,0 +1,22 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-08.pdf",
+      "paginas": [
+        121,
+        123
+      ],
+      "sha256": "18eb0e5c21905f369d22bc362f5671ab1705c19cdd4ecf91a91392cf16d757d2"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "E tu desfaze-te em pranto"
+  },
+  "ultimo": {
+    "versiculo": 14,
+    "trecho": "o futuro um motivo de pranto."
+  },
+  "recorte_sha256": "4cf4742ab7d72b29e4992cd7df6b33220d6e43e2237b35b63576b74bbf70abf7",
+  "observacao": "Página 121 compartilhada com Ez 18. Página 123 compartilhada com Ez 20."
+}
