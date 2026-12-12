@@ -154,3 +154,24 @@ Todos os 73 livros têm ao menos parte do texto nas duas referências. A confer�
 - **Vulgata Clementina.** Gênesis tem os 50 capítulos, incluindo os 360 versículos dos capítulos 21–30. [Cotejo de Gênesis e diferenças de numeração](pendencias/vulgata-genesis-livro-cotejo.md)
 - **Douay-Rheims.** Os 27 livros do Novo Testamento têm texto nos 260 capítulos. Em Lucas 3–24, os 1.019 versículos foram cotejados com a revisão 14693728 do Wikisource. A revisão retirou rótulos de navegação do último versículo de Mateus, Marcos, João, Atos, 1 e 2 Coríntios, 1 e 2 Tessalonicenses, 1 e 2 Timóteo, Tiago, 1 e 2 Pedro, 1 a 3 João e Judas. [Índice de Lucas](../edicoes/douay-rheims/lucas/index.json) · [Lucas no Wikisource](https://en.wikisource.org/w/index.php?title=Bible_(Douay-Rheims,_Challoner)/Luke&oldid=14693728)
 - **Samuel em inglês.** Os arquivos publicados sob 1 e 2 Samuel contêm 1 e 2 Reis. As prévias locais de Samuel têm 31 e 24 capítulos, respectivamente, e já têm cartões de cotejo. [Conferir 1 Samuel](pendencias/douay-rheims-1-samuel-livro-cotejo.md) · [Conferir 2 Samuel](pendencias/douay-rheims-2-samuel-livro-cotejo.md)
+
+### Cotejo de 11 de dezembro de 2026
+
+Nos dez livros abaixo, cada edição de referência tem 34 capítulos e 788 versículos. Os links identificam as revisões do Wikisource usadas no cotejo. A sequência dos versículos numerados coincide com a das duas edições de Figueiredo. [Malaquias](pendencias/ocr-malaquias-duas-edicoes.md) já tinha conferência própria e fica fora desses totais.
+
+| Livro | Versículos por capítulo | Douay-Rheims | Vulgata Clementina |
+| --- | --- | --- | --- |
+| Rute | 22, 23, 18, 22 | [Ruth · 14478320](https://en.wikisource.org/w/index.php?oldid=14478320) | [Liber Ruth · 146736](https://la.wikisource.org/w/index.php?oldid=146736) |
+| Lamentações | 22, 22, 66, 22, 22 | [Lamentations · 14693682](https://en.wikisource.org/w/index.php?oldid=14693682) | [Lamentationes · 146844](https://la.wikisource.org/w/index.php?oldid=146844) |
+| Baruc | 22, 35, 38, 37, 9, 72 | [Baruch · 14693684](https://en.wikisource.org/w/index.php?oldid=14693684) | [Prophetia Baruch · 146822](https://la.wikisource.org/w/index.php?oldid=146822) |
+| Joel | 20, 32, 21 | [Joel · 14693688](https://en.wikisource.org/w/index.php?oldid=14693688) | [Prophetia Joel · 146982](https://la.wikisource.org/w/index.php?oldid=146982) |
+| Abdias | 21 | [Obadiah · 14693693](https://en.wikisource.org/w/index.php?oldid=14693693) | [Prophetia Abdiae · 146984](https://la.wikisource.org/w/index.php?oldid=146984) |
+| Jonas | 16, 11, 10, 11 | [Jonah · 14693694](https://en.wikisource.org/w/index.php?oldid=14693694) | [Prophetia Jona · 146985](https://la.wikisource.org/w/index.php?oldid=146985) |
+| Naum | 15, 13, 19 | [Nahum · 14693701](https://en.wikisource.org/w/index.php?oldid=14693701) | [Prophetia Nahum · 146987](https://la.wikisource.org/w/index.php?oldid=146987) |
+| Habacuc | 17, 20, 19 | [Habakkuk · 14693703](https://en.wikisource.org/w/index.php?oldid=14693703) | [Prophetia Habacuc · 146988](https://la.wikisource.org/w/index.php?oldid=146988) |
+| Sofonias | 18, 15, 20 | [Zephaniah · 14693704](https://en.wikisource.org/w/index.php?oldid=14693704) | [Prophetia Sophoniae · 146989](https://la.wikisource.org/w/index.php?oldid=146989) |
+| Ageu | 14, 24 | [Haggai · 14693705](https://en.wikisource.org/w/index.php?oldid=14693705) | [Prophetia Aggaei · 146990](https://la.wikisource.org/w/index.php?oldid=146990) |
+
+Na Douay-Rheims, os dez livros terminavam com dois títulos de navegação anexados ao último versículo. A conferência dos parágrafos finais permitiu removê-los. Os 19 links de Abdias, Ageu, Habacuc, Sofonias, Jonas e Baruc passaram a apontar para os títulos canônicos da fonte, mantendo a âncora de cada capítulo.
+
+Na Vulgata, a primeira ocorrência de «Aleph.» em Lamentações 1 segue o prólogo e integra o versículo 1. Foi retirada apenas a duplicação no sumário. Após as correções, o cotejo dos 68 capítulos com as extrações confirmou textos, números, sumários, notas e links.
