@@ -103,7 +103,7 @@ Na original, a liberação é por capítulo. Com o recorte e o OCR integral de 1
 | Provérbios | — | [1–31](pendencias/original-proverbios-livro-ocr.md) |
 | Eclesiastes | [1–12](pendencias/ocr-eclesiastes-duas-edicoes.md) | [1–12](pendencias/ocr-eclesiastes-duas-edicoes.md) |
 | Cântico dos Cânticos | [Concluído](pendencias/ocr-cantico-dos-canticos-duas-edicoes.md) | [Concluído](pendencias/ocr-cantico-dos-canticos-duas-edicoes.md) |
-| Sabedoria | [Concluído](pendencias/ocr-sabedoria-duas-edicoes.md) | [13–19](pendencias/ocr-sabedoria-duas-edicoes.md) |
+| Sabedoria | [Concluído](pendencias/ocr-sabedoria-duas-edicoes.md) | [16–19](pendencias/ocr-sabedoria-duas-edicoes.md) |
 | Eclesiástico | [Concluído](pendencias/1950-eclesiastico-livro-ocr.md) | [Concluído com uma letra restituída](pendencias/original-eclesiastico-livro-ocr.md) |
 | Isaías | [Concluído](conferencias/1950/isaias/) | [Concluído](pendencias/ocr-isaias-duas-edicoes.md) |
 | Jeremias | [Concluído](pendencias/ocr-jeremias-duas-edicoes.md) | [Concluído](pendencias/ocr-jeremias-duas-edicoes.md) |

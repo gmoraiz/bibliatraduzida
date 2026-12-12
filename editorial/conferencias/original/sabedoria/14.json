@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-12.pdf",
+      "paginas": [
+        108,
+        117
+      ],
+      "sha256": "3c0a36bfa26ec6f74b68f79d67a88ec8b521c69d3f36b163af7a85b61d00b518"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Outro da mesma sorte"
+  },
+  "ultimo": {
+    "versiculo": 31,
+    "trecho": "no alcance da prevaricação dos injustos."
+  },
+  "recorte_sha256": "8713d247c35c551c35774076229ab3f6397926993badde2df24646ba77b8cc79",
+  "observacao": "Conferidas as imagens e a sequência completa do tomo XII nas páginas físicas 108–117, impressas 86–95. Em duas leituras foram cotejados o sumário, todos os versículos, as chamadas e os rodapés com as páginas do exemplar.",
+  "ocr_sha256": "c2d2ea4f001f2bf0bea882ca1aaa2a944e18c0f0ed0aebd9c8750c8ce3e30674"
+}

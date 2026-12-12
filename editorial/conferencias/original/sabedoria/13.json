@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-12.pdf",
+      "paginas": [
+        103,
+        108
+      ],
+      "sha256": "3c0a36bfa26ec6f74b68f79d67a88ec8b521c69d3f36b163af7a85b61d00b518"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "São porém vãos todos os homens"
+  },
+  "ultimo": {
+    "versiculo": 19,
+    "trecho": "a quem para tudo he inutil."
+  },
+  "recorte_sha256": "3896ce4f947324dda848f1d725a9a65be9c67dc5f3a3f1c7f29ea8e665b5c0f2",
+  "observacao": "Conferidas as imagens e a sequência completa do tomo XII nas páginas físicas 103–108, impressas 81–86. Em duas leituras foram cotejados o sumário, todos os versículos, as chamadas e os rodapés com as páginas do exemplar.",
+  "ocr_sha256": "6d47e0cb6cef598fbc082075af34d657dd5fcf715af3a5fefa230aa42afbe8a1"
+}
