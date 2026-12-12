@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-11.pdf",
+      "paginas": [
+        355,
+        368
+      ],
+      "sha256": "a49c1f6dc3f312b6d3fd1127c12dfbd30a5c440e22d79dad1455b796c3c172a2"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "(a) Venha o meu Amado"
+  },
+  "ultimo": {
+    "versiculo": 17,
+    "trecho": "nós o buscaremos comtigo."
+  },
+  "recorte_sha256": "4c4b0c729c764e48f37e921543e2b396dbf91016e90650861d218be9f48ee367",
+  "observacao": "Impressas 327–340. A p. 368 fecha o v. 17 e a nota dd e inicia Ct 6.",
+  "ocr_sha256": "ae3ea9c420de6b1a493cf81b6c7f8d06631b1d5dff13c368b057e1189d715b40"
+}

@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-06.pdf",
+      "paginas": [
+        113,
+        117
+      ],
+      "sha256": "addd7af5bd175a522cceb9108079c389b561a0ae4d7f024a30174e1556179486"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Quem me fará tão ditosa"
+  },
+  "ultimo": {
+    "versiculo": 14,
+    "trecho": "os montes dos aromas."
+  },
+  "recorte_sha256": "95cd5ab7bbed83ef1b4631103ffb084608ab1a780d818fafadb5a4ec6c72d0a5",
+  "observacao": "Começa após Ct 7. A p. 117 traz o v. 14 e o fim do comentário. A p. 118 está em branco.",
+  "ocr_sha256": "31b855f86e8b3a88edad32fe4d5f47f661c947ad69c9a7a4984e42e221484d48"
+}

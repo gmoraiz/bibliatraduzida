@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-06.pdf",
+      "paginas": [
+        95,
+        97
+      ],
+      "sha256": "addd7af5bd175a522cceb9108079c389b561a0ae4d7f024a30174e1556179486"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "A espôsa. Eu busquei"
+  },
+  "ultimo": {
+    "versiculo": 11,
+    "trecho": "do seu coração. (6)"
+  },
+  "recorte_sha256": "3886b9fc5de83b6921a744886b6db57e3881c2b53bb9d066a1e449a2aded3547",
+  "observacao": "Começa após Ct 2. A nota 6 termina na p. 98.",
+  "ocr_sha256": "15de371a805889f098a067de07873b6923f9a1976a8220320df7a49491dff4ac"
+}

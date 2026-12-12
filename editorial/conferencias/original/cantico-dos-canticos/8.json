@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-11.pdf",
+      "paginas": [
+        392,
+        403
+      ],
+      "sha256": "a49c1f6dc3f312b6d3fd1127c12dfbd30a5c440e22d79dad1455b796c3c172a2"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "(a) Quem me fará"
+  },
+  "ultimo": {
+    "versiculo": 14,
+    "trecho": "sobre os montes dos aromas."
+  },
+  "recorte_sha256": "3726494775f598d6d957f2105ecd90073947e2f207ecda4d79fc9b014f8ab99c",
+  "observacao": "Impressas 364–375. O fecho do livro e o fim do rodapé estão na p. 403. Excluídas as folhas finais e a capa.",
+  "ocr_sha256": "6e31a6de4eee731b07e8984acc464200514cfc2c199ab06f476031f2c97a05d5"
+}

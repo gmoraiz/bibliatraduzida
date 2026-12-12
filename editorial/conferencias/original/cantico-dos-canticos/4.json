@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-11.pdf",
+      "paginas": [
+        344,
+        355
+      ],
+      "sha256": "a49c1f6dc3f312b6d3fd1127c12dfbd30a5c440e22d79dad1455b796c3c172a2"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Oh como es fermosa"
+  },
+  "ultimo": {
+    "versiculo": 16,
+    "trecho": "corrão os seus aromas."
+  },
+  "recorte_sha256": "0ac9cab2cdc6faeea5039f3098e54b08e527140a17d51db1e3260b0b5ab1aeac",
+  "observacao": "Impressas 316–327. Ambas as extremidades são partilhadas com os capítulos vizinhos.",
+  "ocr_sha256": "c144a2bb129e3ddfc2b8add5baf40ab29e6c31b59d9c8a286d2f56145b5f7356"
+}

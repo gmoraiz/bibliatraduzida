@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-06.pdf",
+      "paginas": [
+        98,
+        100
+      ],
+      "sha256": "addd7af5bd175a522cceb9108079c389b561a0ae4d7f024a30174e1556179486"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "O espôso. O’ como"
+  },
+  "ultimo": {
+    "versiculo": 16,
+    "trecho": "corram os seus aromas."
+  },
+  "recorte_sha256": "92dc7e59e5fd78c23a57d26c1bf9e4acf0d66500c5f35862a3cfcb5e5a0eec3d",
+  "observacao": "O título traz Capítulo 2, mas o cabeçalho e a sequência identificam Ct 4. A p. 98 completa a nota 6 de Ct 3.",
+  "ocr_sha256": "6829c6e387bb37675683ae96b491933b28e299f7e3d06d8e5744d4fd23777f54"
+}

@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-06.pdf",
+      "paginas": [
+        91,
+        95
+      ],
+      "sha256": "addd7af5bd175a522cceb9108079c389b561a0ae4d7f024a30174e1556179486"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "O espôso. Eu sou"
+  },
+  "ultimo": {
+    "versiculo": 17,
+    "trecho": "montes de Beter. (10)"
+  },
+  "recorte_sha256": "d669584c1dcb1046f2f921fec3d88b3f275da5fc8ac664530b4cc591b1bc534c",
+  "observacao": "Começa após Ct 1. A p. 95 já traz Ct 3 e sua primeira nota.",
+  "ocr_sha256": "2d58309f7d0d2e0c5b26570bde82778aa06adcaa6cabf1299c91ab26df036e0a"
+}

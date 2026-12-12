@@ -4,8 +4,8 @@ Em 12 de dezembro de 2026, o catálogo e os índices de 1950 previam 1.334 capí
 
 | Edição | PDFs de capítulo presentes | PDFs a recortar | PDFs com OCR a fazer | Capítulos com JSON |
 | --- | ---: | ---: | ---: | ---: |
-| 1950 | 1.334 | 0 | 208 | 1.126 |
-| Original | 1.334 | 0 | 239 | 1.095 |
+| 1950 | 1.334 | 0 | 179 | 1.155 |
+| Original | 1.334 | 0 | 223 | 1.111 |
 
 Os 27 livros do Novo Testamento têm 260 capítulos com transcrição e ficha de conferência em cada edição portuguesa. As leituras conjecturais permanecem identificadas nas respectivas fichas e nos cartões de cada livro. [Fichas de 1950](conferencias/1950/) · [Fichas da original](conferencias/original/)
 
@@ -61,6 +61,8 @@ Na Douay-Rheims, a revisão restituiu 30 divisões de versículos nos Salmos 2, 
 
 Na Vulgata, os 2.527 versículos foram cotejados. A numeração foi corrigida nos Salmos 2, 4, 11, 15, 17–20, 43, 50, 81, 85 e 89. O Salmo 118 exibe os 22 nomes das letras hebraicas. No Salmo 147, as duas referências numeram os versículos de 1 a 9, enquanto os exemplares portugueses continuam de 12 a 20. O livro recuperou o versículo 2:13 e o «Alleluja.» que encerra 150:6. [Vulgata Clementina, revisão 146811](https://la.wikisource.org/w/index.php?title=Vulgata_Clementina/Liber_Psalmorum&oldid=146811)
 
+[Cântico dos Cânticos](pendencias/ocr-cantico-dos-canticos-duas-edicoes.md) tem 116 versículos por edição, 57 rodapés em 1950 e 155 na original. O cotejo com o Wikisource deixou pendentes [o fecho e os links da Douay-Rheims](pendencias/douay-rheims-cantico-dos-canticos.md) e [a exibição das falas da Vulgata](pendencias/vulgata-cantico-dos-canticos-falas.md).
+
 ## Recortes pendentes
 
 Os 1.334 capítulos previstos nos 73 livros têm PDF nas duas edições portuguesas, contando os fac-símiles publicados e os recortes em `material/extracoes/`. Os três livros que ainda constavam nesta lista já têm os recortes conferidos. [2 Samuel](pendencias/original-2-samuel-livro-ocr.md) · [1 Crônicas](pendencias/original-1-cronicas-livro-recortes.md) · [2 Crônicas](pendencias/original-2-cronicas-livro-recortes.md)
@@ -98,7 +100,7 @@ Na original, a liberação é por capítulo. Com o recorte e o OCR integral de 1
 | Salmos | [Concluído](pendencias/1950-salmos-livro-ocr.md) | [Concluído](pendencias/original-salmos-livro-ocr.md) |
 | Provérbios | — | [1–31](pendencias/original-proverbios-livro-ocr.md) |
 | Eclesiastes | [1–12](pendencias/ocr-eclesiastes-duas-edicoes.md) | [1–12](pendencias/ocr-eclesiastes-duas-edicoes.md) |
-| Cântico dos Cânticos | [1–8](pendencias/ocr-cantico-dos-canticos-duas-edicoes.md) | [1–8](pendencias/ocr-cantico-dos-canticos-duas-edicoes.md) |
+| Cântico dos Cânticos | [Concluído](pendencias/ocr-cantico-dos-canticos-duas-edicoes.md) | [Concluído](pendencias/ocr-cantico-dos-canticos-duas-edicoes.md) |
 | Sabedoria | [Concluído](pendencias/ocr-sabedoria-duas-edicoes.md) | [7–19](pendencias/ocr-sabedoria-duas-edicoes.md) |
 | Eclesiástico | [Concluído](pendencias/1950-eclesiastico-livro-ocr.md) | [Concluído com uma letra restituída](pendencias/original-eclesiastico-livro-ocr.md) |
 | Isaías | [Concluído](conferencias/1950/isaias/) | [Concluído](pendencias/ocr-isaias-duas-edicoes.md) |

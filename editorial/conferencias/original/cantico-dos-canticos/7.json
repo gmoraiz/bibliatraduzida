@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-11.pdf",
+      "paginas": [
+        380,
+        391
+      ],
+      "sha256": "a49c1f6dc3f312b6d3fd1127c12dfbd30a5c440e22d79dad1455b796c3c172a2"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "(a) Que verás tu"
+  },
+  "ultimo": {
+    "versiculo": 13,
+    "trecho": "os novos, e os velhos."
+  },
+  "recorte_sha256": "c92721a17ccd4761d5fb9e530118f4ae183e8a9c814cc577611dd759a6fc8166",
+  "observacao": "Impressas 352–363. Termina com a nota aa. A p. 392 já é de Ct 8.",
+  "ocr_sha256": "13dc76d3d29802fd89248ec4ef15341f6fb3b96a9e87817b754c85ab0a3bc1df"
+}

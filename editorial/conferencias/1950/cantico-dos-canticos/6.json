@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-06.pdf",
+      "paginas": [
+        104,
+        108
+      ],
+      "sha256": "addd7af5bd175a522cceb9108079c389b561a0ae4d7f024a30174e1556179486"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "A espôsa. O meu amado"
+  },
+  "ultimo": {
+    "versiculo": 12,
+    "trecho": "nós te miremos. (6)"
+  },
+  "recorte_sha256": "814b34cc384211a2eee64c0bfb91d70da87ab643eced8eae31a7b671e9766e56",
+  "observacao": "A nota 6 continua na p. 109 antes do rodapé de Ct 7.",
+  "ocr_sha256": "d7ecb1857a1ea414604bb8b1acca84d1517cebbe5fb5d1dd454106aa440c0c34"
+}

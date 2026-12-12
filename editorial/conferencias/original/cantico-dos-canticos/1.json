@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-11.pdf",
+      "paginas": [
+        315,
+        327
+      ],
+      "sha256": "a49c1f6dc3f312b6d3fd1127c12dfbd30a5c440e22d79dad1455b796c3c172a2"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "(c) Applique elle os labios"
+  },
+  "ultimo": {
+    "versiculo": 16,
+    "trecho": "os nossos tectos de cypreste."
+  },
+  "recorte_sha256": "6d7aaad66d23315d83720448d73ac04c8e4b7c5c0b91c190e574bf7e8134e2eb",
+  "observacao": "Impressas 287–299. As chamadas a e b pertencem ao título do livro. A nota aa termina antes de Ct 2.",
+  "ocr_sha256": "f4884d8e2a511d1dea0ce0b3f7b9831543fb3e929631dc316a36942e5bf727c7"
+}

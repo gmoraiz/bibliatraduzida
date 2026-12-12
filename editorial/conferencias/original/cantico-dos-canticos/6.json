@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-11.pdf",
+      "paginas": [
+        368,
+        379
+      ],
+      "sha256": "a49c1f6dc3f312b6d3fd1127c12dfbd30a5c440e22d79dad1455b796c3c172a2"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "(a) O Meu Amado"
+  },
+  "ultimo": {
+    "versiculo": 12,
+    "trecho": "para que nós te miremos."
+  },
+  "recorte_sha256": "e731f28737e6483e2e1780acf8f972c2b80e5ba8748dff8f687598f62bb81ac4",
+  "observacao": "Impressas 340–351. O v. 12 e o rodapé r terminam na p. 379.",
+  "ocr_sha256": "6abc0da4e54656a9f41c32196c56d9ee1b149cce56942e468eb06e91799521d5"
+}

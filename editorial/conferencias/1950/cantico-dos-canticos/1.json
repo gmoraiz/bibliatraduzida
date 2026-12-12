@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-06.pdf",
+      "paginas": [
+        87,
+        91
+      ],
+      "sha256": "addd7af5bd175a522cceb9108079c389b561a0ae4d7f024a30174e1556179486"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "A espôsa. Beije-me"
+  },
+  "ultimo": {
+    "versiculo": 16,
+    "trecho": "tetos de cipreste."
+  },
+  "recorte_sha256": "f487d571efdb4d7066f6f1cc45d226e8ea1a2b39171c51946d0502c4f9334cf5",
+  "observacao": "A p. 91 reúne o final da nota 8, a nota 9 e o início de Ct 2.",
+  "ocr_sha256": "9fb3af3fc44904b63bc7e92ea14d58ad2165304b4fb20971da081030010d2637"
+}

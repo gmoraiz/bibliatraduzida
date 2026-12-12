@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-11.pdf",
+      "paginas": [
+        338,
+        344
+      ],
+      "sha256": "a49c1f6dc3f312b6d3fd1127c12dfbd30a5c440e22d79dad1455b796c3c172a2"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Eu busquei de noite"
+  },
+  "ultimo": {
+    "versiculo": 11,
+    "trecho": "jubilo de seu coração."
+  },
+  "recorte_sha256": "be5ab78e65b956b4055175d8e664b4e58e9569248152eb1291f71f044ac3083a",
+  "observacao": "Impressas 310–316. Os dois primeiros versículos estavam no PDF de Ct 2. A última página contém o fim da nota e o início de Ct 4.",
+  "ocr_sha256": "280bd6b16ecbeee324de233059ab0d98926fb2af01c0f555229e72f8c23fcab1"
+}

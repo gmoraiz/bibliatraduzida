@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-11.pdf",
+      "paginas": [
+        328,
+        337
+      ],
+      "sha256": "a49c1f6dc3f312b6d3fd1127c12dfbd30a5c440e22d79dad1455b796c3c172a2"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "(a) Eu sou a flor"
+  },
+  "ultimo": {
+    "versiculo": 17,
+    "trecho": "montes (u) de Bether."
+  },
+  "recorte_sha256": "9d6a4c1c8555a4e55782d0633574ffa3670cc27604e33cf579e23a153ae00f54",
+  "observacao": "Impressas 300–309. A p. 338 inicia Ct 3, sem continuação da nota u.",
+  "ocr_sha256": "26267b0748bb79d6344dfec92a94ffb7d397d79dfbf9b5555d025d7722c6a115"
+}

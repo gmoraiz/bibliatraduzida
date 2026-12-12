@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-06.pdf",
+      "paginas": [
+        109,
+        113
+      ],
+      "sha256": "addd7af5bd175a522cceb9108079c389b561a0ae4d7f024a30174e1556179486"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Que verás tu"
+  },
+  "ultimo": {
+    "versiculo": 13,
+    "trecho": "e os velhos. (7)"
+  },
+  "recorte_sha256": "34abe694617a022e5190fc4509b84b2497cb86d96f6d206098754432aa9ff6cc",
+  "observacao": "A p. 109 completa a nota de Ct 6. Na p. 113 a nota 7 precede os rodapés de Ct 8.",
+  "ocr_sha256": "a927644adfc5c6a135e49060664d1681b44f48107ca0a4c7d6856a9a749e3fd4"
+}
