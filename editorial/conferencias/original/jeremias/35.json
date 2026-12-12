@@ -11,12 +11,13 @@
   ],
   "primeiro": {
     "versiculo": 1,
-    "trecho": "PAlavra, que foi dirigida pelo Senhor"
+    "trecho": "PAlavra, que foi dirigidá pelo Senhor"
   },
   "ultimo": {
     "versiculo": 19,
     "trecho": "na minha presença todos os dias."
   },
   "recorte_sha256": "ce41ab3cfe0ca7895a7863a73beccab13b502098d0fd1d1c1041e0da4e6af0db",
-  "observacao": "Páginas impressas 255–260. Data marginal na 279. O v. 19 e a nota (f) terminam na 284. Retirada a 285, que já pertence a Jr 36."
+  "observacao": "Páginas impressas 255–260. Data marginal na 279. O v. 19 e a nota (f) terminam na 284. Retirada a 285, que já pertence a Jr 36. Na primeira linha do v. 1, um acento agudo recai sobre a última vogal de «dirigidá». As fotografias das linhas documentam as perdas em «h[u]ma» (Jr 35,2, nota (a), p. 255), «[f]rase» (Jr 35,19, nota (f), p. 260), «co[m]o» (Jr 35,19, nota (f), p. 260). As letras propostas são conjecturais.",
+  "ocr_sha256": "a1a4a933e4dcbb17fbf68f1645ec308d224e6ea1fcde23b1df5a2431217f809a"
 }
