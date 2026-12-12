@@ -1,0 +1,22 @@
+{
+  "fontes": [
+    {
+      "volume": "at-14.pdf",
+      "paginas": [
+        305,
+        310
+      ],
+      "sha256": "2444d81c0fe533ebb906c98f23560dc0264dcbb47cb9d82c8fac384224d4e6a3"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "O Nono anno de Sedecias"
+  },
+  "ultimo": {
+    "versiculo": 18,
+    "trecho": "confiança em mim, diz o Senhor."
+  },
+  "recorte_sha256": "f532a6a80e98ca3d4d9a47a8b7982ff1f96c383133c0c424f0e43880c2dfe438",
+  "observacao": "Páginas impressas 281–286. Repostas as páginas 305 e 306. Após o fim de Jr 38, a 305 contém o título, o sumário, a data marginal e o v. 1. A 310 completa o v. 17 e a nota (g) e traz o v. 18 e a nota (h)."
+}

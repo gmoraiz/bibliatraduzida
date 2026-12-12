@@ -1,0 +1,22 @@
+{
+  "fontes": [
+    {
+      "volume": "at-14.pdf",
+      "paginas": [
+        212,
+        220
+      ],
+      "sha256": "2444d81c0fe533ebb906c98f23560dc0264dcbb47cb9d82c8fac384224d4e6a3"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "NO principio do Reinado de Joaquim"
+  },
+  "ultimo": {
+    "versiculo": 24,
+    "trecho": "e o matassem."
+  },
+  "recorte_sha256": "b6cb20891ebc634a91e44941482d611d821abb9f19f88df37d553c56075c68ba",
+  "observacao": "Páginas impressas 188–196. Repostas as duas páginas compartilhadas. Na 212 estão o título, a data e o começo do v. 1 após Jr 25. Na 220 o v. 24 termina antes de Jr 27."
+}

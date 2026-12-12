@@ -1,0 +1,22 @@
+{
+  "fontes": [
+    {
+      "volume": "at-14.pdf",
+      "paginas": [
+        279,
+        284
+      ],
+      "sha256": "2444d81c0fe533ebb906c98f23560dc0264dcbb47cb9d82c8fac384224d4e6a3"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "PAlavra, que foi dirigida pelo Senhor"
+  },
+  "ultimo": {
+    "versiculo": 19,
+    "trecho": "na minha presença todos os dias."
+  },
+  "recorte_sha256": "ce41ab3cfe0ca7895a7863a73beccab13b502098d0fd1d1c1041e0da4e6af0db",
+  "observacao": "Páginas impressas 255–260. Data marginal na 279. O v. 19 e a nota (f) terminam na 284. Retirada a 285, que já pertence a Jr 36."
+}

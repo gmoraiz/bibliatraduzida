@@ -1,0 +1,22 @@
+{
+  "fontes": [
+    {
+      "volume": "at-14.pdf",
+      "paginas": [
+        220,
+        226
+      ],
+      "sha256": "2444d81c0fe533ebb906c98f23560dc0264dcbb47cb9d82c8fac384224d4e6a3"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "(a) NO principio do Reinado de Joaquim"
+  },
+  "ultimo": {
+    "versiculo": 22,
+    "trecho": "e restituir a este lugar."
+  },
+  "recorte_sha256": "7df3ef1ea333dac51ff1f67ce1d3a989114435a5a7f3f068607a6d1817c7f09c",
+  "observacao": "Páginas impressas 196–202. Começa após Jr 26,24 na página 220. O v. 1 e a nota (a) passam à 221. Na 226, após o v. 22, começa Jr 28."
+}

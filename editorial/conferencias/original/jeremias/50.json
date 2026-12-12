@@ -1,0 +1,22 @@
+{
+  "fontes": [
+    {
+      "volume": "at-14.pdf",
+      "paginas": [
+        367,
+        377
+      ],
+      "sha256": "2444d81c0fe533ebb906c98f23560dc0264dcbb47cb9d82c8fac384224d4e6a3"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "PAlavra, que o Senhor fallou"
+  },
+  "ultimo": {
+    "versiculo": 46,
+    "trecho": "foi ouvido entre as Gentes."
+  },
+  "recorte_sha256": "16212f5c828d336d034a3f40e5b4071d46fee560c450d8fad5d752dbe669d84d",
+  "observacao": "Páginas impressas 343–353. Data marginal na 367. A 377 traz os vv. 44–46 e a nota (i)."
+}

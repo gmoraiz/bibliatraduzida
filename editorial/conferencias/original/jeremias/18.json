@@ -1,0 +1,22 @@
+{
+  "fontes": [
+    {
+      "volume": "at-14.pdf",
+      "paginas": [
+        162,
+        168
+      ],
+      "sha256": "2444d81c0fe533ebb906c98f23560dc0264dcbb47cb9d82c8fac384224d4e6a3"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "PAlavra, que foi dirigida pelo Senhor a Jeremias,"
+  },
+  "ultimo": {
+    "versiculo": 23,
+    "trecho": "no tempo do teu furor."
+  },
+  "recorte_sha256": "4ed712262562b550309499223ba57c56985733421ee86c1da9600dc1f713024c",
+  "observacao": "Páginas impressas 138–144. Reposta a página 162, com o final de Jr 17, o título, o sumário e os vv. 1–2. A 168 contém o v. 23 antes de Jr 19."
+}

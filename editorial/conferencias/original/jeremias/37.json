@@ -1,0 +1,22 @@
+{
+  "fontes": [
+    {
+      "volume": "at-14.pdf",
+      "paginas": [
+        293,
+        298
+      ],
+      "sha256": "2444d81c0fe533ebb906c98f23560dc0264dcbb47cb9d82c8fac384224d4e6a3"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "E Reinou o Rei Sedecias"
+  },
+  "ultimo": {
+    "versiculo": 20,
+    "trecho": "e ficou Jeremias no vestibulo do carcere."
+  },
+  "recorte_sha256": "8d9ee547fa63600ff3c25d338e83c0656f34307b2b673525064fdeb5651935f4",
+  "observacao": "Páginas impressas 269–274. Repostas as páginas 293 e 294 com título, sumário, data, vv. 1–4 e notas (a) e (b). A primeira página traz também o fim de Jr 36. O v. 20 termina na 298 antes de Jr 38."
+}

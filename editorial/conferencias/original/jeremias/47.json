@@ -1,0 +1,22 @@
+{
+  "fontes": [
+    {
+      "volume": "at-14.pdf",
+      "paginas": [
+        346,
+        348
+      ],
+      "sha256": "2444d81c0fe533ebb906c98f23560dc0264dcbb47cb9d82c8fac384224d4e6a3"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "PAlavra do Senhor, que foi dirigida"
+  },
+  "ultimo": {
+    "versiculo": 7,
+    "trecho": "e alli lho tem prescrito?"
+  },
+  "recorte_sha256": "464daefe68f447476c1ecd3466a862ff29491b278b93dd1f970f4f5b7606bb59",
+  "observacao": "Páginas impressas 322–324. A página 346 contém o final de Jr 46. O v. 7 termina na página 348 antes de Jr 48."
+}

@@ -1,0 +1,22 @@
+{
+  "fontes": [
+    {
+      "volume": "at-14.pdf",
+      "paginas": [
+        189,
+        197
+      ],
+      "sha256": "2444d81c0fe533ebb906c98f23560dc0264dcbb47cb9d82c8fac384224d4e6a3"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "(a) AI dos Pastores,"
+  },
+  "ultimo": {
+    "versiculo": 40,
+    "trecho": "que nunca se apagará da memoria."
+  },
+  "recorte_sha256": "6509ce3c98319f1fcb338195815280dc1cd301372b50cb66e882a1af51d687fd",
+  "observacao": "Páginas impressas 165–173. A nota (e) da página 196 continua no rodapé da 197, depois dos vv. 36–40."
+}

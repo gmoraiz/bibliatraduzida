@@ -1,0 +1,22 @@
+{
+  "fontes": [
+    {
+      "volume": "at-14.pdf",
+      "paginas": [
+        316,
+        320
+      ],
+      "sha256": "2444d81c0fe533ebb906c98f23560dc0264dcbb47cb9d82c8fac384224d4e6a3"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "E Aconteceo no mez setimo,"
+  },
+  "ultimo": {
+    "versiculo": 18,
+    "trecho": "por Governador na Terra de Judá."
+  },
+  "recorte_sha256": "8d23542e0e98e181e8a19d75762a1e07cd77433028c1343df036f9a77fd1d4d3",
+  "observacao": "Páginas impressas 292–296. As páginas 314–315 pertencem a Jr 40. A 316 contém o fim de Jr 40 e o início de Jr 41, com data marginal. O v. 2 e a nota (a) passam à 317. Os vv. 15–18 estão na 320."
+}

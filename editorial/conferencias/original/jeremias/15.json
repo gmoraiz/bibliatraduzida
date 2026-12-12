@@ -1,0 +1,22 @@
+{
+  "fontes": [
+    {
+      "volume": "at-14.pdf",
+      "paginas": [
+        140,
+        147
+      ],
+      "sha256": "2444d81c0fe533ebb906c98f23560dc0264dcbb47cb9d82c8fac384224d4e6a3"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "E O Senhor me disse:"
+  },
+  "ultimo": {
+    "versiculo": 21,
+    "trecho": "e redemir-te-hei da mão dos fortes."
+  },
+  "recorte_sha256": "4bc72f87bbf6d51c34101ff68f8fc81d7e29d6a5090459858d43ab3b019bee37",
+  "observacao": "Páginas impressas 116–123. A nota (a) continua na página 141. A 147 completa o v. 19 e a nota (i) e contém os vv. 20–21 e a nota (l)."
+}

@@ -1,0 +1,22 @@
+{
+  "fontes": [
+    {
+      "volume": "at-14.pdf",
+      "paginas": [
+        231,
+        238
+      ],
+      "sha256": "2444d81c0fe533ebb906c98f23560dc0264dcbb47cb9d82c8fac384224d4e6a3"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "E Estas são as palavras da carta,"
+  },
+  "ultimo": {
+    "versiculo": 32,
+    "trecho": "a prevaricação contra o Senhor."
+  },
+  "recorte_sha256": "a5eb594ac15145c3f07adc5dcc2c60777706c484f25011d957d77c8376725bd1",
+  "observacao": "Páginas impressas 207–214. Data marginal na 231. A página 238 traz o fim do v. 32 e a nota (f) antes do início de Jr 30."
+}

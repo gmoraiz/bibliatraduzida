@@ -1,0 +1,22 @@
+{
+  "fontes": [
+    {
+      "volume": "at-14.pdf",
+      "paginas": [
+        298,
+        305
+      ],
+      "sha256": "2444d81c0fe533ebb906c98f23560dc0264dcbb47cb9d82c8fac384224d4e6a3"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "E Ouvio Safacias filho de Mathan,"
+  },
+  "ultimo": {
+    "versiculo": 28,
+    "trecho": "e de facto foi tomada Jerusalem."
+  },
+  "recorte_sha256": "badbc42d8d4e601384c95bb4b2ae69b60b4b9c18d542dcae28f603c3773fbfe8",
+  "observacao": "Páginas impressas 274–281. Começa na página 298 após Jr 37,20. A 305 contém o v. 28, a nota (e) e o início de Jr 39. Retirada a página 306, de Jr 39."
+}

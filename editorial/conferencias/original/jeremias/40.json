@@ -1,0 +1,22 @@
+{
+  "fontes": [
+    {
+      "volume": "at-14.pdf",
+      "paginas": [
+        311,
+        316
+      ],
+      "sha256": "2444d81c0fe533ebb906c98f23560dc0264dcbb47cb9d82c8fac384224d4e6a3"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "(a) PAlavra, que foi dirigida pelo Senhor"
+  },
+  "ultimo": {
+    "versiculo": 16,
+    "trecho": "o que tu dizes d’Ismahel he falso."
+  },
+  "recorte_sha256": "ec0ad0350d35062428155d796efbee12e044dc5d0b3341ea7b4ed5ca6931597a",
+  "observacao": "Páginas impressas 287–292. O PDF terminava durante o v. 9. Repostas as páginas 314–316 até o final do v. 16, antes de Jr 41. A nota (b) passa à 312."
+}

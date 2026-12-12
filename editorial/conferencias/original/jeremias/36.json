@@ -1,0 +1,22 @@
+{
+  "fontes": [
+    {
+      "volume": "at-14.pdf",
+      "paginas": [
+        285,
+        293
+      ],
+      "sha256": "2444d81c0fe533ebb906c98f23560dc0264dcbb47cb9d82c8fac384224d4e6a3"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "E Aconteceo isto no quarto anno"
+  },
+  "ultimo": {
+    "versiculo": 32,
+    "trecho": "que as que tinha havido no primeiro."
+  },
+  "recorte_sha256": "753cccd0b3b6dc148bcf5e835b2516a85015df4a6b0fbfdeac2398705acf36b1",
+  "observacao": "Páginas impressas 261–269. Data marginal na 285. O v. 32 termina na página 293 antes de Jr 37. Retirada a 294, integralmente de Jr 37."
+}

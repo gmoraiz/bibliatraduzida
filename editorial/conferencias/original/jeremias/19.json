@@ -1,0 +1,22 @@
+{
+  "fontes": [
+    {
+      "volume": "at-14.pdf",
+      "paginas": [
+        168,
+        172
+      ],
+      "sha256": "2444d81c0fe533ebb906c98f23560dc0264dcbb47cb9d82c8fac384224d4e6a3"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "ISto diz o Senhor: Vai,"
+  },
+  "ultimo": {
+    "versiculo": 15,
+    "trecho": "para não ouvirem os meus discursos."
+  },
+  "recorte_sha256": "1a77bc6593a004535f15fd7ad6346bd7707dc310e4af4cebd78b369c8247a9fc",
+  "observacao": "Páginas impressas 144–148. A página 168 contém também o final de Jr 18. Na 172 o v. 15 e a nota (d) precedem o início de Jr 20."
+}

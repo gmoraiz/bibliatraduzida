@@ -1,0 +1,22 @@
+{
+  "fontes": [
+    {
+      "volume": "at-14.pdf",
+      "paginas": [
+        339,
+        346
+      ],
+      "sha256": "2444d81c0fe533ebb906c98f23560dc0264dcbb47cb9d82c8fac384224d4e6a3"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "PAlavra do Senhor, que foi dirigida"
+  },
+  "ultimo": {
+    "versiculo": 28,
+    "trecho": "e não te perdoarei como a innocente."
+  },
+  "recorte_sha256": "4e6fe4d9d03769d9bd57bcd0165e4a31bb2ddde7e8e3b23635b54acd6348155b",
+  "observacao": "Páginas impressas 315–322. A página 339 inclui o fim de Jr 45. O v. 2 e a nota (a) passam à 340. Reposta a 346, que completa o v. 28 antes de Jr 47."
+}

@@ -1,0 +1,22 @@
+{
+  "fontes": [
+    {
+      "volume": "at-14.pdf",
+      "paginas": [
+        348,
+        356
+      ],
+      "sha256": "2444d81c0fe533ebb906c98f23560dc0264dcbb47cb9d82c8fac384224d4e6a3"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "ISto diz a Moab o Senhor"
+  },
+  "ultimo": {
+    "versiculo": 47,
+    "trecho": "Atéqui os juizos contra Moab."
+  },
+  "recorte_sha256": "d79be38795bd2cef5361d79e7ed23536a3c7e869dbbce37d8bfd4cddc0d49e16",
+  "observacao": "Páginas impressas 324–332. Reposta a 348, com o fim de Jr 47, título, sumário, vv. 1–4 e nota (a) de Jr 48. A 356 contém também o início de Jr 49."
+}

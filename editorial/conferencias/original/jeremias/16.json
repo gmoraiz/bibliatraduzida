@@ -1,0 +1,22 @@
+{
+  "fontes": [
+    {
+      "volume": "at-14.pdf",
+      "paginas": [
+        148,
+        154
+      ],
+      "sha256": "2444d81c0fe533ebb906c98f23560dc0264dcbb47cb9d82c8fac384224d4e6a3"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "E Me foi dirigida a palavra do Senhor,"
+  },
+  "ultimo": {
+    "versiculo": 21,
+    "trecho": "o meu nome he o de Senhor."
+  },
+  "recorte_sha256": "b1804f3abd0ac1b637a7d69cfa87741052b72d9ead1e53305d1bf5b72fba20e7",
+  "observacao": "Páginas impressas 124–130. A página 154 completa o v. 18 e traz os vv. 19–21 e as notas (h) e (i)."
+}

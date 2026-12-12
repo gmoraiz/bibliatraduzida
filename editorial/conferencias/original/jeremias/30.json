@@ -1,0 +1,22 @@
+{
+  "fontes": [
+    {
+      "volume": "at-14.pdf",
+      "paginas": [
+        238,
+        244
+      ],
+      "sha256": "2444d81c0fe533ebb906c98f23560dc0264dcbb47cb9d82c8fac384224d4e6a3"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "ESta he a palavra,"
+  },
+  "ultimo": {
+    "versiculo": 24,
+    "trecho": "no ultimo dos dias entendereis estas cousas."
+  },
+  "recorte_sha256": "785ebc71b5a08ae7cf92b957b83b8c55b9bf892f7472595cd49456b490f10bee",
+  "observacao": "Páginas impressas 214–220. Começa após Jr 29,32 e a nota (f) na 238. A nota (a) continua na 239. Na 244 termina o v. 24 e começa Jr 31."
+}

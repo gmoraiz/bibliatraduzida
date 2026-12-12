@@ -1,0 +1,22 @@
+{
+  "fontes": [
+    {
+      "volume": "at-14.pdf",
+      "paginas": [
+        356,
+        366
+      ],
+      "sha256": "2444d81c0fe533ebb906c98f23560dc0264dcbb47cb9d82c8fac384224d4e6a3"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "PAra os filhos d’Ammon."
+  },
+  "ultimo": {
+    "versiculo": 39,
+    "trecho": "os cativos de Elão, diz o Senhor."
+  },
+  "recorte_sha256": "e52a126cda1ce73220bcd080caa4b9dff25767952a5246bf893a87faf07c2d02",
+  "observacao": "Páginas impressas 332–342. A página 356 contém o fim de Jr 48. A nota (a) continua na 357. A 366 encerra os vv. 37–39 e as notas (r) e (s)."
+}

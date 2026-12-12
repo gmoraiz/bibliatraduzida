@@ -1,0 +1,22 @@
+{
+  "fontes": [
+    {
+      "volume": "at-14.pdf",
+      "paginas": [
+        155,
+        162
+      ],
+      "sha256": "2444d81c0fe533ebb906c98f23560dc0264dcbb47cb9d82c8fac384224d4e6a3"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "O Peccado de Judá está escrito"
+  },
+  "ultimo": {
+    "versiculo": 27,
+    "trecho": "e não se apagará."
+  },
+  "recorte_sha256": "822bb258912dde71e56cb7e4df6be6830efd681aabb04006c5bf59db2d0fb4c5",
+  "observacao": "Páginas impressas 131–138. A página 162 contém a conclusão do v. 26 e da nota (h), o v. 27 e o início de Jr 18."
+}

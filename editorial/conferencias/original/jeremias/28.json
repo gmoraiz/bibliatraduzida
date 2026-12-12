@@ -1,0 +1,22 @@
+{
+  "fontes": [
+    {
+      "volume": "at-14.pdf",
+      "paginas": [
+        226,
+        230
+      ],
+      "sha256": "2444d81c0fe533ebb906c98f23560dc0264dcbb47cb9d82c8fac384224d4e6a3"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "E Naquelle anno,"
+  },
+  "ultimo": {
+    "versiculo": 17,
+    "trecho": "aquelle anno, no setimo mez."
+  },
+  "recorte_sha256": "46a8c9b043569c60938f3e82edb15a50a5810398a0dcdddaf4ad8e982d73c6a6",
+  "observacao": "Páginas impressas 202–206. Reposta a página 226, compartilhada com Jr 27. O início do v. 1, a data marginal e o início da nota (a) estavam ausentes. A página 230 termina com o v. 17."
+}

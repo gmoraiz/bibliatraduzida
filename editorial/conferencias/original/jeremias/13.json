@@ -1,0 +1,22 @@
+{
+  "fontes": [
+    {
+      "volume": "at-14.pdf",
+      "paginas": [
+        126,
+        133
+      ],
+      "sha256": "2444d81c0fe533ebb906c98f23560dc0264dcbb47cb9d82c8fac384224d4e6a3"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "ISto me disse a mim o Senhor:"
+  },
+  "ultimo": {
+    "versiculo": 27,
+    "trecho": "até quando ainda?"
+  },
+  "recorte_sha256": "f0149b9707ee1a57ebd2b918cb3ee1382c0d0fe886a627d4420b56bb37cf092e",
+  "observacao": "Páginas impressas 102–109. Começa depois de Jr 12,17 na página 126. A 133 traz os vv. 25–27, o fim da nota (i) e as notas (l) e (m)."
+}

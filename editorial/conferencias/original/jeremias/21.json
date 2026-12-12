@@ -1,0 +1,22 @@
+{
+  "fontes": [
+    {
+      "volume": "at-14.pdf",
+      "paginas": [
+        177,
+        181
+      ],
+      "sha256": "2444d81c0fe533ebb906c98f23560dc0264dcbb47cb9d82c8fac384224d4e6a3"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "PAlavra, que foi dirigida pelo Senhor a Jeremias,"
+  },
+  "ultimo": {
+    "versiculo": 14,
+    "trecho": "e tudo devorará em roda della."
+  },
+  "recorte_sha256": "a93f6c1ba3bdfa3d6e7a92f1e2ab1520acff06bb56fabf97b6d6e8e19702b363",
+  "observacao": "Páginas impressas 153–157. O recorte tinha só a página 181, com os vv. 11–14. Repostas as páginas 177–180, do título e v. 1 ao v. 10. A página 177 inclui também o final de Jr 20. A nota (a) continua na 178."
+}

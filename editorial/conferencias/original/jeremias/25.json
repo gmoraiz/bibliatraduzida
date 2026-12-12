@@ -1,0 +1,22 @@
+{
+  "fontes": [
+    {
+      "volume": "at-14.pdf",
+      "paginas": [
+        202,
+        212
+      ],
+      "sha256": "2444d81c0fe533ebb906c98f23560dc0264dcbb47cb9d82c8fac384224d4e6a3"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "PAlavra, que foi dirigida a Jeremias"
+  },
+  "ultimo": {
+    "versiculo": 38,
+    "trecho": "á vista da ira do furor do Senhor."
+  },
+  "recorte_sha256": "3ce78a05f593ecdce216c448c7d42a78f405a9ad925ffa62f46c3ad8374b8c34",
+  "observacao": "Páginas impressas 178–188. Data marginal na 202. O v. 38 termina na 212 com a nota (o), antes do título de Jr 26."
+}

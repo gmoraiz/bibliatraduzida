@@ -1,0 +1,22 @@
+{
+  "fontes": [
+    {
+      "volume": "at-14.pdf",
+      "paginas": [
+        267,
+        272
+      ],
+      "sha256": "2444d81c0fe533ebb906c98f23560dc0264dcbb47cb9d82c8fac384224d4e6a3"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "E Foi dirigida a palavra do Senhor"
+  },
+  "ultimo": {
+    "versiculo": 26,
+    "trecho": "e me compadecerei delles."
+  },
+  "recorte_sha256": "14510ae0ee7fcfe9eab693c0474fdd7ee648d2bae9da162196151a222b4a5360",
+  "observacao": "Páginas impressas 243–248. Data marginal na 267. Os vv. 25–26 terminam na página 272 antes do começo de Jr 34."
+}

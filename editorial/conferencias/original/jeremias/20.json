@@ -1,0 +1,22 @@
+{
+  "fontes": [
+    {
+      "volume": "at-14.pdf",
+      "paginas": [
+        172,
+        177
+      ],
+      "sha256": "2444d81c0fe533ebb906c98f23560dc0264dcbb47cb9d82c8fac384224d4e6a3"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "(a) E Fassur filho d’Emmer"
+  },
+  "ultimo": {
+    "versiculo": 18,
+    "trecho": "os meus dias na confusão?"
+  },
+  "recorte_sha256": "da76576565a7c044706a6ad553c1d37caf68754522435eb8508a4e0f22c203ea",
+  "observacao": "Páginas impressas 148–153. Reposta a página 172 com o final de Jr 19 e o começo do v. 1 e da nota (a) de Jr 20. O v. 18 e a nota (e) terminam antes de Jr 21 na 177. As páginas 178–180 pertencem a Jr 21."
+}

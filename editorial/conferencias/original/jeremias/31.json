@@ -1,0 +1,22 @@
+{
+  "fontes": [
+    {
+      "volume": "at-14.pdf",
+      "paginas": [
+        244,
+        256
+      ],
+      "sha256": "2444d81c0fe533ebb906c98f23560dc0264dcbb47cb9d82c8fac384224d4e6a3"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "NAquelle tempo, diz o Senhor:"
+  },
+  "ultimo": {
+    "versiculo": 40,
+    "trecho": "por diante para sempre."
+  },
+  "recorte_sha256": "9b48c563da74711247e5df25e6fb418c44c9cadaa4c358f1891bc3af810e1f8e",
+  "observacao": "Páginas impressas 220–232. Reposta a página 244, compartilhada com Jr 30, com o título, o sumário e o v. 1. A página 256 traz o fim do v. 39, o v. 40 e a nota (n)."
+}

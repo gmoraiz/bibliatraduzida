@@ -1,0 +1,22 @@
+{
+  "fontes": [
+    {
+      "volume": "at-14.pdf",
+      "paginas": [
+        198,
+        201
+      ],
+      "sha256": "2444d81c0fe533ebb906c98f23560dc0264dcbb47cb9d82c8fac384224d4e6a3"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "MOstrou-me o Senhor a seguinte visão:"
+  },
+  "ultimo": {
+    "versiculo": 10,
+    "trecho": "e a seus pais."
+  },
+  "recorte_sha256": "2e3331fcf50bcd10f8861f1ada81f35dd63f1017e6b36e070b5f25be9f8b24a8",
+  "observacao": "Páginas impressas 174–177. Data marginal na 198. O v. 8 atravessa as páginas 200–201. A 201 termina com a nota (e)."
+}

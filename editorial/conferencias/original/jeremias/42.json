@@ -1,0 +1,22 @@
+{
+  "fontes": [
+    {
+      "volume": "at-14.pdf",
+      "paginas": [
+        321,
+        325
+      ],
+      "sha256": "2444d81c0fe533ebb906c98f23560dc0264dcbb47cb9d82c8fac384224d4e6a3"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "E Vierão todos os Officiaes de guerra,"
+  },
+  "ultimo": {
+    "versiculo": 22,
+    "trecho": "para alli viver."
+  },
+  "recorte_sha256": "47bba3b5a773fb04919b285c7bb79f968c303733e1e4e947951709795b6d3eb5",
+  "observacao": "Páginas impressas 297–301. O v. 22 termina na página 325, antes do título de Jr 43. Retirada a página 326, que pertence a Jr 43."
+}

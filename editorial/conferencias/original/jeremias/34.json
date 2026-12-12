@@ -1,0 +1,22 @@
+{
+  "fontes": [
+    {
+      "volume": "at-14.pdf",
+      "paginas": [
+        272,
+        278
+      ],
+      "sha256": "2444d81c0fe533ebb906c98f23560dc0264dcbb47cb9d82c8fac384224d4e6a3"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "(a) PAlavra, que foi dirigida pelo Senhor"
+  },
+  "ultimo": {
+    "versiculo": 22,
+    "trecho": "haja habitador (f)."
+  },
+  "recorte_sha256": "82631a51abd7ede54758f424c6592534eb2e0d4271c5247c2a3d456f599b21de",
+  "observacao": "Páginas impressas 248–254. Reposta a página 272 com o final de Jr 33 e o início de Jr 34. O v. 1 continua na 273. O v. 22 e a nota (f) encerram a 278."
+}

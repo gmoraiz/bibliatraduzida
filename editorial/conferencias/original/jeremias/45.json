@@ -1,0 +1,22 @@
+{
+  "fontes": [
+    {
+      "volume": "at-14.pdf",
+      "paginas": [
+        338,
+        339
+      ],
+      "sha256": "2444d81c0fe533ebb906c98f23560dc0264dcbb47cb9d82c8fac384224d4e6a3"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "PAlavra, que fallou Jeremias"
+  },
+  "ultimo": {
+    "versiculo": 5,
+    "trecho": "para onde tu fores."
+  },
+  "recorte_sha256": "8bd661b31616cd9e950a2186e758d90b740dfd1a2f4443bc58cc92c037b68d08",
+  "observacao": "Páginas impressas 314–315. O v. 5 passa à 339, onde termina antes do título de Jr 46."
+}

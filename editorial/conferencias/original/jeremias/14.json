@@ -1,0 +1,22 @@
+{
+  "fontes": [
+    {
+      "volume": "at-14.pdf",
+      "paginas": [
+        134,
+        139
+      ],
+      "sha256": "2444d81c0fe533ebb906c98f23560dc0264dcbb47cb9d82c8fac384224d4e6a3"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "PAlavra do Senhor, que foi dirigida a Jeremias,"
+  },
+  "ultimo": {
+    "versiculo": 22,
+    "trecho": "pois tu tens feito todas estas cousas."
+  },
+  "recorte_sha256": "cf8b6f1401a27b7a3f2442554f9c83abbb2480e857e3f4e6d3b0cfc7d912c760",
+  "observacao": "Páginas impressas 110–115. A página 139 termina com o v. 22 e a nota (f) do v. 21."
+}

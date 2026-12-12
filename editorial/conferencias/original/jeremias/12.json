@@ -1,0 +1,22 @@
+{
+  "fontes": [
+    {
+      "volume": "at-14.pdf",
+      "paginas": [
+        120,
+        126
+      ],
+      "sha256": "2444d81c0fe533ebb906c98f23560dc0264dcbb47cb9d82c8fac384224d4e6a3"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "JUsto na verdade és tu,"
+  },
+  "ultimo": {
+    "versiculo": 17,
+    "trecho": "aquella gente, diz o Senhor."
+  },
+  "recorte_sha256": "0b46d7ff4f657591a147d7dbf6854f22d75067cfe0bef7867ea3c47ae17ce6a4",
+  "observacao": "Páginas impressas 96–102. A página 126 contém o v. 17, seguido do título e do começo de Jr 13."
+}

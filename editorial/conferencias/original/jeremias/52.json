@@ -1,0 +1,22 @@
+{
+  "fontes": [
+    {
+      "volume": "at-14.pdf",
+      "paginas": [
+        392,
+        401
+      ],
+      "sha256": "2444d81c0fe533ebb906c98f23560dc0264dcbb47cb9d82c8fac384224d4e6a3"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "FIlho de vinte e hum annos"
+  },
+  "ultimo": {
+    "versiculo": 34,
+    "trecho": "para todos os dias da sua vida."
+  },
+  "recorte_sha256": "a753645644cf2483b84cee9ffe6058ce4f7e7a8bb32ffe4a128f93bd148187a0",
+  "observacao": "Páginas impressas 368–377. Reposta a página 392. Após Jr 51,64 e a nota (r) vêm o título de Jr 52, a chamada (a), o sumário, a data marginal e o início do v. 1. O v. 1 e a nota (a) continuam na 393. A página 401 termina com os vv. 33–34. Na 402 começa Lamentações."
+}

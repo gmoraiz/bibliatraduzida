@@ -1,0 +1,22 @@
+{
+  "fontes": [
+    {
+      "volume": "at-14.pdf",
+      "paginas": [
+        330,
+        337
+      ],
+      "sha256": "2444d81c0fe533ebb906c98f23560dc0264dcbb47cb9d82c8fac384224d4e6a3"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "PAlavra, que foi dirigida por Jeremias"
+  },
+  "ultimo": {
+    "versiculo": 30,
+    "trecho": "e que procurava a sua alma."
+  },
+  "recorte_sha256": "9c9c310d698a33cb914cd5735c36a4d6fa2c6e8934a65896bb1d8aa27c18987d",
+  "observacao": "Páginas impressas 306–313. A 337 contém os vv. 28–30 e a nota (d)."
+}

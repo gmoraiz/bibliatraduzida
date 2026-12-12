@@ -1,0 +1,22 @@
+{
+  "fontes": [
+    {
+      "volume": "at-14.pdf",
+      "paginas": [
+        257,
+        266
+      ],
+      "sha256": "2444d81c0fe533ebb906c98f23560dc0264dcbb47cb9d82c8fac384224d4e6a3"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "PAlavra, que pelo Senhor foi dirigida a Jeremias"
+  },
+  "ultimo": {
+    "versiculo": 44,
+    "trecho": "porque farei voltar os cativos delles, diz o Senhor."
+  },
+  "recorte_sha256": "227712a5f15651b1d106e2e1acd431e94c950614b0a429bc282c36aef1d7a27e",
+  "observacao": "Páginas impressas 233–242. Data marginal na 257. A página 266 contém o final do v. 42 e os vv. 43–44."
+}

@@ -1,0 +1,22 @@
+{
+  "fontes": [
+    {
+      "volume": "at-14.pdf",
+      "paginas": [
+        182,
+        188
+      ],
+      "sha256": "2444d81c0fe533ebb906c98f23560dc0264dcbb47cb9d82c8fac384224d4e6a3"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "ISto diz o Senhor: Vai a casa"
+  },
+  "ultimo": {
+    "versiculo": 30,
+    "trecho": "tenha Poder Soberano em Judá."
+  },
+  "recorte_sha256": "3944e77f88b3c50534b1d2590ce8d181bf3cc6957a35dc1cddec7de4dd3c4e0a",
+  "observacao": "Páginas impressas 158–164. Data marginal na página 182. A 188 traz os vv. 27–30 e a nota (h)."
+}

@@ -1,0 +1,22 @@
+{
+  "fontes": [
+    {
+      "volume": "at-14.pdf",
+      "paginas": [
+        325,
+        329
+      ],
+      "sha256": "2444d81c0fe533ebb906c98f23560dc0264dcbb47cb9d82c8fac384224d4e6a3"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "E Aconteceo que tendo Jeremias"
+  },
+  "ultimo": {
+    "versiculo": 13,
+    "trecho": "os Templos dos deoses do Egypto."
+  },
+  "recorte_sha256": "55e015a6b767d012f1cf41d0725db488147c6e90fcd03979d161b3fbd5573dc8",
+  "observacao": "Páginas impressas 301–305. Repostas as páginas 325–326. A 325 é compartilhada com Jr 42. A 329 contém o fim do v. 12 e da nota (d), o v. 13 e a nota (e)."
+}

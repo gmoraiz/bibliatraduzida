@@ -1,0 +1,22 @@
+{
+  "fontes": [
+    {
+      "volume": "at-14.pdf",
+      "paginas": [
+        378,
+        392
+      ],
+      "sha256": "2444d81c0fe533ebb906c98f23560dc0264dcbb47cb9d82c8fac384224d4e6a3"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "ISto diz o Senhor: Eis-ahi"
+  },
+  "ultimo": {
+    "versiculo": 64,
+    "trecho": "Atéqui as palavras de Jeremias."
+  },
+  "recorte_sha256": "3694b8246695cf94212561708fffd8acd7df0c5ae096f9eb722cb2304f5b4aa8",
+  "observacao": "Páginas impressas 354–368. A 392 completa o v. 64 e a nota (r) e traz o título e o início de Jr 52. A nota (a) da 392 pertence ao título de Jr 52."
+}

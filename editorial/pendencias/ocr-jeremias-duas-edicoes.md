@@ -71,25 +71,34 @@ Dezesseis letras em 14 trechos têm leitura conjectural. As 13 fotografias mostr
 
 ## Edição original
 
-A [prefação](../../edicoes/figueiredo-original/jeremias/introducao.pdf) ocupa as páginas 21–24 do [tomo XIV](../../material/biblia-figueiredo-original/at-14.pdf). Com a base correspondente de 1950 validada, foram conferidos os [recortes de Jr 1–10](../conferencias/original/jeremias/), páginas físicas 25–113, impressas 1–89. A transcrição e a segunda leitura abrangem a prefação e [Jr 1–2](../../edicoes/figueiredo-original/jeremias/), com a data marginal, os sumários e os rodapés.
+A [prefação](../../edicoes/figueiredo-original/jeremias/introducao.pdf) ocupa as páginas 21–24 do [tomo XIV](../../material/biblia-figueiredo-original/at-14.pdf). Os [52 recortes](../conferencias/original/jeremias/) cobrem as páginas físicas 25–401, impressas 1–377. Na página 402 começa Lamentações.
+
+Foram corrigidos os limites de Jr 2, 7, 8, 10, 11, 18, 20, 21, 26, 28, 31, 34–43, 46, 48 e 52. O recorte de [Jr 21](../conferencias/original/jeremias/21.json) tinha apenas os vv. 11–14. A [página 392](../../edicoes/figueiredo-original/jeremias/52.pdf#page=1) reúne a conclusão de Jr 51,64 e a nota (r), o título de Jr 52 com a chamada (a), a data à margem e o começo do v. 1.
+
+A transcrição e a segunda leitura abrangem a prefação e [Jr 1–4](../../edicoes/figueiredo-original/jeremias/), incluindo sumários, notas e anotações marginais. O trecho «E vio a prevaricadora Judá sua irmã» abre o v. 8 de Jr 3 na original e termina o v. 7 em 1950.
 
 | Capítulo | Páginas do PDF | Versículos | Notas impressas |
 | --- | --- | ---: | ---: |
 | [Jr 1](../conferencias/original/jeremias/1.json) | 25–32 | 19 | 13 |
 | [Jr 2](../conferencias/original/jeremias/2.json) | 32–43 | 37 | 20 |
-| **Total** | | **56** | **33** |
+| [Jr 3](../conferencias/original/jeremias/3.json) | 43–52 | 25 | 17 |
+| [Jr 4](../conferencias/original/jeremias/4.json) | 53–62 | 31 | 21 |
+| **Total** | | **112** | **71** |
 
-O PDF de Jr 2 agora inclui a página 43, que completa o versículo 37. Jr 7 termina na 89. Jr 8 recuperou as páginas 89–90, com o sumário, o início do texto e a nota (a). Jr 10 termina na 113. As páginas 90 e 114 pertencem integralmente a Jr 8 e Jr 11, respectivamente.
+As 50 fotografias documentam 61 propostas de leitura entre colchetes. Cada cartão identifica as linhas afetadas e as fontes consultadas.
 
-Doze letras têm propostas de leitura entre colchetes e fotografias. Ver [nota (f) de Jr 1,5](original-jeremias-1-5-nota-f.md), [nota (l) de Jr 1,10](original-jeremias-1-10-nota-l.md), [Jr 2,35 e 37](original-jeremias-2-35-37.md) e [rodapés de Jr 2](original-jeremias-2-notas.md).
+- [Nota (f) de Jr 1,5](original-jeremias-1-5-nota-f.md) e [nota (l) de Jr 1,10](original-jeremias-1-10-nota-l.md).
+- [Jr 2,35 e 37](original-jeremias-2-35-37.md) e [rodapés de Jr 2](original-jeremias-2-notas.md).
+- [Jr 3](original-jeremias-3-letras.md).
+- [Jr 4](original-jeremias-4-letras.md).
 
 ## Verificação
 
-As fichas de OCR abrangem os 52 capítulos de 1950 e os dois primeiros da original. Na leitura e na comparação, foram conferidos os sumários, os versículos e as 325 chamadas impressas. As 26 chamadas editoriais abrem a fotografia, a explicação e a referência da respectiva leitura. As duas falhas de Jr 42,10 estão na mesma linha e compartilham uma fotografia.
+As fichas de OCR abrangem os 52 capítulos de 1950 e Jr 1–4 da original. Na leitura e na comparação foram conferidos os sumários, os versículos, os 71 rodapés impressos da original e os 292 de 1950. As chamadas editoriais abrem a fotografia e a explicação da respectiva leitura.
 
 ## Continuação
 
-- Na original, transcrever Jr 3–52. Antes de preparar cada recorte a partir de Jr 11, validar a base com `python scripts/conferencia.py ocr 1950 jeremias N`. Conferir o recorte da própria edição antes de cotejar o texto.
-- Validar os capítulos com `python scripts/conferir_ocr.py 1950 jeremias` e `python scripts/conferir_ocr.py original jeremias`. Conferir as chamadas, os rodapés e as fotos na leitura e na comparação, como nos capítulos já publicados.
+- Transcrever e cotejar Jr 5–52 na original, com duas leituras das páginas de cada capítulo. Validar a base de 1950 e a ficha do recorte da original antes do cotejo.
+- Validar os JSONs e as fichas. Conferir as chamadas, os rodapés e as fotos na leitura e na comparação.
 
 [Rotina editorial](../../AGENTS.md) · [Ficha de conferência](../conferencias/README.md)
