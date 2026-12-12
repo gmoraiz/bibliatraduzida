@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-15.pdf",
+      "paginas": [
+        190,
+        201
+      ],
+      "sha256": "69400d3fe97fd5ceef7414bef62a2692af804c355104a5bbb6c3a91ed5323f2c"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "E Foi-me dirigida a palavra"
+  },
+  "ultimo": {
+    "versiculo": 49,
+    "trecho": "que eu sou o Senhor Deos."
+  },
+  "recorte_sha256": "0af25d68fc177ed5763b0f0fd223e408792218a9918d3b95d10380d075244582",
+  "observacao": "Tomo XV, páginas impressas 164–175. Recorte corrigido após comparar todas as páginas com o volume. A página física 201 também pertence a Ez 24. As quatro chamadas do v. 4 estão nas páginas físicas 190 e 191. A nota (b) termina na 191 e a (f) na 194. Na 192 o v. 10 traz «e se fizerão mulheres fermosas». Na 194 o v. 20 traz «libinoso», «destillação» e «distillação». A página 201 encerra o v. 47 e traz os vv. 48–49 e a nota (p). As fotografias documentam as falhas na impressão ou digitalização. Leituras conjecturais com as letras entre colchetes em «tend[o]» no v. 11 (p. física 192), «[f]azem» no v. 34, nota (l) (p. física 197).",
+  "ocr_sha256": "975943aa5d3c9b8d6599253a8bcdb1d62a5eb7ad427562273ded5ae80f7e9940"
+}

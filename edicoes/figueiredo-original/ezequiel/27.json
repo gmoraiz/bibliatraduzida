@@ -1,0 +1,196 @@
+{
+  "num": 27,
+  "sumario": "<em>Cantico Lugubre sobre a ruina de Tyro. Descripção da sua belleza, da sua força, das suas riquezas, do seu Commercio. A sua cahida encherá de assombro a todos os Póvos maritimos.</em>",
+  "versiculos": [
+    {
+      "n": 1,
+      "texto": "E Foi-me dirigida a palavra do Senhor, a qual dizia:"
+    },
+    {
+      "n": 2,
+      "texto": "Tu pois, filho do homem, faze huma Lamentação sobre Tyro:"
+    },
+    {
+      "n": 3,
+      "texto": "E dirás á mesma Tyro, que habita na entrada do mar, a este emporio do commercio dos Póvos de tantas Ilhas: Isto diz o Senhor Deos: O’ Tyro, tu disseste: Eu sou d’huma fermosura perfeita,"
+    },
+    {
+      "n": 4,
+      "texto": "e situada no coração do mar. Os teus vizinhos, que te edificárão, completárão a tua fermosura:"
+    },
+    {
+      "n": 5,
+      "texto": "<sup data-nota=\"fn27_a\"><em>(a)</em></sup> de faia de Sanir te fabricárão com todas as cobertas dos teus vasos do mar: elles tomárão hum cedro do Libano para te fazer hum mastro."
+    },
+    {
+      "n": 6,
+      "texto": "Elles applainárão os carvalhos de Basan para os teus remos: e de marfim da India te fizerão os teus bancos, e de madeiras das Ilhas d’Italia as tuas camaras de poppa."
+    },
+    {
+      "n": 7,
+      "texto": "O fino linho do Egypto tecido em bordadura te compoz a véla para se pôr no mastro: o jacintho, e a purpura <sup data-nota=\"fn27_b\"><em>(b)</em></sup> das Ilhas de Elisa fizerão o teu pavilhão."
+    },
+    {
+      "n": 8,
+      "texto": "Os habitantes de Sidonia <sup data-nota=\"fn27_c\"><em>(c)</em></sup>, e de Arada forão os teus remeiros: os teus Sabios, ó Tyro, forão os teus pilotos."
+    },
+    {
+      "n": 9,
+      "texto": "<sup data-nota=\"fn27_d\"><em>(d)</em></sup> Os velhos de Gebal, e os mais habeis d’entrelles, dérão os seus marinheiros, para te servirem em toda a equipagem dos teus baixeis: todos os navios do mar, e os seus marinheiros estiverão entre o Povo da tua negociação."
+    },
+    {
+      "n": 10,
+      "texto": "Os Persas, e os da Lydia, e os da Libya erão as tuas gentes de guerra no teu exercito: elles suspendêrão em ti os seus escudos, e capacetes para te servirem de ornamento."
+    },
+    {
+      "n": 11,
+      "texto": "Os filhos de Arada com o teu exercito estavão sobre as tuas muralhas em circuito: e até os Pygmeos que estavãon as tuas torres, pendurárão as suas aljavas á roda dos teus muros: elles completárão a tua fermosura."
+    },
+    {
+      "n": 12,
+      "texto": "<sup data-nota=\"fn27_e\"><em>(e)</em></sup> Os Carthagineses, que traficavão comtigo, trazendo-te toda a casta de riquezas, enchêrão os teus Mercados de prata, de ferro, de estanho, e de chumbo."
+    },
+    {
+      "n": 13,
+      "texto": "<sup data-nota=\"fn27_f\"><em>(f)</em></sup> A Grecia, Thubal, e Mosoch tambem estes sustentavão o teu commercio: trouxerão ao teu Povo escravos, e vasos de metal."
+    },
+    {
+      "n": 14,
+      "texto": "<sup data-nota=\"fn27_g\"><em>(g)</em></sup> Da casa de Thogorma trouxerão á tua Praça cavallos, e cavalleiros, e machos."
+    },
+    {
+      "n": 15,
+      "texto": "<sup data-nota=\"fn27_h\"><em>(h)</em></sup> Os filhos de Dedan negociárão comtigo: o Commercio das tuas manufacturas se extendeo a muitas Ilhas: elles em troca das tuas mercadorias te derão dentes de marfim, e de páo ebano."
+    },
+    {
+      "n": 16,
+      "texto": "Os Syros se mettêrão no teu trafico por causa da multidão das tuas obras, expozerão á venda nos teus Mercados pérolas, e purpura, e estofos bordados de pequenos escudos, e linhos finos, e sedas, e toda a casta de mercadorias preciosas."
+    },
+    {
+      "n": 17,
+      "texto": "Os Póvos de Judá, e da terra d’Israel forão os mesmos, que commerciárão comtigo no melhor trigo, elles pozerão de venda nas tuas Feiras o balsamo, e o mel, e o azeite, e a resina."
+    },
+    {
+      "n": 18,
+      "texto": "O de Damasco traficava comtigo pela abundante variedade dos teus generos, pela multidão de varias riquezas, em vinho generoso, em lans da mais alva côr."
+    },
+    {
+      "n": 19,
+      "texto": "Os da Tribu de Dan, e os da Grecia, e os de Mosel, expozerão á venda nos teus Mercados obras de ferro polido: a myrrha destillada, e a cana aromatica entravão no teu Commercio."
+    },
+    {
+      "n": 20,
+      "texto": "Os de Dedan traficavão comtigo <sup data-nota=\"fn27_i\"><em>(i)</em></sup> pelos teus magnificos tapetes para assento."
+    },
+    {
+      "n": 21,
+      "texto": "A Arabia, e todos os Principes de Cedar, estavão tambem mettidos na dependencia do teu Commercio: com cordeiros, e carneiros, e cabritos vinhão a ti para commerciar comtigo."
+    },
+    {
+      "n": 22,
+      "texto": "Os vendedores de Saba e de Reema commerciavão tambem comtigo: com todos os mais subidos aromas, e pedras preciosas, e ouro, que expozerão á venda nos teus Mercados."
+    },
+    {
+      "n": 23,
+      "texto": "<sup data-nota=\"fn27_l\"><em>(l)</em></sup> Haran, e Quéne, e Eden entravão igualmente no teu negocio: Sabá, Assur, e Quelmad vinhão vender-te as suas mercadorias."
+    },
+    {
+      "n": 24,
+      "texto": "Elles tinhão comtigo hum trafico de diversos generos, trazendo-te fardos de jacintho, e de bordados de varias côres, e de ricas preciosidades, que vinhão embrulhadas, e atadas com cordas: tambem ajuntavão a isto madeira de cedro para negociar comtigo."
+    },
+    {
+      "n": 25,
+      "texto": "Os teus vasos fazião o teu Commercio principal: e tu foste cheia de bens, e elevada á mais sublime gloria no coração do mar."
+    },
+    {
+      "n": 26,
+      "texto": "Os teus remeiros te conduzírão sobre grandes aguas: o vento do Meiodia te quebrou no coração do mar."
+    },
+    {
+      "n": 27,
+      "texto": "As tuas riquezas, e os teus thesouros, e a tua equipagem tão grande, os teus marinheiros, e os teus pilotos, <sup data-nota=\"fn27_m\"><em>(m)</em></sup> que dispunhão de tudo o que servia á tua grandeza, e que governavão a tua tripolação: tambem as tuas gentes de guerra, que pelejavão por ti, com toda a multidão do Povo, que estava no meio de ti: cahiráõ todos juntos no fundo do mar no dia da tua ruina."
+    },
+    {
+      "n": 28,
+      "texto": "Ao estrondo da gritaria dos teus Pilotos se turbaráõ as frotas."
+    },
+    {
+      "n": 29,
+      "texto": "E todos os que tinhão o remo desceráõ dos seus vasos: os marinheiros, e todos os pilotos do mar pararáõ em terra:"
+    },
+    {
+      "n": 30,
+      "texto": "e farão sobre ti hum grande pranto em altas vozes, e gritaráõ com amargura: e deitaráõ pó sobre as suas cabeças, e se cobriráõ de cinza."
+    },
+    {
+      "n": 31,
+      "texto": "E se raparáõ por tua causa os cabellos, e se vestiráõ de cilicios: e na amargura do seu coração elles derramaráõ lagrimas sobre ti, com hum pranto amargosissimo."
+    },
+    {
+      "n": 32,
+      "texto": "E farão sobre ti lugubres canticos, e choraráõ a tua desgraça, dizendo: Que Cidade ha como Tyro, que emudeceo no meio do mar?"
+    },
+    {
+      "n": 33,
+      "texto": "Tu, ó Tyro, que pela exportação das tuas mercancias por mar encheste de bens a tantos Póvos: pela multidão das tuas riquezas, e das tuas Nações enriqueceste os Reis da terra."
+    },
+    {
+      "n": 34,
+      "texto": "Agora foste tu quebrada pelo mar, as tuas riquezas estão no fundo das suas aguas, e essa tua multidão de gente, que vivia no meio de ti, toda pereceo."
+    },
+    {
+      "n": 35,
+      "texto": "Todos os habitantes das Ilhas estão a teu respeito cheios de espanto: e todos os seus Reis feridos desta tempestade mudárão de rosto."
+    },
+    {
+      "n": 36,
+      "texto": "Os Negociantes de todos os Póvos te dérão muitas vaias: tu foste reduzida a nada, e tu não serás jámais restabelecida."
+    }
+  ],
+  "notas": {
+    "fn27_a": {
+      "rotulo": "(a)",
+      "texto": "<em>De faia de Sanir.</em> <em>Sanir</em> he aquelle monte a que os Hebreos chamão <em>Hermon</em> (Deuteron. III. 9.) situado ao Oriente do Jordão nos confins da Syria, da mesma sorte que o Libano ao Occidente. O ESCOLIASTE DE DECARRIERES."
+    },
+    "fn27_b": {
+      "rotulo": "(b)",
+      "texto": "<em>Das Ilhas de Elisa.</em> De Elisa no Peloponneso. O MESMO."
+    },
+    "fn27_c": {
+      "rotulo": "(c)",
+      "texto": "<em>E de Arada.</em> He huma Cidade célebre nas Costas da Fenicia. O MESMO."
+    },
+    "fn27_d": {
+      "rotulo": "(d)",
+      "texto": "<em>Os velhos de Gebal.</em> He outra Cidade da Fenicia, chamada por outro nome <em>Biblos.</em> O MESMO."
+    },
+    "fn27_e": {
+      "rotulo": "(e)",
+      "texto": "<em>Os Carthagineses, &c.</em> O Hebreo diz: <em>Tharsis era á tua negociação.</em> E Calmet pretende; que <em>Tharsis</em> seja <em>Tarso</em>, Cidade celeberrima da Cilicia. PEREIRA."
+    },
+    "fn27_f": {
+      "rotulo": "(f)",
+      "texto": "<em>A Grecia, Thubal, e Mosoch.</em> Por Grecia entende S. Jeronymo a Jonia, em Hebraico <em>Iavan</em>: por <em>Thubal</em> os Iberos Orientaes, ou os Occidentaes d’Espanha: por <em>Mosoch</em> os Cappadocios. PEREIRA."
+    },
+    "fn27_g": {
+      "rotulo": "(g)",
+      "texto": "<em>Da casa de Thogorma.</em> Calmet crê que <em>Thogorma</em> he a Sarmacia: de Carrieres tem a <em>Thogorma</em> por huma Cidade da Frygia. PEREIRA."
+    },
+    "fn27_h": {
+      "rotulo": "(h)",
+      "texto": "<em>Os filhos de Dedan.</em> Os Setenta vertendo aqui os <em>Rhodios</em> parece que lião no Hebreo <em>Redan</em>, em lugar de <em>Dedan.</em> Por outra parte do Livro do Genesis consta que houve hum homem chamado Dedan, que era filho de Jecsan, e neto d’Abrahão e de Cetura, que se estabeleceo na Arabia. Gen. XXV. 3. Bochart conjectura, que em lugar de <em>Dedan</em> se deve aqui ler <em>Dadan</em>, que he outro homem, que segundo o mesmo Livro do Genesis foi filho de Regma, e neto de Cus. Gen. X. 7. E os descendentes deste põe elle na Enseada da Persia. PEREIRA."
+    },
+    "fn27_i": {
+      "rotulo": "(i)",
+      "texto": "<em>Pelos teus magnificos tapetes para assento.</em> Assim a Vulgata, <em>in tapetibus ad sedendum.</em> Mas o Hebreo tem: <em>Dedan est mercator tuus pro magnificis indumentis ad equitandum</em>: os de Dedan te compravão os teus magnificos chaireis para os cavallos: e assim traduzirão aqui não só Le Gros, que segue os Originaes, mas tambem Saci e de Carrieres, que se costumão acostar á Vulgata. PEREIRA."
+    },
+    "fn27_l": {
+      "rotulo": "(l)",
+      "texto": "<em>Haran, e Quéne, e Eden.</em> <em>Haran</em> ou Carras, Cidade da Mesopotamia: Quéne ou Calanna, segundo alguns Ctesifonte sobre o Tigre: Eden, Provincia onde estava situado o Paraiso terreal. PEREIRA."
+    },
+    "fn27_m": {
+      "rotulo": "(m)",
+      "texto": "<em>Que dispunhão de tudo o que servia á tua grandeza.</em> Ou, <em>que tinhão mão nas tuas alfaias</em>, isto he, como diz o Caldeo, <em>que davão providencia ao que te era necessario.</em> Mas o Hebreo traz: <em>os que reparavão as tuas fendas</em>, ou rombos: os teus calafates. PEREIRA."
+    }
+  }
+}

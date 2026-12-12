@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-15.pdf",
+      "paginas": [
+        284,
+        293
+      ],
+      "sha256": "69400d3fe97fd5ceef7414bef62a2692af804c355104a5bbb6c3a91ed5323f2c"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "TU porém, filho do homem"
+  },
+  "ultimo": {
+    "versiculo": 38,
+    "trecho": "eu sou o Senhor."
+  },
+  "recorte_sha256": "d5ec23c8996858218779800bda409ada67dbdd075b94fbd05d6323ac003c8a6a",
+  "observacao": "Tomo XV, páginas impressas 258–267. Recorte corrigido após comparar todas as páginas com o volume. A página física 293 também pertence a Ez 37. As notas (a), (b), (e) e (h) terminam nas pp. físicas 285, 286, 288 e 290. A chamada (c) abre a p. 286. O v. 26 passa da 290 para a 291 em «coração de pedra». A p. 293 contém o fim do v. 38 antes do título de Ez 37. As fotografias documentam as falhas na impressão ou digitalização. Leituras conjecturais com as letras entre colchetes em «f[o]rão» no v. 4 (p. física 285), «red[o]r» no v. 4 (p. física 285), «appropriá[r]ão» no v. 5 (p. física 285), «ju[r]ei» no v. 7, nota (c) (p. física 286), «sig[n]ificação» no v. 7, nota (c) (p. física 286), «Ver[s]ões» no v. 7, nota (c) (p. física 286), «[s]e não ouça» no v. 15 (p. física 287), «cumprimen[t]o» no v. 26, nota (i) (p. física 290), «Med[i]ador» no v. 26, nota (i) (p. física 290), «Agost[i]nho» no v. 26, nota (i) (p. física 290).",
+  "ocr_sha256": "a5113920ac22ab728255d61ad00b22950138d21e4c2bd61358177cdca58d6c71"
+}

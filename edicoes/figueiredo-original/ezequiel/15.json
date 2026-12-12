@@ -1,0 +1,66 @@
+{
+  "num": 15,
+  "sumario": "<em>Profecia contra os habitantes de Jerusalem comparados ao páo da vide, que não he bom senão para queimar.</em>",
+  "versiculos": [
+    {
+      "n": 1,
+      "texto": "E Foi-me dirigida a palavra do Senhor, a qual dizia:"
+    },
+    {
+      "n": 2,
+      "texto": "Filho do homem, <sup data-nota=\"fn15_a\"><em>(a)</em></sup> que se ha de fazer do páo da vide, com preferencia a todas as arvores dos bosques, que ha entre as arvores das selvas?"
+    },
+    {
+      "n": 3,
+      "texto": "Acaso tomar-se-ha della hum páo, que sirva para se fazer alguma obra, ou fabricar-se-ha della huma estaca, para que se lhe pendure algum traste?"
+    },
+    {
+      "n": 4,
+      "texto": "Eis-ahi foi lançado no fogo, para lhe servir de pasto: ambas as suas extremidades consumio a chamma, e o meio delle se reduzio em cinza: acaso prestará elle para alguma obra?"
+    },
+    {
+      "n": 5,
+      "texto": "Ainda mesmo quando estava inteiro, não servia elle para obra alguma: quanto mais depois que o fogo o devorar, e queimar, nenhuma casta d’obra se fará delle?"
+    },
+    {
+      "n": 6,
+      "texto": "Por cuja causa isto diz o Senhor Deos: Bem como entre as arvores das selvas, he o páo da vide aquelle, que eu particularmente destinei para ser consumido pelo fogo, assim entregarei eu os habitadores de Jerusalem."
+    },
+    {
+      "n": 7,
+      "texto": "<sup data-nota=\"fn15_b\"><em>(b)</em></sup> E encararei bem nelles: sahirão d’hum fogo, e outro fogo os consumirá: e vós sabereis que eu sou o Senhor, depois que eu tiver encarado nelles,"
+    },
+    {
+      "n": 8,
+      "texto": "e tiver tornado a sua terra inaccessivel, e desolada: <sup data-nota=\"fn15_c\"><em>(c)</em></sup> por elles terem sido prevaricadores, diz o Senhor Deos."
+    }
+  ],
+  "notas": {
+    "fn15_a": {
+      "rotulo": "(a)",
+      "texto": "<em>Que se ha de fazer do pá[o] da vide, &c.</em> A comparação de Jerusalem a huma vinha, não sómente se acha em Ezequiel, mas tambem em Isaias, em Jeremias, e noutros Profetas. A vinha se dá fruto, não ha cousa mais preciosa: se o não dá, não serve senão para se lançar no fogo. Assim succederá a Jerusalem peccadora, se não fizer frutos dignos de penitencia. S. JERONYMO.",
+      "correcoes": [
+        {
+          "sugestao": "o",
+          "imagem": "/edicoes/figueiredo-original/ezequiel/15-nota-a.png",
+          "descricao": "A letra que fecha a palavra no lema da nota está aberta à direita.",
+          "local": "Figueiredo, original, tomo XV, p. 95, Ez 15,2, nota (a).",
+          "explicacao": "O sumário e os vv. 2 e 3 da mesma página trazem «páo». Esse paralelo permite sugerir o.",
+          "fonte": {
+            "titulo": "Figueiredo, tomo XV, p. 95, Ez 15",
+            "url": "/edicoes/figueiredo-original/ezequiel/15.pdf#page=1"
+          },
+          "pdf": "/edicoes/figueiredo-original/ezequiel/15.pdf#page=1"
+        }
+      ]
+    },
+    "fn15_b": {
+      "rotulo": "(b)",
+      "texto": "<em>E encararei bem nelles.</em> Isto he, olhallos-hei irado para os castigar. PEREIRA."
+    },
+    "fn15_c": {
+      "rotulo": "(c)",
+      "texto": "<em>Por elles terem sido prevaricadores.</em> Menos he ser peccador que ser prevaricador. Porque huma cousa he desprezar o que ignoras, outra desprezar o que já adoraste. O primeiro verifica-se do Povo Gentilico, o segundo do Povo Judaico. S. JERONYMO."
+    }
+  }
+}

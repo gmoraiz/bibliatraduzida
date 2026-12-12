@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-15.pdf",
+      "paginas": [
+        142,
+        150
+      ],
+      "sha256": "69400d3fe97fd5ceef7414bef62a2692af804c355104a5bbb6c3a91ed5323f2c"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "E Foi-me dirigida a palavra"
+  },
+  "ultimo": {
+    "versiculo": 24,
+    "trecho": "Eu o Senhor o disse, e o fiz."
+  },
+  "recorte_sha256": "3b49c0d3d2660cc7f0e53a31cac99b5d1b649cf47f8e1b74d45c8edf71310756",
+  "observacao": "Tomo XV, páginas impressas 116–124. Recorte corrigido após comparar todas as páginas com o volume. A página física 142 também pertence a Ez 16. A página física 150 também pertence a Ez 18. Os vv. 3, 4 e 5 têm duas, três e duas chamadas, respectivamente. As notas (a), (d), (m) e (p) continuam nas pp. físicas 143, 144, 148 e 150. Mantidas as formas «Affies» na nota (a), «messageiros» no v. 15 e a separação de «Rei no espiritual» na nota (o). As fotografias documentam as falhas na impressão ou digitalização. Leituras conjecturais com as letras entre colchetes em «leva[d]o» no v. 4, nota (c) (p. física 143).",
+  "ocr_sha256": "789ffd6fdfe4ac75a7a52b4916aa9ec6f4e8f9ad5869a1a9f71e121d020d432d"
+}

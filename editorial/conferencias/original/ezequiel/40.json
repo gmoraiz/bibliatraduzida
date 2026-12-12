@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-15.pdf",
+      "paginas": [
+        318,
+        332
+      ],
+      "sha256": "69400d3fe97fd5ceef7414bef62a2692af804c355104a5bbb6c3a91ed5323f2c"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "(a) NO anno vinte e sinco"
+  },
+  "ultimo": {
+    "versiculo": 49,
+    "trecho": "huma d’huma parte, e outra da outra."
+  },
+  "recorte_sha256": "e3997f95f75f615a2ae682a31987732bffd60e496193f303fe73ea630765ee02",
+  "observacao": "Tomo XV, páginas impressas 292–306. Recorte corrigido após comparar todas as páginas com o volume. A página física 318 também pertence a Ez 39. A página física 332 também pertence a Ez 41. A chamada (a) vem antes de «NO» e há três chamadas no v. 3. A nota (f) do v. 4 se estende das pp. 294 a 296. O v. 16 começa na 298 e prossegue na 299, que traz a nota (m) sobre os gazofylacios. Os vv. 48 e 49 terminam na p. 306 antes de Ez 41. As fotografias documentam as falhas na impressão ou digitalização. Leituras conjecturais com as letras entre colchetes em «U[s]ser» no v. 1, nota (a) (p. física 318), «t[o]dos» no v. 4, nota (f) (p. física 321), «v[at]em» no v. 4, nota (f) (p. física 321), «traz[e]m» no v. 6, nota (h) (p. física 323), «[d]uas» no v. 6, nota (h) (p. física 323), «tam[b]em» no v. 6, nota (h) (p. física 323), «H[e]breo» no v. 6, nota (h) (p. física 323), «v[a]sos» no v. 42, nota (o) (p. física 330).",
+  "ocr_sha256": "65dd2bf07571e9b8a94d5abaac7abb50eb2fbd9436f84a474ee23d9b0696604f"
+}

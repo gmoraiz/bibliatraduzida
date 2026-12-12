@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-15.pdf",
+      "paginas": [
+        160,
+        173
+      ],
+      "sha256": "69400d3fe97fd5ceef7414bef62a2692af804c355104a5bbb6c3a91ed5323f2c"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "E Aconteceo no anno setimo"
+  },
+  "ultimo": {
+    "versiculo": 49,
+    "trecho": "senão por parabolas?"
+  },
+  "recorte_sha256": "1903acc745813329d880b34423967819ce00e7a2f3a19282510c3859e1cd8e1e",
+  "observacao": "Tomo XV, páginas impressas 134–147. Recorte corrigido após comparar todas as páginas com o volume. A página física 160 também pertence a Ez 19. A nota (a) continua na página física 163. A de Pereira no v. 25 atravessa a passagem das pp. 166–167. O v. 37 traz a chamada (h) na 170. No v. 47 lê-se «Meio dia» e no rodapé «Meiodia». As fotografias documentam as falhas na impressão ou digitalização. Leituras conjecturais com as letras entre colchetes em «interpretaçõ[e]s» no v. 25, nota (d) (p. física 166), «gr[a]ça» no v. 25, nota (d) (p. física 166), «Carrier[e]s» no v. 25, nota (d) (p. física 167), «precei[t]os» no v. 25, nota (d) (p. física 167), «[s]ão mais» no v. 25, nota (d) (p. física 167), «p[e]rmittindo» no v. 25, nota (d) (p. física 167), «q[ua]ndo» no v. 39, nota (i) (p. física 170), «Aposto[l]os» no v. 39, nota (i) (p. física 170).",
+  "ocr_sha256": "fc181752dbb67300cb930059ae8827eddcded133d10531aa29152205ca179247"
+}

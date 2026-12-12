@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-15.pdf",
+      "paginas": [
+        372,
+        378
+      ],
+      "sha256": "69400d3fe97fd5ceef7414bef62a2692af804c355104a5bbb6c3a91ed5323f2c"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "DEpois elle me fez tornar"
+  },
+  "ultimo": {
+    "versiculo": 23,
+    "trecho": "o seu quinhão, diz o Senhor Deos."
+  },
+  "recorte_sha256": "e5cb5273c71fd6dae9f45e60ae66436753ffedc22791df10d260384a1077b005",
+  "observacao": "Tomo XV, páginas impressas 346–352. Recorte corrigido após comparar todas as páginas com o volume. A página física 372 também pertence a Ez 46. O v. 1 e a nota (a) continuam na p. 347. O v. 8 tem duas chamadas distintas. A nota (d) e o v. 13 atravessam a passagem da p. 349 à 350. A nota (e), chamada antes de «E dividireis» no v. 21, só termina depois do v. 23 na p. 352, na referência à Regra IX. As fotografias documentam as falhas na impressão ou digitalização. Leituras conjecturais com as letras entre colchetes em «effu[s]ão» no v. 1, nota (a) (p. física 372), «Ci[d]adão» no v. 21, nota (e) (p. física 378), «cap[a]z» no v. 21, nota (e) (p. física 378), «Aut[h]or» no v. 21, nota (e) (p. física 378), «d[a]s» no v. 21, nota (e) (p. física 378).",
+  "ocr_sha256": "4062ed52d57fff17fccb384e1918916c3059d249094fb70459742aed22538a89"
+}

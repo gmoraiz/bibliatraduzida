@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-15.pdf",
+      "paginas": [
+        228,
+        235
+      ],
+      "sha256": "69400d3fe97fd5ceef7414bef62a2692af804c355104a5bbb6c3a91ed5323f2c"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "E Foi-me dirigida a palavra"
+  },
+  "ultimo": {
+    "versiculo": 26,
+    "trecho": "eu sou o Senhor Deos delles."
+  },
+  "recorte_sha256": "0f73369f3512e6816c2a5433b1fe3ae5234f5e447ab10d03b8c08149549ad4ac",
+  "observacao": "Tomo XV, páginas impressas 202–209. Recorte corrigido após comparar todas as páginas com o volume. A nota (b) começa na p. física 228 e termina na 229. «Os Santo Padres» na nota (d). Três chamadas no v. 13, com «berillo» dividido entre as pp. 231 e 232. As notas (i) e (m) continuam respectivamente nas pp. 234 e 235. A mancha na p. 233 atravessa também o v. 18, ainda legível em ampliação. As fotografias documentam as falhas na impressão ou digitalização. Leituras conjecturais com as letras entre colchetes em «Ac[a]so» no v. 3, nota (b) (p. física 229), «[t]e lancei» no v. 17 (p. física 233), «[t]e exp» no v. 17 (p. física 233), «exp[o]z» no v. 17 (p. física 233).",
+  "ocr_sha256": "8c1375afb8257b57f44b395bf98eb01713f52d0caae17966f279f46d4ef0d287"
+}

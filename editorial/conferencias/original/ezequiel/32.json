@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-15.pdf",
+      "paginas": [
+        254,
+        262
+      ],
+      "sha256": "69400d3fe97fd5ceef7414bef62a2692af804c355104a5bbb6c3a91ed5323f2c"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "E Aconteceo que, no anno duodecimo"
+  },
+  "ultimo": {
+    "versiculo": 32,
+    "trecho": "e todo o seu Povo, diz o Senhor Deos."
+  },
+  "recorte_sha256": "2e137aeaebd26668f9256390bc1cc3078f05a5cf071521f9afc03ce1e18d1287",
+  "observacao": "Tomo XV, páginas impressas 228–236. Recorte corrigido após comparar todas as páginas com o volume. A página física 254 também pertence a Ez 31. A chamada (a) abre a p. física 255 na continuação do v. 3. A nota (b) passa à 256, com «alguns Edições Latinas». «Turba multa» no v. 23. A nota (h) do v. 25 comenta o singular e o plural e menciona o próprio v. 25. Duas chamadas distintas no v. 27. As fotografias documentam as falhas na impressão ou digitalização. Leituras conjecturais com as letras entre colchetes em «Egyp[t]o» no v. 21, nota (d) (p. física 258), «Sepul[c]hra» no v. 25, nota (h) (p. física 260), «gigan[t]es» no v. 27, nota (i) (p. física 261), «fo[r]tes» no v. 27, nota (i) (p. física 261).",
+  "ocr_sha256": "a1bcec5193c51407ae9ed82927a19cce74e7cc351629f8c8e38480dbb0d2fa48"
+}

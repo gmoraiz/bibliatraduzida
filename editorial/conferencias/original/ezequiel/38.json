@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-15.pdf",
+      "paginas": [
+        302,
+        311
+      ],
+      "sha256": "69400d3fe97fd5ceef7414bef62a2692af804c355104a5bbb6c3a91ed5323f2c"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "E Foi-me dirigida a palavra"
+  },
+  "ultimo": {
+    "versiculo": 23,
+    "trecho": "eu sou o Senhor."
+  },
+  "recorte_sha256": "e3a29d64aa1a551561a37bb5633e39efdafac17f25261a975ee5b1cfd48e3226",
+  "observacao": "Tomo XV, páginas impressas 276–285. Recorte corrigido após comparar todas as páginas com o volume. A página física 302 também pertence a Ez 37. O v. 2 percorre as quatro páginas impressas 276–279, com duas chamadas. A nota (a) termina na 279 e a (b) continua na 280. Na nota (c), a p. 281 traz «Og» duas vezes. Na nota (d), a palavra «Salmo» se divide entre as pp. 282 e 283. As fotografias documentam as falhas na impressão ou digitalização. Leituras conjecturais com as letras entre colchetes em «exerci[t]o» no v. 2, nota (a) (p. física 305), «Ros[c]h» no v. 2, nota (b) (p. física 306), «s[a]lutem» no v. 12, nota (d) (p. física 309), «m[e]dio» no v. 12, nota (d) (p. física 309).",
+  "ocr_sha256": "50526541c3f5f01b0ce22bebe79e03f307e360bd47bc8fce28b8fa9ce96b9270"
+}

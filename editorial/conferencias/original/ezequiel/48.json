@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-15.pdf",
+      "paginas": [
+        379,
+        387
+      ],
+      "sha256": "69400d3fe97fd5ceef7414bef62a2692af804c355104a5bbb6c3a91ed5323f2c"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "(a) E Estes são os nomes"
+  },
+  "ultimo": {
+    "versiculo": 35,
+    "trecho": "o Senhor nella mesma."
+  },
+  "recorte_sha256": "9069977e5679502ab1f149cd5d0457b36b8b1216340d69bec19c10a7895d1e49",
+  "observacao": "Tomo XV, páginas impressas 353–361. Recorte corrigido após comparar todas as páginas com o volume. A chamada (a) vem antes da capitular e do segundo E em «E Estes». Conservaram-se «Sententrional» no v. 16 e «Meiodio» no v. 33. O cabeçalho da p. 357 diz «Capitulo XLVII», mas os vv. 16–20 seguem a sequência do XLVIII. O v. 35 termina na p. 361 com «nella», e o lema da nota (b) traz «nélla». A nota de Pereira fica abaixo de «Fim do Livro de Ezequiel» e completa o comentário a «o Senhor nella mesma». As páginas físicas 388–394 não trazem continuação. As fotografias documentam as falhas na impressão ou digitalização. Leituras conjecturais com as letras entre colchetes em «C[a]pitulo» no v. 1, nota (a) (p. física 379), «poss[u]m» no v. 1, nota (a) (p. física 379).",
+  "ocr_sha256": "83b49506b4bc15a1d22a429537fabd7f28f47c0d52db591e9478054691b65490"
+}

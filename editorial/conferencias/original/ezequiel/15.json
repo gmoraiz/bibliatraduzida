@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-15.pdf",
+      "paginas": [
+        121,
+        123
+      ],
+      "sha256": "69400d3fe97fd5ceef7414bef62a2692af804c355104a5bbb6c3a91ed5323f2c"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "E Foi-me dirigida a palavra"
+  },
+  "ultimo": {
+    "versiculo": 8,
+    "trecho": "sido prevaricadores, diz o Senhor Deos."
+  },
+  "recorte_sha256": "07c41efc449953ef336549ac1da64c5275cf225c3374b0abf3f70215644e0135",
+  "observacao": "Tomo XV, páginas impressas 95–97. Recorte corrigido após comparar todas as páginas com o volume. A página física 121 também pertence a Ez 14. A página física 123 também pertence a Ez 16. O v. 4 continua na p. física 122. A 123 termina o v. 8 e a nota (c) antes do título de Ez 16. As fotografias documentam as falhas na impressão ou digitalização. Leituras conjecturais com as letras entre colchetes em «pá[o]» no v. 2, nota (a) (p. física 121).",
+  "ocr_sha256": "ac7fd75134b6ca7d41e68c5991b7e94daa66f9cc2fd86482fc495659a38ce590"
+}

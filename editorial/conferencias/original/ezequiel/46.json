@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-15.pdf",
+      "paginas": [
+        366,
+        372
+      ],
+      "sha256": "69400d3fe97fd5ceef7414bef62a2692af804c355104a5bbb6c3a91ed5323f2c"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "ISto diz o Senhor Deos"
+  },
+  "ultimo": {
+    "versiculo": 24,
+    "trecho": "destinadas para o Povo."
+  },
+  "recorte_sha256": "0a998446977ffd8dc599885aa095a41536b7d2938952c6d65d1480f54f7c4886",
+  "observacao": "Tomo XV, páginas impressas 340–346. Recorte corrigido após comparar todas as páginas com o volume. A página física 372 também pertence a Ez 47. A nota (b) comenta «todas as manhans». O v. 16 continua na p. 344 com a chamada (c). A p. 345 traz as duas últimas notas, dos vv. 20 e 21. Na p. 346, «se tambem» completa o v. 23, antes do v. 24 e de Ez 47. As fotografias documentam as falhas na impressão ou digitalização. Leituras conjecturais com as letras entre colchetes em «farin[h]a» no v. 5, nota (a) (p. física 367), «Ca[t]a» no v. 14, nota (b) (p. física 369), «vian[d]as» no v. 20, nota (d) (p. física 371), «x[a]gõesinhos» no v. 21, nota (e) (p. física 371).",
+  "ocr_sha256": "ad626cf8c2547b801e2004d9f34673dc22b009d4a0390656dbe5fcea26b14461"
+}

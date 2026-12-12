@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-15.pdf",
+      "paginas": [
+        293,
+        302
+      ],
+      "sha256": "69400d3fe97fd5ceef7414bef62a2692af804c355104a5bbb6c3a91ed5323f2c"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "A Mão do Senhor veio"
+  },
+  "ultimo": {
+    "versiculo": 28,
+    "trecho": "para sempre no meio delles."
+  },
+  "recorte_sha256": "579ed96fc0243482425db827f8cbbea38d6819891b8ff071a7a17e8d50e70932",
+  "observacao": "Tomo XV, páginas impressas 267–276. Recorte corrigido após comparar todas as páginas com o volume. A página física 293 também pertence a Ez 36. A página física 302 também pertence a Ez 38. A nota (b) do v. 1 ocupa quase toda a p. 268. A citação francesa da nota (c) atravessa as pp. 269–270, com «on» na última linha da 269. Mantidas as grafias «Effraim» no v. 16 e «Efraim» no v. 19. O fim da nota (l) ao v. 24 está abaixo do v. 28, antes do título de Ez 38. As fotografias documentam as falhas na impressão ou digitalização. Leituras conjecturais com as letras entre colchetes em «Israeli[t]ici» no v. 1, nota (b) (p. física 294).",
+  "ocr_sha256": "46db002390ecfc27efcd694780e1844828c30409a19c319e20cdeb5348e1d997"
+}

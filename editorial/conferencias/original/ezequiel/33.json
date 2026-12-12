@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-15.pdf",
+      "paginas": [
+        263,
+        272
+      ],
+      "sha256": "69400d3fe97fd5ceef7414bef62a2692af804c355104a5bbb6c3a91ed5323f2c"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "E Foi-me dirigida a palavra"
+  },
+  "ultimo": {
+    "versiculo": 33,
+    "trecho": "houve hum Profeta entre elles."
+  },
+  "recorte_sha256": "786cb8d63609453c39cbb4700ba03e0c4c556d326f9b27f94bbc5a6d9a202de3",
+  "observacao": "Tomo XV, páginas impressas 237–246. Recorte corrigido após comparar todas as páginas com o volume. A nota (c) do v. 11 atravessa as pp. físicas 265–266, com duas passagens em latim. O v. 25 traz três chamadas na p. 269 e termina na 270. O v. 28 e as falhas nas suas linhas foram conferidos dos dois lados da quebra de página. As fotografias documentam as falhas na impressão ou digitalização. Leituras conjecturais com as letras entre colchetes em «ar[b]itrio» no v. 10, nota (b) (p. física 265), «d[i]s» no v. 11, nota (c) (p. física 266), «s[c]imus» no v. 11, nota (c) (p. física 266), «aque[l]le» no v. 11, nota (c) (p. física 266), «dúv[i]da» no v. 11, nota (c) (p. física 266), «fu[t]urum» no v. 11, nota (c) (p. física 266), «q[u]e» no v. 13 (p. física 266), «eff[e]ito» no v. 26, nota (h) (p. física 270), «perece[r]áõ» no v. 27 (p. física 270), «desf[a]lecerá» no v. 28 (p. física 270), «desol[a]dos» no v. 28 (p. física 271).",
+  "ocr_sha256": "999bb5cbe6c675123e506f68d4b90666792cc868d90b9bd917613df3b9fcd8c7"
+}

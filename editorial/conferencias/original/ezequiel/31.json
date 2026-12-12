@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-15.pdf",
+      "paginas": [
+        248,
+        254
+      ],
+      "sha256": "69400d3fe97fd5ceef7414bef62a2692af804c355104a5bbb6c3a91ed5323f2c"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "E Aconteceo no anno undecimo"
+  },
+  "ultimo": {
+    "versiculo": 18,
+    "trecho": "de todo o seu Povo, diz o Senhor Deos."
+  },
+  "recorte_sha256": "83d86320a7b00565fe776fea8c951556af0462fb61cb719072032c962a49fbc9",
+  "observacao": "Tomo XV, páginas impressas 222–228. Recorte corrigido após comparar todas as páginas com o volume. A página física 248 também pertence a Ez 30. A página física 254 também pertence a Ez 32. As notas (a) e (g) trazem «Nabopolassar» e a (c) traz «Nabopolossar». As duas chamadas de Ez 31,17 ficam na p. física 253. O v. 18 termina com «Faraó» partido e a nota (g) com «destruirá» partido entre as pp. 253 e 254. As fotografias documentam as falhas na impressão ou digitalização. Leituras conjecturais com as letras entre colchetes em «Assy[r]ios» no v. 3, nota (a) (p. física 249), «[e]ste Rei» no v. 3, nota (a) (p. física 249), «Pr[i]ncipes» no v. 16, nota (d) (p. física 252), «a[m]enas» no v. 16, nota (d) (p. física 252), «ten[d]o» no v. 16, nota (d) (p. física 252).",
+  "ocr_sha256": "471a64c8912ad0a501ad3bd12f748b57a97a91b387c34e2aa231efb751f93724"
+}

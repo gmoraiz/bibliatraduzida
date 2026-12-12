@@ -5,11 +5,11 @@ Em 12 de dezembro de 2026, o catálogo e os índices de 1950 previam 1.334 capí
 | Edição | PDFs de capítulo presentes | PDFs a recortar | PDFs com OCR a fazer | Capítulos com JSON |
 | --- | ---: | ---: | ---: | ---: |
 | 1950 | 1.334 | 0 | 208 | 1.126 |
-| Original | 1.334 | 0 | 299 | 1.035 |
+| Original | 1.334 | 0 | 263 | 1.071 |
 
 Os 27 livros do Novo Testamento têm 260 capítulos com transcrição e ficha de conferência em cada edição portuguesa. As leituras conjecturais permanecem identificadas nas respectivas fichas e nos cartões de cada livro. [Fichas de 1950](conferencias/1950/) · [Fichas da original](conferencias/original/)
 
-[Ezequiel](pendencias/ocr-ezequiel-duas-edicoes.md) tem a introdução e os 48 capítulos conferidos em 1950, com 1.272 versículos e 296 rodapés. A [página 251 do volume VIII](../edicoes/figueiredo/ezequiel/quadro-divisao-de-israel.pdf) traz o quadro da divisão de Israel. A [última letra de «Sem» na introdução](pendencias/1950-ezequiel-introducao-autor.md) aguarda confirmação. Na original foram conferidos a prefação e os capítulos 1–12, com 243 versículos e 114 rodapés.
+[Ezequiel](pendencias/ocr-ezequiel-duas-edicoes.md) tem os 48 capítulos e 1.272 versículos conferidos em cada edição portuguesa. Em 1950 foram conferidos a introdução e 296 rodapés. A [página 251 do volume VIII](../edicoes/figueiredo/ezequiel/quadro-divisao-de-israel.pdf) traz o quadro da divisão de Israel. A [última letra de «Sem» na introdução](pendencias/1950-ezequiel-introducao-autor.md) aguarda confirmação. Na original, a conferência incluiu a prefação e 412 rodapés. O relatório reúne as fotografias e as justificativas das 183 leituras conjecturais da original.
 
 Em [Jeremias](pendencias/ocr-jeremias-duas-edicoes.md), os 52 recortes foram conferidos em cada edição. A transcrição de 1950 cobre Jr 1–52, com 1.363 versículos e 292 notas. Na original, Jr 1–28 somam 689 versículos e 277 notas. As duas edições incluem os textos introdutórios e as fotos das leituras conjecturais.
 
@@ -105,7 +105,7 @@ Na original, a liberação é por capítulo. Com o recorte e o OCR integral de 1
 | Jeremias | [Concluído](pendencias/ocr-jeremias-duas-edicoes.md) | [29–52](pendencias/ocr-jeremias-duas-edicoes.md) |
 | Lamentações | [Concluído](conferencias/1950/lamentacoes/) | [Concluído](pendencias/ocr-lamentacoes-duas-edicoes.md) |
 | Baruc | [Concluído](conferencias/1950/baruc/) | [Concluído](pendencias/ocr-baruc-duas-edicoes.md) |
-| Ezequiel | [Concluído](pendencias/ocr-ezequiel-duas-edicoes.md) | [13–48](pendencias/ocr-ezequiel-duas-edicoes.md) |
+| Ezequiel | [Concluído](pendencias/ocr-ezequiel-duas-edicoes.md) | [Concluído](pendencias/ocr-ezequiel-duas-edicoes.md) |
 | Daniel | [1–14](pendencias/ocr-daniel-duas-edicoes.md) | [1–14](pendencias/ocr-daniel-duas-edicoes.md) |
 | Oseias | [1–14](pendencias/ocr-oseias-duas-edicoes.md) | [1–14](pendencias/ocr-oseias-duas-edicoes.md) |
 | Joel | [Concluído](conferencias/1950/joel/) | [Concluído](pendencias/ocr-joel-duas-edicoes.md) |

@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-15.pdf",
+      "paginas": [
+        219,
+        227
+      ],
+      "sha256": "69400d3fe97fd5ceef7414bef62a2692af804c355104a5bbb6c3a91ed5323f2c"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "E Foi-me dirigida a palavra"
+  },
+  "ultimo": {
+    "versiculo": 36,
+    "trecho": "não serás jámais restabelecida."
+  },
+  "recorte_sha256": "64a3977007c3c856c26c7c74cba7f72849f406389a3e8db02a8ba90fdc1f2741",
+  "observacao": "Tomo XV, páginas impressas 193–201. Recorte corrigido após comparar todas as páginas com o volume. A página física 219 também pertence a Ez 26. No v. 8, (c) fica após «Sidonia» antes da vírgula e explica «E de Arada». O impresso separa «estavãon as» no v. 11. A nota (e) continua na p. física 222 e (h) na 223. O v. 27 passa à p. 226 com a chamada (m) antes de «que dispunhão».",
+  "ocr_sha256": "9fd1ed0cc5b508c0eecb6afad2492169bb971fbb276e6909fe62e6acbf482510"
+}

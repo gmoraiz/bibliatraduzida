@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-15.pdf",
+      "paginas": [
+        273,
+        280
+      ],
+      "sha256": "69400d3fe97fd5ceef7414bef62a2692af804c355104a5bbb6c3a91ed5323f2c"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "E Foi-me dirigida a palavra"
+  },
+  "ultimo": {
+    "versiculo": 31,
+    "trecho": "vosso Deos, diz o Senhor Deos."
+  },
+  "recorte_sha256": "7c01c4597b57e8011196857f6fb62f16836a40a573e5007dfd3f7cdee24b7c9a",
+  "observacao": "Tomo XV, páginas impressas 247–254. Recorte corrigido após comparar todas as páginas com o volume. A página física 280 também pertence a Ez 35. Os dois rodapés da p. física 277 explicam o v. 21. Mantidas as capitais de «E SUSCITAREI SOBRELLAS HUM UNICO PASTOR» e a chamada (c) na continuação do v. 23 na 278. «Pollos-hei» e «chuvas» no v. 26, com a segunda palavra dividida entre as pp. 278–279. As fotografias documentam as falhas na impressão ou digitalização. Leituras conjecturais com as letras entre colchetes em «reb[a]nhos» no v. 8 (p. física 274), «r[e]alidade» no v. 23, nota (c) (p. física 278), «Chr[i]sto» no v. 23, nota (c) (p. física 278).",
+  "ocr_sha256": "8cee4efc36911b50157ab9587ae1eef9308237dbc7fe4c07d2991f4a9fb27ad1"
+}

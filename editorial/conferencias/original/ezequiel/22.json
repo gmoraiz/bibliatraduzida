@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-15.pdf",
+      "paginas": [
+        183,
+        189
+      ],
+      "sha256": "69400d3fe97fd5ceef7414bef62a2692af804c355104a5bbb6c3a91ed5323f2c"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "E Foi-me dirigida a palavra"
+  },
+  "ultimo": {
+    "versiculo": 31,
+    "trecho": "diz o Senhor Deos."
+  },
+  "recorte_sha256": "a4c63d5a8673500bee6a0f6fd64ab1a0c4fb25cda08b7b8fe1d667ff39341e51",
+  "observacao": "Tomo XV, páginas impressas 157–163. Recorte corrigido após comparar todas as páginas com o volume. No v. 5 o impresso traz dois tipos u em «triuufarão». Conservaram-se «çujo» no v. 26 e «não no achei» no v. 30. A nota (e) passa de «ex-» na p. física 185 para «clue» na 186. As fotografias documentam as falhas na impressão ou digitalização. Leituras conjecturais com as letras entre colchetes em «est[a]nho» no v. 20 (p. física 187).",
+  "ocr_sha256": "61ac82898093607eabe4ccd7a00bc680386d8d88f196c7c4224642471f476bc4"
+}

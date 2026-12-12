@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-15.pdf",
+      "paginas": [
+        123,
+        142
+      ],
+      "sha256": "69400d3fe97fd5ceef7414bef62a2692af804c355104a5bbb6c3a91ed5323f2c"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "E Foi-me dirigida a palavra"
+  },
+  "ultimo": {
+    "versiculo": 63,
+    "trecho": "que fizeste, diz o Senhor Deos."
+  },
+  "recorte_sha256": "5b68c0119493d29785943006edcca29ed71ad58248ac81917f02904bfdcce3a1",
+  "observacao": "Tomo XV, páginas impressas 97–116. Recorte corrigido após comparar todas as páginas com o volume. A página física 123 também pertence a Ez 15. A página física 142 também pertence a Ez 17. O tomo traz «dor Barbaros» na nota (b) e «çujidades» na (s). As notas (a), (b), (m), (n), (q), (s), (x), (aa) e (dd) continuam respectivamente nas páginas físicas 124, 125, 130, 131, 132, 134, 137, 140 e 142. O v. 27 reúne (n), (o) e (p) nas pp. 130–131. Há chamadas duplas nos vv. 17 e 46. As fotografias documentam as falhas na impressão ou digitalização. Leituras conjecturais com as letras entre colchetes em «p[a]ra» no v. 23, nota (l) (p. física 129), «intell[i]gencia» no v. 27, nota (n) (p. física 131), «Theo[d]ocião» no v. 31, nota (r) (p. física 132), «C[i]dades» no v. 41, nota (t) (p. física 135), «[t]u» no v. 45 (p. física 136), «[c]h» no v. 46, nota (y) (p. física 137), «h[a]ma» no v. 46, nota (y) (p. física 137), «[O] dizer-se» no v. 46, nota (y) (p. física 137), «Sam[a]ria» no v. 46, nota (y) (p. física 137), «So[d]oma» no v. 46, nota (y) (p. física 137), «du[a]s» no v. 46, nota (y) (p. física 137), «destrui[d]a» no v. 46, nota (y) (p. física 137).",
+  "ocr_sha256": "d3bec96505ca8bf120db8ef0911c571f9900b8dec5dd55ffd2a3119ff34da8e1"
+}

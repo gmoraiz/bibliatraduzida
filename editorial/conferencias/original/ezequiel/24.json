@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-15.pdf",
+      "paginas": [
+        201,
+        208
+      ],
+      "sha256": "69400d3fe97fd5ceef7414bef62a2692af804c355104a5bbb6c3a91ed5323f2c"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "(a) E No anno nono"
+  },
+  "ultimo": {
+    "versiculo": 27,
+    "trecho": "que eu sou o Senhor."
+  },
+  "recorte_sha256": "1be2c6746623496929fa84134f5d56c1325846aed108db034ae9a558b0a45b0e",
+  "observacao": "Tomo XV, páginas impressas 175–182. Recorte corrigido após comparar todas as páginas com o volume. A página física 201 também pertence a Ez 23. A página física 208 também pertence a Ez 25. A chamada (a) precede a capitular e a nota continua na página física 202. A nota (b) termina na 203, que também traz as duas chamadas do v. 6. A palavra «agradavel» no v. 21 atravessa as pp. 206–207. «Cubiçoso» no v. 25. As fotografias documentam as falhas na impressão ou digitalização. Leituras conjecturais com as letras entre colchetes em «[d]e Carrieres» no v. 6, nota (d) (p. física 203).",
+  "ocr_sha256": "c99398f3ebb88e5180406cd8cdc052cd565a87ad63f4950dd725911786d35252"
+}

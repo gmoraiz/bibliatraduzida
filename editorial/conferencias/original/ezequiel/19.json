@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-15.pdf",
+      "paginas": [
+        157,
+        160
+      ],
+      "sha256": "69400d3fe97fd5ceef7414bef62a2692af804c355104a5bbb6c3a91ed5323f2c"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "E Tu desfaze-te em pranto"
+  },
+  "ultimo": {
+    "versiculo": 14,
+    "trecho": "hum motivo de pranto."
+  },
+  "recorte_sha256": "f90a7de7065e150766c61c57e1bb3a1ba19ea09de209de7b9c71fa379ef86567",
+  "observacao": "Tomo XV, páginas impressas 131–134. Recorte corrigido após comparar todas as páginas com o volume. A página física 157 também pertence a Ez 18. A página física 160 também pertence a Ez 20. As cinco notas de Pereira estão nas páginas físicas 157 e 158. O v. 7 atravessa a mudança da 158 para a 159 em «tornar». Os vv. 13 e 14 terminam na 160 antes do sumário de Ez 20.",
+  "ocr_sha256": "70f88ee5659b5bb259d81c1ddd4d92ffc88e33f25256b49799fa5055f6c30bd3"
+}

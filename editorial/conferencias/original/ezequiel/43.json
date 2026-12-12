@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-15.pdf",
+      "paginas": [
+        343,
+        351
+      ],
+      "sha256": "69400d3fe97fd5ceef7414bef62a2692af804c355104a5bbb6c3a91ed5323f2c"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "DEpois me levou elle á porta"
+  },
+  "ultimo": {
+    "versiculo": 27,
+    "trecho": "diz o Senhor Deos."
+  },
+  "recorte_sha256": "adee694796729bab59a211a150cc5d8ab8717a462ca77f14a92636848d6f5798",
+  "observacao": "Tomo XV, páginas impressas 317–325. Recorte corrigido após comparar todas as páginas com o volume. A página física 343 também pertence a Ez 42. A página física 351 também pertence a Ez 44. O v. 6 tem «ao pé do mim», enquanto o lema da nota (b) traz «ao pé de mim» e alcança o início do v. 7. A nota (i) continua sob o v. 27, com «ao oitava dia» no corpo do versículo. A última nota (l) termina antes do título de Ez 44. As fotografias documentam as falhas na impressão ou digitalização. Leituras conjecturais com as letras entre colchetes em «san[t]issimo» no v. 12 (p. física 346).",
+  "ocr_sha256": "eff462e51a0065226de72498d047b3f9fcb7bccc851616dcb9f1687941871b49"
+}

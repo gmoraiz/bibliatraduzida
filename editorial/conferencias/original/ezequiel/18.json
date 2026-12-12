@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-15.pdf",
+      "paginas": [
+        150,
+        157
+      ],
+      "sha256": "69400d3fe97fd5ceef7414bef62a2692af804c355104a5bbb6c3a91ed5323f2c"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "E Foi-me dirigida a palavra"
+  },
+  "ultimo": {
+    "versiculo": 32,
+    "trecho": "convertei-vos, e vivei."
+  },
+  "recorte_sha256": "bdd5d2e0b3bb0f170d97b5079fa6a8681925b4fd607c3d6eb5e27b74c4138155",
+  "observacao": "Tomo XV, páginas impressas 124–131. Recorte corrigido após comparar todas as páginas com o volume. A página física 150 também pertence a Ez 17. A página física 157 também pertence a Ez 19. O v. 7 traz «cubrir» e o v. 16 «cobrir». O v. 31 e a nota (f) passam da página física 156 para a 157, antes de Ez 19. As fotografias documentam as falhas na impressão ou digitalização. Leituras conjecturais com as letras entre colchetes em «AGOSTIN[H]O» no v. 31, nota (f) (p. física 157).",
+  "ocr_sha256": "3f1ff019cfcfee0ed21bddd90e6dc109d65c1bd68bf006343b4866cc8e07c582"
+}

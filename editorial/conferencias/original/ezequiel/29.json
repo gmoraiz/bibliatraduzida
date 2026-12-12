@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-15.pdf",
+      "paginas": [
+        236,
+        242
+      ],
+      "sha256": "69400d3fe97fd5ceef7414bef62a2692af804c355104a5bbb6c3a91ed5323f2c"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "NO dia onze do decimo mez"
+  },
+  "ultimo": {
+    "versiculo": 21,
+    "trecho": "eu sou o Senhor."
+  },
+  "recorte_sha256": "9ca598dc8397cf46b0be0efc30fe0c3907c2edf04ff25350a1cbeba94bbb6aec",
+  "observacao": "Tomo XV, páginas impressas 210–216. Recorte corrigido após comparar todas as páginas com o volume. A página física 242 também pertence a Ez 30. O v. 3 tem as chamadas (b) e (c) na p. física 236 e (d) na 237. A nota (f) continua na 238. Na ampliação das pp. 240–241, conferidas as manchas no v. 18 e na nota (g) e a leitura «Egypto» no v. 19. O fim de (h) precede o rodapé (i) na 242.",
+  "ocr_sha256": "0ae19b8253ee7d15c99b1016ae9f16c3b98ca5589ac0fdcd3b87211766238d6d"
+}

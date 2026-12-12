@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-15.pdf",
+      "paginas": [
+        208,
+        213
+      ],
+      "sha256": "69400d3fe97fd5ceef7414bef62a2692af804c355104a5bbb6c3a91ed5323f2c"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "E Foi-me dirigida a palavra"
+  },
+  "ultimo": {
+    "versiculo": 17,
+    "trecho": "a minha vingança sobrelles."
+  },
+  "recorte_sha256": "63e9ac75acc1b68f838814af40ff64b04b0a4d1d76b0faa39d101c53727c606a",
+  "observacao": "Tomo XV, páginas impressas 182–187. Recorte corrigido após comparar todas as páginas com o volume. A página física 208 também pertence a Ez 24. A página física 213 também pertence a Ez 26. O v. 3 passa da p. física 208 para a 209 e o v. 15 da 212 para a 213. A nota (a) termina na p. 210 e a (b) na 211. Mantida a segunda chamada do par (c) e (d) na frase «a fim» do v. 10. As fotografias documentam as falhas na impressão ou digitalização. Leituras conjecturais com as letras entre colchetes em «C[a]sa» no v. 8 (p. física 210), «municia[d]o» no v. 9, nota (c) (p. física 211).",
+  "ocr_sha256": "61b7b5623afda3ae8126d7310a44147d8ce972f04e4fdb8cbe50a8db146ae1e0"
+}

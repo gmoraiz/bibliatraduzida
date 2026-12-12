@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-15.pdf",
+      "paginas": [
+        351,
+        358
+      ],
+      "sha256": "69400d3fe97fd5ceef7414bef62a2692af804c355104a5bbb6c3a91ed5323f2c"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "O Homem me fez voltar depois"
+  },
+  "ultimo": {
+    "versiculo": 31,
+    "trecho": "apanhada por qualquer alimaria."
+  },
+  "recorte_sha256": "fa390092695227a2b113c211117c2c9f7cb25ab0ef2fd09a0890867d35e5985c",
+  "observacao": "Tomo XV, páginas impressas 325–332. Recorte corrigido após comparar todas as páginas com o volume. A página física 351 também pertence a Ez 43. O v. 2 termina em «fechada» sem ponto e a frase prossegue no v. 3. O v. 18 começa com (b) na p. 329 e recebe a chamada (c) depois de «rins» na p. 330. A última página traz os vv. 26–31 completos. As fotografias documentam as falhas na impressão ou digitalização. Leituras conjecturais com as letras entre colchetes em «B[i]blia» no v. 15, nota (a) (p. física 355), «C[a]ssiodoro» no v. 15, nota (a) (p. física 355).",
+  "ocr_sha256": "1eb75c89210c271bdbdb7ffb566aceb218c605001c5f42ac7c52b7c634d26772"
+}

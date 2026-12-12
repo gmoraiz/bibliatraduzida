@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-15.pdf",
+      "paginas": [
+        332,
+        337
+      ],
+      "sha256": "69400d3fe97fd5ceef7414bef62a2692af804c355104a5bbb6c3a91ed5323f2c"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "DEpois me introduzio elle no Templo"
+  },
+  "ultimo": {
+    "versiculo": 26,
+    "trecho": "e a largura das paredes."
+  },
+  "recorte_sha256": "8e7b5426b78df017caee10bbebf50788af31668648716bfa23cd7d9e9b20fa39",
+  "observacao": "Tomo XV, páginas impressas 306–311. Recorte corrigido após comparar todas as páginas com o volume. A página física 332 também pertence a Ez 40. Na p. 306 o título vem depois de Ez 40,49. Os vv. 7 e 17 continuam respectivamente nas pp. 308 e 310. Mantidos «simo» no v. 20, a repetição de «o seu comprimento» no v. 22 e «duas batentes» no v. 24. O capítulo não tem chamadas de rodapé.",
+  "ocr_sha256": "3f3b4c4e7bc6a5965b1959f0b4cd8de825b2de8149776554d669763ca5b48a1e"
+}

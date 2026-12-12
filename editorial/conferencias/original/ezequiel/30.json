@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-15.pdf",
+      "paginas": [
+        242,
+        248
+      ],
+      "sha256": "69400d3fe97fd5ceef7414bef62a2692af804c355104a5bbb6c3a91ed5323f2c"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "E Foi-me dirigida a palavra"
+  },
+  "ultimo": {
+    "versiculo": 26,
+    "trecho": "eu sou o Senhor."
+  },
+  "recorte_sha256": "1e8b128796225ca0cf89504a04bfe907d7e366704ebb3bf31fc6aa49302dd6a1",
+  "observacao": "Tomo XV, páginas impressas 216–222. Recorte corrigido após comparar todas as páginas com o volume. A página física 242 também pertence a Ez 29. A página física 248 também pertence a Ez 31. O v. 5 tem três chamadas. A citação latina de (c) está na p. física 244. O v. 15 e a sua nota (e) continuam na 246. O v. 25 atravessa a quebra das pp. 247–248. As fotografias documentam as falhas na impressão ou digitalização. Leituras conjecturais com as letras entre colchetes em «mã[o]s» no v. 12 (p. física 245).",
+  "ocr_sha256": "2d24dc139d5d11c1b1a27706efda0486cd438089e58bbdbf9b2c3a2d5986cd8b"
+}

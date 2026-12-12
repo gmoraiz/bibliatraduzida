@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-15.pdf",
+      "paginas": [
+        108,
+        113
+      ],
+      "sha256": "69400d3fe97fd5ceef7414bef62a2692af804c355104a5bbb6c3a91ed5323f2c"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "E Foi-me dirigida a palavra"
+  },
+  "ultimo": {
+    "versiculo": 23,
+    "trecho": "eu sou o Senhor."
+  },
+  "recorte_sha256": "ad5eda2e1f5ecf98f582bf78217679a6a3c541a9fcfe4083dd9674ed8e9552bc",
+  "observacao": "Tomo XV, páginas impressas 82–87. Recorte corrigido após comparar todas as páginas com o volume. O v. 5 passa da p. 108 à 109 e o v. 18 da 111 à 112. A nota (e) continua na página 113, depois de Ez 13,23. O v. 11 traz «pedras mui grande». A nota (e) acompanha a chamada que precede «E ellas» no v. 19. As fotografias documentam as falhas na impressão ou digitalização. Leituras conjecturais com as letras entre colchetes em «T[e]xto» no v. 5, nota (a) (p. física 108), «p[o]ndo» no v. 5, nota (a) (p. física 108), «Regio[s]» no v. 5, nota (a) (p. física 108), «diss[e]» no v. 6 (p. física 109).",
+  "ocr_sha256": "a300da17e30cee7598ab1a667e8f847f634200bb8cfc65d748644fc99353a968"
+}

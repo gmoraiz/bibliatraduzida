@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-15.pdf",
+      "paginas": [
+        338,
+        343
+      ],
+      "sha256": "69400d3fe97fd5ceef7414bef62a2692af804c355104a5bbb6c3a91ed5323f2c"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "DEpois me tirou o homem"
+  },
+  "ultimo": {
+    "versiculo": 20,
+    "trecho": "o Santuario e o lugar do Povo."
+  },
+  "recorte_sha256": "ea2e49f6edf2a3bb352465c98b36fab3da79daa040fdccb9432e54ab4dfec566",
+  "observacao": "Tomo XV, páginas impressas 312–317. Recorte corrigido após comparar todas as páginas com o volume. A página física 343 também pertence a Ez 43. O v. 4 e a nota (a) continuam na p. 313. Na citação latina a segunda linha começa por «nteriora», sem i inicial visível. No v. 13 há duas chamadas. A nota (e) discute as medidas nos vv. 16–20. Mantida a forma «orredor» nos vv. 16 a 18. As fotografias documentam as falhas na impressão ou digitalização. Leituras conjecturais com as letras entre colchetes em «un[i]us» no v. 4, nota (a) (p. física 339), «d[e]z» no v. 4, nota (a) (p. física 339), «p[o]r» no v. 4, nota (a) (p. física 339), «t[o]do» no v. 4, nota (a) (p. física 339).",
+  "ocr_sha256": "61a28d51d35454215df4d376e7f2e50c80398d62b79766ad9b2faae8626f60e3"
+}

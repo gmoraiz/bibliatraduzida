@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-15.pdf",
+      "paginas": [
+        312,
+        318
+      ],
+      "sha256": "69400d3fe97fd5ceef7414bef62a2692af804c355104a5bbb6c3a91ed5323f2c"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "TU pois, filho do homem"
+  },
+  "ultimo": {
+    "versiculo": 29,
+    "trecho": "a Casa d’Israel, diz o Senhor Deos."
+  },
+  "recorte_sha256": "60ccad23cca0d870ad440e4d27253258b15ba1f236861d76706cb5619f3c574c",
+  "observacao": "Tomo XV, páginas impressas 286–292. Recorte corrigido após comparar todas as páginas com o volume. A página física 318 também pertence a Ez 40. A nota (b) do v. 10 atravessa as pp. 287–288, com a palavra «forão» dividida entre elas. A p. 288 traz ainda as duas chamadas do v. 11 e os respectivos rodapés. O v. 28 continua na p. 292, que contém também o v. 29 e o início de Ez 40. As fotografias documentam as falhas na impressão ou digitalização. Leituras conjecturais com as letras entre colchetes em «[C]ap.» no v. 10, nota (b) (p. física 313), «noss[o]s» no v. 10, nota (b) (p. física 314), «tap[a]r» no v. 11, nota (c) (p. física 314), «p[a]ssarem» no v. 11, nota (c) (p. física 314), «[c]hamado» no v. 11, nota (d) (p. física 314), «Polyandri[o]n» no v. 16, nota (f) (p. física 315).",
+  "ocr_sha256": "cca6df2595834bc12d27ccb1d9dcbc43efb390e0d7f367573c7f22a2a90954f6"
+}
