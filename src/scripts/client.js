@@ -6,6 +6,7 @@
 import { bindFootnotes, getChapterAssets, numberedNotes, readingVerses, renderChapterSummary, renderChapterTitleNote, renderVerseHtml, versePlainText } from '../utils/render.js';
 
 import { addRemoveComparisonButton, configureComparisonPicker, parseComparison } from '../utils/comparison.js';
+import { initChapterSwipe } from './chapter-swipe.js';
 
 const THEME_STORAGE_KEY = 'biblia:theme';
 const THEME_ICON_MOON = '<svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.5 13.2A8.5 8.5 0 1 1 10.8 3.5a6.6 6.6 0 0 0 9.7 9.7z"/></svg>';
@@ -1123,6 +1124,7 @@ function runInit() {
   try { initPdfPinchGestures(); } catch (_) {}
   try { initPdfFallback(); } catch (_) {}
   try { initVerseAndCompareFromUrl(); } catch (_) {}
+  if (pageData.chapter && !pageData.isPdfFallback) initChapterSwipe();
   try { saveNavigationToStorage(); } catch (_) {}
   try { registerPwaServiceWorker(); } catch (_) {}
 }

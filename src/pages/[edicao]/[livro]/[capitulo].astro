@@ -127,9 +127,12 @@ const jsonLd = {
 
 // Paginação do rodapé: no fim do livro, segue para o livro seguinte.
 const bookName = id => CANONICAL_BOOK_CATALOG.find(b => b.id === id)?.tituloIndice || id;
-const prevHref = prevCap !== null ? `/${edicao}/${livro}/${prevCap}/` : prevBookId ? `/${edicao}/${prevBookId}/1/` : null;
+const chapters = chaptersByBook(edition.id);
+const prevLast = chapters[prevBookId]?.at(-1);
+const nextFirst = chapters[nextBookId]?.[0];
+const prevHref = prevCap !== null ? `/${edicao}/${livro}/${prevCap}/` : prevLast != null ? `/${edicao}/${prevBookId}/${prevLast}/` : null;
 const prevLabel = prevCap !== null ? `Capítulo ${prevCap}` : prevBookId ? bookName(prevBookId) : '';
-const nextHref = nextCap !== null ? `/${edicao}/${livro}/${nextCap}/` : nextBookId ? `/${edicao}/${nextBookId}/1/` : null;
+const nextHref = nextCap !== null ? `/${edicao}/${livro}/${nextCap}/` : nextFirst != null ? `/${edicao}/${nextBookId}/${nextFirst}/` : null;
 const nextLabel = nextCap !== null ? `Capítulo ${nextCap}` : nextBookId ? bookName(nextBookId) : '';
 
 const booksByTestamentAndGroup = new Map();
@@ -185,9 +188,9 @@ const pageDataJson = JSON.stringify({
 </div>
 
 <div id="page-layout">
-<div id="content-wrapper">
+<div id="content-wrapper" class="chapter-page">
 
-<header id="topbar">
+<header id="topbar" class="chapter-topbar">
   <details id="edition-picker" class="tool-menu edition-picker">
     <summary title="Trocar de edição">
       <span class="edition-caption">Edição</span>
@@ -205,7 +208,7 @@ const pageDataJson = JSON.stringify({
   <button id="theme-toggle-btn" class="icon-btn" type="button" onclick="toggleDarkMode()" aria-pressed="false" aria-label="Alternar modo noturno" title="Ativar modo noturno"></button>
 </header>
 
-<nav id="nav" aria-label="Navegação do capítulo">
+<nav id="nav" class="chapter-nav" aria-label="Navegação do capítulo">
   <button type="button" class="book-switch" onclick="openBooks()" aria-haspopup="dialog" title="Escolher outro livro">
     <span id="nav-book-title">{bookIndex.titulo}</span>
     <svg class="chev" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="6 9 12 15 18 9"/></svg>
@@ -253,7 +256,7 @@ const pageDataJson = JSON.stringify({
 )}
 
 <div id="main-area" class="single">
-  <div id="col-primary">
+  <div id="col-primary" class="chapter-primary">
     <div id="content">
       {isPdfFallback ? (
         /* ── PDF FALLBACK: capítulo sem transcrição ── */
@@ -303,7 +306,7 @@ const pageDataJson = JSON.stringify({
   <div id="compare-grid"></div>
 </div>
 
-<nav id="bottomnav" aria-label="Capítulo anterior e próximo">
+<nav id="bottomnav" class="chapter-bottomnav" aria-label="Capítulo anterior e próximo">
   <div class="pager">
     {prevHref
       ? <a id="bot-prev" class="pager-link pager-prev" href={prevHref}><small>Anterior</small><span>‹ {prevLabel}</span></a>
@@ -355,7 +358,7 @@ const pageDataJson = JSON.stringify({
   </div>
 </div>
 
-<script id="book-chapters-data" type="application/json" set:html={JSON.stringify(chaptersByBook(edition.id))}></script>
+<script id="book-chapters-data" type="application/json" set:html={JSON.stringify(chapters)}></script>
 
 <div id="intro-modal" onclick="closeIntroOverlay(event)">
   <div id="intro-panel">

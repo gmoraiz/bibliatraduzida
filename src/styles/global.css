@@ -216,7 +216,8 @@ a { color: var(--accent); text-underline-offset: .15em; }
 }
 
 /* ── Barra superior ── */
-#topbar {
+.chapter-topbar {
+  position: relative;
   display: flex;
   align-items: center;
   gap: 12px;
@@ -237,14 +238,13 @@ a { color: var(--accent); text-underline-offset: .15em; }
 /* Seletor de edição: mesmo desenho da lista de comparação,
    abrindo para baixo a partir do topo. A legenda “Edição” diz o que é,
    o nome em itálico mostra a escolha. */
-#topbar { position: relative; }
-#topbar #theme-toggle-btn { margin-left: auto; margin-right: -8px; }
+.chapter-topbar .icon-btn { margin-left: auto; margin-right: -8px; }
 
 /* No iPhone, a barra de status desfoca uma faixa logo abaixo dela
    (efeito de borda do Safari e dos apps da tela inicial). O cabeçalho
    desce um pouco para que "Edição" não fique sob esse desfoque. */
 @media (max-width: 600px) {
-  #topbar { padding-top: 14px; }
+  .chapter-topbar { padding-top: 14px; }
 }
 
 .edition-picker { position: static; min-width: 0; }
@@ -399,7 +399,7 @@ a { color: var(--accent); text-underline-offset: .15em; }
 /* ── Título do capítulo ──
    Livro e capítulo abrem seus seletores (a seta indica o toque);
    o sumário vem logo abaixo, depois de um fio curto. */
-#nav {
+.chapter-nav {
   position: relative;
   max-width: var(--measure);
   margin: 0 auto;
@@ -701,7 +701,7 @@ body:has(#main-area.compare) .nav-summary { display: none; }
 }
 
 @media (max-width: 600px) {
-  #nav { padding-top: 22px; }
+  .chapter-nav { padding-top: 22px; }
   .chapter-picker h1 { font-size: 30px; }
   .heading-rule { margin: 14px auto 12px; }
   .nav-summary .summary { font-size: 15px; }
@@ -720,6 +720,34 @@ body:has(#main-area.compare) .nav-summary { display: none; }
 
 /* ── Main content area ── */
 #main-area { display: block; }
+
+/* O navegador continua responsável pela rolagem vertical e pela pinça. */
+.swipe-enabled :is(#main-area, .nav-summary) { touch-action: pan-y pinch-zoom; }
+.turning-chapter :is(#page-layout, #review-popup) { overflow: hidden; }
+
+.chapter-preview {
+  position: fixed;
+  inset: 0;
+  z-index: 140; /* a barra de ações permanece fixa */
+  overflow: hidden;
+  pointer-events: none;
+  user-select: none;
+  background: var(--paper);
+  box-shadow: -4px 0 20px rgb(0 0 0 / 18%);
+}
+.chapter-preview.previous { box-shadow: none; }
+.chapter-preview.previous::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  box-shadow: inset -12px 0 20px -12px rgb(0 0 0 / 35%);
+}
+.chapter-preview-label {
+  padding-top: 22vh;
+  text-align: center;
+  font-size: 1.4em;
+  color: var(--muted);
+}
 
 #main-area.single #col-primary { display: block; }
 #main-area.single #col-compare { display: none; }
@@ -814,7 +842,7 @@ body.dark-mode .compare-undo-btn:hover {
 }
 
 /* ── Sumário do capítulo ── */
-#col-primary {
+.chapter-primary {
   max-width: var(--measure);
   margin: 0 auto;
 }
@@ -1024,7 +1052,7 @@ body.dark-mode :is(.fn-correction, .fn-direct-toggle) { color: #ffa09a; }
 
 /* ── Rodapé: capítulo anterior e próximo ──
    Duas metades entre fios, separadas por um fio vertical. */
-#bottomnav {
+.chapter-bottomnav {
   max-width: var(--measure);
   margin: 56px auto 0;
 }
@@ -1260,7 +1288,7 @@ body.pdf-modal-open {
 }
 
 /* Envoltório do conteúdo principal */
-#content-wrapper {
+.chapter-page {
   flex: 1;
   min-width: 0;
   overflow: visible;
@@ -1504,7 +1532,7 @@ body.pdf-modal-open {
   body { font-size: 18px; }
 
   /* Margens laterais menores no celular */
-  #content-wrapper {
+  .chapter-page {
     padding: 0 12px 44px;
   }
 
