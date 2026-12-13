@@ -15,7 +15,7 @@ Em 12 de dezembro de 2026, o catálogo e os índices de 1950 previam 1.334 capí
 
 Os 27 livros do Novo Testamento têm 260 capítulos com transcrição e ficha de conferência em cada edição portuguesa. As leituras conjecturais permanecem identificadas nas respectivas fichas e nos cartões de cada livro. [Fichas de 1950](conferencias/1950/) · [Fichas da original](conferencias/original/)
 
-[Daniel](pendencias/ocr-daniel-duas-edicoes.md) tem 14 capítulos e 531 versículos em cada uma das quatro edições. As duas edições de Figueiredo incluem os textos introdutórios. Na original, dois trechos da [nota (f) de Dn 13,17](pendencias/original-daniel-13-perdas.md) permanecem apagados. A revisão registrou diferenças em [Dn 14,9 na Vulgata](pendencias/vulgata-daniel-14-9.md) e [Dn 14,42 na Douay-Rheims](pendencias/douay-rheims-daniel-14-42.md).
+[Daniel](pendencias/ocr-daniel-duas-edicoes.md) tem 14 capítulos e 531 versículos em cada uma das quatro edições. As duas edições de Figueiredo incluem os textos introdutórios. Na original, dois trechos da [nota (f) de Dn 13,17](pendencias/original-daniel-13-perdas.md) permanecem apagados. A revisão corrigiu diferenças em [Dn 14,9 na Vulgata](pendencias/vulgata-daniel-14-9.md) e [Dn 14,42 na Douay-Rheims](pendencias/douay-rheims-daniel-14-42.md).
 
 [Ezequiel](pendencias/ocr-ezequiel-duas-edicoes.md) tem os 48 capítulos e 1.272 versículos conferidos em cada edição portuguesa. Em 1950 foram conferidos a introdução e 296 rodapés. A [página 251 do volume VIII](../edicoes/figueiredo/ezequiel/quadro-divisao-de-israel.pdf) traz o quadro da divisão de Israel. A [última letra de «Sem» na introdução](pendencias/1950-ezequiel-introducao-autor.md) aguarda confirmação. Na original, a conferência incluiu a prefação e 412 rodapés. O relatório reúne as fotografias e as justificativas das 183 leituras conjecturais da original.
 
@@ -71,7 +71,7 @@ Na Douay-Rheims, a revisão restituiu 30 divisões de versículos nos Salmos 2, 
 
 Na Vulgata, os 2.527 versículos foram cotejados. A numeração foi corrigida nos Salmos 2, 4, 11, 15, 17–20, 43, 50, 81, 85 e 89. O Salmo 118 exibe os 22 nomes das letras hebraicas. No Salmo 147, as duas referências numeram os versículos de 1 a 9, enquanto os exemplares portugueses continuam de 12 a 20. O livro recuperou o versículo 2:13 e o «Alleluja.» que encerra 150:6. [Vulgata Clementina, revisão 146811](https://la.wikisource.org/w/index.php?title=Vulgata_Clementina/Liber_Psalmorum&oldid=146811)
 
-[Cântico dos Cânticos](pendencias/ocr-cantico-dos-canticos-duas-edicoes.md) tem 116 versículos por edição, 57 rodapés em 1950 e 155 na original. O cotejo com o Wikisource deixou pendentes [o fecho e os links da Douay-Rheims](pendencias/douay-rheims-cantico-dos-canticos.md) e [a exibição das falas da Vulgata](pendencias/vulgata-cantico-dos-canticos-falas.md).
+[Cântico dos Cânticos](pendencias/ocr-cantico-dos-canticos-duas-edicoes.md) tem 116 versículos por edição, 57 rodapés em 1950 e 155 na original. A revisão corrigiu [o fecho e os links da Douay-Rheims](pendencias/douay-rheims-cantico-dos-canticos.md) e [a exibição das falas da Vulgata](pendencias/vulgata-cantico-dos-canticos-falas.md).
 
 [1 Macabeus](pendencias/ocr-1-macabeus-duas-edicoes.md) tem 16 capítulos e 929 versículos por edição. [2 Macabeus](pendencias/ocr-2-macabeus-duas-edicoes.md) tem 15 capítulos e 558 versículos por edição. As duas edições portuguesas somam 195 chamadas de rodapé em 1950 e 343 na original. Os cartões relacionam 73 leituras conjecturais em 53 fotografias e registram as correções do inglês e do latim.
 
@@ -173,20 +173,20 @@ Todos os 73 livros têm ao menos parte do texto nas duas referências. A confer�
 
 - **Vulgata Clementina.** Gênesis tem os 50 capítulos, incluindo os 360 versículos dos capítulos 21–30. [Cotejo de Gênesis e diferenças de numeração](pendencias/vulgata-genesis-livro-cotejo.md)
 - **Douay-Rheims.** Os 27 livros do Novo Testamento têm texto nos 260 capítulos. Em Lucas 3–24, os 1.019 versículos foram cotejados com a revisão 14693728 do Wikisource. A revisão retirou rótulos de navegação do último versículo de Mateus, Marcos, João, Atos, 1 e 2 Coríntios, 1 e 2 Tessalonicenses, 1 e 2 Timóteo, Tiago, 1 e 2 Pedro, 1 a 3 João e Judas. [Índice de Lucas](../edicoes/douay-rheims/lucas/index.json) · [Lucas no Wikisource](https://en.wikisource.org/w/index.php?title=Bible_(Douay-Rheims,_Challoner)/Luke&oldid=14693728)
-- **Samuel em inglês.** Os arquivos publicados sob 1 e 2 Samuel contêm 1 e 2 Reis. As prévias locais de Samuel têm 31 e 24 capítulos, respectivamente, e já têm cartões de cotejo. [Conferir 1 Samuel](pendencias/douay-rheims-1-samuel-livro-cotejo.md) · [Conferir 2 Samuel](pendencias/douay-rheims-2-samuel-livro-cotejo.md)
+- **Samuel em inglês.** [1 Samuel](pendencias/douay-rheims-1-samuel-livro-cotejo.md) tem 31 capítulos e 811 versículos. [2 Samuel](pendencias/douay-rheims-2-samuel-livro-cotejo.md) tem 24 capítulos e 695 versículos. Os índices e os textos dos dois livros foram conferidos com o Wikisource.
 
 ### Cotejo de 12 de dezembro de 2026
 
-A revisão de Neemias, Tobias, Eclesiastes e Amós abrangeu 48 capítulos e 1.071 versículos por edição de referência. Os títulos, as sequências, os sumários e a ausência de rodapés coincidem com as fontes. As cópias de revisão estão em `material/wikisource/`. Os JSONs publicados em inglês e latim foram preservados.
+A revisão de Neemias, Tobias, Eclesiastes e Amós abrangeu 48 capítulos e 1.071 versículos por edição de referência. Os títulos, as sequências, os sumários e a ausência de rodapés coincidem com as fontes. As cópias de revisão estão em `material/wikisource/`. As correções estão registradas nos cartões abaixo.
 
-| Livro | Versículos por edição | Douay-Rheims | Vulgata Clementina | Navegação no fim do inglês |
+| Livro | Versículos por edição | Douay-Rheims | Vulgata Clementina | Navegação removida |
 | --- | ---: | --- | --- | --- |
 | Neemias 1–13 | 404 | [Nehemiah · 14693630](https://en.wikisource.org/w/index.php?oldid=14693630#Chapter_13) | [Liber II Esdrae · 146839](https://la.wikisource.org/w/index.php?oldid=146839) | [13,31](pendencias/douay-rheims-neemias-13-31-navegacao.md) |
 | Tobias 1–14 | 298 | [Tobit · 14693631](https://en.wikisource.org/w/index.php?oldid=14693631#Chapter_14) | [Liber Tobiae · 147268](https://la.wikisource.org/w/index.php?oldid=147268) | [14,17](pendencias/douay-rheims-tobias-14-17-navegacao.md) |
 | Eclesiastes 1–12 | 222 | [Ecclesiastes · 14693642](https://en.wikisource.org/w/index.php?oldid=14693642#Chapter_12) | [Liber Ecclesiastes · 146840](https://la.wikisource.org/w/index.php?oldid=146840) | [12,14](pendencias/douay-rheims-eclesiastes-12-14-navegacao.md) |
 | Amós 1–9 | 147 | [Amos · 14693691](https://en.wikisource.org/w/index.php?oldid=14693691#Chapter_9) | [Prophetia Amos · 146983](https://la.wikisource.org/w/index.php?oldid=146983) | [9,15](pendencias/douay-rheims-amos-9-15-navegacao.md) |
 
-Os quatro versículos finais em inglês incluem os títulos de navegação depois do último parágrafo. As âncoras estão corretas, mas os endereços de [Neemias](pendencias/douay-rheims-neemias-links.md) e [Tobias](pendencias/douay-rheims-tobias-links.md) passam por redirecionamentos. No latim, falta a abertura da lista entre [Neemias 7,7 e 7,8](pendencias/vulgata-neemias-7-7.md). Todos os demais textos coincidem com as extrações.
+A revisão retirou títulos de navegação dos quatro versículos finais em inglês e atualizou os links de [Neemias](pendencias/douay-rheims-neemias-links.md) e [Tobias](pendencias/douay-rheims-tobias-links.md). A Vulgata recuperou a abertura da lista entre [Neemias 7,7 e 7,8](pendencias/vulgata-neemias-7-7.md).
 
 Os 44 capítulos de Judite, Oseias e Zacarias somam 754 versículos na Douay-Rheims e 755 na Vulgata. O cotejo dos 88 arquivos com as revisões abaixo confirmou os sumários, a sequência dos versículos, o texto, as notas e os links de cada capítulo.
 

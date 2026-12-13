@@ -73,7 +73,7 @@ Em 1950, a [nota (6) de Dn 9,24](1950-daniel-9-24-nota-6.md) tem duas sugestões
 
 ## Revisão das edições de referência
 
-Foram comparados os títulos, as âncoras, os links, os sumários, os versículos e as notas com as extrações locais do Wikisource. Cada edição tem 14 capítulos e 531 versículos, sem notas. A revisão preservou os textos publicados e registrou duas divergências.
+Foram comparados os títulos, as âncoras, os links, os sumários, os versículos e as notas com as extrações locais do Wikisource. Cada edição tem 14 capítulos e 531 versículos, sem notas. As duas divergências encontradas foram corrigidas.
 
-- [Vulgata Clementina, Dn 14,9](vulgata-daniel-14-9.md) · Falta a frase final sobre a entrada do rei e de Daniel no templo.
-- [Douay-Rheims, Dn 14,42](douay-rheims-daniel-14-42.md) · Dois títulos de navegação aparecem depois do fim do versículo.
+- [Vulgata Clementina, Dn 14,9](vulgata-daniel-14-9.md) · Foi recuperada a frase final sobre a entrada do rei e de Daniel no templo.
+- [Douay-Rheims, Dn 14,42](douay-rheims-daniel-14-42.md) · Foram removidos dois títulos de navegação depois do fim do versículo.

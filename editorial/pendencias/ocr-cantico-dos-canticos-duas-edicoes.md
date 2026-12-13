@@ -27,4 +27,4 @@ Na [original](../../edicoes/figueiredo-original/cantico-dos-canticos/), a págin
 
 Os validadores conferir_ocr.py e conferencia.py aceitaram os oito capítulos em cada edição. No Chrome local, as 57 chamadas de 1950 e as 155 da original abriram os respectivos rodapés na leitura e na comparação. Foram conferidos o versículo, o sinal, o rótulo e o corpo de cada nota.
 
-A revisão das edições de referência preservou os arquivos publicados. Ver [Douay-Rheims](douay-rheims-cantico-dos-canticos.md) e [Vulgata Clementina](vulgata-cantico-dos-canticos-falas.md).
+Foram corrigidos os links e o fim de 8,14 em inglês e a exibição das vozes em latim. Ver [Douay-Rheims](douay-rheims-cantico-dos-canticos.md) e [Vulgata Clementina](vulgata-cantico-dos-canticos-falas.md).
