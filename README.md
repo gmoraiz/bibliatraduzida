@@ -36,7 +36,7 @@ O capítulo 1 de **1 Samuel** começa na página física **25** de `material/bib
 
 Na Douay-Rheims, **2 Samuel** tem 24 capítulos conferidos com o Wikisource. O mesmo cotejo na Vulgata Clementina, sob o título *Liber II Regum*, recuperou a continuação de 19:40. [Conferência do inglês e do latim](editorial/pendencias/douay-rheims-2-samuel-livro-cotejo.md)
 
-**1 Samuel em inglês ainda aguarda correção.** Os 22 capítulos publicados sob esse nome pertencem a 1 Reis. A prévia local de 1 Samuel tem 31 capítulos e pode ser recriada com o extrator do Wikisource. [Pendência de 1 Samuel](editorial/pendencias/douay-rheims-1-samuel-livro-cotejo.md) · [Extrator](scripts/extrair_wikisource.py)
+A [Douay-Rheims de 1 Samuel](edicoes/douay-rheims/1-samuel/index.json) tem 31 capítulos e 811 versículos. O livro começa com Elcana e termina com o sepultamento em Jabes. [Conferência de 1 Samuel](editorial/pendencias/douay-rheims-1-samuel-livro-cotejo.md) · [Extrator](scripts/extrair_wikisource.py)
 
 ## Leitor local
 
