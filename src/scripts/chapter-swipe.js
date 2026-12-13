@@ -46,13 +46,6 @@ function showPreview(link, previous, pending) {
   layer.setAttribute('aria-hidden', 'true');
   layer.inert = true;
   const sheet = document.createElement('div');
-  const banner = document.querySelector('#review-popup:not([hidden])');
-  if (banner) {
-    const copy = banner.cloneNode(true);
-    copy.removeAttribute('id');
-    copy.querySelectorAll('[id]').forEach(node => node.removeAttribute('id'));
-    sheet.append(copy);
-  }
   const label = document.createElement('p');
   label.className = 'chapter-preview-label';
   label.textContent = link.querySelector('span').textContent;
@@ -79,7 +72,7 @@ function showPreview(link, previous, pending) {
   document.documentElement.classList.add('turning-chapter');
   const motions = [slide(layer, previous ? -100 : 100, 0)];
   if (previous) motions.push(slide(sheet, 78, 0));
-  for (const node of document.querySelectorAll('#topbar, #nav, #main-area, #bottomnav, #review-popup .review-popup-content')) {
+  for (const node of document.querySelectorAll('#topbar, #nav, #main-area, #bottomnav')) {
     motions.push(slide(node, 0, previous ? 100 : -22));
   }
   return {

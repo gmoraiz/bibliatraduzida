@@ -11,7 +11,6 @@ import { initChapterSwipe } from './chapter-swipe.js';
 const THEME_STORAGE_KEY = 'biblia:theme';
 const THEME_ICON_MOON = '<svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.5 13.2A8.5 8.5 0 1 1 10.8 3.5a6.6 6.6 0 0 0 9.7 9.7z"/></svg>';
 const THEME_ICON_SUN = '<svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2.5v2M12 19.5v2M4.6 4.6l1.4 1.4M18 18l1.4 1.4M2.5 12h2M19.5 12h2M4.6 19.4L6 18M18 6l1.4-1.4"/></svg>';
-const REVIEW_POPUP_STORAGE_KEY = 'biblia:hide-review-popup';
 const INSTALL_POPUP_STORAGE_KEY = 'biblia:hide-install-popup-until';
 const NAV_STORAGE_KEY = 'biblia:last-navigation';
 const INSTALL_POPUP_DISMISS_DAYS = 7;
@@ -87,37 +86,6 @@ function saveNavigationToStorage() {
 
     localStorage.setItem(NAV_STORAGE_KEY, JSON.stringify(entries));
   } catch (_) {}
-}
-
-// ── REVIEW POPUP ───────────────────────────────────────────────
-
-function hideReviewPopup(options = {}) {
-  const popup = document.getElementById('review-popup');
-  if (popup) popup.hidden = true;
-  document.body.classList.remove('review-popup-open');
-  if (!options.permanent) return;
-  try { localStorage.setItem(REVIEW_POPUP_STORAGE_KEY, '1'); } catch (_) {}
-}
-
-function initReviewPopup() {
-  const popup = document.getElementById('review-popup');
-  const okBtn = document.getElementById('review-popup-ok');
-  const hideBtn = document.getElementById('review-popup-hide');
-  if (!popup || !okBtn || !hideBtn) return;
-
-  let hide = false;
-  try { hide = localStorage.getItem(REVIEW_POPUP_STORAGE_KEY) === '1'; } catch (_) {}
-
-  if (hide || pageData.edition !== 'figueiredo') {
-    popup.hidden = true;
-    document.body.classList.remove('review-popup-open');
-    return;
-  }
-
-  popup.hidden = false;
-  document.body.classList.add('review-popup-open');
-  okBtn.addEventListener('click', () => hideReviewPopup());
-  hideBtn.addEventListener('click', () => hideReviewPopup({ permanent: true }));
 }
 
 // ── INSTALL POPUP ─────────────────────────────────────────────
@@ -1118,7 +1086,6 @@ function runInit() {
   } catch (_) {}
   try { initTheme(); } catch (_) {}
   try { initFabScrollBehavior(); } catch (_) {}
-  try { initReviewPopup(); } catch (_) {}
   try { initInstallPopup(); } catch (_) {}
   try { initPdfModalGestures(); } catch (_) {}
   try { initPdfPinchGestures(); } catch (_) {}
