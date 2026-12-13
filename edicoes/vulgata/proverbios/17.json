@@ -4,7 +4,7 @@
   "versiculos": [
     {
       "n": 1,
-      "texto": "Melior est buccella sicca cum gaudio, quam domus plena victimis cum jurgio."
+      "texto": "Melior est buccella sicca cum gaudio quam domus plena victimis cum jurgio."
     },
     {
       "n": 2,
@@ -36,7 +36,7 @@
     },
     {
       "n": 9,
-      "texto": "Qui celat delictum quærit amicitias ; qui altero sermone repetit separat fœderatos."
+      "texto": "Qui celat delictum quærit amicitias ; qui altero sermone repetit, separat fœderatos."
     },
     {
       "n": 10,
@@ -44,7 +44,7 @@
     },
     {
       "n": 11,
-      "texto": "Semper jurgia quærit malus ; angelus autem crudelis mittetur contra eum."
+      "texto": "Semper jurgia quærit malus : angelus autem crudelis mittetur contra eum."
     },
     {
       "n": 12,
@@ -72,7 +72,7 @@
     },
     {
       "n": 18,
-      "texto": "Stultus homo plaudet manibus cum spoponderit pro amico suo."
+      "texto": "Stultus homo plaudet manibus, cum spoponderit pro amico suo."
     },
     {
       "n": 19,
@@ -112,7 +112,7 @@
     },
     {
       "n": 28,
-      "texto": "Stultus quoque si tacuerit sapiens reputabitur, et si compresserit labia sua intelligens."
+      "texto": "Stultus quoque, si tacuerit, sapiens reputabitur, et si compresserit labia sua, intelligens."
     }
   ],
   "notas": {},

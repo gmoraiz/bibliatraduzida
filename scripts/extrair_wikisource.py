@@ -22,6 +22,7 @@ FONTES = {
 SUBARTIGOS = {
     "douay-rheims": {"1-samuel": "1_Samuel", "2-samuel": "2_Samuel",
                     "1-reis": "3_Kings", "2-reis": "4_Kings",
+                    "neemias": "Nehemiah", "tobias": "Tobit",
                     "sabedoria": "Wisdom_of_Solomon"},
     "vulgata": {"filemon": "Pauli_Epistola_ad_Philemonem",
                 "tito": "Pauli_Epistola_ad_Titum", "tiago": "Jacobi_Epistola"},

@@ -4,11 +4,11 @@
   "versiculos": [
     {
       "n": 1,
-      "texto": "Melior est pauper qui ambulat in simplicitate sua, quam dives torquens labia sua, et insipiens."
+      "texto": "Melior est pauper qui ambulat in simplicitate sua quam dives torquens labia sua, et insipiens."
     },
     {
       "n": 2,
-      "texto": "Ubi non est scientia animæ, non est bonum ; et qui festinus est pedibus offendet."
+      "texto": "Ubi non est scientia animæ, non est bonum, et qui festinus est pedibus offendet."
     },
     {
       "n": 3,
@@ -48,7 +48,7 @@
     },
     {
       "n": 12,
-      "texto": "Sicut fremitus leonis, ita et regis ira ; et sicut ros super herbam, ita et hilaritas ejus."
+      "texto": "Sicut fremitus leonis, ita et regis ira, et sicut ros super herbam, ita et hilaritas ejus."
     },
     {
       "n": 13,
@@ -72,11 +72,11 @@
     },
     {
       "n": 18,
-      "texto": "Erudi filium tuum, ne desperes ; ad interfectionem autem ejus ne ponas animam tuam."
+      "texto": "Erudi filium tuum ; ne desperes : ad interfectionem autem ejus ne ponas animam tuam."
     },
     {
       "n": 19,
-      "texto": "Qui impatiens est sustinebit damnum ; et cum rapuerit, aliud apponet."
+      "texto": "Qui impatiens est sustinebit damnum, et cum rapuerit, aliud apponet."
     },
     {
       "n": 20,
@@ -104,7 +104,7 @@
     },
     {
       "n": 26,
-      "texto": "Qui affligit patrem et fugat matrem ignominiosus est et infelix."
+      "texto": "Qui affligit patrem, et fugat matrem, ignominiosus est et infelix."
     },
     {
       "n": 27,
