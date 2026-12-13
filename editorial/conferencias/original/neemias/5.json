@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-08.pdf",
+      "paginas": [
+        141,
+        146
+      ],
+      "sha256": "9bf5b1be66890eb068dbf6d261a5609df7e686fd576c24f21adfd04be059f558"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "E levantou-se hum grande clamor do Povo"
+  },
+  "ultimo": {
+    "versiculo": 19,
+    "trecho": "que eu fiz a este Povo."
+  },
+  "recorte_sha256": "1b5dbc2ee212955b4bf01c0ad451a29d009760c406e5a7969d2160498fb4ff40",
+  "observacao": "Páginas impressas 101–106. Início após o rodapé de IV. A nota (c) de 5,18 termina abaixo de 5,19 na p. 106.",
+  "ocr_sha256": "cfbfa32f60955f36f09dfb36ae16090ad20c8b30a0322842091520df3ef876b8"
+}

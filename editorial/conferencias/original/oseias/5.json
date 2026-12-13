@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-16.pdf",
+      "paginas": [
+        237,
+        240
+      ],
+      "sha256": "969a20bff96798ad67e5ebb1cae207bc9ca283c0da419fa10780a40021cea149"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Ouvi isto, ó Sacerdotes"
+  },
+  "ultimo": {
+    "versiculo": 15,
+    "trecho": "e busqueis a minha face."
+  },
+  "recorte_sha256": "2a39e1b2b59e3bf6806d1f9dead6b9e5123b9629ce3a862c8f74031670955134",
+  "observacao": "Pp. 203–206. A nota (c) continua na p. 205. Duas leituras do sumário, dos versículos e dos rodapés. Fotografias das falhas e restituições conjecturais em «erudi[t]or» (2, nota a).",
+  "ocr_sha256": "dd2b5127ad9ec49e36d67803094bfea97db98fe56cfa3754f9cc8770c4a6067f"
+}

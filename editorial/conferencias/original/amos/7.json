@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-16.pdf",
+      "paginas": [
+        336,
+        341
+      ],
+      "sha256": "969a20bff96798ad67e5ebb1cae207bc9ca283c0da419fa10780a40021cea149"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Isto me mostrou o Senhor Deos"
+  },
+  "ultimo": {
+    "versiculo": 17,
+    "trecho": "cativo fóra do seu paiz."
+  },
+  "recorte_sha256": "c0fed25b0b1b976c04f222ec3797a18427a6369585bd902a795dad34c4cf8a24",
+  "observacao": "Notas (a), (f) e (h) terminam nas pp. 337, 340 e 341. O primeiro rodapé da p. 336 pertence a 6,14. Fotografia da falha em «[se]u paiz» (Am 7,11, p. física 340). Leitura entre colchetes conjectural.",
+  "ocr_sha256": "c3cffcad9c9a9ae925f8cfb7b6b1542a871d7ec18a8727f0800131ea9f7d38bc"
+}

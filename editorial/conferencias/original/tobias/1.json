@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-08.pdf",
+      "paginas": [
+        211,
+        216
+      ],
+      "sha256": "9bf5b1be66890eb068dbf6d261a5609df7e686fd576c24f21adfd04be059f558"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Tobias da Tribu"
+  },
+  "ultimo": {
+    "versiculo": 25,
+    "trecho": "lhe foi restituida."
+  },
+  "recorte_sha256": "35b5ab3adeac820efaf4a13b4d6a0ea05ed518a4a741b14f08d05f666c5b7ae7",
+  "observacao": "Datas à margem em 3, 18 e 22. Nota (b) atravessa 212–213.",
+  "ocr_sha256": "d2e437036b56a0e65c52ed5b90c1ea736e71b514671c68f265e404ecb6aaeb15"
+}

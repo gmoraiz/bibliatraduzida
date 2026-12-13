@@ -1,0 +1,118 @@
+{
+  "num": 11,
+  "sumario": "<em>Holofernes pergunta a Judith, por que razão deixou ella o seu Povo para vir ter com elle. Ella lhe responde, lisongeando as suas esperanças. Elle lhe faz grandes promessas.</em>",
+  "versiculos": [
+    {
+      "n": 1,
+      "texto": "Então Holofernes lhe disse: Tem bom animo, e não te assustes em teu coração: porque eu nunca fiz mal a homem algum, que quizesse servir ao Rei Nabucodonosor."
+    },
+    {
+      "n": 2,
+      "texto": "E se o teu Povo me não tivesse desprezado, não teria eu levantado contra elle a minha lança."
+    },
+    {
+      "n": 3,
+      "texto": "Mas dize-me agora, por que causa os deixaste tu, e te resolveste a vir para nós?"
+    },
+    {
+      "n": 4,
+      "texto": "E Judith lhe respondeo: Escuta as palavras de tua serva; porque se tu seguires as palavras de tua serva, <sup data-nota=\"fn11_1\"><em>(a)</em></sup> o Senhor te completará a empreza."
+    },
+    {
+      "n": 5,
+      "texto": "Viva pois Nabucodonosor Rei da terra, e viva o seu poder, que tu tens para castigo de todas as almas desencaminhadas: porque não sómente os homens por ti o servem, mas até as féras do campo lhe obedecem."
+    },
+    {
+      "n": 6,
+      "texto": "Porque a sabedoria do teu espirito he célebre em todas as Nações, e por todo o Mundo se publicou, que tu es o unico bom, e poderoso em todo o seu Reino, e por todas as Provincias a tua pericia militar se apregoa."
+    },
+    {
+      "n": 7,
+      "texto": "Sabe-se tambem o que disse Aquior, e não se ignora o modo, com que tu mandaste que elle fosse tratado."
+    },
+    {
+      "n": 8,
+      "texto": "Porque he constante, que o nosso Deos está de tal sorte irritado pelos peccados, que mandou dizer ao Povo pelos seus Profetas, que o entregaria por causa das suas offensas."
+    },
+    {
+      "n": 9,
+      "texto": "E porque os filhos d’Israel offendêrão o seu Deos, o temor de ti está sobrelles."
+    },
+    {
+      "n": 10,
+      "texto": "Além disto a fome os aperta, e pela falta da agua se reputão já como mortos."
+    },
+    {
+      "n": 11,
+      "texto": "<sup data-nota=\"fn11_2\"><em>(b)</em></sup> Elles finalmente tem resolvido matar as suas bestas, e beberem o sangue dellas:"
+    },
+    {
+      "n": 12,
+      "texto": "e as cousas consagradas ao Senhor seu Deos que Deos mandou que se não tocassem, no pão, no vinho, e no azeite, elles resolvêrão gastallas, e querem consumir o que não deverião nem tocar com as mãos: logo como obrão assim, he certo que se hão de perder."
+    },
+    {
+      "n": 13,
+      "texto": "O que sabendo eu tua serva, fugi delles, e o Senhor me enviou a descubrir-te estas cousas."
+    },
+    {
+      "n": 14,
+      "texto": "Porque eu tua serva adoro a Deos, ainda agora estando diante de ti: e a tua serva sahirá, e orará a Deos,"
+    },
+    {
+      "n": 15,
+      "texto": "e elle me dirá quando ha de recompensar o seu peccado, e eu to virei dizer, de modo que eu te levarei <sup data-nota=\"fn11_3\"><em>(c)</em></sup> pelo meio de Jerusalem, e terás todo o Povo d’Israel como as ovelhas, que não tem pastor, e não ladrará nem hum só cão contra ti:"
+    },
+    {
+      "n": 16,
+      "texto": "porque isto me foi revelado pela providencia de Deos."
+    },
+    {
+      "n": 17,
+      "texto": "E porque Deos está irado contra elles, eu fui enviada para te annunciar estas mesmas cousas."
+    },
+    {
+      "n": 18,
+      "texto": "E todas estas palavras agradárão a Holofernes, e aos seus Officiaes, e admirárão a sua sabedoria, e dizião huns para os outros:"
+    },
+    {
+      "n": 19,
+      "texto": "Não ha sobre a terra mulher semelhante a esta, no aspecto, e na fermosura, e na prudencia das palavras."
+    },
+    {
+      "n": 20,
+      "texto": "E Holofernes lhe respondeo: Bem fez Deos, que te enviou adiante do teu Povo, para no-los entregares ás nossas mãos:"
+    },
+    {
+      "n": 21,
+      "texto": "e já que a tua promessa he boa, se o teu Deos me fizer isto, será elle tambem o meu Deos, e tu serás grande na casa de Nabucodonosor, e o teu nome será affamado em toda a terra."
+    }
+  ],
+  "notas": {
+    "fn11_1": {
+      "rotulo": "<em>(a) O Senhor te completará a empreza.</em>",
+      "texto": "O Texto Grego diz assim: <em>O Senhor acaba[r]á comtigo todo o negocio, e o meu Senhor não verá frustrados os seus intentos.</em> Saci.",
+      "correcoes": [
+        {
+          "imagem": "/edicoes/figueiredo-original/judite/11-nota-a.png",
+          "descricao": "Jdt 11,4, nota (a), falha no fim da palavra após «O Senhor».",
+          "local": "Figueiredo original, tomo VIII, p. 277 (PDF 317), Jdt 11,4, nota (a)",
+          "explicacao": "Da letra antes do á resta apenas o traço superior. A nota da edição de 1950 traz a palavra inteira. A restituição na original é conjectural.",
+          "sugestao": "r",
+          "fonte": {
+            "titulo": "Figueiredo 1950, volume IV, p. 267, Jdt 11,4, nota (1), «O Senhor acabará contigo».",
+            "url": "/edicoes/figueiredo/judite/11.pdf#page=1"
+          },
+          "pdf": "/edicoes/figueiredo-original/judite/11.pdf#page=1"
+        }
+      ]
+    },
+    "fn11_2": {
+      "rotulo": "<em>(b) Elles finalmente, &c.</em>",
+      "texto": "Accrescenta o Grego: <em>elles mesmos estão resolutos a comer viandas, e servirem-se de outros alimentos prohibidos pela Lei; e por isso mandárão a Jerusalem para obterem do Senado a licença para isto.</em> Em Jerusalem era onde residia o Synedrim, que os Judeos consultavão, quando occorrião difficuldades em a Lei para se decidirem. Tirino."
+    },
+    "fn11_3": {
+      "rotulo": "<em>(c) Pelo meio de Jerusalem.</em>",
+      "texto": "O Grego tem: <em>Eu te levarei pelo meio da Judéa até Jerusalem.</em> Pereira."
+    }
+  }
+}

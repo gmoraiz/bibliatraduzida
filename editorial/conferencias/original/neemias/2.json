@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-08.pdf",
+      "paginas": [
+        123,
+        128
+      ],
+      "sha256": "9bf5b1be66890eb068dbf6d261a5609df7e686fd576c24f21adfd04be059f558"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Succedeo pois (a) no mez de Nisan"
+  },
+  "ultimo": {
+    "versiculo": 20,
+    "trecho": "nem sois conhecidos em Jerusalem."
+  },
+  "recorte_sha256": "4cfabd4af4e79df150f9f2c3b6d4905e33256791c83b67916a7a4632d3a6ab80",
+  "observacao": "O verso 20 e a nota (k) terminam na página 128. Retirada a página 129, início do capítulo III.",
+  "ocr_sha256": "a97a0509f9aa99171522488cf81840eb0586d85c9dc0c61ea82482d82dcbccdd"
+}

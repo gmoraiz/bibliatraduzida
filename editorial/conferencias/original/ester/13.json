@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-08.pdf",
+      "paginas": [
+        401,
+        405
+      ],
+      "sha256": "9bf5b1be66890eb068dbf6d261a5609df7e686fd576c24f21adfd04be059f558"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "(a) O mui grande Rei"
+  },
+  "ultimo": {
+    "versiculo": 18,
+    "trecho": "inevitavel os ameaçava."
+  },
+  "recorte_sha256": "3a4a5529639a61fdeaf98605f204649075d7812072592be3e0ead798ba50f8a5",
+  "observacao": "O v. 17 termina na p. 405, que também contém 14,1–3.",
+  "ocr_sha256": "89f3cb68d7fc7f7dd55d588e098f97fba1afb84e6068aba3e4f839e6db44438a"
+}

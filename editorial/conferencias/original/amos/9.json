@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-16.pdf",
+      "paginas": [
+        346,
+        351
+      ],
+      "sha256": "969a20bff96798ad67e5ebb1cae207bc9ca283c0da419fa10780a40021cea149"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Eu vi o Senhor que estava"
+  },
+  "ultimo": {
+    "versiculo": 15,
+    "trecho": "diz o Senhor teu Deos."
+  },
+  "recorte_sha256": "a8128a7c01e690bd8e13eff00d4867e74e2387143df0229b614e00d2f11fbc05",
+  "observacao": "Início sob 8,14. A nota (d) passa da p. 349 à 350. Fim do livro na p. 351, excluída a página em branco 352.",
+  "ocr_sha256": "54536da5736d6905e0f88927bf4746a9b8deba2c41daf24abba3c3c4662ff4a9"
+}

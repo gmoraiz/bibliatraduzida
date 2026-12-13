@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-11.pdf",
+      "paginas": [
+        244,
+        251
+      ],
+      "sha256": "a49c1f6dc3f312b6d3fd1127c12dfbd30a5c440e22d79dad1455b796c3c172a2"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "TOdas as cousas tem seu tempo"
+  },
+  "ultimo": {
+    "versiculo": 22,
+    "trecho": "que ha de ser depois delle?"
+  },
+  "recorte_sha256": "c204b644f117efa52f828adac2e51014c147eb810e9a4d9b7025db9d8bf8d024",
+  "observacao": "Notas (c), (g), (m) seguem nas pp. 245, 246 e 247. A p. 251 contém o fim de 3:22 e o início de 4.",
+  "ocr_sha256": "e137d16a915f63acc580a26290ee5be547ab4c20a130856e3d9f9c0549a79290"
+}

@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-16.pdf",
+      "paginas": [
+        228,
+        231
+      ],
+      "sha256": "969a20bff96798ad67e5ebb1cae207bc9ca283c0da419fa10780a40021cea149"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "E o Senhor me disse"
+  },
+  "ultimo": {
+    "versiculo": 5,
+    "trecho": "os bens que elle lhes terá feito."
+  },
+  "recorte_sha256": "b928ea42fd329d3bd6aa737c7d4ce19fbd882346c40bbb9535830aa397ce5b05",
+  "observacao": "Pp. 194–197. A nota (f) termina após a abertura de 4. Duas leituras do sumário, dos versículos e dos rodapés.",
+  "ocr_sha256": "18e383337aeea917c882d55ceb79819fc144aecb777c032548766d069f59a445"
+}

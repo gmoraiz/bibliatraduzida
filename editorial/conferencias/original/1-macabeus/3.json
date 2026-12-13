@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-17.pdf",
+      "paginas": [
+        57,
+        69
+      ],
+      "sha256": "ba68ba85a4ae70af8279b61a52d9f636b262b2f79b932c481cfb24d01f65005c"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Então se levantou em lugar"
+  },
+  "ultimo": {
+    "versiculo": 60,
+    "trecho": "vontade de Deos no Ceo."
+  },
+  "recorte_sha256": "b78ac15a3d4a4ed7f3a67d7be867f820027fe9bc6a9ae14841e64c692b16145e",
+  "observacao": "Começa na p. impressa 31 e termina na 43. Remissões à margem de 3,56. Cotejo integral em duas leituras. A nota (c) termina na p. física 60. Lê-se «pera» em 3,39 e «leagria» em 3,45. As fotografias documentam as perdas em 1 Mc 3,17 (p. 34), 1 Mc 3,24 (p. 35). As restituições são conjecturais.",
+  "ocr_sha256": "21f9116e64c4eabf490e78c99439ea1c30b1077ce06425938f5fe55d3bdb3b5a"
+}

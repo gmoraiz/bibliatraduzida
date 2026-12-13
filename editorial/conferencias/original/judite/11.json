@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-08.pdf",
+      "paginas": [
+        317,
+        321
+      ],
+      "sha256": "9bf5b1be66890eb068dbf6d261a5609df7e686fd576c24f21adfd04be059f558"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Então Holofernes lhe disse"
+  },
+  "ultimo": {
+    "versiculo": 21,
+    "trecho": "affamado em toda a terra."
+  },
+  "recorte_sha256": "7bc27262df67348c22e9913036e68355c9ed33c7e6d9eb07e3df8b1aabadcbf6",
+  "observacao": "V. 21 termina na p. 321, acima de 12. Na nota (a) de 11,4, a fotografia documenta a falha em «acaba[r]á», restituição conjectural apoiada na nota (1) de 1950.",
+  "ocr_sha256": "896021aaed10cc2b87191b67d9d81b3550e77c206ab8fe0df1124c7f86e83f84"
+}

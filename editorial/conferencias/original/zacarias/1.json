@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-16.pdf",
+      "paginas": [
+        487,
+        493
+      ],
+      "sha256": "969a20bff96798ad67e5ebb1cae207bc9ca283c0da419fa10780a40021cea149"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "No segundo anno do Reinado"
+  },
+  "ultimo": {
+    "versiculo": 21,
+    "trecho": "a fim de o arruinar."
+  },
+  "recorte_sha256": "c9bd2a1f32970a783b7a401b52eafea861fba3587eb56781c56911ac6dd2cbbb",
+  "observacao": "A Prefação ocupa as pp. 485–486. Os vv. 3, 6, 9, 12 e 16 atravessam páginas. A nota (g) termina na p. 493.",
+  "ocr_sha256": "a0e3012f8c3360b442198d6cee93ea9355e3eb7d10963bba3da2a100d291b7d6"
+}

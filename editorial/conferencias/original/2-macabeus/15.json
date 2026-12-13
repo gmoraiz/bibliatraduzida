@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-17.pdf",
+      "paginas": [
+        407,
+        417
+      ],
+      "sha256": "ba68ba85a4ae70af8279b61a52d9f636b262b2f79b932c481cfb24d01f65005c"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Ora Nicanor"
+  },
+  "ultimo": {
+    "versiculo": 40,
+    "trecho": "Acabarei pois aqui."
+  },
+  "recorte_sha256": "69f9388e1757cfc1c853ed3b1ae641ab38063aac1b50899c76e64f65348f0ff2",
+  "observacao": "Retiradas sete páginas posteriores ao fim do livro. A p. 381 traz o fim do rodapé de 14,46 e a 391 encerra o tomo com a nota (h) de 15,39 e o fecho «FIM Dos dous Livros dos Maccabeos, e do Testamento Velho.»",
+  "ocr_sha256": "f3796a96f2bc359a20e8bd61f6897a6c4d6ea1000b01181177b5ab031df62b17"
+}

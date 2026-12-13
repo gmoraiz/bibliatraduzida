@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-08.pdf",
+      "paginas": [
+        151,
+        162
+      ],
+      "sha256": "9bf5b1be66890eb068dbf6d261a5609df7e686fd576c24f21adfd04be059f558"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "E depois que o muro se acabou"
+  },
+  "ultimo": {
+    "versiculo": 73,
+    "trecho": "ficárão habitando nas suas Cidades."
+  },
+  "recorte_sha256": "7e1c6175725145e925178f896bcfe9d79481c3b389129d4a015e5e6bf091ac8f",
+  "observacao": "Páginas impressas 111–122, compartilhadas com VI e VIII. O v. 43 termina em «filhos», e 44 começa «d’Oduia». A observação em itálico entre 69 e 70 remete à nota (*) da p. 121. Fotografias documentam três letras falhadas, com restituições conjecturais em «preced[e]o» e «Geb[a]» (7,33, nota e, p. 115) e em «G[a]her» (7,49, p. 117).",
+  "ocr_sha256": "9f435d771b296db3e1baaeecdcf1aed63feb4254d2037637a293cda5fd2c5299"
+}

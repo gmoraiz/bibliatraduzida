@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-16.pdf",
+      "paginas": [
+        409,
+        413
+      ],
+      "sha256": "969a20bff96798ad67e5ebb1cae207bc9ca283c0da419fa10780a40021cea149"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Ouvi o que diz o Senhor"
+  },
+  "ultimo": {
+    "versiculo": 16,
+    "trecho": "o opprobrio do meu Povo."
+  },
+  "recorte_sha256": "80a9ea11e441f08f8f79104d36c3ba32aa74d87d4253b26c539374816c997ce5",
+  "observacao": "Extremos comuns a 5 e 7. A nota (d) termina na 412 e a nota (e) acompanha o fim do v. 16 na 413. Fotografias nos rodapés documentam as perdas parciais. Leituras conjecturais em «PEREI[R]A», «Vu[l]gata», «[o]pprobrium», «portabi[t]is», «populo[r]um».",
+  "ocr_sha256": "af06cca9bdbb99d501e52aa94627c6a441e1914c585018f78f2c116b33058a4b"
+}

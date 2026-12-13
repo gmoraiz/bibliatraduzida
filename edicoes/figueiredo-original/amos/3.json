@@ -1,0 +1,80 @@
+{
+  "num": 3,
+  "sumario": "<em>Reprehensões e avisos do Senhor ás doze Tribus d’Israel.</em>",
+  "versiculos": [
+    {
+      "n": 1,
+      "texto": "Ouvi a palavra, que proferio o Senhor a respeito de vós, filhos d’Israel: a respeito de toda a linhagem, que eu tirei da terra do Egypto, dizendo:"
+    },
+    {
+      "n": 2,
+      "texto": "De todas as linhagens da terra só a vós vos conheci: por isso virei com a minha visita sobre vós para castigar todas as vossas iniquidades."
+    },
+    {
+      "n": 3,
+      "texto": "Acaso andaráõ dous juntos, se elles se não ajustarem entre si?"
+    },
+    {
+      "n": 4,
+      "texto": "Acaso rugirá o leão no bosque, sem que elle tenha achado alguma preza? acaso fará o leãosinho soar a sua voz do seu covil, sem que esteja em termos de lançar a garra a alguma cousa?"
+    },
+    {
+      "n": 5,
+      "texto": "acaso cahirá huma ave no laço posto na terra, sem que haja quem lho arme? acaso tirar-se-ha da terra o laço, antes que tenha apanhado alguma cousa?"
+    },
+    {
+      "n": 6,
+      "texto": "Se soará a trombeta na Cidade, sem que o Povo se não assuste? se acontecerá algum mal na Cidade, que o Senhor não fizesse?"
+    },
+    {
+      "n": 7,
+      "texto": "Porque o Senhor Deos não faz nada, sem ter revelado antes o seu segredo aos Profetas seus servos."
+    },
+    {
+      "n": 8,
+      "texto": "O leão rugirá, quem não temerá? o Senhor Deos fallou, quem não profetizará?"
+    },
+    {
+      "n": 9,
+      "texto": "Fazei ouvir isto nas casas d’Azot, e nos Palacios da Terra do Egypto: e dizei: Ajuntai-vos sobre os montes de Samaria, e vede as loucuras sem número que se fazem no meio della, os que no seu mais interior centro padecem calumnias."
+    },
+    {
+      "n": 10,
+      "texto": "E elles não souberão que cousa era fazer justiça, diz o Senhor, ajuntando em suas casas hum Thesouro de iniquidades, e de rapinas."
+    },
+    {
+      "n": 11,
+      "texto": "Por cuja causa isto diz o Senhor Deos: A terra será attribulada, e cercada: e a tua força se te tirará, e as tuas casas serão saqueadas."
+    },
+    {
+      "n": 12,
+      "texto": "Isto diz o Senhor: Como acontece quando hum pastor chega a arrancar da boca do leão as duas pernas, <sup data-nota=\"fn3_1\"><em>(a)</em></sup> ou a ponta d’huma orelha: assim serão livrados os filhos d’Israel, que habitão em Samaria <sup data-nota=\"fn3_2\"><em>(b)</em></sup> descançados no angulo do seu leito, e na cama de Damasco."
+    },
+    {
+      "n": 13,
+      "texto": "Ouvi isto, e declarai-o publicamente á Casa de Jacob, diz o Senhor Deos dos Exercitos:"
+    },
+    {
+      "n": 14,
+      "texto": "que no dia em que eu começar <sup data-nota=\"fn3_3\"><em>(c)</em></sup> a punir as prevaricações d’Israel, virei com a minha visita sobrelle, e sobre os Altares de Bethel: e os angulos do Altar serão cortados, e cahiráõ por terra."
+    },
+    {
+      "n": 15,
+      "texto": "E deitarei abaixo o Palacio d’inverno com o Palacio de verão: e as casas ornadas de marfim pereceráõ, e huma grande multidão de edificios serão destruidos, diz o Senhor."
+    }
+  ],
+  "notas": {
+    "fn3_1": {
+      "rotulo": "<em>(a)</em>",
+      "texto": "<em>Ou a ponta d’huma orelha.</em> Sobentende-se d’huma ovelha, ou de outra qualque rez, de quem o leão tenha devorado todos os mais membros. De Carrieres."
+    },
+    "fn3_2": {
+      "rotulo": "<em>(b)</em>",
+      "texto": "<em>Descançados no angulo do seu leito, e na cama de Damasco.</em> Isto he, confiados na prosperidade domestica, e na alliança com os Syros, cuja Metrópole era Damasco. Calmet."
+    },
+    "fn3_3": {
+      "rotulo": "<em>(c)</em>",
+      "texto": "<em>A punir.</em> A’ letra, <em>a visitar.</em> Pereira."
+    }
+  }
+}

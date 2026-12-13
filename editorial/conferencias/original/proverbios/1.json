@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-11-pr-1.pdf",
+      "paginas": [
+        1,
+        7
+      ],
+      "sha256": "66864b7f72c4437bd438a3e0eb3a15e7ccec72f2d745dd93047bc527c4140e99"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Parabolas de Salamão"
+  },
+  "ultimo": {
+    "versiculo": 33,
+    "trecho": "sem receio de mal algum."
+  },
+  "observacao": "Tomo XI, 1799, pp. físicas 29–35 de at-11.pdf. Cópia de trabalho com as pp. ímpares recompostas das fotografias 0029, 0031, 0033 e 0035 de testamentovelhot11pere_orig_jp2.tar, do mesmo exemplar. Notas (a), (b) e (h) continuam respectivamente nas pp. impressas 2, 3 e 7. O capítulo II começa na p. 8.",
+  "recorte_sha256": "18a1cce1866557cc0bef4514543503f918ad4ff3ee2cf748c5f1a690fedbdf5e",
+  "ocr_sha256": "4c51a9249813e41dfb15b88a914f1946604c12ec182b50815442b888751e3b22"
+}

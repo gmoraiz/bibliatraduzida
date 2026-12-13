@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-04.pdf",
+      "paginas": [
+        266,
+        271
+      ],
+      "sha256": "020e8202d54ce05e37266724765da096cb5139ede583a57655e9423197752c82"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Depois desceo Sansão"
+  },
+  "ultimo": {
+    "versiculo": 20,
+    "trecho": "o tinhão acompanhado na voda."
+  },
+  "recorte_sha256": "53906ccfc92f55d27d90e1d0204396a4eeab2020253df8f6ffd2c10702cec083",
+  "observacao": "As páginas extremas são compartilhadas com 13 e 15. A última nota termina na página 271.",
+  "ocr_sha256": "d1a452fe355c545c235a005f15d0c0bc4cf78b70fad8725e0f07170840cfff91"
+}

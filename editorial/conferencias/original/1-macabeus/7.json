@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-17.pdf",
+      "paginas": [
+        114,
+        126
+      ],
+      "sha256": "ba68ba85a4ae70af8279b61a52d9f636b262b2f79b932c481cfb24d01f65005c"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "(a) No anno cento e sincoenta"
+  },
+  "ultimo": {
+    "versiculo": 50,
+    "trecho": "por huns poucos de dias."
+  },
+  "recorte_sha256": "a98fd89341c54cef8d1a4eb7d8df73bbf414f3aff557c59cfd97fd5dcb63e6a4",
+  "observacao": "A nota (b) passa à p. 115. Na p. 126 terminam os vv. 49–50 e começa 8. A p. 89 traz o rótulo (d sem fecho no rodapé. Na p. 99, as fotografias 7-v47.png e 7-v48.png comprovam a perda parcial de uma letra por versículo. As propostas cortá[r]ão e passá[r]ão são conjecturais.",
+  "ocr_sha256": "d868ae33eac9d7df0c0442cc70f03d9504c751eea457ae74a3e6f74319ee00e9"
+}

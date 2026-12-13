@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-08.pdf",
+      "paginas": [
+        162,
+        168
+      ],
+      "sha256": "9bf5b1be66890eb068dbf6d261a5609df7e686fd576c24f21adfd04be059f558"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "E chegou o setimo mez"
+  },
+  "ultimo": {
+    "versiculo": 18,
+    "trecho": "a Collecta segundo o rito."
+  },
+  "recorte_sha256": "826bc816d2d4d6f232e1127adddf68a765770049f8cdd9e11625f3b7c0459ca3",
+  "observacao": "Páginas impressas 122–128, em comum com VII e IX. Data junto ao v. 1. Nota (a) lida até a página 123 e nota (h) antes de IX.",
+  "ocr_sha256": "95d91e7a172bee0fda5dbbbdc43ef6790a51dbef89d15bfb5f43d701ea8deea7"
+}

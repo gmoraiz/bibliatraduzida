@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-08.pdf",
+      "paginas": [
+        278,
+        281
+      ],
+      "sha256": "9bf5b1be66890eb068dbf6d261a5609df7e686fd576c24f21adfd04be059f558"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Então os Reis"
+  },
+  "ultimo": {
+    "versiculo": 15,
+    "trecho": "as tropas do seu exercito."
+  },
+  "recorte_sha256": "a4bbea85e998deb9a7f8abcfbe81c1e47c907f3a4077ce87ff3c059cb6600786",
+  "observacao": "Páginas 278 e 281 compartilhadas com 2 e 4. V. 15 termina na p. 281.",
+  "ocr_sha256": "54febf0a04b94028d165612df2217df2021daa39858c67300a14844fb7217634"
+}

@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-08.pdf",
+      "paginas": [
+        405,
+        409
+      ],
+      "sha256": "9bf5b1be66890eb068dbf6d261a5609df7e686fd576c24f21adfd04be059f558"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "A Rainha Esther, temendo"
+  },
+  "ultimo": {
+    "versiculo": 19,
+    "trecho": "livra-me do meu temor."
+  },
+  "recorte_sha256": "d67e0680f224f2fd8e4bb8f9cfb8901f9e494f7302adaa8e5d7b084875985a99",
+  "observacao": "As notas (a) e (c) continuam nas pp. 407 e 408. O capítulo termina antes de 15 na p. 409.",
+  "ocr_sha256": "c323e39cf875796a4866667d23d224e7d0e9ede7273196bf903575ef9aae73f5"
+}

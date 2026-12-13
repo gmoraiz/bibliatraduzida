@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-16.pdf",
+      "paginas": [
+        494,
+        497
+      ],
+      "sha256": "969a20bff96798ad67e5ebb1cae207bc9ca283c0da419fa10780a40021cea149"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "E Levantei os meus olhos"
+  },
+  "ultimo": {
+    "versiculo": 13,
+    "trecho": "da sua santa Habitação."
+  },
+  "recorte_sha256": "cbb9e05f21e5f40a7ad4f610f50b8259b7d77a8c5e593db76a148fe163043e3d",
+  "observacao": "As notas (a) e (d) continuam nas pp. 495 e 496. O v. 10 termina na p. 497.",
+  "ocr_sha256": "edd718541a7f7fbce99734f78e10be3e8d0f84aa56242ab5a8ab6a5bcc881675"
+}

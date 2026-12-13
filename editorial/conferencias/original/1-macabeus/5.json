@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-17.pdf",
+      "paginas": [
+        83,
+        98
+      ],
+      "sha256": "ba68ba85a4ae70af8279b61a52d9f636b262b2f79b932c481cfb24d01f65005c"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "E Aconteceo que assim que as"
+  },
+  "ultimo": {
+    "versiculo": 68,
+    "trecho": "a terra de Juda."
+  },
+  "recorte_sha256": "d371e12216b11c1a8074bb24497d31910f609542742514e5e453594a2660b9fa",
+  "observacao": "A nota (a) passa à p. 84. A p. 98 contém também o início de 6. A p. 88 traz «Estes erão so Póvos» na nota (g). O v. 34 começa na p. 90 e passa à p. 91. A nota (e) de 5,11 está na p. física 86. A ampliação confirma «Jordão» na nota (f) mesmo com a tinta falha.",
+  "ocr_sha256": "aea860d5714a60993aa1cfaed1031fc06b61e09386e41485c830b8ab52b4591e"
+}

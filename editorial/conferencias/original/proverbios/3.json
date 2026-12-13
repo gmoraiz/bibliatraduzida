@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-11.pdf",
+      "paginas": [
+        40,
+        45
+      ],
+      "sha256": "a49c1f6dc3f312b6d3fd1127c12dfbd30a5c440e22d79dad1455b796c3c172a2"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Filho meu, não te esqueças"
+  },
+  "ultimo": {
+    "versiculo": 35,
+    "trecho": "a sua ignominia."
+  },
+  "observacao": "A primeira página contém 2:22 e 3:1–5. O v. 5 termina na p. 41. O v. 18 e a nota (c) continuam na p. 43. O capítulo IV começa na p. 46.",
+  "recorte_sha256": "42f6bccbe5cb25c1a6a867ef2ec1c6b193bdac34af4348816b9ca36240bb38d8",
+  "ocr_sha256": "0ae8f4d91bf8d61b7d1b151b3e8129594233dbfb0ecdec2c30c1f82d7adbb01a"
+}

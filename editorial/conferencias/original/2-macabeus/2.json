@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-17.pdf",
+      "paginas": [
+        263,
+        272
+      ],
+      "sha256": "ba68ba85a4ae70af8279b61a52d9f636b262b2f79b932c481cfb24d01f65005c"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "(a) Ora nas Relações"
+  },
+  "ultimo": {
+    "versiculo": 33,
+    "trecho": "e succintos no corpo della."
+  },
+  "recorte_sha256": "6f2a67aa247b3cefb44ed697e83eb04552db1e74b47a0e94620a8719a7e19a34",
+  "observacao": "Páginas impressas 237–246. A p. 237 começa pelo fim de 1,35 e 1,36.",
+  "ocr_sha256": "db4d20f372509b597b9f349721aea14436fbbc731cdb4697300a826531c66ee2"
+}

@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-08.pdf",
+      "paginas": [
+        249,
+        251
+      ],
+      "sha256": "9bf5b1be66890eb068dbf6d261a5609df7e686fd576c24f21adfd04be059f558"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Quando porém o moço"
+  },
+  "ultimo": {
+    "versiculo": 13,
+    "trecho": "se comportasse irreprehensivel."
+  },
+  "recorte_sha256": "5a91de3909a494d98c7f7f9009d3268cf4d36b40e130e084865de3c94c702929",
+  "observacao": "Reposto o início na p. 249, compartilhada com 9, e a p. 250. O v. 10 termina na p. 251.",
+  "ocr_sha256": "20582280415c35b34bc10aa1cb003719f4b4ba18268838d1cd2380db241f00f1"
+}

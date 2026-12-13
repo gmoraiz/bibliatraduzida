@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-04.pdf",
+      "paginas": [
+        208,
+        217
+      ],
+      "sha256": "020e8202d54ce05e37266724765da096cb5139ede583a57655e9423197752c82"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Tornárão os filhos d’Israel a fazer"
+  },
+  "ultimo": {
+    "versiculo": 40,
+    "trecho": "e orvalho em toda a terra."
+  },
+  "recorte_sha256": "c23afbd8f361f5749206482602b40c258657263b87259a9b04945aeaa20bfad6",
+  "observacao": "A página 208 contém 5:32 e a 217 abre o capítulo VII. Excluída a página 218, já do capítulo VII.",
+  "ocr_sha256": "4821d1701e6afba9c9aa50b018af5bf727e913be5be26fa8794a94a9db2ec09d"
+}

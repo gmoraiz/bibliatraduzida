@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-16.pdf",
+      "paginas": [
+        252,
+        258
+      ],
+      "sha256": "969a20bff96798ad67e5ebb1cae207bc9ca283c0da419fa10780a40021cea149"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Não te alegres, Israel"
+  },
+  "ultimo": {
+    "versiculo": 17,
+    "trecho": "andarão errantes entre as nações."
+  },
+  "recorte_sha256": "4dc3f512e4ab5b978967d945a7cad43644597eefec41b0e67b318add0092e60b",
+  "observacao": "Pp. 218–224. Incluída a página física 258 com o fim de 9:17 e o início de 10. Duas leituras do sumário, dos versículos e dos rodapés. Fotografias das falhas e restituições conjecturais em «cu[l]to» (8, nota e), «gl[o]ria» (11).",
+  "ocr_sha256": "6c51b150ba2005c861a37233968b2aaf314c27f512ff05b5e963b9e3057e1bae"
+}

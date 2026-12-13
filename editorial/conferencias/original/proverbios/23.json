@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-11.pdf",
+      "paginas": [
+        154,
+        160
+      ],
+      "sha256": "a49c1f6dc3f312b6d3fd1127c12dfbd30a5c440e22d79dad1455b796c3c172a2"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "QUando te assentares"
+  },
+  "ultimo": {
+    "versiculo": 35,
+    "trecho": "mais vinho para beber?"
+  },
+  "observacao": "A p. 126 encerra XXII. As notas (e) e (h) continuam nas pp. 128 e 130. O v. 31 continua na p. 132.",
+  "recorte_sha256": "3a31d79e2c9ce503a340d6e5c7b43de66ea1d9032176dda3a56952544103f97a",
+  "ocr_sha256": "14385b4b6a440a064f4d3ee30162d2ea4455e83d2ca67e8ad450f1a508dbd2f0"
+}

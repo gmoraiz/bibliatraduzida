@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-04.pdf",
+      "paginas": [
+        261,
+        266
+      ],
+      "sha256": "020e8202d54ce05e37266724765da096cb5139ede583a57655e9423197752c82"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Tornando os filhos d’Israel"
+  },
+  "ultimo": {
+    "versiculo": 25,
+    "trecho": "entre Saráa, e Esthaol."
+  },
+  "recorte_sha256": "478ff946a4c3a830334754ce4a78e396d80d76b6f71cbae7a8b4451ccac329e4",
+  "observacao": "O capítulo 14 começa na página 266. A nota (b) de 13:5 continua na página 262.",
+  "ocr_sha256": "73d79151ccabea8cd2db377f18e2b224e5ab12545736367091c8648b7a88ef48"
+}

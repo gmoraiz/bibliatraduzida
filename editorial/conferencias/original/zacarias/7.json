@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-16.pdf",
+      "paginas": [
+        516,
+        519
+      ],
+      "sha256": "969a20bff96798ad67e5ebb1cae207bc9ca283c0da419fa10780a40021cea149"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "E Aconteceo que no anno"
+  },
+  "ultimo": {
+    "versiculo": 14,
+    "trecho": "deserto esta terra appetecivel."
+  },
+  "recorte_sha256": "ec1d6ee7a16e0671f3128f5b0a06e193d071b99008f57889e8886def062f3421",
+  "observacao": "As notas (a) e (b) estão nas pp. 516 e 517. O v. 6 termina no alto da p. 518.",
+  "ocr_sha256": "d498fe1d4bd3c55e25c64358f5d5d207f4e99feedfc9720c57d5143db3c08459"
+}

@@ -1,0 +1,110 @@
+{
+  "num": 11,
+  "sumario": "<em>Dar esmola. Obras de Deos incognitas. Ter continuamente diante dos olhos o Juizo de Deos. Vaidade da mocidade.</em>",
+  "versiculos": [
+    {
+      "n": 1,
+      "texto": "<sup data-nota=\"fn11_1\"><em>(a)</em></sup> LAnça o teu pão sobre as aguas que passão: porque depois de muitos tempos o acharás."
+    },
+    {
+      "n": 2,
+      "texto": "<sup data-nota=\"fn11_2\"><em>(b)</em></sup> Reparte delle com sete, e ainda com oito: <sup data-nota=\"fn11_3\"><em>(c)</em></sup> porque não sabes que mal estará para vir sobre a terra."
+    },
+    {
+      "n": 3,
+      "texto": "<sup data-nota=\"fn11_4\"><em>(d)</em></sup> Se as nuvens estiverem carregadas, ellas derramaráõ chuva sobre a terra. Se a arvore cahir para a parte do Meio dia, ou para a do Norte, <sup data-nota=\"fn11_5\"><em>(e)</em></sup> em qualquer lugar, onde cahir, ahi ficará."
+    },
+    {
+      "n": 4,
+      "texto": "<sup data-nota=\"fn11_6\"><em>(f)</em></sup> O que observa o vento, não semêa: e o que considera as nuvens, nunca segará."
+    },
+    {
+      "n": 5,
+      "texto": "Do modo que tu ignoras, <sup data-nota=\"fn11_7\"><em>(g)</em></sup> qual seja o caminho do espirito, e de que sorte se compaginem os ossos no ventre da pejada; assim tambem não conheces as obras de Deos, <sup data-nota=\"fn11_8\"><em>(h)</em></sup> que he o Creador de todas as cousas."
+    },
+    {
+      "n": 6,
+      "texto": "<sup data-nota=\"fn11_9\"><em>(i)</em></sup> Semêa de manhã a tua semente, e de tarde não cesse a tua mão de fazer o mesmo: porque não sabes qual das duas antes nascerá, se esta, ou aquella: e se ambas nascerem a hum tempo, será melhor."
+    },
+    {
+      "n": 7,
+      "texto": "<sup data-nota=\"fn11_10\"><em>(l)</em></sup> A luz he doce, e he cousa deleitavel aos olhos o ver o Sol."
+    },
+    {
+      "n": 8,
+      "texto": "Se o homem viver muitos annos, e em todos elles se alegrar, <sup data-nota=\"fn11_11\"><em>(m)</em></sup> deve trazer á lembrança o tempo tenebroso, e os muitos dias: pois quando elles vierem, serão convencidas de vaidade as cousas passadas."
+    },
+    {
+      "n": 9,
+      "texto": "<sup data-nota=\"fn11_12\"><em>(u)</em></sup> Regozija-te pois, ó mancebo, na tua mocidade, e viva em alegria o teu coração na flor de teus annos, e anda conforme os caminhos do teu coração, e segundo os desejos em que põem a mira os teus olhos: mas sabe que Deos te fará dar conta no seu juizo de todas estas cousas."
+    },
+    {
+      "n": 10,
+      "texto": "Lança fóra do teu coração a ira, e alonga da tua carne a malicia. Porque a mocidade, e o deleite são humas cousas vans."
+    }
+  ],
+  "notas": {
+    "fn11_1": {
+      "rotulo": "<em>(a)</em>",
+      "texto": "<em>Lança o teu pão, &c.</em> A todos os pobres, que passão como a corrente d’hum rio, da esmola, sem esperar delles recompensa alguma temporal; porque no tremendo dia da resurreição dos mortos, ella te aproveitará para entrares na Bemaventurança. Ora pelas <em>aguas</em> se entende a multidão de homens ainda noutros lugares da Escritura. Veja-se o Livro II. dos Reis XIV. 14: com o Apocalypse XVII. 15. Pereira."
+    },
+    "fn11_2": {
+      "rotulo": "<em>(b)</em>",
+      "texto": "<em>Reparte delle com sete, e ainda com oito.</em> Quer dizer, reparte com todos os necessitados: que he o que tambem depois disse Christo, Luc. VI. 30. <em>Omni petenti te, tribue</em>: Dá a todo aquelle, que te pedir. Poz Salamão o numero definitivo pelo indefinido; <em>sete</em>, ou <em>oito</em>, por muitos. Assim Miquéas, V. 5. <em>Septem pastores, & octo primates</em>: Sete Pastores, e oito Magnates; isto he, muitos. Donde infere S. Jeronymo, que se deve favorecer a todos, sem differença: <em>Indiscrete faciendum benè.</em> Pereira."
+    },
+    "fn11_3": {
+      "rotulo": "<em>(c)</em>",
+      "texto": "<em>Porque não sabes que mal, &c.</em> Do qual te poderá livrar a esmola, segundo o que diz o Ecclesiastico XXIX. 15. e o Salmo XL. 1. Atéqui Menoquio. Porém Calmet aponta a razão de que podendo vir a empobrecer o rico, deve agora fazer aos outros o mesmo que elle então ha de desejar tambem lhe fação. Pereira."
+    },
+    "fn11_4": {
+      "rotulo": "<em>(d)</em>",
+      "texto": "<em>Se as nuvens, &c.</em> Do mesmo modo que as nuvens derramão agua indifferentemente sobre a terra; assim tambem os ricos devem mostrar, por meio de liberaes esmolas, o seu enternecido animo, e entranhas de piedade para com todos os pobres. Pereira."
+    },
+    "fn11_5": {
+      "rotulo": "<em>(e)</em>",
+      "texto": "<em>Em qualquer lugar, onde cahir, &c.</em> Onde quer que tu cahires derribado pela tempest[a]de da morte, ahi permanecerás para sempre: <em>Mortis tempestate subversus, ubicumque cecideris, ibi jugiter remanebis.</em> S. Jeronymo.",
+      "correcoes": [
+        {
+          "imagem": "/edicoes/figueiredo-original/eclesiastes/11-nota-e.png",
+          "descricao": "Trecho de Ecl 11:3, nota (e), com falha em «tempest[a]de».",
+          "local": "Figueiredo original, tomo XI, p. 270 (PDF 298), Ecl 11:3, nota (e)",
+          "explicacao": "Restam dois pontos entre o t e o d. A citação latina da mesma nota confirma o sentido da expressão «tempestade da morte». A restituição é conjectural.",
+          "sugestao": "a",
+          "fonte": {
+            "titulo": "Eclesiastes 11:3, nota (e), «Mortis tempestate», tomo XI, p. 270.",
+            "url": "/edicoes/figueiredo-original/eclesiastes/11.pdf#page=2"
+          },
+          "pdf": "/edicoes/figueiredo-original/eclesiastes/11.pdf#page=2"
+        }
+      ]
+    },
+    "fn11_6": {
+      "rotulo": "<em>(f)</em>",
+      "texto": "<em>O que observa o vento, &c.</em> Nestas palavras condemna o Sabio a malicia, e o ignorante escrupulo de muitos ricos, que se escusão de dar esmola por não fazerem mais despezas do que tem, ou porque lhes póde faltar para o futuro, ou por outros quaesquer pretextos nascidos da sua avareza, deixando assim de lucrar a recompensa, que pelo bem feito aos pobres havião sem duvida alguma de merecer. Pereira."
+    },
+    "fn11_7": {
+      "rotulo": "<em>(g)</em>",
+      "texto": "<em>Qual seja o caminho do espirito.</em> Isto he, como se infunda a alma no corpo, e o anime. Outros entendem a palavra <em>espirito</em> pelo <em>vento.</em> Pereira."
+    },
+    "fn11_8": {
+      "rotulo": "<em>(h)</em>",
+      "texto": "<em>Que he o Creador de todas as cousas.</em> E que por isso te póde dar por muitos meios da sua Providencia cabedaes para despenderes com os pobres. Menoquio."
+    },
+    "fn11_9": {
+      "rotulo": "<em>(i)</em>",
+      "texto": "<em>Semêa de manhã, &c.</em> De pela manhã até á noite, ou des da mocidade até á velhice, numa palavra des do uso de razão até á ultima boqueada, he obrigado o homem a fazer não só esta da esmola, mas todas as mais boas obras que Deos requer delle; porque não sabe se agradaráõ mais ao mesmo Senhor as primeiras ou as ultimas, ou igualmente humas e outras, o que melhor será, para merecer a sua Graça. Pereira."
+    },
+    "fn11_10": {
+      "rotulo": "<em>(l)</em>",
+      "texto": "<em>A luz he doce, &c.</em> Ainda que o homem neste Mundo viva cheio de gosto e de prazer, nem por isso deve apartar de si a lembrança da morte. Pereira."
+    },
+    "fn11_11": {
+      "rotulo": "<em>(m)</em>",
+      "texto": "<em>Deve trazer á lembrança o tempo tenebroso, &c.</em> Isto he, o tempo da morte. Aqui começa a solução das duvidas, e objecções, que Salamão se propunha, quando em nome dos impios parecia que louvava a vida voluptuosa. Depois de ponderar com os impios as conveniencias da vida regalada, elle por ultimo lhes lembra a morte, em que vem a parar todos os deleites, e passatempos, por que os mundanos tanto se desvelão; e depois da morte, a conta que hão de dar a Deos de tudo o que fizerão, e gozárão. Pereira."
+    },
+    "fn11_12": {
+      "rotulo": "<em>(n)</em>",
+      "texto": "<em>Regozija-te pois, ó mancebo, &c.</em> He huma ironia, com que Salamão confirma o seu desengano. Como quem diz: Alegra-te pois, ó mancebo, se he que te podes alegrar á vista da morte. Celebra esses teus vãos, e passageiros divertimentos: mas sabe que ha de vir hum dia, em que de todos has de dar conta a Deos. Pereira."
+    }
+  }
+}

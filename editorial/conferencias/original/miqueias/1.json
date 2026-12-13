@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-16.pdf",
+      "paginas": [
+        387,
+        392
+      ],
+      "sha256": "969a20bff96798ad67e5ebb1cae207bc9ca283c0da419fa10780a40021cea149"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Palavra do Senhor, que foi dirigida"
+  },
+  "ultimo": {
+    "versiculo": 16,
+    "trecho": "cativos os que procedem de ti."
+  },
+  "recorte_sha256": "d68b7744fb3e884c5c3b396bedbc9c8c239bdef053ef368d5e6e376193bb5021",
+  "observacao": "Prefação nas pp. físicas 385–386. A nota (e) continua na 391 e a (f) na 392, que inicia o capítulo 2. As páginas impressas 354 e 355 trazem «desappareceráõ», «rasgaráõ» e «viráõ». Na p. 357, a nota (e) traz «acharáo» sem til visível. Fotografias nos rodapés documentam as perdas parciais. Leituras conjecturais em «s[u]per», «experimen[t]ar», «m[a]ndará».",
+  "ocr_sha256": "f5d9b4c806153ec59c3a29644970f70d66d570695651df68442eac219e0bb632"
+}

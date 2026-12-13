@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-11.pdf",
+      "paginas": [
+        289,
+        296
+      ],
+      "sha256": "a49c1f6dc3f312b6d3fd1127c12dfbd30a5c440e22d79dad1455b796c3c172a2"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "(a) AS moscas que morrem"
+  },
+  "ultimo": {
+    "versiculo": 20,
+    "trecho": "dará noticia do teu sentimento."
+  },
+  "recorte_sha256": "d89a6551c20001b50f1ec8e13d04b48acb67b6840f0ee33df00ee30db5896c7a",
+  "observacao": "Início após 9,18 e o respectivo rodapé. Notas (a), (d), (i), (p) e (r) terminam nas pp. 290, 292, 293, 294 e 295. O v. 19 passa à p. 296.",
+  "ocr_sha256": "2835aace1050e707de0193460c605d60377690e7a56318b4bc55ebbb35df8215"
+}

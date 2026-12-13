@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-16.pdf",
+      "paginas": [
+        313,
+        316
+      ],
+      "sha256": "969a20bff96798ad67e5ebb1cae207bc9ca283c0da419fa10780a40021cea149"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Isto diz o Senhor: Depois das"
+  },
+  "ultimo": {
+    "versiculo": 16,
+    "trecho": "naquelle dia, diz o Senhor."
+  },
+  "recorte_sha256": "ab5a3f28ff9d8c651012168f5ec51a5340e444a5f8df2b3c62661522efef7fb4",
+  "observacao": "A nota (d) passa à p. 316. A nota (f) de 2,16 termina na p. física 317 do tomo XVI, sob 3,4.",
+  "ocr_sha256": "26ebca0177722b7198aa2750a30e63490975ac5bb7d770dcd24314d869f69ac8"
+}

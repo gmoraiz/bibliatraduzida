@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-11.pdf",
+      "paginas": [
+        46,
+        50
+      ],
+      "sha256": "a49c1f6dc3f312b6d3fd1127c12dfbd30a5c440e22d79dad1455b796c3c172a2"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Ouvi, filhos"
+  },
+  "ultimo": {
+    "versiculo": 27,
+    "trecho": "prolongará em paz os teus caminhos."
+  },
+  "observacao": "Páginas impressas 18–22. As notas (c) e (e) continuam nas folhas seguintes. O v. 27 inclui as duas chamadas e o acréscimo comentado em (g).",
+  "recorte_sha256": "7f051f523e93f4ef55789a508e18411af3deb30bc3d439e7e7f2cb63dd418c26",
+  "ocr_sha256": "7823b61be110bc7e860b137e661f2a318e19c5692e133391ca4de07b7d553ab5"
+}

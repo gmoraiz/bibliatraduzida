@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-11-pr-2.pdf",
+      "paginas": [
+        1,
+        5
+      ],
+      "sha256": "9b3031e09b30c9beedab143932f5199e396259663fafac55c69cdb3af2a1f018"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Filho meu, se tu receberes"
+  },
+  "ultimo": {
+    "versiculo": 22,
+    "trecho": "serão della exterminados."
+  },
+  "observacao": "Tomo XI, pp. físicas 36–40, impressas 8–12. Fotografias 0037 e 0039 de testamentovelhot11pere_orig_jp2.tar repõem as margens cortadas no PDF at-11. A nota (d) continua na p. 11. A p. 12 inclui o início de 3.",
+  "recorte_sha256": "b1f346b38bf367ade27ef09e41e3bcc5650766f1385cb1a1ca2e0e35afd89fc7",
+  "ocr_sha256": "ef68691772d0d0c8d4fe0f62d3af486cbd04a7ab63f4b690a9f6892efed0f162"
+}

@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-11.pdf",
+      "paginas": [
+        64,
+        70
+      ],
+      "sha256": "a49c1f6dc3f312b6d3fd1127c12dfbd30a5c440e22d79dad1455b796c3c172a2"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Por ventura a sabedoria"
+  },
+  "ultimo": {
+    "versiculo": 36,
+    "trecho": "amão a morte."
+  },
+  "observacao": "Páginas impressas 36–42. A nota (h) de 8:28 continua na página 41. Em 8:31 as chamadas são (l) e (m). A nota (a) da página 42 pertence a 9:1.",
+  "recorte_sha256": "0969abef36e4286a2fe6d03edf8875cd8b5cb1b4c5a22106838289898d923011",
+  "ocr_sha256": "8ae847f8deedf5297e0bbbe671fdbc08ceae88634536f9a2fe0adb061eb4fb16"
+}

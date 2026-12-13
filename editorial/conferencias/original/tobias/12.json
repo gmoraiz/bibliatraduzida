@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-08.pdf",
+      "paginas": [
+        256,
+        260
+      ],
+      "sha256": "9bf5b1be66890eb068dbf6d261a5609df7e686fd576c24f21adfd04be059f558"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Então chamou Tobias"
+  },
+  "ultimo": {
+    "versiculo": 22,
+    "trecho": "as suas maravilhas."
+  },
+  "recorte_sha256": "cb96030238f81dc1afbd93aa1578b6aad0daff7dd79676ebe8788c8d67a61c0d",
+  "observacao": "Pp. 256 e 260 compartilhadas com 11 e 13.",
+  "ocr_sha256": "0d38729cd1cd5648724cfbfa47278f23b9c58ae83d9f633ba04c32e92aba7d2c"
+}

@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-16.pdf",
+      "paginas": [
+        317,
+        320
+      ],
+      "sha256": "969a20bff96798ad67e5ebb1cae207bc9ca283c0da419fa10780a40021cea149"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Ouvi a palavra, que proferio"
+  },
+  "ultimo": {
+    "versiculo": 15,
+    "trecho": "serão destruidos, diz o Senhor."
+  },
+  "recorte_sha256": "e2747bcf351cf733386ff0f70eb6c1fc9a1c6eb7ad27fa68d3d3c48c0e7c1db1",
+  "observacao": "A p. 317 traz o final da nota (f) de 2,16. A p. 320 inicia o cap. 4 e a respectiva nota (a).",
+  "ocr_sha256": "95807d9b9933a309110362ed114abe213483f6c5bbeef09a300e68c03c203bd3"
+}

@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-16.pdf",
+      "paginas": [
+        511,
+        515
+      ],
+      "sha256": "969a20bff96798ad67e5ebb1cae207bc9ca283c0da419fa10780a40021cea149"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "E Eu me voltei"
+  },
+  "ultimo": {
+    "versiculo": 15,
+    "trecho": "a voz do Senhor vosso Deos."
+  },
+  "recorte_sha256": "799671cb0a989215462706b8a0f5c2788af773362f2f968e9cd6b0480af331c6",
+  "observacao": "A nota (a) atravessa as pp. 511–512 e a (h) as pp. 514–515. O v. 8 tem duas chamadas.",
+  "ocr_sha256": "89d5aa1c0d5aa6ad55b986433ca38273d3cf80050b50f8ae29b235eb79233983"
+}

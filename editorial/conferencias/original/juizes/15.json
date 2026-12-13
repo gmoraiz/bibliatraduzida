@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-04.pdf",
+      "paginas": [
+        271,
+        277
+      ],
+      "sha256": "020e8202d54ce05e37266724765da096cb5139ede583a57655e9423197752c82"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Pouco tempo depois"
+  },
+  "ultimo": {
+    "versiculo": 20,
+    "trecho": "nos dias dos Filistheos."
+  },
+  "recorte_sha256": "671797935fe357c3a7ee1b6234402640e443714452f8afa279c6a46dbb99ce96",
+  "observacao": "As páginas 271 e 277 também contêm texto de 14 e 16, respectivamente. Na página 277, só a nota (f) pertence a 15.",
+  "ocr_sha256": "39f4b07c3b9c1c00c4acfa9d807080fb3281ed44a038932d1075c7c61e0de68e"
+}

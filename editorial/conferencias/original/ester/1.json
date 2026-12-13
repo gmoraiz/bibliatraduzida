@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-08.pdf",
+      "paginas": [
+        348,
+        354
+      ],
+      "sha256": "9bf5b1be66890eb068dbf6d261a5609df7e686fd576c24f21adfd04be059f558"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "(a) Em tempo"
+  },
+  "ultimo": {
+    "versiculo": 22,
+    "trecho": "por todos os Póvos."
+  },
+  "recorte_sha256": "030225f1b6aae80e5493909928ec6cc384c88495c79eaf2d441a8991211137d4",
+  "observacao": "A nota (a) continua na p. 349. A p. 354 também inicia 2.",
+  "ocr_sha256": "ce847de1a5d2159d864f524397f5c6fb95b003412e60d7f4fe18f5fcb008483d"
+}

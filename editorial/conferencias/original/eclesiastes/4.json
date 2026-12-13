@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-11.pdf",
+      "paginas": [
+        251,
+        256
+      ],
+      "sha256": "a49c1f6dc3f312b6d3fd1127c12dfbd30a5c440e22d79dad1455b796c3c172a2"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "EU me voltei para outras cousas"
+  },
+  "ultimo": {
+    "versiculo": 17,
+    "trecho": "o mal que fazem."
+  },
+  "recorte_sha256": "c40dc984199fc429d1b62e81f17e0ee7e7a36bff826034b2c58869ecc7469a83",
+  "observacao": "Abertura após 3:22. Nota (m) da p. 255 termina na p. 256 antes de (n).",
+  "ocr_sha256": "9a72233d2486cea82d271a9fdfdcbc3479b42a320d527d3377089f8ba6b5e951"
+}

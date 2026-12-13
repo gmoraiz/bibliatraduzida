@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-04.pdf",
+      "paginas": [
+        286,
+        290
+      ],
+      "sha256": "020e8202d54ce05e37266724765da096cb5139ede583a57655e9423197752c82"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "(a) Naquelle tempo houve hum"
+  },
+  "ultimo": {
+    "versiculo": 13,
+    "trecho": "hum Sacerdote da linhagem de Levi."
+  },
+  "recorte_sha256": "bf29f39ee5a82bf8cc85ee0a381fd79d170ff8dbca48c2b938867dc70734bea0",
+  "observacao": "A chamada (a) precede a primeira palavra. A página 290 também inicia o capítulo 18.",
+  "ocr_sha256": "1b91ac52f66a9bb2dc8662fe0c2a830e78ab570064fad9d0b52e73361d22ad7e"
+}

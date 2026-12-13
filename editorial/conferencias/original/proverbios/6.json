@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-11.pdf",
+      "paginas": [
+        55,
+        60
+      ],
+      "sha256": "a49c1f6dc3f312b6d3fd1127c12dfbd30a5c440e22d79dad1455b796c3c172a2"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "(a) Filho meu, se ficares"
+  },
+  "ultimo": {
+    "versiculo": 35,
+    "trecho": "mui grande numero."
+  },
+  "observacao": "Páginas impressas 27–32, partilhadas com 5 e 7 nos extremos. Duas chamadas em 6:1. A última nota está em 6:30.",
+  "recorte_sha256": "9cf491a102286998191cea2645c40b511d0ba1d080f0087170a4d2713f1dc691",
+  "ocr_sha256": "30dde6e1a1b5223406e0cb811265c9b3b17793c7811ce97abd9192c2d8c662fb"
+}

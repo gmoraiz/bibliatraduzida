@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-11.pdf",
+      "paginas": [
+        282,
+        289
+      ],
+      "sha256": "a49c1f6dc3f312b6d3fd1127c12dfbd30a5c440e22d79dad1455b796c3c172a2"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "EU revolvi todas estas cousas"
+  },
+  "ultimo": {
+    "versiculo": 18,
+    "trecho": "perderá muitos bens."
+  },
+  "recorte_sha256": "5837c974ce189d7732fbfd6bb76578482626ecba3cd747efdd7e601be7d76951",
+  "observacao": "A p. 282 contém também o final de 8. Reposta a p. 289 com a conclusão do v. 18 e da nota (r) antes da abertura de 10. Notas (b), (e), (o) atravessam páginas.",
+  "ocr_sha256": "ae4a2f8d59c30ea5a2bea4ab0829edd879b1cbf153866de9acc7d3074f6e7db2"
+}

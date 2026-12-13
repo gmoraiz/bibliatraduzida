@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-16.pdf",
+      "paginas": [
+        526,
+        532
+      ],
+      "sha256": "969a20bff96798ad67e5ebb1cae207bc9ca283c0da419fa10780a40021cea149"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "PEzo da palavra do Senhor"
+  },
+  "ultimo": {
+    "versiculo": 17,
+    "trecho": "o vinho que gera virgens?"
+  },
+  "recorte_sha256": "1a62074800ba308117e1e6369a2148d9a7f66b89ec9f58a2aefe857731ef0b0d",
+  "observacao": "Recorte compartilhado com 8 e 10. A nota (d) continua na p. 528. A nota (m) da p. 532 pertence ao v. 17, a (a) a 10,1.",
+  "ocr_sha256": "693573e308c838c3e873d1f0e083fb549cf7e591c237bb56786a9db0fbabfdec"
+}

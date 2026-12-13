@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-11.pdf",
+      "paginas": [
+        79,
+        84
+      ],
+      "sha256": "a49c1f6dc3f312b6d3fd1127c12dfbd30a5c440e22d79dad1455b796c3c172a2"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "A Balança enganosa"
+  },
+  "ultimo": {
+    "versiculo": 31,
+    "trecho": "o impio, e o peccador?"
+  },
+  "observacao": "Páginas impressas 51–56. O v. 12 atravessa as páginas 52–53, o v. 18 as páginas 53–54. Na página 56 apenas o v. 31 é de 11.",
+  "recorte_sha256": "9f4898f04aff9a61d88552f5f1cf9b5be7c6075b49bb08370700a9c01cfae814",
+  "ocr_sha256": "9d9983524373d9326324ac7b5bf1a91b0557bcf9f7bc4e1ae733d70177338215"
+}

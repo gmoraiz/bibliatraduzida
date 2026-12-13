@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-11.pdf",
+      "paginas": [
+        90,
+        95
+      ],
+      "sha256": "a49c1f6dc3f312b6d3fd1127c12dfbd30a5c440e22d79dad1455b796c3c172a2"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "(a) O Filho sabio"
+  },
+  "ultimo": {
+    "versiculo": 25,
+    "trecho": "he insaciavel."
+  },
+  "observacao": "Páginas impressas 62–67. As notas (b), (d) e (l) continuam nas páginas 63, 64 e 66. O parágrafo sem número com a chamada (g) antecede 13:14.",
+  "recorte_sha256": "1d2d14b406068b9a36a75917ec6dab1a02695683984816d5b4ebd13377034705",
+  "ocr_sha256": "2582be90b43a053ee30fbcb3bf0bd91636a0d0b1e33be43463ccdd372ae55372"
+}

@@ -1,0 +1,73 @@
+{
+  "num": 11,
+  "sumario": "<em>Sonho de Mardoqueo.</em>",
+  "versiculos": [
+    {
+      "n": 1,
+      "texto": "<sup data-nota=\"fn11_1\"><em>(a)</em></sup> No anno quarto, reinando Ptolemeo, e Cleopatra, Dositheo, que se dizia ser Sacerdote, e da linhagem de Levi, e Ptolemeo seu filho <sup data-nota=\"fn11_2\"><em>(b)</em></sup> trouxerão esta carta de Furim, que disserão haver sido traduzida em Jerusalem por Lysimaco, filho de Ptolemeo.<br><em>Este principio estava tambem na edição Vulgata, o qual não se acha nem no Hebreo, nem tão pouco em algum dos Interpretes.</em>"
+    },
+    {
+      "n": 2,
+      "texto": "<sup data-nota=\"fn11_3\"><em>(c)</em></sup> No anno segundo, reinando o mui grande Artaxerxes, o primeiro dia do mez de Nisan, vio hum sonho Mardoqueo filho de Jair, filho de Semei, filho de Cis, da Tribu de Benjamim:",
+      "margem": "Anno do M. 3484. ant. de J. C. 520."
+    },
+    {
+      "n": 3,
+      "texto": "homem Judeo, que morava na Cidade de Susa, Varão grande, e dos primeiros da Corte do Rei."
+    },
+    {
+      "n": 4,
+      "texto": "E era do número dos cativos, que Nabucodonosor Rei de Babylonia havia trazido de Jerusalem com Jeconias Rei de Juda:"
+    },
+    {
+      "n": 5,
+      "texto": "e o seu sonho foi este: Pareceo-lhe ouvir vozes, e estrondos, e trovões, e terremotos, e perturbações sobre a terra:"
+    },
+    {
+      "n": 6,
+      "texto": "e eis-que apparecêrão dous grandes dragões, a ponto de combater hum contra outro."
+    },
+    {
+      "n": 7,
+      "texto": "Ao estrepito delles se movêrão todas as Nações, para fazer guerra <sup data-nota=\"fn11_4\"><em>(d)</em></sup> contra a Nação dos justos."
+    },
+    {
+      "n": 8,
+      "texto": "E foi aquelle hum dia de trévas e de perigo, de tribulação e de angustia, e houve grande temor sobre a terra."
+    },
+    {
+      "n": 9,
+      "texto": "E conturbou-se a Nação dos justos temendo os seus males, e preparada para morrer."
+    },
+    {
+      "n": 10,
+      "texto": "E clamárão a Deos: e quando elles levantavão o grito, huma pequena fonte se fez hum rio mui grande, e derramou agoas em grandissima abundancia."
+    },
+    {
+      "n": 11,
+      "texto": "Nasceo a luz e o Sol, e os humildes forão exaltados, e devorárão aos Grandes."
+    },
+    {
+      "n": 12,
+      "texto": "Quando Mardoqueo vio isto, levantou-se do seu leito, e andava considerando no que quereria Deos fazer: e levava isto gravado no seu coração, desejando saber que poderia significar o sonho."
+    }
+  ],
+  "notas": {
+    "fn11_1": {
+      "rotulo": "<em>(a) No quarto anno, reinando Ptolemeo, &c.</em>",
+      "texto": "Os Interpretes modernos convem bastantemente entre si, que este Rei foi Ptolemeo Filopator, cujo anno quarto coincide com o anno 177 antes da Era de Christo. Onias, e Dositheo erão os Generaes das suas Tropas: este ultimo foi o que trouxe de Jerusalem a traducção do Livro de Esther que do Hebreo, ou do Caldeo, fizera para o Grego Lysimaco; e os Judeos d’Alexandria em reconhecimento deste presente, apontárão nesta nota que não he nem do Original, nem do Traductor, o anno, em que elles o tinhão recebido, e os nomes dos que lho tinhão trazido. Calmet."
+    },
+    "fn11_2": {
+      "rotulo": "<em>(b) Trouxerão esta carta de Furim.</em>",
+      "texto": "Por esta carta se deve entender provavelmente todo o Livro d’Esther, cujo assumpto principal he referir a Historia, e occasião da Festa das Sortes. Calmet."
+    },
+    "fn11_3": {
+      "rotulo": "<em>(c) No anno segundo, reinando o mui grande Artaxerxes.</em>",
+      "texto": "He huma repetição mais circumstanciada do Sonho de Mardoqueo, referido no verso quinto e seguintes do Cap. antecedente. Este Artaxerxes he o mesmo Dario filho d’Hystaspes marido de Esther. O nome de Artaxerxes era commum aos Reis da Persia, assim como o de Assuero o era aos Reis dos Médos; e como este Rei o era ao mesmo tempo de huns e outros, por isso humas vezes se lhe dá o nome de Assuero, e outras o de Artaxerxes. Pereira."
+    },
+    "fn11_4": {
+      "rotulo": "<em>(d) Contra a Nação dos justos.</em>",
+      "texto": "Isto he, dos Judeos que se chamavão <em>Justos</em> por opposição aos Idólatras. Saci."
+    }
+  }
+}

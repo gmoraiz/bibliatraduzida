@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-17.pdf",
+      "paginas": [
+        351,
+        361
+      ],
+      "sha256": "ba68ba85a4ae70af8279b61a52d9f636b262b2f79b932c481cfb24d01f65005c"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Entretanto Maccabeo,"
+  },
+  "ultimo": {
+    "versiculo": 38,
+    "trecho": "lhes havia dado a victoria."
+  },
+  "recorte_sha256": "96c87f10ca0e2fe6028a6a92f4d0a00cc5e074f1592e78f7b9a6dbdbe92eb935",
+  "observacao": "Retirada a página do capítulo 11. O último rodapé termina na p. 335. 2 Mc 10,4, p. 326, leitura conjectural «Senh[o]r» com fotografia da falha. 2 Mc 10,37, nota (o), p. 335, leitura conjectural «fov[ea]» com fotografia da falha.",
+  "ocr_sha256": "95039543cb391ca6f82b351d413c8149b7f72694692569adacf909cb7d2b1785"
+}

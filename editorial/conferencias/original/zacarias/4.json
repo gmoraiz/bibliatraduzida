@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-16.pdf",
+      "paginas": [
+        501,
+        506
+      ],
+      "sha256": "969a20bff96798ad67e5ebb1cae207bc9ca283c0da419fa10780a40021cea149"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "E o Anjo, que fallava em mim"
+  },
+  "ultimo": {
+    "versiculo": 14,
+    "trecho": "Dominador de toda a terra."
+  },
+  "recorte_sha256": "572174f90fac06618c79c8b1ff2042c7de992274b34b20b4b4e52c513003a188",
+  "observacao": "A p. 501 abre com 3,10. A nota (c) termina na p. 503. O v. 14 traz (l) e o rodapé correspondente traz (m), antes da nota (a) de 5,1 na p. 506.",
+  "ocr_sha256": "7d507c0c116a4f518b335a0008d92d772994831fb85427e4502073c0b1a2e804"
+}

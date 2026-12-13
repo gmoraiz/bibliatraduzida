@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-17.pdf",
+      "paginas": [
+        273,
+        282
+      ],
+      "sha256": "ba68ba85a4ae70af8279b61a52d9f636b262b2f79b932c481cfb24d01f65005c"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Gozando pois a Cidade"
+  },
+  "ultimo": {
+    "versiculo": 40,
+    "trecho": "da conservação do Erario."
+  },
+  "recorte_sha256": "f6510e8b4291433940991bc362fb4723fd953448bc5dff5788007680221f94b9",
+  "observacao": "Páginas impressas 247–256. O capítulo IV começa na página seguinte.",
+  "ocr_sha256": "6a02e6c14fdaf0a9e3a811ecdbf7c65386fc29f50dba52311559d62f61813a81"
+}

@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-17.pdf",
+      "paginas": [
+        153,
+        175
+      ],
+      "sha256": "ba68ba85a4ae70af8279b61a52d9f636b262b2f79b932c481cfb24d01f65005c"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "No anno pois cento e sessenta"
+  },
+  "ultimo": {
+    "versiculo": 89,
+    "trecho": "com todo o seu territorio."
+  },
+  "recorte_sha256": "a6c32395e3cfc6b2fceb83ad3937aa1ca07be911e2c1bfb894beeceaae5cb0a1",
+  "observacao": "Início comum a 9. Na p. 175 terminam o v. 89 e as notas (cc) e (dd).",
+  "ocr_sha256": "a6665a8ab40fceeaa3a2ad87119cd98b630add45a4cc0c10ee271534dfc3a50b"
+}

@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-16.pdf",
+      "paginas": [
+        506,
+        510
+      ],
+      "sha256": "969a20bff96798ad67e5ebb1cae207bc9ca283c0da419fa10780a40021cea149"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "E Eu me voltei depois"
+  },
+  "ultimo": {
+    "versiculo": 11,
+    "trecho": "posta sobre a sua base."
+  },
+  "recorte_sha256": "049aaf626cfebfce16fba17e7d61e1a684ef43d7a8f1c00a116c3c408c9937ed",
+  "observacao": "A p. 506 contém também o fim de 4. A nota (a) continua na p. 507 e a (f) na p. 510. A foto 5-9.png documenta a perda parcial no fim de sahiã[o], cuja leitura conjectural se apoia na nota (f).",
+  "ocr_sha256": "b5b6780efa505a0c590f52da1dbd02ffc366e91856c450199fdcc16f1eb8065d"
+}

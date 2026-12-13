@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-16.pdf",
+      "paginas": [
+        258,
+        263
+      ],
+      "sha256": "969a20bff96798ad67e5ebb1cae207bc9ca283c0da419fa10780a40021cea149"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Israel era huma vide"
+  },
+  "ultimo": {
+    "versiculo": 15,
+    "trecho": "da malicia das vossas perversidades."
+  },
+  "recorte_sha256": "d6b7ceb8374588b032af1faa13f7d027dcc707015a9d4760b15e54664d5c8b2c",
+  "observacao": "Pp. 224–229. Compartilha as extremidades com 9 e 11. Duas leituras do sumário, dos versículos e dos rodapés. Fotografias das falhas e restituições conjecturais em «ou[t]ra» (10, nota i), «g[o]star» (11), «ab[rir]á» (11).",
+  "ocr_sha256": "ee01a51216b7fef58877cd018a16b19d62b3d09914b93041045aa0425bacd0a5"
+}

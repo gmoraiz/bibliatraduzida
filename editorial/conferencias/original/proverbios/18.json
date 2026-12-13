@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-11.pdf",
+      "paginas": [
+        122,
+        127
+      ],
+      "sha256": "a49c1f6dc3f312b6d3fd1127c12dfbd30a5c440e22d79dad1455b796c3c172a2"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "O Que quer deixar-se"
+  },
+  "ultimo": {
+    "versiculo": 24,
+    "trecho": "do que hum irmão."
+  },
+  "observacao": "Começa na p. 94 após XVII. A nota (g) continua na p. 97. A chamada (l) de 18:17 remete ao rodapé impresso (i) na p. 98.",
+  "recorte_sha256": "7a09e666e417def88c7a6172f15677908a82a51bdb1454c2a7b38d5c3fc3a593",
+  "ocr_sha256": "67f49f30c930fcd301f15999de05dfa97773d9a1fd507e21da924a54c6e48a5f"
+}

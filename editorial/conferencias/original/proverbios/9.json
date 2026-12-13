@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-11.pdf",
+      "paginas": [
+        70,
+        73
+      ],
+      "sha256": "a49c1f6dc3f312b6d3fd1127c12dfbd30a5c440e22d79dad1455b796c3c172a2"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "(a) A Sabedoria edificou"
+  },
+  "ultimo": {
+    "versiculo": 18,
+    "trecho": "do inferno."
+  },
+  "observacao": "Páginas impressas 42–45. A nota (a) continua na página 43. A página 45 conclui 9:17–18 e a nota (d).",
+  "recorte_sha256": "b042860b54649db304c4fa569d593e42ab0509111da163cf553d8b78bf58aec2",
+  "ocr_sha256": "6f5e684e1ce09fe73fb1494d9122396a9a562deeee8098e434916a4283132ded"
+}

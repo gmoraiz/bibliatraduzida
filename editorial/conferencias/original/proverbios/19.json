@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-11.pdf",
+      "paginas": [
+        128,
+        134
+      ],
+      "sha256": "a49c1f6dc3f312b6d3fd1127c12dfbd30a5c440e22d79dad1455b796c3c172a2"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "MElhor he o pobre"
+  },
+  "ultimo": {
+    "versiculo": 29,
+    "trecho": "os corpos dos insensatos."
+  },
+  "observacao": "Notas (c), (e) e (l) continuam nas pp. 101, 102 e 104. A p. 106 também abre XX.",
+  "recorte_sha256": "fa28330627a48134a7d037a535bfc48f2f9f5071cb8b17ec0568fbe0a571aab2",
+  "ocr_sha256": "b96c27e40a53639190df2cc06171eca5fb519a8027e17201417945ec25380d69"
+}

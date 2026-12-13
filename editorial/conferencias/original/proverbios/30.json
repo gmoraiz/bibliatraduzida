@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-11.pdf",
+      "paginas": [
+        206,
+        216
+      ],
+      "sha256": "a49c1f6dc3f312b6d3fd1127c12dfbd30a5c440e22d79dad1455b796c3c172a2"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "(a) PAlavras do que congrega"
+  },
+  "ultimo": {
+    "versiculo": 33,
+    "trecho": "produz discordias."
+  },
+  "observacao": "A p. 178 encerra 29 e abre 30. As notas (a), (p) e (ff) continuam nas pp. 179, 183 e 188. A p. 188 encerra o v. 33 e a nota (hh).",
+  "recorte_sha256": "5332917fb40445b9664ea95306150b8eff1947e0f25039c235114d8b91747f07",
+  "ocr_sha256": "be435c0e2c5328e87181b46f9e0f8159206fe797c86954ac0075bc745079c6ed"
+}

@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-08.pdf",
+      "paginas": [
+        264,
+        267
+      ],
+      "sha256": "9bf5b1be66890eb068dbf6d261a5609df7e686fd576c24f21adfd04be059f558"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "E acabarão-se as palavras"
+  },
+  "ultimo": {
+    "versiculo": 17,
+    "trecho": "os habitantes do paiz."
+  },
+  "recorte_sha256": "2821894e40ab2a7401be52cd33807aceeb6f6c3c57e003e3007cf3464f672392",
+  "observacao": "Reposta a p. 264, compartilhada com 13, com o título, 1–2, início de 3, data e dois rodapés. Fim do livro na p. 267.",
+  "ocr_sha256": "5805644f7dca4c31153a8480f612d0507376006cded880657156e482f28a5737"
+}

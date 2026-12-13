@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-08.pdf",
+      "paginas": [
+        199,
+        206
+      ],
+      "sha256": "9bf5b1be66890eb068dbf6d261a5609df7e686fd576c24f21adfd04be059f558"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "(a) Naquelle dia leo-se no Volume de Moysés"
+  },
+  "ultimo": {
+    "versiculo": 31,
+    "trecho": "para usares comigo de misericordia. (g) Amen."
+  },
+  "recorte_sha256": "09b5cbb58b935dc987a50ad9aa580e5021ced4cb0650c6b2a6adc1e5a43c9c12",
+  "observacao": "P. 199 compartilhada com 12. Data à margem do v. 6. Nota (e) nas pp. 205–206. O fecho Fim do Segundo Livro d’Esdras precede as últimas notas na p. 206. Na p. 165 impressa, a foto 13-nota-e.png comprova a perda de uma letra na nota (e) de 13,28. A leitura escr[e]veo permanece conjectural, apoiada na grafia de 1Cr 20,2, nota (c).",
+  "ocr_sha256": "dacae5728db02f81a47e3945dd5b6de93031a4869704b3157a90654e278302fd"
+}

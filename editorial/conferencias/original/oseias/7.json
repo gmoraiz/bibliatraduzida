@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-16.pdf",
+      "paginas": [
+        244,
+        248
+      ],
+      "sha256": "969a20bff96798ad67e5ebb1cae207bc9ca283c0da419fa10780a40021cea149"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Quando eu queria curar a Israel"
+  },
+  "ultimo": {
+    "versiculo": 16,
+    "trecho": "a mofa delles na Terra do Egypto."
+  },
+  "recorte_sha256": "2328bd4a679cf7052724735a36e6d17f933b900475b969286abf469e895a489b",
+  "observacao": "Pp. 210–214. A última página abre o capítulo 8. Duas leituras do sumário, dos versículos e dos rodapés.",
+  "ocr_sha256": "84b1df454ce182029b2723289a0c7f65a648d7fd82eea2ff56717d043c27b5e8"
+}

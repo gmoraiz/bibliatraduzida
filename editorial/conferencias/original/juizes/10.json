@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-04.pdf",
+      "paginas": [
+        244,
+        247
+      ],
+      "sha256": "020e8202d54ce05e37266724765da096cb5139ede583a57655e9423197752c82"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Depois d’Abimelech"
+  },
+  "ultimo": {
+    "versiculo": 18,
+    "trecho": "será o Chefe de Galaad."
+  },
+  "recorte_sha256": "f11b9ec11cdc04bbd681ec33c2a3665233283316a691f4f037e7f3caf97ea409",
+  "observacao": "Páginas impressas 226–229. O versículo 3 continua na página 227.",
+  "ocr_sha256": "174e6eaacbe36c9fd9126d841ffdcc52ff9733c00e7940d7dff294253f59f9af"
+}

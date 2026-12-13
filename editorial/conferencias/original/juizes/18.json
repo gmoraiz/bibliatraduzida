@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-04.pdf",
+      "paginas": [
+        290,
+        297
+      ],
+      "sha256": "020e8202d54ce05e37266724765da096cb5139ede583a57655e9423197752c82"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Naquelles dias não havia Rei"
+  },
+  "ultimo": {
+    "versiculo": 31,
+    "trecho": "não havia Rei em Israel."
+  },
+  "recorte_sha256": "836b16f9ab9c2253a22f6441f198ce0828f9cd5b433bfc2503894d968ed4ae9b",
+  "observacao": "A página 290 também encerra 17. A nota de 18:1 continua na página 291.",
+  "ocr_sha256": "afbaab200ea49bb574e216c4091ed07a393805f91cfecbc090da3fa74886c9da"
+}

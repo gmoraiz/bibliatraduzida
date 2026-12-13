@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-11.pdf",
+      "paginas": [
+        177,
+        184
+      ],
+      "sha256": "a49c1f6dc3f312b6d3fd1127c12dfbd30a5c440e22d79dad1455b796c3c172a2"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "ASsim como a neve"
+  },
+  "ultimo": {
+    "versiculo": 28,
+    "trecho": "he causa de ruinas."
+  },
+  "observacao": "As notas (c), (g) e (n) continuam nas pp. 150, 152 e 154. O v. 11 passa da p. 152 à 153.",
+  "recorte_sha256": "b34d25ddda5da1d4673726cde010acc54ca30552c3c39cb00fd3b737ee91396b",
+  "ocr_sha256": "92d661800d3d3ea0e79628fe7bf75cf53cb958864a110996d7db78198fcb4b0c"
+}

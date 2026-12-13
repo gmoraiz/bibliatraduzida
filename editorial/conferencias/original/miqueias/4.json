@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-16.pdf",
+      "paginas": [
+        399,
+        403
+      ],
+      "sha256": "969a20bff96798ad67e5ebb1cae207bc9ca283c0da419fa10780a40021cea149"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "E acontecerá isto"
+  },
+  "ultimo": {
+    "versiculo": 13,
+    "trecho": "pela fortaleza do seu braço."
+  },
+  "recorte_sha256": "fc3594078932dc8cf14752c53b993db9e69fc5fa01be513fcae780e57b9ab592",
+  "observacao": "Extremos comuns a 3 e 5. A nota (c) continua na 402.",
+  "ocr_sha256": "38eb2637a7b4ad72eea0bece5387168224050f110db1efb8c8207fd6e7606acd"
+}

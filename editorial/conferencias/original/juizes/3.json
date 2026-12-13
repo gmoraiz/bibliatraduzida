@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-04.pdf",
+      "paginas": [
+        188,
+        195
+      ],
+      "sha256": "020e8202d54ce05e37266724765da096cb5139ede583a57655e9423197752c82"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Eis-aqui as gentes, que o Senhor"
+  },
+  "ultimo": {
+    "versiculo": 31,
+    "trecho": "e elle mesmo defendeo a Israel."
+  },
+  "recorte_sha256": "1a32cdf23b7b8ad8efe1e50a607595f46bf368ff4b0d5dce4d40b1e4b39ab68c",
+  "observacao": "O recorte anterior omitia a página 188 e incluía indevidamente a 196. A página 195 contém também 4:1 e a sua nota (a).",
+  "ocr_sha256": "a96552c3d520eb065ede9b0e02f8e8f01358fadd1836216870abbb14c9186f51"
+}

@@ -1,0 +1,90 @@
+{
+  "num": 1,
+  "sumario": "<em>Nehemias he informado do triste estado de Jerusalem. Oração que elle dirige ao Senhor.</em>",
+  "versiculos": [
+    {
+      "n": 1,
+      "texto": "Historia de Nehemias filho d’Helquias. E aconteceo <sup data-nota=\"fn1_a\"><em>(a)</em></sup> no mez de Casleu, <sup data-nota=\"fn1_b\"><em>(b)</em></sup> no anno vinte, <sup data-nota=\"fn1_c\"><em>(c)</em></sup> quando eu estava no Castello de Susa.",
+      "margem": "Anno do M. 3550. ant. de J. Chr. 454."
+    },
+    {
+      "n": 2,
+      "texto": "E veio Hanani hum de meus irmãos, elle com alguns da Tribu de Juda: e lhes perguntei pelos Judeos, que tinhão ficado, e sobrevivião ainda depois do cativeiro, e ácerca de Jerusalem."
+    },
+    {
+      "n": 3,
+      "texto": "E elles me respondêrão: Os que ficárão depois do cativeiro, <sup data-nota=\"fn1_d\"><em>(d)</em></sup> e forão deixados alli na Provincia, estão numa grande afflicção, e em ignominia: <sup data-nota=\"fn1_e\"><em>(e)</em></sup> e os muros de Jerusalem forão destruidos, e as suas portas consumidas do fogo."
+    },
+    {
+      "n": 4,
+      "texto": "E como eu ouvi estas palavras, assentei-me, e chorei, e derramei lagrimas por muitos dias: jejuei, e orei na presença do Deos do Ceo."
+    },
+    {
+      "n": 5,
+      "texto": "E disse: Peço-te, Senhor Deos do Ceo, forte, grande e terrivel, que guardes o teu pacto, e a tua misericordia para com aquelles que te amão, e observão os teus mandamentos:"
+    },
+    {
+      "n": 6,
+      "texto": "attendão os teus ouvidos, e os teus olhos se abrão para ouvires a oração de teu servo, que eu hoje faço em tua presença de noite e de dia pelos filhos d’Israel teus servos: e confesso os peccados dos filhos d’Israel, que tem commettido contra ti: eu, e a casa de meu pai peccámos,"
+    },
+    {
+      "n": 7,
+      "texto": "<sup data-nota=\"fn1_f\"><em>(f)</em></sup> nós fomos seduzidos pela vaidade, e não guardámos os teus mandamentos, e as tuas ceremonias, e as tuas ordenanças que tu prescreveste a teu servo Moysés."
+    },
+    {
+      "n": 8,
+      "texto": "Lembra-te da palavra, que déste a Moysés teu servo, dizendo: Quando vós transgredirdes, eu vos espalharei pelos Póvos:"
+    },
+    {
+      "n": 9,
+      "texto": "mas se vós vos converterdes a mim, e guardardes os meus preceitos, e os cumprirdes; ainda quando vós tenhais sido espalhados até as extremidades do Mundo, eu vos ajuntarei desses paizes, e eu vos reconduzirei ao lugar, que eu escolhi, para nelle habitar o meu Nome."
+    },
+    {
+      "n": 10,
+      "texto": "E estes são os teus servos, e o teu Povo, os quaes tu resgataste na tua soberana fortaleza, e na tua mão poderosa."
+    },
+    {
+      "n": 11,
+      "texto": "Peço-te, Senhor, que estejão attentos os teus ouvidos á oração do teu servo, e ás orações dos teus servos, que querem temer o teu Nome: e conduze hoje o teu servo, e faze-o achar misericordia diante deste homem: porque eu era Copeiro Mór do Rei."
+    }
+  ],
+  "notas": {
+    "fn1_a": {
+      "rotulo": "<em>(a) No mez de Casleu.</em>",
+      "texto": "O nono do anno sacro, e o terceiro do anno civil, que correspondia parte a Novembro, parte a Dezembro. Pereira."
+    },
+    "fn1_b": {
+      "rotulo": "<em>(b) No anno vinte, &amp;c.</em>",
+      "texto": "No anno vinte d’Artaxerxes Longimano. Adiante Cap. II. verso 1. O qual anno vinte d’Ar[t]axerxes era o decimo terceiro, depois que Esdras viera a Jerusalem. Pereira.",
+      "correcoes": [
+        {
+          "imagem": "/edicoes/figueiredo-original/neemias/1-nota-b.png",
+          "descricao": "Linha de «Ar[t]axerxes» em Figueiredo original, tomo VIII, Ne 1,1, nota (b), p. 79.",
+          "local": "Figueiredo original, tomo VIII, Ne 1,1, nota (b), p. 79",
+          "explicacao": "Resta um traço entre «Ar» e «axerxes». A grafia completa aparece no início da mesma nota. A restituição é conjectural.",
+          "sugestao": "t",
+          "fonte": {
+            "titulo": "Ne 1,1, nota (b), tomo VIII, p. 79, «No anno vinte d’Artaxerxes Longimano»."
+          },
+          "pdf": "/edicoes/figueiredo-original/neemias/1.pdf#page=1"
+        }
+      ]
+    },
+    "fn1_c": {
+      "rotulo": "<em>(c) Quando eu estava no Castello de Susa.</em>",
+      "texto": "Isto he, no Palacio, que os Reis Persas tinhão em Susa, onde Nehemias fazia Corte a Artaxerxes Longimano, na qualidade que era de seu Copeiro mór, como he expresso no verso ultimo deste Capitulo, e se confirma do principio do Capitulo segundo. Pereira."
+    },
+    "fn1_d": {
+      "rotulo": "<em>(d) E forão deixados alli na Provincia, &amp;c.</em>",
+      "texto": "Na Palestina reduzida a huma das Provincias do Imperio dos Persas. Pereira."
+    },
+    "fn1_e": {
+      "rotulo": "<em>(e) E os muros de Jerusalem forão destruidos.</em>",
+      "texto": "Quanto se póde inferir do contexto, e sequito deste Livro, os muros, e portas de Jerusalem não tinhão ainda sido reparados, depois da sua destruição por Nabucodonosor. Pereira."
+    },
+    "fn1_f": {
+      "rotulo": "<em>(f) Nós fomos seduzidos pela vaidade, &amp;c.</em>",
+      "texto": "Pela vaidade, e pela mentira, deixando-nos ir após o culto dos falsos Deoses da Gentilidade. O que Nehemias diz em nome dos seus antepassados. Pereira."
+    }
+  }
+}

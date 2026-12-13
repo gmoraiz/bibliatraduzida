@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-11.pdf",
+      "paginas": [
+        217,
+        223
+      ],
+      "sha256": "a49c1f6dc3f312b6d3fd1127c12dfbd30a5c440e22d79dad1455b796c3c172a2"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "(a) Palavras do Rei Lamuel."
+  },
+  "ultimo": {
+    "versiculo": 31,
+    "trecho": "na Assemblea dos juizes."
+  },
+  "observacao": "Páginas impressas 189–195. O acróstico começa em 31:10. A nota (d) continua na p. 218 para 219 e a (o) na 223. A nota (p) de 31:31 termina na página suplementar 224 (impressa 196), antes do fim do livro.",
+  "recorte_sha256": "eef14ac49c2ba2ee5af5bed12e027d43c66fdf61dfcc2939d7058498c4f648df",
+  "ocr_sha256": "6d092e138f9a609606c60486b2e8591645d5d1f106345e6d41ab99d52f7733f8"
+}

@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-08.pdf",
+      "paginas": [
+        325,
+        330
+      ],
+      "sha256": "9bf5b1be66890eb068dbf6d261a5609df7e686fd576c24f21adfd04be059f558"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Mas tanto que se fez"
+  },
+  "ultimo": {
+    "versiculo": 31,
+    "trecho": "em ti glorificado."
+  },
+  "recorte_sha256": "68d32dd4740395f52c9f3a1157c74d1781542c9211067f776498b04a0f901553",
+  "observacao": "Começa abaixo de 12,20. O v. 27 continua na p. 330.",
+  "ocr_sha256": "c76959b0c726b1e1e4df38f8f1e74f953d268684fc095453c03894ec5fd06cc3"
+}

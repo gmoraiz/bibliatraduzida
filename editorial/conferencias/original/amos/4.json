@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-16.pdf",
+      "paginas": [
+        320,
+        325
+      ],
+      "sha256": "969a20bff96798ad67e5ebb1cae207bc9ca283c0da419fa10780a40021cea149"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Ouvi esta palavra (a) vaccas"
+  },
+  "ultimo": {
+    "versiculo": 13,
+    "trecho": "o Senhor Deos dos Exercitos."
+  },
+  "recorte_sha256": "c26bfea649d4ba0437e1ea150f0ffa99bb17bc6e7965568d57719f2c56036a4f",
+  "observacao": "Páginas 320 e 325 compartilhadas. A nota (a) segue em 321 e (g) em 323.",
+  "ocr_sha256": "23b746fed2bfb73d724486e282497469ed5de9e3bd47c9d77c9cd31f3565b1e9"
+}

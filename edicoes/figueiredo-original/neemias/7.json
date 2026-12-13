@@ -1,0 +1,390 @@
+{
+  "num": 7,
+  "sumario": "<em>Nehemias estabelece Guardas em Jerusalem. Lista dos que tinhão vindo com Zorobabel. Offerenda feita ao Templo.</em>",
+  "versiculos": [
+    {
+      "n": 1,
+      "texto": "E depois que o muro se acabou, e que eu puz as portas, e fiz a revista dos Porteiros, e dos Cantores, e dos Levitas:"
+    },
+    {
+      "n": 2,
+      "texto": "ordenei a meu irmão Hanani, e a Hananias Principe da casa em Jerusalem (o qual me parecia homem sincero e temente a Deos mais do que os outros)"
+    },
+    {
+      "n": 3,
+      "texto": "e lhes disse: Não se abrão as portas de Jerusalem, menos que o Sol não esteja alto. E quando elles ainda estavão presentes, as portas se fechárão, e trancárão: e puz guardas dos habitantes de Jerusalem, cada hum por seu turno, e cada hum diante da sua casa."
+    },
+    {
+      "n": 4,
+      "texto": "A Cidade porém era muito larga e grande, e dentro della era pouco o Povo, e não estavão edificadas as casas."
+    },
+    {
+      "n": 5,
+      "texto": "Deos pois inspirou no meu coração o ajuntar os Magnates, e os Magistrados, e o Povo, para lhes passar revista: <sup data-nota=\"fn7_a\"><em>(a)</em></sup> e achei o Livro do Arrolamento daquelles, <sup data-nota=\"fn7_b\"><em>(b)</em></sup> que tinhão vindo primeiro, e nelle se achou escrito."
+    },
+    {
+      "n": 6,
+      "texto": "Estes são <sup data-nota=\"fn7_c\"><em>(c)</em></sup> os filhos da Provincia, que vierão do cativeiro da transmigração, aos quaes tinha transportado Nabucodonosor Rei de Babylonia, e voltárão para Jerusalem, e para Judéa, cada hum para a sua Cidade."
+    },
+    {
+      "n": 7,
+      "texto": "Os que vierão com Zorobabel, forão Josué, Nehemias, Azarias, Raamias, Nahamani, Mardoqueo, Belsão, Mesfarath, Begoai, Nahum, Baana. O número dos homens do Povo d’Israel he este:"
+    },
+    {
+      "n": 8,
+      "texto": "Filhos de Faros, dous mil cento e setenta e dous:"
+    },
+    {
+      "n": 9,
+      "texto": "Filhos de Safatia, trezentos setenta e dous:"
+    },
+    {
+      "n": 10,
+      "texto": "Filhos d’Aréa, seiscentos e sincoenta e dous:"
+    },
+    {
+      "n": 11,
+      "texto": "Filhos de Fahath Moab da familia de Josué e de Joab, dous mil oitocentos e dezoito:"
+    },
+    {
+      "n": 12,
+      "texto": "Filhos d’Elão, mil e duzentos e sincoenta e quatro:"
+    },
+    {
+      "n": 13,
+      "texto": "Filhos de Zethua, oitocentos e quarenta e sinco:"
+    },
+    {
+      "n": 14,
+      "texto": "Filhos de Zacai, setecentos e sessenta:"
+    },
+    {
+      "n": 15,
+      "texto": "Filhos de Bannui, seiscentos e quarenta e oito:"
+    },
+    {
+      "n": 16,
+      "texto": "Filhos de Bebai, seiscentos e vinte oito:"
+    },
+    {
+      "n": 17,
+      "texto": "Filhos d’Azgad, dous mil trezentos e vinte e dous:"
+    },
+    {
+      "n": 18,
+      "texto": "Filhos d’Adonicão, seiscentos e sessenta e sete:"
+    },
+    {
+      "n": 19,
+      "texto": "Filhos de Beguai, dous mil e sessenta e sete:"
+    },
+    {
+      "n": 20,
+      "texto": "Filhos d’Adin, seiscentos e sincoenta e sinco:"
+    },
+    {
+      "n": 21,
+      "texto": "Filhos d’Ater, filho d’Hezecias, noventa e oito:"
+    },
+    {
+      "n": 22,
+      "texto": "Filhos d’Hasem, trezentos e vinte oito:"
+    },
+    {
+      "n": 23,
+      "texto": "Filhos de Besai, trezentos e vinte quatro:"
+    },
+    {
+      "n": 24,
+      "texto": "Filhos d’Haref, cento e doze:"
+    },
+    {
+      "n": 25,
+      "texto": "<sup data-nota=\"fn7_d\"><em>(d)</em></sup> Filhos de Gabaon, noventa e sinco."
+    },
+    {
+      "n": 26,
+      "texto": "Filhos de Belém, e de Netufa, cento e oitenta e oito."
+    },
+    {
+      "n": 27,
+      "texto": "Homens d’Anathoth, cento e vinte oito."
+    },
+    {
+      "n": 28,
+      "texto": "Homens de Bethazmoth, quarenta e dous."
+    },
+    {
+      "n": 29,
+      "texto": "Homens de Cariathiarim, de Cefira, e de Beroth, setecentos e quarenta e tres."
+    },
+    {
+      "n": 30,
+      "texto": "Homens de Rama e Géba, seiscentos e vinte hum."
+    },
+    {
+      "n": 31,
+      "texto": "Homens de Machmas, cento e vinte e dous."
+    },
+    {
+      "n": 32,
+      "texto": "Homens de Bethel e d’Hai, cento e vinte tres."
+    },
+    {
+      "n": 33,
+      "texto": "<sup data-nota=\"fn7_e\"><em>(e)</em></sup> Homens d’outra Nebo, sincoenta e dous."
+    },
+    {
+      "n": 34,
+      "texto": "<sup data-nota=\"fn7_f\"><em>(f)</em></sup> Homens d’outra Elão, mil e duzentos e sincoenta e quatro."
+    },
+    {
+      "n": 35,
+      "texto": "Filhos d’Harem, trezentos e vinte."
+    },
+    {
+      "n": 36,
+      "texto": "Filhos de Jericó, trezentos e quarenta e sinco."
+    },
+    {
+      "n": 37,
+      "texto": "Filhos de Lod de Hadid e d’Ono, setecentos e vinte hum."
+    },
+    {
+      "n": 38,
+      "texto": "Filhos de Senaa, tres mil novecentos e trinta."
+    },
+    {
+      "n": 39,
+      "texto": "Sacerdotes: Os filhos d’Idaia na casa de Josué, novecentos e setenta e tres."
+    },
+    {
+      "n": 40,
+      "texto": "Os filhos d’Emmer, mil e sincoenta e dous."
+    },
+    {
+      "n": 41,
+      "texto": "Os filhos de Fashur, mil e duzentos e quarenta e sete."
+    },
+    {
+      "n": 42,
+      "texto": "Os filhos d’Arem, mil e dezesete. Levitas:"
+    },
+    {
+      "n": 43,
+      "texto": "Os filhos de Josué e de Cedmihel filhos"
+    },
+    {
+      "n": 44,
+      "texto": "d’Oduia, setenta e quatro. Cantores:"
+    },
+    {
+      "n": 45,
+      "texto": "Os filhos d’Asaf, cento e quarenta e oito."
+    },
+    {
+      "n": 46,
+      "texto": "Porteiros: Os filhos de Sellum, os filhos d’Ater, os filhos de Telmon, os filhos d’Accub, os filhos d’Hatita, os filhos de Sobai, cento e trinta e oito."
+    },
+    {
+      "n": 47,
+      "texto": "Nathineos: os filhos de Soha, os filhos d’Hasufa, os filhos de Tebbaoth,"
+    },
+    {
+      "n": 48,
+      "texto": "os filhos de Ceros, os filhos de Siaa, os filhos de Fadon, os filhos de Lébana, os filhos d’Hágaba, <sup data-nota=\"fn7_g\"><em>(g)</em></sup> os filhos de Selmai,"
+    },
+    {
+      "n": 49,
+      "texto": "os filhos d’Hanan, os filhos de Geddel, os filhos de G[a]her,",
+      "notaEditorial": "ed7_49"
+    },
+    {
+      "n": 50,
+      "texto": "os filhos de Raaia, os filhos de Rasin, os filhos de Necóda,"
+    },
+    {
+      "n": 51,
+      "texto": "os filhos de Gezem, os filhos d’Aza, os filhos de Faléa,"
+    },
+    {
+      "n": 52,
+      "texto": "os filhos de Besai, os filhos de Munim, os filhos de Nefussim,"
+    },
+    {
+      "n": 53,
+      "texto": "os filhos de Bacbuc, os filhos d’Hacufa, os filhos d’Harhur,"
+    },
+    {
+      "n": 54,
+      "texto": "os filhos de Besloth, os filhos de Mahida, os filhos d’Harsa,"
+    },
+    {
+      "n": 55,
+      "texto": "os filhos de Bercos, os filhos de Sisara, os filhos de Thema,"
+    },
+    {
+      "n": 56,
+      "texto": "os filhos de Nasia, os filhos d’Hatifa,"
+    },
+    {
+      "n": 57,
+      "texto": "os filhos dos servos de Salamão, os filhos de Sothai, os filhos de Sofereth, os filhos de Farida,"
+    },
+    {
+      "n": 58,
+      "texto": "os filhos de Jahala, os filhos de Darcon, os filhos de Jeddel,"
+    },
+    {
+      "n": 59,
+      "texto": "os filhos de Safatia, os filhos d’Hatil, <sup data-nota=\"fn7_h\"><em>(h)</em></sup> os filhos de Foquereth, que era nado de Sabaim, filho d’Amon."
+    },
+    {
+      "n": 60,
+      "texto": "Todos os Nathineos, e os filhos dos servos de Salamão, erão trezentos e noventa e dous."
+    },
+    {
+      "n": 61,
+      "texto": "E estes são, os que vierão de Thelmela, de Thelharsa, de Querub, d’Addon, e d’Emmer: e que não pudérão declarar a casa de seus pais, nem a sua raça, e se elles erão de Jerusalem."
+    },
+    {
+      "n": 62,
+      "texto": "Os filhos de Dalaia, os filhos de Tobias, os filhos de Necoda, seiscentos e quarenta e dous."
+    },
+    {
+      "n": 63,
+      "texto": "E dos Sacerdotes, os filhos d’Habia, os filhos d’Accos, os filhos de Berzellai, que tinha casado com huma das filhas de Berzellai de Galaad: e foi chamado do seu nome."
+    },
+    {
+      "n": 64,
+      "texto": "Estes buscárão a sua Genealogia no Arrolamento, e não a achárão, e forão excluidos do Sacerdocio."
+    },
+    {
+      "n": 65,
+      "texto": "<sup data-nota=\"fn7_i\"><em>(i)</em></sup> E Athersatha lhes intimou que não comessem das offertas sagradas, até que houvesse hum Sacerdote douto e erudito."
+    },
+    {
+      "n": 66,
+      "texto": "Toda esta multidão, como se fosse hum só homem, era de quarenta e duas mil trezentas e sessenta pessoas,"
+    },
+    {
+      "n": 67,
+      "texto": "sem fallar nos seus escravos e escravas, que erão sete mil trezentos e trinta e sete, e entrelles duzentos e quarenta e sinco Cantores, e Cantoras."
+    },
+    {
+      "n": 68,
+      "texto": "<sup data-nota=\"fn7_k\"><em>(k)</em></sup> Elles tinhão setecentos e trinta e seis cavallos: duzentos e quarenta e sinco machos:"
+    },
+    {
+      "n": 69,
+      "texto": "quatrocentos e trinta e sinco camelos: seis mil setecentos e vinte jumentos. <sup data-nota=\"fn7_star\">*</sup> <em>Atéqui refere-se o que estava escrito no Livro do Arrolamento, e por diante segue-se a Historia de Nehemias.</em>"
+    },
+    {
+      "n": 70,
+      "texto": "Mas alguns dos Chefes das familias contribuírão para a obra. <sup data-nota=\"fn7_l\"><em>(l)</em></sup> Athersatha deo para o Thesouro mil dracmas d’ouro, sincoenta fialas, e quinhentas e trinta tunicas Sacerdotaes."
+    },
+    {
+      "n": 71,
+      "texto": "E alguns dos Chefes das familias derão para o Thesouro da obra vinte mil dracmas d’ouro, e duas mil e duzentas minas de prata."
+    },
+    {
+      "n": 72,
+      "texto": "E o que deo o resto do Povo, forão vinte mil dracmas d’ouro, e duas mil minas de prata, e sessenta e sete tunicas Sacerdotaes."
+    },
+    {
+      "n": 73,
+      "texto": "E os Sacerdotes, e os Levitas, e os Porteiros, e os Cantores, e o resto do Povo, e os Nathineos, e todo o Israel, ficárão habitando nas suas Cidades."
+    }
+  ],
+  "notas": {
+    "fn7_a": {
+      "rotulo": "<em>(a) E achei o Livro do Arrolamento daquelles, &amp;c.</em>",
+      "texto": "Esta Lista he a mesma que tinha dado Esdras no Capitulo II. da sua Historia: o Livro onde Nehemias a achou podia ser outro. Sobre huma, e outra cousa vejão-se as minhas Notas a Esdras. Pereira."
+    },
+    "fn7_b": {
+      "rotulo": "<em>(b) Que tinhão vindo primeiro.</em>",
+      "texto": "Isto he, da primeira vez, quando Zorobabel os trouxe de Babylonia para Jerusalem. Pereira."
+    },
+    "fn7_c": {
+      "rotulo": "<em>(c) Os filhos da Provincia.</em>",
+      "texto": "Isto he, da Judea, reduzida já a Provincia do Imperio dos Persas, como fica dito em outras Notas ao I. Livro de Esdras. Pereira."
+    },
+    "fn7_d": {
+      "rotulo": "<em>(d) Filhos de Gabaon.</em>",
+      "texto": "Como <em>Gabaon</em> neste verso, e <em>Belém</em> no seguinte são notoriamente nomes de Cidades, bem se infere daqui, que o nome de <em>Filhos</em> se toma no mesmo sentido, que o nome d’<em>Homens</em>, porque o Author se explica nos versos 27. 28. 29. e seg., e que ambos elles significão o mesmo que <em>Habitantes.</em> Isto se confirma, de que no verso 26., onde o Latim traz <em>Filhos de Belém</em>, diz o Hebreo, <em>Homens de Belém.</em> Pereira."
+    },
+    "fn7_e": {
+      "rotulo": "<em>(e) Homens d’outra Nebo.</em>",
+      "texto": "O termo <em>outra</em> suppõe, que preced[e]o alguma Cidade do mesmo nome, a qual todavia não apparece no Texto. Por onde suspeitão alguns, que no verso 30., em lugar de <em>Homens de Rama, e de Geb[a]</em>, se deve ler, <em>Homens de Rama, e de Nebo</em>, como Calmet attesta, que o trazem muitas Biblias antigas. Mas os Setenta, e o Arabe no presente verso 33. não reconhecem aquelle addito <em>outra</em>, e só dizem: <em>Filhos de Nebo sincoenta e dous</em>: que he como tambem o traz Esdras II. 29. Pereira.",
+      "correcoes": [
+        {
+          "imagem": "/edicoes/figueiredo-original/neemias/7-nota-e-1.png",
+          "descricao": "Linha ampliada de Ne 7,33, nota (e), «preced[e]o».",
+          "local": "Figueiredo original, tomo VIII, p. 115, Ne 7,33, nota (e), «preced[e]o»",
+          "explicacao": "Há um vestígio após «preced». A flexão com «eo» ocorre na mesma edição. A restituição é conjectural.",
+          "sugestao": "e",
+          "fonte": {
+            "titulo": "1 Mac 8, nota (a), Figueiredo original, «que precedeo a terceira guerra Punica»."
+          },
+          "pdf": "/edicoes/figueiredo-original/neemias/7.pdf#page=5"
+        },
+        {
+          "imagem": "/edicoes/figueiredo-original/neemias/7-nota-e-2.png",
+          "descricao": "Linha ampliada de Ne 7,33, nota (e), «Geb[a]».",
+          "local": "Figueiredo original, tomo VIII, p. 115, Ne 7,33, nota (e), «Geb[a]»",
+          "explicacao": "O tipo final está falhado. A própria nota cita o v. 30, que traz «Géba» na mesma página. A restituição é conjectural.",
+          "sugestao": "a",
+          "fonte": {
+            "titulo": "Ne 7,30, Figueiredo original, tomo VIII, p. 115, «Homens de Rama e Géba»."
+          },
+          "pdf": "/edicoes/figueiredo-original/neemias/7.pdf#page=5"
+        }
+      ]
+    },
+    "fn7_f": {
+      "rotulo": "<em>(f) Homens d’outra Elão.</em>",
+      "texto": "Seguindo a Duhamel, e a Calmet, assim em Esdras, como em Nehemias, tomei <em>Elão</em> por nome de Cidade, e não por nome d’homem. A primeira <em>Elão</em> ficava nomeada no verso 12. E he cousa notavel, que d’ambas ellas fosse igual o numero dos que vierão, a saber, mil e duzentos e sincoenta e quatro. Pereira."
+    },
+    "fn7_g": {
+      "rotulo": "<em>(g) Os filhos de Selmai.</em>",
+      "texto": "Esdras II. 46. escreve <em>Semlai.</em> A Versão de S. Jeronymo <em>Selmon.</em> Pereira."
+    },
+    "fn7_h": {
+      "rotulo": "<em>(h) Os filhos de Foquereth, que era nado de Sabaim, &amp;c.</em>",
+      "texto": "O Hebreo tem: <em>Os filhos de Foquereth, que erão de Sabaim, os filhos d’Amon</em>: Ou como trazem os Setenta: <em>Os filhos de Foquereth, os filhos de Sabaim, os filhos d’Amson.</em> Pereira."
+    },
+    "fn7_i": {
+      "rotulo": "<em>(i) E Athersatha lhes intimou, &amp;c.</em>",
+      "texto": "Calmet com outros he de parecer, que este Athersatha he o mesmo Nehemias, visto que Nehemias tinha tambem este nome, como adiante se verá. Neh. VIII. 9. Mas eu já notei ao segundo Capitulo d’Esdras verso 63., que o que aqui se refere, he anterior ao tempo de Nehemias: e que assim tinha o Abbade de Vence por mais certo, que este Athersatha era Zorobabel. Pereira."
+    },
+    "fn7_k": {
+      "rotulo": "<em>(k) Elles tinhão setecentos e trinta e seis cavallos, &amp;c.</em>",
+      "texto": "Esta noticia, pelo que toca aos cavallos, e machos, falta no Hebreo, no Syriaco, no Arabico, na Edição Romana dos Setenta, e na Versão de S. Jeronymo. Mas como ella se lê no Manuscrito Alexandrino dos Setenta, e se acha no Livro d’Esdras, nenhuma dúvida póde haver sobre a sua authenticidade. Pereira."
+    },
+    "fn7_star": {
+      "rotulo": "<em>(*) Atequi refere-se, &amp;c.</em>",
+      "texto": "Esta Nota não vem no Hebreo, nem nos Setenta, nem em alguma das outras Versões, nem mesmo na de S. Jeronymo da Edição de Martianay. Pelo que toca aos Manuscritos Latinos, huns a trazem, outros a não trazem; outros se a trazem, he posta na margem. Por outra parte os donativos de que falla nos quatro versos seguintes, parecem ser os mesmos, que os de que se fallou no Livro d’Esdras Cap. II. 68. e seg.; ou seja porque estes versos são ainda huma continuação da Lista, ou que alguem os ajuntou ao Livro d’Esdras, donde elles passassem para o de Nehemias. Quanto ás Edições da Vulgata, eu acho a dita Nota constantemente em todas as que examinei, como na de Roma de 1471., na de Napoles de 1476, e nas Venezianas de 1478. 1483. 1490. 1497. Pereira."
+    },
+    "fn7_l": {
+      "rotulo": "<em>(l) Athersatha deo para o thesouro, &amp;c.</em>",
+      "texto": "Se este verso he ainda continuação da Lista, póde este Athersatha ser differente de Nehemias, e o mesmo que Zorobabel, segundo o que deixamos notado ao verso 65. Se o não he, póde este Athersatha ser Nehemias, que, como elle mesmo escreve no Cap. VIII. verso 9. tinha entre os Persas este nome, que quer dizer Copeiro: porque Nehemias o era do Rei Artaxerxes Longimano. Pereira."
+    },
+    "ed7_49": {
+      "rotulo": "Nota editorial",
+      "texto": "A segunda letra do nome está apagada. A lista paralela de Esdras fundamenta a sugestão.",
+      "correcoes": [
+        {
+          "imagem": "/edicoes/figueiredo-original/neemias/7-versiculo-49.png",
+          "descricao": "Linha ampliada de Ne 7,49, «G[a]her».",
+          "local": "Figueiredo original, tomo VIII, p. 117, Ne 7,49, «G[a]her»",
+          "explicacao": "A lista de Esdras traz «Gaher» entre Gaddel e Raaia. Aqui se veem «G» e «her» e dois traços junto à linha de base. A restituição é conjectural.",
+          "sugestao": "a",
+          "fonte": {
+            "titulo": "Esd 2,47, Figueiredo original, tomo VIII, «os filhos de Gaher»."
+          },
+          "pdf": "/edicoes/figueiredo-original/neemias/7.pdf#page=7"
+        }
+      ]
+    }
+  }
+}

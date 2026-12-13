@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-08.pdf",
+      "paginas": [
+        291,
+        295
+      ],
+      "sha256": "9bf5b1be66890eb068dbf6d261a5609df7e686fd576c24f21adfd04be059f558"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Succedeo pois que tendo"
+  },
+  "ultimo": {
+    "versiculo": 21,
+    "trecho": "soccorro ao Deos d’Israel."
+  },
+  "recorte_sha256": "d3edc7e37735753ed7d96312aec256f8eafdaf52998fb27f87ee16893f2b4d76",
+  "observacao": "V. 13 termina na p. 294. A nota sobre a Igreja está na p. 295.",
+  "ocr_sha256": "2d20808638a68519e03adcce460cf9c731977821655f0e59fe51ac6d370064a0"
+}

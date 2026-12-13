@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-08.pdf",
+      "paginas": [
+        369,
+        372
+      ],
+      "sha256": "9bf5b1be66890eb068dbf6d261a5609df7e686fd576c24f21adfd04be059f558"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Ao terceiro dia tomou"
+  },
+  "ultimo": {
+    "versiculo": 14,
+    "trecho": "huma Cruz bem alta."
+  },
+  "recorte_sha256": "9c24142042f1fa74c28f154191466e75d0e9b35d3461c8dc3485857c4e171341",
+  "observacao": "O início de 5,1 está na p. 369 e o fim na p. 370, ambas reintegradas.",
+  "ocr_sha256": "85a81cd69810f2fe73153cce48578014a31735c17c6cb61dc9d5ebaf93fe17b8"
+}

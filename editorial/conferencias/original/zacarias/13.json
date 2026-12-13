@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-16.pdf",
+      "paginas": [
+        546,
+        549
+      ],
+      "sha256": "969a20bff96798ad67e5ebb1cae207bc9ca283c0da419fa10780a40021cea149"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "NAquelle dia (a) haverá"
+  },
+  "ultimo": {
+    "versiculo": 9,
+    "trecho": "Tu és o Senhor meu Deos."
+  },
+  "recorte_sha256": "637429c99ad4ececc514cd5b7c138007c68e8a4ff0376aa5a68d180585eb86af",
+  "observacao": "A nota (a) começa depois das notas do capítulo 12 e continua na p. 547. Os vv. 6 e 7 trazem duas chamadas cada.",
+  "ocr_sha256": "8b0f7c17e3778f75443c76b708210523e1df07e47dc42d9cd0f18b32a46b8550"
+}

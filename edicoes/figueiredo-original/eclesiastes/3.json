@@ -1,0 +1,192 @@
+{
+  "num": 3,
+  "sumario": "<em>Todas as cousas tem seu tempo. O estudo das cousas naturaes he vão. Os homens, e os brutos morrem igualmente.</em>",
+  "versiculos": [
+    {
+      "n": 1,
+      "texto": "TOdas as cousas tem seu tempo, e todas passão debaixo do Ceo, segundo o termo que a cada huma foi prescripto."
+    },
+    {
+      "n": 2,
+      "texto": "Ha tempo de nascer, e tempo de morrer. Ha tempo de plantar, e tempo d’arrancar o que se plantou."
+    },
+    {
+      "n": 3,
+      "texto": "Ha tempo <sup data-nota=\"fn3_1\"><em>(a)</em></sup> de matar, e tempo de sarar. Ha tempo de destruir, e tempo d’edificar."
+    },
+    {
+      "n": 4,
+      "texto": "Ha tempo de chorar, e tempo <sup data-nota=\"fn3_2\"><em>(b)</em></sup> de rir. Ha tempo <sup data-nota=\"fn3_3\"><em>(c)</em></sup> de se affligir, e tempo de saltar de gosto."
+    },
+    {
+      "n": 5,
+      "texto": "Ha tempo <sup data-nota=\"fn3_4\"><em>(d)</em></sup> d’espalhar pedras, e tempo de as ajuntar. Ha tempo <sup data-nota=\"fn3_5\"><em>(e)</em></sup> de dar abraços, e tempo de se pôr longe delles."
+    },
+    {
+      "n": 6,
+      "texto": "Ha tempo d’adquirir, e tempo de perder. Ha tempo de guardar, e tempo <sup data-nota=\"fn3_6\"><em>(f)</em></sup> de lançar fóra."
+    },
+    {
+      "n": 7,
+      "texto": "Ha tempo <sup data-nota=\"fn3_7\"><em>(g)</em></sup> de rasgar, e tempo de cozer. Ha tempo de calar, e tempo de fallar."
+    },
+    {
+      "n": 8,
+      "texto": "Ha tempo <sup data-nota=\"fn3_8\"><em>(h)</em></sup> d’amor, e tempo d’odio. Ha tempo de guerra, e tempo de paz."
+    },
+    {
+      "n": 9,
+      "texto": "<sup data-nota=\"fn3_9\"><em>(i)</em></sup> Que tem mais o homem de todo o seu trabalho?"
+    },
+    {
+      "n": 10,
+      "texto": "Eu vi a afflicção que Deos deo aos filhos dos homens, para que se enchão della."
+    },
+    {
+      "n": 11,
+      "texto": "Tudo o que elle fez, he bom <sup data-nota=\"fn3_10\"><em>(l)</em></sup> em seu tempo, e entregou o Mundo ás suas disputas, sem que o homem possa conhecer as obras, que Deos fez desdo principio até o fim."
+    },
+    {
+      "n": 12,
+      "texto": "E eu reconheci, <sup data-nota=\"fn3_11\"><em>(m)</em></sup> que não havia cousa melhor, do que alegrar-se o homem, e fazer bem, em quanto lhe dura a vida."
+    },
+    {
+      "n": 13,
+      "texto": "Porque todo o homem, que come, e bebe, e que <sup data-nota=\"fn3_12\"><em>(n)</em></sup> tira o bem do seu trabalho, recebe isto por hum dom de Deos."
+    },
+    {
+      "n": 14,
+      "texto": "Eu aprendi que todas as obras, que Deos fez, <sup data-nota=\"fn3_13\"><em>(o)</em></sup> perseverão para sempre: nós não podemos accrescentar, nem tirar nada ao que Deos fez, <sup data-nota=\"fn3_14\"><em>(p)</em></sup> a fim de que elle seja temido."
+    },
+    {
+      "n": 15,
+      "texto": "<sup data-nota=\"fn3_15\"><em>(q)</em></sup> O que foi feito, isso mesmo permanece: as cousas que hão de ser, já forão: <sup data-nota=\"fn3_16\"><em>(r)</em></sup> e Deos renova aquillo, que passou."
+    },
+    {
+      "n": 16,
+      "texto": "Eu vi debaixo do Sol a impiedade <sup data-nota=\"fn3_17\"><em>(s)</em></sup> no lugar do juizo, e a iniquidade no lugar da justiça."
+    },
+    {
+      "n": 17,
+      "texto": "E eu disse no meu coração: Deos julgará o justo, e o impio, <sup data-nota=\"fn3_18\"><em>(t)</em></sup> e então será o tempo de todas as cousas."
+    },
+    {
+      "n": 18,
+      "texto": "Eu disse no meu coração ácerca dos filhos dos homens, que Deos os provava, e lhes mostrava, que erão <sup data-nota=\"fn3_19\"><em>(u)</em></sup> semelhantes aos brutos."
+    },
+    {
+      "n": 19,
+      "texto": "<sup data-nota=\"fn3_20\"><em>(x)</em></sup> Por isso huma he a morte dos homens, e dos brutos, e de huns, e outros he igual a condição: do mesmo modo que morre o homem, assim morrem tambem os brutos: todos respirão da mesma sorte, e o homem não tem nada de mais, do que o bruto: tudo está sujeito á vaidade,"
+    },
+    {
+      "n": 20,
+      "texto": "<sup data-nota=\"fn3_21\"><em>(y)</em></sup> e todos elles caminhão a hum lugar: <sup data-nota=\"fn3_22\"><em>(z)</em></sup> de terra forão feitos, e em terra se tornão do mesmo modo."
+    },
+    {
+      "n": 21,
+      "texto": "<sup data-nota=\"fn3_23\"><em>(aa)</em></sup> Quem sabe se o espirito dos filhos d’Adão subirá para sima, e se o espirito dos brutos descerá para baixo?"
+    },
+    {
+      "n": 22,
+      "texto": "E eu reconheci que nada havia melhor, do que <sup data-nota=\"fn3_24\"><em>(bb)</em></sup> alegrar-se o homem nas suas obras, e que esta era a parte que lhe cabia. Porque quem o poderá pôr em estado de conhecer, o que ha de ser depois delle?"
+    }
+  ],
+  "notas": {
+    "fn3_1": {
+      "rotulo": "<em>(a)</em>",
+      "texto": "<em>De matar.</em> Como he na guerra justa, ou ainda no tempo da paz, quando os criminosos são castigados com o ultimo supplicio. Menoquio."
+    },
+    "fn3_2": {
+      "rotulo": "<em>(b)</em>",
+      "texto": "<em>De rir.</em> O tempo de chorar he o da vida presente, ao qual se segue a duração da eterna, em que os Bemaventurados se regozijaráõ para sempre com o immenso pezo da gloria que os cérca. Pereira."
+    },
+    "fn3_3": {
+      "rotulo": "<em>(c)</em>",
+      "texto": "<em>De se affligir, &c.</em> A’ letra <em>de se carpir, e de bailar</em>. O choro, de que assima se faz menção, significa as lagrimas, que derramâmos em particular; mas o verbo <em>plangendi</em> denota aqui hum pranto mais solemne, qual se fazia nos funeraes. III. Reg. XIV. 13: Jerem. XVI. 4: Zachar. XII. 10. 12. Menoquio."
+    },
+    "fn3_4": {
+      "rotulo": "<em>(d)</em>",
+      "texto": "<em>D’espalhar, &c.</em> Quando se quer demolir hum edificio. Póde ser tambem allusão aos fundibularios daquelle tempo em acção de peleja, e a todos os mais que por meio de máquinas lançavão pedras; ou ao costume dos vencedores que enchião de pedras os campos do inimigo para ficarem incultos. Pereira."
+    },
+    "fn3_5": {
+      "rotulo": "<em>(e)</em>",
+      "texto": "<em>De dar abraços.</em> De se casar, ou de contrahir, e conciliar amizades. Menoquio."
+    },
+    "fn3_6": {
+      "rotulo": "<em>(f)</em>",
+      "texto": "<em>De lançar fóra.</em> Como quando se alija ao mar a carga no meio da tempestade. Menoquio."
+    },
+    "fn3_7": {
+      "rotulo": "<em>(g)</em>",
+      "texto": "<em>De rasgar.</em> Os vestidos, como fazião os Hebreos em sinal de tristeza, ou quando ouvião alguma blasfemia contra Deos, ou lhes noticiavão ter acontecido alguma desgraça. Pereira."
+    },
+    "fn3_8": {
+      "rotulo": "<em>(h)</em>",
+      "texto": "<em>D’amor, &c.</em> De exercitar as obras de misericordia, e as que requer a justiça, punindo aos malfeitores com detestação dos seus crimes. Pereira."
+    },
+    "fn3_9": {
+      "rotulo": "<em>(i)</em>",
+      "texto": "<em>Que tem mais o homem, &c.</em> Confira-se assima o Capitulo I. verso 3. e II. 22. Pereira."
+    },
+    "fn3_10": {
+      "rotulo": "<em>(l)</em>",
+      "texto": "<em>Em seu tempo.</em> Tudo o que Deos fez he bom, com tanto que se use disso a seu tempo, e da maneira que Deos o ordena. Tudo he bom para os bons, como diz S. Paulo (a Tito I. 15.) as suas palavras são: <em>Tudo he puro para os que são puros.</em> Saci."
+    },
+    "fn3_11": {
+      "rotulo": "<em>(m)</em>",
+      "texto": "<em>Que não havia cousa melhor, &c.</em> Não quer persuadir com isto Salamão, que faça o homem o que em Isaias dizem os impios: <em>Comamos, e bebamos, porque á manhã havemos de morrer</em>: mas sim que, como ensina o Apostolo: <em>Em tendo que comer, e que vestir, nos demos com isto por contentes</em>, o que he na verdade hum dom de Deos, segundo se diz no verso 13. S. Jeronymo."
+    },
+    "fn3_12": {
+      "rotulo": "<em>(n)</em>",
+      "texto": "<em>Tira.</em> A’ letra: <em>vê.</em> Pereira."
+    },
+    "fn3_13": {
+      "rotulo": "<em>(o)</em>",
+      "texto": "<em>Perseverão para sempre.</em> Humas, porque sempre hão de durar como o Ceo, a terra, as aguas, os montes: outras porque na sua mesma inconstancia observão sempre huma certa regularidade, e uniformidade. Ou tambem, porque, como nota Santo Agostinho no Livro 1. <em>das Confissões</em>, Cap. VI. a mesma instabilidade, e mutabilidade das creaturas tem em Deos as suas certas, e invariaveis causas. <em>Apud te rerum omnium instabilium sunt causæ, & rerum omnium mutabilium immutabiles manent origines, & omnium irrationalium, & temporalium sempiternæ vivunt rationes.</em> Pereira."
+    },
+    "fn3_14": {
+      "rotulo": "<em>(p)</em>",
+      "texto": "<em>A fim de que elle seja temido.</em> Porque a certa ordem com que Deos dispoz, e governa todas as cousas, he huma prova de que ha Providencia: e este conhecimento da Providencia de Deos no governo do Mundo, faz que os homens o temão. S. Jeronymo."
+    },
+    "fn3_15": {
+      "rotulo": "<em>(q)</em>",
+      "texto": "<em>O que foi, &c.</em> Isto he, todas as cousas creadas durão ou em si mesmas, como por exemplo os Astros, ou na sua especie, como os animaes, plantas, e outras, sem que substancia alguma jamais se anniquile, renovando Deos outrosim as que passárão com a producção d’outras semelhantes, ou da mesma especie. Pereira."
+    },
+    "fn3_16": {
+      "rotulo": "<em>(r)</em>",
+      "texto": "<em>E Deos renova aquillo, que passou.</em> O Hebreo, os Setenta, e com elles a Vulgata antiga dizem aqui: <em>E Deos buscará ao que he perseguido.</em> O que deve servir de consolação, diz S. Jeronymo, ao que persevera no martyrio. Pereira."
+    },
+    "fn3_17": {
+      "rotulo": "<em>(s)</em>",
+      "texto": "<em>No lugar do juizo.</em> Nos mesmos Tribunaes dos Juizes, que devião ser defensores declarados da justiça. Menoquio."
+    },
+    "fn3_18": {
+      "rotulo": "<em>(t)</em>",
+      "texto": "<em>E então será, &c.</em> Então Deos, que he o Supremo Juiz, tomará contas a todos, aos justos, e aos impios, remunerando-os, ou punindo-os segundo as suas obras. Pereira."
+    },
+    "fn3_19": {
+      "rotulo": "<em>(u)</em>",
+      "texto": "<em>Semelhantes aos brutos.</em> Quanto á parte animal, e vida sensitiva. Pereira."
+    },
+    "fn3_20": {
+      "rotulo": "<em>(x)</em>",
+      "texto": "<em>Por isso huma he a morte dos homens, e dos brutos.</em> Deve-se tambem isto entender, quanto ao corpo, que nos homens he tão material, e corruptivel, como nos brutos. Pereira."
+    },
+    "fn3_21": {
+      "rotulo": "<em>(y)</em>",
+      "texto": "<em>E todos elles caminhão a hum lugar.</em> Isto he á morte, o homem, e juntamente os brutos. Calmet."
+    },
+    "fn3_22": {
+      "rotulo": "<em>(z)</em>",
+      "texto": "<em>De terra forão feitos, &c.</em> Da terra nada se fez, senão o corpo: e do corpo he que assignaladamente se diz no Genesis: <em>Es terra, e em terra te has de tornar.</em> Daqui se nos faz claro, que quanto á fragilidade do corpo, somos como os brutos. S. Jeronymo."
+    },
+    "fn3_23": {
+      "rotulo": "<em>(aa)</em>",
+      "texto": "<em>Quem sabe, &c.</em> Ninguem entenda que Salamão com esta pergunta põe em dúvida a immortalidade d’alma; porque elle mesmo responderá adiante com expressa, e absoluta decisão no Capitulo XII. 5. 7; mas sim que ou dá com ella a entender a difficuldade que tem os mortaes d’alcançar a evidencia da eterna duração do espirito, ou que falla da sciencia experimental das cousas, segundo a qual ninguem sabe para onde vai a alma do homem quando sahe do corpo. Ora o pronome <em>Quis</em> na Escritura, segundo vimos, e adverte aqui Menoquio, toma-se não por cousa impossivel, mas por cousa difficultosa, como no lugar d’Isaias LIII. 8. <em>Quis enarrabit?</em> no do Salmo XIV. 1. <em>Quis habitabit?</em> no de Jeremias XVII. 9. <em>Quis cognoscet?</em> Pereira."
+    },
+    "fn3_24": {
+      "rotulo": "<em>(bb)</em>",
+      "texto": "<em>Alegrar-se o homem, &c.</em> Confira-se assima o Capitulo II. 24. Pereira."
+    }
+  }
+}

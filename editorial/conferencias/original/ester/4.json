@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-08.pdf",
+      "paginas": [
+        366,
+        369
+      ],
+      "sha256": "9bf5b1be66890eb068dbf6d261a5609df7e686fd576c24f21adfd04be059f558"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Mardoqueo tendo sabido"
+  },
+  "ultimo": {
+    "versiculo": 17,
+    "trecho": "Esther lhe tinha ordenado."
+  },
+  "recorte_sha256": "65700cf43a8ce01a0c0b45dc9ae1c485b7c9717c715aabe4aa7d6f6b1cac0cac",
+  "observacao": "A p. 369 inclui o começo de 5. A p. 370 só contém 5.",
+  "ocr_sha256": "490385ec9b5b63d4a6bcd9017ba5766df2cc754868d4e2b9c2d486b92d843cdb"
+}

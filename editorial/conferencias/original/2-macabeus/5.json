@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-17.pdf",
+      "paginas": [
+        299,
+        308
+      ],
+      "sha256": "ba68ba85a4ae70af8279b61a52d9f636b262b2f79b932c481cfb24d01f65005c"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Neste mesmo tempo"
+  },
+  "ultimo": {
+    "versiculo": 27,
+    "trecho": "do que manchava os outros."
+  },
+  "recorte_sha256": "9026eb90b48ac2ae3807d55c8bf9ca8a741dce8068b44ae10129acee97d4cb9b",
+  "observacao": "Páginas impressas 273–282. A p. 273 traz também 4,50 e seu rodapé (r). A nota (a) na p. 282 já é do capítulo VI. As fotografias comprovam danos de uma letra em 5:1, nota (a), p. 274, p[a]cteado, em 5:14, p. 277, vendê[r]ão, e em 5:21, nota (d), p. 280, B[a]ias. As três propostas permanecem conjecturais.",
+  "ocr_sha256": "f9cbd34fdc41c1800d09f829ae2b293af31de748342f2f90da892163c9de5de4"
+}

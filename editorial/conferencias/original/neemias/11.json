@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-08.pdf",
+      "paginas": [
+        185,
+        191
+      ],
+      "sha256": "9bf5b1be66890eb068dbf6d261a5609df7e686fd576c24f21adfd04be059f558"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Os Principes do Povo habitárão"
+  },
+  "ultimo": {
+    "versiculo": 36,
+    "trecho": "em Juda e Benjamim."
+  },
+  "recorte_sha256": "14d524789af530862550b84cdf189863409fda58fa3a484cda45ef10e0c74644",
+  "observacao": "Pp. 185 e 191 compartilhadas com 10 e 12. As duas notas de 191 são de 12,1.",
+  "ocr_sha256": "f7bfa02d4f84f849658dc5d8c913391da0b507a0b1d984ac9ca0de3b1ad74c11"
+}

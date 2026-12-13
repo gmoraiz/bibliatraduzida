@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-16.pdf",
+      "paginas": [
+        263,
+        267
+      ],
+      "sha256": "969a20bff96798ad67e5ebb1cae207bc9ca283c0da419fa10780a40021cea149"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "O Rei d’Israel passou"
+  },
+  "ultimo": {
+    "versiculo": 12,
+    "trecho": "como huma testemunha fiel."
+  },
+  "recorte_sha256": "6799856eec416a84ff4f477906b487a0707995ea278e6d2bcbf6d72b4500fb55",
+  "observacao": "Pp. 229–233. Compartilha as extremidades com 10 e 12. Duas leituras do sumário, dos versículos e dos rodapés. Fotografias das falhas e restituições conjecturais em «chamamen[t]o» (1, nota a), «Interpre[t]es» (4, nota b), «consumi[r]á» (6).",
+  "ocr_sha256": "7e7a0413fd0d3e2a89efe819e0914c4a2e6e6ca25e4d0a17fed18af0c619c8b9"
+}

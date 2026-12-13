@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-16.pdf",
+      "paginas": [
+        342,
+        346
+      ],
+      "sha256": "969a20bff96798ad67e5ebb1cae207bc9ca283c0da419fa10780a40021cea149"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "O Senhor Deos me mostrou"
+  },
+  "ultimo": {
+    "versiculo": 14,
+    "trecho": "e nunca mais se levantaráõ."
+  },
+  "recorte_sha256": "8a4bbde1d4b3cd68da23523993ca8fceaad8d5796b33e670920feedad1c683c0",
+  "observacao": "Os vv. 8, 10 e 12 atravessam páginas. A nota (h) está sob o começo do cap. 9.",
+  "ocr_sha256": "3bc9944b483de6ccbc5efffe5774a62e317ad1057b1f397d183b371c08ac5bcf"
+}

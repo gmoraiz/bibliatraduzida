@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-08.pdf",
+      "paginas": [
+        413,
+        419
+      ],
+      "sha256": "9bf5b1be66890eb068dbf6d261a5609df7e686fd576c24f21adfd04be059f558"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "(a) O grande Artaxerxes"
+  },
+  "ultimo": {
+    "versiculo": 24,
+    "trecho": "dos contumazes, e desobedientes."
+  },
+  "recorte_sha256": "134f474473c0e37feb2c6bd4226ed27b11264ff29516ddf131e686bf3d230c44",
+  "observacao": "A nota (d) continua na p. 418. O v. 24 termina na p. 419, antes de Fim do Livro de Esther.",
+  "ocr_sha256": "6a455f786b019a12afb245b0009dcd8e1f53771702bc3f79594b00f8eab12f19"
+}

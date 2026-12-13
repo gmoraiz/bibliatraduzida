@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-16.pdf",
+      "paginas": [
+        537,
+        542
+      ],
+      "sha256": "969a20bff96798ad67e5ebb1cae207bc9ca283c0da419fa10780a40021cea149"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "(a) ABre, ó Libano"
+  },
+  "ultimo": {
+    "versiculo": 17,
+    "trecho": "trévas se escurecerá."
+  },
+  "recorte_sha256": "644cdc231ca2d2387ee03b6ce7589cc5996b3e893e7f9adc0962a95fa3931d92",
+  "observacao": "A primeira chamada antecede a capitular. O v. 17 está na p. 542 acima do sumário do cap. 12. A nota (a) dessa página já explica 12,2.",
+  "ocr_sha256": "182816eb6cf065e627b830b073605e7ddb3e8a21f5918f7aed777bab1093cb9d"
+}

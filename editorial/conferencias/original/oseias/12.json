@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-16.pdf",
+      "paginas": [
+        267,
+        271
+      ],
+      "sha256": "969a20bff96798ad67e5ebb1cae207bc9ca283c0da419fa10780a40021cea149"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Efraim apascenta o vento"
+  },
+  "ultimo": {
+    "versiculo": 14,
+    "trecho": "o seu Senhor lhe tornará o seu opprobrio."
+  },
+  "recorte_sha256": "c560e7e08e289e19f2a1ac7f5568fb70ad8e4fe9d88ffd6b2d7bf28f0b1537e1",
+  "observacao": "Pp. 233–237. Incluída a página física 271 com o fim de 12:14 e o início de 13. Duas leituras do sumário, dos versículos e dos rodapés.",
+  "ocr_sha256": "eb04a5627527f70c6978bfb2ed94773775264e407c0f6dcc0f07e409cabbc2f2"
+}

@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-16.pdf",
+      "paginas": [
+        215,
+        221
+      ],
+      "sha256": "969a20bff96798ad67e5ebb1cae207bc9ca283c0da419fa10780a40021cea149"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Palavra do Senhor, que foi dirigida"
+  },
+  "ultimo": {
+    "versiculo": 11,
+    "trecho": "grande he o dia de Jezrahel."
+  },
+  "recorte_sha256": "5fee185b54ec8b7b80396d67a929ca133ea02783b7d74a1817b77a0c8c444981",
+  "observacao": "Pp. 181–187, após a prefação (177–179). Nota (l) entre as duas últimas páginas. Duas leituras do sumário, dos versículos e dos rodapés. Fotografias das falhas e restituições conjecturais em «[mão]» (1, nota a).",
+  "ocr_sha256": "60cb4c56d47ee738a621ac4a9cb4b7113c65978a011a43fce3120413390d5239"
+}

@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-08.pdf",
+      "paginas": [
+        272,
+        275
+      ],
+      "sha256": "9bf5b1be66890eb068dbf6d261a5609df7e686fd576c24f21adfd04be059f558"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "(a) Arfaxad pois"
+  },
+  "ultimo": {
+    "versiculo": 12,
+    "trecho": "de todas estas Regiões."
+  },
+  "recorte_sha256": "5b24cd367c3e54bd101aa4ad8ff6162e66ee8983ad3578a5191340e95993d707",
+  "observacao": "Retirada a p. 276. A nota (a) passa à p. 273. O v. 12 termina na p. 275, acima de 2.",
+  "ocr_sha256": "83ea1072e0570a214c4789561afd9b04a550d080585e93bc6987b07a3d7577bd"
+}

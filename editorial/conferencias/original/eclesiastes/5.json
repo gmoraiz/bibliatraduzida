@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-11.pdf",
+      "paginas": [
+        257,
+        263
+      ],
+      "sha256": "a49c1f6dc3f312b6d3fd1127c12dfbd30a5c440e22d79dad1455b796c3c172a2"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "(a) NÃo digas nada"
+  },
+  "ultimo": {
+    "versiculo": 19,
+    "trecho": "occupa de delicias o seu coração."
+  },
+  "recorte_sha256": "7b8dabd12d4efc975a45594fec1eddce89da9077c95593a996ef6b9c95f9d85e",
+  "observacao": "Notas (e), (f) e (m) atravessam páginas. Final de 5:19 e da nota (m) antes do título de 6 na p. 263.",
+  "ocr_sha256": "5c9160896e4eea7f658c5040c5df4c47b8c12b51f9e18f6ea3c99d870f91d358"
+}

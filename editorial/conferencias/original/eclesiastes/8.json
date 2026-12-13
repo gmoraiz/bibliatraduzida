@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-11.pdf",
+      "paginas": [
+        276,
+        282
+      ],
+      "sha256": "a49c1f6dc3f312b6d3fd1127c12dfbd30a5c440e22d79dad1455b796c3c172a2"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "A Sabedoria do homem"
+  },
+  "ultimo": {
+    "versiculo": 17,
+    "trecho": "elle a não poderá achar."
+  },
+  "recorte_sha256": "ed2db2dd25adce42f2536c5de9d4e2b51d4c1ae421e135e8ad83ecdfc4671ecc",
+  "observacao": "As notas (b) e (e) continuam nas pp. 277 e 278. A p. 282 contém o fim de 8:17 e o início de 9, com as notas de 9:1.",
+  "ocr_sha256": "c3fc9f42c2d18532f7019e362c3fae15367621cbe6246b0e7e02dd1fe2c21699"
+}

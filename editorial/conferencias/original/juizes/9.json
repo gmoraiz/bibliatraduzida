@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-04.pdf",
+      "paginas": [
+        232,
+        243
+      ],
+      "sha256": "020e8202d54ce05e37266724765da096cb5139ede583a57655e9423197752c82"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Abimelech filho de Jerobaal"
+  },
+  "ultimo": {
+    "versiculo": 57,
+    "trecho": "a maldição de Joathão filho de Jerobaal."
+  },
+  "recorte_sha256": "bec794347dfbd494e0842963f65182cf86f978960da1f3f362e8e76ecb0c595b",
+  "observacao": "A página 232 também encerra o capítulo 8. O último versículo, depois do 56, vem numerado 47 no impresso (p. 225).",
+  "ocr_sha256": "ac14b09f582dcf1fb06f743d52fb4e30c1f39fde5050ff02abb49cb73c1b9920"
+}

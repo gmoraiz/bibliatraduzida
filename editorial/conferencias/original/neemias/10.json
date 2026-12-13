@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-08.pdf",
+      "paginas": [
+        179,
+        185
+      ],
+      "sha256": "9bf5b1be66890eb068dbf6d261a5609df7e686fd576c24f21adfd04be059f558"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Os que assignárão forão"
+  },
+  "ultimo": {
+    "versiculo": 39,
+    "trecho": "e nós não deixaremos a casa do nosso Deos."
+  },
+  "recorte_sha256": "e41d7231978fbdf212e71a3eaaef4dcfe7f0a9f120cc2233de785de0538baf31",
+  "observacao": "Páginas impressas 139–145. Refeito o recorte que terminava na p. 144 sem as duas últimas linhas do v. 39. A p. 145 é compartilhada com XI. A nota (b) de 10,28 passa da p. 140 à 141.",
+  "ocr_sha256": "3267932f69850d9b0a8b6cb9cc6c817521877cebe64f80c525b3f0b4a6cc227f"
+}

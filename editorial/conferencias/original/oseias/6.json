@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-16.pdf",
+      "paginas": [
+        241,
+        243
+      ],
+      "sha256": "969a20bff96798ad67e5ebb1cae207bc9ca283c0da419fa10780a40021cea149"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "(a) Elles vendo-se"
+  },
+  "ultimo": {
+    "versiculo": 11,
+    "trecho": "o meu Povo do cativeiro."
+  },
+  "recorte_sha256": "a3cb129356a2b1f984dab9eace59f48c0d5911a6c388f4708a91cd3b2b2aea3c",
+  "observacao": "Pp. 207–209. O v. 7 cruza as duas últimas páginas. Duas leituras do sumário, dos versículos e dos rodapés.",
+  "ocr_sha256": "daad1502e8f054d8435384a19a2d3f3ea7b0476560ca8834b1289dfc11e59947"
+}

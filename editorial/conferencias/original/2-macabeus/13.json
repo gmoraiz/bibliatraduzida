@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-17.pdf",
+      "paginas": [
+        386,
+        393
+      ],
+      "sha256": "ba68ba85a4ae70af8279b61a52d9f636b262b2f79b932c481cfb24d01f65005c"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "O Anno cento e quarenta"
+  },
+  "ultimo": {
+    "versiculo": 26,
+    "trecho": "e depois a sua retirada."
+  },
+  "recorte_sha256": "5fe12b168304c93e2574058b0af798d35405a4b38660740acf07bd36d4aac349",
+  "observacao": "A p. 360 começa pelo fim de 12,46. A nota (e) termina na p. 367. Em 13,6, nota (a), p. 362, a fotografia documenta duas falhas em «de[s]con[h]ecido». As letras propostas são conjecturais.",
+  "ocr_sha256": "3825a9c0138073afdcab8e7d9857ad796ff6c88cae47fa87a9698910ce96551c"
+}

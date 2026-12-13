@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-17.pdf",
+      "paginas": [
+        98,
+        113
+      ],
+      "sha256": "ba68ba85a4ae70af8279b61a52d9f636b262b2f79b932c481cfb24d01f65005c"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Entretanto o Rei Antioco"
+  },
+  "ultimo": {
+    "versiculo": 63,
+    "trecho": "e recobrou a Cidade."
+  },
+  "recorte_sha256": "382aa8a174122fa8fc49740203bf00e7fd109e8471f3dd940142a1469e868d39",
+  "observacao": "Na p. 98 termina 5,68. A nota (a) de 6,1 passa à p. 99. Na p. 77 a margem de 6,20 traz 136. Na p. 79 a sequência é 32, 35, 34, 35. O primeiro 35 conserva o número impresso em numeroImpresso na posição de 6,33. A nota (h) de 6,37 passa da p. 80 para a 81.",
+  "ocr_sha256": "be254111887ddb22bfac00100ac22b5e264152cc0611400ec2c1f6007b26836a"
+}

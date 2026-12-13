@@ -1,0 +1,100 @@
+{
+  "num": 6,
+  "sumario": "<em>Desgraçada condição do avarento, que tendo bens não ousa gozar delles.</em>",
+  "versiculos": [
+    {
+      "n": 1,
+      "texto": "HA ainda outro mal, que eu tenho visto debaixo do Sol, e ordinario por certo entre os homens:"
+    },
+    {
+      "n": 2,
+      "texto": "hum homem, a quem Deos deo riquezas, e fazenda, e honra, e nada falta á sua alma de quantas cousas deseja: e Deos não lhe concedeo faculdade para comer d’ahi, mas virá hum homem estranho a devorar tudo. Isto he huma vaidade, e grande miseria."
+    },
+    {
+      "n": 3,
+      "texto": "Se alguem tiver gerado já hum cento de filhos, e viver muitos annos, e contar mais dias de idade, e a sua alma se não utilizar dos bens, que possue, <sup data-nota=\"fn6_1\"><em>(a)</em></sup> e carecer de sepultura: deste homem não duvido eu affirmar, que hum aborto he melhor do que elle."
+    },
+    {
+      "n": 4,
+      "texto": "<sup data-nota=\"fn6_2\"><em>(b)</em></sup> Porque hum tal veio ao Mundo de balde, e caminha para as trévas, e o seu nome ficará sepultado no esquecimento."
+    },
+    {
+      "n": 5,
+      "texto": "Elle não vio o Sol, nem conheceo a distancia, <sup data-nota=\"fn6_3\"><em>(c)</em></sup> que vai do bem ao mal:"
+    },
+    {
+      "n": 6,
+      "texto": "ainda quando elle tivesse vivido dous mil annos, se elle não gozou dos seus bens: por ventura não se apressa tudo <sup data-nota=\"fn6_4\"><em>(d)</em></sup> a hum mesmo lugar?"
+    },
+    {
+      "n": 7,
+      "texto": "Todo o trabalho do homem he para a sua boca: <sup data-nota=\"fn6_5\"><em>(e)</em></sup> mas a sua alma não se encherá com isso."
+    },
+    {
+      "n": 8,
+      "texto": "Que tem o sabio de mais, do que o insensato? e que tem de mais o pobre, senão que elle <sup data-nota=\"fn6_6\"><em>(f)</em></sup> caminha para o lugar, onde está a vida?"
+    },
+    {
+      "n": 9,
+      "texto": "<sup data-nota=\"fn6_7\"><em>(g)</em></sup> Melhor he ver o que se deseja, do que desejar o que se ignora. Mas tambem isto he vaidade, e presumpção do espirito."
+    },
+    {
+      "n": 10,
+      "texto": "<sup data-nota=\"fn6_8\"><em>(h)</em></sup> Aquelle, que ha de ser, <sup data-nota=\"fn6_9\"><em>(i)</em></sup> he já chamado pelo seu nome: e sabe-se que elle he <sup data-nota=\"fn6_10\"><em>(l)</em></sup> homem, e que não póde disputar em juizo <sup data-nota=\"fn6_11\"><em>(m)</em></sup> contra quem he mais forte do que elle."
+    },
+    {
+      "n": 11,
+      "texto": "São em mui grande numero as palavras, <sup data-nota=\"fn6_12\"><em>(n)</em></sup> e tem na disputa muita vaidade."
+    }
+  ],
+  "notas": {
+    "fn6_1": {
+      "rotulo": "<em>(a)</em>",
+      "texto": "<em>E carecer de sepultura.</em> Ou por não gozar na realidade das ultimas honras da sepultura; ou por ser mettido nesta sem a decencia d’hum luzido funeral, e acompanhamento devido á sua pessoa. Pereira."
+    },
+    "fn6_2": {
+      "rotulo": "<em>(b)</em>",
+      "texto": "<em>Porque hum tal, &c.</em> Falla aqui o Sabio, segundo a melhor intelligencia, do aborto, comparando com elle o avarento. Pereira."
+    },
+    "fn6_3": {
+      "rotulo": "<em>(c)</em>",
+      "texto": "<em>Que vai do bem ao mal.</em> O avarento he de peior condição que o abortivo, em que este se careceo de bens, tambem careceo de males; mas aquelle experimentou muitos males e incommodos, nem com tudo isto quiz ter a satisfação de gozar d’algum bem. Menoquio."
+    },
+    "fn6_4": {
+      "rotulo": "<em>(d)</em>",
+      "texto": "<em>A hum mesmo lugar?</em> Ao sepulcro. Pereira."
+    },
+    "fn6_5": {
+      "rotulo": "<em>(c)</em>",
+      "texto": "<em>Mas a sua alma, &c.</em> A alma do homem creada para a fruição dos bens eternos, he certo que se não poderá jámais saciar com o alimento, que he dado ao corpo, e em attenção do qual trabalha o mesmo homem toda a sua vida. Pereira."
+    },
+    "fn6_6": {
+      "rotulo": "<em>(f)</em>",
+      "texto": "<em>Caminha, &c.</em> Trata de adquirir pela sua industria o que lhe he necessario para manter a vida; ou no sentido moral, procura ir em demanda do lugar da sua felicidade, que he o Ceo, onde poderá gozar da verdadeira vida. Pereira."
+    },
+    "fn6_7": {
+      "rotulo": "<em>(g)</em>",
+      "texto": "<em>Melhor he ver, &c.</em> Melhor he gozar cada hum do que tem presente, do que sustentar-se d’huma vã esperança: melhor he ter o que se deseja, do que desejar o que se não tem. Calmet."
+    },
+    "fn6_8": {
+      "rotulo": "<em>(h)</em>",
+      "texto": "<em>Aquelle, que ha de ser, &c.</em> Como se dissera, os homens sempre nascem semelhantes aos seus antepassados, cobertos de fragilidade e miseria; vindo a ser por isso vã toda a pretenção dos ricos e soberbos, que se querem elevar sobre a condição humana. Confira-se assima o Capitulo I. 9. 10. Menoquio."
+    },
+    "fn6_9": {
+      "rotulo": "<em>(i)</em>",
+      "texto": "<em>He já chamado, &c.</em> Isto he, sabe-se já como se ha de chamar; e qual ha de ser. Menoquio."
+    },
+    "fn6_10": {
+      "rotulo": "<em>(l)</em>",
+      "texto": "<em>Homem.</em> Fraco, e formado de terra, e que em terra se ha de tornar. Menoquio."
+    },
+    "fn6_11": {
+      "rotulo": "<em>(m)</em>",
+      "texto": "<em>Contra quem he mais forte do que elle.</em> Levantar-se contra Deos, e pôr-se arca partida com elle. Menoquio."
+    },
+    "fn6_12": {
+      "rotulo": "<em>(n)</em>",
+      "texto": "<em>E tem na disputa, &c.</em> Para confirmação e prova da vaidade cega, e do pouco ou nenhum pezo das disputas dos homens, veja-se assima o Capitulo III. 11. Pereira."
+    }
+  }
+}

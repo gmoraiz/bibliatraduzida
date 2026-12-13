@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-08.pdf",
+      "paginas": [
+        399,
+        400
+      ],
+      "sha256": "9bf5b1be66890eb068dbf6d261a5609df7e686fd576c24f21adfd04be059f558"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "E morava então"
+  },
+  "ultimo": {
+    "versiculo": 6,
+    "trecho": "que havião sido mortos."
+  },
+  "recorte_sha256": "f1493e76090ffcd032a78dad99305c2f3221384d2ae322cc34bffcdfaac19543",
+  "observacao": "O texto não numerado após 12,6 termina na própria p. 400.",
+  "ocr_sha256": "344ac51e41bb25f75774faeacefceb8573e137515782e8a31068ecfbc7402759"
+}

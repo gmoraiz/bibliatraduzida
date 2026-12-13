@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-16.pdf",
+      "paginas": [
+        498,
+        501
+      ],
+      "sha256": "969a20bff96798ad67e5ebb1cae207bc9ca283c0da419fa10780a40021cea149"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Depois me mostrou o Senhor"
+  },
+  "ultimo": {
+    "versiculo": 10,
+    "trecho": "debaixo da sua figueira."
+  },
+  "recorte_sha256": "dcd050b459948c6192c74cd05133f9ecccd73d675c6a77b502052012e3b24bf3",
+  "observacao": "Os vv. 4 e 7 atravessam páginas. A p. 501 contém 3,10 e o início de 4. O rodapé (a) dessa página pertence a 4,1.",
+  "ocr_sha256": "c8ccf2c0179325af52f6274f4beb492070b66d53c41fb6d3508a95e0adad91b4"
+}

@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-16.pdf",
+      "paginas": [
+        332,
+        336
+      ],
+      "sha256": "969a20bff96798ad67e5ebb1cae207bc9ca283c0da419fa10780a40021cea149"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Ai de vós, os que viveis"
+  },
+  "ultimo": {
+    "versiculo": 15,
+    "trecho": "até a torrente do deserto."
+  },
+  "recorte_sha256": "55958015754b575337a8cf8f25942d4e42a15e5944ee87a8c4eaab01ec388069",
+  "observacao": "As notas (d) e (f) continuam nas pp. 335 e 336. A última página abre o cap. 7.",
+  "ocr_sha256": "9d1b0cf6c3c4555a9d326a86eb6c8b7d86629f2b927a256852269d4a99f0abb9"
+}

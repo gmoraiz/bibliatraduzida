@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-08.pdf",
+      "paginas": [
+        385,
+        393
+      ],
+      "sha256": "9bf5b1be66890eb068dbf6d261a5609df7e686fd576c24f21adfd04be059f558"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Assim no dia treze"
+  },
+  "ultimo": {
+    "versiculo": 32,
+    "trecho": "que se chama Esther."
+  },
+  "recorte_sha256": "54d052e999057470025a76ee5ed0bd26f86c9dd0fd103ae6ba72ac2950c8e99a",
+  "observacao": "As extremidades incluem o fim de 8 e o começo de 10. A nota da p. 393 pertence a 10.",
+  "ocr_sha256": "8d9c4a793656137eb056720670e155f4a3ce0a2f4f91ba56899dfce75ca74e6e"
+}

@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-08.pdf",
+      "paginas": [
+        275,
+        278
+      ],
+      "sha256": "9bf5b1be66890eb068dbf6d261a5609df7e686fd576c24f21adfd04be059f558"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "No anno decimo terceiro"
+  },
+  "ultimo": {
+    "versiculo": 18,
+    "trecho": "os habitantes da terra."
+  },
+  "recorte_sha256": "ef2d9589e7602a8e660a182ffcf56b2d3601ff33a803a0994f8cc82a6d3e17f2",
+  "observacao": "Repostas as pp. 275 e 276 com o início e a data marginal. P. 278 compartilhada com 3.",
+  "ocr_sha256": "0904d0f86adfc6927e07378c9ee8c7037b5545ccc4a594989372f0ac10c14386"
+}

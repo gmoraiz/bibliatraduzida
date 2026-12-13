@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-08.pdf",
+      "paginas": [
+        252,
+        256
+      ],
+      "sha256": "9bf5b1be66890eb068dbf6d261a5609df7e686fd576c24f21adfd04be059f558"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "E voltando, chegárão"
+  },
+  "ultimo": {
+    "versiculo": 21,
+    "trecho": "com grandes regozijos."
+  },
+  "recorte_sha256": "135b4a04e3b83f5fb28027e5704c6400d54b1095b50f813ae9103936637db2d1",
+  "observacao": "Nota (c) nas pp. 254–255. P. 256 compartilhada com 12.",
+  "ocr_sha256": "862925250a7c6c485f8e9d2fa1bc64c2b03589581e8d4212de5cc5d16a2770fe"
+}

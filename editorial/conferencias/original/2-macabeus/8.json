@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-17.pdf",
+      "paginas": [
+        329,
+        340
+      ],
+      "sha256": "ba68ba85a4ae70af8279b61a52d9f636b262b2f79b932c481cfb24d01f65005c"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Por este meio tempo Judas"
+  },
+  "ultimo": {
+    "versiculo": 36,
+    "trecho": "as Leis que elle lhes tinha dado."
+  },
+  "recorte_sha256": "5dc1202c23155ae9f88e542b0782323165649c877fc7bb34a64ae31268eb9f1d",
+  "observacao": "Pp. 303–314. Data na margem de 8,1. Em 8,20 lê-se «logo go que». As notas (f) e (m) continuam nas pp. 309 e 311.",
+  "ocr_sha256": "ee52fd8ceae98e67486c5ad1502ba2180646bc70fe6d60e00ae2f8c7c0e2c0cf"
+}

@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-11.pdf",
+      "paginas": [
+        134,
+        141
+      ],
+      "sha256": "a49c1f6dc3f312b6d3fd1127c12dfbd30a5c440e22d79dad1455b796c3c172a2"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "O Vinho he"
+  },
+  "ultimo": {
+    "versiculo": 30,
+    "trecho": "secreto do ventre."
+  },
+  "observacao": "Entre XIX e XXI, pp. 106–113. A nota (i) continua na p. 111. O versículo 30 termina na p. 113 após a nota (q). Na p. 111, a chamada (l) do v. 26 corresponde ao rodapé (i), distinto do de 20:25.",
+  "recorte_sha256": "e26733b2bccdba2bc1901f47d079099a64a2b6aafd4712a8d49414c94f28b9df",
+  "ocr_sha256": "42ad6a85fe1bfa4ec4c8086a9ca6d171b238c7bc3eebdb74570a9b0803da6889"
+}

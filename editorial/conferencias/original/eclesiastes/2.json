@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-11.pdf",
+      "paginas": [
+        235,
+        243
+      ],
+      "sha256": "a49c1f6dc3f312b6d3fd1127c12dfbd30a5c440e22d79dad1455b796c3c172a2"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "EU disse no meu coração"
+  },
+  "ultimo": {
+    "versiculo": 26,
+    "trecho": "hum tormento do espirito bem inutil."
+  },
+  "recorte_sha256": "47595e4ea08ccca80cdd8fd24c3371b6295e416f9bacfaaea5a318874ecaaf58",
+  "observacao": "Repostos título e vv. 1–3 nas pp. 235–236. Notas (l), (p) e (x) continuam nas pp. 238, 240 e 243. Três chamadas no v. 24. P. 236, nota (f): a foto documenta a perda em «exquisi[t]o». A letra entre colchetes é conjectural. P. 238, nota (m): a foto documenta a perda em «m[u]sica simples». A letra entre colchetes é conjectural.",
+  "ocr_sha256": "36cde73bf9ec0bbc9f518233d70ee023c6ca4ece4ffe183f3544a4b6fcc2c47a"
+}

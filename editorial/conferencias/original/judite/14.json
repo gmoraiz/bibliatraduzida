@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-08.pdf",
+      "paginas": [
+        331,
+        334
+      ],
+      "sha256": "9bf5b1be66890eb068dbf6d261a5609df7e686fd576c24f21adfd04be059f558"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Disse pois Judith"
+  },
+  "ultimo": {
+    "versiculo": 18,
+    "trecho": "do seu acampamento."
+  },
+  "recorte_sha256": "d9cfd8d7b288f1692a3881ace7dddad7a043ed9279e81a7be8559f1b30ce38a6",
+  "observacao": "O v. 16 continua na p. 334, compartilhada com 15.",
+  "ocr_sha256": "92da33c5c622a508a4cb4ceb5697d3e5ec9a1df232f24b650be0a35c254cd859"
+}

@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-08.pdf",
+      "paginas": [
+        229,
+        233
+      ],
+      "sha256": "9bf5b1be66890eb068dbf6d261a5609df7e686fd576c24f21adfd04be059f558"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Então respondeo Tobias"
+  },
+  "ultimo": {
+    "versiculo": 28,
+    "trecho": "e calou-se."
+  },
+  "recorte_sha256": "c582f4fa731307e3d73d8ef0dc45ea83546615fc7c893198f7000aa430a76d25",
+  "observacao": "Nota (a) termina na p. 232. P. 233 compartilhada com 6.",
+  "ocr_sha256": "fc679d751488bb9fd9879222b3725f455afa187333526d98eb9e097168bd6964"
+}

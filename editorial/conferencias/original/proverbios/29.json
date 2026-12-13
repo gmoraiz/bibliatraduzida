@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-11.pdf",
+      "paginas": [
+        200,
+        206
+      ],
+      "sha256": "a49c1f6dc3f312b6d3fd1127c12dfbd30a5c440e22d79dad1455b796c3c172a2"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "SÓbre aquelle homem"
+  },
+  "ultimo": {
+    "versiculo": 27,
+    "trecho": "isento da perdição."
+  },
+  "observacao": "As notas (f) e (n) continuam nas pp. 174 e 176. O v. 27 termina na p. 178 com a chamada (t), antes de XXX.",
+  "recorte_sha256": "97614d2075fb5e1d1076d9da745f5b536206a121a1dd8f2187f5895e06388757",
+  "ocr_sha256": "0d9ebb4a53418f7ddb3a1d45a74509ac826c893bda74e8a0c656d82852e0ce8a"
+}

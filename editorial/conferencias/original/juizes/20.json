@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-04.pdf",
+      "paginas": [
+        305,
+        316
+      ],
+      "sha256": "020e8202d54ce05e37266724765da096cb5139ede583a57655e9423197752c82"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Sahírão pois todos os filhos"
+  },
+  "ultimo": {
+    "versiculo": 48,
+    "trecho": "pela voracidade das chammas."
+  },
+  "recorte_sha256": "6dd5d4daed6f00be494e6bbe819ff2e607d42467c2cee90af49bcf6f0ddaef9d",
+  "observacao": "O recorte anterior omitia as páginas 305 e 306. A página 305 também traz o fim de 19. A nota (a) continua em 306.",
+  "ocr_sha256": "61f4522c562141289e0d8a38ad7a2f78dad3ec3e5f7863744cfaeef9c01ff110"
+}

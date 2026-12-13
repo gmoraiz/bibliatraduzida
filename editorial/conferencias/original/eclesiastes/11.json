@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-11.pdf",
+      "paginas": [
+        297,
+        301
+      ],
+      "sha256": "a49c1f6dc3f312b6d3fd1127c12dfbd30a5c440e22d79dad1455b796c3c172a2"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "(a) LAnça o teu pão"
+  },
+  "ultimo": {
+    "versiculo": 10,
+    "trecho": "humas cousas vans."
+  },
+  "recorte_sha256": "2ed735dbd1ef1f9cad7e7e5d1e62d9e0991754e00368ff7037aea1be84bc1bf2",
+  "observacao": "O v. 2 continua na p. 298. As notas (f) e (i) terminam nas pp. 299 e 300. No v. 9, a chamada (u) remete ao rodapé (n) pelo lema «Regozija-te pois, ó mancebo» na p. 301. P. 298, nota (e): a foto documenta a perda em «tempest[a]de». A letra entre colchetes é conjectural.",
+  "ocr_sha256": "5fe67b21d87ad054ac14c4bea26c0a49daab0e50f548ef42862ab75a4b6c5621"
+}

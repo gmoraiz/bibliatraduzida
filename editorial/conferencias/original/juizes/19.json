@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-04.pdf",
+      "paginas": [
+        298,
+        305
+      ],
+      "sha256": "020e8202d54ce05e37266724765da096cb5139ede583a57655e9423197752c82"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Houve hum certo Levita"
+  },
+  "ultimo": {
+    "versiculo": 30,
+    "trecho": "se deve fazer neste caso."
+  },
+  "recorte_sha256": "ac44e112820bea8ca3d7ed48075db75963e1e8b4c2653cdfbf5d2338d99e1223",
+  "observacao": "A página 305 contém o final de 19 e o início de 20. A nota (e) de 19:29 termina antes do título de 20.",
+  "ocr_sha256": "69f58d1e81e07c3b9f7325a2b8c27f797897d33cbf0fc98e0a04121674e18fbb"
+}

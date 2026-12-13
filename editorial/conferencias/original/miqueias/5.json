@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-16.pdf",
+      "paginas": [
+        403,
+        409
+      ],
+      "sha256": "969a20bff96798ad67e5ebb1cae207bc9ca283c0da419fa10780a40021cea149"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Agora serás tu devastada"
+  },
+  "ultimo": {
+    "versiculo": 14,
+    "trecho": "que me não ouvírão."
+  },
+  "recorte_sha256": "ad625273fe8bc8e469c3f44076a104e538ca2be491f7771a3952de0768c3c6b2",
+  "observacao": "Extremos comuns a 4 e 6. O v. 2 ocupa as pp. 404–406. As notas (d) e (e) continuam em 405 e 406. Fotografias nos rodapés documentam as perdas parciais. Leituras conjecturais em «PER[E]IRA», «ent[ã]o».",
+  "ocr_sha256": "489868eafef5bf9edf36c873414665fde44038822b8cf5eba0e6fd700dadfd6b"
+}

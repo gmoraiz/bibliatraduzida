@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-08.pdf",
+      "paginas": [
+        301,
+        308
+      ],
+      "sha256": "9bf5b1be66890eb068dbf6d261a5609df7e686fd576c24f21adfd04be059f558"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Aconteceo pois"
+  },
+  "ultimo": {
+    "versiculo": 34,
+    "trecho": "E voltando se retirárão."
+  },
+  "recorte_sha256": "51ad3db14ed6709fd0450de6ff7497a87cc975c6e980d61def864989a8c78045",
+  "observacao": "Repostas as pp. 301–302, com 8,1–6 e nota (a). A p. 308 inclui o início de 9.",
+  "ocr_sha256": "61269cf7c235473f36f209cab3fb3992ad070204d58f1a3369203166c8d65ddc"
+}

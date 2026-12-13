@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-08.pdf",
+      "paginas": [
+        361,
+        365
+      ],
+      "sha256": "9bf5b1be66890eb068dbf6d261a5609df7e686fd576c24f21adfd04be059f558"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Depois disto exaltou"
+  },
+  "ultimo": {
+    "versiculo": 15,
+    "trecho": "se debulhavão em lagrimas."
+  },
+  "recorte_sha256": "abc82af2ebb13af441912cf693db6fb9795c655e26ab2aaee9a79634d24a3f5d",
+  "observacao": "Repostos 3,1 com nota (a), na p. 361, e 3,1–6 na p. 362.",
+  "ocr_sha256": "441a3ccf5ae7dfc790eac7335e8b430fb8c3d30918bbb6bd27ec7a087b2a99fb"
+}

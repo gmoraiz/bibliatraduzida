@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-11.pdf",
+      "paginas": [
+        96,
+        102
+      ],
+      "sha256": "a49c1f6dc3f312b6d3fd1127c12dfbd30a5c440e22d79dad1455b796c3c172a2"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "(a) A Mulher prudente"
+  },
+  "ultimo": {
+    "versiculo": 35,
+    "trecho": "a sua ira."
+  },
+  "observacao": "Páginas impressas 68–74. Nota (l) nas pp. 72–73, (n) nas pp. 73–74.",
+  "recorte_sha256": "71197882331c62aa09a70736094f48ceec93b9f082c18015eadeb1324e4fdb02",
+  "ocr_sha256": "f09f3a94de157e42635c295bbe4f387573656468e9d6584628f9bafe239c64b1"
+}

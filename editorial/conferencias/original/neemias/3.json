@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-08.pdf",
+      "paginas": [
+        129,
+        135
+      ],
+      "sha256": "9bf5b1be66890eb068dbf6d261a5609df7e686fd576c24f21adfd04be059f558"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "E levantou-se o Summo Pontifice"
+  },
+  "ultimo": {
+    "versiculo": 31,
+    "trecho": "os ourives e os negociantes."
+  },
+  "recorte_sha256": "cfa303d85f91db04570d009255e549ff853e5a53c81d57d4c48c120d52b965b1",
+  "observacao": "As notas (c) e (e) continuam nas páginas 130 e 133. O capítulo IV começa na página 136. Na nota (a), página física 129, a foto documenta a perda de uma letra em «M[u]itos». A restituição é conjectural.",
+  "ocr_sha256": "a3395999fb52bbf2eb655a5a769dfa5140812266ae1bd82e38fac4b5169f7a56"
+}

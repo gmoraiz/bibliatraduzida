@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-11.pdf",
+      "paginas": [
+        74,
+        79
+      ],
+      "sha256": "a49c1f6dc3f312b6d3fd1127c12dfbd30a5c440e22d79dad1455b796c3c172a2"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "(b) O Filho sabio"
+  },
+  "ultimo": {
+    "versiculo": 32,
+    "trecho": "cousas perversas."
+  },
+  "observacao": "Páginas impressas 46–51. Epígrafe (a) antes do v. 1. A nota (c) pertence ao parágrafo sem número após 10:4. A nota (f) continua na página 50. A última página inclui 11:1–4. A fotografia 10-nota-b.png da folha física 74 comprova a perda em A[t]équi. A letra conjectural apoia-se na nota (e) de 8:22 e em 1950, V, p. 412, nota (2).",
+  "recorte_sha256": "c922f0014b4faf3dcea3de663ed07e9cfd977486edd3aded27a35b66db0fb063",
+  "ocr_sha256": "89d10483d607f17d1ac89cec4abfb3b95cbae4f91b2eba8d11432b620bb5e0fe"
+}

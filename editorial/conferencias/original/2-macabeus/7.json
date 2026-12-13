@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-17.pdf",
+      "paginas": [
+        317,
+        328
+      ],
+      "sha256": "ba68ba85a4ae70af8279b61a52d9f636b262b2f79b932c481cfb24d01f65005c"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "E aconteceo tambem"
+  },
+  "ultimo": {
+    "versiculo": 42,
+    "trecho": "assás he o que temos dito."
+  },
+  "recorte_sha256": "e02408f85a18652d8d449505dfec34b9c3089193ddae264b39027e9e1a5c4857",
+  "observacao": "Páginas impressas 291–302. A p. 302 contém o fim de 7,38 e os vv. 39–42.",
+  "ocr_sha256": "8f7d29c909e2e5689a8348d85be97be206f58f08b57aec9dbc7b70123c89cd76"
+}

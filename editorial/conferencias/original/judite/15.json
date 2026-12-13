@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-08.pdf",
+      "paginas": [
+        334,
+        338
+      ],
+      "sha256": "9bf5b1be66890eb068dbf6d261a5609df7e686fd576c24f21adfd04be059f558"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Quando pois todo o exercito"
+  },
+  "ultimo": {
+    "versiculo": 15,
+    "trecho": "e das citharas."
+  },
+  "recorte_sha256": "8e848c8ca8ece1e9edbf3dac8976ff5eb8ce889d9577b3dc183c94e822431511",
+  "observacao": "Repostas as pp. 334 e 338. O v. 2 começa na p. 334, sob 14,18, e o v. 15 termina na p. 338, acima de 16,1.",
+  "ocr_sha256": "844d5063596dce5c7fcac2064abc9a147923993cda2dde9236a51ae1a8ecb5eb"
+}

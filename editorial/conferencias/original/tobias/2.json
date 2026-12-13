@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-08.pdf",
+      "paginas": [
+        217,
+        220
+      ],
+      "sha256": "9bf5b1be66890eb068dbf6d261a5609df7e686fd576c24f21adfd04be059f558"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Depois disto porém"
+  },
+  "ultimo": {
+    "versiculo": 23,
+    "trecho": "palavras o insultava."
+  },
+  "recorte_sha256": "9a4ba4f61b2e2c18605b1df742ea299a1e22462fb81711c4df47225a4e9fd8ab",
+  "observacao": "Data marginal em 11. O v. 19 termina na p. 220.",
+  "ocr_sha256": "87d41fba0dda45208a6be751192f95f26b4086f6180cff6e2111b49b1987bb4f"
+}

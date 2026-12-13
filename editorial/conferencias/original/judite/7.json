@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-08.pdf",
+      "paginas": [
+        296,
+        301
+      ],
+      "sha256": "9bf5b1be66890eb068dbf6d261a5609df7e686fd576c24f21adfd04be059f558"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "No dia seguinte porém"
+  },
+  "ultimo": {
+    "versiculo": 25,
+    "trecho": "o que vós dissestes."
+  },
+  "recorte_sha256": "ca303c0fa1603135abf572f51761e75568a024f127c332eb5badc66bacb359f1",
+  "observacao": "Retirada a p. 302, com texto e nota de 8. A p. 301 contém o início de 8.",
+  "ocr_sha256": "50279029550462c49ad5732c797db60eda4b01144aeb1d4fb8a7dc89941cdc9d"
+}

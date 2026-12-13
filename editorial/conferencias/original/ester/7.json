@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-08.pdf",
+      "paginas": [
+        376,
+        379
+      ],
+      "sha256": "9bf5b1be66890eb068dbf6d261a5609df7e686fd576c24f21adfd04be059f558"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "(a) Entrou pois"
+  },
+  "ultimo": {
+    "versiculo": 10,
+    "trecho": "a ira do Rei se aplacou."
+  },
+  "recorte_sha256": "8654bd769bd9b61e8a3cd44244afcb627127accb8fb1e3909b723fd7e81472d9",
+  "observacao": "Reposta a p. 376 com 7,1–3 e a primeira nota. A p. 379 também inicia 8.",
+  "ocr_sha256": "a2d5c561069c17f243c861c57a8d4e8ef944126f111c548faa8747aab0d13e19"
+}

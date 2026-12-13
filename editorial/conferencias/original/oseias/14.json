@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-16.pdf",
+      "paginas": [
+        276,
+        279
+      ],
+      "sha256": "969a20bff96798ad67e5ebb1cae207bc9ca283c0da419fa10780a40021cea149"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Pereça Samaria, porque concitou"
+  },
+  "ultimo": {
+    "versiculo": 10,
+    "trecho": "os prevaricadores porém cahirão nelles."
+  },
+  "recorte_sha256": "4dca731d4dfadf58c3fcb2939f7bf231c4a2ae65d9932e81501ce9ac02696ff0",
+  "observacao": "Pp. 242–245. Retirada a página em branco após o final do livro. Duas leituras do sumário, dos versículos e dos rodapés. Fotografias das falhas e restituições conjecturais em «Senh[o]r» (10).",
+  "ocr_sha256": "705e15a3a874d0f7c22cce2774dbac6d167be6b89e68f3a31727f32ec45212b9"
+}

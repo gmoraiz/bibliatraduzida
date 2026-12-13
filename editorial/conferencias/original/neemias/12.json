@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-08.pdf",
+      "paginas": [
+        191,
+        199
+      ],
+      "sha256": "9bf5b1be66890eb068dbf6d261a5609df7e686fd576c24f21adfd04be059f558"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Estes são os Sacerdotes"
+  },
+  "ultimo": {
+    "versiculo": 46,
+    "trecho": "aos filhos d’Arão."
+  },
+  "recorte_sha256": "d911f3bf47ddccb3d645268b14494183767fd1ad82a27228882c97dc22f2dafe",
+  "observacao": "Pp. 191 e 199 compartilhadas com 11 e 13. A nota (e) de 12,22 segue na p. 194. A segunda nota da p. 199 é de 13,1.",
+  "ocr_sha256": "ad93ed4d85e8c363276e23b117b32052ec5fc1d72f53090d142fb9dace7d6597"
+}

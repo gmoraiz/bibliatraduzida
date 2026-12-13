@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-08.pdf",
+      "paginas": [
+        221,
+        225
+      ],
+      "sha256": "9bf5b1be66890eb068dbf6d261a5609df7e686fd576c24f21adfd04be059f558"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Então Tobias deo"
+  },
+  "ultimo": {
+    "versiculo": 25,
+    "trecho": "na presença do Senhor."
+  },
+  "recorte_sha256": "3c2d885ad14d3d2011e03372d2211629715b48eeaa07ff7252e8c759400df7b5",
+  "observacao": "A p. 225 também inicia 4.",
+  "ocr_sha256": "6e5081e33c8a35d53ebef3d182150af28660a4ffe4df5622da634c7ab49c3a30"
+}

@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-11.pdf",
+      "paginas": [
+        185,
+        191
+      ],
+      "sha256": "a49c1f6dc3f312b6d3fd1127c12dfbd30a5c440e22d79dad1455b796c3c172a2"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "NÃo te glories"
+  },
+  "ultimo": {
+    "versiculo": 27,
+    "trecho": "de tuas escravas."
+  },
+  "observacao": "As notas (b) e (q) continuam nas pp. 158 e 163. O trecho com chamada (o) da p. 162 ainda integra o v. 21. Falha em ex[e]rcitarás na nota (q) da p. 162, documentada em 27-nota-q.png. A sugestão segue 24:22 (m) e 1950, VI, p. 34, nota (11).",
+  "recorte_sha256": "561a244f7bbdb8fef3c731a11ce8d22fc9ca9f518b3d255f21c95bcdd29cfe15",
+  "ocr_sha256": "2c1de54a036a05c869c1de68b317681ef28357bbe969af69ab9d4da4d54da045"
+}

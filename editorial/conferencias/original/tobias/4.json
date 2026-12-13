@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-08.pdf",
+      "paginas": [
+        225,
+        228
+      ],
+      "sha256": "9bf5b1be66890eb068dbf6d261a5609df7e686fd576c24f21adfd04be059f558"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Julgando pois Tobias"
+  },
+  "ultimo": {
+    "versiculo": 23,
+    "trecho": "e obrarmos bem."
+  },
+  "recorte_sha256": "57740486911185a1fd0803521e7297eb424ec9de8921521449e164a67b3941e4",
+  "observacao": "P. 225 compartilhada com 3. Data marginal em 1. Nota (a) nas pp. 227–228. Foto da falha de tinta no v. 23, p. 228, leitura conjectural [m].",
+  "ocr_sha256": "4f561c61219d0f9b4118635566901275d8f55e9ea32eb8f920d304d7ecce75a3"
+}

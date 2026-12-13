@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-17.pdf",
+      "paginas": [
+        341,
+        351
+      ],
+      "sha256": "ba68ba85a4ae70af8279b61a52d9f636b262b2f79b932c481cfb24d01f65005c"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "No mesmo tempo voltava Antioco"
+  },
+  "ultimo": {
+    "versiculo": 29,
+    "trecho": "para Ptolemeo Filometor."
+  },
+  "recorte_sha256": "ac0848790157cc5cce7a06d368e0b94bb31cc45b2808b02fd6835b530adceb36",
+  "observacao": "Data marginal na p. 315. Rodapés (b) e (c) na p. 319. As notas (d) a (i) ocupam as pp. 320–323. A p. 325 inicia 10. 2 Mc 9,9, p. 318, leitura conjectural «hedi[o]ndo» com fotografia da falha. 2 Mc 9,15, nota (d), p. 320, leitura conjectural «Pto[l]emaida» com fotografia da falha. Figueiredo original, tomo XVII, 2 Mc 9,15, nota (d), p. 320, fotografia da falha em «C[h]ronologia» e leitura conjectural. 2 Mc 9,23, nota (h), p. 323, leitura conjectural «exorbit[a]nte» com fotografia da falha.",
+  "ocr_sha256": "e047f61dbc915a0a49f4e0a563bbf0a5106ce5352756b5e8db968a222ccac014"
+}

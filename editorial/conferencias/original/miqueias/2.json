@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-16.pdf",
+      "paginas": [
+        392,
+        396
+      ],
+      "sha256": "969a20bff96798ad67e5ebb1cae207bc9ca283c0da419fa10780a40021cea149"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "(a) Ai dos que pensais"
+  },
+  "ultimo": {
+    "versiculo": 13,
+    "trecho": "que marchará á testa delles."
+  },
+  "recorte_sha256": "4e67196c8f91a4cacde8513dc2a0c79c15ffb4a8ea5a75ad4a7646c088756963",
+  "observacao": "As páginas físicas 392 e 396 são compartilhadas com os capítulos 1 e 3. A nota (b) de 2,8 continua na 395 (p. impressa 361), onde se lê «Accáz». Em 2,12, «farão» aparece na p. 361 e o versículo termina na p. 362. Em 2,13, a p. 362 traz «romperáõ», «passaráõ» e «entraráõ».",
+  "ocr_sha256": "25bb3f21aa4b18ad9f9dc167e4aca4273e2435fbe5e82a2e56f5db72f1081940"
+}

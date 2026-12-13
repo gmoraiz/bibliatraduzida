@@ -1,0 +1,156 @@
+{
+  "num": 6,
+  "sumario": "<em>Ingratidão dos filhos d’Israel. Meios de agradar ao Senhor.</em>",
+  "versiculos": [
+    {
+      "n": 1,
+      "texto": "Ouvi o que diz o Senhor: Levanta-te, defende a tua causa em Juizo contra os montes, e oução os outeiros a tua voz."
+    },
+    {
+      "n": 2,
+      "texto": "Oução os montes o juizo do Senhor, e oução-no os fortes fundamentos da terra: porque o Senhor quer entrar em juizo com o seu Povo, e justificar-se-ha com Israel."
+    },
+    {
+      "n": 3,
+      "texto": "Povo meu, que he o que eu te fiz, ou em que te fui eu molesto? responde-me."
+    },
+    {
+      "n": 4,
+      "texto": "Será porque eu te tirei da terra do Egypto, e porque te livrei d’huma casa d’escravidão: e porque enviei diante de ti a Moysés, e a Arão, e a Maria?"
+    },
+    {
+      "n": 5,
+      "texto": "Povo meu, eu te rogo, que te lembres do designio de Balac Rei de Moab, e do que lhe respondeo Balaão filho de Beor, desde Setim até Galgala, para reconheceres as justiças do Senhor."
+    },
+    {
+      "n": 6,
+      "texto": "Que offerecerei eu ao Senhor, que seja digno delle? encurvarei eu o joelho diante do Deos excelso? offerecer-lhe-hei por ventura holocaustos, e novilhos d’hum anno?"
+    },
+    {
+      "n": 7,
+      "texto": "Póde-se acaso applacar o Senhor sacrificando-se-lhe mil carneiros, ou muitos milhares de bódes gordos? por ventura sacrificar-lhe-hei eu pela minha maldade meu filho primogenito, o fruto do meu ventre pelo peccado da minha alma?"
+    },
+    {
+      "n": 8,
+      "texto": "Eu te mostrarei, ó homem, o que te he bom, e o que o Senhor requer de ti: He sem dúvida que tu obres segundo a justiça, e que ames a misericordia, <sup data-nota=\"fn6_1\"><em>(a)</em></sup> e que andes sollícito com o teu Deos."
+    },
+    {
+      "n": 9,
+      "texto": "A voz do Senhor clama <sup data-nota=\"fn6_2\"><em>(b)</em></sup> á Cidade, e terão a salvação os que temem o teu Nome: Ouvi, ó Tribus: mas quem approvará isto?"
+    },
+    {
+      "n": 10,
+      "texto": "Os Thesouros da iniquidade ainda estão na casa do ímpio, como hum fogo, e a desfalcada medida <sup data-nota=\"fn6_3\"><em>(c)</em></sup> está cheia da ira."
+    },
+    {
+      "n": 11,
+      "texto": "Acaso poderei eu não condemnar a balança injusta, <sup data-nota=\"fn6_4\"><em>(d)</em></sup> e os pezos enganosos do saquitel?"
+    },
+    {
+      "n": 12,
+      "texto": "Pelos quaes meios he que os ricos da Cidade estão cheios de iniquidade, e os que habitão nella fallavão a mentira, e a lingua delles he enganadora na boca delles."
+    },
+    {
+      "n": 13,
+      "texto": "Por isso he pois, que eu comecei a ferir-te d’hum golpe mortal por causa dos teus peccados."
+    },
+    {
+      "n": 14,
+      "texto": "Tu comerás, e não te fartarás: e achar-se-ha a tua humildade no meio de ti: e tu tomarás nos braços a teus filhos, e não os salvarás: e os que salvares, eu os entregarei ao gume da espada."
+    },
+    {
+      "n": 15,
+      "texto": "Tu semearás, e não segarás: tu espremerás a azeitona, e não terás azeite com que te ungir: e tu pizarás os cachos, e não lhes beberás o vinho."
+    },
+    {
+      "n": 16,
+      "texto": "E tu guardaste os preceitos de Amri, e todos os estilos da Casa de Acab: e andaste pelos rastos da vontade delles, para que eu te entregasse a ti á perdição, e ás vaias dos outros aos que habitão nella, e vós trareis sobre vós <sup data-nota=\"fn6_5\"><em>(e)</em></sup> o opprobrio do meu Povo."
+    }
+  ],
+  "notas": {
+    "fn6_1": {
+      "rotulo": "<em>(a)</em>",
+      "texto": "<em>E que andes sollícito com o teu Deos.</em> O Hebreo: <em>E que te humilhes andando com o teu Deos.</em> PEREI[R]A.",
+      "correcoes": [
+        {
+          "imagem": "/edicoes/figueiredo-original/miqueias/6-nota-a-1.png",
+          "descricao": "Linha de «PEREIRA» em Mq 6,8, nota (a), p. 377.",
+          "local": "Figueiredo original, tomo XVI, Mq 6,8, nota (a), p. 377",
+          "explicacao": "Falta parte da haste da penúltima letra. A nota seguinte conserva a assinatura. A restituição é conjectural.",
+          "sugestao": "R",
+          "fonte": {
+            "titulo": "Tomo XVI, p. 377, nota (b).",
+            "url": "/edicoes/figueiredo-original/miqueias/6.pdf#page=3"
+          },
+          "pdf": "/edicoes/figueiredo-original/miqueias/6.pdf#page=3"
+        }
+      ]
+    },
+    "fn6_2": {
+      "rotulo": "<em>(b)</em>",
+      "texto": "<em>A’ Cidade, &c.</em> Segundo huns a Jerusalem, segundo outros a Samaria. PEREIRA."
+    },
+    "fn6_3": {
+      "rotulo": "<em>(c)</em>",
+      "texto": "<em>Está cheia da ira.</em> Da ira de Deos que a falsa medida chama contra os que della usão. DE CARRIERES."
+    },
+    "fn6_4": {
+      "rotulo": "<em>(d)</em>",
+      "texto": "<em>E os pezos enganosos do saquitel.</em> Allusão ás pedras, que antigamente se trazião ás costas num saquitel, para servirem de pezos. PEREIRA."
+    },
+    "fn6_5": {
+      "rotulo": "<em>(e)</em>",
+      "texto": "<em>O opprobrio do meu Povo.</em> Assim formalmente a Vu[l]gata: <em>& [o]pprobrium populi mei portabi[t]is.</em> O que Saci e de Carrieres vertêrão: <em>E vós sereis cobertos do opprobrio, que merece hum Povo rebelde ao seu Deos.</em> Porém Calmet tendo reparado, que em lugar de <em>opprobrium populi mei</em>, trazem os Setenta <em>opprobrium populo[r]um</em>, tem por melhor que se traduza assim: <em>E vós sereis expóstos aos ultrajes dos Póvos.</em> PEREIRA.",
+      "correcoes": [
+        {
+          "imagem": "/edicoes/figueiredo-original/miqueias/6-nota-e-1.png",
+          "descricao": "Linha de «Vulgata» em Mq 6,16, nota (e), p. 379.",
+          "local": "Figueiredo original, tomo XVI, Mq 6,16, nota (e), p. 379",
+          "explicacao": "Da haste entre «Vu» e «gata» restam dois pontos. A nota de 7,3 repete o nome da versão. A restituição é conjectural.",
+          "sugestao": "l",
+          "fonte": {
+            "titulo": "Tomo XVI, p. 380, nota (b).",
+            "url": "/edicoes/figueiredo-original/miqueias/7.pdf#page=2"
+          },
+          "pdf": "/edicoes/figueiredo-original/miqueias/6.pdf#page=5"
+        },
+        {
+          "imagem": "/edicoes/figueiredo-original/miqueias/6-nota-e-2.png",
+          "descricao": "Linha de «opprobrium» em Mq 6,16, nota (e), p. 379.",
+          "local": "Figueiredo original, tomo XVI, Mq 6,16, nota (e), p. 379",
+          "explicacao": "A primeira vogal está aberta à direita. A citação se repete depois de «em lugar de». A restituição é conjectural.",
+          "sugestao": "o",
+          "fonte": {
+            "titulo": "Tomo XVI, p. 379, nota (e).",
+            "url": "/edicoes/figueiredo-original/miqueias/6.pdf#page=5"
+          },
+          "pdf": "/edicoes/figueiredo-original/miqueias/6.pdf#page=5"
+        },
+        {
+          "imagem": "/edicoes/figueiredo-original/miqueias/6-nota-e-3.png",
+          "descricao": "Linha de «portabitis» em Mq 6,16, nota (e), p. 379.",
+          "local": "Figueiredo original, tomo XVI, Mq 6,16, nota (e), p. 379",
+          "explicacao": "A haste ficou interrompida na segunda linha da citação. O latim confirma a forma verbal. A restituição é conjectural.",
+          "sugestao": "t",
+          "fonte": {
+            "titulo": "Vulgata, Mq 6,16, «opprobrium populi mei portabitis».",
+            "url": "/edicoes/vulgata/miqueias/6.json"
+          },
+          "pdf": "/edicoes/figueiredo-original/miqueias/6.pdf#page=5"
+        },
+        {
+          "imagem": "/edicoes/figueiredo-original/miqueias/6-nota-e-4.png",
+          "descricao": "Linha de «populorum» em Mq 6,16, nota (e), p. 379.",
+          "local": "Figueiredo original, tomo XVI, Mq 6,16, nota (e), p. 379",
+          "explicacao": "A letra entre «lo» e «um» perdeu parte da haste. O rodapé contrapõe o plural «dos Póvos» ao singular «do meu Povo». A restituição é conjectural.",
+          "sugestao": "r",
+          "fonte": {
+            "titulo": "Tomo XVI, p. 379, nota (e), tradução atribuída a Calmet.",
+            "url": "/edicoes/figueiredo-original/miqueias/6.pdf#page=5"
+          },
+          "pdf": "/edicoes/figueiredo-original/miqueias/6.pdf#page=5"
+        }
+      ]
+    }
+  }
+}

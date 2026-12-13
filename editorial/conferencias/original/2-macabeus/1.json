@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-17.pdf",
+      "paginas": [
+        251,
+        263
+      ],
+      "sha256": "ba68ba85a4ae70af8279b61a52d9f636b262b2f79b932c481cfb24d01f65005c"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "AOS IRMÃOS Judeos"
+  },
+  "ultimo": {
+    "versiculo": 36,
+    "trecho": "o chamão Nefi."
+  },
+  "recorte_sha256": "17f36bc37d1ca8c85355577153e9255da7d2fdc0a739398af5cec2e48668ffca",
+  "observacao": "Páginas impressas 225–237. A prefação dos dois livros antecede 1 Macabeus. A p. 237 traz também o início do capítulo II e suas notas (a) e (b).",
+  "ocr_sha256": "26602b8d62bbb082a7dff313edb3fefe8495f9c91badc4eb27c2be23b8a2aa4b"
+}

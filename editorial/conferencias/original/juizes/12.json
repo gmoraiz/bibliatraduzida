@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-04.pdf",
+      "paginas": [
+        257,
+        260
+      ],
+      "sha256": "020e8202d54ce05e37266724765da096cb5139ede583a57655e9423197752c82"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Eis-que neste meio tempo"
+  },
+  "ultimo": {
+    "versiculo": 15,
+    "trecho": "no monte d’Amalec."
+  },
+  "recorte_sha256": "3439d27a88231c698cea99c97fa9fe7c44540cca7ed895eae6127279d187d7bf",
+  "observacao": "A página 257 contém o fim de 11 e o começo de 12. Doze começa na página impressa 239.",
+  "ocr_sha256": "7fb728fbc29b74ff627ef2fb32215cd11e3c9503db3ff4a128a474c49d9d4b6f"
+}

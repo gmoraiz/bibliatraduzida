@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-16.pdf",
+      "paginas": [
+        271,
+        276
+      ],
+      "sha256": "969a20bff96798ad67e5ebb1cae207bc9ca283c0da419fa10780a40021cea149"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Ao fallar Efraim"
+  },
+  "ultimo": {
+    "versiculo": 15,
+    "trecho": "de todos os seus vasos appeteciveis."
+  },
+  "recorte_sha256": "4cae6763d18ebcf8fadd6e7dce6ceac5f025a17d29ff0a551eae021723a3d2ca",
+  "observacao": "Pp. 237–242. Incluída a página física 276 com o fim de 13:15 e o início de 14. Duas leituras do sumário, dos versículos e dos rodapés. Fotografias das falhas e restituições conjecturais em «perdi[ç]ão» (9, nota d).",
+  "ocr_sha256": "46e224b7655749eb059b18fcaf6e5a358042d69d61dcb3ac3993bc97bc245e46"
+}

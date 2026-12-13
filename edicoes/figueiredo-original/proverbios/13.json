@@ -1,0 +1,160 @@
+{
+  "num": 13,
+  "sumario": "<em>O filho sabio, ou insensato. Reserva que deve haver nas palavras. O pobre rico, e o rico pobre. Breve duração do esplendor dos impios. Bens adquiridos muito depressa. Passar a vida com os sabios. Castigar a seus filhos. Cubiça dos máos insaciavel.</em>",
+  "versiculos": [
+    {
+      "n": 1,
+      "texto": "<sup data-nota=\"fn13_a\"><em>(a)</em></sup> O Filho sabio he a doutrina do pai: o que he porém mofador, não ouve quando o reprehendem."
+    },
+    {
+      "n": 2,
+      "texto": "O homem será farto de bens pelo fruto da sua boca: mas a alma dos prevaricadores he cheia d’iniquidade."
+    },
+    {
+      "n": 3,
+      "texto": "Aquelle, que guarda a sua boca, guarda a sua alma: mas o que he inconsiderado para fallar, sentirá males."
+    },
+    {
+      "n": 4,
+      "texto": "<sup data-nota=\"fn13_b\"><em>(b)</em></sup> O preguiçoso quer, e não quer: mas a alma dos que trabalhão engordará."
+    },
+    {
+      "n": 5,
+      "texto": "O justo detestará a palavra mentirosa: <sup data-nota=\"fn13_c\"><em>(c)</em></sup> mas o impio confunde, e será confundido."
+    },
+    {
+      "n": 6,
+      "texto": "A justiça guarda o caminho do innocente: mas a impiedade faz dar sancadilha ao peccador."
+    },
+    {
+      "n": 7,
+      "texto": "Ha hum que parece rico, não tendo nada: e ha outro que parece pobre, achando-se no meio de muitas riquezas."
+    },
+    {
+      "n": 8,
+      "texto": "O resgate da vida do homem são as suas riquezas: <sup data-nota=\"fn13_d\"><em>(d)</em></sup> mas o que he pobre, não supporta a increpação."
+    },
+    {
+      "n": 9,
+      "texto": "A luz dos justos alegra: mas a candeia dos impios apagar-se-ha."
+    },
+    {
+      "n": 10,
+      "texto": "Entre os soberbos sempre ha contendas: mas os que tudo fazem com conselho, regem-se pela sabedoria."
+    },
+    {
+      "n": 11,
+      "texto": "<sup data-nota=\"fn13_e\"><em>(e)</em></sup> Os bens, que se ajuntão muito depressa, diminuir-se-hão: mas os que se colhem á mão pouco a pouco, multiplicar-se-hão."
+    },
+    {
+      "n": 12,
+      "texto": "A esperança que se retarda afflige a alma: o desejo que se cumpre he huma arvore de vida."
+    },
+    {
+      "n": 13,
+      "texto": "<sup data-nota=\"fn13_f\"><em>(f)</em></sup> Aquelle, que detrahe d’alguma cousa, por si mesmo se obriga para o futuro: mas o que teme o preceito, andará em paz. <sup data-nota=\"fn13_g\"><em>(g)</em></sup> As almas dolosas errão nos peccados: mas os justos são compassivos, e usão de misericordia."
+    },
+    {
+      "n": 14,
+      "texto": "A lei do sabio he huma fonte de vida, para evitar <sup data-nota=\"fn13_h\"><em>(h)</em></sup> a ruina da morte."
+    },
+    {
+      "n": 15,
+      "texto": "A boa doutrina dará graça: <sup data-nota=\"fn13_i\"><em>(i)</em></sup> no caminho dos desprezadores ha voragem."
+    },
+    {
+      "n": 16,
+      "texto": "O homem prudente tudo faz com conselho: mas o que he insensato descobre a sua loucura."
+    },
+    {
+      "n": 17,
+      "texto": "<sup data-nota=\"fn13_l\"><em>(l)</em></sup> O mensageiro do impio cahirá no mal: mas o embaixador fiel he saude."
+    },
+    {
+      "n": 18,
+      "texto": "Aquelle, que deixa a disciplina, experimentará indigencia, e ignominia: mas o que se sujeita a quem o reprehende, será glorificado."
+    },
+    {
+      "n": 19,
+      "texto": "O desejo, no caso que se cumpra, deleita a alma: os insensatos detestão aos que fogem o mal."
+    },
+    {
+      "n": 20,
+      "texto": "Aquelle, que anda com os sabios, será sabio: o amigo dos insensatos far-se-ha semelhante a elles."
+    },
+    {
+      "n": 21,
+      "texto": "O mal persegue aos peccadores: e os bens serão a recompensa dos justos."
+    },
+    {
+      "n": 22,
+      "texto": "O homem virtuoso deixa por herdeiros a seus filhos, e seus netos: <sup data-nota=\"fn13_m\"><em>(m)</em></sup> e os bens do peccador estão reservados para o justo."
+    },
+    {
+      "n": 23,
+      "texto": "Nos campos, que se herdão dos pais, nascem abundantes frutos: <sup data-nota=\"fn13_n\"><em>(n)</em></sup> e estes vem a ajuntar-se para outros por falta de juizo."
+    },
+    {
+      "n": 24,
+      "texto": "Aquelle, que perdoa á vara, aborrece seu filho: mas o que o ama, continuadamente o corrige."
+    },
+    {
+      "n": 25,
+      "texto": "<sup data-nota=\"fn13_o\"><em>(o)</em></sup> O justo come, e enche a sua alma: mas o ventre dos impios he insaciavel."
+    }
+  ],
+  "notas": {
+    "fn13_a": {
+      "rotulo": "<em>(a) O filho sabio he a doutrina do pai.</em>",
+      "texto": "Isto he, reluz nelle a doutrina do pai, por quem foi educado. Menoquio."
+    },
+    "fn13_b": {
+      "rotulo": "<em>(b) O preguiçoso quer, e não quer.</em>",
+      "texto": "Muda continuamente de proposito acovardado pelo trabalho, que se lhe representa penoso, e procrastinando outrosim nos seus bons desejos, nunca, ou raras vezes chega a pollos por obra. Pereira."
+    },
+    "fn13_c": {
+      "rotulo": "<em>(c) Mas o impio confunde, &c.</em>",
+      "texto": "Confunde-se, envergonha-se, e desacredita-se a si mesmo, e será igualmente confundido e envergonhado pelos que chegão a podello arguir de mentiroso. Pereira."
+    },
+    "fn13_d": {
+      "rotulo": "<em>(d) Mas o que he pobre, &c.</em>",
+      "texto": "Não podendo remir o pobre a sua vexação por falta de posses, a tudo e a todos cede no centro da sua desgraça; o que não acontece de ordinario ás pessoas abastadas, que até das enfermidades e da morte se podem livrar por meio de mui caros e subidos medicamentos. O Hebreo lê: <em>E o pobre não ouve ameaça</em>: e neste sentido quer dizer, que a sua mesma pobreza o defende, e põe longe dos perigos e revézes, que sobrevem aos opulentos. Pereira."
+    },
+    "fn13_e": {
+      "rotulo": "<em>(e) Os bens, que se ajuntão muito depressa, &c.</em>",
+      "texto": "Trata-se aqui da riqueza bem, ou mal adquirida. Pereira."
+    },
+    "fn13_f": {
+      "rotulo": "<em>(f) Aquelle, que detrahe d’alguma cousa, &c.</em>",
+      "texto": "O Hebreo lê: <em>O que despreza a palavra de Deos, andará em perdição, &c.</em> Daqui se colhe o sentido da Vulgata, que he ficar o desprezador da lei sujeito á pena, que ella prescreve contra os seus transgressores. Pereira."
+    },
+    "fn13_g": {
+      "rotulo": "<em>(g) As almas dolosas, &c.</em>",
+      "texto": "Este verso não vem no Hebreo, nem em S. Jeronymo, nem em muitas Edições Latinas, nem em varios Exemplares Gregos. Os que o trazem Gregos, e Latinos, trazem-no depois dos versos 9. ou 12. Calmet."
+    },
+    "fn13_h": {
+      "rotulo": "<em>(h) A ruina da morte.</em>",
+      "texto": "Ou, como se lê no Hebreo, <em>os laços da morte</em>; isto he, o peccado, e suas occasiões. Pereira."
+    },
+    "fn13_i": {
+      "rotulo": "<em>(i) No caminho dos desprezadores ha voragem.</em>",
+      "texto": "Os que desprezão a solida e santa doutrina, são bem como hum tragadouro e abysmo de perdição. No Hebreo se lê: <em>O bom entendimento conciliará graça: mas o caminho dos prevaricadores he duro.</em> Pereira."
+    },
+    "fn13_l": {
+      "rotulo": "<em>(l) O mensageiro do impio cahirá no mal.</em>",
+      "texto": "A lição dos Setenta he: <em>Hum Rei temerario cahirá em males: mas hum enviado sabio o livrará.</em> Hum Embaixador de circumspecção e prudencia he a saude e conservação dos Póvos; porque dirige tudo ao maior bem do Estado, e á justiça dos seus interesses. Pereira."
+    },
+    "fn13_m": {
+      "rotulo": "<em>(m) E os bens do peccador estão reservados para o justo.</em>",
+      "texto": "Confira-se o Evangelho de S. Mattheus no Capitulo XXV. v. 28. Pereira."
+    },
+    "fn13_n": {
+      "rotulo": "<em>(n) E estes vem a ajuntar-se para outros, &c.</em>",
+      "texto": "A Vulgata diz aqui: <em>& aliis congregantur absque judicio.</em> O que Saci verte: <em>os outros se ajuntão sem juizo.</em> Porém estando em dativo <em>aliis</em>, não sei como este se póde traduzir bem por nominativo <em>os outros.</em> Eu encostei-me á letra, e grammatica do Texto, seguindo a Calmet. Pereira."
+    },
+    "fn13_o": {
+      "rotulo": "<em>(o) O justo come, &c.</em>",
+      "texto": "O justo de tudo tira proveito para se adiantar no caminho da virtude: mas o impio, como se acha destituido do verdadeiro alimento d’alma, que he a caridade, não no podendo saciar os bens temporaes a que aspira, sempre está com fome, segundo a expressão do Texto Hebreo. Pereira."
+    }
+  }
+}

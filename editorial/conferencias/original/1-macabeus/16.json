@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-17.pdf",
+      "paginas": [
+        244,
+        250
+      ],
+      "sha256": "ba68ba85a4ae70af8279b61a52d9f636b262b2f79b932c481cfb24d01f65005c"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "E veio João de Gazara"
+  },
+  "ultimo": {
+    "versiculo": 24,
+    "trecho": "em lugar de seu pai."
+  },
+  "recorte_sha256": "5482cda3f171c446af2d5a5d8459f7b23b0a3e7a889e9bba763c5a5f57ffb8cb",
+  "observacao": "A página 250 encerra o v. 24 e o último rodapé.",
+  "ocr_sha256": "e2deef52d224b92a93bab3dbe9a07a5a3cae00b52aaba35554ab4a71666ab2a7"
+}

@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-17.pdf",
+      "paginas": [
+        283,
+        299
+      ],
+      "sha256": "ba68ba85a4ae70af8279b61a52d9f636b262b2f79b932c481cfb24d01f65005c"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Mas Simão, que,"
+  },
+  "ultimo": {
+    "versiculo": 50,
+    "trecho": "aos seus compatriotas."
+  },
+  "recorte_sha256": "307c7b21df4232cfef2a4f3f10d37817d691fbc3332d83503e7bb3b1125f7604",
+  "observacao": "Páginas impressas 257–273. A nota (r) na p. 273 pertence ao v. 50. A nota (a) é do capítulo seguinte. Em 4:49, a fotografia 4-v49.png comprova a perda de uma letra (p. 272). A sugestão Ty[r]os é conjectural, com base em 4:44 e na edição de 1950 em 4:49.",
+  "ocr_sha256": "e1a1f8b8bb1432a9662e5d41a4fa38f420e669009f99739d8333492c607178d8"
+}

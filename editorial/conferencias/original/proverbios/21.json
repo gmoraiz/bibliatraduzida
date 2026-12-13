@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-11.pdf",
+      "paginas": [
+        141,
+        147
+      ],
+      "sha256": "a49c1f6dc3f312b6d3fd1127c12dfbd30a5c440e22d79dad1455b796c3c172a2"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "(a) ASsim como"
+  },
+  "ultimo": {
+    "versiculo": 31,
+    "trecho": "dá a victoria."
+  },
+  "observacao": "Divide as pp. 113 e 119 com XX e XXII. A nota (c) continua na p. 115, e o v. 31 e sua nota (i) terminam na p. 119.",
+  "recorte_sha256": "48dc10deeb0005e3629407f926fcbe3d5354537be39365f1ee7c7fc06afedba5",
+  "ocr_sha256": "72c9aae7c545330b16ff45602d8a6a13475134f27378851dde2b6a77decdac9f"
+}

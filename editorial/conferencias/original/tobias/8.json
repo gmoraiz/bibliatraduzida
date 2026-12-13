@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-08.pdf",
+      "paginas": [
+        242,
+        246
+      ],
+      "sha256": "9bf5b1be66890eb068dbf6d261a5609df7e686fd576c24f21adfd04be059f558"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "E depois de terem"
+  },
+  "ultimo": {
+    "versiculo": 24,
+    "trecho": "depois da sua morte."
+  },
+  "recorte_sha256": "e51aee00a46e8467a83c909f4e18a9b8ef7e76b31381d9ba9d382741343ea575",
+  "observacao": "P. 242 compartilhada com 7. Notas (a) e (b) terminam nas pp. 243 e 246. Retiradas as pp. 247–248, que iniciam 9.",
+  "ocr_sha256": "4b232840801a864ab1b7e4eda4091c549c18ceedc6504fdceef2b5acec5f966b"
+}

@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-11.pdf",
+      "paginas": [
+        229,
+        234
+      ],
+      "sha256": "a49c1f6dc3f312b6d3fd1127c12dfbd30a5c440e22d79dad1455b796c3c172a2"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "(a) PAlavras do Ecclesiastes"
+  },
+  "ultimo": {
+    "versiculo": 18,
+    "trecho": "tambem accrescenta o trabalho."
+  },
+  "recorte_sha256": "31f4ac3a37ba1b06a0d1a3c923b5f1a790ae8b9c0debb808201144bdb968ba3d",
+  "observacao": "Retiradas as pp. 235–236, já de 2. Notas (a) e (d) atravessam páginas. Duas chamadas no v. 18.",
+  "ocr_sha256": "1439f119af439d139cb97b99c03e4968e15d25e478b9eb31cf267f7b18be9afb"
+}

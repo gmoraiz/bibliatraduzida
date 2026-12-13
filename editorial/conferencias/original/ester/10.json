@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-08.pdf",
+      "paginas": [
+        393,
+        396
+      ],
+      "sha256": "9bf5b1be66890eb068dbf6d261a5609df7e686fd576c24f21adfd04be059f558"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "E o Rei Assuero"
+  },
+  "ultimo": {
+    "versiculo": 13,
+    "trecho": "do Povo d’Israel."
+  },
+  "recorte_sha256": "af2d10e95ff5bfed877bca256a79dd3b0ecd40cf2112033931ff1b25c16979ec",
+  "observacao": "A nota (a) continua na p. 394. Reposto o fim de 10,13 na p. 396, antes de 11.",
+  "ocr_sha256": "21df92fb42e7bbb0a81bfef61528907247d4e3c8fa711ea74e8f103cecff7b96"
+}

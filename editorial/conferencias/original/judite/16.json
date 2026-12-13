@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-08.pdf",
+      "paginas": [
+        338,
+        344
+      ],
+      "sha256": "9bf5b1be66890eb068dbf6d261a5609df7e686fd576c24f21adfd04be059f558"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Então cantou Judith"
+  },
+  "ultimo": {
+    "versiculo": 31,
+    "trecho": "festejado pelos Judeos."
+  },
+  "recorte_sha256": "2981e03fd12a19fb0e8c8ef0b36dbc5c6f732c1d2e913cf6199306d0a30da9d4",
+  "observacao": "A p. 338 inclui o fim de 15. Nota (c) continua na p. 340. A p. 344 contém o fim do livro e a p. 345 abre o prefácio de Esther.",
+  "ocr_sha256": "f5ab4f5a83411695c8b337407d0ecc2dcf3db276a8c49c9b6f642b18a427b8af"
+}

@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-08.pdf",
+      "paginas": [
+        119,
+        122
+      ],
+      "sha256": "9bf5b1be66890eb068dbf6d261a5609df7e686fd576c24f21adfd04be059f558"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Historia de Nehemias filho d’Helquias."
+  },
+  "ultimo": {
+    "versiculo": 11,
+    "trecho": "eu era Copeiro Mór do Rei."
+  },
+  "recorte_sha256": "b388b3ccd9fa8bdc0baaaf68c4f98ce443ea85fe37b5fe6f32f0ef64fcd87deb",
+  "observacao": "Prefação nas páginas 114–118. A nota (c) continua na página 120. O capítulo II inicia na página 123. Na nota (b), página física 119, a foto documenta a perda de uma letra em «Ar[t]axerxes». A restituição é conjectural.",
+  "ocr_sha256": "e803f53182356e81fa558731fd63dfaa21c158c0411ebd73cecb662b21bf77f3"
+}

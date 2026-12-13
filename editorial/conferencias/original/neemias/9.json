@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-08.pdf",
+      "paginas": [
+        168,
+        178
+      ],
+      "sha256": "9bf5b1be66890eb068dbf6d261a5609df7e686fd576c24f21adfd04be059f558"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "E no dia vinte quatro deste mez"
+  },
+  "ultimo": {
+    "versiculo": 38,
+    "trecho": "os nossos Levitas, e os nossos Sacerdotes."
+  },
+  "recorte_sha256": "955e56c39fa6af575902db9ac0fdbaecc5ffc42dbc4621b273bfd1a5dca148b0",
+  "observacao": "Páginas impressas 128–138. Início após VIII e respectiva nota (h). Notas (e) e (f) prolongam-se pelas pp. 133 e 134. A nota (i) de 9,37 segue ao fim da p. 138.",
+  "ocr_sha256": "194bea1523d80d4f607c64281791e3214a2a934b4f5831ea794f0abeb57b6b16"
+}

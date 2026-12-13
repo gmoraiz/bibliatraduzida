@@ -1,0 +1,22 @@
+{
+  "id": "amos",
+  "titulo": "Amós",
+  "abreviacao": "Am",
+  "testamento": "Antigo Testamento",
+  "edicao": "figueiredo-original",
+  "grupo": "Profetas Menores",
+  "totalCapitulos": 9,
+  "capitulos": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9
+  ],
+  "tituloIndice": "Amos",
+  "introducao": "<p>Amós que he o terceiro dos doze Profetas Menores nos Exemplares Hebraicos e Latinos, he o segundo nos Exemplares Gregos dos Setenta. Como elle na Inscripção da sua Profecia se declara por hum dos Pastores de Thécua, e esta era huma Aldeia distante quatro legoas de Jerusalem; deo S. Jeronymo por certo, que Amós era natural do Reino de Judá. Mas o douto Calmet por boas conjecturas o faz natural do Reino d’Israel. Pelo menos a principal parte das suas invectivas e vaticinios tem por objecto o Reino das dez Tribus. Como Pastor e camponês que era, observão os Santos Padres Jeronymo e Agostinho, que as palavras e comparações que Deos pozéra na boca a Amós, são ordinariamente tiradas de cousas do campo: mas que num estilo rustico e desalinhado, mostrára o Profeta huma eloquencia mui superior a toda a humana, que se admira nos Escritos de Gregos e Latinos.</p>"
+}

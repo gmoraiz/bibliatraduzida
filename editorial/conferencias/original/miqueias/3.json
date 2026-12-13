@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-16.pdf",
+      "paginas": [
+        396,
+        399
+      ],
+      "sha256": "969a20bff96798ad67e5ebb1cae207bc9ca283c0da419fa10780a40021cea149"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Eu disse outrosi"
+  },
+  "ultimo": {
+    "versiculo": 12,
+    "trecho": "a humas altas reboleiras de bosques."
+  },
+  "recorte_sha256": "64a7065031d0994b1bb0d9ba19939964b8d850af43bef5fec801d4af2138ab8c",
+  "observacao": "Extremos comuns a 2 e 4. O v. 7 atravessa as pp. 397–398.",
+  "ocr_sha256": "284fce93d12c69d963ca411271c940873cb45770bc6c0eaa2367bdd37b82a7ae"
+}

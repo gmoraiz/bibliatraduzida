@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-11.pdf",
+      "paginas": [
+        263,
+        266
+      ],
+      "sha256": "a49c1f6dc3f312b6d3fd1127c12dfbd30a5c440e22d79dad1455b796c3c172a2"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "HA ainda outro mal"
+  },
+  "ultimo": {
+    "versiculo": 11,
+    "trecho": "e tem na disputa muita vaidade."
+  },
+  "recorte_sha256": "4066aaf1844f33f5114136dc73e9ec8e119874a9befc90cb86518ce05a6dc364",
+  "observacao": "Início após o fecho de 5. A nota (h) começa na p. 265 e continua na p. 266. O v. 10 contém quatro chamadas. Na p. 265, a chamada (e) de 6:7 aponta para o rodapé «Mas a sua alma», impresso com a letra (c).",
+  "ocr_sha256": "94fe3d49c9001dd8f90e6c4b40e05d14ca91a88ae09693519f510af84805d35f"
+}

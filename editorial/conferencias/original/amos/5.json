@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-16.pdf",
+      "paginas": [
+        325,
+        331
+      ],
+      "sha256": "969a20bff96798ad67e5ebb1cae207bc9ca283c0da419fa10780a40021cea149"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Ouvi esta palavra, com que"
+  },
+  "ultimo": {
+    "versiculo": 27,
+    "trecho": "o Deos dos Exercitos."
+  },
+  "recorte_sha256": "d50e962fa63efd731921257422ed374b1792fb6d4f49c91a784edd3feb514f79",
+  "observacao": "Início sob 4,13. V. 2 e nota (a) continuam na p. 326. Notas (g) e (h) na p. 331. Fotografia da falha em «P[o]r isso» (Am 5,11, p. física 328). Leitura entre colchetes conjectural.",
+  "ocr_sha256": "3866766e3e4c17463dcb80dac10bb840513c03fb36cb4dc3955a0a2b7c4a137a"
+}

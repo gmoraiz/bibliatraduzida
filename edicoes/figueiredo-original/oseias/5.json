@@ -1,0 +1,98 @@
+{
+  "num": 5,
+  "sumario": "<em>Vinganças que o Senhor exercitará contra Israel e contra Judá.</em>",
+  "versiculos": [
+    {
+      "n": 1,
+      "texto": "Ouvi isto, ó Sacerdotes, e attendei, ó Casa d’Israel, e escutai, ó Casa do Rei: porque sobre vós se vai a exercer o juizo, porque antes vós vos viestes a fazer para aquelles, sobre que devieis vigiar, hum laço, e huma rede estendida sobre o Thabor."
+    },
+    {
+      "n": 2,
+      "texto": "E vós fizestes que as victimas cahissem no profundo: <sup data-nota=\"fn5_1\"><em>(a)</em></sup> eu porém sou o Mestre de todos elles."
+    },
+    {
+      "n": 3,
+      "texto": "Eu conheço a Efraim, e Israel não me foi encoberto: porque agora fornicou Efraim, contaminou-se Israel."
+    },
+    {
+      "n": 4,
+      "texto": "Elles não applicarão os seus cuidados a voltar para o seu Deos: porque o espirito das fornicações está no meio delles, e porque não conhecêrão o Senhor."
+    },
+    {
+      "n": 5,
+      "texto": "<sup data-nota=\"fn5_2\"><em>(b)</em></sup> E a arrogancia d’Israel se verá pintada na sua face: assim Israel, como Efraim precipitar-se-hão pela sua iniquidade, Judá cahirá por terra tambem com elles."
+    },
+    {
+      "n": 6,
+      "texto": "Elles andarão em busca do Senhor pelos sacrificios dos seus rebanhos, e das suas manadas, e elles o não acharão: elle se retirou delles."
+    },
+    {
+      "n": 7,
+      "texto": "Elles prevaricárão contra o Senhor, porque gerárão huns filhos bastardos: <sup data-nota=\"fn5_3\"><em>(c)</em></sup> agora serão consumidos dentro d’hum mez, elles e tudo o que possuem."
+    },
+    {
+      "n": 8,
+      "texto": "Soai com a buzina em Gábaa, fazei retinnir a trombeta em Roma: dai bérros em Bethaven, tu, Benjamin, faze ouvir os teus por detrás de ti."
+    },
+    {
+      "n": 9,
+      "texto": "Efraim será em desolação no dia do castigo: eu mostrei nas Tribus d’Israel a fidelidade da minha palavra."
+    },
+    {
+      "n": 10,
+      "texto": "Os Principes de Judá obrárão como huma gente, que não cuida senão em estender as suas terras: eu derramarei sobrelles a minha ira como huma torrente."
+    },
+    {
+      "n": 11,
+      "texto": "Efraim padece calumnia, opprimido de juizos: porque elle se deixou ir após as suas immundicias."
+    },
+    {
+      "n": 12,
+      "texto": "E eu me fiz para Efraim como a traça: e para a Casa de Judá como a podridão."
+    },
+    {
+      "n": 13,
+      "texto": "E vio Efraim a sua fraqueza, e Judá as suas cadeias: <sup data-nota=\"fn5_4\"><em>(d)</em></sup> e Efraim recorreo a Assur, e Judá buscou hum Rei que fosse o seu Vingador: mas elle não poderá curar-vos, nem poderá desatar as vossas cadeias."
+    },
+    {
+      "n": 14,
+      "texto": "Porque eu serei para Efraim como huma leoa, e para a Casa de Judá como hum leãosinho: eu, eu mesmo irei tomar a minha preza, e abalarei com ella: eu a levarei, e não ha quem ma arranque das mãos."
+    },
+    {
+      "n": 15,
+      "texto": "Partindo depois voltarei para o lugar onde habito: até que vós caiais na ultima miseria, e busqueis a minha face."
+    }
+  ],
+  "notas": {
+    "fn5_1": {
+      "rotulo": "<em>(a)</em>",
+      "texto": "<em>Eu porém sou o Mestre de todos elles.</em> He o que soa a letra do Texto, <em>ego erudi[t]or omnium eorum.</em> E assim o construio tambem São Jeronymo. Com tudo a Saci e a de Carrieres agradou mais verter assim: <em>Eu não cessei de vos instruir e de vos reprehender.</em> PEREIRA.",
+      "correcoes": [
+        {
+          "imagem": "/edicoes/figueiredo-original/oseias/5-2-a-1.png",
+          "pdf": "/edicoes/figueiredo-original/oseias/5.pdf#page=1",
+          "local": "Figueiredo original, tomo XVI, Os 5:2, nota (a), p. 203 (página física 237)",
+          "descricao": "Linha com «erudi[t]or» em Os 5:2, nota (a), p. 203.",
+          "sugestao": "t",
+          "explicacao": "Do tipo entre i e o resta apenas a base. A citação latina traz «ego eruditor omnium eorum». A restituição é conjectural.",
+          "fonte": {
+            "titulo": "Vulgata Clementina, Os 5:2.",
+            "url": "/edicoes/vulgata/oseias/5.json"
+          }
+        }
+      ]
+    },
+    "fn5_2": {
+      "rotulo": "<em>(b)</em>",
+      "texto": "<em>E a arrogancia d’Israel, &c.</em> Tendo aqui a Vulgata com Aquila, Theodocião, e S. Jeronymo, <em>arrogantia, &c.</em> não sei com que fundamento vertêrão Saci e de Carrieres <em>impudencia.</em> Porque os Setenta e Symmaco, se não pozerão <em>arrogantia</em>, pozerão <em>injuria.</em> E nem <em>arrogancia</em> nem <em>injuria</em> se chama propriamente <em>impudencia.</em> PEREIRA."
+    },
+    "fn5_3": {
+      "rotulo": "<em>(c)</em>",
+      "texto": "<em>Agora serão consumidos dentro d’hum mez, &c.</em> Assim vertem os Francezes o Texto da Vulgata: <em>nunc devorabit eos mensis, &c.</em> S. Jeronymo porém com o Caldeo o explica assim: <em>Agora cada mez os virá consumir o inimigo, &c.</em> PEREIRA."
+    },
+    "fn5_4": {
+      "rotulo": "<em>(d)</em>",
+      "texto": "<em>E Efraim recorreo a Assur, &c.</em> Manahen Rei d’Israel chamou em seu soccorro a Ful Rei dos Assyrios: Accaz Rei de Judá chamou a Teglatfalazar Rei do mesmo paiz. PEREIRA."
+    }
+  }
+}

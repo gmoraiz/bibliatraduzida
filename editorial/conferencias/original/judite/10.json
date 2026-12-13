@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-08.pdf",
+      "paginas": [
+        312,
+        316
+      ],
+      "sha256": "9bf5b1be66890eb068dbf6d261a5609df7e686fd576c24f21adfd04be059f558"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Succedeo pois, que tendo"
+  },
+  "ultimo": {
+    "versiculo": 20,
+    "trecho": "por mandado de seu senhor."
+  },
+  "recorte_sha256": "f8de41676bd6599d844fcc09b9d2b17b03a0bf8d23f090cc068aefd4824e8a0b",
+  "observacao": "Reposta a p. 312, com 10,1–4. Nota (b) continua na p. 315.",
+  "ocr_sha256": "ea84399f05e89435913970d4f596ef1fb997b8dcaf5bf7cde1a608d0c25677de"
+}

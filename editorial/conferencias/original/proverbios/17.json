@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-11.pdf",
+      "paginas": [
+        116,
+        122
+      ],
+      "sha256": "a49c1f6dc3f312b6d3fd1127c12dfbd30a5c440e22d79dad1455b796c3c172a2"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "HUm bocado de pão"
+  },
+  "ultimo": {
+    "versiculo": 28,
+    "trecho": "os seus labios."
+  },
+  "observacao": "Partilha as páginas 88 e 94 com XVI e XVIII. Notas (c), (f) e (h) continuam nas pp. 90, 92 e 93.",
+  "recorte_sha256": "570e50bb91f2d168c5bd3f9610ae1f3da2451719b0831f6ee9a1f90fbb8e4b19",
+  "ocr_sha256": "fca727d91557e78a7d91a544a6b5c591f406a6c1d418e5f374d5d7166ad65da1"
+}

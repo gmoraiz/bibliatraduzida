@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-11.pdf",
+      "paginas": [
+        302,
+        308
+      ],
+      "sha256": "a49c1f6dc3f312b6d3fd1127c12dfbd30a5c440e22d79dad1455b796c3c172a2"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "LEmbra-te do teu Creador"
+  },
+  "ultimo": {
+    "versiculo": 14,
+    "trecho": "essa cousa, qualquer que for."
+  },
+  "recorte_sha256": "a99ebc77f3b92b1001152fc069d9c10ea6cdcdd4b7f7f05ad05574215a4a7e3c",
+  "observacao": "Notas (c), (g), (h), (i) e (m) atravessam páginas. A p. 308 encerra o livro com 12,14, o fim de (m) e a nota (n). A p. 309 já é do Cântico.",
+  "ocr_sha256": "d1aa6817f7b47eb9a3da0f61e5dedfc28450cec14e3a19375c0a5dd5340fe16f"
+}

@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-17.pdf",
+      "paginas": [
+        42,
+        56
+      ],
+      "sha256": "ba68ba85a4ae70af8279b61a52d9f636b262b2f79b932c481cfb24d01f65005c"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Naquelles dias Mathathias"
+  },
+  "ultimo": {
+    "versiculo": 70,
+    "trecho": "apertado dó pela sua morte."
+  },
+  "recorte_sha256": "6a138f6d1f324dcf4fefed01fd7a11330734d295e91e18c48371cf7be0553a75",
+  "observacao": "Na p. 42 termina 1,67 com a nota (o). A nota (a) de 2,1 passa à p. 43. Cotejo integral em duas leituras. O impresso numera como 66 a passagem de Caleb entre 55 e 57, preservada em numeroImpresso. A nota (d) imprime «Chisto». A nota (e) termina na p. física 52. As fotografias documentam as perdas em 1 Mc 2,1, nota (a) (p. 17), 1 Mc 2,4, nota (c) (p. 18), 1 Mc 2,5 (p. 18), 1 Mc 2,10 (p. 19), 1 Mc 2,36 (p. 23), 1 Mc 2,37, nota (d) (p. 24). As restituições são conjecturais.",
+  "ocr_sha256": "53db8cf7ffb5f98eed2f8b8f585f3eaf913ce8f5832801170eb748f0ad485102"
+}

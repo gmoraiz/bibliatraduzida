@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-17.pdf",
+      "paginas": [
+        138,
+        153
+      ],
+      "sha256": "ba68ba85a4ae70af8279b61a52d9f636b262b2f79b932c481cfb24d01f65005c"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Entretanto Demetrio, assim"
+  },
+  "ultimo": {
+    "versiculo": 73,
+    "trecho": "os ímpios do meio d’Israel."
+  },
+  "recorte_sha256": "cdc2395a44a0f0edaa52effae53073f6fb0093e446f52ca984be44abcf798248",
+  "observacao": "Ampliado até a p. 153, que traz o fim de 9,73 e o início de 10. Na p. 119 impressa (145 física), nota (e) a 9,35, a fotografia documenta a falha em «equip[a]gem». O «a» é conjectural, apoiado na grafia de 1 Reis 10,2 da mesma edição.",
+  "ocr_sha256": "7461deec81f16ab613756277c51c4a9adf7b49e06bff1dac4e270545e62fcbf2"
+}

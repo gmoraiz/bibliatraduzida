@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-04.pdf",
+      "paginas": [
+        248,
+        257
+      ],
+      "sha256": "020e8202d54ce05e37266724765da096cb5139ede583a57655e9423197752c82"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Havia por este tempo"
+  },
+  "ultimo": {
+    "versiculo": 40,
+    "trecho": "de Galaad por quatro dias."
+  },
+  "recorte_sha256": "886b7fbbe01347233cc68efb0a3469cc685ffcc0a4831002514c827ba59d3670",
+  "observacao": "A nota (f) passa da página 256 à 257. A página 257 também abre o capítulo 12.",
+  "ocr_sha256": "a161daa3a6e55a745e2d067a658b396448b5876477191aeb4a1af6141c80f628"
+}

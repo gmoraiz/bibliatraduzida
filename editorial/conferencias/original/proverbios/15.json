@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-11.pdf",
+      "paginas": [
+        103,
+        108
+      ],
+      "sha256": "a49c1f6dc3f312b6d3fd1127c12dfbd30a5c440e22d79dad1455b796c3c172a2"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "A Resposta branda"
+  },
+  "ultimo": {
+    "versiculo": 33,
+    "trecho": "precede á gloria."
+  },
+  "observacao": "Nota (a) nas pp. 75–76. A p. 80 inclui a nota (m) antes de XVI.",
+  "recorte_sha256": "aca3aac9d97d3d01aa601f5c59fb74f3f30c7c45ee74d752218cb4aab020f7a5",
+  "ocr_sha256": "0c97429b443fa95a7c651e0ed759e4c599cd208585ece7059ab028884b865b43"
+}

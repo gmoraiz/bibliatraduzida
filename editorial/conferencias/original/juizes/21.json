@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-04.pdf",
+      "paginas": [
+        317,
+        322
+      ],
+      "sha256": "020e8202d54ce05e37266724765da096cb5139ede583a57655e9423197752c82"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Jurárão tambem os filhos"
+  },
+  "ultimo": {
+    "versiculo": 24,
+    "trecho": "o que lhe parecia bem."
+  },
+  "recorte_sha256": "63d9f6cc3b28ce475379a46d449b218105e37b38e379eb99724778ebf7584149",
+  "observacao": "A página impressa 304 contém o fim de 21:24, o fecho do livro e a nota (e).",
+  "ocr_sha256": "0a2811ae109bafc62238347ebcce6b3a42a096bf95cb1a1fde2337740ec62e53"
+}

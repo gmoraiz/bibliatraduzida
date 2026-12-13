@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-08.pdf",
+      "paginas": [
+        281,
+        284
+      ],
+      "sha256": "9bf5b1be66890eb068dbf6d261a5609df7e686fd576c24f21adfd04be059f558"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Ouvindo então estas cousas"
+  },
+  "ultimo": {
+    "versiculo": 17,
+    "trecho": "o seu Povo d’Israel."
+  },
+  "recorte_sha256": "b0914ae142734740e645a6bb1b959e2a5615d9322ddbbb148f9b12f2c99921d4",
+  "observacao": "A p. 281 inclui o fim de 3. O v. 13 termina na p. 284.",
+  "ocr_sha256": "41273119c7d6aaed9c9fc49a37db0f6148b21277c56f109d7cc2863cb77f51a0"
+}

@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-17.pdf",
+      "paginas": [
+        126,
+        137
+      ],
+      "sha256": "ba68ba85a4ae70af8279b61a52d9f636b262b2f79b932c481cfb24d01f65005c"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "(a) Então ouvio Judas fallar"
+  },
+  "ultimo": {
+    "versiculo": 32,
+    "trecho": "por mar e por terra."
+  },
+  "recorte_sha256": "50e161ad2b9b86fb6c8205c7b352d3335851e7a445852f6398490fd34fcf2975",
+  "observacao": "A p. 126 traz o final de 7. A nota (a) de 8,1 continua na p. 127. A p. 137 contém o fim do v. 29 e os vv. 30–32. Na p. 109, a fotografia 8-nota-q.png comprova uma mancha sobre uma letra na nota (q) de 8:26. A leitura [g]ente é conjectural.",
+  "ocr_sha256": "ada975fae666671f2ac215082ea5d3cf513205e91379d7d18b7096fbe8acf2a4"
+}

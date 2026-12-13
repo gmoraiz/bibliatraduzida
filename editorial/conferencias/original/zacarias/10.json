@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-16.pdf",
+      "paginas": [
+        532,
+        536
+      ],
+      "sha256": "969a20bff96798ad67e5ebb1cae207bc9ca283c0da419fa10780a40021cea149"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "PEdi ao Senhor chuvas"
+  },
+  "ultimo": {
+    "versiculo": 12,
+    "trecho": "no seu Nome, diz o Senhor."
+  },
+  "recorte_sha256": "e81edce8adf296aea8dec236570b000fe49ba75c097c242956722d0f5869a8d7",
+  "observacao": "O v. 1 inicia após 9,17 e continua na p. 533. O v. 10 e suas chamadas (h) e (i) atravessam as pp. 535 e 536.",
+  "ocr_sha256": "940ec1549093ef70723bb68f2e1ca944a5bfc26de086bb3ce8711c7192e6bb3b"
+}

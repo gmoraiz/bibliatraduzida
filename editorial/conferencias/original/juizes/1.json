@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-04.pdf",
+      "paginas": [
+        175,
+        182
+      ],
+      "sha256": "020e8202d54ce05e37266724765da096cb5139ede583a57655e9423197752c82"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Depois da morte de Josué"
+  },
+  "ultimo": {
+    "versiculo": 36,
+    "trecho": "Petra, e os lugares mais altos."
+  },
+  "recorte_sha256": "da47acbf82bc8e90f688e56b7f2fa8a8d1fb75df1f505ee5b28206a331d3922d",
+  "observacao": "As notas (h) e (i) terminam na página 182. O capítulo II começa na página 183.",
+  "ocr_sha256": "8ab8f369fcea4f99bbdba0b147c729f01100497a2c5d2e2e81c843daa0e28dad"
+}

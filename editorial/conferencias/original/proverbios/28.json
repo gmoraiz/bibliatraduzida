@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-11.pdf",
+      "paginas": [
+        192,
+        199
+      ],
+      "sha256": "a49c1f6dc3f312b6d3fd1127c12dfbd30a5c440e22d79dad1455b796c3c172a2"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "O Impio foge,"
+  },
+  "ultimo": {
+    "versiculo": 28,
+    "trecho": "multiplicar-se-hão os justos."
+  },
+  "observacao": "O v. 2 apresenta três chamadas. Os vv. 10, 13 e 15 continuam nas pp. 167–169. As notas (r) e (t) continuam nas pp. 170 e 171.",
+  "recorte_sha256": "12b1f31ebc046e9d32740d73a772e19dea2214867a9d7c900321497af2fe0b61",
+  "ocr_sha256": "7a84c820e73b835656cb915c270daf884474e7974f3288dffec13bc18cfaf466"
+}

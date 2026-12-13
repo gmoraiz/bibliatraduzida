@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-11.pdf",
+      "paginas": [
+        51,
+        55
+      ],
+      "sha256": "a49c1f6dc3f312b6d3fd1127c12dfbd30a5c440e22d79dad1455b796c3c172a2"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Filho meu, attende"
+  },
+  "ultimo": {
+    "versiculo": 23,
+    "trecho": "pelo excesso da sua loucura."
+  },
+  "observacao": "Páginas impressas 23–27. As notas (a) e (f) continuam nas páginas 24 e 26. A página 27 traz ainda 6:1–2. A fotografia da folha física 54 (5-nota-i.png) comprova a perda em m[a]xima, nota (i) de 5:19. A letra proposta com base em 1950, V, p. 399, nota (7), permanece conjectural.",
+  "recorte_sha256": "304f599895e33599b969879308a8ce0b86b34d4911b721b4681ca1fe9ae3d50c",
+  "ocr_sha256": "25c6a56929573c362f4bfed34eadfb69e130e2dc835e96579205b584a65eb71f"
+}

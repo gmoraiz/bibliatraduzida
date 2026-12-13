@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-08.pdf",
+      "paginas": [
+        321,
+        325
+      ],
+      "sha256": "9bf5b1be66890eb068dbf6d261a5609df7e686fd576c24f21adfd04be059f558"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Então mandou que ella"
+  },
+  "ultimo": {
+    "versiculo": 20,
+    "trecho": "bebido em sua vida."
+  },
+  "recorte_sha256": "8cc31e6d0357073bf1860d7d491a0e2a4ca7717344540a27a80f59044c283d49",
+  "observacao": "Páginas 321 e 325 compartilhadas com 11 e 13. Nota (b) termina na p. 324.",
+  "ocr_sha256": "63f048b4e793111018ae2bb859f6d7ce090b1656130164aa8196aaa2b2d16590"
+}

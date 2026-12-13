@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-08.pdf",
+      "paginas": [
+        233,
+        238
+      ],
+      "sha256": "9bf5b1be66890eb068dbf6d261a5609df7e686fd576c24f21adfd04be059f558"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Partio pois Tobias"
+  },
+  "ultimo": {
+    "versiculo": 22,
+    "trecho": "á descendencia d’Abrahão."
+  },
+  "recorte_sha256": "04c8db082d8cf907bc7ce71d6935e99284e1dab7b4956e22a4b210443c410176",
+  "observacao": "Pp. 233 e 238 compartilhadas com 5 e 7. Notas (a) e (c) terminam nas pp. 236 e 237.",
+  "ocr_sha256": "11da2ec7de623509f2a97a3683bf7fa56b930c1651349c785e2e5e991497fbaf"
+}

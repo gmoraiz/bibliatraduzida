@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-04.pdf",
+      "paginas": [
+        217,
+        223
+      ],
+      "sha256": "020e8202d54ce05e37266724765da096cb5139ede583a57655e9423197752c82"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Jerobaal pois, que tambem se chama Gedeão"
+  },
+  "ultimo": {
+    "versiculo": 25,
+    "trecho": "a Gedeão ao outro lado do Jordão."
+  },
+  "recorte_sha256": "79be9b65344a7df7725893cf5d16d51d92b2ecb2915766b856c8638c08754afc",
+  "observacao": "Repostas as páginas 217 e 218 com o início do capítulo. A página 217 contém também o fim do VI. A nota (d) termina na 223.",
+  "ocr_sha256": "f3078a1909a32fd9b39ef976e40bdd3c77c9372f65eecaeda3999803ea942202"
+}

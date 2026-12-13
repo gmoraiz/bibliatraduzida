@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-16.pdf",
+      "paginas": [
+        520,
+        526
+      ],
+      "sha256": "969a20bff96798ad67e5ebb1cae207bc9ca283c0da419fa10780a40021cea149"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "E A palavra do Senhor"
+  },
+  "ultimo": {
+    "versiculo": 23,
+    "trecho": "que Deos he comvosco."
+  },
+  "recorte_sha256": "c4af28207e7a75de204273732662e9e9ba9c18120c6848f7706da1b6d1a1b2b0",
+  "observacao": "A nota (b) continua na p. 524 e a (c) na p. 525. A p. 526 traz o fim do v. 23 e o início do cap. 9. A foto 8-nota-2.png documenta a perda parcial no início de [s]egundo. A restituição conjectural segue a segunda enumeração da nota (b). O v. 7 traz Esi-ahi.",
+  "ocr_sha256": "eed094492956c41cef38928fdcfd337bf3aeab9025ed8663d4c76632cd2b4014"
+}

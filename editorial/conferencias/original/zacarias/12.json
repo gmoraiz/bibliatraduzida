@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-16.pdf",
+      "paginas": [
+        542,
+        546
+      ],
+      "sha256": "969a20bff96798ad67e5ebb1cae207bc9ca283c0da419fa10780a40021cea149"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "PEzo da palavra do Senhor"
+  },
+  "ultimo": {
+    "versiculo": 14,
+    "trecho": "e suas mulheres á parte."
+  },
+  "recorte_sha256": "1aa56d595b986451646b4ea3812071dc01068c90b2897c57a1708699edff88e7",
+  "observacao": "A nota (a) passa da p. 542 à 543 e a (d) da p. 545 à 546. A p. 546 traz ainda (e) do v. 13 e (a) de 13,1.",
+  "ocr_sha256": "0e85e5f8bb45e2dc136c1df6587edb44cc0ed8d1162f11c2a60a639044bafbf6"
+}

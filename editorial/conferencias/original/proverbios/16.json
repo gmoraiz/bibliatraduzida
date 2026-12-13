@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-11.pdf",
+      "paginas": [
+        108,
+        116
+      ],
+      "sha256": "a49c1f6dc3f312b6d3fd1127c12dfbd30a5c440e22d79dad1455b796c3c172a2"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "(a) DA parte do homem"
+  },
+  "ultimo": {
+    "versiculo": 33,
+    "trecho": "os tempéra."
+  },
+  "observacao": "Compartilha as pp. 80 e 88 com XV e XVII. Notas (a) e (r) continuam nas pp. 81 e 87. A p. 88 traz (x) e (z).",
+  "recorte_sha256": "fe89187cd728d597c88359fb7e536cca3cf72c99d751fe18b9480e51c9949d63",
+  "ocr_sha256": "9d84dba3b6e6f5a9fff4fb939004130bfa874f850864ed620bbebdf91cf0d557"
+}

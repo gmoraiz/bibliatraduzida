@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-04.pdf",
+      "paginas": [
+        202,
+        208
+      ],
+      "sha256": "020e8202d54ce05e37266724765da096cb5139ede583a57655e9423197752c82"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Naquelle dia Débbora, e Barac"
+  },
+  "ultimo": {
+    "versiculo": 32,
+    "trecho": "E esteve a terra em paz quarenta annos."
+  },
+  "recorte_sha256": "f0bcea6160b46804150ff63b85dc6853e148922a22c83f5eee0e6825103dabe9",
+  "observacao": "Reposta a página inicial 202. A página 208 contém 5:32 e o início do capítulo VI.",
+  "ocr_sha256": "fc1ca402789d5ee2c338ffb8711e0087acff9dfe134d9441921d103075835691"
+}

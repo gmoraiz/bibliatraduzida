@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-08.pdf",
+      "paginas": [
+        238,
+        242
+      ],
+      "sha256": "9bf5b1be66890eb068dbf6d261a5609df7e686fd576c24f21adfd04be059f558"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Entrárão pois em casa"
+  },
+  "ultimo": {
+    "versiculo": 20,
+    "trecho": "que tens padecido."
+  },
+  "recorte_sha256": "678bcc6ca1bfc5f66d1fe31a322d4cfba19b2c9ced9bcf9b0ead67cd1c94f01f",
+  "observacao": "Pp. 238 e 242 compartilhadas com 6 e 8. Nota (c) termina na p. 242.",
+  "ocr_sha256": "019c5bfcdd3df3da887a4ffc3be3714e106337c41c452230520dafd32b64e521"
+}

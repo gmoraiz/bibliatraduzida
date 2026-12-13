@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-08.pdf",
+      "paginas": [
+        308,
+        311
+      ],
+      "sha256": "9bf5b1be66890eb068dbf6d261a5609df7e686fd576c24f21adfd04be059f558"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Depois que elles se retirárão"
+  },
+  "ultimo": {
+    "versiculo": 19,
+    "trecho": "outro senão tu."
+  },
+  "recorte_sha256": "cc963477b1f60ff77299be8fe7f9f799099300c7aa1f80d7d56374193602aff8",
+  "observacao": "P. 308 compartilhada com 8. Retirada a p. 312, onde começa 10.",
+  "ocr_sha256": "bdb02536ea0c1dbb6cfbbb4d025b449738c47099109f39ea58b3ce14537fd868"
+}

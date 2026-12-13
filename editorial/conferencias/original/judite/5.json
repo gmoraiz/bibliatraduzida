@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-08.pdf",
+      "paginas": [
+        285,
+        290
+      ],
+      "sha256": "9bf5b1be66890eb068dbf6d261a5609df7e686fd576c24f21adfd04be059f558"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Deo-se pois aviso"
+  },
+  "ultimo": {
+    "versiculo": 29,
+    "trecho": "elle não ha outro."
+  },
+  "recorte_sha256": "6b569b27afeb153dfd8e8c9988a4a59978a969364ba2d593408574197c31e6b9",
+  "observacao": "V. 9 continua na p. 287. O rodapé (a) está na p. 286.",
+  "ocr_sha256": "6d4dde8cf01fc363abc51e454137e7c8e9433cedb574d28ad63412b8c263e864"
+}

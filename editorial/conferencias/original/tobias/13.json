@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-08.pdf",
+      "paginas": [
+        260,
+        264
+      ],
+      "sha256": "9bf5b1be66890eb068dbf6d261a5609df7e686fd576c24f21adfd04be059f558"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "E o velho Tobias"
+  },
+  "ultimo": {
+    "versiculo": 23,
+    "trecho": "dos seculos. Amen."
+  },
+  "recorte_sha256": "9187ed3a4d27f8d890da559bf65e9e9486c0acf4b3ff66184d4078862467bef5",
+  "observacao": "Pp. 260 e 264 compartilhadas com 12 e 14. Nota (b) termina na p. 262.",
+  "ocr_sha256": "b2977044063748911fca566ee3ec9bc3f2687941e7b2fae4e21d64c93799398a"
+}

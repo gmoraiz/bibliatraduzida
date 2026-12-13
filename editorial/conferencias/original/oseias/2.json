@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-16.pdf",
+      "paginas": [
+        222,
+        227
+      ],
+      "sha256": "969a20bff96798ad67e5ebb1cae207bc9ca283c0da419fa10780a40021cea149"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "(a) Dizei a vossos irmãos"
+  },
+  "ultimo": {
+    "versiculo": 24,
+    "trecho": "Tu és o meu Deos."
+  },
+  "recorte_sha256": "961182b46c7e7a9e9ceb2f1cd02d37de9ed04dcd6798a49a59499d79e87d8784",
+  "observacao": "Pp. 188–193. A nota (f) fecha o capítulo. Duas leituras do sumário, dos versículos e dos rodapés. Fotografias das falhas e restituições conjecturais em «V[i]eira» (14, nota c).",
+  "ocr_sha256": "1bb7f29dd0fbc9621dcde61fccd667a32cef5d3b6f4defcc833c73671f7b094f"
+}

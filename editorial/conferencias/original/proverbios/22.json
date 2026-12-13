@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-11.pdf",
+      "paginas": [
+        147,
+        154
+      ],
+      "sha256": "a49c1f6dc3f312b6d3fd1127c12dfbd30a5c440e22d79dad1455b796c3c172a2"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "MAis val o bom nome"
+  },
+  "ultimo": {
+    "versiculo": 29,
+    "trecho": "andar da plebe."
+  },
+  "observacao": "Compartilha as pp. 119 e 126 com XXI e XXIII. As notas (a) e (n) continuam nas pp. 120 e 124.",
+  "recorte_sha256": "6de16a9a5fb5de87cb43303e92ce69022ce7bb7ce27c75b0714705ce12f49af1",
+  "ocr_sha256": "5b38257f33c7dbc4f03529c4d8d8b82d63272fddfb2827951cdbfde3a9fa9ce3"
+}

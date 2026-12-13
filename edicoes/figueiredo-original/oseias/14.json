@@ -1,0 +1,79 @@
+{
+  "num": 14,
+  "sumario": "<em>Ruina de Samaria. Israel exhortado a se converter ao Senhor. Bens de que o Senhor encherá a Israel no tempo da sua tornada.</em>",
+  "versiculos": [
+    {
+      "n": 1,
+      "texto": "Pereça Samaria, porque concitou seu Deos a amargurar-se: pereção aos filhos da espada, sejão machocados seus tenros infantes, e sejão fendidas pelo ventre as suas prenhádas."
+    },
+    {
+      "n": 2,
+      "texto": "Converte-te, ó Israel, ao Senhor teu Deos: porque pela tua iniquidade he que cahiste."
+    },
+    {
+      "n": 3,
+      "texto": "<sup data-nota=\"fn14_1\"><em>(a)</em></sup> Tomai comvosco humildes palavras, e convertei-vos ao Senhor: e dizei-lhe: Tira-nos todas as nossas iniquidades, recebe este bem: e nós te offereceremos novilhos em sacrificio com os louvores dos nossos labios."
+    },
+    {
+      "n": 4,
+      "texto": "Assur não nos salvará, nós não montaremos em cavallos, nem diremos jámais: Os nossos Deoses são as obras das nossas mãos: porque tu te compadecerás daquelle Pupillo, que descança em ti."
+    },
+    {
+      "n": 5,
+      "texto": "Eu curarei as suas chagas, amallos-hei por hum puro effeito do meu beneplacito: porque já o meu furor se tem apartado delles."
+    },
+    {
+      "n": 6,
+      "texto": "Eu serei como hum orvalho, Israel brotará como a açucena, e a sua raiz romperá em lançamentos, como as plantas do Libano."
+    },
+    {
+      "n": 7,
+      "texto": "Estender-se-hão os seus ramos, e a sua gloria será como a oliveira: e o seu cheiro, como o do Libano."
+    },
+    {
+      "n": 8,
+      "texto": "Elles virão repousar debaixo da sua sombra: <sup data-nota=\"fn14_2\"><em>(b)</em></sup> viverão de trigo, e deitarão os seus renóvos, como huma vinha: a sua nomeada recenderá como o vinho do Libano."
+    },
+    {
+      "n": 9,
+      "texto": "<sup data-nota=\"fn14_3\"><em>(c)</em></sup> Depois disto dirá Efraim: Que tenho eu mais com os idolos? eu o escutarei, e eu o farei crescer para cima como a huma viçosa faia: de mim virá o achar-se em ti o teu fruto."
+    },
+    {
+      "n": 10,
+      "texto": "Quem he o sabio, e o que entenderá estas maravilhas? quem o intelligente, e o que saberá estas cousas? porque os caminhos do Senh[o]r são direitos, e nelles andarão os Justos: os prevaricadores porém cahirão nelles.",
+      "notaEditorial": "leitura10"
+    }
+  ],
+  "notas": {
+    "fn14_1": {
+      "rotulo": "<em>(a)</em>",
+      "texto": "<em>Tomai comvosco humildes palavras, &c.</em> Sobentende-se, <em>em lugar de victimas</em>, como parafrasea Le Gros: cuja traducção preferi, aqui á de Saci, e de de Carrieres, por ser mais literal. Porque dizendo a Vulgata, <em>Tollite vobiscum verba</em>, elles vertêrão, <em>Imprimi nos vossos corações as palavras de Deos.</em> PEREIRA."
+    },
+    "fn14_2": {
+      "rotulo": "<em>(b)</em>",
+      "texto": "<em>Viverão de trigo, &c.</em> Por estes symbolos he denotada e promettida a Eucaristia. PEREIRA."
+    },
+    "fn14_3": {
+      "rotulo": "<em>(c)</em>",
+      "texto": "<em>Depois disto dirá Efraim, &c.</em> He conforme o Caldeo e o Syriaco, antes que de <em>Ephraim</em> trazem o verbo <em>Dicent</em>, que falta na Vulgata, e de que <em>Ephraim</em> parece ser o nominativo. Pelo que Duhamel e Le Gros traduzirão como eu puz no Corpo. Saci porém e de Carrieres, suppondo que <em>Ephraim</em> estava aqui em vocativo, vertêrão: <em>Depois disto, ó Efraim, cuidarás tu ainda nos idolos.</em> PEREIRA."
+    },
+    "leitura10": {
+      "rotulo": "Os 14:10",
+      "texto": "A fotografia mostra a falha da impressão ou da digitalização.",
+      "correcoes": [
+        {
+          "imagem": "/edicoes/figueiredo-original/oseias/14-10-v-1.png",
+          "pdf": "/edicoes/figueiredo-original/oseias/14.pdf#page=4",
+          "local": "Figueiredo original, tomo XVI, Os 14:10, p. 245 (página física 279)",
+          "descricao": "Linha com «Senh[o]r» em Os 14:10, p. 245.",
+          "sugestao": "o",
+          "explicacao": "A vogal perdeu a parte inferior. A mesma palavra aparece por inteiro no início do capítulo. A restituição é conjectural.",
+          "fonte": {
+            "titulo": "Os 14:2 da original, p. 242.",
+            "url": "/edicoes/figueiredo-original/oseias/14.pdf#page=1"
+          }
+        }
+      ]
+    }
+  }
+}

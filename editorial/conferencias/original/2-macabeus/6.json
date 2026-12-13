@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-17.pdf",
+      "paginas": [
+        308,
+        316
+      ],
+      "sha256": "ba68ba85a4ae70af8279b61a52d9f636b262b2f79b932c481cfb24d01f65005c"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Mas não muito tempo"
+  },
+  "ultimo": {
+    "versiculo": 31,
+    "trecho": "de virtude, e de fortaleza."
+  },
+  "recorte_sha256": "8ff8ab14f73aa909208902b3095d5d76f5dfa65b3020da817a33afd9220cda5c",
+  "observacao": "Páginas impressas 282–290. A p. 282 começa pelo fim de 5,27.",
+  "ocr_sha256": "b059cded689b765aed9597a46837dcdfc97f2625287621e5689792143c49acd0"
+}

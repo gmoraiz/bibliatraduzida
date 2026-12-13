@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-17.pdf",
+      "paginas": [
+        372,
+        386
+      ],
+      "sha256": "ba68ba85a4ae70af8279b61a52d9f636b262b2f79b932c481cfb24d01f65005c"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Feitos estes Tratados, voltou Lysias"
+  },
+  "ultimo": {
+    "versiculo": 46,
+    "trecho": "para que sejão livres dos seus peccados."
+  },
+  "recorte_sha256": "b5423cb72d3335d8de9b8e814a72aa91775de0c86533bd125a9af40d686a2aa9",
+  "observacao": "Reposta a p. 360 com o fim de 12,46 e da última nota. A página também inicia 13.",
+  "ocr_sha256": "d11c7bfba92ce5bb6efab5a1bebaf4b643d09cffe91c8086ec8529167457b705"
+}

@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-16.pdf",
+      "paginas": [
+        550,
+        557
+      ],
+      "sha256": "969a20bff96798ad67e5ebb1cae207bc9ca283c0da419fa10780a40021cea149"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "EIs-ahi estão a vir"
+  },
+  "ultimo": {
+    "versiculo": 21,
+    "trecho": "na Casa do Senhor dos Exercitos."
+  },
+  "recorte_sha256": "a8bd8d4669d15ca3bf7e906f976fb0a16bbecf2ae3d132192296cb2ec45e624c",
+  "observacao": "A nota (d) continua na p. 553 e a (g) na 554. A p. 557 encerra o v. 21 com nota (l) e Fim do Livro de Zaccarias. Não há continuação na p. 558.",
+  "ocr_sha256": "8db8cf424e22a774d48850575d218cfe2acd8d8bd7af735a65bc73c71e702dfc"
+}

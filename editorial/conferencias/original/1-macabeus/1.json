@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-17.pdf",
+      "paginas": [
+        27,
+        42
+      ],
+      "sha256": "ba68ba85a4ae70af8279b61a52d9f636b262b2f79b932c481cfb24d01f65005c"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "E Aconteceo que depois que"
+  },
+  "ultimo": {
+    "versiculo": 67,
+    "trecho": "huma ira por extremo grande."
+  },
+  "recorte_sha256": "c38ec6e4f43d31828bcd38d3540ce8cebef119e4cd030658726ccb593e8abfcf",
+  "observacao": "O índice e a prefação não integram o capítulo. A prefação ocupa as pp. físicas 21–26. A p. 42 traz o v. 67, sua nota (o) e o começo do capítulo 2. As fotografias das pp. impressas 2 e 12 documentam as falhas em «C[e]thim», nota (b) de 1,1, e «consentí[r]ão», 1,45. As restituições são conjecturais. As notas (a), (h) e (l) continuam nas pp. impressas 2, 6 e 8.",
+  "ocr_sha256": "289af075870754401c8d9c883c277b7195e47696f47517113037ffd9d6fb99de"
+}

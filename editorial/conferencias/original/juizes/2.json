@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-04.pdf",
+      "paginas": [
+        183,
+        187
+      ],
+      "sha256": "020e8202d54ce05e37266724765da096cb5139ede583a57655e9423197752c82"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Então subio de Galgala o Anjo"
+  },
+  "ultimo": {
+    "versiculo": 23,
+    "trecho": "nem as entregou nas mãos a Josué."
+  },
+  "recorte_sha256": "9e073339f1d86be92fe4a59c3cf1b819351812fc5c0080245df37738d5cd95c3",
+  "observacao": "Nas páginas 186 e 187 os números 16 e 17 aparecem duas vezes. As entradas 18 a 23 conservam em numeroImpresso os números 16 a 21 da segunda sequência. Retirada a página 188, que começa com o capítulo III.",
+  "ocr_sha256": "c3ffa2a505fc016453f739c1f26f51030f22b5381000b26367af47574ad16a88"
+}

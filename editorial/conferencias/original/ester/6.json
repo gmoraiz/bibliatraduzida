@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-08.pdf",
+      "paginas": [
+        373,
+        376
+      ],
+      "sha256": "9bf5b1be66890eb068dbf6d261a5609df7e686fd576c24f21adfd04be059f558"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "(a) Passou o Rei"
+  },
+  "ultimo": {
+    "versiculo": 14,
+    "trecho": "a Rainha havia preparado."
+  },
+  "recorte_sha256": "bbc2664ba285aeb1b83149d879e5ddc5f301f38d1d7ad448e36a1e8dfc0b271f",
+  "observacao": "As notas (a) e (b) estão nas pp. 373 e 375. A p. 376 inicia 7.",
+  "ocr_sha256": "de4fd5544316b456bb2c1081a9fd5ff7dfb26cd4a577495b7f94ffbf9bda2724"
+}

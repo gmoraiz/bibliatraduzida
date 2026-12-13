@@ -1,0 +1,124 @@
+{
+  "num": 4,
+  "sumario": "<em>Instrucções de Tobias a seu filho. Elle lhe dá a saber a somma que depositára nas mãos de Gabelo.</em>",
+  "versiculos": [
+    {
+      "n": 1,
+      "texto": "Julgando pois Tobias, que seria ouvida a oração que elle tinha feito de poder morrer, chamou a si a seu filho Tobias,",
+      "margem": "Anno do M. 3299. ant. de J. Chr. 705."
+    },
+    {
+      "n": 2,
+      "texto": "e disse-lhe: Ouve, filho meu, as palavras da minha boca, e imprime-as no teu coração, como fundamento."
+    },
+    {
+      "n": 3,
+      "texto": "Depois que Deos tiver recebido a minha alma, sepulta o meu corpo: e honra a tua mãi por todos os dias da sua vida:"
+    },
+    {
+      "n": 4,
+      "texto": "porque te deves lembrar, quantos e quão grandes perigos padeceo por amor de ti, trazendo-te no seu ventre."
+    },
+    {
+      "n": 5,
+      "texto": "E quando ella tambem tiver acabado o tempo da sua vida, a sepultarás ao pé de mim."
+    },
+    {
+      "n": 6,
+      "texto": "Tem a Deos em teu espirito todos os dias de tua vida: e guarda-te de consentir já mais em o peccado, e de violar os preceitos do Senhor nosso Deos."
+    },
+    {
+      "n": 7,
+      "texto": "Faze esmola dos teus bens, e não voltes a tua cara a nenhum pobre: porque desta sorte succederá que tambem não se aparte de ti a face do Senhor."
+    },
+    {
+      "n": 8,
+      "texto": "Da maneira que puderes, sê caritativo."
+    },
+    {
+      "n": 9,
+      "texto": "Se tiveres muito, dá muito: se tiveres pouco, procura dar de boamente tambem esse pouco."
+    },
+    {
+      "n": 10,
+      "texto": "Porque assim enthesouras huma grande recompensa para o dia da necessidade:"
+    },
+    {
+      "n": 11,
+      "texto": "porque a esmola livra de todo o peccado e da morte, e não deixará cahir a alma nas trévas."
+    },
+    {
+      "n": 12,
+      "texto": "A esmola servirá d’huma grande confiança diante do Summo Deos para todos os que a fazem."
+    },
+    {
+      "n": 13,
+      "texto": "Preserva-te, meu filho, de toda a impureza, e fóra de tua mulher nunca consintas em conhecer o crime."
+    },
+    {
+      "n": 14,
+      "texto": "Nunca permittas que a soberba domine nos teus pensamentos, ou nas tuas palavras: porque nella teve principio toda a perdição."
+    },
+    {
+      "n": 15,
+      "texto": "A todo o homem que te tiver feito algum trabalho, paga-lhe logo o salario, e nunca fique em teu poder a paga do mercenario."
+    },
+    {
+      "n": 16,
+      "texto": "Acautela-te, não faças nunca a outro o que tu levarias a mal que outro te fizesse."
+    },
+    {
+      "n": 17,
+      "texto": "Come o teu pão com os pobres, e com os que tem fome, e veste dos teus vestidos os que estão nús."
+    },
+    {
+      "n": 18,
+      "texto": "<sup data-nota=\"fn4_1\"><em>(a)</em></sup> Põe o teu pão, e o teu vinho sobre a sepultura do justo, e não comas, nem bebas com os peccadores:"
+    },
+    {
+      "n": 19,
+      "texto": "pede sempre conselho ao sabio."
+    },
+    {
+      "n": 20,
+      "texto": "Bemdize a Deos em todo o tempo: e pede-lhe que dirija os teus caminhos, e que todos os teus intentos se firmem nelle."
+    },
+    {
+      "n": 21,
+      "texto": "Tambem te advirto, filho meu, que quando tu ainda eras criança, dei eu dez talentos de prata a Gabélo, estante em Rages Cidade dos Médos, e que eu tenho em meu poder o seu escrito:"
+    },
+    {
+      "n": 22,
+      "texto": "e por isso busca o modo de o achar, e cobrar delle a sobredita quantia de prata, e lhe entregares o seu escrito."
+    },
+    {
+      "n": 23,
+      "texto": "Não temas, meu filho: em verdade nós vivemos pobres, mas nós tere[m]os muitos bens, se temermos a Deos, e nos desviarmos de todo o peccado, e obrarmos bem.",
+      "notaEditorial": "letra23"
+    }
+  ],
+  "notas": {
+    "fn4_1": {
+      "rotulo": "<em>(a) Põe o teu pão, &c.</em>",
+      "texto": "Não por observar o supersticioso costume dos Gentios, mas sim recommenda-lhe faça esmolas, e use de caridade com os pobres por alma dos defuntos. Nisto Tobias nos ensina que as obras de caridade são de hum grande allivio para as mesmas almas dos defuntos. Estio."
+    },
+    "letra23": {
+      "rotulo": "Tb 4,23",
+      "texto": "Falha na impressão de «tere[m]os».",
+      "correcoes": [
+        {
+          "imagem": "/edicoes/figueiredo-original/tobias/4-23.png",
+          "descricao": "Últimas linhas de Tobias 4,23. A letra entre «re» e «os» está incompleta.",
+          "local": "Figueiredo original, tomo VIII, p. 188 (física 228), Tb 4,23",
+          "explicacao": "Restam traços da letra na mudança de linha. A edição de 1950 traz «teremos» e sustenta a leitura conjectural.",
+          "sugestao": "m",
+          "fonte": {
+            "titulo": "Figueiredo 1950, volume IV, p. 215, Tobias 4,23",
+            "url": "/edicoes/figueiredo/tobias/4.pdf#page=3"
+          },
+          "pdf": "/edicoes/figueiredo-original/tobias/4.pdf#page=4"
+        }
+      ]
+    }
+  }
+}

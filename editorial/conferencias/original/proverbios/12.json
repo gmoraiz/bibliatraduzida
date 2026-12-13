@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-11.pdf",
+      "paginas": [
+        84,
+        89
+      ],
+      "sha256": "a49c1f6dc3f312b6d3fd1127c12dfbd30a5c440e22d79dad1455b796c3c172a2"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Aquelle, que ama"
+  },
+  "ultimo": {
+    "versiculo": 28,
+    "trecho": "guia para a morte."
+  },
+  "observacao": "Páginas impressas 56–61. As notas (a), (d) e (f) continuam na página seguinte. O segundo período sem número de 12:11 tem duas chamadas.",
+  "recorte_sha256": "27bc3f417e23ae3198405d8f8aa4c1075f3e071e4acac766a12d147240f7c98c",
+  "ocr_sha256": "85c362ada0d528601aa7f5180e1a107e4de22a2e53e162f0d4dfae389596fbc7"
+}

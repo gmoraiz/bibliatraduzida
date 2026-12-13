@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-17.pdf",
+      "paginas": [
+        70,
+        82
+      ],
+      "sha256": "ba68ba85a4ae70af8279b61a52d9f636b262b2f79b932c481cfb24d01f65005c"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Então tomou Gorgias"
+  },
+  "ultimo": {
+    "versiculo": 61,
+    "trecho": "nas fronteiras da Iduméa."
+  },
+  "recorte_sha256": "92fad58326eb3c048903fb1cd3c742a6921f3de8c1713c263246d3cbeceb1d91",
+  "observacao": "A p. 82 contém o final do v. 60, o v. 61 e a nota (k). Cotejo integral em duas leituras. A nota (f) termina na p. física 75. A margem está cortada à esquerda nas pp. impressas 49 e 55 e à direita na 54. Em 4,11 lê-se «conheceráõ» e na nota (g), «ea menos estimada». As fotografias documentam as perdas em 1 Mc 4,22, nota (f) (p. 49), 1 Mc 4,23, nota (g) (p. 49), 1 Mc 4,26 (p. 49), 1 Mc 4,27 (p. 49), 1 Mc 4,40 (p. 52), 1 Mc 4,49 (p. 54), 1 Mc 4,54 (p. 54), 1 Mc 4,55 (p. 55), 1 Mc 4,56 (p. 55), 1 Mc 4,57 (p. 55), 1 Mc 4,58 (p. 55), 1 Mc 4,59 (p. 55), 1 Mc 4,60 (p. 55). As restituições são conjecturais.",
+  "ocr_sha256": "030ff84222a33a9d0d16d6dc83efeb08196f85f66de6c30e936522784cff2e6d"
+}

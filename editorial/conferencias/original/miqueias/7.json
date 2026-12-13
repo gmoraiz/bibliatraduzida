@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-16.pdf",
+      "paginas": [
+        413,
+        418
+      ],
+      "sha256": "969a20bff96798ad67e5ebb1cae207bc9ca283c0da419fa10780a40021cea149"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Ai de mim, porque estou"
+  },
+  "ultimo": {
+    "versiculo": 20,
+    "trecho": "a nossos Pais des dos dias antigos."
+  },
+  "recorte_sha256": "7fd0651446b3b86a97a6ec99f6235224ef1672be17a2d9cba9b7da0d592a6788",
+  "observacao": "Início junto ao fim de 6. O v. 14 continua na 417. Fim do livro na 418 antes da prefação de Nahum. Em 7:3 a primeira chamada tem a forma (u). O rodapé (a) retoma «E o Juiz torna como lhe fazem». A segunda chamada e o rodapé são (b).",
+  "ocr_sha256": "e143b6c450027de0c0603583c00c5ce10ea0045fe6ac0eb09f5cd159ccfd8f92"
+}

@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-11.pdf",
+      "paginas": [
+        169,
+        176
+      ],
+      "sha256": "a49c1f6dc3f312b6d3fd1127c12dfbd30a5c440e22d79dad1455b796c3c172a2"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "EStas são tambem"
+  },
+  "ultimo": {
+    "versiculo": 28,
+    "trecho": "conter o seu espirito."
+  },
+  "observacao": "A p. 141 encerra XXIV. As notas (a), (b), (g) e (o) continuam nas pp. 142, 143, 145 e 148. O v. 20 tem três chamadas.",
+  "recorte_sha256": "973ea5a18f9d9ca92e5f99e03924873272fdeed7d81535203e420af06ff12eca",
+  "ocr_sha256": "bc1e5e2270ed7ec768c87c7c0775ee488e47c9ce6c07de538746be3975de72b8"
+}

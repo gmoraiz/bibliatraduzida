@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-17.pdf",
+      "paginas": [
+        232,
+        243
+      ],
+      "sha256": "ba68ba85a4ae70af8279b61a52d9f636b262b2f79b932c481cfb24d01f65005c"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "(a) Então o Rei Antioco"
+  },
+  "ultimo": {
+    "versiculo": 41,
+    "trecho": "que lhe tinha mandado o Rei."
+  },
+  "recorte_sha256": "a5853427b2f2f456fc07560906e3e5758ad549ad52cf7db5ec7b1475ad8d1070",
+  "observacao": "O início da p. 232 traz o fim de 14.",
+  "ocr_sha256": "0986910b277b2012bd6c561f3a319721331d3fd39de35704220c39be6145c08e"
+}

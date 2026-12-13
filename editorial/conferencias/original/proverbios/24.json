@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-11.pdf",
+      "paginas": [
+        161,
+        169
+      ],
+      "sha256": "a49c1f6dc3f312b6d3fd1127c12dfbd30a5c440e22d79dad1455b796c3c172a2"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "NÃo tenhas inveja"
+  },
+  "ultimo": {
+    "versiculo": 34,
+    "trecho": "como hum homem armado."
+  },
+  "observacao": "As notas (d), (r) e (s) continuam nas pp. 135, 140 e 141. A p. 141 contém também o início de XXV.",
+  "recorte_sha256": "dc6de25f931e955948bba57e20b8f953a985d7bd24a6bfdeeded567bdfbe0bf2",
+  "ocr_sha256": "ba83e858e34af0e53bb1737fc712b5001b7d75499fd0bc356cc12e2370c62ffd"
+}

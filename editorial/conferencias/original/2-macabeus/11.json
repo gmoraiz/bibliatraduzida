@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-17.pdf",
+      "paginas": [
+        362,
+        371
+      ],
+      "sha256": "ba68ba85a4ae70af8279b61a52d9f636b262b2f79b932c481cfb24d01f65005c"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Mas pouco tempo depois"
+  },
+  "ultimo": {
+    "versiculo": 38,
+    "trecho": "dias do mez de Xanthico."
+  },
+  "recorte_sha256": "21ec104801d3710285e098119ba4f6c4fb62a589e4028c597f23d2b395f5f2a7",
+  "observacao": "Pp. 336–345. A nota (g) termina na última página.",
+  "ocr_sha256": "daff9a12f970177ca443d5cf75636d34219eaa721a7b84137a98734001605d8f"
+}

@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-17.pdf",
+      "paginas": [
+        194,
+        207
+      ],
+      "sha256": "ba68ba85a4ae70af8279b61a52d9f636b262b2f79b932c481cfb24d01f65005c"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Vio pois Jonathas"
+  },
+  "ultimo": {
+    "versiculo": 54,
+    "trecho": "da memoria dos homens."
+  },
+  "recorte_sha256": "e5b7b3a854f164b206ce14018c064142ff03bb0abf7b4c6a172498f4f28cf180",
+  "observacao": "Extremo comum a 13. Na p. 177 impressa (203 física), nota (l) a 12,37, a fotografia documenta a falha em «Jona[t]has». O «t» é conjectural, com apoio no versículo da mesma página.",
+  "ocr_sha256": "fc55585c745ce5b22a943de7c6a27bf14d634507ef50415ad56c3a118a8aacab"
+}

@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-16.pdf",
+      "paginas": [
+        231,
+        236
+      ],
+      "sha256": "969a20bff96798ad67e5ebb1cae207bc9ca283c0da419fa10780a40021cea149"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Ouvi a palavra do Senhor"
+  },
+  "ultimo": {
+    "versiculo": 19,
+    "trecho": "serão confundidos pelos seus sacrificios."
+  },
+  "recorte_sha256": "17569c4b0934ffa4685e89ee37f6ee9886384c22b61d8bfc2bb09a5b543420c8",
+  "observacao": "Pp. 197–202. Após 3:5, com a nota anterior ainda no rodapé. Duas leituras do sumário, dos versículos e dos rodapés.",
+  "ocr_sha256": "c624049fe0ca0b28d5324a3a758bebc66d9ec13a979307cab356fac67cc64226"
+}

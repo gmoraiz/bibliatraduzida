@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-16.pdf",
+      "paginas": [
+        248,
+        251
+      ],
+      "sha256": "969a20bff96798ad67e5ebb1cae207bc9ca283c0da419fa10780a40021cea149"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Soe na tua garganta"
+  },
+  "ultimo": {
+    "versiculo": 14,
+    "trecho": "este devorará os seus Palacios."
+  },
+  "recorte_sha256": "dad4d5f26747dd673c69fb73c56876bc1286ec7f0c9a77d458cc92245712a5b9",
+  "observacao": "Pp. 214–217. A nota (e) de 8:14 continua na página física 252, impressa 218, do tomo XVI. Duas leituras do sumário, dos versículos e dos rodapés.",
+  "ocr_sha256": "1458b36500ff8c6197f95e45b103da2c3e8eae2c7c7a607d479e68cfab02cf17"
+}

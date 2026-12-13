@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-08.pdf",
+      "paginas": [
+        379,
+        385
+      ],
+      "sha256": "9bf5b1be66890eb068dbf6d261a5609df7e686fd576c24f21adfd04be059f558"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "No mesmo dia doou"
+  },
+  "ultimo": {
+    "versiculo": 17,
+    "trecho": "a todos os espiritos."
+  },
+  "recorte_sha256": "697c28aa945afc46c2094ecfb1de3b8dc679cf8c055dad5936e1db8069087814",
+  "observacao": "As notas (a) e (f) continuam nas pp. 380 e 384. A p. 385 inicia 9.",
+  "ocr_sha256": "2e7dee8fdec8ed1e67306b9d94c2e55b5fc266983616ae583bdcfb5c88c3cfc2"
+}

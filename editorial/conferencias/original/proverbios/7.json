@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-11.pdf",
+      "paginas": [
+        60,
+        64
+      ],
+      "sha256": "a49c1f6dc3f312b6d3fd1127c12dfbd30a5c440e22d79dad1455b796c3c172a2"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Filho meu, guarda"
+  },
+  "ultimo": {
+    "versiculo": 27,
+    "trecho": "entranhas da morte."
+  },
+  "observacao": "Páginas impressas 32–36, compartilhadas com 6 e 8. O segundo Filho está no fim do v. 1. Notas em 7:16 e 7:26.",
+  "recorte_sha256": "071afac7992028fabfcb41eec0743155450091c58a21ca9fb12cd7c321d6e3ac",
+  "ocr_sha256": "af20212ca1d19f19e0b903a61dc082aede5f94aa047deffa2d1cc3eee44de432"
+}

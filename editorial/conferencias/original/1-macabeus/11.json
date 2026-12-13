@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-17.pdf",
+      "paginas": [
+        176,
+        193
+      ],
+      "sha256": "ba68ba85a4ae70af8279b61a52d9f636b262b2f79b932c481cfb24d01f65005c"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Passado isto, (a) o Rei do Egypto"
+  },
+  "ultimo": {
+    "versiculo": 74,
+    "trecho": "Jonathas se recolheo a Jerusalem."
+  },
+  "recorte_sha256": "cdcde9aee052dd3c87913a09b7f660fd221fe94e4bab219962f12334633e3f52",
+  "observacao": "A p. 193 contém 11,74 completo e a nota (q). Retirada a p. 194 que já é de 12.",
+  "ocr_sha256": "acb920b6d54ecd5bedcd4929adc24d40b6f853d2a77627ac6814aa5f99499fa0"
+}

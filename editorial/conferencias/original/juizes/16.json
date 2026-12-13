@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-04.pdf",
+      "paginas": [
+        277,
+        285
+      ],
+      "sha256": "020e8202d54ce05e37266724765da096cb5139ede583a57655e9423197752c82"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Depois disto foi Sansão"
+  },
+  "ultimo": {
+    "versiculo": 31,
+    "trecho": "Juiz d’Israel vinte annos."
+  },
+  "recorte_sha256": "afd4b9e15c83036de16ee989625d7bfb1f79e9a9afcaff1ce6082a0d6b3f1bf0",
+  "observacao": "A página 277 também encerra 15. A primeira nota continua na página 278 e os últimos rodapés terminam na 285. A página impressa 261 repete o número 5 no lugar do 6.",
+  "ocr_sha256": "418860a4805678224ea4b87cad6d35e544714e4c7a8e9d4123615cf2beec366f"
+}

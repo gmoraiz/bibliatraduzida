@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "at-17.pdf",
+      "paginas": [
+        394,
+        406
+      ],
+      "sha256": "ba68ba85a4ae70af8279b61a52d9f636b262b2f79b932c481cfb24d01f65005c"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "(a) Mas passado o espaço de tres annos"
+  },
+  "ultimo": {
+    "versiculo": 46,
+    "trecho": "e assim acabou a vida."
+  },
+  "recorte_sha256": "2ff1545388aec085a142c671fdcc14afffb252b8179110f03867b8e116ed14bc",
+  "observacao": "Pp. 368–380. A nota (l) de 14,46 termina no tomo XVII, p. 381 (física 407), primeiro rodapé de 15.pdf. 2 Mc 14,42, nota (i), p. 379, leitura conjectural «PERE[I]RA» com fotografia da falha.",
+  "ocr_sha256": "8b94db9412f7846e9c2048090ca73fdc43f09c5f36c69a409f1e2f401a837df1"
+}
