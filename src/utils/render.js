@@ -100,6 +100,11 @@ export function readingVerses(chapter) {
   return verses;
 }
 
+// Na Vulgata, os nomes das vozes do Cântico vêm entre sinais angulares.
+function verseMarkup(text = '') {
+  return text.replace(/<(Sponsa|Sponsus|Chorus(?: Fratrum| Adolescentularum)?)>/g, '&lt;$1&gt;');
+}
+
 export function renderVerseHtml(item, notes, numbered, prefix, comparison = false) {
   const verseId = `v${item.n}`;
   const name = comparison ? `${verseId}_${prefix}` : verseId;
@@ -108,7 +113,7 @@ export function renderVerseHtml(item, notes, numbered, prefix, comparison = fals
   const inlineKeys = new Set();
   const editorialRefs = directRefs(notes[item.notaEditorial], popupBase + 'ed');
   const passageRefs = [];
-  const source = item.texto || '';
+  const source = verseMarkup(item.texto || '');
   const calls = /<sup data-nota="([\w-]+)">([\s\S]*?)<\/sup>/g;
   const passage = source.replace(calls, '') + (item.margem || '');
   const inlineNotes = Array.from(source.matchAll(calls), ([, key, label]) => {
@@ -324,7 +329,7 @@ function bindSheetDrag() {
 
 export function versePlainText(verse, notes = {}) {
   const template = document.createElement('template');
-  template.innerHTML = verse?.texto || '';
+  template.innerHTML = verseMarkup(verse?.texto || '');
   for (const sup of template.content.querySelectorAll('sup[data-nota]')) {
     if (legacyEditorialCall(sup.textContent, notes[sup.dataset.nota], verse.texto + (verse.margem || ''))) sup.remove();
   }
