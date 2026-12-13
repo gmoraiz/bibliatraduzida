@@ -4,8 +4,14 @@ Em 12 de dezembro de 2026, o catálogo e os índices de 1950 previam 1.334 capí
 
 | Edição | PDFs de capítulo presentes | PDFs a recortar | PDFs com OCR a fazer | Capítulos com JSON |
 | --- | ---: | ---: | ---: | ---: |
-| 1950 | 1.334 | 0 | 167 | 1.167 |
-| Original | 1.334 | 0 | 211 | 1.123 |
+| 1950 | 1.334 | 0 | 0 | 1.334 |
+| Original | 1.334 | 0 | 0 | 1.334 |
+
+[Provérbios](pendencias/original-proverbios-livro-ocr.md) tem 31 capítulos e 915 versículos em cada uma das quatro edições. A revisão incluiu as duas introduções, 276 rodapés de 1950 e 383 da original. Quatro leituras conjecturais nos rodapés estão documentadas com fotografias. A [página suplementar do tomo XI](../edicoes/figueiredo-original/proverbios/31-nota-final.pdf) completa a nota (p) de 31:31.
+
+[Amós](pendencias/ocr-amos-duas-edicoes.md), [Eclesiastes](pendencias/ocr-eclesiastes-duas-edicoes.md), [Neemias](pendencias/ocr-neemias-duas-edicoes.md) e [Tobias](pendencias/ocr-tobias-duas-edicoes.md) somam 48 capítulos e 1.071 versículos por edição. Na leitura e na comparação, foram testadas as 155 chamadas de 1950, as 369 da original e as fotos dos 17 trechos com leitura conjectural. O [cotejo com o Wikisource](#cotejo-de-12-de-dezembro-de-2026) registra as divergências em inglês e latim.
+
+[Judite](pendencias/ocr-judite-duas-edicoes.md), [Oseias](pendencias/ocr-oseias-duas-edicoes.md) e [Zacarias](pendencias/ocr-zacarias-duas-edicoes.md) têm 44 capítulos e 755 versículos em cada edição portuguesa. A conferência incluiu as seis introduções e prefações, 150 chamadas impressas em 1950 e 233 na original. As 20 leituras conjecturais estão entre colchetes e remetem às fotografias das linhas danificadas. O [cotejo das edições de referência](#cotejo-de-12-de-dezembro-de-2026) registra a diferença de numeração em Judite 4.
 
 Os 27 livros do Novo Testamento têm 260 capítulos com transcrição e ficha de conferência em cada edição portuguesa. As leituras conjecturais permanecem identificadas nas respectivas fichas e nos cartões de cada livro. [Fichas de 1950](conferencias/1950/) · [Fichas da original](conferencias/original/)
 
@@ -18,6 +24,8 @@ Em [Jeremias](pendencias/ocr-jeremias-duas-edicoes.md), os 52 recortes foram con
 [Jó](pendencias/ocr-jo-duas-edicoes.md) tem 42 capítulos e 1.070 versículos em cada edição portuguesa. Foram conferidas a introdução e as 263 chamadas impressas de 1950, a prefação e as 271 chamadas da original. A [página suplementar](../edicoes/figueiredo-original/jo/42-nota-final.pdf) traz o fim da nota de Jó 42,16 na original. O relatório reúne as fotografias e os cartões das leituras conjecturais nas duas edições.
 
 [Lamentações](pendencias/ocr-lamentacoes-duas-edicoes.md) tem 154 versículos em cada edição, 31 notas em 1950 e 49 na original. [Baruc](pendencias/ocr-baruc-duas-edicoes.md) tem 213 versículos e 34 notas em cada edição. Em Baruc, quatro letras de 1950 e seis da original têm leituras conjecturais entre colchetes, com fotografias das linhas afetadas.
+
+[Miqueias](pendencias/ocr-miqueias-duas-edicoes.md) tem sete capítulos e 104 versículos em cada uma das quatro edições. A introdução de 1950, a prefação da original e os 53 rodapés foram conferidos. Onze letras de leitura conjectural nos rodapés têm fotografias.
 
 [Malaquias](pendencias/ocr-malaquias-duas-edicoes.md) tem 55 versículos em cada edição, 14 notas em 1950 e 20 na original. Sete letras danificadas na original têm fotografias e propostas de leitura entre colchetes.
 
@@ -65,6 +73,8 @@ Na Vulgata, os 2.527 versículos foram cotejados. A numeração foi corrigida no
 
 [Cântico dos Cânticos](pendencias/ocr-cantico-dos-canticos-duas-edicoes.md) tem 116 versículos por edição, 57 rodapés em 1950 e 155 na original. O cotejo com o Wikisource deixou pendentes [o fecho e os links da Douay-Rheims](pendencias/douay-rheims-cantico-dos-canticos.md) e [a exibição das falas da Vulgata](pendencias/vulgata-cantico-dos-canticos-falas.md).
 
+[1 Macabeus](pendencias/ocr-1-macabeus-duas-edicoes.md) tem 16 capítulos e 929 versículos por edição. [2 Macabeus](pendencias/ocr-2-macabeus-duas-edicoes.md) tem 15 capítulos e 558 versículos por edição. As duas edições portuguesas somam 195 chamadas de rodapé em 1950 e 343 na original. Os cartões relacionam 73 leituras conjecturais em 53 fotografias e registram as correções do inglês e do latim.
+
 ## Recortes pendentes
 
 Os 1.334 capítulos previstos nos 73 livros têm PDF nas duas edições portuguesas, contando os fac-símiles publicados e os recortes em `material/extracoes/`. Os três livros que ainda constavam nesta lista já têm os recortes conferidos. [2 Samuel](pendencias/original-2-samuel-livro-ocr.md) · [1 Crônicas](pendencias/original-1-cronicas-livro-recortes.md) · [2 Crônicas](pendencias/original-2-cronicas-livro-recortes.md)
@@ -83,7 +93,7 @@ Na original, a liberação é por capítulo. Com o recorte e o OCR integral de 1
 | Números | [Concluído](pendencias/1950-numeros-livro-vinculos-de-notas.md) | [Concluído](pendencias/original-numeros-livro-ocr.md) |
 | Deuteronômio | [Concluído](conferencias/1950/deuteronomio/) | [Concluído](pendencias/original-deuteronomio-livro-ocr.md) |
 | Josué | [Concluído](conferencias/1950/josue/) | [Concluído](pendencias/ocr-josue-duas-edicoes.md) |
-| Juízes | [1–21](pendencias/ocr-juizes-duas-edicoes.md) | [1–21](pendencias/ocr-juizes-duas-edicoes.md) |
+| Juízes | [Concluído](conferencias/1950/juizes/) | [Concluído](pendencias/ocr-juizes-duas-edicoes.md) |
 | Rute | [Concluído](conferencias/1950/rute/) | [Concluído](pendencias/ocr-rute-duas-edicoes.md) |
 | 1 Samuel | [Concluído](pendencias/1950-1-samuel-livro-ocr.md) | [Concluído](pendencias/original-1-samuel-livro-ocr.md) |
 | 2 Samuel | [Concluído](pendencias/1950-2-samuel-livro-ocr.md) | [Concluído](pendencias/original-2-samuel-livro-ocr.md) |
@@ -92,16 +102,16 @@ Na original, a liberação é por capítulo. Com o recorte e o OCR integral de 1
 | 1 Crônicas | [Concluído](pendencias/1950-1-cronicas-livro-ocr.md) | [Concluído](pendencias/original-1-cronicas-livro-ocr.md) |
 | 2 Crônicas | [Concluído](pendencias/1950-2-cronicas-livro-ocr.md) | [Concluído](pendencias/original-2-cronicas-livro-ocr.md) |
 | Esdras | [Concluído](pendencias/1950-esdras-livro-ocr.md) | [Concluído](pendencias/original-esdras-livro-ocr.md) |
-| Neemias | [1–13](pendencias/ocr-neemias-duas-edicoes.md) | [1–13](pendencias/ocr-neemias-duas-edicoes.md) |
-| Tobias | [1–14](pendencias/ocr-tobias-duas-edicoes.md) | [1–14](pendencias/ocr-tobias-duas-edicoes.md) |
-| Judite | [1–16](pendencias/ocr-judite-duas-edicoes.md) | [1–16](pendencias/ocr-judite-duas-edicoes.md) |
-| Ester | [1–16](pendencias/ocr-ester-duas-edicoes.md) | [1–16](pendencias/ocr-ester-duas-edicoes.md) |
-| 1 Macabeus | [1–16](pendencias/ocr-1-macabeus-duas-edicoes.md) | [1–16](pendencias/ocr-1-macabeus-duas-edicoes.md) |
-| 2 Macabeus | [1–15](pendencias/ocr-2-macabeus-duas-edicoes.md) | [1–15](pendencias/ocr-2-macabeus-duas-edicoes.md) |
+| Neemias | [Concluído](pendencias/ocr-neemias-duas-edicoes.md) | [Concluído](pendencias/ocr-neemias-duas-edicoes.md) |
+| Tobias | [Concluído](pendencias/ocr-tobias-duas-edicoes.md) | [Concluído](pendencias/ocr-tobias-duas-edicoes.md) |
+| Judite | [Concluído](pendencias/ocr-judite-duas-edicoes.md) | [Concluído](pendencias/ocr-judite-duas-edicoes.md) |
+| Ester | [Concluído](pendencias/ocr-ester-duas-edicoes.md) | [Concluído](pendencias/ocr-ester-duas-edicoes.md) |
+| 1 Macabeus | [Concluído](conferencias/1950/1-macabeus/) | [Concluído](pendencias/ocr-1-macabeus-duas-edicoes.md) |
+| 2 Macabeus | [Concluído](conferencias/1950/2-macabeus/) | [Concluído](pendencias/ocr-2-macabeus-duas-edicoes.md) |
 | Jó | [Concluído](conferencias/1950/jo/) | [Concluído](pendencias/ocr-jo-duas-edicoes.md) |
 | Salmos | [Concluído](pendencias/1950-salmos-livro-ocr.md) | [Concluído](pendencias/original-salmos-livro-ocr.md) |
-| Provérbios | — | [1–31](pendencias/original-proverbios-livro-ocr.md) |
-| Eclesiastes | [1–12](pendencias/ocr-eclesiastes-duas-edicoes.md) | [1–12](pendencias/ocr-eclesiastes-duas-edicoes.md) |
+| Provérbios | [Concluído](conferencias/1950/proverbios/) | [Concluído](pendencias/original-proverbios-livro-ocr.md) |
+| Eclesiastes | [Concluído](pendencias/ocr-eclesiastes-duas-edicoes.md) | [Concluído](pendencias/ocr-eclesiastes-duas-edicoes.md) |
 | Cântico dos Cânticos | [Concluído](pendencias/ocr-cantico-dos-canticos-duas-edicoes.md) | [Concluído](pendencias/ocr-cantico-dos-canticos-duas-edicoes.md) |
 | Sabedoria | [Concluído](pendencias/ocr-sabedoria-duas-edicoes.md) | [Concluído](pendencias/ocr-sabedoria-duas-edicoes.md) |
 | Eclesiástico | [Concluído](pendencias/1950-eclesiastico-livro-ocr.md) | [Concluído com uma letra restituída](pendencias/original-eclesiastico-livro-ocr.md) |
@@ -111,17 +121,17 @@ Na original, a liberação é por capítulo. Com o recorte e o OCR integral de 1
 | Baruc | [Concluído](conferencias/1950/baruc/) | [Concluído](pendencias/ocr-baruc-duas-edicoes.md) |
 | Ezequiel | [Concluído](pendencias/ocr-ezequiel-duas-edicoes.md) | [Concluído](pendencias/ocr-ezequiel-duas-edicoes.md) |
 | Daniel | [Concluído](pendencias/ocr-daniel-duas-edicoes.md) | [Concluído](pendencias/ocr-daniel-duas-edicoes.md) |
-| Oseias | [1–14](pendencias/ocr-oseias-duas-edicoes.md) | [1–14](pendencias/ocr-oseias-duas-edicoes.md) |
+| Oseias | [Concluído](pendencias/ocr-oseias-duas-edicoes.md) | [Concluído](pendencias/ocr-oseias-duas-edicoes.md) |
 | Joel | [Concluído](conferencias/1950/joel/) | [Concluído](pendencias/ocr-joel-duas-edicoes.md) |
-| Amós | [1–9](pendencias/ocr-amos-duas-edicoes.md) | [1–9](pendencias/ocr-amos-duas-edicoes.md) |
+| Amós | [Concluído](pendencias/ocr-amos-duas-edicoes.md) | [Concluído](pendencias/ocr-amos-duas-edicoes.md) |
 | Abdias | [Concluído](conferencias/1950/abdias/) | [Concluído](pendencias/ocr-abdias-duas-edicoes.md) |
 | Jonas | [Concluído](conferencias/1950/jonas/) | [Concluído](pendencias/ocr-jonas-duas-edicoes.md) |
-| Miqueias | [1–7](pendencias/ocr-miqueias-duas-edicoes.md) | [1–7](pendencias/ocr-miqueias-duas-edicoes.md) |
+| Miqueias | [Concluído](conferencias/1950/miqueias/) | [Concluído](pendencias/ocr-miqueias-duas-edicoes.md) |
 | Naum | [Concluído](conferencias/1950/naum/) | [Concluído](pendencias/ocr-naum-duas-edicoes.md) |
 | Habacuc | [Concluído](conferencias/1950/habacuc/) | [Concluído](pendencias/ocr-habacuc-duas-edicoes.md) |
 | Sofonias | [Concluído](conferencias/1950/sofonias/) | [Concluído](pendencias/ocr-sofonias-duas-edicoes.md) |
 | Ageu | [Concluído](conferencias/1950/ageu/) | [Concluído](pendencias/ocr-ageu-duas-edicoes.md) |
-| Zacarias | [1–14](pendencias/ocr-zacarias-duas-edicoes.md) | [1–14](pendencias/ocr-zacarias-duas-edicoes.md) |
+| Zacarias | [Concluído](pendencias/ocr-zacarias-duas-edicoes.md) | [Concluído](pendencias/ocr-zacarias-duas-edicoes.md) |
 | Malaquias | [Concluído](conferencias/1950/malaquias/) | [Concluído](pendencias/ocr-malaquias-duas-edicoes.md) |
 | Mateus | [Concluído](conferencias/1950/mateus/) | [Concluído](pendencias/original-mateus-livro-ocr.md) |
 | Marcos | [Concluído](conferencias/1950/marcos/) | [Concluído](pendencias/original-marcos-livro-ocr.md) |
@@ -164,6 +174,33 @@ Todos os 73 livros têm ao menos parte do texto nas duas referências. A confer�
 - **Vulgata Clementina.** Gênesis tem os 50 capítulos, incluindo os 360 versículos dos capítulos 21–30. [Cotejo de Gênesis e diferenças de numeração](pendencias/vulgata-genesis-livro-cotejo.md)
 - **Douay-Rheims.** Os 27 livros do Novo Testamento têm texto nos 260 capítulos. Em Lucas 3–24, os 1.019 versículos foram cotejados com a revisão 14693728 do Wikisource. A revisão retirou rótulos de navegação do último versículo de Mateus, Marcos, João, Atos, 1 e 2 Coríntios, 1 e 2 Tessalonicenses, 1 e 2 Timóteo, Tiago, 1 e 2 Pedro, 1 a 3 João e Judas. [Índice de Lucas](../edicoes/douay-rheims/lucas/index.json) · [Lucas no Wikisource](https://en.wikisource.org/w/index.php?title=Bible_(Douay-Rheims,_Challoner)/Luke&oldid=14693728)
 - **Samuel em inglês.** Os arquivos publicados sob 1 e 2 Samuel contêm 1 e 2 Reis. As prévias locais de Samuel têm 31 e 24 capítulos, respectivamente, e já têm cartões de cotejo. [Conferir 1 Samuel](pendencias/douay-rheims-1-samuel-livro-cotejo.md) · [Conferir 2 Samuel](pendencias/douay-rheims-2-samuel-livro-cotejo.md)
+
+### Cotejo de 12 de dezembro de 2026
+
+A revisão de Neemias, Tobias, Eclesiastes e Amós abrangeu 48 capítulos e 1.071 versículos por edição de referência. Os títulos, as sequências, os sumários e a ausência de rodapés coincidem com as fontes. As cópias de revisão estão em `material/wikisource/`. Os JSONs publicados em inglês e latim foram preservados.
+
+| Livro | Versículos por edição | Douay-Rheims | Vulgata Clementina | Navegação no fim do inglês |
+| --- | ---: | --- | --- | --- |
+| Neemias 1–13 | 404 | [Nehemiah · 14693630](https://en.wikisource.org/w/index.php?oldid=14693630#Chapter_13) | [Liber II Esdrae · 146839](https://la.wikisource.org/w/index.php?oldid=146839) | [13,31](pendencias/douay-rheims-neemias-13-31-navegacao.md) |
+| Tobias 1–14 | 298 | [Tobit · 14693631](https://en.wikisource.org/w/index.php?oldid=14693631#Chapter_14) | [Liber Tobiae · 147268](https://la.wikisource.org/w/index.php?oldid=147268) | [14,17](pendencias/douay-rheims-tobias-14-17-navegacao.md) |
+| Eclesiastes 1–12 | 222 | [Ecclesiastes · 14693642](https://en.wikisource.org/w/index.php?oldid=14693642#Chapter_12) | [Liber Ecclesiastes · 146840](https://la.wikisource.org/w/index.php?oldid=146840) | [12,14](pendencias/douay-rheims-eclesiastes-12-14-navegacao.md) |
+| Amós 1–9 | 147 | [Amos · 14693691](https://en.wikisource.org/w/index.php?oldid=14693691#Chapter_9) | [Prophetia Amos · 146983](https://la.wikisource.org/w/index.php?oldid=146983) | [9,15](pendencias/douay-rheims-amos-9-15-navegacao.md) |
+
+Os quatro versículos finais em inglês incluem os títulos de navegação depois do último parágrafo. As âncoras estão corretas, mas os endereços de [Neemias](pendencias/douay-rheims-neemias-links.md) e [Tobias](pendencias/douay-rheims-tobias-links.md) passam por redirecionamentos. No latim, falta a abertura da lista entre [Neemias 7,7 e 7,8](pendencias/vulgata-neemias-7-7.md). Todos os demais textos coincidem com as extrações.
+
+Os 44 capítulos de Judite, Oseias e Zacarias somam 754 versículos na Douay-Rheims e 755 na Vulgata. O cotejo dos 88 arquivos com as revisões abaixo confirmou os sumários, a sequência dos versículos, o texto, as notas e os links de cada capítulo.
+
+| Livro | Douay-Rheims | Vulgata Clementina |
+| --- | --- | --- |
+| Judite 1–16 | [Judith · 14693634](https://en.wikisource.org/w/index.php?oldid=14693634) · 345 versículos | [Liber Judith · 147270](https://la.wikisource.org/w/index.php?oldid=147270) · 346 versículos |
+| Oseias 1–14 | [Hosea · 14693687](https://en.wikisource.org/w/index.php?oldid=14693687) · 198 versículos | [Prophetia Osee · 146981](https://la.wikisource.org/w/index.php?oldid=146981) · 198 versículos |
+| Zacarias 1–14 | [Zechariah · 14693707](https://en.wikisource.org/w/index.php?oldid=14693707) · 211 versículos | [Prophetia Zachariae · 146991](https://la.wikisource.org/w/index.php?oldid=146991) · 211 versículos |
+
+Em Judite 4, a ordem de Eliaquim para guardar as passagens das montanhas ocupa [um versículo em inglês, 4,5](../edicoes/douay-rheims/judite/4.json), e [dois em latim, 4,5–6](../edicoes/vulgata/judite/4.json). Os versículos 6–16 em inglês correspondem aos versículos 7–17 em latim. Cada edição conserva a numeração da fonte.
+
+O teste local dos três livros nas quatro edições verificou os 3.019 versículos na leitura individual e na comparação. Nos dois modos, as 383 chamadas impressas das edições portuguesas abriram os rodapés correspondentes e os 20 trechos entre colchetes abriram as fotografias da própria edição.
+
+Na Douay-Rheims, foram retirados os títulos de navegação “Old Testament” e “New Testament” após Jdt 16,31, Os 14,10 e Zc 14,21. Os 28 links de Oseias e Zacarias agora usam os títulos canônicos do Wikisource e preservam as âncoras dos capítulos.
 
 ### Cotejo de 11 de dezembro de 2026
 
