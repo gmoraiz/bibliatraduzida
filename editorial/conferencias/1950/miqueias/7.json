@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-09.pdf",
+      "paginas": [
+        73,
+        75
+      ],
+      "sha256": "5fee455fedb7b7347fff5c722cc331a21cd7a52aab459e8e982815674ce6e50c"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Ai de mim, porque estou feito"
+  },
+  "ultimo": {
+    "versiculo": 20,
+    "trecho": "nossos pais desde os dias antigos."
+  },
+  "recorte_sha256": "8e1eb3abdaebf0b3b9ce65cb2e3bfb9867660421ef535dc19fc730c48e0b173b",
+  "observacao": "Início junto ao fim de 6. 7:2 continua na p. 74. A nota 2 termina na p. 75.",
+  "ocr_sha256": "1afdf581ec5c3f0cc486a2e24e44ee304b79e0ecf83bde9542a6fe9a87ad46ed"
+}

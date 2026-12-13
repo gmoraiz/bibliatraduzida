@@ -4,13 +4,11 @@
   "versiculos": [
     {
       "n": 1,
-      "texto": "Mais vale o bom nome do que muitas riquezas: A amizade é mais estimável do que a prata e o ouro.",
-      "nota": "fn22_1"
+      "texto": "Mais vale o bom nome do que muitas riquezas: A amizade é mais estimável do que a prata e o ouro. <sup data-nota=\"fn22_1\">(1)</sup>"
     },
     {
       "n": 2,
-      "texto": "O rico e o pobre se encontraram: Dum e doutro é criador o Senhor.",
-      "nota": "fn22_2"
+      "texto": "O rico e o pobre se encontraram: Dum e doutro é criador o Senhor. <sup data-nota=\"fn22_2\">(2)</sup>"
     },
     {
       "n": 3,
@@ -18,8 +16,7 @@
     },
     {
       "n": 4,
-      "texto": "O fim da modéstia é o temor do Senhor, as riquezas, e a glória, e a vida.",
-      "nota": "fn22_3"
+      "texto": "O fim da modéstia é o temor do Senhor, as riquezas, e a glória, e a vida. <sup data-nota=\"fn22_3\">(3)</sup>"
     },
     {
       "n": 5,
@@ -27,8 +24,7 @@
     },
     {
       "n": 6,
-      "texto": "É provérbio: O homem segundo o caminho que tomou sendo mancebo, dêle se não apartará, ainda quando fôr velho.",
-      "nota": "fn22_4"
+      "texto": "E’ provérbio: O homem segundo o caminho que tomou sendo mancebo, dêle se não apartará, ainda quando fôr velho. <sup data-nota=\"fn22_4\">(4)</sup>"
     },
     {
       "n": 7,
@@ -36,13 +32,11 @@
     },
     {
       "n": 8,
-      "texto": "Aquêle que semeia a iniqüidade, segará males e será ferido pela vara da sua ira.",
-      "nota": "fn22_5"
+      "texto": "Aquêle que semeia a iniqüidade, segará males e será ferido pela vara da sua ira. <sup data-nota=\"fn22_5\">(5)</sup>"
     },
     {
       "n": 9,
-      "texto": "Aquêle que é propenso a fazer misericórdia, será abençoado porque deu dos seus pães ao pobre. Aquêle que faz presentes alcançará vitória e honra: Mas êle rouba a alma dos que os recebem.",
-      "nota": "fn22_6"
+      "texto": "Aquêle que é propenso a fazer misericórdia, será abençoado porque deu dos seus pães ao pobre. Aquêle que faz presentes alcançará vitória e honra: Mas êle rouba a alma dos que os recebem. <sup data-nota=\"fn22_6\">(6)</sup>"
     },
     {
       "n": 10,
@@ -94,8 +88,7 @@
     },
     {
       "n": 22,
-      "texto": "Não faças violência ao pobre, porque é pobre, nem oprimas em juízo ao que não tem nada:",
-      "nota": "fn22_7"
+      "texto": "Não faças violência ao pobre, porque é pobre, nem oprimas em juízo ao que não tem nada: <sup data-nota=\"fn22_7\">(7)</sup>"
     },
     {
       "n": 23,
@@ -107,7 +100,7 @@
     },
     {
       "n": 25,
-      "texto": "Por não suceder que aprendas as suas veredas, e dês à tua alma algum motivo de cair."
+      "texto": "Por não suceder que aprendas as suas veredas. e dês à tua alma algum motivo de cair."
     },
     {
       "n": 26,
@@ -115,60 +108,57 @@
     },
     {
       "n": 27,
-      "texto": "Porque se tu não tens com que pagar, que razão há para que alguém te tire a coberta da tua cama?",
-      "nota": "fn22_8"
+      "texto": "Porque se tu não tens com que pagar, que razão há para que alguém te tire a coberta da tua cama? <sup data-nota=\"fn22_8\">(8)</sup>"
     },
     {
       "n": 28,
-      "texto": "Não passes além dos antigos limites, que puseram teus pais.",
-      "nota": "fn22_9"
+      "texto": "Não passes além dos antigos limites, que puseram teus pais. <sup data-nota=\"fn22_9\">(9)</sup>"
     },
     {
       "n": 29,
-      "texto": "Viste a um homem, que faz as suas obras com velocidade? Êste terá cabimento com os reis, e não ficará no andar da plebe.",
-      "nota": "fn22_10"
+      "texto": "Viste a um homem, que faz as suas obras com velocidade? Êste terá cabimento com os reis, e não ficará no andar da plebe. <sup data-nota=\"fn22_10\">(10)</sup>"
     }
   ],
   "notas": {
     "fn22_1": {
-      "rotulo": "A AMIZADE",
-      "texto": "A letra se traduzirá: a boa graça, isto é, a boa aceitação, o ser aceito e agradável a Deus e aos homens, como explica Menochio."
+      "rotulo": "(1) A AMIZADE",
+      "texto": "À letra se traduzirá: a boa graça, isto é, a boa aceitação, o ser aceito e agradável a Deus e aos homens, como explica Menochio."
     },
     "fn22_2": {
-      "rotulo": "O RICO",
-      "texto": "Ou o sentido é, que os ricos e os pobres, em razão de criaturas destinadas para o mesmo fim, são iguais diante de Deus, que só atende à sua virtude e ao amor com que o servem, ou que todos dependem mutuamente uns dos outros, o rico do préstimo do pobre e o pobre do socorro e amparo do rico. –Pereira."
+      "rotulo": "(2) O RICO",
+      "texto": "Ou o sentido é, que os ricos e os pobres, em razão de criaturas destinadas para o mesmo fim, são iguais diante de Deus, que só atende à sua virtude e ao amor com que o servem, ou que todos dependem mùtuamente uns dos outros, o rico do préstimo do pobre e o pobre do socorro e amparo do rico. — Pereira."
     },
     "fn22_3": {
-      "rotulo": "O FIM DA MODÉSTIA",
-      "texto": "Isto é, o fruto, ou perfeição do justo comedimento e da humildade interior do espírito. –Pereira."
+      "rotulo": "(3) O FIM DA MODÉSTIA",
+      "texto": "Isto é, o fruto, ou perfeição do justo comedimento e da humildade interior do espírito. — Pereira."
     },
     "fn22_4": {
-      "rotulo": "É PROVÉRBIO",
-      "texto": "Como nem no hebreu, nem nos Setenta, nem no caldeu se lêem estas palavras: É provável, adverte Calmet, que S. Jerônimo entende devê-las acrescentar aqui; para que os leitores tomassem melhor o pêso a esta máxima importantíssima da educação."
+      "rotulo": "(4) É PROVÉRBIO",
+      "texto": "Como nem no hebreu, nem nos Setenta, nem no caldeu se lêem estas palavras: E’ provável, adverte Calmet, que S. Jerônimo entende devê-las acrescentar aqui, para que os leitores tomassem melhor o pêso a esta máxima importantíssima da educação."
     },
     "fn22_5": {
-      "rotulo": "E SERÁ FERIDO",
-      "texto": "Ou à letra: “e será acabado”, isto é, consumido, perdido, arruinado. –Pereira."
+      "rotulo": "(5) E SERÁ FERIDO",
+      "texto": "Ou à letra: “e será acabado”, isto é, consumido, perdido, arruinado. — Pereira."
     },
     "fn22_6": {
-      "rotulo": "AQUÊLE QUE FAZ PRESENTES",
-      "texto": "Êste versículo não se acha no hebreu, nem em S. Jerônimo, e falta também em várias edições latinas; mas trazem-no os Setenta. –Calmet."
+      "rotulo": "(6) AQUÊLE QUE FAZ PRESENTES",
+      "texto": "Êste versículo não se acha no hebreu, nem em S. Jerônimo, e falta também em várias edições latinas; mas trazem-no os Setenta. — Calmet."
     },
     "fn22_7": {
-      "rotulo": "NEM OPRIMAS EM JUÍZO",
-      "texto": "Ainda que o texto latino diz: neque conteras egenum in porta, todos expõem aquêle in porta pelo juízo; porque é notório por outros muitos lugares da Escritura, e ainda dos Provérbios, que os tribunais, em que se julgavam as causas, eram antigamente às portas da cidade. E assim leremos no capítulo 31, verso 23: Nobilis in portis vir ejus: o que todos traduzem justamente assim: “Seu marido será ilustre nas assembléias dos juízes”. –Pereira."
+      "rotulo": "(7) NEM OPRIMAS EM JUÍZO",
+      "texto": "Ainda que o texto latino diz: neque conteras egenum in porta, todos expõem aquêle in porta pelo juízo; porque é notório por outros muitos lugares da Escritura, e ainda dos Provérbios, que os tribunais, em que se julgavam as causas, eram antigamente às portas da cidade. E assim leremos no capítulo 31, verso 23: Nobilis in portis vir ejus: o que todos traduzem justamente assim: “Seu marido será ilustre nas assembléias dos juízes”. — Pereira."
     },
     "fn22_8": {
-      "rotulo": "QUE RAZÃO HÁ",
-      "texto": "Por que motivo te metes no apêrto de que, pedindo-te o credor o dinheiro, te vejas obrigado, por lhe não poderes satisfazer, a consentir que te faça apreensão no mesmo cobertor da tua cama? –Menochio."
+      "rotulo": "(8) QUE RAZÃO HÁ",
+      "texto": "Por que motivo te metes no apêrto de que, pedindo-te o credor o dinheiro, te vejas obrigado, por lhe não poderes satisfazer, a consentir que te faça apreensão no mesmo cobertor da tua cama? — Menochio."
     },
     "fn22_9": {
-      "rotulo": "NÃO PASSES",
-      "texto": "Proíbe-se aqui o apropriar-se qualquer de alguma parte da herdade ou campo alheio, com a mudança dos marcos, o que é contra a lei do Dt 19, 14, ou também o querer inovar máximas diferentes daquelas que se bebem no Depósito da Fé, e na constante tradição, ditame que impugna o preceito do Apóstolo a Timóteo na Epístola, 1, c. 6, v. 20. –Pereira."
+      "rotulo": "(9) NÃO PASSES",
+      "texto": "Proíbe-se aqui o apropriar-se qualquer de alguma parte da herdade ou campo alheio, com a mudança dos marcos, o que é contra a lei do Dt 19, 14, ou também o querer inovar máximas diferentes daquelas que se bebem no Depósito da Fé, e na constante tradição, ditame que impugna o preceito do Apóstolo a Timóteo na Epístola, 1, c. 6, v. 20. — Pereira."
     },
     "fn22_10": {
-      "rotulo": "QUE FAZ AS SUAS OBRAS COM VELOCIDADE?",
-      "texto": "À letra se traduzirá: “Viste um homem veloz (isto é, pontual, ativo, pronto) na sua obra? Diante dos reis se levantará firme e não estará diante dos de baixa estofa. –Pereira."
+      "rotulo": "(10) QUE FAZ AS SUAS OBRAS COM VELOCIDADE?",
+      "texto": "À letra se traduzirá: “Viste um homem veloz (isto é, pontual, ativo, pronto) na sua obra? Diante dos reis se levantará firme e não estará diante dos de baixa estofa. — Pereira."
     }
   }
 }

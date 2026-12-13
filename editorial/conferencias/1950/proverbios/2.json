@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-05.pdf",
+      "paginas": [
+        388,
+        390
+      ],
+      "sha256": "44d5189a26a2f5236151235dbb0274f9b979e2c53841f489cfabb5d828ec2d21"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Meu filho, se tu receberes"
+  },
+  "ultimo": {
+    "versiculo": 22,
+    "trecho": "serão dela exterminados."
+  },
+  "observacao": "A p. 388 inclui 1:28–33. A p. 391 já começa com o capítulo 3.",
+  "recorte_sha256": "fd0993c6eec2e591de9997b45a9bc634c5d12a1eea064043e3636985e0c4c118",
+  "ocr_sha256": "bca410230a4d5ca6ffa9888dcea742ea50054aede7c4ea3d4cdef4662fe705f1"
+}

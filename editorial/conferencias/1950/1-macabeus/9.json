@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-09.pdf",
+      "paginas": [
+        232,
+        240
+      ],
+      "sha256": "5fee455fedb7b7347fff5c722cc331a21cd7a52aab459e8e982815674ce6e50c"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Entretanto Demétrio, assim que ouviu"
+  },
+  "ultimo": {
+    "versiculo": 73,
+    "trecho": "os ímpios do meio de Israel."
+  },
+  "recorte_sha256": "25c45853dd288effeac2ae15956213fd06df424af443ae8edca8a40f1e68abbc",
+  "observacao": "Páginas compartilhadas com 8 e 10. O v. 69 termina na p. 240.",
+  "ocr_sha256": "2a0bfd161d7114216dd0a76de55bbf788af0b9549406d488a8b60947733b3a2b"
+}

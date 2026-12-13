@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-08.pdf",
+      "paginas": [
+        358,
+        360
+      ],
+      "sha256": "18eb0e5c21905f369d22bc362f5671ab1705c19cdd4ecf91a91392cf16d757d2"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Quando eu queria curar a Israel"
+  },
+  "ultimo": {
+    "versiculo": 16,
+    "trecho": "objeto de mofa na terra do Egito. (3)"
+  },
+  "recorte_sha256": "ccfb8648c0e22390b05d88a0f4a733e972c1a28f6fdf25a1cbee27523fa156ba",
+  "observacao": "V. 16 e nota (3) terminam na página que abre o capítulo 8.",
+  "ocr_sha256": "10f5be86ba4ee2d052f288862d66caaef860186d8a949d01173cb08dbca32fd0"
+}

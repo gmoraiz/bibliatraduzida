@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-04.pdf",
+      "paginas": [
+        205,
+        207
+      ],
+      "sha256": "fad53e8049c9eedc2303199892c89996149946e6054e68efa096b4c8ce62bd94"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Tobias da tribo"
+  },
+  "ultimo": {
+    "versiculo": 25,
+    "trecho": "lhe foi restituída."
+  },
+  "recorte_sha256": "e1f46b20c33201cbc9983473183a9499bc0f532b047f9c90e8fc4878e8a80cf4",
+  "observacao": "Nota (1) continua na p. 207. Introdução nas pp. 201–204.",
+  "ocr_sha256": "988b9f17e84387a44b2703f6a850e310dfbc15a067a6a9262719d17460d5a80c"
+}

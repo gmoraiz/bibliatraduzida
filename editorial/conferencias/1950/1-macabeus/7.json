@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-09.pdf",
+      "paginas": [
+        221,
+        226
+      ],
+      "sha256": "5fee455fedb7b7347fff5c722cc331a21cd7a52aab459e8e982815674ce6e50c"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "No ano cento e cinqüenta e um"
+  },
+  "ultimo": {
+    "versiculo": 50,
+    "trecho": "por uns poucos de dia."
+  },
+  "recorte_sha256": "c1b1f734d0d57617fcdc7e8d293db6ae3f1af631990e3cb335ce026f195480c3",
+  "observacao": "A p. 221 traz também o fim de 6. A nota (8) termina na p. 226. As fotografias documentam as perdas em 1 Mc 7,1, nota (1) «SE[L]EUCO» (p. 221), 1 Mc 7,1, nota (1) «s[or]te» (p. 221), 1 Mc 7,21 «p[r]incipado» (p. 224), 1 Mc 7,26 «sen[h]ores» (p. 224), 1 Mc 7,29 «saudar[a]m» (p. 224). As restituições são conjecturais. A nota (1) traz «Elibapator», a (3) «que sim: na de linhagem sacerdotal». O v. 50 termina em «dia».",
+  "ocr_sha256": "de8fe5060f771502904302c527a56a41c335090b39095a80924c8943c556eb33"
+}

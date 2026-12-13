@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-04.pdf",
+      "paginas": [
+        245,
+        246
+      ],
+      "sha256": "fad53e8049c9eedc2303199892c89996149946e6054e68efa096b4c8ce62bd94"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Então os reis"
+  },
+  "ultimo": {
+    "versiculo": 15,
+    "trecho": "tôdas as tropas do seu exército."
+  },
+  "recorte_sha256": "6999b23c140fabfcb9eb3c76f457744c28fc620f3962026b3e98d1836d92325d",
+  "observacao": "P. 246 compartilhada com 4, ao qual pertence o rodapé.",
+  "ocr_sha256": "d030bc6fe2479e05815e93a83a67f70bf3d426a4fc5fd6435a4e61579a42bd31"
+}

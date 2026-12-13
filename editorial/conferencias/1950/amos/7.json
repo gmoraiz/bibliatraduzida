@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-09.pdf",
+      "paginas": [
+        35,
+        38
+      ],
+      "sha256": "5fee455fedb7b7347fff5c722cc331a21cd7a52aab459e8e982815674ce6e50c"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Isto me mostrou o Senhor Deus"
+  },
+  "ultimo": {
+    "versiculo": 17,
+    "trecho": "cativo fora do seu país."
+  },
+  "recorte_sha256": "df956c997663df47abf4d59e13a44f2e11da605397b47ae7631f101da8ad1bcb",
+  "observacao": "Páginas 35 e 38 compartilhadas. O v. 1 termina na p. 36.",
+  "ocr_sha256": "fea2d78972ba0d416f725f0f5f11e6195634435bc57a44ec71442ccf44d71f5c"
+}

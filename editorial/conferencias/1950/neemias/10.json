@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-04.pdf",
+      "paginas": [
+        185,
+        188
+      ],
+      "sha256": "fad53e8049c9eedc2303199892c89996149946e6054e68efa096b4c8ce62bd94"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Os que assinaram foram Neemias"
+  },
+  "ultimo": {
+    "versiculo": 39,
+    "trecho": "não deixaremos a casa do nosso Deus."
+  },
+  "recorte_sha256": "9cca81b930a41a71c42d0f5d435e497dfcd96d3d3d943de3b02f77cc6c8f184e",
+  "observacao": "A página 185 inclui também texto do capítulo 9. A página 188 inclui também texto do capítulo 11.",
+  "ocr_sha256": "55e1710750ec6543d24ea96fadc59afcfc55f2824ffbf129de8f8b5fd7808280"
+}

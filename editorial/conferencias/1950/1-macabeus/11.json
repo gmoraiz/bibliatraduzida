@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-09.pdf",
+      "paginas": [
+        251,
+        259
+      ],
+      "sha256": "5fee455fedb7b7347fff5c722cc331a21cd7a52aab459e8e982815674ce6e50c"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Passado isto, o rei do Egito"
+  },
+  "ultimo": {
+    "versiculo": 74,
+    "trecho": "Jônatas se recolheu a Jerusalém."
+  },
+  "recorte_sha256": "1d3a857442ce8a516855721b46e0bfe5c8f2708c0bec6687334db00884400438",
+  "observacao": "A p. 251 começa pelo final de 10,89.",
+  "ocr_sha256": "7d79671882547e5741d1d334fc4ec903c638f0fed1fadcbb5fd260a316e25851"
+}

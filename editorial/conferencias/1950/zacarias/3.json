@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-09.pdf",
+      "paginas": [
+        129,
+        130
+      ],
+      "sha256": "5fee455fedb7b7347fff5c722cc331a21cd7a52aab459e8e982815674ce6e50c"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Depois me mostrou o Senhor"
+  },
+  "ultimo": {
+    "versiculo": 10,
+    "trecho": "debaixo da sua figueira. (5)"
+  },
+  "recorte_sha256": "e9cfd3bd28c1a49ec8fef9baef9f08fae5b0184a0352c58588584d7d6599b580",
+  "observacao": "Os vv. 1–6 ficam na p. 129 e 7–10 na 130. O capítulo 4 começa na p. 131.",
+  "ocr_sha256": "699f0cea5f65ebf9810c6c1187b1553e44bda93d3c68854b85c5d0e993356b14"
+}

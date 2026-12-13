@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-04.pdf",
+      "paginas": [
+        271,
+        274
+      ],
+      "sha256": "fad53e8049c9eedc2303199892c89996149946e6054e68efa096b4c8ce62bd94"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Mas tanto se fêz tarde"
+  },
+  "ultimo": {
+    "versiculo": 31,
+    "trecho": "em ti glorificado."
+  },
+  "recorte_sha256": "b74938666f9021e02abed198ba0948dad14abb250adcb5792dd78ed11f85a978",
+  "observacao": "P. 271 compartilhada com 12. O v. 23 continua na p. 274.",
+  "ocr_sha256": "7c0ff0229eca1dda40d79a6aa336db46eae599e113d87104b6e4b47752556fe8"
+}

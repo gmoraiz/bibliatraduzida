@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-04.pdf",
+      "paginas": [
+        196,
+        199
+      ],
+      "sha256": "fad53e8049c9eedc2303199892c89996149946e6054e68efa096b4c8ce62bd94"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Naquele dia leu-se no volume de Moisés"
+  },
+  "ultimo": {
+    "versiculo": 31,
+    "trecho": "de misericórdia. Amém. (7)"
+  },
+  "recorte_sha256": "81388f09be5ed2deb8eebcc08577d9e1bdac53809be966869a3761da691de1cc",
+  "observacao": "Sem páginas compartilhadas com outro capítulo.",
+  "ocr_sha256": "66e37c085bd3863fe9e1ab0d884f0b1ea88cef65b53ca918a2270d39dd8b47b2"
+}

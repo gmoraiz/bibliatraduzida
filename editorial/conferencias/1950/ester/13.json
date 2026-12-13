@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-04.pdf",
+      "paginas": [
+        318,
+        320
+      ],
+      "sha256": "fad53e8049c9eedc2303199892c89996149946e6054e68efa096b4c8ce62bd94"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "O mui grande rei"
+  },
+  "ultimo": {
+    "versiculo": 18,
+    "trecho": "inevitável os ameaçava."
+  },
+  "recorte_sha256": "76ed1d69fee643618de4afeb7e9cb38aa516588def747e92c45656f743159e4a",
+  "observacao": "P. 318 começa com a continuação do texto de transição de 12. Intervenção após 7. P. 320 compartilhada com 14.",
+  "ocr_sha256": "418991272cec054ff64d02522a83f3dadf56de38c3fbe5ec187b8222e4588958"
+}

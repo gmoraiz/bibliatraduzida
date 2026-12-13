@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-04.pdf",
+      "paginas": [
+        226,
+        228
+      ],
+      "sha256": "fad53e8049c9eedc2303199892c89996149946e6054e68efa096b4c8ce62bd94"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Quando porém o moço"
+  },
+  "ultimo": {
+    "versiculo": 13,
+    "trecho": "se comportasse irrepreensível."
+  },
+  "recorte_sha256": "980dd2349a51486cc834276379d9b074b14687794b65740affec24fd10d29c4a",
+  "observacao": "Pp. 226 e 228 compartilhadas com 9 e 11. V. 13 termina na p. 228.",
+  "ocr_sha256": "9189ea21cb688e15fddcd0d2d517829a430120328835ed7e97c877ff9744f678"
+}

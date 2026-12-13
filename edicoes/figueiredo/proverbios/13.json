@@ -4,12 +4,11 @@
   "versiculos": [
     {
       "n": 1,
-      "texto": "O filho sábio é a doutrina do pai: O que porém é mofador, não ouve quando é arguido.",
-      "nota": "fn13_1"
+      "texto": "O filho sábio é a doutrina do pai: O que porém é mofador, não ouve quando é argüido. <sup data-nota=\"fn13_1\">(1)</sup>"
     },
     {
       "n": 2,
-      "texto": "O homem será farto de bens pelo fruto da sua bôca: Mas a alma dos prevaricadores é cheia de iniquidade."
+      "texto": "O homem será farto de bens pelo fruto na sua bôca: Mas a alma dos prevaricadores é cheia de iniqüidade."
     },
     {
       "n": 3,
@@ -17,13 +16,11 @@
     },
     {
       "n": 4,
-      "texto": "O preguiçoso quer e não quer: Mas a alma dos que trabalham engordará.",
-      "nota": "fn13_2"
+      "texto": "O preguiçoso quer e não quer: Mas a alma dos que trabalham engordará. <sup data-nota=\"fn13_2\">(2)</sup>"
     },
     {
       "n": 5,
-      "texto": "O justo detestará a palavra mentirosa: Mas o ímpio confunde e será confundido.",
-      "nota": "fn13_3"
+      "texto": "O justo detestará a palavra mentirosa: Mas o ímpio confunde e será confundido. <sup data-nota=\"fn13_3\">(3)</sup>"
     },
     {
       "n": 6,
@@ -35,8 +32,7 @@
     },
     {
       "n": 8,
-      "texto": "O resgate da vida do homem são as suas riquezas, mas o que é pobre não suporta a increpação.",
-      "nota": "fn13_4"
+      "texto": "O resgate da vida do homem são as suas riquezas, mas o que é pobre não suporta a increpação. <sup data-nota=\"fn13_4\">(4)</sup>"
     },
     {
       "n": 9,
@@ -48,8 +44,7 @@
     },
     {
       "n": 11,
-      "texto": "Os bens que se ajuntam muito depressa, diminuir-se-ão: mas os que se colhem à mão pouco a pouco, multiplicar-se-ão.",
-      "nota": "fn13_5"
+      "texto": "Os bens que se ajuntam muito depressa, diminuir-se-ão: mas os que se colhem à mão pouco a pouco, multiplicar-se-ão. <sup data-nota=\"fn13_5\">(5)</sup>"
     },
     {
       "n": 12,
@@ -57,18 +52,15 @@
     },
     {
       "n": 13,
-      "texto": "Aquêle que detrai de alguma coisa, por si mesmo se obriga para o futuro: Mas o que teme o preceito, andará em paz. As almas dolosas erram nos pecados: Mas os justos são compassivos, e usam de misericórdia.",
-      "nota": "fn13_6"
+      "texto": "Aquêle que detrai de alguma coisa, por si mesmo se obriga para o futuro: Mas o que teme o preceito, andará em paz. <sup data-nota=\"fn13_6\">(6)</sup> As almas dolosas erram nos pecados: Mas os justos são compassivos, e usam de misericórdia. <sup data-nota=\"fn13_7\">(7)</sup>"
     },
     {
       "n": 14,
-      "texto": "A lei do sábio é uma fonte de vida, para evitar a ruína da morte.",
-      "nota": "fn13_7"
+      "texto": "A lei do sábio é uma fonte de vida, para evitar a ruína da morte. <sup data-nota=\"fn13_8\">(8)</sup>"
     },
     {
       "n": 15,
-      "texto": "A boa doutrina dará graça: No caminho dos desprezadores há voragem.",
-      "nota": "fn13_8"
+      "texto": "A boa doutrina dará graça: No caminho dos desprezadores há voragem. <sup data-nota=\"fn13_9\">(9)</sup>"
     },
     {
       "n": 16,
@@ -76,8 +68,7 @@
     },
     {
       "n": 17,
-      "texto": "O mensageiro do ímpio cairá no mal: Mas o embaixador fiel é saúde.",
-      "nota": "fn13_9"
+      "texto": "O mensageiro do ímpio cairá no mal: Mas o embaixador fiel é saúde. <sup data-nota=\"fn13_10\">(10)</sup>"
     },
     {
       "n": 18,
@@ -97,13 +88,11 @@
     },
     {
       "n": 22,
-      "texto": "O homem virtuoso deixa por herdeiros a seus filhos e seus netos: E os bens do pecador estão reservados para o justo.",
-      "nota": "fn13_10"
+      "texto": "O homem virtuoso deixa por herdeiros a seus filhos e seus netos: E os bens do pecador estão reservados para o justo: <sup data-nota=\"fn13_11\">(11)</sup>"
     },
     {
       "n": 23,
-      "texto": "Nos campos que se herdam dos pais, nascem abundantes frutos: E êstes vêm a ajuntar-se para outros por falta de juízo.",
-      "nota": "fn13_11"
+      "texto": "Nos campos que se herdam dos pais, nascem abundantes frutos: E êstes vêm a ajuntar-se para outros por falta de juízo. <sup data-nota=\"fn13_12\">(12)</sup>"
     },
     {
       "n": 24,
@@ -111,57 +100,60 @@
     },
     {
       "n": 25,
-      "texto": "O justo come, e enche a sua alma: Mas o ventre dos ímpios é insaciável.",
-      "nota": "fn13_12"
+      "texto": "O justo come, e enche a sua alma: Mas o ventre dos ímpios é insaciável. <sup data-nota=\"fn13_13\">(13)</sup>"
     }
   ],
   "notas": {
     "fn13_1": {
-      "rotulo": "O FILHO SÁBIO É A DOUTRINA DO PAI",
+      "rotulo": "(1) O FILHO SÁBIO É A DOUTRINA DO PAI",
       "texto": "Isto é, reluz nêle a doutrina do pai por quem foi educado. In eo relucet doctrina et institutio patris. — Menochio."
     },
     "fn13_2": {
-      "rotulo": "O PREGUIÇOSO QUER E NÃO QUER",
+      "rotulo": "(2) O PREGUIÇOSO QUER E NÃO QUER",
       "texto": "Muda continuamente de propósito, acovardado pelo trabalho, que se lhe representa penoso, e procrastinando outrossim nos seus bons desejos, nunca, ou raras vêzes chega a pô-los por obra."
     },
     "fn13_3": {
-      "rotulo": "MAS O ÍMPIO CONFUNDE",
-      "texto": "Confunde-se, envergonha-se e desacredita-se a si mesmo, e será igualmente confundido e envergonhado pelos que chegam a podê-lo arguir de mentiroso."
+      "rotulo": "(3) MAS O ÍMPIO CONFUNDE",
+      "texto": "Confunde-se, envergonha-se e desacredita-se a si mesmo, e será igualmente confundido e envergonhado pelos que chegam a podê-lo argüir de mentiroso."
     },
     "fn13_4": {
-      "rotulo": "MAS O QUE É POBRE",
-      "texto": "Não podendo remir o pobre a sua vexação por falta de posses, a tudo e a todos cede no centro da sua desgraça; o que não acontece de ordinário às pessoas abastadas, que até da enfermidade e da morte se podem livrar por meio de mui caros e subidos medicamentos. O hebreu lê: E o pobre não ouve a ameaça e neste sentido quer dizer, que a sua mesma pobreza o defende e põe longe dos perigos e reveses, que sobrevêm aos opulentos."
+      "rotulo": "(4) MAS O QUE É POBRE",
+      "texto": "Não podendo remir o pobre a sua vexação por falta de posses, a tudo e a todos cede no centro da sua desgraça; o que não acontece de ordinário às pessoas abastadas, que até da enfermidade e da morte se podem livrar por meio de múi caros e subidos medicamentos. O hebreu lê: E o pobre não ouve a ameaça e neste sentido quer dizer, que a sua mesma pobreza o defende e põe longe dos perigos e revezes, que sobrevêm aos opulentos."
     },
     "fn13_5": {
-      "rotulo": "OS BENS QUE SE AJUNTAM MUITO DEPRESSA",
+      "rotulo": "(5) OS BENS QUE SE AJUNTAM MUITO DEPRESSA",
       "texto": "Trata-se aqui da riqueza bem ou mal adquirida. — Pereira."
     },
     "fn13_6": {
-      "rotulo": "AQUÊLE QUE DETRAI DE ALGUMA COISA",
+      "rotulo": "(6) AQUÊLE QUE DETRAI DE ALGUMA COISA",
       "texto": "O hebreu lê: O que despreza a palavra de Deus, andará em perdição, etc. Daqui se colhe o sentido da Vulgata, que é ficar o desprezador da lei sujeito à pena, que ela prescreve contra os seus transgressores. — Pereira."
     },
     "fn13_7": {
-      "rotulo": "A RUÍNA DA MORTE",
-      "texto": "Ou como se lê no hebreu, os laços da morte, isto é, o pecado e suas ocasiões."
+      "rotulo": "(7) AS ALMAS DOLOSAS",
+      "texto": "Êste versículo não vem no hebreu, nem em S. Jerônimo, nem em muitas edições latinas, nem em vários exemplares gregos. Os que os trazem, gregos e latinos, trazem-no depois dos versículos 9 ou 12. — Calmet."
     },
     "fn13_8": {
-      "rotulo": "NO CAMINHO DOS DESPREZADORES HÁ VORAGEM",
-      "texto": "Os que desprezam a sólida e santa doutrina são bem como um tragadouro e abismo de perdição. No hebreu se lê: \"O bom entendimento conciliará graça; mas o caminho dos prevaricadores é duro\". — Pereira."
+      "rotulo": "(8) A RUÍNA DA MORTE",
+      "texto": "Ou como se lê no hebreu, os laços da morte, isto é, o pecado e suas ocasiões."
     },
     "fn13_9": {
-      "rotulo": "O MENSAGEIRO DO ÍMPIO CAIRÁ NO MAL",
-      "texto": "A lição dos Setenta é: \"Um rei temerário cairá em males; mas um enviado sábio o livrará\". Um embaixador de circunspecção e prudência é a saúde e conservação dos povos, porque dirige tudo ao maior bem do estado e à justiça dos seus interêsses."
+      "rotulo": "(9) NO CAMINHO DOS DESPREZADORES HÁ VORAGEM",
+      "texto": "Os que desprezam a sólida e santa doutrina são bem como um tragadouro e abismo de perdição. No hebreu se lê: “O bom entendimento conciliará graça; mas o caminho dos prevaricadores é duro”. — Pereira."
     },
     "fn13_10": {
-      "rotulo": "OS BENS DO PECADOR ESTÃO RESERVADOS PARA O JUSTO",
-      "texto": "Confira-se o Evangelho de S. Mateus no capítulo 25, v. 28."
+      "rotulo": "(10) O MENSAGEIRO DO ÍMPIO CAIRÁ NO MAL",
+      "texto": "A lição dos Setenta é: “Um rei temerário cairá em males; mas um enviado sábio o livrará. Um embaixador de circunspecção e prudência é a saúde e conservação dos povos, porque dirige tudo ao maior bem do estado e à justiça dos seus interêsses."
     },
     "fn13_11": {
-      "rotulo": "ÊSTES VÊM A AJUNTAR-SE PARA OUTROS",
-      "texto": "A Vulgata diz aqui: et alis congregantur absque judicio. O que Sacy verte: os outros se ajuntam sem juízo. Para outros, quer dizer para os estranhos. O sentido é êste: Os que herdam bens de seus pais e não têm juízo para manter a sua posse perdem essa herança, que vai reverter em favor de estranhos."
+      "rotulo": "(11) E OS BENS DO PECADOR ESTÃO RESERVADOS PARA O JUSTO",
+      "texto": "Confira-se o Evangelho de S. Mateus no capítulo 25, v. 28."
     },
     "fn13_12": {
-      "rotulo": "O JUSTO COME",
+      "rotulo": "(12) E ÊSTES VÊM A AJUNTAR-SE PARA OUTROS",
+      "texto": "A Vulgata diz aqui: et alis congregantur absque judicio. O que Sacy verte: os outros se ajuntam sem juízo. Para outros, quer dizer para os estranhos. O sentido é êste: Os que herdam bens de seus pais e não têm juízo para manter a sua posse perdem essa herança, que vai reverter em favor de estranhos."
+    },
+    "fn13_13": {
+      "rotulo": "(13) O JUSTO COME",
       "texto": "O justo de tudo tira proveito para se adiantar no caminho da virtude; mas o ímpio, como se acha destituído do verdadeiro alimento da alma, que é a caridade, não o podendo saciar os bens temporais a que aspira, sempre está com fome, segundo a expressão do texto hebreu. — Pereira."
     }
   }

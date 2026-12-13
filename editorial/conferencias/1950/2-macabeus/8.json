@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-09.pdf",
+      "paginas": [
+        327,
+        332
+      ],
+      "sha256": "5fee455fedb7b7347fff5c722cc331a21cd7a52aab459e8e982815674ce6e50c"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Por êste meio tempo Judas Macabeu"
+  },
+  "ultimo": {
+    "versiculo": 36,
+    "trecho": "as leis que êle lhes tinha dado."
+  },
+  "recorte_sha256": "216b59b6a8b091135dfbc17a6da205f74754e4e6217c3161bb4520e956374db5",
+  "observacao": "Começa após 7,42. A nota (6) termina na p. 331.",
+  "ocr_sha256": "3a432e715d87db1ce8bcd714596f818693ec55563708926765abb2a5c4feba88"
+}

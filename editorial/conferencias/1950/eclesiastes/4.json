@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-06.pdf",
+      "paginas": [
+        61,
+        62
+      ],
+      "sha256": "addd7af5bd175a522cceb9108079c389b561a0ae4d7f024a30174e1556179486"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Eu me voltei para outras coisas"
+  },
+  "ultimo": {
+    "versiculo": 17,
+    "trecho": "que não conhecem o mal que fazem."
+  },
+  "recorte_sha256": "4e673f995a9c40d63a5adc4a45a08869f7e998aa22b66a5d98afa168db99bf82",
+  "observacao": "Ambas as páginas exclusivas. Notas (1) e (2) na p. 61.",
+  "ocr_sha256": "4aa5e7f271ec02a89e3782b9a36e545e245611f22f601d72382f3c6767c26556"
+}

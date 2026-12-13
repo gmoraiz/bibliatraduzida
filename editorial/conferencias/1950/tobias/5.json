@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-04.pdf",
+      "paginas": [
+        215,
+        217
+      ],
+      "sha256": "fad53e8049c9eedc2303199892c89996149946e6054e68efa096b4c8ce62bd94"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Então respondeu Tobias"
+  },
+  "ultimo": {
+    "versiculo": 28,
+    "trecho": "e calou-se."
+  },
+  "recorte_sha256": "16b6a1dea31a4a74d18ae695a8753c258c037d3077a364241511979886d358cf",
+  "observacao": "Pp. 215 e 217 compartilhadas com 4 e 6.",
+  "ocr_sha256": "06e2215f3123697a247cb6df344e00b65510e3756122b17c139597a54b91818a"
+}

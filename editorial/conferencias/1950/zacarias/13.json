@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-09.pdf",
+      "paginas": [
+        154,
+        155
+      ],
+      "sha256": "5fee455fedb7b7347fff5c722cc331a21cd7a52aab459e8e982815674ce6e50c"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Naquele dia haverá uma fonte"
+  },
+  "ultimo": {
+    "versiculo": 9,
+    "trecho": "Tu és o Senhor meu Deus."
+  },
+  "recorte_sha256": "5abb896538dc81908919b9f7884d9c8063907553c84132e08f25ce55fbaa0829",
+  "observacao": "Os vv. 7–9 precedem o capítulo 14 na p. 155. O primeiro rodapé da página pertence a 13,7.",
+  "ocr_sha256": "6eeb1dffaa04b6d40e87dbc02fa0b7a9f4c646c227557b54cd4ed6ad9fefe4ee"
+}

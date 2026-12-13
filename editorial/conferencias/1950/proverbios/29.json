@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-06.pdf",
+      "paginas": [
+        39,
+        42
+      ],
+      "sha256": "addd7af5bd175a522cceb9108079c389b561a0ae4d7f024a30174e1556179486"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Sôbre aquêle homem"
+  },
+  "ultimo": {
+    "versiculo": 27,
+    "trecho": "isento da perdição. (6)"
+  },
+  "observacao": "A p. 39 traz o fim de 28. A p. 42 completa 29:27 com uma frase e a nota (6), antes das notas de 30.",
+  "recorte_sha256": "c4742f66dbfa0ea3ef9cb8661de0cd4a646ed37f680937bc00b6cba6870b0416",
+  "ocr_sha256": "9c7ef766272d74ceb0755f6e030dabfb67a5366bf24262e3237e5fb55e108c8a"
+}

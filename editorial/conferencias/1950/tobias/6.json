@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-04.pdf",
+      "paginas": [
+        217,
+        220
+      ],
+      "sha256": "fad53e8049c9eedc2303199892c89996149946e6054e68efa096b4c8ce62bd94"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Partiu pois Tobias"
+  },
+  "ultimo": {
+    "versiculo": 22,
+    "trecho": "à descendência de Abraão."
+  },
+  "recorte_sha256": "927cdf2db05d8b99bffae1e78c46b6746d07667fc96b69fc1a089fa2acf66135",
+  "observacao": "Pp. 217 e 220 compartilhadas com 5 e 7. Notas (1) e (3) prosseguem nas pp. 218 e 219.",
+  "ocr_sha256": "4420569618ff5f545db54dacb54da65c356a0fe01c156bfecf1d9cd41096c2c8"
+}

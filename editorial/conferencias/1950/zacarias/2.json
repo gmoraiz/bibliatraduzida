@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-09.pdf",
+      "paginas": [
+        126,
+        128
+      ],
+      "sha256": "5fee455fedb7b7347fff5c722cc331a21cd7a52aab459e8e982815674ce6e50c"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Levantei os meus olhos"
+  },
+  "ultimo": {
+    "versiculo": 13,
+    "trecho": "da sua santa habitação."
+  },
+  "recorte_sha256": "8095cdd78f80b29914475e1528b718e2c544988114ff279620c043a0bb0c2d5f",
+  "observacao": "A p. 126 traz 1,19–21 e os rodapés de 1. A nota (3) continua na p. 128.",
+  "ocr_sha256": "ef33b49d203004ca514ab1f56871f8f097369bf0f97b4a5f52cb50c4b618879e"
+}

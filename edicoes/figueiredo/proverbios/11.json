@@ -4,8 +4,7 @@
   "versiculos": [
     {
       "n": 1,
-      "texto": "A balança enganosa é abominação diante do Senhor: E o pêso justo é a sua vontade.",
-      "nota": "fn11_1"
+      "texto": "A balança enganosa é abominação diante do Senhor: E o pêso justo é a sua vontade. <sup data-nota=\"fn11_1\">(1)</sup>"
     },
     {
       "n": 2,
@@ -33,8 +32,7 @@
     },
     {
       "n": 8,
-      "texto": "O justo foi livre da angústia: E o ímpio será entregue em lugar dêle.",
-      "nota": "fn11_2"
+      "texto": "O justo foi livre da angústia: E o ímpio será entregue em lugar dêle. <sup data-nota=\"fn11_2\">(2)</sup>"
     },
     {
       "n": 9,
@@ -50,8 +48,7 @@
     },
     {
       "n": 12,
-      "texto": "O que não tem senso, despreza ao seu amigo: Mas o homem prudente calar-se-á.",
-      "nota": "fn11_3"
+      "texto": "O que não tem senso, despreza ao seu amigo: Mas o homem prudente calar-se-á. <sup data-nota=\"fn11_3\">(3)</sup>"
     },
     {
       "n": 13,
@@ -67,8 +64,7 @@
     },
     {
       "n": 16,
-      "texto": "A mulher de engraçada compostura alcançará glória: E os robustos terão riquezas.",
-      "nota": "fn11_4"
+      "texto": "A mulher de engraçada compostura alcançará glória: E os robustos terão riquezas. <sup data-nota=\"fn11_4\">(4)</sup>"
     },
     {
       "n": 17,
@@ -76,8 +72,7 @@
     },
     {
       "n": 18,
-      "texto": "O ímpio faz obra que não subsiste: Mas para o que semeia justiça, há fiel recompensa.",
-      "nota": "fn11_5"
+      "texto": "O ímpio faz obra que não subsiste: Mas para o que semeia justiça, há fiel recompensa. <sup data-nota=\"fn11_5\">(5)</sup>"
     },
     {
       "n": 19,
@@ -97,8 +92,7 @@
     },
     {
       "n": 23,
-      "texto": "O desejo dos justos estende-se a todo o bem: A expectação dos ímpios é o furor.",
-      "nota": "fn11_6"
+      "texto": "O desejo dos justos estende-se a todo o bem: A expectação dos ímpios é o furor. <sup data-nota=\"fn11_6\">(6)</sup>"
     },
     {
       "n": 24,
@@ -106,8 +100,7 @@
     },
     {
       "n": 25,
-      "texto": "A alma que faz bem será engrossada, o que embriaga, também êle mesmo será embriagado.",
-      "nota": "fn11_7"
+      "texto": "A alma que faz bem será engrossada, o que embriaga, também êle mesmo será embriagado. <sup data-nota=\"fn11_7\">(7)</sup>"
     },
     {
       "n": 26,
@@ -127,8 +120,7 @@
     },
     {
       "n": 30,
-      "texto": "O fruto do justo é árvore de vida e o que ampara as almas é sábio.",
-      "nota": "fn11_8"
+      "texto": "O fruto do justo é árvore de vida e o que ampara as almas é sábio. <sup data-nota=\"fn11_8\">(8)</sup>"
     },
     {
       "n": 31,
@@ -137,35 +129,35 @@
   ],
   "notas": {
     "fn11_1": {
-      "rotulo": "BALANÇA ENGANOSA",
+      "rotulo": "(1) BALANÇA ENGANOSA",
       "texto": "Por esta expressão quer o autor significar o que é capaz de causar dolo, de enganar incautos, originar fraudes. Intellige omnia in quibus fraus committi potest contrahendo. — Menochio."
     },
     "fn11_2": {
-      "rotulo": "O JUSTO FOI LIVRE",
+      "rotulo": "(2) O JUSTO FOI LIVRE",
       "texto": "Esta verdade comprovam os exemplos de Mardoqueu, de Davi, de Daniel, de Susana e de outros muitos. — Pereira."
     },
     "fn11_3": {
-      "rotulo": "DESPREZA",
+      "rotulo": "(3) DESPREZA",
       "texto": "Quando cai nalgum êrro, ou falta. — Menochio."
     },
     "fn11_4": {
-      "rotulo": "A MULHER DE ENGRAÇADA COMPOSTURA",
-      "texto": "Compara-se aqui a mulher dotada de formosura e virtude com o homem industrioso. Aquela faz-se a todos recomendável, como se diz de Jdt 8,7-8; êste com o seu trabalho e agência desfruta os bens, que adquire."
+      "rotulo": "(4) A MULHER DE ENGRAÇADA COMPOSTURA",
+      "texto": "Compara-se aqui a mulher dotada de formosura e virtude com o homem industrioso. Aquela faz-se a todos recomendável, como se diz de Jdt 8, 7-8, êste com o seu trabalho e agência desfruta os bens, que adquire."
     },
     "fn11_5": {
-      "rotulo": "FIEL",
+      "rotulo": "(5) FIEL",
       "texto": "Isto é, firme, segura e estável."
     },
     "fn11_6": {
-      "rotulo": "O DESEJO DOS JUSTOS",
+      "rotulo": "(6) O DESEJO DOS JUSTOS",
       "texto": "O justo põe sempre a mira na observância da lei de Deus, o ímpio só espera o que lhe dita o furor das suas paixões; ou receia a indignação e vingança divina. — Pereira."
     },
     "fn11_7": {
-      "rotulo": "SERÁ ENGROSSADA",
-      "texto": "Funda-se esta expressão em ser a banha, ou gordura símbolo da graça e divinas consolações. Pode conferir-se o lugar de Davi no Sl 72,8."
+      "rotulo": "(7) SERÁ ENGROSSADA",
+      "texto": "Funda-se esta expressão em ser a banha, ou gordura símbolo da graça e divinas consolações. Pode conferir-se o lugar de Davi no Sl 72, 8."
     },
     "fn11_8": {
-      "rotulo": "E O QUE AMPARA AS ALMAS",
+      "rotulo": "(8) E O QUE AMPARA AS ALMAS",
       "texto": "O hebreu lê: E o que caça almas, lucrando-as para Deus, tanto pelo seu exemplo, como pela doutrina com que as instrui."
     }
   }

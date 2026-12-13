@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-05.pdf",
+      "paginas": [
+        425,
+        428
+      ],
+      "sha256": "44d5189a26a2f5236151235dbb0274f9b979e2c53841f489cfabb5d828ec2d21"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "A mulher prudente"
+  },
+  "ultimo": {
+    "versiculo": 35,
+    "trecho": "a sua ira."
+  },
+  "observacao": "Início e fim em páginas próprias. Conferida a sequência completa no volume.",
+  "recorte_sha256": "b4c93490e2f3682c2396b846260682f98de1f278e456eeb647331cae2fe38cc4",
+  "ocr_sha256": "9ef070b62d963b03b93928e55774f8ee558ddcc74a541887cf6ad4e5aa270cf0"
+}

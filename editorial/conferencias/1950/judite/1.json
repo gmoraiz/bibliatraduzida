@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-04.pdf",
+      "paginas": [
+        241,
+        242
+      ],
+      "sha256": "fad53e8049c9eedc2303199892c89996149946e6054e68efa096b4c8ce62bd94"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Arfaxad pois, rei dos medos"
+  },
+  "ultimo": {
+    "versiculo": 12,
+    "trecho": "de tôdas estas regiões."
+  },
+  "recorte_sha256": "90b994b52d96ac9207e27c190a64bb40f10f9777c5bef90b29a8608c5a1d9516",
+  "observacao": "P. 242 compartilhada com 2. A nota (2) de 1,5 prossegue na p. 242 e termina na página suplementar 243 do volume IV. Na p. 241, fotos da margem cortada de 1,5 e da nota (1) de 1,1 documentam as conjecturas [d]e, [p]elos e [m]edos.",
+  "ocr_sha256": "88ae0edda757890256c8aa74987d2ce88fe26d5647820ed6bd01ac22a59c1dd4"
+}

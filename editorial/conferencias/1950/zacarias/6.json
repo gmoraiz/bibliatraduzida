@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-09.pdf",
+      "paginas": [
+        135,
+        137
+      ],
+      "sha256": "5fee455fedb7b7347fff5c722cc331a21cd7a52aab459e8e982815674ce6e50c"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "E eu me voltei, e levantei"
+  },
+  "ultimo": {
+    "versiculo": 15,
+    "trecho": "a voz do Senhor vosso Deus."
+  },
+  "recorte_sha256": "ba5a7819bc2eab4964d84730d7bce0f8328a21763ab8fd1119cbbcf216d11ad4",
+  "observacao": "A p. 135 contém 5,11 e o início de 6. A chamada (2) de 6,6 e sua nota ficam na p. 136.",
+  "ocr_sha256": "4e67783ff4fdfbd385939321f58a452b52c53a15b1823d82b702c3fed59e0f4e"
+}

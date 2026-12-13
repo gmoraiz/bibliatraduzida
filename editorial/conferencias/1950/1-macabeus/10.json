@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-09.pdf",
+      "paginas": [
+        240,
+        251
+      ],
+      "sha256": "5fee455fedb7b7347fff5c722cc331a21cd7a52aab459e8e982815674ce6e50c"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "No ano pois cento e sessenta"
+  },
+  "ultimo": {
+    "versiculo": 89,
+    "trecho": "com todo o seu território."
+  },
+  "recorte_sha256": "7d996ef2bf6238d4cdd3370ba93b70d37f881f3b48ddd0a77afcf1069b9b68ce",
+  "observacao": "Extremos comuns a 9 e 11. O v. 89 termina na p. 251.",
+  "ocr_sha256": "51327ab07adddbe7a9d125e0d65d91ed560a5fb42d46c73447e8790d851f6578"
+}

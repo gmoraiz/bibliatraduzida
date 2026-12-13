@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-04.pdf",
+      "paginas": [
+        304,
+        305
+      ],
+      "sha256": "fad53e8049c9eedc2303199892c89996149946e6054e68efa096b4c8ce62bd94"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Entrou pois o rei"
+  },
+  "ultimo": {
+    "versiculo": 10,
+    "trecho": "a ira do rei se aplacou."
+  },
+  "recorte_sha256": "1f56978e0173255a732cc57ee3eb8e40c1ddf06ebf26b448de19ff965e3c757c",
+  "observacao": "P. 305 compartilhada com 8. Ambos os rodapés são de 7.",
+  "ocr_sha256": "66f21a600caa1913546235cf51f24e684b468f820ef4ec401a32cb03aa581d57"
+}

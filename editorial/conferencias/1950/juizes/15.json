@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-02.pdf",
+      "paginas": [
+        417,
+        419
+      ],
+      "sha256": "f13458ab608159cda4947bc31c77505c5aeaf2c3a6594516b953d3376c5c858b"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Pouco tempo depois, estando já próximos"
+  },
+  "ultimo": {
+    "versiculo": 20,
+    "trecho": "vinte anos nos dias dos filisteus."
+  },
+  "recorte_sha256": "d79f54b8e803a050951c50511e9b075e5240ec46ca753aa87e7857a598bee4e4",
+  "observacao": "A página 417 contém também o fim do capítulo 14.",
+  "ocr_sha256": "4a82a1ca23c57148048d5252b73da75512c3839ffcb218ede189c2659ea3d8bb"
+}

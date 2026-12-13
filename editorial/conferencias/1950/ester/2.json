@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-04.pdf",
+      "paginas": [
+        291,
+        295
+      ],
+      "sha256": "fad53e8049c9eedc2303199892c89996149946e6054e68efa096b4c8ce62bd94"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Passadas assim as coisas"
+  },
+  "ultimo": {
+    "versiculo": 23,
+    "trecho": "na presença do rei."
+  },
+  "recorte_sha256": "7cacf6beb554906eb7572cc882ad3fed03df1a460655414e811a8ae20675becc",
+  "observacao": "Páginas 291 e 295 compartilhadas com 1 e 3. V. 3, 8, 15 e 20 continuam na página seguinte.",
+  "ocr_sha256": "6c15a75fbc912fb26a77327b69437af46e1258a99f15018fbb8e08aab4294fdb"
+}

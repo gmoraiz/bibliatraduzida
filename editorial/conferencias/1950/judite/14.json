@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-04.pdf",
+      "paginas": [
+        275,
+        276
+      ],
+      "sha256": "fad53e8049c9eedc2303199892c89996149946e6054e68efa096b4c8ce62bd94"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Disse pois Judite"
+  },
+  "ultimo": {
+    "versiculo": 18,
+    "trecho": "do seu acampamento."
+  },
+  "recorte_sha256": "47d00d7405246778f907095a6afab7a4f89084b8e4277752d4161b7759cfa3e1",
+  "observacao": "Retirada a p. 277 do recorte anterior, pois contém apenas o capítulo 15.",
+  "ocr_sha256": "61427f7efc82e4729e5fcefb46a614dbba474c980a9d7d4999f6d61dd68ffb10"
+}

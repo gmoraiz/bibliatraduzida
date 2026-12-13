@@ -16,8 +16,7 @@
     },
     {
       "n": 4,
-      "texto": "A ira não tem misericórdia, nem o furor que rompe: Mas quem poderá suportar o ímpeto dum homem arrebatado?",
-      "nota": "fn27_1"
+      "texto": "A ira não tem misericórdia, nem o furor que rompe: Mas quem poderá suportar o ímpeto dum homem arrebatado? <sup data-nota=\"fn27_1\">(1)</sup>"
     },
     {
       "n": 5,
@@ -33,8 +32,7 @@
     },
     {
       "n": 8,
-      "texto": "Assim como periga a avé que passa do seu ninho a outra parte, do mesmo modo o homem que deixa o seu lugar.",
-      "nota": "fn27_2"
+      "texto": "Assim como periga a ave que passa do seu ninho a outra parte, do mesmo modo o homem que deixa o seu lugar. <sup data-nota=\"fn27_2\">(2)</sup>"
     },
     {
       "n": 9,
@@ -42,8 +40,7 @@
     },
     {
       "n": 10,
-      "texto": "Não largues o teu amigo, nem o amigo de teu pai: E não entres na casa de teu irmão no dia em que estiveres aflito. Melhor é o vizinho ao pé, do que o irmão ao longe.",
-      "nota": "fn27_3"
+      "texto": "Não largues o teu amigo, nem o amigo de teu pai: E não entres na casa de teu irmão no dia em que estiveres aflito. <sup data-nota=\"fn27_3\">(3)</sup> Melhor é o vizinho ao pé, do que o irmão ao longe. <sup data-nota=\"fn27_4\">(4)</sup>"
     },
     {
       "n": 11,
@@ -59,13 +56,11 @@
     },
     {
       "n": 14,
-      "texto": "Aquêle que louva o seu vizinho a grandes vozes, levantando-se de noite, será semelhante ao que diz mal dêle.",
-      "nota": "fn27_4"
+      "texto": "Aquêle que louva o seu vizinho a grandes vozes, levantando-se de noite, será semelhante ao que diz mal dêle. <sup data-nota=\"fn27_5\">(5)</sup>"
     },
     {
       "n": 15,
-      "texto": "Os telhados que gotejam em tempo de inverno, e a mulher litigiosa estão em igual paralelo:",
-      "nota": "fn27_5"
+      "texto": "Os telhados que gotejam em tempo de inverno, e a mulher litigiosa estão em igual paralelo: <sup data-nota=\"fn27_6\">(6)</sup>"
     },
     {
       "n": 16,
@@ -73,13 +68,11 @@
     },
     {
       "n": 17,
-      "texto": "O ferro aguça-se com o ferro, e o homem aguça a face do seu amigo.",
-      "nota": "fn27_6"
+      "texto": "O ferro aguça-se com o ferro, e o homem aguça a face do seu amigo. <sup data-nota=\"fn27_7\">(7)</sup>"
     },
     {
       "n": 18,
-      "texto": "Aquêle que guarda a figueira, comerá de seu fruto: E o que é guarda do seu Senhor, será glorificado.",
-      "nota": "fn27_7"
+      "texto": "Aquêle que guarda a figueira, comerá de seu fruto: E o que é guarda do seu Senhor, será glorificado. <sup data-nota=\"fn27_8\">(8)</sup>"
     },
     {
       "n": 19,
@@ -91,8 +84,7 @@
     },
     {
       "n": 21,
-      "texto": "Do modo que a prata é provada no vaso de derreter e o ouro na fornalha: Assim o homem é provado pela bôca do que o louva. O coração do iníquo busca o mal: E o coração reto busca a ciência.",
-      "nota": "fn27_8"
+      "texto": "Do modo que a prata é provada no vaso de derreter e o ouro na fornalha: Assim o homem é provado pela bôca do que o louva. O coração do iníquo busca o mal: E o coração reto busca a ciência. <sup data-nota=\"fn27_9\">(9)</sup>"
     },
     {
       "n": 22,
@@ -100,18 +92,15 @@
     },
     {
       "n": 23,
-      "texto": "Conhece diligentemente de vista o teu gado, e considera os teus rebanhos.",
-      "nota": "fn27_9"
+      "texto": "Conhece diligentemente de vista o teu gado, e considera os teus rebanhos. <sup data-nota=\"fn27_10\">(10)</sup>"
     },
     {
       "n": 24,
-      "texto": "Porque nem sempre terás poder sôbre êles: Mas ser-te-á dada uma coroa em geração e geração.",
-      "nota": "fn27_10"
+      "texto": "Porque nem sempre terás poder sôbre êles: Mas ser-te-á dada uma coroa em geração e geração. <sup data-nota=\"fn27_11\">(11)</sup>"
     },
     {
       "n": 25,
-      "texto": "Abriram-se os prados e apareceram as verdes ervas, e recolheu-se o feno dos montes.",
-      "nota": "fn27_11"
+      "texto": "Abriram-se os prados e apareceram as verdes ervas, e recolheu-se o feno dos montes. <sup data-nota=\"fn27_12\">(12)</sup>"
     },
     {
       "n": 26,
@@ -124,48 +113,52 @@
   ],
   "notas": {
     "fn27_1": {
-      "rotulo": "O ÍMPETO DUM HOMEM ARREBATADO?",
-      "texto": "O hebreu traz: \"A crueldade é uma escandescência, um furor, uma inundação; mas quem parará diante da inveja?\" Os Setenta lêem: \"A indignação é cruel, e a ira aguda (de agudos fios), mas o ciúme nada suporta.\""
+      "rotulo": "(1) O ÍMPETO DUM HOMEM ARREBATADO?",
+      "texto": "O hebreu traz: “A crueldade é uma escandescência, um furor, uma inundação; mas quem parará diante da inveja?” Os Setenta lêem: “A indignação é cruel, e a ira aguda (de agudos fios), mas o ciúme nada suporta."
     },
     "fn27_2": {
-      "rotulo": "ASSIM COMO PERIGA",
-      "texto": "O sentido é, que se expõe a muitos incômodos e perigos aquêle que abandona o seu estado e a sua vocação, pois é semelhante às aves, que ao tempo que voam do ninho, e vagueiam duma para outra parte ou são apanhadas com visco, ou por algum outro modo vêm a ser prêsa dos caçadores. —Menochio."
+      "rotulo": "(2) ASSIM COMO PERIGA",
+      "texto": "O sentido é, que se expõe a muitos incômodos e perigos aquêle que abandona o seu estado e a sua vocação, pois é semelhante às aves, que ao tempo que voam do ninho, e vagueiam duma para outra parte ou são apanhadas com visco, ou por algum outro modo vêm a ser prêsa dos caçadores. — Menochio."
     },
     "fn27_3": {
-      "rotulo": "NO DIA EM QUE ESTIVERES AFLITO",
-      "texto": "À letra: \"No dia da tua aflição.\" É pois o sentido, que muitas vêzes acontece achar-se maior agasalho, benevolência e socorro num amigo fiel e verdadeiro, do que num irmão, que olha os outros com indiferença, e que por isso a amizade sincera de tais pessoas deve conservar-se, como um bem hereditário nas famílias."
+      "rotulo": "(3) NO DIA EM QUE ESTIVERES AFLITO",
+      "texto": "À letra: “No dia da tua aflição.” E’ pois o sentido, que muitas vêzes acontece achar-se maior agasalho, benevolência e socorro num amigo fiel e verdadeiro, do que num irmão, que olha os outros com indiferença, e que por isso a amizade sincera de tais pessoas deve conservar-se, como um bem hereditário nas famílias."
     },
     "fn27_4": {
-      "rotulo": "AO QUE DIZ MAL DÊLE",
-      "texto": "Porque na verdade o mesmo é louvar a outrem importuna e intempestivamente, que dizer mal dêle afrontando-o. —Pereira."
+      "rotulo": "(4) MELHOR É O VIZINHO AO PÉ",
+      "texto": "Êste versículo não se acha hoje no hebreu, mas trazem-no os Setenta, e S. Jerônimo. — Pereira."
     },
     "fn27_5": {
-      "rotulo": "EM TEMPO DE INVERNO",
-      "texto": "À letra: Em dia de frio. O hebreu: Em tempo de chuva. Confira-se acima o capítulo 19, 13. —Pereira."
+      "rotulo": "(5) AO QUE DIZ MAL DÊLE",
+      "texto": "Porque na verdade o mesmo é louvar a outrem importuna e intempestivamente, que dizer mal dêle afrontando-o. — Pereira."
     },
     "fn27_6": {
-      "rotulo": "E O HOMEM AGUÇA",
-      "texto": "O sentido é, que os homens que discrepam uns dos outros, se costumam irritar e incitar a ira, ou que uns pelo exemplo e presença dos outros se excitam à perfeição e prática das virtudes. —Pereira."
+      "rotulo": "(6) EM TEMPO DE INVERNO",
+      "texto": "À letra: Em dia de frio. O hebreu: Em tempo de chuva. Confira-se acima o capítulo 19, 13. — Pereira."
     },
     "fn27_7": {
-      "rotulo": "E O QUE É GUARDA",
-      "texto": "Aquêle que põe todo o cuidado em servir o seu senhor com suma fidelidade e diligência, depois de ser aumentado com postos e cargos honoríficos, receberá o prêmio. —Calmet."
+      "rotulo": "(7) E O HOMEM AGUÇA",
+      "texto": "O sentido é, que os homens que discrepam uns dos outros, se costumam irritar e incitar a ira, ou que uns pelo exemplo e presença dos outros se excitam à perfeição e prática das virtudes. — Pereira."
     },
     "fn27_8": {
-      "rotulo": "O CORAÇÃO DO INÍQUO",
-      "texto": "Falta êste versículo no hebreu e em S. Jerônimo, mas vem nos Setenta. —Pereira."
+      "rotulo": "(8) E O QUE É GUARDA",
+      "texto": "Aquêle que põe todo o cuidado em servir o seu senhor com suma fidelidade e diligência, depois de ser aumentado com postos e cargos honoríficos, receberá o prêmio. — Calmet."
     },
     "fn27_9": {
-      "rotulo": "CONHECE DILIGENTEMENTE",
-      "texto": "Êste preceito econômico dirigido ao pai de famílias para ver com seus próprios olhos e examinar pessoalmente o estado dos seus gados, adverte aqui também por uma alegoria aos príncipes e superiores eclesiásticos a obrigação que têm de atender pelo bem dos seus súditos."
+      "rotulo": "(9) O CORAÇÃO DO INÍQUO",
+      "texto": "Falta êste versículo no hebreu e em S. Jerônimo, mas vem nos Setenta. — Pereira."
     },
     "fn27_10": {
-      "rotulo": "PORQUE NEM SEMPRE",
-      "texto": "Não governarás sempre aos outros, não serás sempre príncipe, ou não exercitarás a magistratura, será necessário que dês conta do teu govêrno. Ou se dá a entender que se deve preferir a vida pastoril à vida política, porque além de outras comodidades de que logo fala, tem a vida pastoril uma grande prerrogativa, e é, que perdendo-se fàcilmente as honras a que aspiram os que vivem nas cidades, e passando de uns para outros, as riquezas que se adquirem pela indústria e arte pastoril, têm permanência e passam aos outros herdeiros. —Menochio."
+      "rotulo": "(10) CONHECE DILIGENTEMENTE",
+      "texto": "Êste preceito econômico dirigido ao pai de famílias para ver com seus próprios olhos e examinar pessoalmente o estado dos seus gados, adverte aqui também por uma alegoria aos príncipes e superiores eclesiásticos a obrigação que têm de atender pelo bem dos seus súditos."
     },
     "fn27_11": {
-      "rotulo": "E RECOLHEU-SE O FENO DOS MONTES",
-      "texto": "Para sustento do gado, o que tudo são comodidades da vida pastoril. —Pereira."
+      "rotulo": "(11) PORQUE NEM SEMPRE",
+      "texto": "Não governarás sempre aos outros, não serás sempre príncipe, ou não exercitarás a magistratura, será necessário que dês conta do teu govêrno. Ou se dá a entender que se deve preferir a vida pastoril à vida política, porque além de outras comodidades de que logo fala, tem a vida pastoril uma grande prerrogativa, e é, que perdendo-se fàcilmente as honras a que aspiram os que vivem nas cidades, e passando de uns para outros, as riquezas que se adquirem pela indústria e arte pastoril, têm permanência e passam aos outros herdeiros. — Menochio."
+    },
+    "fn27_12": {
+      "rotulo": "(12) E RECOLHEU-SE O FENO DOS MONTES",
+      "texto": "Para sustento do gado, o que tudo são comodidades da vida pastoril. — Pereira."
     }
   }
 }

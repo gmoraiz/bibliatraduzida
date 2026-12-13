@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-04.pdf",
+      "paginas": [
+        242,
+        244
+      ],
+      "sha256": "fad53e8049c9eedc2303199892c89996149946e6054e68efa096b4c8ce62bd94"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "No ano décimo terceiro"
+  },
+  "ultimo": {
+    "versiculo": 18,
+    "trecho": "habitantes da terra."
+  },
+  "recorte_sha256": "76a35aed8093fbb7d920f9f561df4ee58fa5213372dd542b613316fe0d376b8e",
+  "observacao": "P. 242 compartilhada com 1. Rodapés de 242–243 pertencem a 1,5. V. 12 continua na p. 244.",
+  "ocr_sha256": "911140b4c4f3bcbcb56709e07e47a5974624836fb187ab76d61b9da1a3b6997a"
+}

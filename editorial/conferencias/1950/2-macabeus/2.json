@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-09.pdf",
+      "paginas": [
+        296,
+        300
+      ],
+      "sha256": "5fee455fedb7b7347fff5c722cc331a21cd7a52aab459e8e982815674ce6e50c"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Ora nas relações"
+  },
+  "ultimo": {
+    "versiculo": 33,
+    "trecho": "sucintos no corpo dela."
+  },
+  "recorte_sha256": "4759250f010934fe7f1946e385929d9044cd18b3eef64f6b0346feb5bd9d3943",
+  "observacao": "O rodapé da p. 296 começa com o fim da nota (8) de 1,36. A p. 300 traz também 3,1–2.",
+  "ocr_sha256": "a2798569b33f488deb8731b24b46d4cca7cc617ce75e66de4d7e52e2b36437af"
+}

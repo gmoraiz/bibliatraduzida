@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-05.pdf",
+      "paginas": [
+        421,
+        424
+      ],
+      "sha256": "44d5189a26a2f5236151235dbb0274f9b979e2c53841f489cfabb5d828ec2d21"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "O filho sábio"
+  },
+  "ultimo": {
+    "versiculo": 25,
+    "trecho": "é insaciável. (13)"
+  },
+  "observacao": "A p. 421 inclui o fim de 12.",
+  "recorte_sha256": "a1022b15586e15b4dfe37e7c4c840db4034f5f4daf9860257574220ea301ca58",
+  "ocr_sha256": "8348eb65abcca955eeb653d143c5037e00393ef96176d1dc94164d69de7c614b"
+}

@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-09.pdf",
+      "paginas": [
+        155,
+        158
+      ],
+      "sha256": "5fee455fedb7b7347fff5c722cc331a21cd7a52aab459e8e982815674ce6e50c"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Eis-aí estão a vir os dias do Senhor"
+  },
+  "ultimo": {
+    "versiculo": 21,
+    "trecho": "na casa do Senhor dos exércitos. (8)"
+  },
+  "recorte_sha256": "8bb9b966b431497ff5a082082a2326525ee1b4a7f5f45c48302bd9eee5eff242",
+  "observacao": "O capítulo segue 13,9. Os vv. 10 e 16 terminam nas pp. 157 e 158. A introdução a Malaquias começa na p. 159.",
+  "ocr_sha256": "d9a0e5f22f7128339cfb4c6f13028369150b2409d4741c08cb56a74cef980055"
+}

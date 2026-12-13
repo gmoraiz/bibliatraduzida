@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-02.pdf",
+      "paginas": [
+        434,
+        439
+      ],
+      "sha256": "f13458ab608159cda4947bc31c77505c5aeaf2c3a6594516b953d3376c5c858b"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Saíram pois todos os filhos de Israel"
+  },
+  "ultimo": {
+    "versiculo": 48,
+    "trecho": "foram consumidos pela voracidade das chamas."
+  },
+  "recorte_sha256": "da94b7658e86fe377644cf38d10aae6db3c412208aba9b7f883e7f5ba98b2d2f",
+  "observacao": "O capítulo ocupa as páginas 434 a 439, sem página compartilhada.",
+  "ocr_sha256": "2e534964012049f00a32ccfc51cc33ecb84fa9943d68beea82e886bcc61f87c6"
+}

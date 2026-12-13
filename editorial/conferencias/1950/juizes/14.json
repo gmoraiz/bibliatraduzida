@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-02.pdf",
+      "paginas": [
+        414,
+        417
+      ],
+      "sha256": "f13458ab608159cda4947bc31c77505c5aeaf2c3a6594516b953d3376c5c858b"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Desceu depois Sansão a Tamnata"
+  },
+  "ultimo": {
+    "versiculo": 20,
+    "trecho": "que o tinham acompanhado na boda."
+  },
+  "recorte_sha256": "fd0da3c64964ab174833d965c22020feb2cd8036291dfc3e638bbf114a92e978",
+  "observacao": "A página 417 contém também o início do capítulo 15.",
+  "ocr_sha256": "1ae69626f0370ea4afae5bf2dd2510efa41b7e407e53ad72790cf2d2427675e0"
+}

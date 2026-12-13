@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-08.pdf",
+      "paginas": [
+        350,
+        351
+      ],
+      "sha256": "18eb0e5c21905f369d22bc362f5671ab1705c19cdd4ecf91a91392cf16d757d2"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "E o Senhor me disse"
+  },
+  "ultimo": {
+    "versiculo": 5,
+    "trecho": "os bens que êle lhes terá feito."
+  },
+  "recorte_sha256": "1a4d5863989ec9e1e614ab4795c9295e5e070f12e13981b6f6ab7f3f322c0a89",
+  "observacao": "Após 2:24. Nota (2) continua na p. 351.",
+  "ocr_sha256": "3d810f5ee4da56968763f65aac6b8c533e4962e11a79f4cbc8717705888704c0"
+}

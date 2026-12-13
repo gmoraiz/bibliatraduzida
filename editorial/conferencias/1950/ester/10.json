@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-04.pdf",
+      "paginas": [
+        314,
+        315
+      ],
+      "sha256": "fad53e8049c9eedc2303199892c89996149946e6054e68efa096b4c8ce62bd94"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "E o rei Assuero"
+  },
+  "ultimo": {
+    "versiculo": 13,
+    "trecho": "do povo de Israel."
+  },
+  "recorte_sha256": "2dd411c08ec14682c1c96428e54ca9b12a8cd4b7ab863d7f1de7dd7c34382058",
+  "observacao": "Nota de S. Jerônimo após 3. V. 6 continua na p. 315, compartilhada com 11.",
+  "ocr_sha256": "edb8d6ae6fd1d9358a2e9bb312d5e856f98bbf9df873571ccebf1ccb3d2e0150"
+}

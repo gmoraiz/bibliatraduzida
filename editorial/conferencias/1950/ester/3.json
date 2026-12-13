@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-04.pdf",
+      "paginas": [
+        295,
+        297
+      ],
+      "sha256": "fad53e8049c9eedc2303199892c89996149946e6054e68efa096b4c8ce62bd94"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Depois disto exaltou"
+  },
+  "ultimo": {
+    "versiculo": 15,
+    "trecho": "se debulhavam em lágrimas."
+  },
+  "recorte_sha256": "3df1dd239e4f5cf18e13980f34b01391e5b16ae0f60fa1e5a6c1bc7bb83bc1de",
+  "observacao": "P. 295 compartilhada com 2. V. 8 continua na p. 297.",
+  "ocr_sha256": "b144cb55eacf0d39f5acfde4cc51d91afb71dc2b3a49f2d3e6f61beb866f0a58"
+}

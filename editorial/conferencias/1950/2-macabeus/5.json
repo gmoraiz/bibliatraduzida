@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-09.pdf",
+      "paginas": [
+        313,
+        317
+      ],
+      "sha256": "5fee455fedb7b7347fff5c722cc331a21cd7a52aab459e8e982815674ce6e50c"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Neste mesmo tempo"
+  },
+  "ultimo": {
+    "versiculo": 27,
+    "trecho": "do que manchava os outros."
+  },
+  "recorte_sha256": "ec87f3757d6804de69cfb3df4a26c66d627c8586a6d0719c7c139dedd57b0083",
+  "observacao": "A p. 313 traz o fim de 4 e a p. 317 traz o começo de 6 com a nota (1) de 6,2.",
+  "ocr_sha256": "9f47515a14e1b7ffcf49dc2134af98be367cc06b74d16cb33986d04d28b930b0"
+}

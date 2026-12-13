@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-04.pdf",
+      "paginas": [
+        220,
+        222
+      ],
+      "sha256": "fad53e8049c9eedc2303199892c89996149946e6054e68efa096b4c8ce62bd94"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Entraram pois em casa"
+  },
+  "ultimo": {
+    "versiculo": 20,
+    "trecho": "que tens padecido."
+  },
+  "recorte_sha256": "a9d391d8784badcb4364ed2bf88b133ac1238de6ebffce9bd1973fec75d2cd5e",
+  "observacao": "Pp. 220 e 222 compartilhadas com 6 e 8.",
+  "ocr_sha256": "24e9d2e6a388daedd89e6f3a1e78139c5715b1cbf5846afc7bb94652a8379441"
+}

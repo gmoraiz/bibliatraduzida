@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-09.pdf",
+      "paginas": [
+        347,
+        353
+      ],
+      "sha256": "5fee455fedb7b7347fff5c722cc331a21cd7a52aab459e8e982815674ce6e50c"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Feitos êstes tratados,"
+  },
+  "ultimo": {
+    "versiculo": 46,
+    "trecho": "livres dos seus pecados. (11)"
+  },
+  "recorte_sha256": "3d3192b4b18bb3c1afc74ce8146b5f69d4a852a50ea1360447ae172831bd0cbf",
+  "observacao": "A p. 347 também contém 11,38. A nota (11) de 12,46 termina no volume IX, p. 354, primeiro rodapé de 13.pdf.",
+  "ocr_sha256": "fe47bf1683359d28e2db1e19308076168ced41aa88e160c18c02b921a882dde7"
+}

@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-09.pdf",
+      "paginas": [
+        30,
+        33
+      ],
+      "sha256": "5fee455fedb7b7347fff5c722cc331a21cd7a52aab459e8e982815674ce6e50c"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Ouvi esta palavra, lúgubre canto"
+  },
+  "ultimo": {
+    "versiculo": 27,
+    "trecho": "é o Deus dos Exércitos. (8)"
+  },
+  "recorte_sha256": "aa215b0733ab36be0e73352e9165d66283286e2ba138117f1ad7d490eee6f614",
+  "observacao": "Páginas 30 e 33 compartilhadas. Notas 7 e 8 sob o início do cap. 6.",
+  "ocr_sha256": "bef9617130623f7614f4807eaeed9ef365123ecd0729b267872d21c080ed2eb3"
+}

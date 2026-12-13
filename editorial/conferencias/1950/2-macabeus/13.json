@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-09.pdf",
+      "paginas": [
+        354,
+        357
+      ],
+      "sha256": "5fee455fedb7b7347fff5c722cc331a21cd7a52aab459e8e982815674ce6e50c"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "O ano cento e quarenta e nove"
+  },
+  "ultimo": {
+    "versiculo": 26,
+    "trecho": "e depois a sua retirada."
+  },
+  "recorte_sha256": "e95cc764faed93c8527df181e52798051eb9ba877570560ea7dbe38c1569d769",
+  "observacao": "O primeiro rodapé da p. 354 conclui 12,46.",
+  "ocr_sha256": "d4cad38b1edd89db3736b0a76eee6482e1771eb97a7c1131e7e2e223c63ce50e"
+}

@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-04.pdf",
+      "paginas": [
+        179,
+        185
+      ],
+      "sha256": "fad53e8049c9eedc2303199892c89996149946e6054e68efa096b4c8ce62bd94"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "E no dia vinte e quatro dêste mês"
+  },
+  "ultimo": {
+    "versiculo": 38,
+    "trecho": "os nossos levitas, e os nossos sacerdotes."
+  },
+  "recorte_sha256": "881e8c8f6e5fd3872a0cb90ae41db95b3249179f2e537cb7ef61eb81fdad0a27",
+  "observacao": "A página 179 inclui também texto do capítulo 8. A página 185 inclui também texto do capítulo 10.",
+  "ocr_sha256": "df57ccf09911fcf8719aa9645f250151a664c2911ac7da687bc797e0619ebf30"
+}

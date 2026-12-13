@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-02.pdf",
+      "paginas": [
+        368,
+        372
+      ],
+      "sha256": "f13458ab608159cda4947bc31c77505c5aeaf2c3a6594516b953d3376c5c858b"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Estas são as gentes, que o Senhor deixou"
+  },
+  "ultimo": {
+    "versiculo": 31,
+    "trecho": "e êle mesmo defendeu a Israel."
+  },
+  "recorte_sha256": "b01d0113d3f6f7fa935cab69d590127e768d521b1baaab6930321ec988093a02",
+  "observacao": "A página 368 contém também o fim do capítulo 2. A página 372 contém também o início do capítulo 4.",
+  "ocr_sha256": "591ad3a327ddbf2b6144b2e162ab59450aa6c961d15f889d240c88cb04314159"
+}

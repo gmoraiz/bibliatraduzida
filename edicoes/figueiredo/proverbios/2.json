@@ -16,8 +16,7 @@
     },
     {
       "n": 4,
-      "texto": "Se a buscares como o dinheiro, e cavares para a encontrar, como os que desenterram tesouros:",
-      "nota": "fn2_1"
+      "texto": "Se a buscares como o dinheiro, e cavares para a encontrar, como os que desenterram tesouros: <sup data-nota=\"fn2_1\">(1)</sup>"
     },
     {
       "n": 5,
@@ -29,8 +28,7 @@
     },
     {
       "n": 7,
-      "texto": "Êle reservará a salvação para os retos e protegerá os que caminham em simplicidade,",
-      "nota": "fn2_2"
+      "texto": "Êle reservará a salvação para os retos e protegerá os que caminham em simplicidade, <sup data-nota=\"fn2_2\">(2)</sup>"
     },
     {
       "n": 8,
@@ -38,7 +36,7 @@
     },
     {
       "n": 9,
-      "texto": "Então conhecerás tu a justiça, e o juízo e a equidade, e tôdas as veredas que são boas."
+      "texto": "Então conhecerás tu a justiça, e o juízo e a eqüidade, e tôdas as veredas que são boas."
     },
     {
       "n": 10,
@@ -66,23 +64,19 @@
     },
     {
       "n": 16,
-      "texto": "A fim de seres livre da mulher alheia e da estranha, que usa dos seus brandos discursos,",
-      "nota": "fn2_3"
+      "texto": "A fim de seres livre da mulher alheia e da estranha, que usa dos seus brandos discursos, <sup data-nota=\"fn2_3\">(3)</sup>"
     },
     {
       "n": 17,
-      "texto": "e deixa o guia da sua puberdade,",
-      "nota": "fn2_4"
+      "texto": "e deixa o guia da sua puberdade, <sup data-nota=\"fn2_4\">(4)</sup>"
     },
     {
       "n": 18,
-      "texto": "e se tem esquecido do pacto do seu Deus: Porquanto a sua casa pende para a morte, e as suas veredas para os infernos.",
-      "nota": "fn2_5"
+      "texto": "e se tem esquecido do pacto do seu Deus: Porquanto a sua casa pende para a morte, e as suas veredas para os infernos. <sup data-nota=\"fn2_5\">(5)</sup>"
     },
     {
       "n": 19,
-      "texto": "Todos os que têm trato com ela não voltarão, nem tomarão as veredas da vida.",
-      "nota": "fn2_6"
+      "texto": "Todos os que têm trato com ela não voltarão, nem tomarão as veredas da vida. <sup data-nota=\"fn2_6\">(6)</sup>"
     },
     {
       "n": 20,
@@ -99,28 +93,28 @@
   ],
   "notas": {
     "fn2_1": {
-      "rotulo": "CAVARES",
-      "texto": "A imagem desta busca diligente é deduzida do trabalho das minas, descrito no livro de Jó 28, 1-11."
+      "rotulo": "(1) CAVARES",
+      "texto": "A imagem desta busca diligente é deduzida do trabalho das viúvas, descrito no livro de Jó 28, 1-11."
     },
     "fn2_2": {
-      "rotulo": "EM SIMPLICIDADE",
+      "rotulo": "(2) EM SIMPLICIDADE",
       "texto": "Com singeleza, candura, e humildade de coração; aos de vida inculpável e irrepreensível, cujos desejos são todos de agradar a Deus."
     },
     "fn2_3": {
-      "rotulo": "A FIM DE SERES LIVRE DA MULHER ALHEIA",
+      "rotulo": "(3) A FIM DE SERES LIVRE DA MULHER ALHEIA",
       "texto": "Tudo quanto aqui se diz da mulher adúltera e mundana em sentido próprio e literal, se entende também no traslado da corrupção do século e das nações idólatras."
     },
     "fn2_4": {
-      "rotulo": "E DEIXA O GUIA DA SUA PUBERDADE",
+      "rotulo": "(4) E DEIXA O GUIA DA SUA PUBERDADE",
       "texto": "Larga seu legítimo marido, que é cabeça da mulher, segundo S. Paulo 1 Cor 11, 3, com o qual se tinha desposado, quando era donzela. — Pereira."
     },
     "fn2_5": {
-      "rotulo": "DO PACTO DO SEU DEUS",
-      "texto": "Da fé, ou lealdade que lhe prometera, quando com ele contraiu o matrimônio, tomando a Deus por testemunha, como se prova de Mal 2, 14; e mais que tudo da obrigação de manter a aliança que havia feito com o mesmo Senhor. — Pereira. A SUA CASA PENDE PARA A MORTE — O hebreu tem: \"pende para os gigantes raphaim\", isto é, para os infernos, que são a morada dos gigantes. Com o que concorda o que se diz adiante no c. 9, v. 18. — Pereira."
+      "rotulo": "(5) DO PACTO DO SEU DEUS",
+      "texto": "Da fé, ou lealdade que lhe prometera, quando com êle contraiu o matrimônio, tomando a Deus por testemunha, como se prova de Mal 2, 14; e mais que tudo da obrigação de manter a aliança que havia feito com o mesmo Senhor. — Pereira. A SUA CASA PENDE PARA A MORTE — O hebreu tem, “pende para os gigantes raphaim, isto é, para os infernos, que são a morada dos gigantes. Com o que concorda o que se diz adiante no c. 9, v. 18. — Pereira."
     },
     "fn2_6": {
-      "rotulo": "NÃO VOLTARÃO",
-      "texto": "Sem o auxílio da graça, a vida tranquila, feliz e pura."
+      "rotulo": "(6) NÃO VOLTARÃO",
+      "texto": "Sem o auxílio da graça, a vida tranqüila, feliz e pura."
     }
   }
 }

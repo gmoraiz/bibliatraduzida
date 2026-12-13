@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-09.pdf",
+      "paginas": [
+        317,
+        321
+      ],
+      "sha256": "5fee455fedb7b7347fff5c722cc331a21cd7a52aab459e8e982815674ce6e50c"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Mas não muito tempo"
+  },
+  "ultimo": {
+    "versiculo": 31,
+    "trecho": "de virtude, e de fortaleza."
+  },
+  "recorte_sha256": "4d7a7510a2f3ba0d4a17ddddd396edaf8e1e6bec25b0a729f474abef23ccddc5",
+  "observacao": "A p. 317 traz o fim de 5 e a p. 321 traz o começo de 7 com a nota (1) de 7,1.",
+  "ocr_sha256": "4714fe18e1d72d999cffadbb31ffdaa7f62e1910709e07a4e897cc26b2850899"
+}

@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-04.pdf",
+      "paginas": [
+        262,
+        264
+      ],
+      "sha256": "fad53e8049c9eedc2303199892c89996149946e6054e68efa096b4c8ce62bd94"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Depois que êles se retiraram"
+  },
+  "ultimo": {
+    "versiculo": 19,
+    "trecho": "outro senão tu."
+  },
+  "recorte_sha256": "ab04a51e7347303231cb0ce37a458cad69b5dbcd5887dca55ed1036356dc1f88",
+  "observacao": "Páginas 262 e 264 compartilhadas com 8 e 10. Dois rodapés do capítulo na p. 262.",
+  "ocr_sha256": "3ab23506c384b81734d6ca38dbdffa22f2acbcbd8528ad397f43be96d3ec779d"
+}

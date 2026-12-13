@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-09.pdf",
+      "paginas": [
+        260,
+        265
+      ],
+      "sha256": "5fee455fedb7b7347fff5c722cc331a21cd7a52aab459e8e982815674ce6e50c"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Viu pois Jônatas que o tempo"
+  },
+  "ultimo": {
+    "versiculo": 54,
+    "trecho": "da memória dos homens."
+  },
+  "recorte_sha256": "ac18448cbef8c1ef63b10a94acbc39aefb67e09158a6275526702597d546fd95",
+  "observacao": "Limites em páginas próprias. Nota (1) nas pp. 260 e 261.",
+  "ocr_sha256": "25385a9d45f0b52dd4cc624d2ee20760b4a0bb99e6557d31962bd4ef4b916614"
+}

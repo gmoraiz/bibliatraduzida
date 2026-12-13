@@ -4,8 +4,7 @@
   "versiculos": [
     {
       "n": 1,
-      "texto": "Porventura a sabedoria não está repetidas vêzes clamando, e a prudência não faz ouvir a sua voz?",
-      "nota": "fn8_1"
+      "texto": "Porventura a sabedoria não está repetidas vêzes clamando, e a prudência não faz ouvir a sua voz? <sup data-nota=\"fn8_1\">(1)</sup>"
     },
     {
       "n": 2,
@@ -29,17 +28,15 @@
     },
     {
       "n": 7,
-      "texto": "A minha garganta meditará a verdade, e os meus lábios detestarão ao ímpio.",
-      "nota": "fn8_2"
+      "texto": "A minha garganta meditará a verdade, e os meus lábios detestarão ao ímpio. <sup data-nota=\"fn8_2\">(2)</sup>"
     },
     {
       "n": 8,
-      "texto": "Justos são todos os meus discursos, nêles não há coisa má, nem depravado:",
-      "nota": "fn8_3"
+      "texto": "Justos são todos os meus discursos, nêles não há coisa má, nem depravado: <sup data-nota=\"fn8_3\">(3)</sup>"
     },
     {
       "n": 9,
-      "texto": "Retos são para os inteligentes, e de equidade para os que acham ciência."
+      "texto": "Retos são para os inteligentes, e de eqüidade para os que acham ciência."
     },
     {
       "n": 10,
@@ -47,7 +44,7 @@
     },
     {
       "n": 11,
-      "texto": "Porque melhor é a sabedoria que tôdas as riquezas de mais subido valor: E tudo quanto é apetecível com ela se não pode comparar."
+      "texto": "Porque melhor é a sabedoria que tôdas as riquezas de mais subido valor: E tudo quando é apetecível com ela se não pode comparar."
     },
     {
       "n": 12,
@@ -59,7 +56,7 @@
     },
     {
       "n": 14,
-      "texto": "Meu é o conselho, e a equidade, minha é a prudência, minha é a fortaleza."
+      "texto": "Meu é o conselho, e a eqüidade, minha é a prudência, minha é a fortaleza."
     },
     {
       "n": 15,
@@ -75,8 +72,7 @@
     },
     {
       "n": 18,
-      "texto": "Comigo estão as riquezas, e a glória, a magnífica opulência, e a justiça.",
-      "nota": "fn8_4"
+      "texto": "Comigo estão as riquezas, e a glória, a magnífica opulência, e a justiça. <sup data-nota=\"fn8_4\">(4)</sup>"
     },
     {
       "n": 19,
@@ -88,18 +84,15 @@
     },
     {
       "n": 21,
-      "texto": "Para enriquecer aos que me amam, e para encher os seus tesouros.",
-      "nota": "fn8_5"
+      "texto": "Para enriquecer aos que me amam, e para encher os seus tesouros. <sup data-nota=\"fn8_5\">(5)</sup>"
     },
     {
       "n": 22,
-      "texto": "O Senhor me possuiu no princípio de seus caminhos, desde o princípio antes que criasse coisa alguma.",
-      "nota": "fn8_6"
+      "texto": "O Senhor me possuiu no princípio de seus caminhos, desde o princípio antes que criasse coisa alguma. <sup data-nota=\"fn8_6\">(6)</sup>"
     },
     {
       "n": 23,
-      "texto": "Desde a eternidade fui constituída, e desde o princípio, antes da terra ser criada.",
-      "nota": "fn8_7"
+      "texto": "Desde a eternidade fui constituída, e desde o princípio, antes da terra ser criada. <sup data-nota=\"fn8_7\">(7)</sup>"
     },
     {
       "n": 24,
@@ -156,32 +149,32 @@
   ],
   "notas": {
     "fn8_1": {
-      "rotulo": "PORVENTURA",
-      "texto": "Este capítulo pode ser considerado como a sequência do antecedente; no anterior descreveu os perigos da sedução; agora os encantos da prudência, que nos tornará sábios e felizes. É uma prosopopéia. A sabedoria fala como uma rainha aos seus vassalos. SABEDORIA — A mor parte dos Padres entendem aqui a sabedoria divina e eterna: Dei cognitio. Lapide, como a segunda pessoa da Santíssima Trindade: Sapientia haec est hypostatica nempe Filius Dei, sive Christus. Lapide, sabedoria portanto referida à divindade e à humanidade do Filho de Deus. — Glaire."
+      "rotulo": "(1) PORVENTURA",
+      "texto": "Êste capítulo pode ser considerado como a seqüência do antecedente; no anterior descreveu os perigos da sedução; agora os encantos da prudência, que nos tornará sábios e felizes. E' uma prosopopéia. A sabedoria fala como uma rainha aos seus vassalos. SABEDORIA — A mor parte dos Padres entendem aqui a sabedoria divina e eterna: Dei cohnitio. Lapide, como a segunda pessoa da Santíssima Trindade: Sapientia haec est hypostatica nempe Filius Dei, sive Christus. Lapide, sabedoria portanto referida à divindade e à humanidade do filho de Deus. — Glaire."
     },
     "fn8_2": {
-      "rotulo": "A MINHA GARGANTA MEDITARÁ",
+      "rotulo": "(2) A MINHA GARGANTA MEDITARÁ",
       "texto": "Isto é, a minha língua falará. — Menochio."
     },
     "fn8_3": {
-      "rotulo": "JUSTOS SÃO TODOS OS MEUS DISCURSOS",
-      "texto": "Não envolvem erro como os dos sábios do mundo. E tal é o caráter da divina sabedoria. — Pereira."
+      "rotulo": "(3) JUSTOS SÃO TODOS OS MEUS DISCURSOS",
+      "texto": "Não envolvem êrro como os dos sábios do mundo. E tal é o caráter da divina sabedoria. — Pereira."
     },
     "fn8_4": {
-      "rotulo": "A MAGNÍFICA OPULÊNCIA",
-      "texto": "O hebreu lê: \"E a opulência estável\". — Pereira."
+      "rotulo": "(4) A MAGNÍFICA OPULÊNCIA",
+      "texto": "O hebreu lê: “E a opulência estável”. — Pereira."
     },
     "fn8_5": {
-      "rotulo": "OS SEUS TESOUROS",
+      "rotulo": "(5) OS SEUS TESOUROS",
       "texto": "Veja-se Is 33, 6. — Pereira."
     },
     "fn8_6": {
-      "rotulo": "O SENHOR ME POSSUIU",
-      "texto": "Este versículo é célebre na história da teologia dogmática. Os arianos, sectários do célebre hereje Ário, negaram, como é sabido, a consubstancialidade do Verbo, ou da segunda pessoa da Trindade, que consideravam uma criatura, segundo a doutrina do seu chefe, exposta na famosa carta de Ário a Eusébio. No calor da discussão lembraram-se de citar este texto para demonstrarem a criabilidade do Verbo, deturpando-lhe o sentido claro, porque desta passagem só se pode concluir exatamente o inverso, isto é, que a Sabedoria ou o Verbo é coeterno e consubstancial ao Pai."
+      "rotulo": "(6) O SENHOR ME POSSUIU",
+      "texto": "Êste versículo é célebre na história da teologia dogmática. Os arianos, sectários do célebre hereje Ária, negaram, como é sabido, a consubstancialidade do Verbo, ou da segunda pessoa da Trindade, que consideravam uma criatura, segundo a doutrina do seu chefe, exposta na famosa carta de Ária a Eusébio. No calor da discussão lembraram-se de citar êste texto para demonstrarem a criabilidade do Verbo, deturpando-lhe o sentido claro, porque desta passagem só se pode concluir exatamente o inverso, isto é, que a Sabedoria ou o Verbo é coeterno e consubstancial ao Pai."
     },
     "fn8_7": {
-      "rotulo": "FUI CONSTITUÍDA",
-      "texto": "Lê o hebreu: \"Tive o principado\". — Pereira."
+      "rotulo": "(7) FUI CONSTITUÍDA",
+      "texto": "Lê o hebreu: “Tive o principado”. — Pereira."
     }
   }
 }

@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-09.pdf",
+      "paginas": [
+        38,
+        40
+      ],
+      "sha256": "5fee455fedb7b7347fff5c722cc331a21cd7a52aab459e8e982815674ce6e50c"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "O Senhor Deus me mostrou"
+  },
+  "ultimo": {
+    "versiculo": 14,
+    "trecho": "nunca mais se levantarão. (5)"
+  },
+  "recorte_sha256": "48c0f5d3f39dfeba746b5fade9819bcd9def924bbaa3a4c53c761a20e83bffe5",
+  "observacao": "Páginas 38 e 40 compartilhadas. A nota 2 continua na p. 39.",
+  "ocr_sha256": "25cd4d7988344921263b76a434782beaead2efbf6f44e75d5ae5bc1d3aef0165"
+}

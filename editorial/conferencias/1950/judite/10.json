@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-04.pdf",
+      "paginas": [
+        264,
+        267
+      ],
+      "sha256": "fad53e8049c9eedc2303199892c89996149946e6054e68efa096b4c8ce62bd94"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Sucedeu pois que tendo"
+  },
+  "ultimo": {
+    "versiculo": 20,
+    "trecho": "por mandado do seu senhor. (3)"
+  },
+  "recorte_sha256": "bb09967137a32d1f2651e3c0db57b6ad4a3f5d2f6b9f4381c659882902860201",
+  "observacao": "Páginas 264 e 267 compartilhadas com 9 e 11. O v. 20 atravessa páginas.",
+  "ocr_sha256": "8d47fd9cc0f9614be088240693e3c91cccac1c9bf044c2f2c38b67c1ce971baa"
+}

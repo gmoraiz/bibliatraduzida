@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-09.pdf",
+      "paginas": [
+        28,
+        30
+      ],
+      "sha256": "5fee455fedb7b7347fff5c722cc331a21cd7a52aab459e8e982815674ce6e50c"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Ouvi esta palavra, vacas gordas"
+  },
+  "ultimo": {
+    "versiculo": 13,
+    "trecho": "o Senhor Deus dos exércitos."
+  },
+  "recorte_sha256": "482a0d7cf5e9c8022aac6ba504c4b9ec6e4ff3e81ef4857710fda1b9f69f7e12",
+  "observacao": "Vv. 5 e 12 em duas páginas. A p. 30 abre o cap. 5.",
+  "ocr_sha256": "f99964f03d32d37d136928bf4f4647ed6729c0724a0b691fac271413fa74e743"
+}

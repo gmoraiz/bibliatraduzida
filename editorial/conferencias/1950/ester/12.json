@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-04.pdf",
+      "paginas": [
+        317,
+        317
+      ],
+      "sha256": "fad53e8049c9eedc2303199892c89996149946e6054e68efa096b4c8ce62bd94"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "E morava então"
+  },
+  "ultimo": {
+    "versiculo": 6,
+    "trecho": "que haviam sido mortos."
+  },
+  "recorte_sha256": "1ff9ac7bb7ce9d1a4f6c8201b5fb38b0ccc6bdacb055acd59993f471ea62ad78",
+  "observacao": "Página comum a 11. O texto de transição após 6 continua na p. 318 do volume 4, antes do título de 13.",
+  "ocr_sha256": "167de15e5fbd18d0cd55da82acf147dfabea1b5d9aa06a21d7e7ac0167fb3545"
+}

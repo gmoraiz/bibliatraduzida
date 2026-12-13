@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-05.pdf",
+      "paginas": [
+        409,
+        411
+      ],
+      "sha256": "44d5189a26a2f5236151235dbb0274f9b979e2c53841f489cfabb5d828ec2d21"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "A sabedoria edificou"
+  },
+  "ultimo": {
+    "versiculo": 18,
+    "trecho": "do inferno. (7)"
+  },
+  "observacao": "A p. 409 inclui o fim de 8 e a p. 411 inclui a epígrafe de 10.",
+  "recorte_sha256": "8502d0cbcf5265285a63e5b3b7bf306a64c61ce969a57ff1c2cfb90bc61023d7",
+  "ocr_sha256": "622cf67908b475918160a2e8288d21a1e4df8aa204185f95f75b06a117192f24"
+}

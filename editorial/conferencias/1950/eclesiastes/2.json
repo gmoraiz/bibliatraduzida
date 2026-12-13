@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-06.pdf",
+      "paginas": [
+        55,
+        58
+      ],
+      "sha256": "addd7af5bd175a522cceb9108079c389b561a0ae4d7f024a30174e1556179486"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Eu disse no meu coração"
+  },
+  "ultimo": {
+    "versiculo": 26,
+    "trecho": "espírito bem inútil."
+  },
+  "recorte_sha256": "166d106379cd768865869877262651f0f0d19df8a29631a2bb25939becb15f79",
+  "observacao": "Páginas 55 e 58 compartilhadas com 1 e 3. Notas (1)–(4) nas pp. 55–56.",
+  "ocr_sha256": "21450e1fa47e1b26e4c514910303f6e7d08946c818d9beb00d86864a29ab4975"
+}

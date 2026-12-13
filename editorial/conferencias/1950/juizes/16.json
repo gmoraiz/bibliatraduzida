@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-02.pdf",
+      "paginas": [
+        420,
+        424
+      ],
+      "sha256": "f13458ab608159cda4947bc31c77505c5aeaf2c3a6594516b953d3376c5c858b"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Depois foi Sansão para Gaza"
+  },
+  "ultimo": {
+    "versiculo": 31,
+    "trecho": "de Israel vinte anos. (8)"
+  },
+  "recorte_sha256": "6d084f744123e65d5889f6ad7d6f9c849b6b53c3b02091b32a21e2d80ebb4650",
+  "observacao": "O capítulo ocupa as páginas 420 a 424, sem página compartilhada.",
+  "ocr_sha256": "0cfb0e0df76ceacf6be82168045a2e3a3993015bcccf506dbc427ee8f8fd22cf"
+}

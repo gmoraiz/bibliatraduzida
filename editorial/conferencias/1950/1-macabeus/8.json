@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-09.pdf",
+      "paginas": [
+        227,
+        232
+      ],
+      "sha256": "5fee455fedb7b7347fff5c722cc331a21cd7a52aab459e8e982815674ce6e50c"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Então ouviu Judas falar"
+  },
+  "ultimo": {
+    "versiculo": 32,
+    "trecho": "por mar, e por terra."
+  },
+  "recorte_sha256": "22a0cbda9df4ca6bd6931d03dd0d174a94f0e7a955ca6fba05533d3b2d4d832f",
+  "observacao": "A nota (2) continua na p. 228, a (5) na p. 229 e a (8) na p. 231. A p. 232 contém o início de 9. As fotografias documentam as perdas em 1 Mc 8,18, nota (8) «êl[e]» (p. 231), 1 Mc 8,26 «ne[m]» (p. 231). As restituições são conjecturais. A nota (3) traz «religião», e o v. 22, «meteram a Jerusalém».",
+  "ocr_sha256": "491bf97003dfcf64e57c49e10e6c08c212108679b6dffeb367d6b04c175f991e"
+}

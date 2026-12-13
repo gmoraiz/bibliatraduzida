@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-06.pdf",
+      "paginas": [
+        23,
+        27
+      ],
+      "sha256": "addd7af5bd175a522cceb9108079c389b561a0ae4d7f024a30174e1556179486"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Estas são também Parábolas"
+  },
+  "ultimo": {
+    "versiculo": 28,
+    "trecho": "conter o seu espírito."
+  },
+  "observacao": "A p. 23 inclui o fim de 24 e a p. 27 inclui 26:1.",
+  "recorte_sha256": "5c604801d4c9538804be5152f73944531fea96cd3bd225490640e5f46ffc7f47",
+  "ocr_sha256": "ec4e8b840b9df4b454753c8d1aedbe40ef40880ce6edb51bc99b76ef18b2e486"
+}

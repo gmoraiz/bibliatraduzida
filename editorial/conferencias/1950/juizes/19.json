@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-02.pdf",
+      "paginas": [
+        430,
+        433
+      ],
+      "sha256": "f13458ab608159cda4947bc31c77505c5aeaf2c3a6594516b953d3376c5c858b"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Houve um certo homem levita"
+  },
+  "ultimo": {
+    "versiculo": 30,
+    "trecho": "o que se deve fazer neste caso."
+  },
+  "recorte_sha256": "da76b51fa5ca651894554bd59520bc3833a75a4e861d5c780f3958e77c223deb",
+  "observacao": "A página 430 contém também o fim do capítulo 18.",
+  "ocr_sha256": "7058dbc2b5908a01edbfcb386b809e96282528cdd22ae1db412b1a65c14a2182"
+}

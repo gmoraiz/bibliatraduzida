@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-09.pdf",
+      "paginas": [
+        71,
+        73
+      ],
+      "sha256": "5fee455fedb7b7347fff5c722cc331a21cd7a52aab459e8e982815674ce6e50c"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Ouvi o que diz o Senhor"
+  },
+  "ultimo": {
+    "versiculo": 16,
+    "trecho": "sôbre vós o opróbrio do meu povo."
+  },
+  "recorte_sha256": "8e5ffdce208b1c9b9d818dd1706afc8bd6c6994172eca5711130e03082c87016",
+  "observacao": "Extremos comuns a 5 e 7. O rodapé da p. 73 é de 6:13.",
+  "ocr_sha256": "8a2533df0b3da2d9362092f5c415ca77b077a3e7796c2905d65341edccf46eb9"
+}

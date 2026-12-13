@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-04.pdf",
+      "paginas": [
+        277,
+        278
+      ],
+      "sha256": "fad53e8049c9eedc2303199892c89996149946e6054e68efa096b4c8ce62bd94"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Quando pois todo o exército"
+  },
+  "ultimo": {
+    "versiculo": 15,
+    "trecho": "e das cítaras. (3)"
+  },
+  "recorte_sha256": "e3aa2ec0ea09310cc04f2fd5ad82bb6f6d5aa67a9abd503302de4744eec963f9",
+  "observacao": "Retirada a p. suplementar 279 do volume IV, com a continuação da nota (3) sob o início de 16.",
+  "ocr_sha256": "657662c1edad62f48861835d69883f8cb1964b0371f9f75994df75539ec7ed1e"
+}

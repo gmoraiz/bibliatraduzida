@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-04.pdf",
+      "paginas": [
+        302,
+        303
+      ],
+      "sha256": "fad53e8049c9eedc2303199892c89996149946e6054e68efa096b4c8ce62bd94"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Passou o rei aquela noite"
+  },
+  "ultimo": {
+    "versiculo": 14,
+    "trecho": "que a rainha havia preparado."
+  },
+  "recorte_sha256": "a17f5db63629aeae2bb5f15079ca88f6d5c4bb9380b6696f697eb9a5c6a02c5b",
+  "observacao": "V. 8 atravessa as páginas. Rodapé da p. 302 pertence a 5:14.",
+  "ocr_sha256": "2c40ea9c97740cd3f09af93fbdf524eab16f1126d074041bc92f8413d88426a0"
+}

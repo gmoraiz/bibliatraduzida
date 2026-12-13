@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-06.pdf",
+      "paginas": [
+        58,
+        60
+      ],
+      "sha256": "addd7af5bd175a522cceb9108079c389b561a0ae4d7f024a30174e1556179486"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Tôdas as coisas têm seu tempo"
+  },
+  "ultimo": {
+    "versiculo": 22,
+    "trecho": "há de ser depois dêle?"
+  },
+  "recorte_sha256": "1d24cfd0d06e37159e39d2e2bac5650f6bd7a5097000f0e576abb9089212649b",
+  "observacao": "Início na p. 58 após 2. Notas (1) e (2) nas pp. 59 e 60.",
+  "ocr_sha256": "f55bc1cfe5355e2a974c63962905b21d34eaa716d460309ae1ccd7b48c897b0f"
+}

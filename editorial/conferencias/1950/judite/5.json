@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-04.pdf",
+      "paginas": [
+        248,
+        252
+      ],
+      "sha256": "fad53e8049c9eedc2303199892c89996149946e6054e68efa096b4c8ce62bd94"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Deu-se pois aviso"
+  },
+  "ultimo": {
+    "versiculo": 29,
+    "trecho": "fora êle não há outro."
+  },
+  "recorte_sha256": "cedfb0385c878b24260a006f81f9359332a3dc26e82a40ec3128d730745e885c",
+  "observacao": "Páginas 248 e 252 compartilhadas com 4 e 6. V. 12 continua na p. 250.",
+  "ocr_sha256": "48025e6a84ad0ae44a04fa95bee673de80f6946e34a6f1dad4bf8c0f158efe5f"
+}

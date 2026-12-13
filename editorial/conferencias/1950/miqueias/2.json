@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-09.pdf",
+      "paginas": [
+        63,
+        65
+      ],
+      "sha256": "5fee455fedb7b7347fff5c722cc331a21cd7a52aab459e8e982815674ce6e50c"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Ai dos que pensais coisas inúteis"
+  },
+  "ultimo": {
+    "versiculo": 13,
+    "trecho": "que marchará à testa dêles."
+  },
+  "recorte_sha256": "b8c097c2e3e48d3d23437a2680ad2ff3bfe09b9497144f2c9622af469f00da40",
+  "observacao": "Extremos comuns a 1 e 3. 2:2 e 2:9 continuam nas páginas seguintes.",
+  "ocr_sha256": "c6a35c973ac91a87bc8e01faf8a800d63228cc4b4ada6eda0a567c7e104cb7c7"
+}

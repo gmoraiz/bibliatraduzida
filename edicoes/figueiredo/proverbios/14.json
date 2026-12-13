@@ -4,8 +4,7 @@
   "versiculos": [
     {
       "n": 1,
-      "texto": "A mulher prudente edifica a sua casa. A insipiente destruirá ainda com as suas mãos a que está já feita.",
-      "nota": "fn14_1"
+      "texto": "A mulher prudente edifica a sua casa. A insipiente destruirá ainda com as suas mãos a que está já feita. <sup data-nota=\"fn14_1\">(1)</sup>"
     },
     {
       "n": 2,
@@ -13,8 +12,7 @@
     },
     {
       "n": 3,
-      "texto": "Na bôca do insensato está a vara da soberba: Mas os lábios dos sábios são os que os conservam.",
-      "nota": "fn14_2"
+      "texto": "Na bôca do insensato está a vara da soberba: Mas os lábios dos sábios são os que os conservam. <sup data-nota=\"fn14_2\">(2)</sup>"
     },
     {
       "n": 4,
@@ -50,8 +48,7 @@
     },
     {
       "n": 12,
-      "texto": "Há um caminho, que parece direito ao homem: E no cabo êle guia para a morte.",
-      "nota": "fn14_3"
+      "texto": "Há um caminho, que parece direito ao homem: E no cabo êle guia para a morte. <sup data-nota=\"fn14_3\">(3)</sup>"
     },
     {
       "n": 13,
@@ -59,13 +56,11 @@
     },
     {
       "n": 14,
-      "texto": "O insensato será farto dos seus caminhos, e o homem virtuoso ficará superior a êle.",
-      "nota": "fn14_4"
+      "texto": "O insensato será farto dos seus caminhos, e o homem virtuoso ficará superior a êle. <sup data-nota=\"fn14_4\">(4)</sup>"
     },
     {
       "n": 15,
-      "texto": "O inocente dá crédito a tudo o que se lhe diz: O sagaz considera os seus passos. Ao filho que não é sincero, nada lhe sairá bom: Mas o servo que tem juízo, será afortunado nas suas emprêsas, e ver-se-á bem dirigido no seu caminho.",
-      "nota": "fn14_5"
+      "texto": "O inocente dá crédito a tudo o que se lhe diz: O sagaz considera os seus passos. Ao filho que não é sincero, nada lhe sairá bom: Mas o servo que tem juízo, será afortunado nas suas emprêsas, e ver-se-á bem dirigido no seu caminho. <sup data-nota=\"fn14_5\">(5)</sup>"
     },
     {
       "n": 16,
@@ -77,8 +72,7 @@
     },
     {
       "n": 18,
-      "texto": "Os imprudentes possuirão a loucura: E os sagazes esperarão a ciência.",
-      "nota": "fn14_6"
+      "texto": "Os imprudentes possuirão a loucura: E os sagazes esperarão a ciência. <sup data-nota=\"fn14_6\">(6)</sup>"
     },
     {
       "n": 19,
@@ -90,8 +84,7 @@
     },
     {
       "n": 21,
-      "texto": "Aquêle que despreza ao seu próximo, peca: Mas o que se compadece do pobre será bem-aventurado. Aquêle que crê no Senhor ama a misericórdia.",
-      "nota": "fn14_7"
+      "texto": "Aquêle que despreza ao seu próximo, peca: Mas o que se compadece do pobre será bem-aventurado. Aquêle que crê no Senhor ama a misericórdia. <sup data-nota=\"fn14_7\">(7)</sup>"
     },
     {
       "n": 22,
@@ -99,13 +92,11 @@
     },
     {
       "n": 23,
-      "texto": "Em todo o trabalho haverá abundância: Mas onde há muitíssimas palavras, aí freqüentemente se acha a indigência.",
-      "nota": "fn14_8"
+      "texto": "Em todo o trabalho haverá abundância: Mas onde há muitíssimas palavras, aí freqüentemente se acha a indigência. <sup data-nota=\"fn14_8\">(8)</sup>"
     },
     {
       "n": 24,
-      "texto": "As riquezas dos sábios são a sua coroa: A fatuidade dos insensatos é imprudência.",
-      "nota": "fn14_9"
+      "texto": "As riquezas dos sábios são a sua coroa: A fatuidade dos insensatos é imprudência. <sup data-nota=\"fn14_9\">(9)</sup>"
     },
     {
       "n": 25,
@@ -129,13 +120,11 @@
     },
     {
       "n": 30,
-      "texto": "A saúde do coração é a vida da carne: A inveja é a podridão dos ossos.",
-      "nota": "fn14_10"
+      "texto": "A saúde do coração é a vida da carne: A inveja é a podridão dos ossos. <sup data-nota=\"fn14_10\">(10)</sup>"
     },
     {
       "n": 31,
-      "texto": "O que calunia ao necessitado, insulta ao que o criou: Mas honra-o aquêle que se compadece do pobre.",
-      "nota": "fn14_11"
+      "texto": "O que calunia ao necessitado, insulta ao que o criou: Mas honra-o aquêle que se compadece do pobre. <sup data-nota=\"fn14_11\">(11)</sup>"
     },
     {
       "n": 32,
@@ -143,8 +132,7 @@
     },
     {
       "n": 33,
-      "texto": "A sabedoria descansa no coração do prudente, e êle instruirá todos os ignorantes.",
-      "nota": "fn14_12"
+      "texto": "A sabedoria descansa no coração do prudente, e êle instruirá todos os ignorantes. <sup data-nota=\"fn14_12\">(12)</sup>"
     },
     {
       "n": 34,
@@ -157,51 +145,51 @@
   ],
   "notas": {
     "fn14_1": {
-      "rotulo": "A MULHER PRUDENTE EDIFICA A SUA CASA",
-      "texto": "Promove os bens dela com a sua vigilância, zêlo, acertado govôrno e boa educação de seus filhos."
+      "rotulo": "(1) A MULHER PRUDENTE EDIFICA A SUA CASA",
+      "texto": "Promove os bens dela com a sua vigilância, zêlo, acertado govêrno e boa educação de seus filhos."
     },
     "fn14_2": {
-      "rotulo": "NA BÔCA DO INSENSATO ESTÁ A VARA DA SOBERBA",
+      "rotulo": "(2) NA BÔCA DO INSENSATO ESTÁ A VARA DA SOBERBA",
       "texto": "Na língua tem o insensato a origem do merecido castigo da sua soberba, ou porque se atreve a fazer-se juiz do próximo, chegando a infamar até os mesmos inocentes, ou porque as suas conversações o patenteiam mais digno de riso que de atenção. — Pereira."
     },
     "fn14_3": {
-      "rotulo": "HÁ UM CAMINHO, QUE PARECE DIREITO AO HOMEM",
+      "rotulo": "(3) HÁ UM CAMINHO, QUE PARECE DIREITO AO HOMEM",
       "texto": "Esta mesma sentença se repete adiante no capítulo 16, versículo 25. Ela se verifica da falsa piedade, da falsa penitência, do zêlo indiscreto, da doutrina só aparentemente provável. E tanto os consultores, como os consulentes a devem trazer sempre na memória, para se não deixarem enganar de probabilidades, quando estas mais tendem a lisonjear as paixões humanas, do que a fomentar a sólida piedade. — Pereira."
     },
     "fn14_4": {
-      "rotulo": "O INSENSATO SERÁ FARTO DOS SEUS CAMINHOS",
+      "rotulo": "(4) O INSENSATO SERÁ FARTO DOS SEUS CAMINHOS",
       "texto": "Castigarão ao insensato os seus costumes, e até ficar desgraçadamente farto receberá o pago, que mereceu pelas suas depravadas ações. Ou, pôsto que o insensato se farte das suas paixões, e daquelas coisas que desejou, será todavia de muito melhor condição o homem virtuoso. — Menochio."
     },
     "fn14_5": {
-      "rotulo": "AO FILHO QUE NÃO É SINCERO",
+      "rotulo": "(5) AO FILHO QUE NÃO É SINCERO",
       "texto": "Êste versículo não se lê no hebreu, nem na versão de S. Jerônimo, nem nos Setenta do cardeal Ximenes, nem nos manuscritos latinos, nem em várias edições da Vulgata; mas trazem-no alguns exemplares gregos e latinos, no capítulo 13, versículo 13. — Calmet."
     },
     "fn14_6": {
-      "rotulo": "E OS SAGAZES ESPERARÃO A CIÊNCIA",
-      "texto": "A lição do texto hebreu é: \"E os prudentes se coroarão da sabedoria.\" — Pereira."
+      "rotulo": "(6) E OS SAGAZES ESPERARÃO A CIÊNCIA",
+      "texto": "A lição do texto hebreu é: \"E os prudentes se coroarão da sabedoria. — Pereira."
     },
     "fn14_7": {
-      "rotulo": "AQUÊLE QUE CRÊ NO SENHOR",
+      "rotulo": "(7) AQUÊLE QUE CRÊ NO SENHOR",
       "texto": "Êste verso falta no hebreu, e em S. Jerônimo, e no grego, e nos antigos manuscritos latinos. — Calmet."
     },
     "fn14_8": {
-      "rotulo": "EM TODO O TRABALHO HAVERÁ ABUNDÂNCIA",
+      "rotulo": "(8) EM TODO O TRABALHO HAVERÁ ABUNDÂNCIA",
       "texto": "A abundância é filha do trabalho e da indústria; a indigência, porém, das palavras desacompanhadas de obras. — Pereira."
     },
     "fn14_9": {
-      "rotulo": "AS RIQUEZAS DOS SÁBIOS",
+      "rotulo": "(9) AS RIQUEZAS DOS SÁBIOS",
       "texto": "Os sábios com liberalidade e honra sabem usar das riquezas, quando as convertem e despendem sàbiamente em proveito dos outros: mas os insensatos sempre são insensatos; e em tôdas as coisas que empreendem, manifestam a sua demência. — Calmet."
     },
     "fn14_10": {
-      "rotulo": "A SAÚDE DO CORAÇÃO",
-      "texto": "O sentido é, que a saúde do corpo depende muito da tranquilidade do espírito, e que a inveja roi os ossos, e em certo modo os apodrece. — Menochio."
+      "rotulo": "(10) A SAÚDE DO CORAÇÃO",
+      "texto": "O sentido é, que a saúde do corpo depende muito da tranqüilidade do espírito, e que a inveja roi os ossos, e em certo modo os apodrece. — Menochio."
     },
     "fn14_11": {
-      "rotulo": "O QUE CALUNIA",
-      "texto": "Isto é, o que ultraja com afrontosa contumélia ao necessitado, só porque o é, insulta, ou como à letra diz o texto, lança em rosto ao seu mesmo Criador a pobreza; porque diz Cristo: \"O que deste a um dêstes pequeninos, a mim o fizeste\"; ou porque parece repreender e condenar a Deus, que dispôs, quis e permitiu que fôsse pobre. É o sentido que tem o verbo original liascliack, que significa agere violenter et injuste, Lexicon Hebraicum, que a Vulgata traduziu por calumniare."
+      "rotulo": "(11) O QUE CALUNIA",
+      "texto": "Isto é, o que ultraja com afrontosa contumélia ao necessitado, só porque o é, insulta, ou como à letra diz o texto, lança em rosto ao seu mesmo Criador a pobreza; porque diz Cristo: \"O que deste a um dêstes pequeninos, a mim o fizeste:\" ou porque parece repreender e condenar a Deus, que dispôs, quis e permitiu que fôsse pobre. E’ o sentido que tem o verbo original haschak, que significa agere violenter et injuste. Lexicon Hebraicum, que a Vulgata traduziu por calumniare."
     },
     "fn14_12": {
-      "rotulo": "E ÊLE INSTRUIRÁ TODOS OS IGNORANTES",
+      "rotulo": "(12) E ÊLE INSTRUIRÁ TODOS OS IGNORANTES",
       "texto": "O hebreu lê: \"E será conhecido no meio dos insensatos.\" Os Setenta: \"E no coração dos insensatos se não divisa.\" — Pereira."
     }
   }

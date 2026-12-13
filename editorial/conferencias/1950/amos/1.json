@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-09.pdf",
+      "paginas": [
+        21,
+        23
+      ],
+      "sha256": "5fee455fedb7b7347fff5c722cc331a21cd7a52aab459e8e982815674ce6e50c"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Palavras de Amós, que foi"
+  },
+  "ultimo": {
+    "versiculo": 15,
+    "trecho": "príncipes, diz o Senhor. (5)"
+  },
+  "recorte_sha256": "0328a3912207eeecc301d4ac488b0c6f1524ab2bc6d6b7fa5d84e547218d4af0",
+  "observacao": "Notas 1–5 nas pp. 21–23.",
+  "ocr_sha256": "3413490671d3bcab1a6adbb8bd5e33491c9e9cb25ecdd9fabf574bab65a57a71"
+}

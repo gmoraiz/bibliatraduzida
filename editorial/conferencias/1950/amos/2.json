@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-09.pdf",
+      "paginas": [
+        24,
+        25
+      ],
+      "sha256": "5fee455fedb7b7347fff5c722cc331a21cd7a52aab459e8e982815674ce6e50c"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Isto diz o Senhor: Depois"
+  },
+  "ultimo": {
+    "versiculo": 16,
+    "trecho": "naquele dia, diz o Senhor."
+  },
+  "recorte_sha256": "feb0526b44b33cda3e3966f578561c7f49a4de42df22c873b14b1adf3d1d021f",
+  "observacao": "O v. 8 continua na p. 25.",
+  "ocr_sha256": "e247ccf937914b3a1c1d92e48fbd6e6914d99011ddc62dfbebb705322e865fa5"
+}

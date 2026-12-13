@@ -4,17 +4,15 @@
   "versiculos": [
     {
       "n": 1,
-      "texto": "Melhor é o pobre, que anda na sua simplicidade, do que o rico torcendo os seus beiços, e sendo insensato.",
-      "nota": "fn19_1"
+      "texto": "Melhor é o pobre, que anda na sua simplicidade, do que o rico torcendo os seus beiços, e sendo insensato. <sup data-nota=\"fn19_1\">(1)</sup>"
     },
     {
       "n": 2,
-      "texto": "Onde não há ciência da alma não há bem: E o que pelo ardimento dos pés é apressado, tropeçará."
+      "texto": "Onde não há ciência dalma não há bem: E o que pelo ardimento dos pés é apressado, tropeçará."
     },
     {
       "n": 3,
-      "texto": "A estultícia do homem arma sancadilha aos seus passos: E êle ferve no seu coração contra Deus.",
-      "nota": "fn19_2"
+      "texto": "A estultícia do homem arma sancadilha aos seus passos: E êle ferve no seu coração contra Deus. <sup data-nota=\"fn19_2\">(2)</sup>"
     },
     {
       "n": 4,
@@ -26,8 +24,7 @@
     },
     {
       "n": 6,
-      "texto": "São muitos os que honram a pessoa do poderoso, e os que são amigos do que reparte dádivas.",
-      "nota": "fn19_3"
+      "texto": "São muitos os que honram a pessoa do poderoso, e os que são amigos do que reparte dádivas. <sup data-nota=\"fn19_3\">(3)</sup>"
     },
     {
       "n": 7,
@@ -43,8 +40,7 @@
     },
     {
       "n": 10,
-      "texto": "Ao insensato não estão bem as delícias: Nem ao servo o dominar aos príncipes.",
-      "nota": "fn19_4"
+      "texto": "Ao insensato não estão bem as delícias: Nem ao servo o dominar aos príncipes. <sup data-nota=\"fn19_4\">(4)</sup>"
     },
     {
       "n": 11,
@@ -56,13 +52,11 @@
     },
     {
       "n": 13,
-      "texto": "O filho insensato é a dor do pai: E a mulher amiga de litígios é como o telhado, que está revendo continuamente em goteiras.",
-      "nota": "fn19_5"
+      "texto": "O filho insensato é a dor do pai: E a mulher amiga de litígios é como o telhado, que está revendo continuamente em goteiras. <sup data-nota=\"fn19_5\">(5)</sup>"
     },
     {
       "n": 14,
-      "texto": "Os pais dão casas e riquezas, porém o Senhor dá propriamente uma mulher de prudência.",
-      "nota": "fn19_6"
+      "texto": "Os pais dão casas e riquezas, porém o Senhor dá pròpriamente uma mulher de prudência. <sup data-nota=\"fn19_6\">(6)</sup>"
     },
     {
       "n": 15,
@@ -78,13 +72,11 @@
     },
     {
       "n": 18,
-      "texto": "Castiga a teu filho enquanto há esperança da emenda: Mas não chegue a tua severidade ao excesso de lhe dares a morte.",
-      "nota": "fn19_7"
+      "texto": "Castiga a teu filho enquanto há esperança da emenda: Mas não chegue a tua severidade ao excesso de lhe dares a morte. <sup data-nota=\"fn19_7\">(7)</sup>"
     },
     {
       "n": 19,
-      "texto": "O que é impaciente suportará o dano: E quando o deixar, acrescentará outro.",
-      "nota": "fn19_8"
+      "texto": "O que é impaciente suportará o dano: E quando o deixar, acrescentará outro. <sup data-nota=\"fn19_8\">(8)</sup>"
     },
     {
       "n": 20,
@@ -100,8 +92,7 @@
     },
     {
       "n": 23,
-      "texto": "O temor do Senhor conduz à vida: E na abundância nadará sem a visita péssima.",
-      "nota": "fn19_9"
+      "texto": "O temor do Senhor conduz à vida: E na abundância nadará sem a visita péssima. <sup data-nota=\"fn19_9\">(9)</sup>"
     },
     {
       "n": 24,
@@ -109,8 +100,7 @@
     },
     {
       "n": 25,
-      "texto": "Castigado o pernicioso, far-se-á mais sábio o insensato: Mas se repreenderes ao sábio, êle entenderá o aviso.",
-      "nota": "fn19_10"
+      "texto": "Castigado o pernicioso, far-se-á mais sábio o insensato: Mas se repreenderes ao sábio, êle entenderá o aviso. <sup data-nota=\"fn19_10\">(10)</sup>"
     },
     {
       "n": 26,
@@ -122,57 +112,56 @@
     },
     {
       "n": 28,
-      "texto": "A testemunha iníqua faz zombaria da justiça: E a bôca dos ímpios devora a iniquidade."
+      "texto": "A testemunha iníqua faz zombaria da justiça: E a bôca dos ímpios devora a iniqüidade."
     },
     {
       "n": 29,
-      "texto": "Prontos estão os juízos para os mofadores: E os martelos batentes para os corpos dos insensatos.",
-      "nota": "fn19_11"
+      "texto": "Prontos estão os juízos para os mofadores: E os martelos batentes para os corpos dos insensatos. <sup data-nota=\"fn19_11\">(11)</sup>"
     }
   ],
   "notas": {
     "fn19_1": {
-      "rotulo": "O RICO",
+      "rotulo": "(1) O RICO",
       "texto": "A palavra dives, rico, não se lê no hebreu, no caldeu, nos Setenta, nem em várias edições latinas. Os Setenta da edição romana totalmente omitem os primeiros dois versículos dêste capítulo, porém não faltam na do cardeal Ximenes. — Calmet. TORCENDO OS SEUS BEIÇOS — Para enganar. — Pereira."
     },
     "fn19_2": {
-      "rotulo": "E ÊLE FERVE",
+      "rotulo": "(2) E ÊLE FERVE",
       "texto": "Agasta-se contra Deus, atribuindo, não à sua estultícia, como devera, mas ao mesmo Deus, o terem sucedido mal os seus negócios. — Menochio."
     },
     "fn19_3": {
-      "rotulo": "DO QUE REPARTE DÁDIVAS",
+      "rotulo": "(3) DO QUE REPARTE DÁDIVAS",
       "texto": "Confira-se com êste acima o versículo 4. — Pereira."
     },
     "fn19_4": {
-      "rotulo": "AO INSENSATO NÃO ESTÃO BEM AS DELÍCIAS",
-      "texto": "O insensato não sabe usar dos deleites, abusa dêles sem lei, nem medida, por cuja causa nesses mesmos gostos achará a ruína da sua alma e da sua saúde. — Calmet. NEM AO SERVO — É esta uma das coisas que, segundo o mesmo Salomão, adiante 30,24, diz, perturba, inverte, revolta e confunde o mundo. — Pereira."
+      "rotulo": "(4) AO INSENSATO NÃO ESTÃO BEM AS DELÍCIAS",
+      "texto": "O insensato não sabe usar dos deleites, abusa dêles sem lei, nem medida, por cuja causa nesses mesmos gostos achará a ruína da sua alma e da sua saúde. — Calmet. NEM AO SERVO — E’ esta uma das coisas que, segundo o mesmo Salomão, adiante 30, 24, diz, perturba, inverte, revolta e confunde o mundo. — Pereira."
     },
     "fn19_5": {
-      "rotulo": "EM GOTEIRAS",
+      "rotulo": "(5) EM GOTEIRAS",
       "texto": "Assim como as goteiras contínuas do telhado arruinam o edifício, assim também inquieta e desordena a família a mulher contenciosa."
     },
     "fn19_6": {
-      "rotulo": "PORÉM O SENHOR",
-      "texto": "Com êste lugar têm alegado os Santos Padres, para provarem que não é lícito aos católicos celebrar matrimónios com mulheres infiéis. — Calmet."
+      "rotulo": "(6) PORÉM O SENHOR",
+      "texto": "Com êste lugar têm alegado os Santos Padres, para provarem que não é lícito aos católicos celebrar matrimônios com mulheres infiéis. — Calmet."
     },
     "fn19_7": {
-      "rotulo": "ENQUANTO HÁ ESPERANÇA",
-      "texto": "Êste é o sentido, que do hebreu exprimiu de Carrières. A Vulgata diz: ne desperes: o que Sacy verteu \"e não desesperes.\" Confiram-se os lugares do apóstolo aos Ef 6,4, e aos Col 3,21."
+      "rotulo": "(7) ENQUANTO HÁ ESPERANÇA",
+      "texto": "Êste é o sentido, que do hebreu exprimiu de Carrières. A Vulgata diz: ne desperes: o que Sacy verteu \"e não desesperes.\" Confiram-se os lugares do apóstolo aos Ef 6, 4, e aos Col 3, 21."
     },
     "fn19_8": {
-      "rotulo": "O QUE É IMPACIENTE",
-      "texto": "O sentido da Vulgata parece ser, que todo aquêle que não sopeia a ira, experimentará muitos males e quando se livrár dum, virá, não se emendando, a cair noutro. Alguns, entendendo êste lugar do filho, traduzem: E se roubar, acrescentará outro roubo. Porque, se o pai desesperado já da emenda do filho, deixa de o castigar, experimentará os tristes efeitos da sua falta de paciência nos multiplicados roubos, que o mesmo filho livremente fôr cometendo, até acabar a vida num patíbulo. Mas indo a tradução encostada ao hebreu, segundo as notas que propuseram Bossuet e Calmet, e segundo no corpo o exprimiu de Carrières, pode-se verter êste lugar do seguinte modo: \"Porque aquêle que é assim impaciente, sofrerá a pena que merece, e se tu o deixas impunido, êle continuará a fazer pior.\" — Pereira."
+      "rotulo": "(8) O QUE É IMPACIENTE",
+      "texto": "O sentido da Vulgata parece ser, que todo aquêle que não sopeia a ira, experimentará muitos males e quando se livrár dum, virá, não se emendando, a cair noutro. Alguns, entendendo êste lugar do filho, traduzem: E se roubar, acrescentará outro roubo. Porque, se o pai desesperado já da emenda do filho, deixa de o castigar, experimentará os tristes efeitos da sua falta de paciência nos multiplicados roubos, que o mesmo filho livremente fôr cometendo, até acabar a vida num patíbulo. Mas indo a tradução encostada ao hebreu, segundo as notas que propuseram Bossuet e Calmet, e segundo no corpo o exprimiu de Carrières, pode-se verter êste lugar do seguinte modo: \"Porque aquêle que é assim impaciente, sofrerá a pena que merece, e se tu o deixas impunido, êle continuará a fazer pior. — Pereira."
     },
     "fn19_9": {
-      "rotulo": "SEM A VISITA PÉSSIMA",
-      "texto": "De tal sorte, que nenhuma calamidade transtorne o seu caminho. Deus não o visitará quando estiver irado, viverá seguro e em paz. Muitos códices latinos lêem: Absque visitatione pessimi: Sem a visita do péssimo: isto é, do demónio. O demónio não o vencerá, se Deus permite que o justo seja tentado, como Jó e Tobias, êle sairá vencedor da batalha: com esta experiência ficará cada vez mais provada a sua virtude. — Calmet."
+      "rotulo": "(9) SEM A VISITA PÉSSIMA",
+      "texto": "De tal sorte, que nenhuma calamidade transtorne o seu caminho. Deus não o visitará quando estiver irado, viverá seguro e em paz. Muitos códices latinos lêem: Absque visitatione pessimi: Sem a visita do péssimo: isto é, do demônio. O demônio não o vencerá, se Deus permite que o justo seja tentado, como Jó e Tobias, êle sairá vencedor da batalha: com esta experiência ficará cada vez mais provada a sua virtude. — Calmet."
     },
     "fn19_10": {
-      "rotulo": "CASTIGADO",
+      "rotulo": "(10) CASTIGADO",
       "texto": "Aos maus serve de escarmento o castigo que vêem executar nos malfeitores, perversos e facinorosos; mas ao homem sisudo e avisado basta, para se emendar, uma leve repreensão, ou aviso. — Pereira."
     },
     "fn19_11": {
-      "rotulo": "PRONTOS ESTÃO OS JUÍZOS",
+      "rotulo": "(11) PRONTOS ESTÃO OS JUÍZOS",
       "texto": "Vem nisto a dizer o sábio, que a todos os maus e ímpios aguarda o castigo proporcionado e correspondente à grandeza e enormidade dos seus crimes. — Pereira."
     }
   }

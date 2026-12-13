@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-09.pdf",
+      "paginas": [
+        177,
+        185
+      ],
+      "sha256": "5fee455fedb7b7347fff5c722cc331a21cd7a52aab459e8e982815674ce6e50c"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "E aconteceu que depois que Alexandre"
+  },
+  "ultimo": {
+    "versiculo": 67,
+    "trecho": "uma ira por extremo grande. (10)"
+  },
+  "recorte_sha256": "fa13371f8bfb028efc1e73c936a7ad559a9bf5847344fe39b387246d9f32f629",
+  "observacao": "Introdução nas pp. 171–176. A nota (1) continua na p. 178, a (3) na p. 179 e a (4) na p. 180. A p. 185 traz a nota (10) e o início do capítulo 2.",
+  "ocr_sha256": "4f776e8b0387a682b56ac7e9365cfdcbbf15e0c47935c3986f7d87957cd917d8"
+}

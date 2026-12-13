@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-09.pdf",
+      "paginas": [
+        272,
+        278
+      ],
+      "sha256": "5fee455fedb7b7347fff5c722cc331a21cd7a52aab459e8e982815674ce6e50c"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "No ano cento e setenta e dois"
+  },
+  "ultimo": {
+    "versiculo": 49,
+    "trecho": "Simão, e seus filhos."
+  },
+  "recorte_sha256": "06835990ba4dfd883de1a5fd6ec9516e46293e1e8f1e3cd7025707f34d9e51e1",
+  "observacao": "Extremos comuns a 13 e 15.",
+  "ocr_sha256": "f0b145d5ed6849a74a8d9e7a967ecf7764f19ae404531adc7bceb9e40e60d8f8"
+}

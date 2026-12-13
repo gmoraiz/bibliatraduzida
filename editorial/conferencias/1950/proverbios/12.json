@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-05.pdf",
+      "paginas": [
+        418,
+        421
+      ],
+      "sha256": "44d5189a26a2f5236151235dbb0274f9b979e2c53841f489cfabb5d828ec2d21"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Aquêle que ama"
+  },
+  "ultimo": {
+    "versiculo": 28,
+    "trecho": "para a morte."
+  },
+  "observacao": "A p. 421 inclui 13:1–4 e a nota (10) de 12.",
+  "recorte_sha256": "7c0b15742dac674c4f9ab7c57e38c70f36ecf490d039f36660c2f18f00dd37ba",
+  "ocr_sha256": "7d42dc74e9e32204c5718d86652a6cc85ea2d30f966621da3c3d22260c31a39c"
+}

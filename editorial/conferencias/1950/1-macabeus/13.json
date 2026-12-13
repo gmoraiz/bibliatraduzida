@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-09.pdf",
+      "paginas": [
+        266,
+        272
+      ],
+      "sha256": "5fee455fedb7b7347fff5c722cc331a21cd7a52aab459e8e982815674ce6e50c"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Entretanto ouviu dizer Simão"
+  },
+  "ultimo": {
+    "versiculo": 54,
+    "trecho": "João habitou em Gazara."
+  },
+  "recorte_sha256": "351964d2d1ef20498d286397da31d767389f24ecfcb974b5cd95e03ccd732690",
+  "observacao": "A p. 272 também inicia o capítulo 14.",
+  "ocr_sha256": "572bbc51d544839d43dac2fa7ed5670b90a1dbcce4a664f08e6187c7e06f154f"
+}

@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-09.pdf",
+      "paginas": [
+        300,
+        305
+      ],
+      "sha256": "5fee455fedb7b7347fff5c722cc331a21cd7a52aab459e8e982815674ce6e50c"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Gozando pois a cidade santa"
+  },
+  "ultimo": {
+    "versiculo": 40,
+    "trecho": "da conservação do erário."
+  },
+  "recorte_sha256": "f44c63c614c01fd49d6215803b79aabb72cd897817d58f3fffb4eafa1a5fadcd",
+  "observacao": "A p. 300 começa com 2,31–33. O capítulo 4 começa na página seguinte ao recorte.",
+  "ocr_sha256": "6aea934b9b69b759f5b4f0629f70a3668c7f70cea17824f7229d5f4a2f85a8e7"
+}

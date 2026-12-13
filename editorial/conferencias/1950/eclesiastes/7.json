@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-06.pdf",
+      "paginas": [
+        67,
+        69
+      ],
+      "sha256": "addd7af5bd175a522cceb9108079c389b561a0ae4d7f024a30174e1556179486"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Que necessidade tem o homem"
+  },
+  "ultimo": {
+    "versiculo": 30,
+    "trecho": "solução desta palavra? (1)"
+  },
+  "recorte_sha256": "f91866a1302cfe191920f376933b9491d49da516e31b3afeb29cb9f156160caf",
+  "observacao": "P. 67 após 6:11. O v. 22 atravessa as pp. 68–69. Nota de 7:30 na p. 69.",
+  "ocr_sha256": "fe98d0ad05cf7e5ad9de7404395de57e8fda3df373be492755bf3d72fe5698db"
+}

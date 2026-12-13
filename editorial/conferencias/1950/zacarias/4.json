@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-09.pdf",
+      "paginas": [
+        131,
+        133
+      ],
+      "sha256": "5fee455fedb7b7347fff5c722cc331a21cd7a52aab459e8e982815674ce6e50c"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "E o anjo, que falava em mim"
+  },
+  "ultimo": {
+    "versiculo": 14,
+    "trecho": "de tôda a terra. (6)"
+  },
+  "recorte_sha256": "445f05a762d4541b8bba9289aa027f1aee783ede38eb768b9f05bccbeeb7555a",
+  "observacao": "A nota (3) continua na p. 132. O v. 11 termina na p. 133, compartilhada com 5,1–2.",
+  "ocr_sha256": "5b9fccb5229e75239fcc990bad5c9aed45f0c0a979aaac3e17a58b495d134873"
+}

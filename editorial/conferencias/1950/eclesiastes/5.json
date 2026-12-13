@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-06.pdf",
+      "paginas": [
+        63,
+        65
+      ],
+      "sha256": "addd7af5bd175a522cceb9108079c389b561a0ae4d7f024a30174e1556179486"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Não digas nada inconsideradamente"
+  },
+  "ultimo": {
+    "versiculo": 19,
+    "trecho": "Deus ocupa de delícias o seu coração."
+  },
+  "recorte_sha256": "368c9056991bc1a9443d34a38aeeb0fdef21cd4a7031aaefd88249531ac2bca2",
+  "observacao": "Notas (1)–(3) nas pp. 63–65. A p. 65 já contém o início de 6.",
+  "ocr_sha256": "78022093daa4bd6cce2fd34e9196e59378f05c3149fbbda84e4a4a025d80d351"
+}

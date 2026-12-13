@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-06.pdf",
+      "paginas": [
+        8,
+        11
+      ],
+      "sha256": "addd7af5bd175a522cceb9108079c389b561a0ae4d7f024a30174e1556179486"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Assim como se fazem"
+  },
+  "ultimo": {
+    "versiculo": 31,
+    "trecho": "dá a vitória. (6)"
+  },
+  "observacao": "A p. 8 contém o fim de 20 e o início da nota (1) de 21.",
+  "recorte_sha256": "afc63b6d24abf014efa4c78792c89ce0a86fccad4d4c56a6f0900e4eb88c6285",
+  "ocr_sha256": "670680ff8f3bc4611660e88d81078359844dd47c4fb21c0df5f46f195d7adc75"
+}

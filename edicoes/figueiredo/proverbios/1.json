@@ -8,17 +8,15 @@
     },
     {
       "n": 2,
-      "texto": "Para se aprender a Sabedoria, e a disciplina:",
-      "nota": "fn1_1"
+      "texto": "Para se aprender a Sabedoria, e a disciplina: <sup data-nota=\"fn1_1\">(2)</sup>"
     },
     {
       "n": 3,
-      "texto": "Para se entenderem as palavras da prudência: E receber a instrução da doutrina, a justiça, e o juízo, e a equidade:"
+      "texto": "Para se entenderem as palavras da prudência: E receber a instrução da doutrina, a justiça, e o juízo, e a eqüidade:"
     },
     {
       "n": 4,
-      "texto": "A fim de se dar aos pequeninos astúcia, ciência, e entendimento ao mancebo.",
-      "nota": "fn1_2"
+      "texto": "A fim de se dar aos pequeninos astúcia, ciência, e entendimento ao mancebo. <sup data-nota=\"fn1_2\">(3)</sup>"
     },
     {
       "n": 5,
@@ -30,8 +28,7 @@
     },
     {
       "n": 7,
-      "texto": "O temor do Senhor é o princípio da sabedoria. Os insensatos desprezam a sabedoria, e a doutrina.",
-      "nota": "fn1_3"
+      "texto": "O temor do Senhor é o princípio da sabedoria. Os insensatos desprezam a sabedoria, e a doutrina. <sup data-nota=\"fn1_3\">(4)</sup>"
     },
     {
       "n": 8,
@@ -39,8 +36,7 @@
     },
     {
       "n": 9,
-      "texto": "Para se acrescentar engraçado adorno à tua cabeça, e um colar ao teu pescoço.",
-      "nota": "fn1_4"
+      "texto": "Para se acrescentar engraçado adôrno à tua cabeça, e um colar ao teu pescoço. <sup data-nota=\"fn1_4\">(5)</sup>"
     },
     {
       "n": 10,
@@ -52,8 +48,7 @@
     },
     {
       "n": 12,
-      "texto": "Devoremo-lo vivo como o inferno, e inteiro como ao que dá consigo no calabouço.",
-      "nota": "fn1_5"
+      "texto": "Devoremo-lo vivo como o inferno, e inteiro como ao que dá consigo no calabouço. <sup data-nota=\"fn1_5\">(6)</sup>"
     },
     {
       "n": 13,
@@ -117,8 +112,7 @@
     },
     {
       "n": 28,
-      "texto": "Então me invocarão êles, e eu não os ouvirei: Levantar-se-ão de madrugada, e não me acharão:",
-      "nota": "fn1_6"
+      "texto": "Então me invocarão êles, e eu não os ouvirei: Levantar-se-ão de madrugada, e não me acharão: <sup data-nota=\"fn1_6\">(7)</sup>"
     },
     {
       "n": 29,
@@ -134,8 +128,7 @@
     },
     {
       "n": 32,
-      "texto": "A aversão dos meninos os matará, e a prosperidade dos insensatos os virá a perder.",
-      "nota": "fn1_7"
+      "texto": "A aversão dos meninos os matará, e a prosperidade dos insensatos os virá a perder. <sup data-nota=\"fn1_7\">(8)</sup>"
     },
     {
       "n": 33,
@@ -143,33 +136,39 @@
     }
   ],
   "notas": {
+    "titulo": {
+      "rotulo": "(1) PROVÉRBIOS",
+      "texto": "Esta palavra toma-se aqui no sentido de sentenças, máximas, lições instrutivas, escritas num estilo conciso e sentencioso. Os gregos deram-lhe o nome de Parábolas (Paroimĩai) nome apropriado, porque muitas destas sentenças estão escritas em estilo parabólico e figurado. Os antigos Padres chamaram a êste livro Panaretos, têrmo grego que significa tesouro de tôda a virtude, querendo indicar que êste livro contém as instruções necessárias à prática da virtude."
+    },
     "fn1_1": {
-      "rotulo": "DISCIPLINA",
-      "texto": "Esta palavra é repetida frequentes vezes neste livro, e significa os conhecimentos especulativos, as instruções e admoestações atinentes a corrigir os defeitos e formar os corações dos jovens."
+      "rotulo": "(2) DISCIPLINA",
+      "texto": "Esta palavra é repetida freqüentes vêzes neste livro, e significa os conhecimentos especulativos, as instruções e admoestações atinentes a corrigir os defeitos e formar os corações dos jovens."
     },
     "fn1_2": {
-      "rotulo": "A FIM DE SE DAR AOS PEQUENINOS ASTÚCIA",
-      "texto": "Toma-se aqui astúcia em boa parte por esperteza, discrição, discernimento, para conhecer e evitar qualquer engano. Pelos \"pequeninos\" se entendem os símplices, e como lhes chama o apóstolo 1 Cor 14, 20, \"meninos no pensar\"; pelos \"mancebos\", aqueles que têm já feito progressos na virtude, ou verdadeira ciência."
+      "rotulo": "(3) A FIM DE SE DAR AOS PEQUENINOS ASTÚCIA",
+      "texto": "Toma-se aqui astúcia em boa parte por esperteza, discreção, discernimento, para conhecer e evitar qualquer engano. Pelos “pequeninos” se entendem os símplices, e como lhes chama o apóstolo 1 Cor 14, 20, “meninos no pensar” pelos “mancebos”, aquêles que têm já feito progressos na virtude, ou verdadeira ciência."
     },
     "fn1_3": {
-      "rotulo": "INSENSATOS",
-      "texto": "Stulti; sob este nome a Escritura designa muitas vezes os maus."
+      "rotulo": "(4) INSENSATOS",
+      "texto": "Stulti; sob êste nome a Escritura designa muitas vêzes os maus."
     },
     "fn1_4": {
-      "rotulo": "ENGRAÇADO ADÔRNO",
-      "texto": "Isto é, uma coroa. Os orientais comparam muitas vezes as palavras dos sábios às pérolas e ornamentos preciosos, pois que exornam e tornam resplandecente o espírito do homem."
+      "rotulo": "(5) ENGRAÇADO ADÔRNO",
+      "texto": "Isto é, uma coroa. Os orientais comparam muitas vêzes as palavras dos sábios às pérolas e ornamentos preciosos, pois que exornam e tornam resplandecente o espírito do homem."
     },
     "fn1_5": {
-      "rotulo": "COMO O INFERNO",
-      "texto": "Faz-se aqui, segundo parece, alusão ao sucesso de Datã e Abirão, relatado já no livro dos Núm 16. O sheol, lugar onde estavam as almas dos justos."
+      "rotulo": "(6) COMO O INFERNO",
+      "texto": "Faz-se aqui, segundo parece, alusão ao sucesso de Datan e Abiron, relatado já no livro dos Núm 16. O scheol, lugar onde estavam as almas dos justos."
     },
     "fn1_6": {
-      "rotulo": "LEVANTAR-SE-ÃO DE MADRUGADA",
-      "texto": "É este um hebraísmo, que significa fazer as mais agonizadas instâncias, e os maiores esforços para chegar ao fim que se pretende."
+      "rotulo": "(7) LEVANTAR-SE-ÃO DE MADRUGADA",
+      "texto": "E’ êste um hebraísmo, que significa fazer as mais agonizadas instâncias, e os maiores esforços para chegar ao fim que se pretende."
     },
     "fn1_7": {
-      "rotulo": "A AVERSÃO DOS MENINOS",
-      "texto": "A aversão que os meninos (que não conhecem o que lhes é proveitoso) têm ao tomar os meus conselhos. De Carrières. Também se toma na acepção do afastamento do caminho da ciência e da virtude, e é este o sentido do hebreu. Jeremias serve-se de idêntica expressão para designar o afastamento de Deus. Jer 2, 12; 3, 22; 6, 6."
+      "rotulo": "(8) A AVERSÃO DOS MENINOS",
+      "texto": "A aversão que os meninos (que não conhecem o que lhes é proveitoso) têm ao tomar os meus conselhos. De Carrières. Também se toma na acepção do afastamento do caminho da ciência e da virtude, e é êste o sentido do hebreu. Jeremias serve-se de idêntica expressão para designar o afastamento de Deus. Jer 2, 12; 3, 22; 5, 6."
     }
-  }
+  },
+  "tituloNota": "titulo",
+  "tituloNotaSinal": "(1)"
 }

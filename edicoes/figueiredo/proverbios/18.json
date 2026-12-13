@@ -1,11 +1,10 @@
 {
   "num": 18,
-  "sumario": "Do amigo fiel. Da confiança do justo. E da do rico. Soberba. E humilhação.",
+  "sumario": "Do amigo fiel. Da confiança do justo, e da do rico. Soberba, e humilhação.",
   "versiculos": [
     {
       "n": 1,
-      "texto": "O que quer deixar-se do seu amigo, busca-lhe as ocasiões: Êle será coberto de opróbrio em todo o tempo.",
-      "nota": "fn18_1"
+      "texto": "O que quer deixar-se do seu amigo, busca-lhe as ocasiões: Êle será coberto de opróbrio em todo o tempo. <sup data-nota=\"fn18_1\">(1)</sup>"
     },
     {
       "n": 2,
@@ -17,13 +16,11 @@
     },
     {
       "n": 4,
-      "texto": "As palavras saem da bôca do varão, como uma água profunda: E a fonte da sabedoria é como a torrente, que transborda.",
-      "nota": "fn18_2"
+      "texto": "As palavras saem da bôca do varão, como uma água profunda: E a fonte da sabedoria é como a torrente, que transborda. <sup data-nota=\"fn18_2\">(2)</sup>"
     },
     {
       "n": 5,
-      "texto": "Não é bom guardar respeito à pessoa do ímpio, para te desviares da verdade do juízo.",
-      "nota": "fn18_3"
+      "texto": "Não é bom guardar respeito à pessoa do ímpio, para te desviares da verdade do juízo. <sup data-nota=\"fn18_3\">(3)</sup>"
     },
     {
       "n": 6,
@@ -31,28 +28,23 @@
     },
     {
       "n": 7,
-      "texto": "A bôca do insensato fere-o a êle mesmo: E os seus lábios são a ruína da sua alma.",
-      "nota": "fn18_4"
+      "texto": "A bôca do insensato fere-o a êle mesmo: E os seus lábios são a ruína da sua alma. <sup data-nota=\"fn18_4\">(4)</sup>"
     },
     {
       "n": 8,
-      "texto": "As palavras do homem de língua dobre parecem singelas: Mas elas penetram até o íntimo das entranhas. O temor abate o preguiçoso: Mas as almas dos efeminados terão fome.",
-      "nota": "fn18_5"
+      "texto": "As palavras do homem de língua dobre parecem singelas: Mas elas penetram até o íntimo das entranhas. O temor abate o preguiçoso: Mas as almas dos efeminados terão fome. <sup data-nota=\"fn18_5\">(5)</sup>"
     },
     {
       "n": 9,
-      "texto": "Aquêle que é mole e frouxo no seu trabalho, é irmão do que dissipa as suas obras.",
-      "nota": "fn18_6"
+      "texto": "Aquêle que é mole e frouxo no seu trabalho, é irmão do que dissipa as suas obras. <sup data-nota=\"fn18_6\">(6)</sup>"
     },
     {
       "n": 10,
-      "texto": "O nome do Senhor é uma tôrre fortíssima: A êle mesmo se acolhe o justo, e será exaltado.",
-      "nota": "fn18_7"
+      "texto": "O nome do Senhor é uma tôrre fortíssima: A êle mesmo se acolhe o justo, e será exaltado. <sup data-nota=\"fn18_7\">(7)</sup>"
     },
     {
       "n": 11,
-      "texto": "O cabedal do rico é a cidade da sua fortaleza, e uma como grossa muralha que o cerca.",
-      "nota": "fn18_8"
+      "texto": "O cabedal do rico é a cidade da sua fortaleza, e uma como grossa muralha que o cerca. <sup data-nota=\"fn18_8\">(8)</sup>"
     },
     {
       "n": 12,
@@ -64,8 +56,7 @@
     },
     {
       "n": 14,
-      "texto": "O espírito do homem sustém a sua debilidade: Mas quem poderá suster a um espírito que fàcilmente se deixa levar da ira?",
-      "nota": "fn18_9"
+      "texto": "O espírito do homem sustém a sua debilidade: Mas quem poderá suster a um espírito que fàcilmente se deixa levar da ira? <sup data-nota=\"fn18_9\">(9)</sup>"
     },
     {
       "n": 15,
@@ -77,8 +68,7 @@
     },
     {
       "n": 17,
-      "texto": "O justo é o primeiro que a si mesmo se acusa: Vem depois o seu amigo, e êle o sondará.",
-      "nota": "fn18_10"
+      "texto": "O justo é o primeiro que a si mesmo se acusa: Vem depois o seu amigo, e êle o sondará. <sup data-nota=\"fn18_10\">(10)</sup>"
     },
     {
       "n": 18,
@@ -86,13 +76,11 @@
     },
     {
       "n": 19,
-      "texto": "O irmão, que é ajudado por seu irmão, é como uma cidade forte: E os seus juízos são como os ferrolhos das cidades.",
-      "nota": "fn18_11"
+      "texto": "O irmão, que é ajudado por seu irmão, é como uma cidade forte: E os seus juízos são como os ferrolhos das cidades. <sup data-nota=\"fn18_11\">(11)</sup>"
     },
     {
       "n": 20,
-      "texto": "Do fruto da bôca do homem se encherá o seu ventre: E os renovos dos seus lábios o fartarão.",
-      "nota": "fn18_12"
+      "texto": "Do fruto da bôca do homem se encherá o seu ventre: E os renovos dos seus lábios o fartarão. <sup data-nota=\"fn18_12\">(12)</sup>"
     },
     {
       "n": 21,
@@ -100,8 +88,7 @@
     },
     {
       "n": 22,
-      "texto": "Aquêle que achou a uma mulher boa, achou o bem: E receberá do Senhor um manancial de alegria. Aquêle que expele a uma mulher virtuosa, expele o bem: Mas o que retém a adúltera é um insensato e um ímpio.",
-      "nota": "fn18_13"
+      "texto": "Aquêle que achou a uma mulher boa, achou o bem: E receberá do Senhor um manancial de alegria. Aquêle que expele a uma mulher virtuosa, expele o bem: Mas o que retém a adúltera é um insensato e um ímpio. <sup data-nota=\"fn18_13\">(13)</sup>"
     },
     {
       "n": 23,
@@ -109,65 +96,64 @@
     },
     {
       "n": 24,
-      "texto": "O homem amável no trato será mais amigo do que um irmão.",
-      "nota": "fn18_14"
+      "texto": "O homem amável no trato será mais amigo do que um irmão. <sup data-nota=\"fn18_14\">(14)</sup>"
     }
   ],
   "notas": {
     "fn18_1": {
-      "rotulo": "ÊLE SERÁ COBERTO",
+      "rotulo": "(1) ÊLE SERÁ COBERTO",
       "texto": "Todos censurarão o seu modo de obrar, com que desamparou ao amigo. — Menochio."
     },
     "fn18_2": {
-      "rotulo": "DA BÔCA DO VARÃO",
+      "rotulo": "(2) DA BÔCA DO VARÃO",
       "texto": "Isto é, do varão sábio. — Pereira."
     },
     "fn18_3": {
-      "rotulo": "PARA TE DESVIARES",
+      "rotulo": "(3) PARA TE DESVIARES",
       "texto": "O hebreu lê: \"para perder a causa do justo em juízo\". — Pereira."
     },
     "fn18_4": {
-      "rotulo": "FERE-O A ÊLE MESMO",
+      "rotulo": "(4) FERE-O A ÊLE MESMO",
       "texto": "Ou mais à letra: \"é o seu quebrantamento\". Pode-se dizer, que é como um martelo, que o pisa e esmigalha. O hebreu lê: \"A bôca do insensato é o seu terror: e os seus lábios são um laço para a sua alma\". — Pereira."
     },
     "fn18_5": {
-      "rotulo": "O TEMOR ABATE O PREGUIÇOSO",
+      "rotulo": "(5) O TEMOR ABATE O PREGUIÇOSO",
       "texto": "Êste versículo não se acha no hebreu, nem em S. Jerônimo, mas trazem-no os Setenta. — Calmet."
     },
     "fn18_6": {
-      "rotulo": "IRMÃO DO QUE DISSIPA",
+      "rotulo": "(6) IRMÃO DO QUE DISSIPA",
       "texto": "Isto é, semelhante ao que dissipa as suas obras; porque também frater se toma por aquêle que é semelhante ao outro, assim em boa, como em má parte. — Pereira."
     },
     "fn18_7": {
-      "rotulo": "O NOME DO SENHOR",
+      "rotulo": "(7) O NOME DO SENHOR",
       "texto": "O nome do Senhor vem aqui a significar o mesmo Senhor, ou a sua ajuda e patrocínio, que é como uma tôrre fortíssima, na qual, refugiando-se o justo, ficará sobranceiro a todos os ataques e arremetidas de seus inimigos. — Pereira."
     },
     "fn18_8": {
-      "rotulo": "O CABEDAL DO RICO",
+      "rotulo": "(8) O CABEDAL DO RICO",
       "texto": "Confira-se com esta sentença o que já o sábio deixou dito no c. 10, v. 15. — Pereira."
     },
     "fn18_9": {
-      "rotulo": "O ESPÍRITO DO HOMEM",
-      "texto": "O hebreu diz: \"O espírito do homem (isto é, o vigor do seu ânimo) sustém a enfermidade dêle; (vem a dizer, sustém-no nas enfermidades do seu corpo) mas quebrantado o ânimo, e abatido o espírito, quem o susterá, ou quem o alentará\". Do sentido da Vulgata, pouco diferem os Setenta, que têm: \"O servo prudente mitiga o furor do varão: (ou do amo, a quem serve) mas quem poderá sofrer o homem impaciente?\" — Pereira."
+      "rotulo": "(9) O ESPÍRITO DO HOMEM",
+      "texto": "O hebreu diz: \"O espírito do homem (isto é, o vigor do seu ânimo) sustém a enfermidade dêle; (vem a dizer, sustém-no nas enfermidades do seu corpo) mas quebrantado o ânimo, e abatido o espírito, quem o susterá, ou quem o alentará\". Do sentido da Vulgata, pouco diferem os Setenta, que tem: \"O servo prudente mitiga o furor do varão: (ou do amo, a quem serve) mas quem poderá sofrer o homem impaciente?\" — Pereira."
     },
     "fn18_10": {
-      "rotulo": "O JUSTO É O PRIMEIRO QUE A SI MESMO SE ACUSA",
+      "rotulo": "(10) O JUSTO É O PRIMEIRO QUE A SI MESMO SE ACUSA.",
       "texto": "O hebreu faz um sentido muito diverso, qual é o que se segue: \"O que primeiro justifica a sua causa, parece mais justo. Vem depois o seu sócio (os Setenta dizem, o seu adversário) e êste o sondará\", isto é, e êste descobrirá o vício da causa. — Bossuet."
     },
     "fn18_11": {
-      "rotulo": "E OS SEUS JUÍZOS",
+      "rotulo": "(11) E OS SEUS JUÍZOS",
       "texto": "Assim como pela concórdia se acham firmes as casas dos particulares, assim também a cidade pela justiça fica mais bem segura, do que se estivera muito bem fechada, ou aferrolhada. — Menochio."
     },
     "fn18_12": {
-      "rotulo": "DO FRUTO DA BÔCA",
+      "rotulo": "(12) DO FRUTO DA BÔCA",
       "texto": "As palavras do que fala são para êle uma fonte e origem ou de bens, ou de males. — Calmet."
     },
     "fn18_13": {
-      "rotulo": "AQUÊLE QUE EXPELE A UMA MULHER VIRTUOSA",
+      "rotulo": "(13) AQUÊLE QUE EXPELE A UMA MULHER VIRTUOSA",
       "texto": "Êste versículo falta no hebreu, e em vários manuscritos latinos, e na edição do cardeal Ximenes, e na de Xisto V, e na nova de S. Jerônimo; mas êle se acha nos Setenta, e muitos Padres o citaram. — Calmet."
     },
     "fn18_14": {
-      "rotulo": "O HOMEM AMÁVEL",
+      "rotulo": "(14) O HOMEM AMÁVEL",
       "texto": "Aquêle que é humano, benigno e suave, e que nas necessidades acode ao amigo pôsto em aflição, é mais amado que um parente, e ainda que um irmão. — Menochio."
     }
   }

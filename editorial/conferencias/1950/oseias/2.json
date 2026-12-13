@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-08.pdf",
+      "paginas": [
+        347,
+        350
+      ],
+      "sha256": "18eb0e5c21905f369d22bc362f5671ab1705c19cdd4ecf91a91392cf16d757d2"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Dizei a vossos irmãos"
+  },
+  "ultimo": {
+    "versiculo": 24,
+    "trecho": "Tu és o meu Deus."
+  },
+  "recorte_sha256": "e77226fd9041c4bfc63d780be61e11f421773f8bebaba73610643b2a35c47181",
+  "observacao": "Abertura após 1:11 e final antes do capítulo 3.",
+  "ocr_sha256": "055a410897948ffb27a7e6fb921026e697c383638c310a79629ec7a8bd479363"
+}

@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-09.pdf",
+      "paginas": [
+        321,
+        327
+      ],
+      "sha256": "5fee455fedb7b7347fff5c722cc331a21cd7a52aab459e8e982815674ce6e50c"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "E aconteceu também"
+  },
+  "ultimo": {
+    "versiculo": 42,
+    "trecho": "assaz é o que temos dito."
+  },
+  "recorte_sha256": "1369062b8d7cf97aad702a772835bc697afb0becedc94df0ef76b5f7b329229d",
+  "observacao": "A p. 321 traz o fim de 6 e a p. 327 traz o começo de 8.",
+  "ocr_sha256": "774c35072fa42d882d20e78719f2e41a77f9c2a2dcc6734e03f5e0e2866daa69"
+}

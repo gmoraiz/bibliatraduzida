@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-05.pdf",
+      "paginas": [
+        397,
+        399
+      ],
+      "sha256": "44d5189a26a2f5236151235dbb0274f9b979e2c53841f489cfabb5d828ec2d21"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Meu filho, atende"
+  },
+  "ultimo": {
+    "versiculo": 23,
+    "trecho": "da sua loucura."
+  },
+  "observacao": "A p. 399 inclui 6:1–2 e a nota (7) de 5.",
+  "recorte_sha256": "bfce3c0984c58747a670a8bc5fcf5f715873c31d569217f0ec4a7e3b0c5f97db",
+  "ocr_sha256": "0450e3675c18d5aa8931d3ba51a346431bc2402656390eeb96870ea02301fd3b"
+}

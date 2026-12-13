@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-06.pdf",
+      "paginas": [
+        79,
+        82
+      ],
+      "sha256": "addd7af5bd175a522cceb9108079c389b561a0ae4d7f024a30174e1556179486"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Lembra-te do teu criador"
+  },
+  "ultimo": {
+    "versiculo": 14,
+    "trecho": "seja boa ou má essa coisa."
+  },
+  "recorte_sha256": "98b8c29cc49775de68ba7265d55f47455e22bd9b2bbb6cbde87125ed2ed286b2",
+  "observacao": "Após 11:10. Rodapés nas pp. 79–81. Nota (3) começa na p. 80 e termina na p. 81. Fim do livro na p. 82.",
+  "ocr_sha256": "79aa6b4b01328cebfad3a07b50720a37067ffedc387b3686ed7158ba272a4457"
+}

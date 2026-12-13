@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-09.pdf",
+      "paginas": [
+        200,
+        206
+      ],
+      "sha256": "5fee455fedb7b7347fff5c722cc331a21cd7a52aab459e8e982815674ce6e50c"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Então tomou Gorgias"
+  },
+  "ultimo": {
+    "versiculo": 61,
+    "trecho": "nas fronteiras da Iduméia. (6)"
+  },
+  "recorte_sha256": "7188a68a74b5fbaf22eac1bfbd7513bbc9ff817c47c60d143d8ebef50b7e2e4d",
+  "observacao": "Em 4,46, a p. 204 imprime «tempio». O v. 59 termina na p. 206, que traz a nota (6) e o começo de 5.",
+  "ocr_sha256": "7fa260038105c224f2c3ccc9791659560be3583c4bc2c270931c8dfbcb65bfa2"
+}

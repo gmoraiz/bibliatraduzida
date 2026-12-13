@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-04.pdf",
+      "paginas": [
+        230,
+        232
+      ],
+      "sha256": "fad53e8049c9eedc2303199892c89996149946e6054e68efa096b4c8ce62bd94"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Então chamou Tobias"
+  },
+  "ultimo": {
+    "versiculo": 22,
+    "trecho": "as suas maravilhas."
+  },
+  "recorte_sha256": "ccee355728d37513e53e3e74995a8746949e5225d6d2a31053525b5ac870aeb1",
+  "observacao": "Pp. 230 e 232 compartilhadas com 11 e 13. Primeiro rodapé da p. 232 pertence a 12,20.",
+  "ocr_sha256": "70a0b9ffc5c2b42c280e948642e9fc39a6513427514e5264b499cf497fddda14"
+}

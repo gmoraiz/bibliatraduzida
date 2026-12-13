@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-04.pdf",
+      "paginas": [
+        252,
+        254
+      ],
+      "sha256": "fad53e8049c9eedc2303199892c89996149946e6054e68efa096b4c8ce62bd94"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Sucedeu pois que tendo"
+  },
+  "ultimo": {
+    "versiculo": 21,
+    "trecho": "ao Deus de Israel. (2)"
+  },
+  "recorte_sha256": "44277560ee44aff5cdc7567af25ab5604db1a552098d065d01b81b0b4a1a78a1",
+  "observacao": "P. 252 compartilhada com 5. A nota (2) conclui na p. suplementar 255 do volume IV, sob o capítulo 7.",
+  "ocr_sha256": "d19dd320459076da59b8f948a3c3674c3e6bcf9e91065ae7e127f9ce9876ca35"
+}

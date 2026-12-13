@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-09.pdf",
+      "paginas": [
+        69,
+        71
+      ],
+      "sha256": "5fee455fedb7b7347fff5c722cc331a21cd7a52aab459e8e982815674ce6e50c"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Agora serás tu devastada"
+  },
+  "ultimo": {
+    "versiculo": 14,
+    "trecho": "que me não ouviram."
+  },
+  "recorte_sha256": "0d6a30e354949d085fd1dbd361abf49cec44878583ccff2e2fb1eb7d7a399ed3",
+  "observacao": "Extremos comuns a 4 e 6. Nota 2 nas pp. 69–70. 5:7 termina na p. 71. A foto 5-nota-2.png documenta a letra final incompleta em «principibus Jud[á]», de leitura conjectural.",
+  "ocr_sha256": "0e51314f1c0fec5ce4ae99b19ce6335622b91c0a9365baf5d00ab36e2db0434a"
+}

@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-04.pdf",
+      "paginas": [
+        300,
+        301
+      ],
+      "sha256": "fad53e8049c9eedc2303199892c89996149946e6054e68efa096b4c8ce62bd94"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Ao terceiro dia"
+  },
+  "ultimo": {
+    "versiculo": 14,
+    "trecho": "uma cruz bem alta. (1)"
+  },
+  "recorte_sha256": "8504e56290c255a19f8788d007431a2749a2ac7d569789dadb318793630bb750",
+  "observacao": "P. 300 compartilhada com 4. V. 6 continua na p. 301. Ler também a continuação da nota (1) na p. 302 do volume 4.",
+  "ocr_sha256": "142650dd5e586f96cccc71c29ce1e507bd991b99a5d9cb9e1b2bd2500dedcd71"
+}

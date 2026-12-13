@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-09.pdf",
+      "paginas": [
+        364,
+        370
+      ],
+      "sha256": "5fee455fedb7b7347fff5c722cc331a21cd7a52aab459e8e982815674ce6e50c"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Ora Nicanor,"
+  },
+  "ultimo": {
+    "versiculo": 40,
+    "trecho": "Acabarei pois aqui."
+  },
+  "recorte_sha256": "333ca15f0a01251f88473754530c6732eb8e65191cdfe7f4f29e40d24ebc6248",
+  "observacao": "Começa após 14,46. Nota final sem chamada na p. 369 e quadro comparativo na p. 370, após 15,40.",
+  "ocr_sha256": "b2761b0eec5c2314222893ec7cad3981d38ef995687393388038ab611a37cd74"
+}

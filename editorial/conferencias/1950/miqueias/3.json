@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-09.pdf",
+      "paginas": [
+        65,
+        67
+      ],
+      "sha256": "5fee455fedb7b7347fff5c722cc331a21cd7a52aab459e8e982815674ce6e50c"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Eu disse outrossim"
+  },
+  "ultimo": {
+    "versiculo": 12,
+    "trecho": "a umas altas reboleiras de bosques. (3)"
+  },
+  "recorte_sha256": "f360e9d7444cc413b8c13da634171880bfc38dd74b9250e169d5844348b8c34c",
+  "observacao": "Extremos comuns a 2 e 4. 3:11 continua na p. 67, onde está a nota 3.",
+  "ocr_sha256": "4a2d5160ca0158b3043cbbfc9ec68170a503126afed8cc25dd7d4552af16acd7"
+}

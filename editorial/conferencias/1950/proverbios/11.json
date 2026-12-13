@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-05.pdf",
+      "paginas": [
+        415,
+        417
+      ],
+      "sha256": "44d5189a26a2f5236151235dbb0274f9b979e2c53841f489cfabb5d828ec2d21"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "A balança enganosa"
+  },
+  "ultimo": {
+    "versiculo": 31,
+    "trecho": "e o pecador?"
+  },
+  "observacao": "Início e fim em páginas próprias. Conferida a sequência completa no volume.",
+  "recorte_sha256": "2bb4fb7ba8a34c63f83a7d43b095fce9e5d6eda77e1bb21b405b0cf28a801b11",
+  "ocr_sha256": "608fab6f5262dd43237db84ae4ad7a6ccc268742f602381d2b4f8b991080c44b"
+}

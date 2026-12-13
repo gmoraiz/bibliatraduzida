@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-09.pdf",
+      "paginas": [
+        206,
+        214
+      ],
+      "sha256": "5fee455fedb7b7347fff5c722cc331a21cd7a52aab459e8e982815674ce6e50c"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "E aconteceu que assim que as gentes"
+  },
+  "ultimo": {
+    "versiculo": 68,
+    "trecho": "a terra de Judá."
+  },
+  "recorte_sha256": "0564df13e00e0aec371a5260832c11b6ef62e58af5dd762861fd57b138c00d75",
+  "observacao": "A p. 206 traz o final de 4. A nota (8) continua na p. 214, compartilhada com 6. As fotografias documentam a haste interrompida em «Ca[l]met» na nota (3), p. 207, e a mancha em «Galilé[i]a» em 5,17, p. 208. Ambas as restituições são conjecturais. Na p. 213, em 5,62, lê-se «cram».",
+  "ocr_sha256": "4bce14af08961cb354e6906e36596e6e05774b32287d2eda8c0b777edef2c3f7"
+}

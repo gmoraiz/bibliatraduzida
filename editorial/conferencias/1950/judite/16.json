@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-04.pdf",
+      "paginas": [
+        279,
+        282
+      ],
+      "sha256": "fad53e8049c9eedc2303199892c89996149946e6054e68efa096b4c8ce62bd94"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Então cantou Judite"
+  },
+  "ultimo": {
+    "versiculo": 31,
+    "trecho": "festejado pelos judeus. (5)"
+  },
+  "recorte_sha256": "9522c5758c63c2a04f9a9776b910d1e86e916ae3c0d439823fc3f3c543970020",
+  "observacao": "P. 279 com final da nota de 15,15. Nota (3) de 16,16 continua na p. 281. A p. 283 abre a introdução de Ester.",
+  "ocr_sha256": "1588619115bae95049871ad07af743ba6007f9a6cb0b2209b67951d9d4eecf4e"
+}

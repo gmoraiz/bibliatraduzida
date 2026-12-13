@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-08.pdf",
+      "paginas": [
+        345,
+        347
+      ],
+      "sha256": "18eb0e5c21905f369d22bc362f5671ab1705c19cdd4ecf91a91392cf16d757d2"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Palavra do Senhor, que foi dirigida"
+  },
+  "ultimo": {
+    "versiculo": 11,
+    "trecho": "grande é o dia de Jezrael."
+  },
+  "recorte_sha256": "2f99589baff62c1a4d8adb0f8a70c2cfba3c8ae2be6ae23d9f0f8126bef7423f",
+  "observacao": "Nota (2) continua na p. 346. A p. 347 abre também o capítulo 2.",
+  "ocr_sha256": "ba835eb2622dbb119a05e91708e1b27cba5f42fc4712b5fdb1451f3a9793069d"
+}

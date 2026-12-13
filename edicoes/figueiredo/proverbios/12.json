@@ -16,8 +16,7 @@
     },
     {
       "n": 4,
-      "texto": "A mulher diligente é a coroa de seu marido: E a que obra coisas dignas de confusão far-lhe-á apodrecer os ossos.",
-      "nota": "fn12_1"
+      "texto": "A mulher diligente é a coroa de seu marido: E a que obra coisas dignas de confusão far-lhe-á apodrecer os ossos. <sup data-nota=\"fn12_1\">(1)</sup>"
     },
     {
       "n": 5,
@@ -25,13 +24,11 @@
     },
     {
       "n": 6,
-      "texto": "As palavras dos ímpios armam traições, a fim de verter sangue: A bôca dos justos será a que os livre.",
-      "nota": "fn12_2"
+      "texto": "As palavras dos ímpios armam traições, a fim de verter sangue: A bôca dos justos será a que os livre. <sup data-nota=\"fn12_2\">(2)</sup>"
     },
     {
       "n": 7,
-      "texto": "Transtorna aos ímpios, e não subsistirão: Mas a casa dos justos permanecerá firme.",
-      "nota": "fn12_3"
+      "texto": "Transtorna aos ímpios, e não subsistirão: Mas a casa dos justos permanecerá firme. <sup data-nota=\"fn12_3\">(3)</sup>"
     },
     {
       "n": 8,
@@ -43,13 +40,11 @@
     },
     {
       "n": 10,
-      "texto": "O justo atende pela vida dos seus animais: Mas as entranhas dos ímpios são cruéis.",
-      "nota": "fn12_4"
+      "texto": "O justo atende pela vida dos seus animais: Mas as entranhas dos ímpios são cruéis. <sup data-nota=\"fn12_4\">(4)</sup>"
     },
     {
       "n": 11,
-      "texto": "Aquêle que lavra a sua terra, será farto de pão: Mas o que se entrega ao ócio, é quanto pode ser insensato. Aquêle que faz gôsto de se demorar em beber vinho, deixa afronta nas suas fortificações.",
-      "nota": "fn12_5"
+      "texto": "Aquêle que lavra a sua terra, será farto de pão: Mas o que se entrega ao ócio, é quanto pode ser insensato. Aquêle que faz gôsto de se demorar em beber vinho, deixa afronta nas suas fortificações. <sup data-nota=\"fn12_5\">(5)</sup>"
     },
     {
       "n": 12,
@@ -61,8 +56,7 @@
     },
     {
       "n": 14,
-      "texto": "Cada um será cheio de bens conforme fôr o fruto da sua bôca, e ser-lhe-á dada a retribuição conforme fôrem as obras das suas mãos.",
-      "nota": "fn12_6"
+      "texto": "Cada um será cheio de bens conforme fôr o fruto da sua bôca, e ser-lhe-á dada a retribuição conforme fôrem as obras das suas mãos. <sup data-nota=\"fn12_6\">(6)</sup>"
     },
     {
       "n": 15,
@@ -74,8 +68,7 @@
     },
     {
       "n": 17,
-      "texto": "Aquêle que afirma o que bem sabe, é um auxiliar de justiça: Mas o que mente é uma testemunha enganadora.",
-      "nota": "fn12_7"
+      "texto": "Aquêle que afirma o que bem sabe, é um auxiliar de justiça: Mas o que mente é uma testemunha enganadora. <sup data-nota=\"fn12_7\">(7)</sup>"
     },
     {
       "n": 18,
@@ -107,18 +100,15 @@
     },
     {
       "n": 25,
-      "texto": "A melancolia no coração do homem o abaterá, e com boas palavras se alegrará.",
-      "nota": "fn12_8"
+      "texto": "A melancolia no coração do homem o abaterá, e com boas palavras se alegrará. <sup data-nota=\"fn12_8\">(8)</sup>"
     },
     {
       "n": 26,
-      "texto": "Aquêle que por amor de seu amigo não faz caso de passar por alguma perda, é justo: Mas o caminho dos ímpios seduzi-los-á.",
-      "nota": "fn12_9"
+      "texto": "Aquêle que por amor de seu amigo não faz caso de passar por alguma perda, é justo: Mas o caminho dos ímpios seduzi-los-á. <sup data-nota=\"fn12_9\">(9)</sup>"
     },
     {
       "n": 27,
-      "texto": "O fraudulento não achará ganância: E o cabedal do homem será ouro precioso.",
-      "nota": "fn12_10"
+      "texto": "O fraudulento não achará ganância: E o cabedal do homem será ouro precioso. <sup data-nota=\"fn12_10\">(10)</sup>"
     },
     {
       "n": 28,
@@ -127,43 +117,43 @@
   ],
   "notas": {
     "fn12_1": {
-      "rotulo": "FAR-LHE-Á APODRECER OS OSSOS",
-      "texto": "Pela tristeza e contínuo dissabor, que lhe causará. Os Setenta lêem: \"E assim como no madeiro dá a polilha assim também vai destruindo ao homem a mulher maléfica.\" — Pereira."
+      "rotulo": "(1) FAR-LHE-Á APODRECER OS OSSOS",
+      "texto": "Pela tristeza e contínuo dissabor, que lhe causará. Os Setenta lêem: “E assim como no madeiro dá a polilha assim também vai destruindo ao homem a mulher maléfica. — Pereira."
     },
     "fn12_2": {
-      "rotulo": "A BÔCA DOS JUSTOS SERÁ A QUE OS LIVRE",
+      "rotulo": "(2) A BÔCA DOS JUSTOS SERÁ A QUE OS LIVRE",
       "texto": "Isto é, a que livre os inocentes, que são o alvo dos seus tiros. — Pereira."
     },
     "fn12_3": {
-      "rotulo": "TRANSTORNA AOS ÍMPIOS",
-      "texto": "Os Setenta lêem: \"Para onde quer que se voltar o ímpio será exterminado\". Semelhante conceito se encontra no Sl 103,36."
+      "rotulo": "(3) TRANSTORNA AOS ÍMPIOS",
+      "texto": "Os Setenta lêem: “Para onde quer que se voltar o ímpio será exterminado”. Semelhante conceito se encontra no Sl 103, 36."
     },
     "fn12_4": {
-      "rotulo": "O JUSTO ATENDE PELA VIDA DOS SEUS ANIMAIS",
+      "rotulo": "(4) O JUSTO ATENDE PELA VIDA DOS SEUS ANIMAIS",
       "texto": "Atende pelos seus animais e tem conta com êles, pondo grande cuidado em não serem fatigados mais do que é justo e em que lhes não falte coisa alguma necessária. — Menochio."
     },
     "fn12_5": {
-      "rotulo": "AQUÊLE QUE FAZ GÔSTO DE SE DEMORAR EM BEBER VINHO",
+      "rotulo": "(5) AQUÊLE QUE FAZ GÔSTO DE SE DEMORAR EM BEBER VINHO",
       "texto": "Êste versículo não se lê no hebreu, nem em S. Jerônimo, mas vem nos Setenta. Significa que a sentinela que se embriaga deixa as fortificações confiadas à sua vigilância expostas aos ataques dos inimigos, o que é uma desonra."
     },
     "fn12_6": {
-      "rotulo": "CADA UM SERÁ CHEIO",
-      "texto": "Cada um receberá de Deus o prémio do fruto, que tiver feito ao próximo com a saudável doutrina que lhe sugerir."
+      "rotulo": "(6) CADA UM SERÁ CHEIO",
+      "texto": "Cada um receberá de Deus o prêmio do fruto, que tiver feito ao próximo com a saudável doutrina que lhe sugerir."
     },
     "fn12_7": {
-      "rotulo": "É UM AUXILIAR DE JUSTIÇA",
+      "rotulo": "(7) É UM AUXILIAR DE JUSTIÇA",
       "texto": "Porque é verdadeiro o seu depoimento."
     },
     "fn12_8": {
-      "rotulo": "E COM BOAS PALAVRAS SE ALEGRARÁ",
+      "rotulo": "(8) E COM BOAS PALAVRAS SE ALEGRARÁ",
       "texto": "Isto é, com as palavras que lhe disserem, para o consolar na sua aflição."
     },
     "fn12_9": {
-      "rotulo": "SEDUZI-LOS-Á",
+      "rotulo": "(9) SEDUZI-LOS-Á",
       "texto": "Os ímpios, que só buscam o seu interêsse, não atendendo ao do próximo, também quando necessitarem de auxílio não acharão quem os socorra, permitindo-o Deus assim, em castigo da sua desumanidade."
     },
     "fn12_10": {
-      "rotulo": "O FRAUDULENTO",
+      "rotulo": "(10) O FRAUDULENTO",
       "texto": "Como o usurário ou qualquer outro, que tudo quanto anda afanando e adquirindo é por meios ilícitos, de onde vem o serem pouco seguras as suas riquezas; pelo contrário, as do homem diligente, que procura granjeá-las com retidão de consciência, ficam sendo preciosas como o ouro, em razão da sua maior firmeza e estabilidade."
     }
   }

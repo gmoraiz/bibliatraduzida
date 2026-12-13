@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-06.pdf",
+      "paginas": [
+        46,
+        48
+      ],
+      "sha256": "addd7af5bd175a522cceb9108079c389b561a0ae4d7f024a30174e1556179486"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Palavras do rei Lamuel"
+  },
+  "ultimo": {
+    "versiculo": 31,
+    "trecho": "na assembléia dos juízes."
+  },
+  "observacao": "Início e fim em páginas próprias. Conferida a sequência completa no volume.",
+  "recorte_sha256": "7c7f5e792cd6f9a0b0f36e5fb0228c52c0fc4ffd00b94c2ae63241bd267b7225",
+  "ocr_sha256": "c681d0a52af7516e776caebd184a6caeb8cd67f27dd2dd72937cee1e75dfec1c"
+}

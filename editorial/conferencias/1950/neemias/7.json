@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-04.pdf",
+      "paginas": [
+        171,
+        176
+      ],
+      "sha256": "fad53e8049c9eedc2303199892c89996149946e6054e68efa096b4c8ce62bd94"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "E depois que o muro se acabou"
+  },
+  "ultimo": {
+    "versiculo": 73,
+    "trecho": "ficaram habitando nas suas cidades."
+  },
+  "recorte_sha256": "403a19b2a79935c3f0077ee8bb7f82732ee54c19cc2fc542a4708f9127654b57",
+  "observacao": "A página 171 inclui também texto do capítulo 6. A página 176 inclui também texto do capítulo 8.",
+  "ocr_sha256": "ec302c2d37ba89c3d9a5f90a9de8d03618ead99a57ae5325adbca6a0ab617a3e"
+}

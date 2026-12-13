@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-08.pdf",
+      "paginas": [
+        369,
+        370
+      ],
+      "sha256": "18eb0e5c21905f369d22bc362f5671ab1705c19cdd4ecf91a91392cf16d757d2"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Efraim apascenta o vento"
+  },
+  "ultimo": {
+    "versiculo": 14,
+    "trecho": "Senhor lhe tornará o seu opróbrio."
+  },
+  "recorte_sha256": "74c69a11f02bc9252785a658fd860dc4b91592255912f9a2a146ce7a6597b79c",
+  "observacao": "O v. 8 atravessa as páginas.",
+  "ocr_sha256": "acfd7eda7417bc9470d3595f298152b444203c2d5182aa2b5d2ab3df74335c9e"
+}

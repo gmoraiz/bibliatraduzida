@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-08.pdf",
+      "paginas": [
+        360,
+        361
+      ],
+      "sha256": "18eb0e5c21905f369d22bc362f5671ab1705c19cdd4ecf91a91392cf16d757d2"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Soe na tua garganta uma trombeta"
+  },
+  "ultimo": {
+    "versiculo": 14,
+    "trecho": "e êste devorará os seus palácios. (2)"
+  },
+  "recorte_sha256": "d6c9381ad7c38e580feac463ee2bb2248ea82da5372e24fd1bc97330f2496b32",
+  "observacao": "Entre 7:16 e 9:1. V. 9 dividido.",
+  "ocr_sha256": "7c643e8a61ddc211b9b4bfd9cb30a180cf422a2d15219ce142c905c45310b607"
+}

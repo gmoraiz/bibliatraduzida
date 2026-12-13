@@ -4,23 +4,19 @@
   "versiculos": [
     {
       "n": 1,
-      "texto": "Palavras do que congrega, filho do que arrevesa sabedoria. Visão que expôs um varão, com quem está Deus, e que tendo sido confortado pela assistência de Deus que reside nêle, disse:",
-      "nota": "fn30_1"
+      "texto": "Palavras do que congrega, filho do que arrevesa sabedoria. <sup data-nota=\"fn30_1\">(1)</sup> Visão que expôs um varão, com quem está Deus, e que tendo sido confortado pela assistência de Deus que reside nêle, disse: <sup data-nota=\"fn30_2\">(2)</sup>"
     },
     {
       "n": 2,
-      "texto": "Eu sou o mais insensato dos homens, e a sabedoria dos homens não está comigo.",
-      "nota": "fn30_2"
+      "texto": "Eu sou o mais insensato dos homens, e a sabedoria dos homens não está comigo. <sup data-nota=\"fn30_3\">(3)</sup>"
     },
     {
       "n": 3,
-      "texto": "Eu não aprendi a sabedoria, e não conheci a ciência dos santos.",
-      "nota": "fn30_3"
+      "texto": "Eu não aprendi a sabedoria, e não conheci a ciência dos santos. <sup data-nota=\"fn30_4\">(4)</sup>"
     },
     {
       "n": 4,
-      "texto": "Quem subiu ao céu, e desceu dêle? quem reteve o vento nas suas mãos? quem atou as águas como num vestido? quem firmou tôda a extensão da terra? Qual é o seu nome, e qual é o nome de seu filho, se é que o sabes?",
-      "nota": "fn30_4"
+      "texto": "Quem subiu ao céu, e desceu dêle? quem reteve o vento nas suas mãos? quem atou as águas como num vestido? quem firmou tôda a extensão da terra? qual é o seu nome, e qual é o nome de seu filho, se é que o sabes? <sup data-nota=\"fn30_5\">(5)</sup>"
     },
     {
       "n": 5,
@@ -36,7 +32,7 @@
     },
     {
       "n": 8,
-      "texto": "Alonga de mim a vaidade, e as palavras de mentira: Não me dês nem a pobreza, nem as riquezas: Dá-me somente o que fôr necessário para viver:"
+      "texto": "Alonga de mim a vaidade, e as palavras de mentira: Não me dês nem a pobreza, nem as riquezas: Dá-me sòmente o que fôr necessário para viver:"
     },
     {
       "n": 9,
@@ -60,8 +56,7 @@
     },
     {
       "n": 14,
-      "texto": "Há uma progênie, que em lugar de dentes tem espadas, e mastiga com os seus queixais, para devorar os que não têm nada na terra, e que são pobres entre os homens.",
-      "nota": "fn30_5"
+      "texto": "Há uma progênie, que em lugar de dentes tem espadas, e mastiga com os seus queixais, para devorar os que não têm nada na terra, e que são pobres entre os homens. <sup data-nota=\"fn30_6\">(6)</sup>"
     },
     {
       "n": 15,
@@ -117,12 +112,11 @@
     },
     {
       "n": 28,
-      "texto": "O lagarto, que se sustém nas suas mãos, e que mora no palácio dos reis.",
-      "nota": "fn30_6"
+      "texto": "O lagarto, que se sustém nas suas mãos, e que mora no palácio dos reis. <sup data-nota=\"fn30_7\">(7)</sup>"
     },
     {
       "n": 29,
-      "texto": "Há três coisas, que andam bem, e uma quarta que anda magnificamente:"
+      "texto": "Há três coisas, que andam bem, e uma quarta que nada magnificamente:"
     },
     {
       "n": 30,
@@ -143,28 +137,32 @@
   ],
   "notas": {
     "fn30_1": {
-      "rotulo": "PALAVRAS DO QUE CONGREGA",
-      "texto": "O hebreu tem aqui: «Palavra de Agur filho de Iakeh.» O autor da Vulgata em lugar dêstes nomes próprios põe as suas interpretações. A dúvida é: Quem são êstes que o hebreu chama Agur e Iakeh? A maior parte dos modernos expositores tomam êstes nomes por nomes próprios de dois homens, diversos de Salomão e de Davi. Muitos Padres pelo contrário, e com êles alguns comentadores, querem que Salomão se designe aqui pelo nome \"do que congrega\", da mesma sorte que no princípio do livro do Eclesiastes, toma êle o nome de Eclesiastes, que quer dizer o \"diretor da assembléia\", e que debaixo do nome \"do que arrevesa sabedoria\", se designe Davi, que cheio do Espírito de Deus espalhou da sua bôca um grande número de Santos Cânticos. — VISÃO QUE EXPÔS UM VARÃO — O hebreu prossegue aqui: \"Profecia, que êste homem dirigiu a Itbiel, e a Ucal.\" — Pereira."
+      "rotulo": "(1) PALAVRAS DO QUE CONGREGA",
+      "texto": "O hebreu tem aqui: “Palavra de Agur filho de Iakeh.” O autor da Vulgata em lugar dêstes nomes próprios pôs as suas interpretações. A dúvida é: Quem são êstes que o hebreu chama Agur e Iakeh? A maior parte dos modernos expositores tomam êstes nomes por nomes próprios de dois homens, diversos de Salomão e de Davi. Muitos Padres pelo contrário, e com êles alguns comentadores, querem que Salomão se designe aqui pelo nome “do que congrega”, da mesma sorte que no princípio do livro de Eclesiastes, toma êle o nome de Eclesiastes, que quer dizer o “diretor da assembléia”, e que debaixo do nome “do que arrevesa sabedoria”, se designe Davi, que cheio do Espírito de Deus espalhou da sua bôca um grande número de Santos Cânticos."
     },
     "fn30_2": {
-      "rotulo": "EU SOU",
-      "texto": "Solicitado talvez por seus discípulos para que falasse, responde o autor com esta modéstia, própria das pessoas do seu caráter. — E A SABEDORIA DOS HOMENS — A sabedoria adquirida pelo estudo, qual se acha em alguns homens doutos. — Menochio."
+      "rotulo": "(2) VISÃO QUE EXPÔS UM VARÃO",
+      "texto": "O hebreu prossegue aqui: “Profecia, que êste homem dirigiu a Itbiel, e a Ucal.” — Pereira."
     },
     "fn30_3": {
-      "rotulo": "A CIÊNCIA DOS SANTOS",
-      "texto": "A ciência das coisas santas e divinas. Ou a ciência que houve nos santos profetas e há nos santos anjos. — Menochio."
+      "rotulo": "(3) EU SOU",
+      "texto": "Solicitado talvez por seus discípulos para que falasse, responde o autor com esta modéstia, própria das pessoas do seu caráter. E A SABEDORIA DOS HOMENS — A sabedoria adquirida pelo estudo, qual se acha em alguns homens doutos. — Menochio."
     },
     "fn30_4": {
-      "rotulo": "E DESCEU DÊLE?",
-      "texto": "Nisto mostra o autor que só Deus foi quem lhe inspirou as verdades que aí a proferir e a publicar. — Pereira."
+      "rotulo": "(4) A CIÊNCIA DOS SANTOS",
+      "texto": "A ciência das coisas santas e divinas. Ou a ciência que houve nos santos profetas e há nos santos anjos. — Menochio."
     },
     "fn30_5": {
-      "rotulo": "QUE EM LUGAR DE DENTES TEM ESPADAS",
-      "texto": "Entendem-se os homens cruéis e avarentos, que despedaçam os pobres como com dentes de fera, cujos dentes são como espadas. — Menochio."
+      "rotulo": "(5) E DESCEU DÊLE?",
+      "texto": "Nisto mostra o autor que só Deus foi quem lhe inspirou as verdades que vai a proferir e a publicar. — Pereira."
     },
     "fn30_6": {
-      "rotulo": "O LAGARTO",
-      "texto": "É o dhab, muito freqüente no vale do Jordão; os árabes comem-no, e servem-se da pele para fazer bainhas para os sabres, sacos para tabaco, etc."
+      "rotulo": "(6) QUE EM LUGAR DE DENTES TEM ESPADAS",
+      "texto": "Entendem-se os homens cruéis e avarentos, que despedaçam os pobres como com dentes de fera, cujos dentes são como espadas. — Menochio."
+    },
+    "fn30_7": {
+      "rotulo": "(7) O LAGARTO",
+      "texto": "E’ o dhab, muito freqüente no vale do Jordão; os árabes comem-no, e servem-se da pele para fazer bainhas para os sabres, sacos para tabaco, etc."
     }
   }
 }

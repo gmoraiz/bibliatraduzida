@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-02.pdf",
+      "paginas": [
+        425,
+        426
+      ],
+      "sha256": "f13458ab608159cda4947bc31c77505c5aeaf2c3a6594516b953d3376c5c858b"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Naquele tempo houve um homem"
+  },
+  "ultimo": {
+    "versiculo": 13,
+    "trecho": "um sacerdote da linhagem de Levi."
+  },
+  "recorte_sha256": "e456bc3e66c86cdfed5d4657a4e201002e789241882510ebea70a4583bb3ff8b",
+  "observacao": "A página 426 contém também o início do capítulo 18.",
+  "ocr_sha256": "184159f8cbf49449a00cfad985046dda366f56737937d8a5873ea54bb577443d"
+}

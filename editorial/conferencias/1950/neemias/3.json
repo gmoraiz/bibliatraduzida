@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-04.pdf",
+      "paginas": [
+        160,
+        163
+      ],
+      "sha256": "fad53e8049c9eedc2303199892c89996149946e6054e68efa096b4c8ce62bd94"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "E levantou-se o sumo pontífice Eliasib"
+  },
+  "ultimo": {
+    "versiculo": 31,
+    "trecho": "os ourives e os negociantes."
+  },
+  "recorte_sha256": "c2d24bb894fe1106042971215c6050620088edbcfd39972267c36359178d825d",
+  "observacao": "A página 163 inclui também texto do capítulo 4.",
+  "ocr_sha256": "66c6acfdccc33bf0a56a4365b5856b7ce6f3b17b083610e40035584e0ca0add4"
+}

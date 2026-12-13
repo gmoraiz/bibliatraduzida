@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-06.pdf",
+      "paginas": [
+        74,
+        77
+      ],
+      "sha256": "addd7af5bd175a522cceb9108079c389b561a0ae4d7f024a30174e1556179486"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "As moscas que morrem"
+  },
+  "ultimo": {
+    "versiculo": 20,
+    "trecho": "dará notícia do teu sentimento."
+  },
+  "recorte_sha256": "f46418cbc205628d366d5c604aa03d9b696841142c45020470468b6c081f8c50",
+  "observacao": "Páginas extremas com 9 e 11. Nota (1) nas pp. 74–75, (2) nas pp. 75–76 e (3) na p. 77, abaixo de 11:1.",
+  "ocr_sha256": "79968946bd1947b60b1cbbd1eb3c72d3f96b552e8af38e78c86f6e01f0d70c22"
+}

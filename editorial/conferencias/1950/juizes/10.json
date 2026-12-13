@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-02.pdf",
+      "paginas": [
+        401,
+        403
+      ],
+      "sha256": "f13458ab608159cda4947bc31c77505c5aeaf2c3a6594516b953d3376c5c858b"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Depois de Abimelec foi constituído"
+  },
+  "ultimo": {
+    "versiculo": 18,
+    "trecho": "o chefe do povo de Galaad."
+  },
+  "recorte_sha256": "29dec8f25fa450900f45eaccefc496cb7ca4669cfadc245286f119dfab500162",
+  "observacao": "A página 401 contém também o fim do capítulo 9. A página 403 contém também o início do capítulo 11.",
+  "ocr_sha256": "3b6efd563e9c34161b4a5c6c00a2aabbdcc926066213a3a45f7707dfbfdd5ae2"
+}

@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-09.pdf",
+      "paginas": [
+        146,
+        148
+      ],
+      "sha256": "5fee455fedb7b7347fff5c722cc331a21cd7a52aab459e8e982815674ce6e50c"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Pedi ao Senhor chuvas"
+  },
+  "ultimo": {
+    "versiculo": 12,
+    "trecho": "seu nome, diz o Senhor."
+  },
+  "recorte_sha256": "9b55b2860b6f409ed4df453a84567e96b1acaa97f07bf005747a3fa040a61c01",
+  "observacao": "O capítulo começa após 9,17. O v. 3 continua na p. 147. A p. 148 contém ainda 11,1 e o início de seu rodapé.",
+  "ocr_sha256": "27a72486b6711972dacc1e19c2c71df48ad5afdeb0602afd883dc44ac4212bb4"
+}

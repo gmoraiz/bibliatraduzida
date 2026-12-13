@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-08.pdf",
+      "paginas": [
+        352,
+        354
+      ],
+      "sha256": "18eb0e5c21905f369d22bc362f5671ab1705c19cdd4ecf91a91392cf16d757d2"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Ouvi a palavra do Senhor"
+  },
+  "ultimo": {
+    "versiculo": 19,
+    "trecho": "serão confundidos pelos seus sacrifícios."
+  },
+  "recorte_sha256": "60cd8a9d675825cdcfb1a1a474e0b72d6a359bb76250c204e12358c7cc071058",
+  "observacao": "4:14 termina na p. 354, que abre também o capítulo 5.",
+  "ocr_sha256": "01bf05f03454e543518663b69362592cec0e4d5dbe6a2fcb607c55ee5be6f3e4"
+}

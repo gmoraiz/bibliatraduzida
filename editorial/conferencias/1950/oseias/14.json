@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-08.pdf",
+      "paginas": [
+        373,
+        374
+      ],
+      "sha256": "18eb0e5c21905f369d22bc362f5671ab1705c19cdd4ecf91a91392cf16d757d2"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Pereça Samaria, porque concitou"
+  },
+  "ultimo": {
+    "versiculo": 10,
+    "trecho": "Os prevaricadores porém cairão nêles."
+  },
+  "recorte_sha256": "1b3e68b0ea3b68cd783f5c8776b259cdd1734aa24d75c107ff91044fd18643c7",
+  "observacao": "Após 13:15. Nota (2) no fim do livro, antes do índice das gravuras.",
+  "ocr_sha256": "536f0ba97988d8446b5a19bcc22736eac1fbd6a4000831084e585647237bc438"
+}

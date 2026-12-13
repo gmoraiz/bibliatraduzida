@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-02.pdf",
+      "paginas": [
+        376,
+        380
+      ],
+      "sha256": "f13458ab608159cda4947bc31c77505c5aeaf2c3a6594516b953d3376c5c858b"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "E naquele dia Débora e Barac"
+  },
+  "ultimo": {
+    "versiculo": 32,
+    "trecho": "E estêve a terra em paz quarenta anos."
+  },
+  "recorte_sha256": "8019589d2101a822df5182e9795e95f6247ea6ab1159404e71f7cb8bbd8817ad",
+  "observacao": "A página 376 contém também o fim do capítulo 4. A página 380 contém também o início do capítulo 6.",
+  "ocr_sha256": "d1fba8b77dab63bd45970e1343efc4f23bbe5bbf457479e3a8cd75eec9cce79c"
+}

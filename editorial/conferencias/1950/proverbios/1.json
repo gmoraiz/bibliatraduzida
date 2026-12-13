@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-05.pdf",
+      "paginas": [
+        385,
+        388
+      ],
+      "sha256": "44d5189a26a2f5236151235dbb0274f9b979e2c53841f489cfabb5d828ec2d21"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Parábolas de Salomão"
+  },
+  "ultimo": {
+    "versiculo": 33,
+    "trecho": "sem receio de mal algum."
+  },
+  "observacao": "A nota (1) pertence ao título do livro. A nota (3) segue na p. 386. A p. 388 inclui 2:1–3 e as notas (7) e (8) do capítulo 1.",
+  "recorte_sha256": "37475ba50d9761aae389997c742e2830b036bd702cc5830cd3eea66a07ca4dba",
+  "ocr_sha256": "e0ac3d06cc69d565e81999289f44f19bc2c957fd151b8eca2065118e0542f24f"
+}

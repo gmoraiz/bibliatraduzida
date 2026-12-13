@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-09.pdf",
+      "paginas": [
+        123,
+        126
+      ],
+      "sha256": "5fee455fedb7b7347fff5c722cc331a21cd7a52aab459e8e982815674ce6e50c"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "No segundo ano do reinado de Dario"
+  },
+  "ultimo": {
+    "versiculo": 21,
+    "trecho": "de Judá a fim de o arruinar."
+  },
+  "recorte_sha256": "fe2c80ca02ca4588f2ea1d0a40887368d5300b01db9453e5a75ee469eccb79bf",
+  "observacao": "A nota (2) continua na p. 124. O v. 11 atravessa as pp. 124–125. A p. 126 contém também 2,1. A foto 1-nota-3.png documenta a perda parcial no fim de Saba[t]. A restituição é conjectural.",
+  "ocr_sha256": "f1d732c5d3aa1c28b695078671cc25f3b5eaf272c55bef50694ea4993ef84a36"
+}

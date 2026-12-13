@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-04.pdf",
+      "paginas": [
+        176,
+        179
+      ],
+      "sha256": "fad53e8049c9eedc2303199892c89996149946e6054e68efa096b4c8ce62bd94"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Chegou o sétimo mês"
+  },
+  "ultimo": {
+    "versiculo": 18,
+    "trecho": "a Coleta segundo o rito."
+  },
+  "recorte_sha256": "b0d55acea219d24a997e87fddfb4706b244a46e58616d0012b76c4caba2f0b00",
+  "observacao": "A página 176 inclui também texto do capítulo 7. A página 179 inclui também texto do capítulo 9.",
+  "ocr_sha256": "18dfe590fcb85ff2e1455a186262cdcd90c6f832c20d963f40e5b1b9a59f731c"
+}

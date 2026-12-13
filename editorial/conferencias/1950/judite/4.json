@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-04.pdf",
+      "paginas": [
+        246,
+        248
+      ],
+      "sha256": "fad53e8049c9eedc2303199892c89996149946e6054e68efa096b4c8ce62bd94"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Ouvindo então estas coisas"
+  },
+  "ultimo": {
+    "versiculo": 17,
+    "trecho": "o seu povo de Israel."
+  },
+  "recorte_sha256": "9f96ef969082442038ebbe5650cf8856f536baa7a98182d6bea0facdbf420e94",
+  "observacao": "Páginas 246 e 248 compartilhadas com 3 e 5.",
+  "ocr_sha256": "9e5f0da16d861ef262a7c6b9056ce98d21c2ac9f5849c60e2ccaeaa86ffed794"
+}

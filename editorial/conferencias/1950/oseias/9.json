@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-08.pdf",
+      "paginas": [
+        361,
+        364
+      ],
+      "sha256": "18eb0e5c21905f369d22bc362f5671ab1705c19cdd4ecf91a91392cf16d757d2"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Não te alegres, Israel"
+  },
+  "ultimo": {
+    "versiculo": 17,
+    "trecho": "êles andarão errantes entre as nações."
+  },
+  "recorte_sha256": "b0fb307743101598c1b5fd95e1779b21ddd05fb9d9aadd1d41c48d53aa716a53",
+  "observacao": "Entre 8:14 e 10:1. Notas (3) e (7) atravessam páginas.",
+  "ocr_sha256": "cb866f4e2847086967cc92fbf5e6ac31f1b647bd05e8b207206f8da1d01d7ab2"
+}

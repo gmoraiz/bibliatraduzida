@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-09.pdf",
+      "paginas": [
+        140,
+        143
+      ],
+      "sha256": "5fee455fedb7b7347fff5c722cc331a21cd7a52aab459e8e982815674ce6e50c"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "E a palavra do Senhor dos exércitos"
+  },
+  "ultimo": {
+    "versiculo": 23,
+    "trecho": "que Deus é convosco."
+  },
+  "recorte_sha256": "03d54b39d59786a5484d7bbded9f046413fa0e95c40e068197e7116e53664988",
+  "observacao": "O v. 23 ocupa o alto da p. 143. Ambos os rodapés nessa página pertencem a 9.",
+  "ocr_sha256": "db77a157e2cef793187e5bb70e200d68de0d6cd93d3f43811e6216b1c708c967"
+}

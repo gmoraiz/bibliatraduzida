@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-09.pdf",
+      "paginas": [
+        278,
+        284
+      ],
+      "sha256": "5fee455fedb7b7347fff5c722cc331a21cd7a52aab459e8e982815674ce6e50c"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Então o rei Antíoco"
+  },
+  "ultimo": {
+    "versiculo": 41,
+    "trecho": "que lhe tinha mandado o rei."
+  },
+  "recorte_sha256": "e205d123b4a3d6ba92b5a5ff1c7cb2cc126232d32b93895a986e890083db3955",
+  "observacao": "Extremos comuns a 14 e 16. O v. 41 termina na p. 284.",
+  "ocr_sha256": "192331c3dea72404960e6f44aaddf4ab1dfb4da7586db3d0a1e494141531327a"
+}

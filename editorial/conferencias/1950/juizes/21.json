@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-02.pdf",
+      "paginas": [
+        440,
+        443
+      ],
+      "sha256": "f13458ab608159cda4947bc31c77505c5aeaf2c3a6594516b953d3376c5c858b"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Juraram também os filhos de Israel"
+  },
+  "ultimo": {
+    "versiculo": 24,
+    "trecho": "cada um fazia o que lhe parecia justo."
+  },
+  "recorte_sha256": "2a7302f647a4d9c2473e4bcf764caf85b60fa5280af7c389018096f43f0ba95e",
+  "observacao": "O capítulo ocupa as páginas 440 a 443, sem página compartilhada.",
+  "ocr_sha256": "859fec5e1cfed511489557c98c1d247da77230fa3e29c9d9f510e1e640069ef7"
+}

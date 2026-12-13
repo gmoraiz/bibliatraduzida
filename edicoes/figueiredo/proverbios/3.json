@@ -12,8 +12,7 @@
     },
     {
       "n": 3,
-      "texto": "Não te desamparem a misericórdia, e a verdade, põe-nas à roda do teu pescoço, e grava-as sôbre as tábuas do teu coração:",
-      "nota": "fn3_1"
+      "texto": "Não te desamparem a misericórdia, e a verdade, põe-nas à roda do teu pescoço, e grava-as sôbre as tábuas do teu coração: <sup data-nota=\"fn3_1\">(1)</sup>"
     },
     {
       "n": 4,
@@ -41,7 +40,7 @@
     },
     {
       "n": 10,
-      "texto": "E se encherão os teus celeiros de fartura, e transbordarão de vinho os teus lagares."
+      "texto": "E se encherão os teus celeiros de fartura, e trasbordarão de vinho os teus lagares."
     },
     {
       "n": 11,
@@ -65,8 +64,7 @@
     },
     {
       "n": 16,
-      "texto": "Na sua direita está a longura de dias, e as riquezas, e a glória na sua esquerda.",
-      "nota": "fn3_2"
+      "texto": "Na sua direita está a longura de dias, e as riquezas, e a glória na sua esquerda. <sup data-nota=\"fn3_2\">(2)</sup>"
     },
     {
       "n": 17,
@@ -74,8 +72,7 @@
     },
     {
       "n": 18,
-      "texto": "É árvore da vida para aquêles que lançarem mão dela: E bem-aventurado o que a não largar.",
-      "nota": "fn3_3"
+      "texto": "E’ árvore da vida para aquêles que lançarem mão dela: E bem-aventurado o que a não largar. <sup data-nota=\"fn3_3\">(3)</sup>"
     },
     {
       "n": 19,
@@ -91,7 +88,7 @@
     },
     {
       "n": 22,
-      "texto": "E terá vida a tua alma, e engraçado adorno a tua garganta:"
+      "texto": "E terá vida a tua alma, e engraçado adôrno a tua garganta:"
     },
     {
       "n": 23,
@@ -99,7 +96,7 @@
     },
     {
       "n": 24,
-      "texto": "Se dormires, não temerás: Descansarás, e o teu sono será tranquilo:"
+      "texto": "Se dormires, não temerás: Descansarás, e o teu sono será tranqüilo:"
     },
     {
       "n": 25,
@@ -131,13 +128,11 @@
     },
     {
       "n": 32,
-      "texto": "Porque abominação do Senhor é todo o enganador, e a sua conversação é com os símplices.",
-      "nota": "fn3_4"
+      "texto": "Porque abominação do Senhor é todo o enganador, e a sua conversação é com os símplices. <sup data-nota=\"fn3_4\">(4)</sup>"
     },
     {
       "n": 33,
-      "texto": "Haverá indigência na casa do ímpio enviada pelo Senhor: Porém as habitações dos justos serão abençoadas.",
-      "nota": "fn3_5"
+      "texto": "Haverá indigência na casa do ímpio enviada pelo Senhor: Porém as habitações dos justos serão abençoadas. <sup data-nota=\"fn3_5\">(5)</sup>"
     },
     {
       "n": 34,
@@ -150,23 +145,23 @@
   ],
   "notas": {
     "fn3_1": {
-      "rotulo": "À RODA DO TEU PESCOÇO",
+      "rotulo": "(1) À RODA DO TEU PESCOÇO",
       "texto": "Compare-se esta frase com os lugares do Êx 13, 9; Dt 6, 8."
     },
     "fn3_2": {
-      "rotulo": "NA SUA DIREITA",
+      "rotulo": "(2) NA SUA DIREITA",
       "texto": "Pela mão direita se dão a entender os bens eternos, pela esquerda os temporais. — Pereira."
     },
     "fn3_3": {
-      "rotulo": "É ÁRVORE DA VIDA",
-      "texto": "O mesmo que era (segundo Santo Agostinho no livro 13 da Cidade de Deus, capítulo 20) no Paraíso terreal a árvore da vida, é no Paraíso espiritual da Igreja a sabedoria de Deus: aquela tornava imortal o corpo do homem, conservando-o na mesma idade; esta livra a sua alma da velhice do pecado, guardando-a para a vida eterna. — Pereira."
+      "rotulo": "(3) E’ ÁRVORE DA VIDA",
+      "texto": "O mesmo que era (segundo Santo Agostinho no livro 13, da cidade de Deus, capítulo 20,) no Paraíso terreal a árvore da vida, é no Paraíso espiritual da Igreja a sabedoria de Deus: aquela tornava imortal o corpo do homem, conservando-o na mesma idade; esta livra a sua alma da velhice do pecado, guardando-a para a vida eterna. — Pereira,"
     },
     "fn3_4": {
-      "rotulo": "O ENGANADOR",
-      "texto": "A palavra illusor da Vulgata se deve tomar no sentido de perverso, como traz o hebreu; ou \"transgressor da lei\", como se lê nos Setenta. — Pereira."
+      "rotulo": "(4) O ENGANADOR",
+      "texto": "A palavra illusor da Vulgata se deve tomar no sentido de perverso, como traz o hebreu; ou “transgressor da lei”, como se lê nos Setenta. — Pereira."
     },
     "fn3_5": {
-      "rotulo": "INDIGÊNCIA",
+      "rotulo": "(5) INDIGÊNCIA",
       "texto": "Os Setenta lêem maldição de Deus, e o mesmo se acha no texto hebreu. — Pereira."
     }
   }

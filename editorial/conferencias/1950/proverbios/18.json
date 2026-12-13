@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-05.pdf",
+      "paginas": [
+        441,
+        444
+      ],
+      "sha256": "44d5189a26a2f5236151235dbb0274f9b979e2c53841f489cfabb5d828ec2d21"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "O que quer deixar-se"
+  },
+  "ultimo": {
+    "versiculo": 24,
+    "trecho": "um irmão. (14)"
+  },
+  "observacao": "A p. 444 inclui 19:1–4 e o fim das notas de 18.",
+  "recorte_sha256": "35d2b270f4deac860f37b78dff5e877c24c4e1c277fd4f3a3846ab73bac5cc91",
+  "ocr_sha256": "15e45bfb7042e6a004735a0c09524abb37a2f1e42a57d6213e2fde15b4610632"
+}

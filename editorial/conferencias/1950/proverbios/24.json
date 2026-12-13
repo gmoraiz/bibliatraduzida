@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-06.pdf",
+      "paginas": [
+        19,
+        23
+      ],
+      "sha256": "addd7af5bd175a522cceb9108079c389b561a0ae4d7f024a30174e1556179486"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Não tenhas inveja"
+  },
+  "ultimo": {
+    "versiculo": 34,
+    "trecho": "como homem armado."
+  },
+  "observacao": "A p. 23 inclui a nota (15) e 25:1.",
+  "recorte_sha256": "b2ff1b4dc1239eb2912249914a11267fa56dc594f1169ff26cd52373dd9b9bae",
+  "ocr_sha256": "a8a7f0482acd86c05a83d3f0d5381d52adce769a2fc7eb1645ec9bd0b6e5eddf"
+}

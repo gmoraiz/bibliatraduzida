@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-09.pdf",
+      "paginas": [
+        333,
+        337
+      ],
+      "sha256": "5fee455fedb7b7347fff5c722cc331a21cd7a52aab459e8e982815674ce6e50c"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "No mesmo tempo Antíoco"
+  },
+  "ultimo": {
+    "versiculo": 29,
+    "trecho": "para Ptolomeu Filometor."
+  },
+  "recorte_sha256": "c19e3298df7fb102890fbcf506c4b8630b155824926de865a22fce92965bc649",
+  "observacao": "9,5 e 9,12 atravessam páginas. A p. 337 inicia o capítulo 10.",
+  "ocr_sha256": "0ad9ae2d344f3eaf978ed606d468bc92ffc53a55e52a92ee76b3eb7fbd6616f6"
+}

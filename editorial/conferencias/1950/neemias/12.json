@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-04.pdf",
+      "paginas": [
+        191,
+        195
+      ],
+      "sha256": "fad53e8049c9eedc2303199892c89996149946e6054e68efa096b4c8ce62bd94"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Êstes são os sacerdotes e os levitas"
+  },
+  "ultimo": {
+    "versiculo": 46,
+    "trecho": "aos filhos de Aarão. (8)"
+  },
+  "recorte_sha256": "229a09ef5a379e26d7bcf4ae83b7151b6fe158102e20434d4395d88c43069410",
+  "observacao": "A página 191 inclui também texto do capítulo 11.",
+  "ocr_sha256": "9bad915148accd77ee993a5f1dcfb6badf923ee31f58f53061984c98d606cf5d"
+}

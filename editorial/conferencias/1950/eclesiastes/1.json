@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-06.pdf",
+      "paginas": [
+        53,
+        55
+      ],
+      "sha256": "addd7af5bd175a522cceb9108079c389b561a0ae4d7f024a30174e1556179486"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Palavras do Eclesiastes"
+  },
+  "ultimo": {
+    "versiculo": 18,
+    "trecho": "também acrescenta o trabalho."
+  },
+  "recorte_sha256": "23c9cea88a6a890e742d6a77bb08079740f2f1af48d7969ed76879e0002e85e3",
+  "observacao": "Nota (1) na p. 53. A p. 55 contém o fim do capítulo e o começo de 2.",
+  "ocr_sha256": "5b5f97880949b009ec875daf443b333e74d7e6f270700edd624c95693e73b741"
+}

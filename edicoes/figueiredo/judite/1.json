@@ -1,0 +1,106 @@
+{
+  "num": 1,
+  "sumario": "FORÇAS E PODER DE ARFAXAD. ÊLE E’ VENCIDO POR NABUCODONOSOR, O QUAL, DEPOIS DESTA VITÓRIA, QUER QUE OS POVOS VIZINHOS LHE RENDAM TAMBÉM VASSALAGEM.",
+  "versiculos": [
+    {
+      "n": 1,
+      "texto": "Arfaxad pois, rei dos medos, tinha sujeitado ao seu império muitas nações, e êle edificou uma cidade poderosíssima, a que chamou Ecbátana, <sup data-nota=\"fn1_1\">(1)</sup>"
+    },
+    {
+      "n": 2,
+      "texto": "de pedras cortadas à esquadria: Fêz os seus muros de setenta côvados de largo, e de trinta côvados de alto, e pôs-lhe tôrres de cem côvados de altura."
+    },
+    {
+      "n": 3,
+      "texto": "E na sua quadratura se estendia cada lado no espaço de vinte pés, e fêz-lhe as suas portas da mesma altura que as tôrres:"
+    },
+    {
+      "n": 4,
+      "texto": "E se jactava como poderoso pela fôrça do seu exército, e pela magnificência das suas carroças."
+    },
+    {
+      "n": 5,
+      "texto": "Porém no ano duodécimo do seu reinado Nabucodonosor rei dos assírios, que reinava na grande cidade [d]e Nínive, fêz guerra a Arfaxad, e o venceu <sup data-nota=\"fn1_2\">(2)</sup>",
+      "notaEditorial": "letra5"
+    },
+    {
+      "n": 6,
+      "texto": "na grande planície, que se chama de Ragau, junto do Eufrates, e do Tigre, e do Jadason no campo de Erioc rei dos élicos."
+    },
+    {
+      "n": 7,
+      "texto": "Então se elevou o reino de Nabucodonosor, e o seu coração se ensoberbeceu: E enviou a todos os que habitavam na Cilícia, e em Damasco, e no Líbano,"
+    },
+    {
+      "n": 8,
+      "texto": "e aos povos que habitam no Carmelo e em Cedar, e aos que habitavam na Galiléia no grande campo de Esdrelon,"
+    },
+    {
+      "n": 9,
+      "texto": "e a todos os que viviam em Samaria, e da banda de além do rio Jordão até Jerusalém, e em tôda a terra de Jessé, até aos confins da Etiópia."
+    },
+    {
+      "n": 10,
+      "texto": "A todos êstes enviou Nabucodonosor rei dos assírios mensageiros:"
+    },
+    {
+      "n": 11,
+      "texto": "Os quais todos de comum acôrdo os contradisseram, e os despediram vazios, e os lançaram fora sem honra."
+    },
+    {
+      "n": 12,
+      "texto": "Então o rei Nabucodonosor, indignado contra tôda aquela terra, jurou pelo seu trono e pelo seu reino, que se vingaria de tôdas estas regiões."
+    }
+  ],
+  "notas": {
+    "fn1_1": {
+      "rotulo": "(1)",
+      "texto": "ARFAXAD — Arfaxad é provàvelmente o nome, alterado [p]elos copistas, de Fraorta ou Afraarte, sucessor de Dejoces, rei dos [m]edos. Cfr. Montfaucon, Verité de la histoire de Judite.",
+      "correcoes": [
+        {
+          "imagem": "/edicoes/figueiredo/judite/1-nota-1a.png",
+          "descricao": "Início de linha truncado em Jdt 1,1, nota (1).",
+          "local": "Figueiredo 1950, volume IV, p. 241, Jdt 1,1, nota (1)",
+          "explicacao": "O corte à esquerda atingiu a letra inicial. A leitura entre colchetes é conjectural.",
+          "sugestao": "p",
+          "fonte": {
+            "titulo": "Jdt 1,1, nota (1), p. 241, «alterado …elos copistas» e parte da haste descendente."
+          },
+          "pdf": "/edicoes/figueiredo/judite/1.pdf#page=1"
+        },
+        {
+          "imagem": "/edicoes/figueiredo/judite/1-nota-1b.png",
+          "descricao": "Início de linha truncado em Jdt 1,1, nota (1).",
+          "local": "Figueiredo 1950, volume IV, p. 241, Jdt 1,1, nota (1)",
+          "explicacao": "O corte à esquerda atingiu a letra inicial. A leitura entre colchetes é conjectural.",
+          "sugestao": "m",
+          "fonte": {
+            "titulo": "Jdt 1,1, p. 241, «rei dos medos»."
+          },
+          "pdf": "/edicoes/figueiredo/judite/1.pdf#page=1"
+        }
+      ]
+    },
+    "fn1_2": {
+      "rotulo": "(2)",
+      "texto": "NABUCODONOSOR — E’ Assurbanípal. Nenhum rei da Assíria usou dêste nome, porque o Deus Nebo só era adorado na Babilônia, e não neste país. Entretanto, como Assurbanípal reinava também na Babilônia, podia ter usado um nome que rendia homenagem à divindade da região. Assurbanípal conta em suas inscrições, que venceu os medos. Depois desta vitória, intentou restabelecer o seu poder na Ásia Ocidental, desde a Lídia, onde reinava Gigés, até Mênfis, no Egito, onde reinava Psamético, filho de Necas. Cfr. Vigouroux, Manuel Biblique, t. 2, p. 148."
+    },
+    "letra5": {
+      "rotulo": "Jdt 1,5",
+      "texto": "A primeira letra de «[d]e» está incompleta.",
+      "correcoes": [
+        {
+          "imagem": "/edicoes/figueiredo/judite/1-5.png",
+          "descricao": "Início de linha truncado em Jdt 1,5.",
+          "local": "Figueiredo 1950, volume IV, p. 241, Jdt 1,5",
+          "explicacao": "O corte à esquerda atingiu a letra inicial. A leitura entre colchetes é conjectural.",
+          "sugestao": "d",
+          "fonte": {
+            "titulo": "Jdt 1,5, p. 241, «grande cidade …e Nínive» e haste vertical conservada."
+          },
+          "pdf": "/edicoes/figueiredo/judite/1.pdf#page=1"
+        }
+      ]
+    }
+  }
+}

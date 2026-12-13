@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-02.pdf",
+      "paginas": [
+        390,
+        394
+      ],
+      "sha256": "f13458ab608159cda4947bc31c77505c5aeaf2c3a6594516b953d3376c5c858b"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Então lhe disseram os filhos de Efraim"
+  },
+  "ultimo": {
+    "versiculo": 35,
+    "trecho": "que tinha feito a Israel."
+  },
+  "recorte_sha256": "d0530ac68872d4158fc7e1f068001e3d8845198ddfdb39256cc74e16d17716fd",
+  "observacao": "A página 394 contém também o início do capítulo 9.",
+  "ocr_sha256": "6cac8b766215d0ccf576f99053b2389baa0c5eff9f5e3051cef7620eb4dfc66b"
+}

@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-04.pdf",
+      "paginas": [
+        323,
+        324
+      ],
+      "sha256": "fad53e8049c9eedc2303199892c89996149946e6054e68efa096b4c8ce62bd94"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "E enviou a dizer-lhe"
+  },
+  "ultimo": {
+    "versiculo": 19,
+    "trecho": "os seus ministros a consolavam."
+  },
+  "recorte_sha256": "eb89e26a430b388f6ac3bc006a0661bd68342a1e617f6d7a250f61406b098e45",
+  "observacao": "Há texto em grifo antes de 1 e depois de 3. O v. 9 continua na p. 324.",
+  "ocr_sha256": "02670e81916107cc2e8868c7c2763d836a92cb29026584c619e920ed18248dd2"
+}

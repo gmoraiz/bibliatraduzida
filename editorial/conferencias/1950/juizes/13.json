@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-02.pdf",
+      "paginas": [
+        411,
+        413
+      ],
+      "sha256": "f13458ab608159cda4947bc31c77505c5aeaf2c3a6594516b953d3376c5c858b"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Tornando os filhos de Israel a fazer"
+  },
+  "ultimo": {
+    "versiculo": 25,
+    "trecho": "no campo de Dan entre Saraa e Estaol."
+  },
+  "recorte_sha256": "8e60142727a6a2b4b55b5dbac3b8730d6a24b73383e4fa934414e3b2e92a350e",
+  "observacao": "A página 411 contém também o fim do capítulo 12.",
+  "ocr_sha256": "8e7e1c48ceae60c331ba1a8be86ef4dd45f3d242da44591ecc6b20ff27c3c571"
+}

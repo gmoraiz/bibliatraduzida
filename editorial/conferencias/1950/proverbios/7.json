@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-05.pdf",
+      "paginas": [
+        403,
+        405
+      ],
+      "sha256": "44d5189a26a2f5236151235dbb0274f9b979e2c53841f489cfabb5d828ec2d21"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Meu filho, guarda"
+  },
+  "ultimo": {
+    "versiculo": 27,
+    "trecho": "entranhas da morte."
+  },
+  "observacao": "A p. 403 inclui o fim de 6 e a p. 405 inclui 8:1.",
+  "recorte_sha256": "63a672d0cc9ebcae1269211c21d49ec4b569dc9d367a62c0fb178fef0f53ada5",
+  "ocr_sha256": "c0c70b90a38a579935b7320965439536de7389156ee0782a21aef8ff4267e725"
+}

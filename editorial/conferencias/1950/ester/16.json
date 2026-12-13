@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-04.pdf",
+      "paginas": [
+        325,
+        328
+      ],
+      "sha256": "fad53e8049c9eedc2303199892c89996149946e6054e68efa096b4c8ce62bd94"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "O grande Artaxerxes rei"
+  },
+  "ultimo": {
+    "versiculo": 24,
+    "trecho": "e dos desobedientes."
+  },
+  "recorte_sha256": "7b630a89ecf1d509f233f78f6d2429ff7376cc2a9e6dbe97ffd0160cee6459d2",
+  "observacao": "A carta termina na p. 328, com o v. 24. A p. 329 inicia Jó.",
+  "ocr_sha256": "c227e7d20d642a687f375fc2a33244e90f4f4b327c0fc0d747648e498c919704"
+}

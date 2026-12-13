@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-09.pdf",
+      "paginas": [
+        358,
+        364
+      ],
+      "sha256": "5fee455fedb7b7347fff5c722cc331a21cd7a52aab459e8e982815674ce6e50c"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Mas passado o espaço de três anos"
+  },
+  "ultimo": {
+    "versiculo": 46,
+    "trecho": "E assim acabou a vida. (6)"
+  },
+  "recorte_sha256": "eca9e9983735d30157c751942ec60a3a4a2f4af20ef1d246346d8cf9a1a163ca",
+  "observacao": "A página 364 contém o fim de 14, as notas (5) e (6) e o início de 15.",
+  "ocr_sha256": "28f55412af300da43d699edd66b811dc3c852ef857a389ae7c70b7c8b46f0aaa"
+}

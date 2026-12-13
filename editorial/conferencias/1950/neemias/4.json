@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-04.pdf",
+      "paginas": [
+        163,
+        166
+      ],
+      "sha256": "fad53e8049c9eedc2303199892c89996149946e6054e68efa096b4c8ce62bd94"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Sucedeu pois que tendo ouvido Sanabalat"
+  },
+  "ultimo": {
+    "versiculo": 23,
+    "trecho": "cada um para se lavar. (5)"
+  },
+  "recorte_sha256": "072c983fc0c6bc7afa3e2bd268bda29b957cd3b919ce016141dc0249f49320c2",
+  "observacao": "A página 163 inclui também texto do capítulo 3. A página 166 inclui também texto do capítulo 5.",
+  "ocr_sha256": "29b64b022e047dee438c03663476b4e56a74914b301899acc1cfc831f4b92af5"
+}

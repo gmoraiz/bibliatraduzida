@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-09.pdf",
+      "paginas": [
+        133,
+        135
+      ],
+      "sha256": "5fee455fedb7b7347fff5c722cc331a21cd7a52aab459e8e982815674ce6e50c"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "E eu me voltei depois"
+  },
+  "ultimo": {
+    "versiculo": 11,
+    "trecho": "sôbre a sua base. (4)"
+  },
+  "recorte_sha256": "0e5723d2f4bde1e2de54e33267d979508407522d28b1c25943ad827bea10ed08",
+  "observacao": "Na p. 133 há também o fim de 4 e na p. 135 o início de 6. A nota (4) pertence a 5,11.",
+  "ocr_sha256": "3628855978c96d12853d205880e6fb25f16be3acbb94aa838624e03774f960a7"
+}

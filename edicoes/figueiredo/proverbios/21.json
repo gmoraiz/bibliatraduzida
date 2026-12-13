@@ -4,8 +4,7 @@
   "versiculos": [
     {
       "n": 1,
-      "texto": "Assim como se fazem os repartimentos das águas, assim o coração do rei se acha na mão do Senhor: Êle o inclinará para qualquer parte que quiser.",
-      "nota": "fn21_1"
+      "texto": "Assim como se fazem os repartimentos das águas, assim o coração do rei se acha na mão do Senhor: Êle o inclinará para qualquer parte que quiser. <sup data-nota=\"fn21_1\">(1)</sup>"
     },
     {
       "n": 2,
@@ -37,8 +36,7 @@
     },
     {
       "n": 9,
-      "texto": "Melhor é estar assentado no terraço, do que habitar com uma mulher litigiosa, e numa casa comum.",
-      "nota": "fn21_2"
+      "texto": "Melhor é estar assentado no terraço, do que habitar com uma mulher litigiosa, e numa casa comum. <sup data-nota=\"fn21_2\">(2)</sup>"
     },
     {
       "n": 10,
@@ -90,8 +88,7 @@
     },
     {
       "n": 22,
-      "texto": "O sábio fêz-se senhor da cidade dos valentes e destruiu a fôrça em que ela confiava.",
-      "nota": "fn21_3"
+      "texto": "O sábio fêz-se senhor da cidade dos valentes e destruiu a fôrça em que ela confiava. <sup data-nota=\"fn21_3\">(3)</sup>"
     },
     {
       "n": 23,
@@ -107,7 +104,7 @@
     },
     {
       "n": 26,
-      "texto": "Êle passa todo o dia a cobiçar, e a desejar: Mas o que é justo, dará e não cessará."
+      "texto": "Êle passa todo o dia a cobiçar, e a desejar: Mas o que é justo, dará e não cessará:"
     },
     {
       "n": 27,
@@ -115,13 +112,11 @@
     },
     {
       "n": 28,
-      "texto": "A testemunha mentirosa perecerá: O homem obediente cantará a vitória.",
-      "nota": "fn21_4"
+      "texto": "A testemunha mentirosa perecerá: O homem obediente cantará a vitória. <sup data-nota=\"fn21_4\">(4)</sup>"
     },
     {
       "n": 29,
-      "texto": "O homem ímpio mostra no seu rosto uma segurança desavergonhada: Mas o que é reto, emenda o seu caminho.",
-      "nota": "fn21_5"
+      "texto": "O homem ímpio mostra no seu rosto uma segurança desavergonhada: Mas o que é reto, emenda o seu caminho. <sup data-nota=\"fn21_5\">(5)</sup>."
     },
     {
       "n": 30,
@@ -129,34 +124,33 @@
     },
     {
       "n": 31,
-      "texto": "O cavalo prepara-se para o dia da batalha: Mas o Senhor é o que dá a vitória.",
-      "nota": "fn21_6"
+      "texto": "O cavalo prepara-se para o dia da batalha: Mas o Senhor é o que dá a vitória. <sup data-nota=\"fn21_6\">(6)</sup>"
     }
   ],
   "notas": {
     "fn21_1": {
-      "rotulo": "ASSIM COMO",
-      "texto": "Pela comparação dos cultivadores de jardins e hortas, que repartindo a água pelos regueiros, a encaminham aonde querem, mostra o sábio que também Deus inclina o coração dos reis aonde muito lhe apraz, e tem decretado, sem que para isso lhes imprima violência alguma no seu alvedrio. –Pereira."
+      "rotulo": "(1) ASSIM COMO",
+      "texto": "Pela comparação dos cultivadores de jardins e hortas, que repartindo a água pelos regueiros, a encaminham aonde querem, mostra o sábio que também Deus inclina o coração dos reis aonde muito lhe apraz, e tem decretado, sem que para isso lhes imprima violência alguma no seu alvedrio. — Pereira."
     },
     "fn21_2": {
-      "rotulo": "TERRAÇO",
-      "texto": "Na Palestina e no Egito as casas em lugar de telhados tinham terraços. É pois o sentido: que mais vale tranqüilamente viver sujeito às injúrias e inclemências do ar, do que abrigado numa casa, tendo de portas a dentro uma mulher litigiosa."
+      "rotulo": "(2) TERRAÇO",
+      "texto": "Na Palestina e no Egito as casas em lugar de telhados tinham terraços. E’ pois o sentido: que mais vale tranqüilamente viver sujeito às injúrias e inclemências do ar, do que abrigado numa casa, tendo de portas a dentro uma mulher litigiosa."
     },
     "fn21_3": {
-      "rotulo": "O SÁBIO",
-      "texto": "Ensina o Sábio que à fortaleza do corpo leva grande excesso a sabedoria; porque várias vêzes sucede serem muitas cidades bem guarnecidas tomadas por estratagema e ardil, as quais não poderia a fôrça reduzir ao poder do conquistador, que lhe dá o assalto. Isto é o que se diz na Sab. 7, 2. “Melhor é a sabedoria do que as fôrças, e o homem prudente do que o forte”. –Menochio."
+      "rotulo": "(3) O SÁBIO",
+      "texto": "Ensina o Sábio que à fortaleza do corpo leva grande excesso a sabedoria; porque várias vêzes sucede serem muitas cidades bem guarnecidas tomadas por estratagema e ardil, as quais não poderia a fôrça reduzir ao poder do conquistador, que lhe dá o assalto. Isto é o que se diz na Sab 7, 2. “Melhor é a sabedoria do que as fôrças, e o homem prudente do que o forte”. — Menochio."
     },
     "fn21_4": {
-      "rotulo": "O HOMEM OBEDIENTE",
+      "rotulo": "(4) O HOMEM OBEDIENTE",
       "texto": "O que obedece a Deus, à lei, à razão, aos superiores, alcançará vitória de seus adversários, de Satanaz e de si mesmo. Assim se costuma explicar êste lugar. Até aqui são palavras de Calmet, conservando o sentido que oferece a Vulgata. Porém o hebreu lê: “O varão que ouve”, isto é, o que relata, e depõe o que viu e ouviu, “falará vitoriosamente”, fará triunfar a verdade, falando sempre pela mesma bôca e ostentando-se em todo o tempo e lugar como uma fiel e verídica testemunha."
     },
     "fn21_5": {
-      "rotulo": "MOSTRA NO SEU ROSTO",
-      "texto": "O ímpio cerra-se, teima e obstinado se confirma no seu mau propósito, e não duvidando mofar descaradamente das saudáveis advertências que lhe fazem, até defende o mal que fêz, querendo sempre achar escapula a seus vícios. –Pereira."
+      "rotulo": "(5) MOSTRA NO SEU ROSTO",
+      "texto": "O ímpio cerra-se, teima e obstinado se confirma no seu mau propósito, e não duvidando mofar descaradamente das saudáveis advertências que lhe fazem, até defende o mal que fêz, querendo sempre achar escapula a seus vícios. — Pereira."
     },
     "fn21_6": {
-      "rotulo": "O CAVALO",
-      "texto": "Debalde se fazem os aparatos da guerra; debalde se juntam as carroças e a cavalaria; porque não é o soldado, o que dá a vitória, mas só Deus (Sl 32, 17). Entre os hebreus e os povos orientais não se fazia uso de cavalos, senão para a guerra. O boi era destinado para a cultura dos campos e para levar os carros ordinários; o jumento e o camelo para as cargas, para os fardos, para a jornada; o cavalo só para a guerra se reserva. –Calmet."
+      "rotulo": "(6) O CAVALO",
+      "texto": "Debalde se fazem os aparatos da guerra; debalde se juntam as carroças e a cavalaria; porque não é o soldado, o que dá a vitória, mas só Deus (Sl 32, 17). Entre os hebreus e os povos orientais não se fazia uso de cavalos, senão para a guerra. O boi era destinado para a cultura dos campos e para levar os carros ordinários; o jumento e o camelo para as cargas, para os fardos, para a jornada; o cavalo só para a guerra se reserva. — Calmet."
     }
   }
 }

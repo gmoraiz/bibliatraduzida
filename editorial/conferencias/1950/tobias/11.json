@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-04.pdf",
+      "paginas": [
+        228,
+        230
+      ],
+      "sha256": "fad53e8049c9eedc2303199892c89996149946e6054e68efa096b4c8ce62bd94"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "E voltando, chegaram"
+  },
+  "ultimo": {
+    "versiculo": 21,
+    "trecho": "com grandes regozijos."
+  },
+  "recorte_sha256": "e6f9fec50a203c2ad5de46ffdc1985b8dfcd306fb090514aecf920760bf5be44",
+  "observacao": "Pp. 228 e 230 compartilhadas com 10 e 12.",
+  "ocr_sha256": "9458d14b47dd061249c744958c2b0fcb5d623d8ad520b248ca582a6f0b5203ba"
+}

@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-09.pdf",
+      "paginas": [
+        151,
+        153
+      ],
+      "sha256": "5fee455fedb7b7347fff5c722cc331a21cd7a52aab459e8e982815674ce6e50c"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Opressão da palavra do Senhor"
+  },
+  "ultimo": {
+    "versiculo": 14,
+    "trecho": "e suas mulheres à parte."
+  },
+  "recorte_sha256": "124515fd056c1b1afbe6fb5f8fe3fe0ce60b3fd42d3406bca0c1361bbe0a8807",
+  "observacao": "Começa depois de 11,17 na p. 151. Os vv. 2 e 9 passam às pp. 152 e 153, respectivamente.",
+  "ocr_sha256": "c01c20647010a9e5e30d4a0a016d96708c87d729f000549aa36c59cc1a6dfe04"
+}

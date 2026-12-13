@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-02.pdf",
+      "paginas": [
+        361,
+        365
+      ],
+      "sha256": "f13458ab608159cda4947bc31c77505c5aeaf2c3a6594516b953d3376c5c858b"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Depois da morte de Josué consultaram os filhos"
+  },
+  "ultimo": {
+    "versiculo": 36,
+    "trecho": "Petra, e os lugares mais altos."
+  },
+  "recorte_sha256": "9cbfd496bb08d0f0e430363aa7ab48ee0673271764274fe66bce05f01b6c4657",
+  "observacao": "A página 365 contém também o início do capítulo 2.",
+  "ocr_sha256": "574bc930028db416531b88824a9435d91832ac13cfae2e3d0273e998da9fd2c5"
+}

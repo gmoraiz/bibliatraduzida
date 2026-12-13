@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-04.pdf",
+      "paginas": [
+        155,
+        157
+      ],
+      "sha256": "fad53e8049c9eedc2303199892c89996149946e6054e68efa096b4c8ce62bd94"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "História de Neemias, filho de Helquias."
+  },
+  "ultimo": {
+    "versiculo": 11,
+    "trecho": "Porque eu era copeiro-mor do rei."
+  },
+  "recorte_sha256": "3a608b5e158c400b932c5ea9d73b96325168cd8fefadf22e9beeb892a411a516",
+  "observacao": "A página 157 inclui também texto do capítulo 2.",
+  "ocr_sha256": "a2b0ad94ecab81553b8642d343b59109c88fce40587824e85f813224c92c744d"
+}

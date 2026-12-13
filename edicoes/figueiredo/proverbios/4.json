@@ -8,13 +8,11 @@
     },
     {
       "n": 2,
-      "texto": "Dar-vos-ei um belo dom, não deixeis a minha lei.",
-      "nota": "fn4_1"
+      "texto": "Dar-vos-ei um belo dom, não deixeis a minha lei. <sup data-nota=\"fn4_1\">(1)</sup>"
     },
     {
       "n": 3,
-      "texto": "Porque eu fui também filho de meu pai, querido e como unigénito diante de minha mãe:",
-      "nota": "fn4_2"
+      "texto": "Porque eu fui também filho de meu pai, querido e como unigênito diante de minha mãe: <sup data-nota=\"fn4_2\">(2)</sup>"
     },
     {
       "n": 4,
@@ -30,8 +28,7 @@
     },
     {
       "n": 7,
-      "texto": "Possui tu a sabedoria, que êste é o princípio da mesma sabedoria, e adquire a prudência com tôdas as tuas posses:",
-      "nota": "fn4_3"
+      "texto": "Possui tu a sabedoria, que êste é o princípio da mesma sabedoria, e adquire a prudência com tôdas as tuas posses: <sup data-nota=\"fn4_3\">(3)</sup>"
     },
     {
       "n": 8,
@@ -39,8 +36,7 @@
     },
     {
       "n": 9,
-      "texto": "ela derramará sôbre a tua cabeça torrentes de graças, e te cobrirá com uma ínclita coroa.",
-      "nota": "fn4_4"
+      "texto": "ela derramará sôbre a tua cabeça torrentes de graças, e te cobrirá com uma ínclita coroa. <sup data-nota=\"fn4_4\">(4)</sup>"
     },
     {
       "n": 10,
@@ -48,7 +44,7 @@
     },
     {
       "n": 11,
-      "texto": "Eu te mostrarei o caminho da sabedoria, guiar-te-ei pelas veredas da equidade:"
+      "texto": "Eu te mostrarei o caminho da sabedoria, guiar-te-ei pelas veredas da eqüidade:"
     },
     {
       "n": 12,
@@ -72,7 +68,7 @@
     },
     {
       "n": 17,
-      "texto": "Êles comem o pão da impiedade e bebem o vinho da iniquidade."
+      "texto": "Êles comem o pão da impiedade e bebem o vinho da iniqüidade."
     },
     {
       "n": 18,
@@ -112,30 +108,29 @@
     },
     {
       "n": 27,
-      "texto": "Não declines nem para a direita nem para a esquerda: Retira o teu pé do mal: Porque o Senhor conhece os caminhos, que estão à direita: E os que estão à esquerda são uns caminhos de perdição. Mas êle mesmo endireitará as tuas carreiras, e guiando prolongará em paz os teus caminhos.",
-      "nota": "fn4_5"
+      "texto": "Não declines nem para a direita nem para a esquerda: Retira o teu pé do mal: Porque o Senhor conhece os caminhos, que estão à direita: E os que estão à esquerda são uns caminhos de perdição. Mas êle mesmo endireitará as tuas carreiras, e guiando prolongará em paz os teus caminhos. <sup data-nota=\"fn4_5\">(5)</sup>"
     }
   ],
   "notas": {
     "fn4_1": {
-      "rotulo": "DAR-VOS-EI UM BELO DOM",
-      "texto": "O hebreu lê: \"Porque excelente doutrina vos tenho dado.\" Com a Vulgata concordam os Setenta."
+      "rotulo": "(1) DAR-VOS-EI UM BELO DOM",
+      "texto": "O hebreu lê: “Porque excelente doutrina vos tenho dado.” Com a Vulgata concordam os Setenta."
     },
     "fn4_2": {
-      "rotulo": "QUERIDO",
-      "texto": "Na Vulgata está tenellus, que o P. Pereira traduziu tenrinho; o grego traz obediente; deve depois subentender-se a partícula como, o que sucede frequentemente no estilo bíblico, e que evidentemente está subentendida neste lugar, porque Salomão tem três irmãos (1 Par 3, 5), a não ser que dêem à palavra unigénito a significação de bem amado, como fazem os Setenta."
+      "rotulo": "(2) QUERIDO",
+      "texto": "Na Vulgata está tenellus, que o P. Pereira traduziu tenrinho; o grego traz obediente do al; deve depois subentender-se a partícula como, o que sucede freqüentemente no estilo bíblico, e que evidentemente está subentendida neste lugar, porque Salomão tem três irmãos (1 Par 3, 5), a não ser que dêem à palavra unigênito a significação de bem amado, como fazem os Setenta."
     },
     "fn4_3": {
-      "rotulo": "POSSUI TU A SABEDORIA",
-      "texto": "O hebreu: afanando e adquirindo o dom da sabedoria, mostra nisto mesmo já um princípio de sabedoria, e merece consegui-la; porém o que olha para ela com indiferença, faz-se indigno de a obter e possuir."
+      "rotulo": "(3) POSSUI TU A SABEDORIA",
+      "texto": "O hebreu afanando e adquirindo o dom da sabedoria, mostra nisto mesmo já um princípio de sabedoria, e merece consegui-la; porém o que olha para ela com indiferença, faz-se indigno de a obter e possuir."
     },
     "fn4_4": {
-      "rotulo": "E TE COBRIRÁ COM UMA ÍNCLITA COROA",
-      "texto": "Por esta coroa, que ao mesmo tempo nos cobre e protege como nosso esplendor e defensa, entendem comumente os Padres a caridade; pretendem alguns que até aqui são palavras de Davi repetidas por Salomão."
+      "rotulo": "(4) E TE COBRIRÁ COM UMA ÍNCLITA COROA",
+      "texto": "Por esta coroa, que ao mesmo tempo nos cobre e protege como nosso esplendor e defensa, entendem comumente os Padres a caridade. Pretendem alguns que até aqui são palavras de Davi repetidas por Salomão."
     },
     "fn4_5": {
-      "rotulo": "NÃO DECLINES",
-      "texto": "Consiste num meio a virtude, apartando-se dos extremos. O caminho à direita é o de Deus, que se opõe à injustiça, mas ainda neste mesmo caminho de Deus é necessário não declinar nem à direita, nem à esquerda, segundo a inteligência dos Padres, e entre eles em vários lugares Santo Agostinho. Declina-se à direita, quando nos ensoberbecemos com as boas obras que praticamos; e à esquerda, quando nelas afrouxamos. Por onde só deve trilhar-se este caminho entre a presunção e a desídia. — Pereira. PORQUE O SENHOR CONHECE OS CAMINHOS — Todo este versículo, com que se termina o presente capítulo, falta no hebreu, mas trazem-no os Setenta. — Pereira."
+      "rotulo": "(5) NÃO DECLINES",
+      "texto": "Consiste num meio a virtude, apartando-se dos extremos. O caminho à direita é o de Deus, que se opõe à injustiça, mas ainda neste mesmo caminho de Deus é necessário não declinar nem à direita, nem à esquerda, segundo a inteligência dos Padres, e entre êles em vários lugares Santo Agostinho. Declina-se à direita, quando nos ensoberbecemos com as boas obras que praticamos; e à esquerda, quando nelas afrouxamos. Por onde só deve trilhar-se êste caminho entre a presunção e a desídia. — Pereira. PORQUE O SENHOR CONHECE OS CAMINHOS — Todo êste versículo, com que se termina o presente capítulo, falta no hebreu, mas trazem-no os Setenta. — Pereira."
     }
   }
 }

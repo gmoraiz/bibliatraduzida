@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-09.pdf",
+      "paginas": [
+        337,
+        342
+      ],
+      "sha256": "5fee455fedb7b7347fff5c722cc331a21cd7a52aab459e8e982815674ce6e50c"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Entretanto Macabeu,"
+  },
+  "ultimo": {
+    "versiculo": 38,
+    "trecho": "e lhes havia dado a vitória."
+  },
+  "recorte_sha256": "81fa6681749c84482474d3f747664f66372a54600958b846f0435ac8d553645b",
+  "observacao": "Páginas comuns a 9 e 11. A nota (8) está após 11,4.",
+  "ocr_sha256": "f8f3df379ad6596416f89201b08013a8751e929a7938fd40fc34f2d84811df6d"
+}

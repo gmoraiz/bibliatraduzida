@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-04.pdf",
+      "paginas": [
+        235,
+        236
+      ],
+      "sha256": "fad53e8049c9eedc2303199892c89996149946e6054e68efa096b4c8ce62bd94"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "E acabaram-se as palavras"
+  },
+  "ultimo": {
+    "versiculo": 17,
+    "trecho": "os habitantes do país."
+  },
+  "recorte_sha256": "8dfd406499f86b33a35733f08719a8c9153bc1059012ec5d6f7015736b5597ba",
+  "observacao": "P. 237 inicia a introdução de Judite.",
+  "ocr_sha256": "f624676481e8979e1f51c1d503c43b109b5f529ab769cab2ac8e82da7b953645"
+}

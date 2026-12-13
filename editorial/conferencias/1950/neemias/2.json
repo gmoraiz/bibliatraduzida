@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-04.pdf",
+      "paginas": [
+        157,
+        159
+      ],
+      "sha256": "fad53e8049c9eedc2303199892c89996149946e6054e68efa096b4c8ce62bd94"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Sucedeu pois no mês de Nisan"
+  },
+  "ultimo": {
+    "versiculo": 20,
+    "trecho": "nem sois conhecidos em Jerusalém."
+  },
+  "recorte_sha256": "f072454aed1d6425f1db1eb6dbdc1b098e93fa5fbdaed63da35544aeaa630e6b",
+  "observacao": "A página 157 inclui também texto do capítulo 1.",
+  "ocr_sha256": "2528660302a848c4fe65f38c74e41e5dee3a92d9cdef832f047343620f8458a2"
+}

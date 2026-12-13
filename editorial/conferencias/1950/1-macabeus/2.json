@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-09.pdf",
+      "paginas": [
+        185,
+        192
+      ],
+      "sha256": "5fee455fedb7b7347fff5c722cc331a21cd7a52aab459e8e982815674ce6e50c"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Naqueles dias Matatias"
+  },
+  "ultimo": {
+    "versiculo": 70,
+    "trecho": "tomando apertado dó pela sua morte."
+  },
+  "recorte_sha256": "09414c9012e74b57c4f4e69ece027ff92aa94299f2b83314b929dd9663f23e16",
+  "observacao": "A p. 185 é compartilhada com 1. A nota (1) de 2,1 termina na p. 186.",
+  "ocr_sha256": "70010ca582c7236fab607836b49fc0c24a49aeb9ea243f5ec0fdfc122200a134"
+}

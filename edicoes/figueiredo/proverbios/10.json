@@ -3,9 +3,12 @@
   "sumario": "Do filho sábio, e do insensato; do justo, e do ímpio; do diligente, e do preguiçoso; da caridade, e do ódio; da boa e da má língua.",
   "versiculos": [
     {
+      "n": 0,
+      "texto": "<em>Parábolas de Salomão,</em> <sup data-nota=\"fn10_1\">(1)</sup>"
+    },
+    {
       "n": 1,
-      "texto": "O filho sábio a seu pai dá alegria: Porém o filho insensato é a tristeza de sua mãe.",
-      "nota": "fn10_1"
+      "texto": "O filho sábio a seu pai dá alegria: Porém o filho insensato é a tristeza de sua mãe. <sup data-nota=\"fn10_2\">(2)</sup>"
     },
     {
       "n": 2,
@@ -17,16 +20,15 @@
     },
     {
       "n": 4,
-      "texto": "A mão remissa tem produzido indigência: Mas a mão dos fortes adquire riqueza. O que se estriba em mentiras, êste se sustenta de ventos: E êle mesmo corre atrás dos pássaros que voam.",
-      "nota": "fn10_2"
+      "texto": "A mão remissa tem produzido indigência: Mas a mão dos fortes adquire riqueza. O que se estriba em mentiras, êste se sustenta de ventos: E êle mesmo corre atrás dos pássaros que voam. <sup data-nota=\"fn10_3\">(3)</sup>"
     },
     {
       "n": 5,
-      "texto": "Aquêle que ajunta no tempo da messe é filho sábio: Mas o que dorme tranquilo no estio é filho da confusão."
+      "texto": "Aquêle que ajunta no tempo da mêsse é filho sábio: Mas o que dorme tranqüilo no estio é filho da confusão."
     },
     {
       "n": 6,
-      "texto": "A bênção do Senhor é sôbre a cabeça do justo: Mas a iniquidade dos ímpios cobre-lhes o rosto."
+      "texto": "A bênção do Senhor é sôbre a cabeça do justo: Mas a iniqüidade dos ímpios cobre-lhes o rosto."
     },
     {
       "n": 7,
@@ -42,12 +44,11 @@
     },
     {
       "n": 10,
-      "texto": "O que faz sinais causará dor: E o insensato será estimulado pelos lábios.",
-      "nota": "fn10_3"
+      "texto": "O que faz sinais causará dor: E o insensato será estimulado pelos lábios. <sup data-nota=\"fn10_4\">(4)</sup>"
     },
     {
       "n": 11,
-      "texto": "A bôca do justo é veia da vida: E a bôca dos ímpios esconde a iniquidade."
+      "texto": "A bôca do justo é veia da vida: E a bôca dos ímpios esconde a iniqüidade."
     },
     {
       "n": 12,
@@ -63,8 +64,7 @@
     },
     {
       "n": 15,
-      "texto": "O cabedal do rico é a cidade da sua fortaleza: A indigência dos pobres os enche de pavor.",
-      "nota": "fn10_4"
+      "texto": "O cabedal do rico é a cidade da sua fortaleza: A indigência dos pobres os enche de pavor. <sup data-nota=\"fn10_5\">(5)</sup>"
     },
     {
       "n": 16,
@@ -96,8 +96,7 @@
     },
     {
       "n": 23,
-      "texto": "O insensato comete o crime como por galhofa: Mas a sabedoria é para o homem prudência.",
-      "nota": "fn10_5"
+      "texto": "O insensato comete o crime como por galhofa: Mas a sabedoria é para o homem prudência. <sup data-nota=\"fn10_6\">(6)</sup>"
     },
     {
       "n": 24,
@@ -133,33 +132,36 @@
     },
     {
       "n": 32,
-      "texto": "Os lábios do justo consideram o que pode agradar: E a bôca dos ímpios coisas perversas.",
-      "nota": "fn10_6"
+      "texto": "Os lábios do justo consideram o que pode agradar: E a bôca dos ímpios coisas perversas. <sup data-nota=\"fn10_7\">(7)</sup>"
     }
   ],
   "notas": {
     "fn10_1": {
-      "rotulo": "O FILHO SÁBIO",
-      "texto": "Até aqui fomos exortados a lançar mão do estudo da sabedoria, em geral, que consiste no conhecimento da verdade, e em acertar a cumprir com a vontade do Senhor; daqui por diante, por meio de uma quase continuada antítese entre o bem e o mal, se nos intimam preceitos e regras especiais para abraçar todo o género de virtudes e fugir dos vícios. — Pereira."
+      "rotulo": "(1) PARÁBOLAS DE SALOMÃO",
+      "texto": "Êste título não se lê na versão dos Setenta, nem na Vulgata de Xisto V, mas lê-se no hebreu, no caldeu, na versão de S. Jerônimo e na Vulgata de Clemente VIII, que é a de que atualmente usamos, depois de suprimida a de Xisto V. — Calmet."
     },
     "fn10_2": {
-      "rotulo": "O QUE SE ESTRIBA EM MENTIRAS",
-      "texto": "Este versículo não vem no hebreu, nem no grego, nem na nova edição de S. Jerônimo, nem num grande número de manuscritos latinos. — Calmet."
+      "rotulo": "(2) O FILHO SÁBIO",
+      "texto": "Até aqui fomos exortados a lançar mão do estudo da sabedoria, em geral, que consiste no conhecimento da verdade, e em acertar a cumprir com a vontade do Senhor; daqui por diante, por meio de uma quase continuada antítese entre o bem e o mal, se nos intimam preceitos e regras especiais para abraçar todo o gênero de virtudes e fugir dos vícios. — Pereira."
     },
     "fn10_3": {
-      "rotulo": "O QUE FAZ SINAIS",
-      "texto": "O homem inconstante e cobarde, que se serve de gestos para dissimular e enganar."
+      "rotulo": "(3) O QUE SE ESTRIBA EM MENTIRAS",
+      "texto": "Êste versículo não vem no hebreu, nem no grego, nem na nova edição de S. Jerônimo, nem num grande número de manuscritos latinos — Calmet,"
     },
     "fn10_4": {
-      "rotulo": "O CABEDAL DO RICO",
-      "texto": "Aos ricos, que põem toda a sua confiança nas riquezas, avisa S. Paulo, 1 ad Tim 6, 17, de que sendo estas incertas e inconstantes, devem só colocar aquela em Deus vivo; e aos pobres, que desconfiam de socorro divino, promete o mesmo Cristo que por sua conta corre a acudir-lhes e remediá-los, como atesta S. Mateus 6, 26 e se repete noutros lugares da Escritura. — Pereira."
+      "rotulo": "(4) O QUE FAZ SINAIS",
+      "texto": "O homem inconstante e cobarde, que se serve de gestos para dissimular e enganar."
     },
     "fn10_5": {
-      "rotulo": "MAS A SABEDORIA É PARA O HOMEM PRUDÊNCIA",
-      "texto": "Porque a sabedoria que vem de Deus infunde no homem inteligência e fá-lo prudente para saber evitar o mal e abraçar o bem."
+      "rotulo": "(5) O CABEDAL DO RICO",
+      "texto": "Aos ricos, que põem tôda a sua confiança nas riquezas, avisa S. Paulo, 1 ad Tim 6, 17, de que sendo estas incertas e inconstantes, devem só colocar aquela em Deus vivo; e aos pobres, que desconfiam de socorro divino, promete o mesmo Cristo que por sua conta corre a acudir-lhes e remediá-los, como atesta S. Mateus 6, 25 e se repete noutros lugares da Escritura. — Pereira."
     },
     "fn10_6": {
-      "rotulo": "AGRADAR",
+      "rotulo": "(6) MAS A SABEDORIA É PARA O HOMEM PRUDÊNCIA",
+      "texto": "Porque a sabedoria que vem de Deus infunde no homem inteligência e fá-lo prudente para saber evitar o mal e abraçar o bem."
+    },
+    "fn10_7": {
+      "rotulo": "(7) AGRADAR",
       "texto": "Isto é, a Deus e aos homens de virtude. — Pereira."
     }
   }

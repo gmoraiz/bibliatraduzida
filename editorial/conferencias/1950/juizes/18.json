@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-02.pdf",
+      "paginas": [
+        426,
+        430
+      ],
+      "sha256": "f13458ab608159cda4947bc31c77505c5aeaf2c3a6594516b953d3376c5c858b"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Naqueles dias não havia rei em Israel"
+  },
+  "ultimo": {
+    "versiculo": 31,
+    "trecho": "naqueles dias não havia rei em Israel."
+  },
+  "recorte_sha256": "8af091d81a9842ec0657c81102d694591b0cbbaa2826db44a2dc95f1c2224a7e",
+  "observacao": "A página 426 contém também o fim do capítulo 17. A página 430 contém também o início do capítulo 19.",
+  "ocr_sha256": "2b2b3cdc38e4a86aa864798fb63474cc4b3f67a2c9287369e197b8fd3b66241a"
+}

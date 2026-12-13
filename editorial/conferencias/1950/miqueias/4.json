@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-09.pdf",
+      "paginas": [
+        67,
+        69
+      ],
+      "sha256": "5fee455fedb7b7347fff5c722cc331a21cd7a52aab459e8e982815674ce6e50c"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "E acontecerá isto"
+  },
+  "ultimo": {
+    "versiculo": 13,
+    "trecho": "pela fortaleza do seu braço."
+  },
+  "recorte_sha256": "4287547cbe3a6628a4e1fdf8f5cb4411c5ec58f4991d0aff34d300b656a81f4b",
+  "observacao": "Extremos comuns a 3 e 5. 4:3 e 4:12 continuam nas páginas seguintes.",
+  "ocr_sha256": "afbeac1632c4b2047bcc3176687c6f86f7f328aabd8b9b7d6ea73d30f433c0c1"
+}

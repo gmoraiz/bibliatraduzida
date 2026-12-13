@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-09.pdf",
+      "paginas": [
+        138,
+        139
+      ],
+      "sha256": "5fee455fedb7b7347fff5c722cc331a21cd7a52aab459e8e982815674ce6e50c"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "E aconteceu que no ano quarto"
+  },
+  "ultimo": {
+    "versiculo": 14,
+    "trecho": "deserto esta terra apetecível."
+  },
+  "recorte_sha256": "6bdaa09eded752e06d930cf15fdd49e9a3039344a29ffcbe904fb6857eb0ff1a",
+  "observacao": "O v. 5 continua na p. 139. Ambos os rodapés estão na p. 138.",
+  "ocr_sha256": "305d322b9e45e07ba0b34ef18d82dc48cdd2aa178274562635fc009d2b48c0e7"
+}

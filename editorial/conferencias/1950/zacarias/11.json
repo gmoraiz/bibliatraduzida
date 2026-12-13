@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-09.pdf",
+      "paginas": [
+        148,
+        151
+      ],
+      "sha256": "5fee455fedb7b7347fff5c722cc331a21cd7a52aab459e8e982815674ce6e50c"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Abre, ó Líbano, as tuas portas"
+  },
+  "ultimo": {
+    "versiculo": 17,
+    "trecho": "de trevas se escurecerá. (6)"
+  },
+  "recorte_sha256": "f0ae4500a727bf333c195d5f02783298feaf2cf59bb50e51590aef403e4e7164",
+  "observacao": "A p. 148 encerra o capítulo 10. A nota (1) prossegue na p. 149. O v. 7 atravessa as pp. 149–150 e 12,1 começa na p. 151.",
+  "ocr_sha256": "3064f0ef8ff19ec9bfabf426574e2f78ed13989053f603399b8fa8510a031ea3"
+}

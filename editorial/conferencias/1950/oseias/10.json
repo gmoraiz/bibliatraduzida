@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-08.pdf",
+      "paginas": [
+        364,
+        366
+      ],
+      "sha256": "18eb0e5c21905f369d22bc362f5671ab1705c19cdd4ecf91a91392cf16d757d2"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Israel era uma vide frondosa"
+  },
+  "ultimo": {
+    "versiculo": 15,
+    "trecho": "à vista da malícia das vossas perversidades."
+  },
+  "recorte_sha256": "4f1e9d2d1f07320b2e9ae820540522cb20df8e3ce21dec2b49e50c370c22bfb8",
+  "observacao": "Após 9:17. V. 9 atravessa as páginas 365 e 366.",
+  "ocr_sha256": "d6b6ffd16f2ae03f04928f87f9e043d1d4eecb645c7954fbcf8e5c3e925a5125"
+}

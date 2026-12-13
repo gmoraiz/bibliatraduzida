@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-04.pdf",
+      "paginas": [
+        267,
+        269
+      ],
+      "sha256": "fad53e8049c9eedc2303199892c89996149946e6054e68efa096b4c8ce62bd94"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Então Holofernes lhe disse"
+  },
+  "ultimo": {
+    "versiculo": 21,
+    "trecho": "afamado em tôda a terra."
+  },
+  "recorte_sha256": "385bfe72de10e088a226b9d6269004135c63d96411e3a6f4bea36e8d6f3b04e5",
+  "observacao": "Páginas 267 e 269 compartilhadas com 10 e 12. O v. 18 continua na p. 269.",
+  "ocr_sha256": "40ade567d61744b0e2d75e81c38020e3d8959ed5152a19caa422fb8c7d07dee7"
+}

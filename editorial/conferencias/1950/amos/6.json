@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-09.pdf",
+      "paginas": [
+        33,
+        35
+      ],
+      "sha256": "5fee455fedb7b7347fff5c722cc331a21cd7a52aab459e8e982815674ce6e50c"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Ai de vós, os que viveis"
+  },
+  "ultimo": {
+    "versiculo": 15,
+    "trecho": "até a torrente do deserto."
+  },
+  "recorte_sha256": "355a94536ff240cc5f93e648242fef0e9f52a045bbfd9e019c339d1ffe81d001",
+  "observacao": "Páginas 33 e 35 compartilhadas. Notas 4 e 5 sob 7,1.",
+  "ocr_sha256": "e9bb65c3b9f01092dc43310d2a8f952584ec169440a6d07427b2ddf02b860b54"
+}

@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-09.pdf",
+      "paginas": [
+        193,
+        199
+      ],
+      "sha256": "5fee455fedb7b7347fff5c722cc331a21cd7a52aab459e8e982815674ce6e50c"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Então se levantou em lugar dêle"
+  },
+  "ultimo": {
+    "versiculo": 60,
+    "trecho": "vontade de Deus no céu."
+  },
+  "recorte_sha256": "6f3e4d65c26022edcfda3817a850e4c0216369f46e871bef0ea8022f62b3c519",
+  "observacao": "O v. 19 continua na p. 195, o v. 30 na p. 196 e o v. 37 na p. 197. A última nota (10) está na p. 199.",
+  "ocr_sha256": "634f13faf4b2778da8b875f3607e7c4619149b939af986b5aa544a6b16d3867e"
+}

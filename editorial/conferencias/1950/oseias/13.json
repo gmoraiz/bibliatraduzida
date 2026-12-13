@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-08.pdf",
+      "paginas": [
+        371,
+        373
+      ],
+      "sha256": "18eb0e5c21905f369d22bc362f5671ab1705c19cdd4ecf91a91392cf16d757d2"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Ao falar Efraim, ficou Israel"
+  },
+  "ultimo": {
+    "versiculo": 15,
+    "trecho": "de todos os seus vasos apetecíveis."
+  },
+  "recorte_sha256": "322eb02cff67d20fa1f7acb8a57e818d9ff39c0832251a3069fa0a6ec4b8cf87",
+  "observacao": "V. 15 e nota (4) terminam na p. 373, compartilhada com o capítulo 14.",
+  "ocr_sha256": "cde6e45e5bce5c6f0583b881c4ee48ef96e3c4a95bdc7da7aeac7f6f25c06e43"
+}

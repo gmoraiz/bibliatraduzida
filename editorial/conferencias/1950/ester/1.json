@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-04.pdf",
+      "paginas": [
+        287,
+        291
+      ],
+      "sha256": "fad53e8049c9eedc2303199892c89996149946e6054e68efa096b4c8ce62bd94"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Em tempo de Assuero"
+  },
+  "ultimo": {
+    "versiculo": 22,
+    "trecho": "por todos os povos."
+  },
+  "recorte_sha256": "ed0a625bdd46096c39f0c5c4df8fecfd7b314b973751099662d054f1421e1db9",
+  "observacao": "V. 3, 6 e 19 atravessam páginas. Nota (2) de Susa nas pp. 287–288. A chamada (3) do v. 7 corresponde ao segundo rodapé (2), na p. 289. P. 291 compartilhada com Est 2.",
+  "ocr_sha256": "914b0653572e9b907656ce374b9db9aefdfdc94b91f0f01a4aa072734908b7eb"
+}

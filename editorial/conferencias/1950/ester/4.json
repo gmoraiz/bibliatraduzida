@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-04.pdf",
+      "paginas": [
+        298,
+        300
+      ],
+      "sha256": "fad53e8049c9eedc2303199892c89996149946e6054e68efa096b4c8ce62bd94"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Mardoqueu tendo sabido"
+  },
+  "ultimo": {
+    "versiculo": 17,
+    "trecho": "Ester lhe tinha ordenado."
+  },
+  "recorte_sha256": "3e07d8185ae117abdedf966645ad0df3d656e95157beb4db1af82a676b474c86",
+  "observacao": "P. 300 contém o v. 17, a nota (3) do v. 16 e o início de 5.",
+  "ocr_sha256": "36aef9f3ecc4e087f4e6cf2e34ffd1a00ad4434a21e25637c201f0528f98e805"
+}

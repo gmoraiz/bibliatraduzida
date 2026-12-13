@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-05.pdf",
+      "paginas": [
+        399,
+        403
+      ],
+      "sha256": "44d5189a26a2f5236151235dbb0274f9b979e2c53841f489cfabb5d828ec2d21"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Meu filho, se ficares"
+  },
+  "ultimo": {
+    "versiculo": 35,
+    "trecho": "mui grande número."
+  },
+  "observacao": "A p. 399 inclui o fim de 5 e a p. 403 inclui 7:1–6.",
+  "recorte_sha256": "5eb448b03d521c469146f9c3186224ec3c0c5e32b50849f6832af6a514df08a5",
+  "ocr_sha256": "bfb6d0006969b07c1c27ba056c693aef35d91c28e2789f29945be1da662b7c52"
+}

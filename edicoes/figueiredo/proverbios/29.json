@@ -24,18 +24,15 @@
     },
     {
       "n": 6,
-      "texto": "Ao homem pecador iníquo envolverá o laço: E o justo louvará e se regozijará.",
-      "nota": "fn29_1"
+      "texto": "Ao homem pecador iníquo envolverá o laço: E o justo louvará e se regozijará. <sup data-nota=\"fn29_1\">(1)</sup>"
     },
     {
       "n": 7,
-      "texto": "O justo toma conhecimento da causa dos pobres: O ímpio ignora a ciência.",
-      "nota": "fn29_2"
+      "texto": "O justo toma conhecimento da causa dos pobres: O ímpio ignora a ciência. <sup data-nota=\"fn29_2\">(2)</sup>"
     },
     {
       "n": 8,
-      "texto": "Os homens pestilentes destroem a cidade: Os sábios, porém, apartam o furor.",
-      "nota": "fn29_3"
+      "texto": "Os homens pestilentes destroem a cidade: Os sábios, porém, apartam o furor. <sup data-nota=\"fn29_3\">(3)</sup>"
     },
     {
       "n": 9,
@@ -67,8 +64,7 @@
     },
     {
       "n": 16,
-      "texto": "Com a multiplicação dos ímpios se multiplicarão as maldades e os justos verão a sua ruína.",
-      "nota": "fn29_4"
+      "texto": "Com a multiplicação dos ímpios se multiplicarão as maldades e os justos verão a sua ruína. <sup data-nota=\"fn29_4\">(4)</sup>"
     },
     {
       "n": 17,
@@ -76,8 +72,7 @@
     },
     {
       "n": 18,
-      "texto": "Quando faltar a profecia, dissipar-se-á o povo: Aquêle porém que guarda a lei, é bem-aventurado.",
-      "nota": "fn29_5"
+      "texto": "Quando faltar a profecia, dissipar-se-á o povo: Aquêle porém que guarda a lei, é bem-aventurado. <sup data-nota=\"fn29_5\">(5)</sup>"
     },
     {
       "n": 19,
@@ -93,7 +88,7 @@
     },
     {
       "n": 22,
-      "texto": "O homem iracundo excita rixas: E o que fàcilmente se indigna será mais propenso a pecar."
+      "texto": "O homem iracundo excita reixas: E o que fàcilmente se indigna será mais propenso a pecar."
     },
     {
       "n": 23,
@@ -113,34 +108,33 @@
     },
     {
       "n": 27,
-      "texto": "Os justos abominam o homem ímpio: E os ímpios abominam aquêles que se acham no caminho direito. O filho que guarda a palavra, será isento da perdição.",
-      "nota": "fn29_6"
+      "texto": "Os justos abominam o homem ímpio: E os ímpios abominam aquêles que se acham no caminho direito. O filho que guarda a palavra, será isento da perdição. <sup data-nota=\"fn29_6\">(6)</sup>"
     }
   ],
   "notas": {
     "fn29_1": {
-      "rotulo": "LOUVARÁ",
-      "texto": "Dará graças a Deus como vingador das maldades, e se alegrará por ficar livre de perigo. —Menochio."
+      "rotulo": "(1) LOUVARÁ",
+      "texto": "Dará graças a Deus como vingador das maldades, e se alegrará por ficar livre de perigo. — Menochio."
     },
     "fn29_2": {
-      "rotulo": "O ÍMPIO IGNORA A CIÊNCIA",
-      "texto": "Não trata de tomar conhecimento das causas dos pobres, ou de as promover. —Menochio."
+      "rotulo": "(2) O ÍMPIO IGNORA A CIÊNCIA",
+      "texto": "Não trata de tomar conhecimento das causas dos pobres, ou de as promover. — Menochio."
     },
     "fn29_3": {
-      "rotulo": "O FUROR",
-      "texto": "A ira de Deus, ou a do príncipe. —Menochio."
+      "rotulo": "(3) O FUROR",
+      "texto": "A ira de Deus, ou a do príncipe. — Menochio."
     },
     "fn29_4": {
-      "rotulo": "E OS JUSTOS",
-      "texto": "Os justos por mercê de Deus conservados, e sobrevivendo aos ímpios, verão ser executada contra êles a divina vingança. —Menochio."
+      "rotulo": "(4) E OS JUSTOS",
+      "texto": "Os justos por mercê de Deus conservados, e sobrevivendo aos ímpios, verão ser executada contra êles a divina vingança. — Menochio."
     },
     "fn29_5": {
-      "rotulo": "A PROFECIA",
-      "texto": "Tem êste lugar dois sentidos: um é que quando viesse a faltar profetas na república dos judeus, não tendo êstes com quem se aconselhassem nos negócios de maior consideração e importância, ficaria perdido o povo, por não ter quem lhe declarasse a vontade do Senhor: o outro, que é moral, tomando-se nele o têrmo profecia pela declaração, ou explicação da palavra de Deus, mostra e ensina que se corrompe e perverte o povo, quando não tem ministros e sacerdotes que lhe preguem e intimem os preceitos da lei, e os instruam nas obrigações indispensáveis da verdadeira religião."
+      "rotulo": "(5) A PROFECIA",
+      "texto": "Tem êste lugar dois sentidos: um é que quando viesse a faltar profetas na república dos judeus, não tendo êstes com quem se aconselhassem nos negócios de maior consideração e importância, ficaria perdido o povo, por não ter quem lhe declarasse a vontade do Senhor: o outro, que é moral, tomando-se nêle o têrmo profecia pela declaração, ou explicação da palavra de Deus, mostra e ensina que se corrompe e perverte o povo, quando não tem ministros e sacerdotes que lhe preguem e intimem os preceitos da lei, e os instruam nas obrigações indispensáveis da verdadeira religião."
     },
     "fn29_6": {
-      "rotulo": "O FILHO QUE GUARDA A PALAVRA",
-      "texto": "Falta no hebreu, e em S. Jerônimo, mas acha-se nos Setenta. É pois o sentido, que todo o homem, que observa os documentos até aqui propostos e inculcados neste Sagrado Livro, tem de ficar livre da perdição, e ruína do corpo, e principalmente da morte da alma. Esta é a inteligência mais simples e natural das presentes palavras, segundo Menochio."
+      "rotulo": "(6) O FILHO QUE GUARDA A PALAVRA",
+      "texto": "Falta no hebreu, e em S. Jerônimo, mas acha-se nos Setenta. E’ pois o sentido, que todo o homem, que observa os documentos até aqui propostos e inculcados neste Sagrado Livro, tem de ficar livre da perdição, e ruína do corpo, e principalmente da morte da alma. Esta é a inteligência mais simples e natural das presentes palavras, segundo Menochio."
     }
   }
 }

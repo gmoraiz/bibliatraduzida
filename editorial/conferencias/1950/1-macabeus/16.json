@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-09.pdf",
+      "paginas": [
+        284,
+        287
+      ],
+      "sha256": "5fee455fedb7b7347fff5c722cc331a21cd7a52aab459e8e982815674ce6e50c"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Veio João de Gazara"
+  },
+  "ultimo": {
+    "versiculo": 24,
+    "trecho": "em lugar de seu pai."
+  },
+  "recorte_sha256": "b01d110b112bef1a61d715c8c6c3c2313c6aca4315cb9a77896d390d404bd7b9",
+  "observacao": "A p. 284 começa pelo fim de 15,41. Excluída a p. 288 em branco.",
+  "ocr_sha256": "734c67ff83cd22a747a3176ed23313439becb96cf221f8cb40abfa6679a7a91e"
+}

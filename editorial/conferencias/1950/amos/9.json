@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-09.pdf",
+      "paginas": [
+        40,
+        42
+      ],
+      "sha256": "5fee455fedb7b7347fff5c722cc331a21cd7a52aab459e8e982815674ce6e50c"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Eu vi o Senhor que estava"
+  },
+  "ultimo": {
+    "versiculo": 15,
+    "trecho": "diz o Senhor teu Deus."
+  },
+  "recorte_sha256": "71bfe5893c6ea7e70aacadfc1821dd6cfaa3180ecbefd38db7ccdc45a8cf4169",
+  "observacao": "A p. 40 encerra o cap. 8. A nota 2 prossegue na p. 42.",
+  "ocr_sha256": "878034bea5116be1c053e5f9127703665ffc89554f1feec2269633d8b0356eaf"
+}

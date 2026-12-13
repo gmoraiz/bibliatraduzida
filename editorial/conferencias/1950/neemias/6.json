@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-04.pdf",
+      "paginas": [
+        169,
+        171
+      ],
+      "sha256": "fad53e8049c9eedc2303199892c89996149946e6054e68efa096b4c8ce62bd94"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Sucedeu pois, que sabendo Sanabalat"
+  },
+  "ultimo": {
+    "versiculo": 19,
+    "trecho": "mandava cartas para me aterrar."
+  },
+  "recorte_sha256": "b265695ba208eef568ccb6d7d6438eb5118df7e4e40b3179a375a432a887df3b",
+  "observacao": "A página 171 inclui também texto do capítulo 7.",
+  "ocr_sha256": "f69033483cd9a779feeaf1a1ce03a570e612870463ee8480c5f34844e4438034"
+}

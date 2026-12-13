@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-04.pdf",
+      "paginas": [
+        222,
+        225
+      ],
+      "sha256": "fad53e8049c9eedc2303199892c89996149946e6054e68efa096b4c8ce62bd94"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "E depois de terem"
+  },
+  "ultimo": {
+    "versiculo": 24,
+    "trecho": "depois da sua morte."
+  },
+  "recorte_sha256": "c2bc4d474a41bb5a6853970d48da7b961d875f2f7877487288802df965863d81",
+  "observacao": "Pp. 222 e 225 compartilhadas com 7 e 9.",
+  "ocr_sha256": "54cd9fc7d3a69d8b7fccc0f6b47301cf6196ac2b8a04ee6628313c70fbc1fd21"
+}

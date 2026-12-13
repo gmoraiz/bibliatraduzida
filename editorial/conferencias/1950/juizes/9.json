@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-02.pdf",
+      "paginas": [
+        394,
+        401
+      ],
+      "sha256": "f13458ab608159cda4947bc31c77505c5aeaf2c3a6594516b953d3376c5c858b"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "E Abimelec filho de Jerobaal"
+  },
+  "ultimo": {
+    "versiculo": 57,
+    "trecho": "a maldição de Joatão filho de Jerobaal."
+  },
+  "recorte_sha256": "c3214a6bcaf6d11135b8c28cb8b53d088092e6d859e66c70c2b0852a9534a19c",
+  "observacao": "A página 394 contém também o fim do capítulo 8. A página 401 contém também o início do capítulo 10.",
+  "ocr_sha256": "a018fb9f885c4c0ff98ea2f6f5c106d17b273f4a42eca1f814037bda7b41cb5f"
+}

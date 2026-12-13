@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-04.pdf",
+      "paginas": [
+        269,
+        271
+      ],
+      "sha256": "fad53e8049c9eedc2303199892c89996149946e6054e68efa096b4c8ce62bd94"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Então mandou que ela"
+  },
+  "ultimo": {
+    "versiculo": 20,
+    "trecho": "bebido em sua vida."
+  },
+  "recorte_sha256": "b1b98ad05b7fe54198e24026499a5f6c64d487fa1c978ff9b1d82fe686136d0e",
+  "observacao": "Páginas 269 e 271 compartilhadas com 11 e 13. Nota (2) continua na p. 271.",
+  "ocr_sha256": "d7ba73783a3ae0a595966646dc643f93f94b1493df4024283025f599e92cd2c7"
+}

@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-04.pdf",
+      "paginas": [
+        208,
+        210
+      ],
+      "sha256": "fad53e8049c9eedc2303199892c89996149946e6054e68efa096b4c8ce62bd94"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Depois disto porém"
+  },
+  "ultimo": {
+    "versiculo": 23,
+    "trecho": "semelhantes palavras o insultava."
+  },
+  "recorte_sha256": "2d64ab04aea926b7b310e3946bef48607a0d7f3c7cbbb906846b43c37a092693",
+  "observacao": "P. 210 também inicia 3.",
+  "ocr_sha256": "fd7258d7ab6bc74d49634fbbbdd419dc00583c49aa94927ceb7c326ed717953e"
+}

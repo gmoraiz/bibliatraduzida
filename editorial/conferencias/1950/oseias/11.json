@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-08.pdf",
+      "paginas": [
+        367,
+        368
+      ],
+      "sha256": "18eb0e5c21905f369d22bc362f5671ab1705c19cdd4ecf91a91392cf16d757d2"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "O rei de Israel passou"
+  },
+  "ultimo": {
+    "versiculo": 12,
+    "trecho": "os Santos, como uma testemunha fiel."
+  },
+  "recorte_sha256": "2d61e2600cdd6fb64b9e5b8bcbb1d5258d833720911a140b167df785f7dab6d0",
+  "observacao": "A nota (2) termina na p. 368.",
+  "ocr_sha256": "20a97adda5f7811c1f8481c73a776e199e145187da3f51d26faeccae00b848e5"
+}

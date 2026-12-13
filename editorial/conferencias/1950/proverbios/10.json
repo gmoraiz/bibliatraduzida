@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-05.pdf",
+      "paginas": [
+        411,
+        414
+      ],
+      "sha256": "44d5189a26a2f5236151235dbb0274f9b979e2c53841f489cfabb5d828ec2d21"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "O filho sábio"
+  },
+  "ultimo": {
+    "versiculo": 32,
+    "trecho": "coisas perversas. (7)"
+  },
+  "observacao": "A p. 411 contém o fim de 9, o título de 10, o sumário e a epígrafe. A nota (1) segue na p. 412, onde começa o v. 1.",
+  "recorte_sha256": "4cd14760a97183a39940561c7dce129162f708dbcf5e25fe01cf65ea267aafee",
+  "ocr_sha256": "cc6be86d3d150c6925d93a69f1f88bfe6a52e0de65d5000bb8f3b7841ca28acf"
+}

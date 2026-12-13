@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-04.pdf",
+      "paginas": [
+        315,
+        317
+      ],
+      "sha256": "fad53e8049c9eedc2303199892c89996149946e6054e68efa096b4c8ce62bd94"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "No ano quarto reinando"
+  },
+  "ultimo": {
+    "versiculo": 12,
+    "trecho": "poderia significar o sonho."
+  },
+  "recorte_sha256": "7e12577a7d2a7a3a8aa59bfe26f69f09b79c60761fce858c90ab4b20394a9c37",
+  "observacao": "Páginas comuns a 10 e 12. Rodapé (1) nas pp. 315–316.",
+  "ocr_sha256": "4dd99ebdce854c8a8f310afb96716e826fe5829f356b482afb14ec0397c8c165"
+}

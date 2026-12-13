@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-08.pdf",
+      "paginas": [
+        356,
+        357
+      ],
+      "sha256": "18eb0e5c21905f369d22bc362f5671ab1705c19cdd4ecf91a91392cf16d757d2"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Êles, vendo-se na sua tribulação"
+  },
+  "ultimo": {
+    "versiculo": 11,
+    "trecho": "trazer o meu povo do cativeiro."
+  },
+  "recorte_sha256": "a1c79d6cbdc535a36b5c15f4e5737c0a83014e5546246925a0103e2ef4e53b73",
+  "observacao": "Após 5:15. O v. 3 atravessa as páginas.",
+  "ocr_sha256": "20bd5492b481de7bedb6b50d38f8b5d52708ce7852e9c1d4ba7201942bbdd39e"
+}

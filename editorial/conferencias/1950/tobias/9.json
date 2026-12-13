@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-04.pdf",
+      "paginas": [
+        225,
+        226
+      ],
+      "sha256": "fad53e8049c9eedc2303199892c89996149946e6054e68efa096b4c8ce62bd94"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Então Tobias chamou"
+  },
+  "ultimo": {
+    "versiculo": 12,
+    "trecho": "o banquete da voda."
+  },
+  "recorte_sha256": "5dbb19c78c282f634a74331230e0a419a837ddec3e20346f3f6b8598ce6f7993",
+  "observacao": "Pp. 225 e 226 compartilhadas com 8 e 10.",
+  "ocr_sha256": "38a8cc1eeacee6918b4582dc22ef23a73d15f7393d707f3a27fdd4d14c0eab5f"
+}

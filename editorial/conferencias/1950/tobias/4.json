@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-04.pdf",
+      "paginas": [
+        213,
+        215
+      ],
+      "sha256": "fad53e8049c9eedc2303199892c89996149946e6054e68efa096b4c8ce62bd94"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Julgando pois Tobias"
+  },
+  "ultimo": {
+    "versiculo": 23,
+    "trecho": "e obrarmos bem."
+  },
+  "recorte_sha256": "9d50be72347646058c102bb94a9192e4699b3090e8bbb7e6723272e09640d636",
+  "observacao": "P. 213 contém o fim da nota de 3,25. P. 215 compartilhada com 5.",
+  "ocr_sha256": "e235592ef314d8e59583632a97a7fd6b833657a17d8387946a47b52479ec8bb3"
+}

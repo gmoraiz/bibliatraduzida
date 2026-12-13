@@ -4,8 +4,7 @@
   "versiculos": [
     {
       "n": 1,
-      "texto": "Palavras do rei Lamuel. Visão, pela qual o instruiu sua mãe.",
-      "nota": "fn31_1"
+      "texto": "Palavras do rei Lamuel. Visão, pela qual o instruiu sua mãe. <sup data-nota=\"fn31_1\">(1)</sup>"
     },
     {
       "n": 2,
@@ -13,8 +12,7 @@
     },
     {
       "n": 3,
-      "texto": "Não dês os teus bens a mulheres, nem empregues as tuas riquezas em destruir reis.",
-      "nota": "fn31_2"
+      "texto": "Não dês os teus bens a mulheres, nem empregues as tuas riquezas em destruir reis. <sup data-nota=\"fn31_2\">(2)</sup>"
     },
     {
       "n": 4,
@@ -42,8 +40,7 @@
     },
     {
       "n": 10,
-      "texto": "Quem achará uma mulher forte? Seu preço excede a tudo o que vem de remontadas distâncias, e dos últimos confins da terra.",
-      "nota": "fn31_3"
+      "texto": "Quem achará uma mulher forte? Seu preço excede a tudo o que vem de remontadas distâncias, e dos últimos confins da terra. <sup data-nota=\"fn31_3\">(3)</sup>"
     },
     {
       "n": 11,
@@ -132,15 +129,15 @@
   ],
   "notas": {
     "fn31_1": {
-      "rotulo": "PALAVRAS DO REI LAMUEL",
+      "rotulo": "(1) PALAVRAS DO REI LAMUEL.",
       "texto": "A opinião mais constante, e mais bem recebida entre os expositores, é que Lamuel é o mesmo Salomão, chamado aqui Lamuel, que em hebreu quer dizer Deus com êle, por causa da paz, e prosperidade, que no seu tempo gozaram os judeus, em reconhecimento do que lhe faz o mesmo Salomão o magnífico elogio da mulher forte."
     },
     "fn31_2": {
-      "rotulo": "EM DESTRUIR REIS",
-      "texto": "Para mover discórdias, e atear guerras injustas, forjando rebeliões contra o teu soberano. Mas o hebreu pode também ter êste sentido: Não te entregues aos deleites, porque estragam as fôrças do corpo, e abreviam os dias da vida, nem ponhas a tua afeição nas mulheres; porque isto costuma ser pernicioso aos reis. Nas quais palavras, que são como um vaticínio, adverte Calmet serem prognosticados os males, que estavam iminentes a Salomão. — Pereira."
+      "rotulo": "(2) EM DESTRUIR REIS",
+      "texto": "Para mover discórdias, e atear guerras injustas, forjando rebeliões contra o teu soberano. Mas o hebreu pode também ter êste sentido: Não te entregues aos deleites, porque estragam as fôrças do corpo, e abreviam os dias da vida, nem ponhas a tua afeição nas mulheres, porque isto costuma ser pernicioso aos reis. Nas quais palavras, que são como um vaticínio, adverte Calmet serem prognosticados os males, que estavam iminentes a Salomão. — Pereira."
     },
     "fn31_3": {
-      "rotulo": "SEU PREÇO EXCEDE A TUDO O QUE VEM DE REMONTADAS DISTÂNCIAS",
+      "rotulo": "(3) SEU PREÇO EXCEDE A TUDO O QUE VEM DE REMONTADAS DISTÂNCIAS",
       "texto": "Porque se supõe que tudo quanto se traz de países remotos é de grande valor e estima. No hebreu, daqui até ao fim, são acrósticos os versículos, seguindo as letras daquele alfabeto. — Pereira."
     }
   }

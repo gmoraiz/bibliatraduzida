@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-04.pdf",
+      "paginas": [
+        305,
+        308
+      ],
+      "sha256": "fad53e8049c9eedc2303199892c89996149946e6054e68efa096b4c8ce62bd94"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "No mesmo dia doou"
+  },
+  "ultimo": {
+    "versiculo": 17,
+    "trecho": "a todos os espíritos."
+  },
+  "recorte_sha256": "6a4b97ed8dc70967f1271c91eb9e6f4c78a4031b5d03aa6a4ced6c5804a0a2ca",
+  "observacao": "P. 305 compartilhada com 7. Nota (4) nas pp. 307–308.",
+  "ocr_sha256": "3601e699ee96d786e491e03c6f5933c77746478899796df88164265fa6856330"
+}

@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-09.pdf",
+      "paginas": [
+        26,
+        27
+      ],
+      "sha256": "5fee455fedb7b7347fff5c722cc331a21cd7a52aab459e8e982815674ce6e50c"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Ouvi a palavra que proferiu"
+  },
+  "ultimo": {
+    "versiculo": 15,
+    "trecho": "serão destruídos, diz o Senhor."
+  },
+  "recorte_sha256": "4bf4ef6e60f77d5cc7b2396a5ae62f921abb1c410fd6475192e8dfffb5af849e",
+  "observacao": "O v. 9 atravessa as duas páginas.",
+  "ocr_sha256": "0627c3c31e29dac43cdad31beb5e8acc9ea2c6afe87bc65d6f7200b2d3c280f0"
+}

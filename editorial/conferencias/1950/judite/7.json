@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-04.pdf",
+      "paginas": [
+        255,
+        258
+      ],
+      "sha256": "fad53e8049c9eedc2303199892c89996149946e6054e68efa096b4c8ce62bd94"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "No dia seguinte porém"
+  },
+  "ultimo": {
+    "versiculo": 25,
+    "trecho": "o que vós dissestes."
+  },
+  "recorte_sha256": "9efbee59c216796d86be0446f1e6170a5190abf506d64c2a7caa601cfce83473",
+  "observacao": "Na p. 255 termina o rodapé de 6,21. P. 258 compartilhada com 8.",
+  "ocr_sha256": "0c31dc7ada44e7c9af6a3dd37548934f3399bf69c90a777cfb5a49384fc23530"
+}

@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-06.pdf",
+      "paginas": [
+        27,
+        31
+      ],
+      "sha256": "addd7af5bd175a522cceb9108079c389b561a0ae4d7f024a30174e1556179486"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "Assim como a neve"
+  },
+  "ultimo": {
+    "versiculo": 28,
+    "trecho": "é causa de ruínas."
+  },
+  "observacao": "A p. 27 inclui o fim de 25 e a p. 31 inclui 27:1–8.",
+  "recorte_sha256": "6194df4c09bd0b717b21a38b6071f426a07ab398b2f7294b964aefa26229bebc",
+  "ocr_sha256": "24cdf440786ed4e07b95d2f20fa666ab75079de19a8059428108b89cad93a136"
+}

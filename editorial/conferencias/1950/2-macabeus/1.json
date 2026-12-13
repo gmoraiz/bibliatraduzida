@@ -1,0 +1,23 @@
+{
+  "fontes": [
+    {
+      "volume": "volume-09.pdf",
+      "paginas": [
+        291,
+        295
+      ],
+      "sha256": "5fee455fedb7b7347fff5c722cc331a21cd7a52aab459e8e982815674ce6e50c"
+    }
+  ],
+  "primeiro": {
+    "versiculo": 1,
+    "trecho": "AOS IRMÃOS judeus"
+  },
+  "ultimo": {
+    "versiculo": 36,
+    "trecho": "o chamam Nefi. (8)"
+  },
+  "recorte_sha256": "a67fc3f683aeec00af094da4f792e20b26b0124d302fe5c71b7d18e431426a12",
+  "observacao": "A introdução está nas pp. 289–290. A nota (8) de 1,36 termina na página suplementar 296 do volume IX, antes da nota (1) de 2,1.",
+  "ocr_sha256": "ff0093632b115138011e565c0d9f913506261db0d65f529eb10c7ff369e9e6e4"
+}
