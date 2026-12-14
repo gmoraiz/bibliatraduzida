@@ -92,7 +92,13 @@ const homeDataJson = JSON.stringify({ bookTitleMap, editionNameMap });
         const bar = document.querySelector('.testament-tabs');
         const tabs = Array.from(bar.querySelectorAll('button'));
         const mobile = matchMedia('(max-width: 639px)');
+        const storageKey = 'biblia:last-testament';
         let selected = 0;
+        try {
+          const saved = localStorage.getItem(storageKey);
+          const index = tabs.findIndex(tab => tab.id === saved);
+          if (index >= 0) selected = index;
+        } catch (_) {}
 
         function render() {
           bar.hidden = !mobile.matches;
@@ -115,6 +121,7 @@ const homeDataJson = JSON.stringify({ bookTitleMap, editionNameMap });
           tab.addEventListener('click', () => {
             selected = i;
             render();
+            try { localStorage.setItem(storageKey, tab.id); } catch (_) {}
           });
           tab.addEventListener('keydown', event => {
             const next = {
@@ -144,6 +151,7 @@ const homeDataJson = JSON.stringify({ bookTitleMap, editionNameMap });
         ))}
       </div>
     </section>
+    <div id="reading-end" aria-hidden="true"></div>
   </main>
 </div>
 
@@ -216,22 +224,60 @@ const homeDataJson = JSON.stringify({ bookTitleMap, editionNameMap });
   /* Continuar lendo — full-width, sem padding lateral no container */
   .home-continue { margin-bottom: 8px; padding-bottom: 20px; }
   .home-continue h2 { padding-left: 16px; }
+  #reading-end { display: none; }
 
   @media (max-width: 639px) {
-    .home-main { padding-bottom: var(--reading-height, 0px); }
+    .home-main { display: flex; flex-direction: column; }
     #continue-reading {
-      position: fixed;
-      inset: auto 0 0;
+      order: 1;
+      position: sticky;
+      bottom: 0;
       z-index: 10;
       background: var(--paper);
       border-top: 1px solid var(--rule);
       box-shadow: 0 -4px 16px rgba(40, 25, 12, .05);
+      transition: box-shadow .25s ease, border-color .25s ease;
+    }
+    #continue-reading:not([hidden]) ~ #reading-end {
+      display: block;
+      order: 2;
+      height: 1px;
+    }
+    #continue-reading.docked {
+      position: relative;
+      border-top-color: transparent;
+      box-shadow: none;
     }
     .home-continue {
       margin: 0;
       padding: 10px 0 calc(12px + env(safe-area-inset-bottom));
     }
     .home-continue h2 { margin-bottom: 7px; font-size: 12px; }
+  }
+
+  @media (max-width: 639px) and (prefers-reduced-motion: no-preference) {
+    #continue-reading {
+      overflow: clip;
+      animation: reading-enter 480ms cubic-bezier(.2, .75, .25, 1);
+    }
+    #continue-reading:not(.docked)::before {
+      content: '';
+      position: absolute;
+      inset: 0 auto auto 0;
+      width: 48%;
+      height: 2px;
+      background: linear-gradient(90deg, transparent, var(--accent), transparent);
+      transform: translateX(-100%);
+      animation: reading-glow 1.6s ease-in-out 480ms 3;
+    }
+  }
+
+  @keyframes reading-enter {
+    from { transform: translateY(100%); opacity: 0; }
+    to { transform: translateY(0); opacity: 1; }
+  }
+  @keyframes reading-glow {
+    80%, 100% { transform: translateX(210%); }
   }
 
   @media (min-width: 640px) {
@@ -368,9 +414,21 @@ const homeDataJson = JSON.stringify({ bookTitleMap, editionNameMap });
 
       const reading = document.getElementById('continue-reading');
       reading.hidden = false;
-      new ResizeObserver(() => {
-        document.documentElement.style.setProperty('--reading-height', reading.offsetHeight + 'px');
-      }).observe(reading);
+      const root = document.documentElement;
+      const size = new ResizeObserver(() => {
+        root.style.setProperty('--reading-height', reading.offsetHeight + 'px');
+      });
+      size.observe(reading);
+
+      // Ao chegar ao fim da seção, solte a barra até a próxima visita.
+      const end = new IntersectionObserver(([entry]) => {
+        if (!entry.isIntersecting || !entry.boundingClientRect.height) return;
+        reading.classList.add('docked');
+        end.disconnect();
+        size.disconnect();
+        root.style.removeProperty('--reading-height');
+      });
+      end.observe(document.getElementById('reading-end'));
     } catch (_) {}
   })();
 </script>
