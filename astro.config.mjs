@@ -1,5 +1,6 @@
 import { defineConfig } from 'astro/config';
 import sitemap from '@astrojs/sitemap';
+import { buildPwa } from './scripts/pwa.mjs';
 
 function copyEdicoesIntegration() {
   return {
@@ -10,11 +11,13 @@ function copyEdicoesIntegration() {
         const { fileURLToPath } = await import('url');
         const { join } = await import('path');
         const src = 'edicoes';
-        const dest = join(fileURLToPath(dir), 'edicoes');
+        const output = fileURLToPath(dir);
+        const dest = join(output, 'edicoes');
         if (existsSync(src)) {
           cpSync(src, dest, { recursive: true });
           console.log('✓ edicoes/ → dist/edicoes/');
         }
+        buildPwa(output);
       }
     }
   };

@@ -202,9 +202,29 @@ function initInstallPopup() {
 // ── SERVICE WORKER ────────────────────────────────────────────
 
 async function registerPwaServiceWorker() {
-  if (!('serviceWorker' in navigator)) return;
+  if (import.meta.env.DEV || !('serviceWorker' in navigator)) return;
+  const workers = navigator.serviceWorker;
+  let controlled = Boolean(workers.controller);
+  workers.addEventListener('controllerchange', () => {
+    if (!workers.controller) return;
+    if (!controlled) {
+      controlled = true;
+      // O primeiro acesso por link direto ocorreu antes da ativação do serviço.
+      if (location.pathname !== '/') fetch(location.pathname).catch(() => {});
+      for (const id of compareEditionIds) {
+        fetch(`/edicoes/${id}/${pageData.book}/${pageData.chapter}.json`).catch(() => {});
+      }
+      return;
+    }
+    const notice = document.createElement('div');
+    notice.className = 'update-notice';
+    notice.setAttribute('role', 'status');
+    notice.textContent = 'Aplicativo atualizado. As mudanças aparecem ao navegar.';
+    document.body.append(notice);
+    setTimeout(() => notice.remove(), 6000);
+  });
   try {
-    await navigator.serviceWorker.register('/service-worker.js', { scope: '/' });
+    await workers.register('/service-worker.js', { scope: '/' });
   } catch (e) {
     console.warn('SW registration failed:', e);
   }

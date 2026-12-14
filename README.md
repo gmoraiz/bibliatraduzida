@@ -41,3 +41,5 @@ A [Douay-Rheims de 1 Samuel](edicoes/douay-rheims/1-samuel/index.json) tem 31 ca
 ## Leitor local
 
 Com Node.js e npm instalados, execute `npm ci` e `npm run dev`. O comando `npm run build` gera o site estático em `dist/`. Os fac-símiles já publicados em `edicoes/` continuam nos endereços usados pelo leitor.
+
+Para testar o PWA, execute `npm run build` e `npm run preview`. O [guia de leitura sem internet](docs/leitura-offline.md) explica como as atualizações preservam as leituras e apresenta a proposta de download das quatro edições.
