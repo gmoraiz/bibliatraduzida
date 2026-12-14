@@ -7,6 +7,7 @@ import { bindFootnotes, getChapterAssets, numberedNotes, readingVerses, renderCh
 
 import { addRemoveComparisonButton, configureComparisonPicker, parseComparison } from '../utils/comparison.js';
 import { initChapterSwipe } from './chapter-swipe.js';
+import { populateReader } from './offline-reader.js';
 
 const THEME_STORAGE_KEY = 'biblia:theme';
 const THEME_ICON_MOON = '<svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.5 13.2A8.5 8.5 0 1 1 10.8 3.5a6.6 6.6 0 0 0 9.7 9.7z"/></svg>';
@@ -20,6 +21,7 @@ const MOBILE_PDF_INITIAL_SCALE = 1;
 const comparisonVerses = new WeakMap();
 
 // Read page data embedded by Astro
+populateReader(document, location.href);
 let pageData = {};
 try {
   const el = document.getElementById('page-data');
@@ -495,6 +497,7 @@ async function loadCompareChapter() {
 
   if (selection !== compareEditionIds) return;
   renderCompareGrid(ch1, bookDir1, compareEntries);
+  checkEvidenceImages(grid);
   highlightSelectedVerses(parseInt(new URL(window.location.href).searchParams.get('v'), 10));
 }
 
@@ -541,13 +544,22 @@ function isPdfModalOpen() {
   return Boolean(document.getElementById('pdf-modal')?.classList.contains('open'));
 }
 
+let pdfLibrary;
 function getPdfJsLib() {
-  if (!window.pdfjsLib) return null;
-  if (!getPdfJsLib.workerConfigured) {
-    window.pdfjsLib.GlobalWorkerOptions.workerSrc = 'https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.worker.min.js';
-    getPdfJsLib.workerConfigured = true;
+  if (!pdfLibrary) {
+    pdfLibrary = new Promise((resolve, reject) => {
+      const script = document.createElement('script');
+      const base = 'https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/';
+      script.src = base + 'pdf.min.js';
+      script.onload = () => {
+        window.pdfjsLib.GlobalWorkerOptions.workerSrc = base + 'pdf.worker.min.js';
+        resolve(window.pdfjsLib);
+      };
+      script.onerror = () => { pdfLibrary = null; reject(new Error('Requer internet')); };
+      document.head.append(script);
+    });
   }
-  return window.pdfjsLib;
+  return pdfLibrary;
 }
 
 function getPdfViewerDom(viewerKey) {
@@ -630,12 +642,7 @@ async function destroyPdfViewerSession(viewerKey) {
 
 async function loadPdfInViewer(viewerKey, url, options = {}) {
   const viewer = pdfViewers[viewerKey];
-  const lib = getPdfJsLib();
   if (!viewer) return;
-  if (!lib) {
-    setPdfViewerStatus(viewerKey, 'Visualização indisponível neste navegador.', true);
-    return;
-  }
   if (!url) {
     setPdfViewerStatus(viewerKey, 'PDF indisponível para este capítulo.', true);
     return;
@@ -648,6 +655,8 @@ async function loadPdfInViewer(viewerKey, url, options = {}) {
   const token = viewer.token;
   setPdfViewerStatus(viewerKey, 'Carregando PDF…');
   try {
+    const lib = await getPdfJsLib();
+    if (viewer.token !== token) return;
     const loadingTask = lib.getDocument(url);
     viewer.loadingTask = loadingTask;
     const pdfDoc = await loadingTask.promise;
@@ -656,7 +665,7 @@ async function loadPdfInViewer(viewerKey, url, options = {}) {
     await renderPdfViewerDocument(viewerKey);
   } catch (error) {
     if (viewer.token !== token) return;
-    setPdfViewerStatus(viewerKey, `Não foi possível abrir o PDF (${error?.message || 'erro'}).`, true);
+    setPdfViewerStatus(viewerKey, 'Não foi possível abrir o PDF. Requer internet.', true);
   } finally {
     if (viewer.token === token) viewer.loadingTask = null;
   }
@@ -853,7 +862,23 @@ function initPdfPinchGestures() {
 
 // ── PDF PANEL/MODAL ───────────────────────────────────────────
 
-function openPdfPanel(url, label, panelType = 'pdf') {
+function requiresInternet() {
+  const notice = document.createElement('div');
+  notice.className = 'update-notice';
+  notice.setAttribute('role', 'status');
+  notice.textContent = 'Requer internet';
+  document.body.append(notice);
+  setTimeout(() => notice.remove(), 4000);
+}
+
+async function openPdfPanel(url, label, panelType = 'pdf') {
+  if (!navigator.onLine) return requiresInternet();
+  if (panelType !== 'link' && window.innerWidth >= 768) {
+    try {
+      const response = await fetch(url, { method: 'HEAD', cache: 'no-store' });
+      if (!response.ok) return requiresInternet();
+    } catch { return requiresInternet(); }
+  }
   if (window.innerWidth < 768) {
     if (panelType === 'link') { window.open(url, '_blank'); return; }
     openPdfModal(url, label);
@@ -938,33 +963,20 @@ window.addEventListener('popstate', () => {
 // ── PDF FALLBACK (capítulo sem transcrição) ───────────────────
 
 /**
- * No mobile, troca o iframe pelo pdf.js viewer; no desktop mantém o iframe.
- * Chamado no init quando pageData.isPdfFallback === true.
- */
-function initPdfFallback() {
-  if (!pageData.isPdfFallback) return;
-  const activeUrl = pageData.edition === 'figueiredo-original' ? pageData.pdfOldUrl : pageData.pdfUrl;
-  if (window.innerWidth < 768) {
-    const frame = document.getElementById('chapter-pdf-fallback-frame');
-    const toolbar = document.getElementById('chapter-pdf-toolbar');
-    const wrap = document.querySelector('.pdfjs-canvas-wrap');
-    if (frame) frame.style.display = 'none';
-    if (toolbar) toolbar.style.display = '';
-    if (wrap) wrap.style.display = '';
-    loadPdfInViewer('inline', activeUrl, { scale: 1 });
-  }
-}
-
-/**
  * Alterna entre PDF 1950 e PDF original no fallback inline.
  * Chamado pelos botões "Ver PDF 1950" / "Ver PDF original".
  */
 function switchInlinePdfFallback(type) {
+  if (!navigator.onLine) return requiresInternet();
   const nextUrl = type === 'original' ? pageData.pdfOldUrl : pageData.pdfUrl;
   if (!nextUrl) return;
 
   const frame = document.getElementById('chapter-pdf-fallback-frame');
-  if (frame && frame.style.display !== 'none') {
+  const mobile = window.innerWidth < 768;
+  frame.style.display = mobile ? 'none' : '';
+  document.getElementById('chapter-pdf-toolbar').style.display = mobile ? '' : 'none';
+  document.querySelector('.pdfjs-canvas-wrap').style.display = mobile ? '' : 'none';
+  if (!mobile) {
     frame.src = nextUrl;
   } else {
     loadPdfInViewer('inline', nextUrl, { scale: 1 });
@@ -1096,7 +1108,26 @@ function initSheetDrag(panel, close) {
   panel.addEventListener('touchcancel', end);
 }
 
+function checkEvidenceImages(root) {
+  for (const image of root.querySelectorAll('.fn-evidence img')) {
+    const unavailable = () => {
+      const message = document.createElement('span');
+      message.textContent = 'Requer internet';
+      image.replaceWith(message);
+    };
+    image.onerror = unavailable;
+    if (!navigator.onLine || (image.complete && !image.naturalWidth)) unavailable();
+  }
+}
+
 function runInit() {
+  checkEvidenceImages(document);
+  document.addEventListener('click', event => {
+    if (!navigator.onLine && event.target.closest('.fn-evidence a')) {
+      event.preventDefault();
+      requiresInternet();
+    }
+  }, true);
   bindFootnotes();
   try { initToolMenus(); } catch (_) {}
   try { initBookChapterLinks(); } catch (_) {}
@@ -1109,7 +1140,6 @@ function runInit() {
   try { initInstallPopup(); } catch (_) {}
   try { initPdfModalGestures(); } catch (_) {}
   try { initPdfPinchGestures(); } catch (_) {}
-  try { initPdfFallback(); } catch (_) {}
   try { initVerseAndCompareFromUrl(); } catch (_) {}
   if (pageData.chapter && !pageData.isPdfFallback) initChapterSwipe();
   try { saveNavigationToStorage(); } catch (_) {}

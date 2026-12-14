@@ -1,6 +1,6 @@
 # Leitura sem internet
 
-## O que já funciona no build
+## Leituras salvas automaticamente
 
 O leitor guarda as páginas abertas, as prévias de capítulos carregadas e os JSONs
 consultados na comparação. A primeira visita por link direto também é salva
@@ -23,19 +23,32 @@ O navegador ou o usuário ainda podem remover os dados do site. A página inicia
 guarda o histórico de leitura separadamente. Uma entrada no histórico, por si
 só, não confirma que o capítulo esteja salvo.
 
-## Próxima etapa proposta — todos os textos no aparelho
+## Baixar todos os textos
 
-O objetivo é abrir qualquer capítulo, nota textual ou comparação das quatro
-edições sem internet, mesmo que o leitor nunca tenha visitado aquela passagem.
-O download integral ainda não está implementado.
+Na página inicial, depois das edições, escolha **Baixar todos os textos**.
+Mantenha essa aba aberta enquanto baixa. O painel mostra o tamanho restante,
+o progresso e a lista dos livros pendentes. É possível pausar, fechar a aba
+e retomar depois. O navegador precisa oferecer IndexedDB e descompressão gzip
+por `DecompressionStream`. Quando disponível, a estimativa de espaço livre
+é consultada antes da transferência. Se faltar espaço, libere armazenamento
+no aparelho e retome o download.
+
+**Disponível offline** indica que o catálogo e todos os livros das quatro
+edições foram conferidos e salvos. É possível abrir capítulos inéditos,
+introduções, notas e comparações. Imagens, PDFs e links externos precisam de
+internet. O leitor carrega o visualizador de PDF somente quando solicitado.
+
+Depois de uma publicação, escolha **Atualizar textos** para baixar apenas
+os pacotes que mudaram. Até a troca de cada livro, continua disponível a
+última revisão completa daquele livro. **Remover download** apaga o acervo
+do IndexedDB e preserva o histórico e as páginas salvas automaticamente.
 
 ### Tamanho estimado
 
 O acervo medido contém 5.336 capítulos, 292 índices de livros e um catálogo.
-Os 5.629 arquivos JSON somam 36,7 MB. Para estimar a transferência, agrupei
-em memória os textos originais dos JSONs por livro e edição, com o caminho como
-chave, e comprimi cada pacote com gzip. O resultado foi de aproximadamente
-10,6 MB com o catálogo. O espaço ocupado no dispositivo depende do navegador
+Os 5.629 arquivos JSON somam 36,7 MB. Os pacotes
+gzip gerados pelo build somam aproximadamente 10,6 MB com o catálogo.
+O espaço ocupado no dispositivo depende do navegador
 e das estruturas de armazenamento.
 
 | Edição | Livros | Capítulos | Transferência estimada |
@@ -45,46 +58,38 @@ e das estruturas de armazenamento.
 | Vulgata Clementina | 73 | 1.334 | 1,67 MB |
 | Douay-Rheims | 73 | 1.334 | 1,71 MB |
 
-### Implementação sugerida
+### Funcionamento
 
-1. **Preparar os pacotes no build.** Gerar um pacote por livro e edição, com
-   o índice e todos os capítulos, mantendo os JSONs individuais para o site.
-   Publicar uma lista com endereço, tamanho e assinatura de cada pacote.
-   Excluir PDFs e imagens. Manter no JSON as referências às imagens das notas.
-2. **Oferecer “Baixar todos os textos” na página inicial.** Mostrar o tamanho
-   estimado, verificar espaço livre, permitir pausar, retomar e remover o
-   download. Buscar poucos livros por vez. Indicar quantos foram concluídos
-   e quais ainda faltam. Só mostrar “Disponível offline” após conferir o catálogo
-   e todas as edições.
-3. **Salvar por livro no IndexedDB.** Usar o caminho de cada JSON como chave e
-   registrar a revisão concluída. Conferir as assinaturas antes de substituir
-   o livro em uma única transação. Em caso de interrupção, preservar o livro
-   anterior e retomar pelos pacotes pendentes. Reutilizar as assinaturas de
-   `scripts/pwa.mjs` para evitar duas cópias do mesmo JSON.
-4. **Abrir capítulos inéditos.** Hoje o Astro entrega o texto principal dentro
-   do HTML. Baixar os JSONs sozinho não resolve essa navegação. Incluir na
-   interface uma página de leitura reutilizável. Quando faltar o HTML, o
-   serviço entrega essa página mantendo o endereço solicitado. A página lê a
-   edição, o livro e o capítulo da URL, monta os dados de navegação e usa
-   `src/utils/render.js` para exibir versículos, sumários e notas. A comparação
-   deve consultar o mesmo armazenamento e respeitar `?compare=` e `?v=`.
-5. **Manter o texto independente da mídia.** Carregar o visualizador de PDF
-   somente ao solicitá-lo. Se a imagem ou o PDF não abrir por falta de conexão,
-   manter visíveis o texto e a nota, com a indicação “Requer internet”.
-6. **Atualizar apenas os livros alterados.** Comparar as assinaturas após uma
-   publicação. Enquanto uma nova revisão estiver pendente, exibir a última
-   versão completa do livro. Uma página HTML antiga não deve ocultar um JSON
-   mais recente já baixado.
+- `scripts/pwa.mjs` publica os JSONs individuais, um pacote gzip por livro
+  e um para o catálogo. Cada arquivo `.bin` contém um mapa de caminho para
+  texto JSON original. A lista versionada em `/pacotes/` inclui endereço,
+  tamanho comprimido, tamanho dos textos, capítulos e assinatura de cada pacote.
+  O serviço combina essa lista com o índice de revisões em `/pwa-pacotes.json`.
+- `src/scripts/downloads.js` baixa o catálogo primeiro e depois até três livros
+  por vez. `src/utils/offline-store.js` confere o pacote e os arquivos com os
+  primeiros 96 bits do SHA-256. Grava os textos por caminho e a revisão do livro
+  em uma transação. Após a gravação, o leitor descarta os JSONs correspondentes
+  do cache de leituras. A retomada verifica as revisões e a presença das chaves.
+- `public/service-worker.js` consulta primeiro o IndexedDB para capítulos e
+  JSONs. Para um capítulo baixado, entrega a estrutura de `src/pages/leitura.astro`
+  no endereço solicitado, com catálogo, índice, capítulo e dados de navegação.
+  `src/scripts/offline-reader.js` usa o mesmo layout e as funções de
+  `src/utils/render.js` na leitura e na prévia ao deslizar. O cliente aplica
+  a comparação e o destaque indicados por `?compare=` e `?v=`.
 
 ### Como verificar
 
-Para testar a versão atual, executar `node --test tests/*.test.js`,
-`npm run build` e `npm run preview`. Abrir um capítulo com comparação, aguardar
-a ativação do serviço e testar outra aba sem rede. Depois de publicar uma
-segunda versão no mesmo endereço, repetir o teste e conferir se o capítulo,
-os estilos e a comparação continuam disponíveis.
-
-Para aceitar o download integral, fechar o aplicativo, desligar a conexão,
-reabri-lo e escolher um capítulo nunca visitado de cada edição. Testar notas,
-troca de capítulos, comparação e links de versículos. Repetir com um download
-interrompido, pouco espaço livre e uma atualização que altere somente um livro.
+1. Execute `node --test tests/*.test.js`, `npm run build` e `npm run preview`.
+   Use o endereço local do preview. Aguarde o painel de download aparecer.
+2. Teste uma visita direta com comparação sem baixar o acervo. Abra a mesma
+   passagem em outra aba sem rede e confira texto, estilos e comparação.
+3. Simule pouco espaço livre, depois restaure a cota. Inicie o download,
+   pause, recarregue a página e retome. Confira os livros pendentes.
+4. Ao ver **Disponível offline**, feche o navegador e reabra o mesmo perfil
+   sem rede. Escolha um capítulo inédito de cada edição. Teste notas, troca de
+   capítulos, comparação, links de versículos e os avisos de mídia indisponível.
+5. Publique uma revisão de um livro no mesmo endereço. Confira que o leitor
+   mantém o texto anterior até a atualização, baixa somente o pacote alterado
+   e mostra a revisão nova mesmo com HTML antigo salvo. O teste em
+   `tests/pwa.test.js` simula duas publicações e falhas de integridade.
+6. Remova o download e confira que o histórico continua disponível.

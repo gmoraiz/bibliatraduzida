@@ -151,6 +151,25 @@ const homeDataJson = JSON.stringify({ bookTitleMap, editionNameMap });
         ))}
       </div>
     </section>
+    <section id="downloads" hidden aria-label="Textos offline">
+      <div class="download-row">
+        <div>
+          <h2 role="status"></h2>
+          <p data-size></p>
+          <p>Imagens e PDFs requerem internet.</p>
+        </div>
+        <button type="button" data-action hidden></button>
+        <button type="button" data-remove hidden>Remover download</button>
+      </div>
+      <progress hidden aria-label="Livros baixados"></progress>
+      <details hidden>
+        <summary>Ver o que falta baixar</summary>
+        <ul></ul>
+      </details>
+    </section>
+    <script>
+      import '../scripts/downloads.js';
+    </script>
     <div id="reading-end" aria-hidden="true"></div>
   </main>
 </div>
@@ -165,6 +184,19 @@ const homeDataJson = JSON.stringify({ bookTitleMap, editionNameMap });
   .home-header { text-align: center; padding: 8px 16px 28px; border-bottom: 1px solid var(--rule); margin-bottom: 28px; }
   .home-header h1 { margin-top: 4px; font-size: 2.1rem; font-weight: 600; color: var(--accent); letter-spacing: .14em; text-transform: uppercase; line-height: 1.15; }
   .home-subtitle { color: var(--ink-soft); font-size: 17px; font-style: italic; margin-top: 6px; }
+
+  #downloads { margin: 0 16px 24px; border-top: 1px solid var(--rule); padding-top: 16px; }
+  .download-row { display: flex; align-items: center; flex-wrap: wrap; gap: 10px; }
+  .download-row div { margin-right: auto; }
+  .download-row h2 { font-size: 17px; color: var(--accent); }
+  #downloads p, #downloads details { font-size: 14px; color: var(--ink-soft); }
+  #downloads button { font: 600 15px var(--font-text); padding: 10px 14px; border-radius: 8px; cursor: pointer;
+    border: 1px solid var(--rule-strong); background: var(--surface); color: var(--accent); }
+  #downloads [data-action] { background: var(--accent); color: var(--paper); }
+  #downloads progress { width: 100%; accent-color: var(--accent); }
+  #downloads summary { margin-top: 8px; cursor: pointer; }
+  #downloads ul { max-height: 12rem; overflow: auto; padding-left: 20px; }
+  @media (min-width: 640px) { #downloads { margin-inline: 0; } }
 
   /* Edições disponíveis */
   .home-editions { padding: 0 16px; margin-bottom: 28px; }

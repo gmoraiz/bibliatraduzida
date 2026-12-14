@@ -50,7 +50,7 @@ function serveEdicoesPlugin() {
 
 export default defineConfig({
   site: 'https://bibliatraduzida.com',
-  integrations: [sitemap(), copyEdicoesIntegration()],
+  integrations: [sitemap({ filter: page => !page.endsWith('/leitura/') }), copyEdicoesIntegration()],
   output: 'static',
   trailingSlash: 'ignore',
   vite: {

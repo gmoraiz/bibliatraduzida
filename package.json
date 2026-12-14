@@ -12,5 +12,9 @@
   "dependencies": {
     "@astrojs/sitemap": "^3.2.1",
     "astro": "^5.7.13"
+  },
+  "devDependencies": {
+    "esbuild": "^0.27.7",
+    "fake-indexeddb": "^6.2.9"
   }
 }

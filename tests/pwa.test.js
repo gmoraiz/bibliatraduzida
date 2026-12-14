@@ -1,3 +1,5 @@
+import 'fake-indexeddb/auto';
+import { inventory, readFiles, removeTexts, savePackage } from '../src/utils/offline-store.js';
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import { webcrypto } from 'node:crypto';
@@ -38,14 +40,14 @@ function site(t) {
     },
   };
   let output;
-  async function publish(version, fetch) {
+  async function publish(version, fetch, files = {}) {
     output = join(root, version);
     for (const [path, body] of Object.entries({
       '/index.html': version, '/manifest.webmanifest': '{}',
       '/icons/icon-180.png': '', '/icons/icon-192.png': '', '/icons/icon-512.png': '',
       ['/_astro/' + version + '.css']: version,
       [chapter + 'index.html']: version, [json]: '{}',
-      '/edicoes/test.pdf': '', '/edicoes/test.png': '',
+      '/edicoes/test.pdf': '', '/edicoes/test.png': '', ...files,
     })) {
       const target = join(output, path);
       mkdirSync(dirname(target), { recursive: true });
@@ -58,7 +60,7 @@ function site(t) {
       addEventListener(type, fn) { events[type] = fn; },
     };
     runInNewContext(readFileSync(join(output, 'service-worker.js'), 'utf8'), {
-      self, caches, URL, Response, crypto: webcrypto, fetch, console,
+      self, caches, URL, Response, indexedDB, crypto: webcrypto, fetch, console,
       Request: class extends Request {
         constructor(path, init) { super(new URL(path, origin), init); }
       },
@@ -72,7 +74,7 @@ function site(t) {
       return response;
     };
   }
-  return { caches, publish };
+  return { caches, publish, bytes: path => readFileSync(join(output, path)) };
 }
 
 test('atualização preserva leituras, versões de CSS ainda usadas e downloads pessoais', async t => {
@@ -121,4 +123,56 @@ test('migra o cache antigo e deixa fac-símiles e fotos fora do acervo offline',
     assert.equal(await (await read(path)).text(), 'online');
     assert.ok(!caches.open('biblia-traduzida-leituras').match(path));
   }
+});
+
+test('o download preserva a última revisão completa e substitui apenas o livro alterado', async t => {
+  const { caches, publish, bytes } = site(t);
+  const file = '/edicoes/figueiredo/genesis/1.json';
+  const index = '/edicoes/figueiredo/genesis/index.json';
+  const offline = () => { throw new Error('offline'); };
+  const files = {
+    '/leitura/index.html': '"OFFLINE_DATA"',
+    '/edicoes/index.json': JSON.stringify([
+      { id: 'figueiredo', livros: [index.slice(1)] },
+      { id: 'vulgata', livros: ['edicoes/vulgata/genesis/index.json'] },
+    ]),
+    [index]: JSON.stringify({ id: 'genesis', capitulos: [1], titulo: 'Gênesis' }),
+    '/edicoes/vulgata/genesis/index.json': JSON.stringify({ id: 'genesis', capitulos: [1], titulo: 'Genesis' }),
+    [file]: JSON.stringify({ texto: 'anterior' }),
+  };
+  const initial = await publish('um', offline, files);
+  const list = await (await initial('/pwa-pacotes.json')).json();
+  assert.equal(list.length, 3);
+  const signal = new AbortController().signal;
+  for (const pack of list) {
+    assert.ok(Object.keys(pack.files).every(path => path.endsWith('.json')));
+    await savePackage(pack, bytes(pack.url), null, signal);
+  }
+  const old = await inventory();
+  assert.equal(old.size, 3);
+  caches.open('biblia-traduzida-leituras').put(chapter, new Response('HTML anterior'));
+  files[file] = JSON.stringify({ texto: 'revisado </script>' });
+  const updated = await publish('dois', offline, files);
+  const packs = await (await updated('/pwa-pacotes.json')).json();
+  const pending = packs.filter(pack => old.get(pack.id).revision !== pack.revision);
+  assert.deepEqual(pending.map(pack => pack.id), ['figueiredo/genesis']);
+  const [pack] = pending;
+  const previous = old.get(pack.id);
+  const data = bytes(pack.url);
+  await assert.rejects(savePackage(pack, data.subarray(1), previous, signal), /Pacote inválido/);
+  const bad = { ...pack, files: { ...pack.files, [file]: 'incorreta' } };
+  await assert.rejects(savePackage(bad, data, previous, signal), /Texto inválido/);
+  await assert.rejects(savePackage(pack, data, previous, AbortSignal.abort()), { name: 'AbortError' });
+  assert.equal((await inventory()).get(pack.id).revision, previous.revision);
+  assert.equal((await (await updated(chapter)).json()).chapterData.texto, 'anterior');
+  assert.equal((await (await updated(file)).json()).texto, 'anterior');
+  await savePackage(pack, data, previous, signal);
+  const result = await (await updated(chapter + '?compare=vulgata&v=1')).text();
+  assert.ok(!result.includes('</script>'));
+  assert.deepEqual(JSON.parse(result).chapterData, JSON.parse(files[file]));
+  assert.equal(await (await updated(json)).text(), '{}');
+  await removeTexts();
+  assert.equal((await inventory()).size, 0);
+  assert.deepEqual(await readFiles([file, index, json]), [undefined, undefined, undefined]);
+  assert.equal(await (await updated(chapter)).text(), 'HTML anterior');
 });

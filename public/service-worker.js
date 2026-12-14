@@ -1,3 +1,5 @@
+import { readFiles, signature } from '../src/utils/offline-store.js';
+
 // O build do Astro injeta a versão, os arquivos da interface e o índice de revisões.
 const build = self.BIBLIA_BUILD;
 const APP_PREFIX = 'biblia-traduzida-app-';
@@ -9,6 +11,11 @@ async function install() {
   const cache = await appCache();
   const paths = [...build.shell, build.indexUrl];
   await cache.addAll(paths.map(path => new Request(path, { cache: 'reload' })));
+  for (const path of [build.indexUrl, build.packagesUrl].filter(Boolean)) {
+    if (!await matchesRevision(await cache.match(path), path.split('.').at(-2))) {
+      throw new Error('Índice de leitura divergente');
+    }
+  }
   await self.skipWaiting();
 }
 
@@ -55,8 +62,7 @@ async function activate() {
 }
 
 async function matchesRevision(response, revision) {
-  const hash = await crypto.subtle.digest('SHA-256', await response.clone().arrayBuffer());
-  return Array.from(new Uint8Array(hash, 0, 12), n => n.toString(16).padStart(2, '0')).join('') === revision;
+  return await signature(await response.clone().arrayBuffer()) === revision;
 }
 
 async function readContent(path, revision) {
@@ -80,9 +86,59 @@ async function readContent(path, revision) {
   }
   // Durante a publicação o servidor ainda pode entregar arquivos de outra versão.
   if (!response.ok || !await matchesRevision(response, revision)) return saved || response;
-  try { await cache.put(path, response.clone()); }
+  try {
+    // Um download pode ter terminado enquanto a rede respondia.
+    if (!path.endsWith('.json') || !build.packagesUrl || !(await downloaded(path))) {
+      await cache.put(path, response.clone());
+    }
+  }
   catch (error) { console.warn('Não foi possível salvar a leitura', error); }
   return response;
+}
+
+let packages;
+async function getPackages() {
+  if (!packages) {
+    const response = await (await appCache()).match(build.packagesUrl);
+    packages = await response.json();
+  }
+  return packages;
+}
+
+async function packageList(index) {
+  const list = (await getPackages()).map(pack => {
+    const base = '/edicoes/' + pack.id + '/';
+    const paths = pack.chapters
+      ? [base + 'index.json', ...pack.chapters.map(n => base + n + '.json')]
+      : ['/edicoes/index.json'];
+    return { ...pack, files: Object.fromEntries(paths.map(path => [path, index[path]])) };
+  });
+  return Response.json(list);
+}
+
+async function downloaded(path) {
+  if (path.startsWith('/edicoes/') && path.endsWith('.json')) {
+    const [text] = await readFiles([path]);
+    if (text) return new Response(text, { headers: { 'Content-Type': 'application/json' } });
+    return;
+  }
+  const match = path.match(/^\/([\w-]+)\/([\w-]+)\/(\d+)\/?$/);
+  if (!match) return;
+  const [, edition, book, number] = match;
+  const dir = `/edicoes/${edition}/${book}/`;
+  const [text, index, catalog] = await readFiles([dir + number + '.json', dir + 'index.json', '/edicoes/index.json']);
+  if (!text || !index || !catalog) return;
+  const chapters = {};
+  for (const pack of await getPackages()) {
+    const [id, name] = pack.id.split('/');
+    if (id === edition) chapters[name] = pack.chapters;
+  }
+  const shell = await (await appCache()).match('/leitura/index.html');
+  const payload = JSON.stringify({ offline: true, catalog: JSON.parse(catalog),
+    index: JSON.parse(index), chapterData: JSON.parse(text), chapters }).replaceAll('<', '\\u003c');
+  return new Response((await shell.text()).replace('"OFFLINE_DATA"', () => payload), {
+    headers: { 'Content-Type': 'text/html; charset=utf-8' },
+  });
 }
 
 async function serve(request, path) {
@@ -97,6 +153,13 @@ async function serve(request, path) {
   // O Astro serve o mesmo HTML para ?v= e ?compare=. O leitor aplica a seleção.
   const index = await getRevisions();
   if (!index) return await (await caches.open(READINGS)).match(path) || fetch(request);
+  if (build.packagesUrl && path === '/pwa-pacotes.json') return packageList(index);
+  if (build.packagesUrl && typeof indexedDB !== 'undefined') {
+    try {
+      const response = await downloaded(path);
+      if (response) return response;
+    } catch (error) { console.warn('Não foi possível consultar os textos', error); }
+  }
   if (index[path + '/']) path += '/';
   return index[path] ? readContent(path, index[path]) : fetch(request);
 }

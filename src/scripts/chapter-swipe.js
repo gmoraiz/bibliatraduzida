@@ -1,3 +1,5 @@
+import { populateReader } from './offline-reader.js';
+
 const EDGE = 32;
 const DURATION = 280;
 const PREVIEW_BLOCKS = 24;
@@ -21,6 +23,7 @@ async function fetchPreview(path) {
   const template = document.createElement('template');
   template.innerHTML = await response.text();
   const source = template.content;
+  populateReader(source, path);
   const content = source.querySelector('#content');
   if (!content) return null;
   if (content.children.length > PREVIEW_BLOCKS) {

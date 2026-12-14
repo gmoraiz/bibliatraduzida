@@ -1,10 +1,7 @@
 ---
 import { readFileSync } from 'fs';
-import Base from '../../../layouts/Base.astro';
-import { getChapterAssets, renderChapterHtml, renderChapterSummary, renderChapterTitleNote } from '../../../utils/render.js';
+import Chapter from '../../../layouts/Chapter.astro';
 import { getEditionStartUrl } from '../../../utils/chapter.js';
-import { CANONICAL_BOOK_CATALOG } from '../../../data/catalog.js';
-import { chaptersByBook } from '../../../utils/books.js';
 
 export async function getStaticPaths() {
   const editions = JSON.parse(readFileSync('edicoes/index.json', 'utf-8'));
@@ -79,7 +76,7 @@ export async function getStaticPaths() {
   return paths;
 }
 
-const { bookIndex, edition, allEditions, bookFile, prevBookId, nextBookId, prevCap, nextCap } = Astro.props;
+const { bookIndex, edition, allEditions, bookFile } = Astro.props;
 const { edicao, livro, capitulo } = Astro.params;
 
 const bookDir = bookFile.replace('/index.json', '');
@@ -90,17 +87,12 @@ try {
   chapterData = { num: parseInt(capitulo), sumario: '', versiculos: [], notas: {} };
 }
 
-const chapterHtml = renderChapterHtml(chapterData);
-const { hasPdf, pdfUrl, pdfOldUrl } = getChapterAssets(`/${bookDir}`, capitulo);
-const isOriginal = edition.id === 'figueiredo-original';
-const isPdfFallback = hasPdf && (!chapterData.versiculos || chapterData.versiculos.length === 0);
-
 const title = `${bookIndex.titulo} — Capítulo ${capitulo} | Bíblia ${edition.edicao} | Bíblia Traduzida`;
 const summaryText = (chapterData.sumario || '').replace(/<\/?(?:em|strong|i|b)>/g, '');
 const description = summaryText.slice(0, 160) || `${bookIndex.titulo}, capítulo ${capitulo} — ${edition.edicao}.`;
-const summaryHtml = renderChapterSummary(chapterData, 'main');
+
 const canonical = `https://bibliatraduzida.com/${edicao}/${livro}/${capitulo}/`;
-const canCompare = !isPdfFallback && allEditions.length > 1;
+
 
 const hreflang = allEditions
   .filter(e => e.hasBook && e.id !== edition.id)
@@ -125,274 +117,5 @@ const jsonLd = {
   },
 };
 
-// Paginação do rodapé: no fim do livro, segue para o livro seguinte.
-const bookName = id => CANONICAL_BOOK_CATALOG.find(b => b.id === id)?.tituloIndice || id;
-const chapters = chaptersByBook(edition.id);
-const prevLast = chapters[prevBookId]?.at(-1);
-const nextFirst = chapters[nextBookId]?.[0];
-const prevHref = prevCap !== null ? `/${edicao}/${livro}/${prevCap}/` : prevLast != null ? `/${edicao}/${prevBookId}/${prevLast}/` : null;
-const prevLabel = prevCap !== null ? `Capítulo ${prevCap}` : prevBookId ? bookName(prevBookId) : '';
-const nextHref = nextCap !== null ? `/${edicao}/${livro}/${nextCap}/` : nextFirst != null ? `/${edicao}/${nextBookId}/${nextFirst}/` : null;
-const nextLabel = nextCap !== null ? `Capítulo ${nextCap}` : nextBookId ? bookName(nextBookId) : '';
-
-const booksByTestamentAndGroup = new Map();
-for (const cat of CANONICAL_BOOK_CATALOG) {
-  const t = cat.testamento;
-  const g = cat.grupo;
-  if (!booksByTestamentAndGroup.has(t)) booksByTestamentAndGroup.set(t, new Map());
-  const gMap = booksByTestamentAndGroup.get(t);
-  if (!gMap.has(g)) gMap.set(g, []);
-  gMap.get(g).push(cat);
-}
-
-const pageDataJson = JSON.stringify({
-  edition: edition.id,
-  book: livro,
-  chapter: parseInt(capitulo),
-  bookDir,
-  bookTitulo: bookIndex.titulo,
-  editions: allEditions,
-  chapterData,
-  hasPdf,
-  pdfUrl,
-  pdfOldUrl,
-  isPdfFallback,
-  chapterLink: chapterData.link || null,
-  prevCap,
-  nextCap,
-  prevBookId,
-  nextBookId,
-  introducao: bookIndex.introducao || null,
-});
 ---
-<Base {title} {description} {canonical} lang={edition.idioma} {hreflang} {jsonLd} themeFab={false}>
-
-<div id="install-popup" class="install-popup" role="dialog" aria-live="polite" aria-label="Instalar aplicativo" hidden>
-  <div class="install-popup-content">
-    <p class="install-popup-text">Instale o app <strong>Biblia Traduzida</strong> para acessá-la mais rápido.</p>
-    <div class="install-popup-actions">
-      <button id="install-popup-install" class="install-popup-btn" type="button">Instalar</button>
-      <button id="install-popup-close" class="install-popup-btn install-popup-btn-secondary" type="button">Agora não</button>
-    </div>
-  </div>
-</div>
-
-<div id="page-layout">
-<div id="content-wrapper" class="chapter-page">
-
-<header id="topbar" class="chapter-topbar">
-  <details id="edition-picker" class="tool-menu edition-picker">
-    <summary title="Trocar de edição">
-      <span class="edition-caption">Edição</span>
-      <span class="edition-current"><span>{edition.edicao}</span><svg class="chev" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="6 9 12 15 18 9"/></svg></span>
-    </summary>
-    <div class="edition-options" role="group" aria-label="Edições">
-      {allEditions.map(e => (
-        <a class="edition-option"
-          href={e.hasBook ? `/${e.id}/${livro}/${capitulo}/` : e.startUrl}
-          aria-current={e.id === edition.id ? 'true' : undefined}
-          onclick={e.id === edition.id ? 'return false;' : `onEditionChange('${e.id}'); return false;`}>{e.edicao}</a>
-      ))}
-    </div>
-  </details>
-  <a href="/" class="icon-btn home-link" aria-label="Página inicial" title="Página inicial"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 10.5 12 3l9 7.5"/><path d="M5.5 9.5V21h13V9.5"/><path d="M9.5 21v-7h5v7"/></svg></a>
-  <button id="theme-toggle-btn" class="icon-btn" type="button" onclick="toggleDarkMode()" aria-pressed="false" aria-label="Alternar modo noturno" title="Ativar modo noturno"></button>
-</header>
-
-<nav id="nav" class="chapter-nav" aria-label="Navegação do capítulo">
-  <button type="button" class="book-switch" onclick="openBooks()" aria-haspopup="dialog" title="Escolher outro livro">
-    <span id="nav-book-title">{bookIndex.titulo}</span>
-    <svg class="chev" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="6 9 12 15 18 9"/></svg>
-  </button>
-  <div class="chapter-heading">
-    <details id="chapter-picker" class="tool-menu chapter-picker">
-      <summary title="Escolher outro capítulo">
-        <h1>Capítulo <span id="nav-ch-num">{capitulo}</span></h1>
-        <svg class="chev" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="6 9 12 15 18 9"/></svg>
-      </summary>
-      <div class="chapter-links" id="chapter-links">
-        {bookIndex.introducao && (
-          <a href="#" class="intro-link" onclick="openIntro(); return false;">Introdução</a>
-        )}
-        {bookIndex.capitulos.map(n => (
-          n === parseInt(capitulo)
-            ? <a class="current" aria-current="page" href={`/${edicao}/${livro}/${n}/`}>{n}</a>
-            : <a href={`/${edicao}/${livro}/${n}/`}>{n}</a>
-        ))}
-      </div>
-    </details>
-    <Fragment set:html={renderChapterTitleNote(chapterData, 'main')} />
-  </div>
-  {!isPdfFallback && summaryHtml && (
-    <div class="nav-summary">
-      <hr class="heading-rule" />
-      <div class="summary" set:html={summaryHtml} />
-    </div>
-  )}
-</nav>
-
-{!isPdfFallback && (canCompare || chapterData.link || hasPdf) && (
-  /* Ações do capítulo: linha discreta no computador, barra fixa no celular */
-  <div id="action-bar" role="toolbar" aria-label="Ações do capítulo">
-    {canCompare && (
-      <details id="compare-picker" class="tool-menu action-menu">
-        <summary class="action-btn compare-toggle-btn">Comparar<span class="compare-count" aria-label="edições em comparação"></span></summary>
-        <div class="compare-options" role="group" aria-label="Edições para comparação"></div>
-      </details>
-    )}
-    {chapterData.link && <button type="button" class="action-btn" onclick={`openPdfPanel('${chapterData.link}', 'Ver no Wikisource', 'link')`}><span class="long">Ver no </span>Wikisource</button>}
-    {hasPdf && <button type="button" class="action-btn" onclick={`openPdfPanel('${pdfOldUrl}', 'Ver PDF original', 'original')`}><span class="long">Ver </span>PDF original</button>}
-    {hasPdf && <button type="button" class="action-btn" onclick={`openPdfPanel('${pdfUrl}', 'Ver PDF 1950', 'recent')`}><span class="long">Ver </span>PDF 1950</button>}
-  </div>
-)}
-
-<div id="main-area" class="single">
-  <div id="col-primary" class="chapter-primary">
-    <div id="content">
-      {isPdfFallback ? (
-        /* ── PDF FALLBACK: capítulo sem transcrição ── */
-        <div class="chapter-header pdf-fallback-header">
-          <div class="summary">Texto deste capítulo ainda não foi transcrito. Exibindo o PDF do capítulo.</div>
-          <div class="inline-pdf-toolbar chapter-header-actions">
-            <button class:list={['ver-original-btn inline-pdf-toggle', { active: !isOriginal }]} data-pdf-type="recent"
-              onclick="switchInlinePdfFallback('recent')">Ver PDF 1950</button>
-            <button class:list={['ver-original-btn inline-pdf-toggle', { active: isOriginal }]} data-pdf-type="original"
-              onclick="switchInlinePdfFallback('original')">Ver PDF original</button>
-          </div>
-          <hr class="section-rule" />
-          {/* Desktop: iframe direto */}
-          <iframe
-            id="chapter-pdf-fallback-frame"
-            class="chapter-pdf-fallback-frame"
-            src={isOriginal ? pdfOldUrl : pdfUrl}
-            title={`PDF do capítulo ${capitulo}`}
-          ></iframe>
-          {/* Mobile: pdf.js (client.js troca automaticamente em telas pequenas) */}
-          <div class="pdfjs-mobile-toolbar" id="chapter-pdf-toolbar"
-            role="toolbar" aria-label="Controles de zoom do PDF" style="display:none">
-            <button class="pdfjs-tool-btn" onclick="pdfViewerZoomOut('inline')" title="Diminuir zoom">&#8722;</button>
-            <button class="pdfjs-tool-btn pdfjs-tool-btn-label" id="chapter-pdf-zoom-label"
-              onclick="pdfViewerZoomReset('inline')" title="Resetar zoom">100%</button>
-            <button class="pdfjs-tool-btn" onclick="pdfViewerZoomIn('inline')" title="Aumentar zoom">+</button>
-            <button class="pdfjs-tool-btn" onclick="pdfViewerFitWidth('inline')" title="Ajustar à largura">Ajustar</button>
-          </div>
-          <div class="pdfjs-canvas-wrap" style="display:none">
-            <div class="pdfjs-status" id="chapter-pdf-status"></div>
-            <div id="chapter-pdf-pages" class="pdfjs-pages" aria-label={`PDF do capítulo ${capitulo}`}></div>
-          </div>
-        </div>
-      ) : (
-        /* ── TEXTO NORMAL ── */
-        <>
-          <hr class="section-rule" />
-          <Fragment set:html={chapterHtml} />
-        </>
-      )}
-    </div>
-  </div>
-  <div id="col-compare">
-    <div id="col-compare-header"></div>
-    <div id="content-compare"></div>
-  </div>
-  <div id="compare-grid"></div>
-</div>
-
-<nav id="bottomnav" class="chapter-bottomnav" aria-label="Capítulo anterior e próximo">
-  <div class="pager">
-    {prevHref
-      ? <a id="bot-prev" class="pager-link pager-prev" href={prevHref}><small>Anterior</small><span>‹ {prevLabel}</span></a>
-      : <span id="bot-prev" class="pager-link pager-prev dimmed" aria-hidden="true"></span>
-    }
-    {nextHref
-      ? <a id="bot-next" class="pager-link pager-next" href={nextHref}><small>Próximo</small><span>{nextLabel} ›</span></a>
-      : <span id="bot-next" class="pager-link pager-next dimmed" aria-hidden="true"></span>
-    }
-  </div>
-  <p class="page-footer">
-    <a href="#" onclick="window.scrollTo(0,0);return false;">Voltar ao topo</a>
-    <span aria-hidden="true"> · </span>
-    <a href="/">Página inicial</a>
-    <span aria-hidden="true"> · </span>
-    <a href="mailto:gmoraizsilva@gmail.com">Reportar um problema</a>
-  </p>
-</nav>
-
-<div id="book-selector" onclick="closeBooksOverlay(event)">
-  <div id="book-panel">
-    <h2>
-      <button type="button" class="book-back" onclick="showBookList()" aria-label="Voltar aos livros" hidden>‹</button>
-      <span id="book-panel-title">Selecione um livro</span>
-      <button class="close-btn" onclick="closeBooks()" aria-label="Fechar">&#x2715;</button>
-    </h2>
-    <div id="book-list-content">
-      {Array.from(booksByTestamentAndGroup.entries()).map(([testamento, grupoMap]) => (
-        <div class="testament-section">
-          <div class="testament-title">{testamento}</div>
-          {Array.from(grupoMap.entries()).map(([grupo, books]) => (
-            <div class="book-group">
-              <div class="group-label">{grupo}</div>
-              {books.map(book => (
-                <a
-                  data-book-id={book.id}
-                  href={`/${edicao}/${book.id}/1/`}
-                  class={book.id === livro ? 'current-book' : undefined}
-                >{book.tituloIndice}</a>
-              ))}
-            </div>
-          ))}
-        </div>
-      ))}
-    </div>
-    <div id="book-chapters" hidden>
-      <div class="chapter-links book-chapter-grid" id="book-chapter-grid"></div>
-    </div>
-  </div>
-</div>
-
-<script id="book-chapters-data" type="application/json" set:html={JSON.stringify(chapters)}></script>
-
-<div id="intro-modal" onclick="closeIntroOverlay(event)">
-  <div id="intro-panel">
-    <button class="close-btn" onclick="closeIntro()">&#x2715;</button>
-    <div id="intro-content">
-      {bookIndex.introducao && <Fragment set:html={bookIndex.introducao} />}
-    </div>
-  </div>
-</div>
-
-<div id="pdf-modal" onclick="closePdfModalOverlay(event)">
-  <div id="pdf-modal-panel">
-    <div id="pdf-modal-header">
-      <span id="pdf-modal-title">&#128196; PDF</span>
-      <button id="pdf-modal-close" onclick="closePdfModal()" title="Fechar">&#x2715;</button>
-    </div>
-    <div class="pdfjs-mobile-toolbar" id="modal-pdf-toolbar" role="toolbar" aria-label="Controles de zoom do PDF">
-      <button class="pdfjs-tool-btn" onclick="pdfViewerZoomOut('modal')" title="Diminuir zoom">&#8722;</button>
-      <button class="pdfjs-tool-btn pdfjs-tool-btn-label" id="modal-pdf-zoom-label" onclick="pdfViewerZoomReset('modal')" title="Resetar zoom">100%</button>
-      <button class="pdfjs-tool-btn" onclick="pdfViewerZoomIn('modal')" title="Aumentar zoom">+</button>
-      <button class="pdfjs-tool-btn" onclick="pdfViewerFitWidth('modal')" title="Ajustar à largura">Ajustar</button>
-    </div>
-    <div class="pdfjs-canvas-wrap pdfjs-canvas-wrap-modal">
-      <div class="pdfjs-status" id="modal-pdf-status"></div>
-      <div id="modal-pdf-pages" class="pdfjs-pages" aria-label="Páginas do PDF"></div>
-    </div>
-  </div>
-</div>
-
-</div>
-<!-- fim #content-wrapper -->
-
-<div id="pdf-panel">
-  <div id="pdf-panel-header">
-    <span id="pdf-panel-title">&#128196; Original</span>
-    <button id="pdf-panel-close" onclick="closePdfPanel()" title="Fechar">&#x2715;</button>
-  </div>
-  <iframe id="pdf-frame" src="" title="Conteúdo original"></iframe>
-</div>
-
-</div>
-<!-- fim #page-layout -->
-
-<script id="page-data" type="application/json" set:html={pageDataJson}></script>
-
-</Base>
+<Chapter {...Astro.props} {bookDir} {chapterData} {title} {description} {canonical} {hreflang} {jsonLd} />
