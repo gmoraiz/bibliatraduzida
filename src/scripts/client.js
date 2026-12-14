@@ -950,7 +950,9 @@ function closeIntroOverlay(e) {
 // ── KEYBOARD SHORTCUTS ────────────────────────────────────────
 
 document.addEventListener('keydown', (e) => {
-  if (e.key === 'Escape') { closePdfPanel(); closePdfModal(); closeIntro(); closeBooks(); }
+  if (e.key === 'Escape' && !document.querySelector('#downloads[open]')) {
+    closePdfPanel(); closePdfModal(); closeIntro(); closeBooks();
+  }
 });
 
 // ── POPSTATE ──────────────────────────────────────────────────
@@ -1088,6 +1090,7 @@ function initSheetDrag(panel, close) {
   let drag = null;
   panel.addEventListener('touchstart', event => {
     if (!window.matchMedia('(max-width: 600px)').matches || panel.scrollTop > 0 || event.touches.length !== 1) return;
+    if (event.target.closest('[data-pending]')) return;
     drag = { startY: event.touches[0].clientY, distance: 0 };
   }, { passive: true });
   panel.addEventListener('touchmove', event => {
@@ -1134,6 +1137,8 @@ function runInit() {
   try {
     initSheetDrag(document.getElementById('book-panel'), closeBooks);
     initSheetDrag(document.getElementById('intro-panel'), closeIntro);
+    const downloads = document.getElementById('downloads');
+    initSheetDrag(downloads, () => downloads.close());
   } catch (_) {}
   try { initTheme(); } catch (_) {}
   try { initFabScrollBehavior(); } catch (_) {}

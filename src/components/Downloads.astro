@@ -1,0 +1,230 @@
+---
+import editions from '../../edicoes/index.json';
+---
+<div class="download-shortcut" lang="pt-BR">
+  <button class="icon-btn" id="download-toggle" type="button" aria-haspopup="dialog"
+    aria-controls="downloads" aria-label="Downloads para leitura sem internet" title="Leitura sem internet">
+    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+      stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+      <path d="M12 3v12m-5-5 5 5 5-5M4 15v4a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-4" />
+    </svg>
+  </button>
+  <div class="download-tip" hidden>
+    <button type="button" id="download-hint" aria-haspopup="dialog" aria-controls="downloads">
+      Baixe os livros para ler sem internet.
+    </button>
+    <button type="button" data-dismiss aria-label="Dispensar dica">✕</button>
+  </div>
+</div>
+
+<dialog id="downloads" aria-labelledby="download-title" lang="pt-BR">
+  <div class="download-sheet">
+    <div class="download-heading">
+      <h2 id="download-title">Leitura sem internet</h2>
+      <button type="button" class="icon-btn" data-close aria-label="Fechar downloads">✕</button>
+    </div>
+    <p role="status">Preparando a leitura sem internet…</p>
+    <div data-info hidden>
+      <p data-description></p>
+      <progress hidden aria-label="Livros atualizados neste aparelho"></progress>
+      <div class="download-editions">
+        {editions.filter(ed => ed.livros?.length).map(ed => (
+          <div>
+            <span>{ed.edicao}</span>
+            <span data-edition={ed.id}></span>
+          </div>
+        ))}
+      </div>
+      <details hidden>
+        <summary></summary>
+        <ul data-pending tabindex="0" aria-label="Livros pendentes"></ul>
+      </details>
+      <p class="download-media">Imagens e PDFs precisam de internet.</p>
+      <p data-offline hidden>Conecte-se à internet para baixar os textos.</p>
+    </div>
+    <button type="button" data-action hidden></button>
+    <button type="button" data-done hidden>Concluir</button>
+    <button type="button" data-remove hidden>Remover download</button>
+  </div>
+</dialog>
+
+<script>
+  import '../scripts/downloads.js';
+</script>
+
+<style>
+  .download-shortcut { position: relative; flex: none; display: flex; }
+  .download-shortcut .icon-btn { position: relative; }
+  .download-shortcut .pending::after {
+    content: '';
+    position: absolute;
+    top: 4px;
+    right: 4px;
+    width: 12px;
+    height: 12px;
+    background: #dc362f;
+    border: 2px solid var(--paper);
+    border-radius: 50%;
+  }
+  #download-toggle.downloading::after {
+    content: '';
+    position: absolute;
+    inset: 3px;
+    border-radius: 50%;
+    background: conic-gradient(var(--accent) var(--progress), var(--rule) 0);
+    mask: radial-gradient(closest-side, transparent calc(100% - 2px), black 100%);
+  }
+
+  .download-tip:not([hidden]) {
+    display: flex;
+    align-items: center;
+    position: absolute;
+    z-index: 100;
+    top: calc(100% + 8px);
+    right: -38px;
+    width: min(218px, 100vw - 32px);
+    background: var(--accent);
+    color: var(--paper);
+    border-radius: 10px;
+    box-shadow: 0 6px 16px rgb(31 27 22 / 14%);
+  }
+  .download-tip::before {
+    content: '';
+    position: absolute;
+    right: 52px;
+    top: -6px;
+    width: 12px;
+    height: 12px;
+    background: inherit;
+    transform: rotate(45deg);
+  }
+  .download-tip button {
+    border: 0;
+    background: none;
+    color: inherit;
+    cursor: pointer;
+    font: 400 14px/1.35 var(--font-text);
+    min-height: 40px;
+  }
+  .download-tip button:focus-visible { outline: 2px solid currentColor; outline-offset: -4px; }
+  #download-hint { padding: 7px 0 7px 14px; text-align: left; text-wrap: balance; }
+  [data-dismiss] { flex: none; width: 40px; }
+  /* No leitor, uma linha entre a barra e o nome do livro. */
+  :global(.chapter-topbar) .download-tip:not([hidden]) {
+    width: max-content;
+    max-width: calc(100vw - 24px);
+    top: calc(100% + 3px);
+    right: -36px;
+    border-radius: 8px;
+  }
+  :global(.chapter-topbar) .download-tip button { min-height: 30px; font-size: 13px; }
+  :global(.chapter-topbar) #download-hint { padding: 5px 0 5px 12px; }
+  :global(.chapter-topbar) [data-dismiss] { width: 34px; }
+  /* Na página inicial a dica cabe na própria barra, sem cobrir o título. */
+  @media (max-width: 899px), (min-width: 1080px) {
+    :global(.home-bar) .download-tip:not([hidden]) {
+      width: min(206px, 100vw - 108px);
+      right: calc(100% + 6px);
+      top: 50%;
+      transform: translateY(-50%);
+    }
+    :global(.home-bar) .download-tip::before { right: -5px; top: calc(50% - 6px); }
+  }
+
+  #downloads {
+    margin: auto;
+    padding: 0;
+    width: min(460px, 100%);
+    max-width: 100%;
+    max-height: 90vh;
+    max-height: 90dvh;
+    border: 1px solid var(--rule);
+    border-radius: 16px;
+    background: var(--surface);
+    color: var(--ink);
+    box-shadow: 0 10px 40px rgb(31 27 22 / 18%);
+    font: 400 15px/1.5 var(--font-text);
+    font-variant-numeric: lining-nums tabular-nums;
+    overscroll-behavior: contain;
+  }
+  #downloads::backdrop { background: rgba(23, 20, 17, .4); }
+  .download-sheet { padding: 0 24px 24px; }
+  .download-heading {
+    position: sticky;
+    top: 0;
+    z-index: 1;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background: var(--surface);
+    padding: 14px 0 8px;
+  }
+  .download-heading h2 { font-size: 21px; font-weight: 600; }
+  [data-close] { margin-right: -10px; font-size: 16px; color: var(--muted); }
+  [role=status] { color: var(--accent); font-weight: 600; }
+  [role=status]:empty { display: none; }
+  [data-description] { color: var(--ink-soft); }
+  progress { width: 100%; accent-color: var(--accent); height: 12px; margin-top: 8px; }
+  .download-editions { margin-top: 16px; border-top: 1px solid var(--rule); }
+  .download-editions > div:not([hidden]) {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 10px;
+    border-bottom: 1px solid var(--rule);
+    padding: 10px 0;
+  }
+  [data-edition] { color: var(--muted); font-size: 14px; white-space: nowrap; }
+  [data-edition].complete { color: var(--accent); }
+  summary { color: var(--accent); cursor: pointer; padding: 10px 0; }
+  [data-pending] {
+    max-height: min(24vh, 12rem);
+    overflow: auto;
+    overscroll-behavior: contain;
+    padding-left: 20px;
+    font-size: 14px;
+  }
+  .download-media { font-size: 14px; margin: 4px 0 16px; color: var(--muted); }
+  [data-offline] { margin-bottom: 12px; }
+  [data-action], [data-done], [data-remove] {
+    width: 100%;
+    min-height: 46px;
+    border: 0;
+    background: var(--accent);
+    color: var(--paper);
+    font: 600 16px var(--font-text);
+    border-radius: 9px;
+    cursor: pointer;
+  }
+  [data-action]:disabled { opacity: .6; cursor: default; }
+  [data-remove] { background: none; color: var(--muted); font-size: 14px; }
+  [data-remove]:hover { text-decoration: underline; }
+  @media (max-height: 650px) {
+    .download-editions { margin-top: 10px; }
+    .download-editions > div:not([hidden]) { padding: 6px 0; }
+    .download-media { margin-bottom: 10px; }
+  }
+  @media (max-width: 600px) {
+    #downloads {
+      width: 100%;
+      margin: auto 0 0;
+      border: 0;
+      border-radius: 18px 18px 0 0;
+    }
+    .download-sheet { padding: 0 20px calc(20px + env(safe-area-inset-bottom)); }
+    .download-heading { padding-top: 20px; }
+    .download-heading::before {
+      content: '';
+      position: absolute;
+      top: 9px;
+      left: calc(50% - 19px);
+      width: 38px;
+      height: 4px;
+      border-radius: 2px;
+      background: var(--rule-strong);
+    }
+  }
+  @media (max-width: 600px) and (prefers-reduced-motion: no-preference) {
+    #downloads[open] { animation: sheet-up .24s cubic-bezier(.2, .8, .3, 1); transition: transform .2s ease; }
+  }
+</style>

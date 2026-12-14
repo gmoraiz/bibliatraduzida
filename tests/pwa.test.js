@@ -1,5 +1,6 @@
 import 'fake-indexeddb/auto';
 import { inventory, readFiles, removeTexts, savePackage } from '../src/utils/offline-store.js';
+import { downloadSize, downloadState } from '../src/utils/downloads.js';
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import { webcrypto } from 'node:crypto';
@@ -143,13 +144,31 @@ test('o download preserva a última revisão completa e substitui apenas o livro
   const initial = await publish('um', offline, files);
   const list = await (await initial('/pwa-pacotes.json')).json();
   assert.equal(list.length, 3);
+  const summary = await (await initial('/pwa-pacotes.json?resumo')).json();
+  assert.deepEqual(summary, list.map(({ files, ...metadata }) => metadata));
+  const first = downloadState(summary, await inventory());
+  assert.equal(first.state, 'new');
+  assert.equal(first.total, 2);
+  assert.equal(first.editions.size, 2);
+  assert.equal(first.size, summary.reduce((sum, pack) => sum + pack.size, 0));
   const signal = new AbortController().signal;
   for (const pack of list) {
     assert.ok(Object.keys(pack.files).every(path => path.endsWith('.json')));
     await savePackage(pack, bytes(pack.url), null, signal);
+    if (pack.id === 'figueiredo/genesis') {
+      const partial = downloadState(summary, await inventory());
+      assert.equal(partial.state, 'paused');
+      assert.equal(partial.done, 1);
+      assert.equal(partial.editions.get('figueiredo').done, 1);
+      assert.equal(partial.editions.get('vulgata').done, 0);
+    }
   }
   const old = await inventory();
   assert.equal(old.size, 3);
+  assert.equal(downloadState(summary, old).state, 'complete');
+  const layout = await publish('nova-interface', offline, files);
+  const unchanged = await (await layout('/pwa-pacotes.json?resumo')).json();
+  assert.equal(downloadState(unchanged, old).state, 'complete');
   caches.open('biblia-traduzida-leituras').put(chapter, new Response('HTML anterior'));
   files[file] = JSON.stringify({ texto: 'revisado </script>' });
   const updated = await publish('dois', offline, files);
@@ -157,6 +176,12 @@ test('o download preserva a última revisão completa e substitui apenas o livro
   const pending = packs.filter(pack => old.get(pack.id).revision !== pack.revision);
   assert.deepEqual(pending.map(pack => pack.id), ['figueiredo/genesis']);
   const [pack] = pending;
+  const next = await (await updated('/pwa-pacotes.json?resumo')).json();
+  const update = downloadState(next, old);
+  assert.equal(update.state, 'update');
+  assert.equal(update.size, pack.size);
+  assert.equal(update.done, 1);
+  assert.match(downloadSize(update.size), /[1-9]\d* kB/);
   const previous = old.get(pack.id);
   const data = bytes(pack.url);
   await assert.rejects(savePackage(pack, data.subarray(1), previous, signal), /Pacote inválido/);
@@ -167,12 +192,14 @@ test('o download preserva a última revisão completa e substitui apenas o livro
   assert.equal((await (await updated(chapter)).json()).chapterData.texto, 'anterior');
   assert.equal((await (await updated(file)).json()).texto, 'anterior');
   await savePackage(pack, data, previous, signal);
+  assert.equal(downloadState(next, await inventory()).state, 'complete');
   const result = await (await updated(chapter + '?compare=vulgata&v=1')).text();
   assert.ok(!result.includes('</script>'));
   assert.deepEqual(JSON.parse(result).chapterData, JSON.parse(files[file]));
   assert.equal(await (await updated(json)).text(), '{}');
   await removeTexts();
   assert.equal((await inventory()).size, 0);
+  assert.equal(downloadState(next, await inventory()).state, 'new');
   assert.deepEqual(await readFiles([file, index, json]), [undefined, undefined, undefined]);
   assert.equal(await (await updated(chapter)).text(), 'HTML anterior');
 });

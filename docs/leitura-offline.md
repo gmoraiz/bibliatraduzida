@@ -25,10 +25,21 @@ só, não confirma que o capítulo esteja salvo.
 
 ## Baixar todos os textos
 
-Na página inicial, depois das edições, escolha **Baixar todos os textos**.
-Mantenha essa aba aberta enquanto baixa. O painel mostra o tamanho restante,
-o progresso e a lista dos livros pendentes. É possível pausar, fechar a aba
-e retomar depois. O navegador precisa oferecer IndexedDB e descompressão gzip
+Na página inicial ou em qualquer capítulo, toque na **seta de download**
+ao lado do botão de tema. O atalho **Leitura sem internet**, depois das
+edições na página inicial, abre o mesmo painel. No celular, arraste o painel
+para baixo para fechar.
+
+Quem ainda não baixou os livros vê a dica até duas vezes por navegador,
+em páginas ou visitas diferentes. A bolinha vermelha indica que há textos para baixar, um download
+pausado ou uma atualização disponível. Durante a transferência, um círculo
+mostra o progresso no próprio ícone. Quando todos os textos estão em dia,
+o ícone fica sem marca.
+
+Confira o tamanho por edição e escolha **Baixar tudo**. Você pode fechar
+o painel durante o download. Mantenha a página aberta até a conclusão.
+Se sair antes, abra o painel de novo para ver os livros pendentes e
+escolha **Retomar**. O navegador precisa oferecer IndexedDB e descompressão gzip
 por `DecompressionStream`. Quando disponível, a estimativa de espaço livre
 é consultada antes da transferência. Se faltar espaço, libere armazenamento
 no aparelho e retome o download.
@@ -38,9 +49,12 @@ edições foram conferidos e salvos. É possível abrir capítulos inéditos,
 introduções, notas e comparações. Imagens, PDFs e links externos precisam de
 internet. O leitor carrega o visualizador de PDF somente quando solicitado.
 
-Depois de uma publicação, escolha **Atualizar textos** para baixar apenas
-os pacotes que mudaram. Até a troca de cada livro, continua disponível a
-última revisão completa daquele livro. **Remover download** apaga o acervo
+Quando o serviço offline recebe uma nova publicação, o leitor compara
+as revisões dos livros com as cópias salvas. Uma mudança só na interface
+mantém os textos em dia. Se houver novos textos, escolha **Atualizar textos**
+para baixar apenas os pacotes que mudaram. Até a troca de cada livro,
+continua disponível a última revisão completa daquele livro.
+**Remover download** apaga o acervo
 do IndexedDB e preserva o histórico e as páginas salvas automaticamente.
 
 ### Tamanho estimado
@@ -64,7 +78,9 @@ e das estruturas de armazenamento.
   e um para o catálogo. Cada arquivo `.bin` contém um mapa de caminho para
   texto JSON original. A lista versionada em `/pacotes/` inclui endereço,
   tamanho comprimido, tamanho dos textos, capítulos e assinatura de cada pacote.
-  O serviço combina essa lista com o índice de revisões em `/pwa-pacotes.json`.
+  O cabeçalho consulta essa lista no cache local por `/pwa-pacotes.json?resumo`.
+  Para baixar, o serviço combina a lista com o índice de revisões de cada
+  capítulo em `/pwa-pacotes.json`.
 - `src/scripts/downloads.js` baixa o catálogo primeiro e depois até três livros
   por vez. `src/utils/offline-store.js` confere o pacote e os arquivos com os
   primeiros 96 bits do SHA-256. Grava os textos por caminho e a revisão do livro
@@ -80,7 +96,10 @@ e das estruturas de armazenamento.
 ### Como verificar
 
 1. Execute `node --test tests/*.test.js`, `npm run build` e `npm run preview`.
-   Use o endereço local do preview. Aguarde o painel de download aparecer.
+   Use o endereço local do preview. Em um perfil novo, confira a dica ao lado
+   do ícone de download. Dispense a dica e recarregue para vê-la pela segunda
+   vez. Dispense e recarregue de novo. Só a bolinha deve ficar.
+   Teste o painel na página inicial e pelo cabeçalho de um capítulo.
 2. Teste uma visita direta com comparação sem baixar o acervo. Abra a mesma
    passagem em outra aba sem rede e confira texto, estilos e comparação.
 3. Simule pouco espaço livre, depois restaure a cota. Inicie o download,

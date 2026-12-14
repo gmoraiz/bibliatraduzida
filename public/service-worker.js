@@ -149,6 +149,11 @@ async function serve(request, path) {
   if (path.startsWith('/_astro/')) {
     return await (await caches.open(READINGS)).match(path) || fetch(request);
   }
+  // O cabeçalho só compara as revisões dos livros. As assinaturas de cada
+  // capítulo são necessárias apenas ao iniciar ou retomar o download.
+  if (build.packagesUrl && path === '/pwa-pacotes.json' && new URL(request.url).searchParams.has('resumo')) {
+    return (await appCache()).match(build.packagesUrl);
+  }
 
   // O Astro serve o mesmo HTML para ?v= e ?compare=. O leitor aplica a seleção.
   const index = await getRevisions();

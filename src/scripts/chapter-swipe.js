@@ -34,7 +34,7 @@ async function fetchPreview(path) {
   const page = document.createElement('div');
   page.className = 'chapter-page';
   page.append(...source.querySelectorAll('#topbar, #nav, #col-primary, #bottomnav'));
-  page.querySelectorAll('.tool-menu > div, .fn-popup, .pdf-fallback-header > :not(.summary), script, iframe')
+  page.querySelectorAll('.tool-menu > div, .fn-popup, .pdf-fallback-header > :not(.summary), script, iframe, dialog, .download-tip')
     .forEach(node => node.remove());
   page.querySelectorAll('[id], [name]').forEach(node => {
     node.removeAttribute('id');
@@ -57,8 +57,11 @@ function showPreview(link, previous, pending) {
   document.body.append(layer);
   pending.then(page => {
     if (!page || !layer.isConnected) return;
-    const icon = page.querySelector('.icon-btn');
+    const icon = page.querySelector('.icon-btn[aria-pressed]');
     if (icon) icon.innerHTML = document.getElementById('theme-toggle-btn').innerHTML;
+    const download = page.querySelector('.download-shortcut button');
+    const current = document.getElementById('download-toggle');
+    if (download && current) download.classList.toggle('pending', current.classList.contains('pending'));
     label.replaceWith(page);
   });
 

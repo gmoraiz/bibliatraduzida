@@ -262,7 +262,7 @@ a { color: var(--accent); text-underline-offset: .15em; }
    (efeito de borda do Safari e dos apps da tela inicial). O cabeçalho
    desce um pouco para que "Edição" não fique sob esse desfoque. */
 @media (max-width: 600px) {
-  .chapter-topbar { padding-top: 14px; }
+  .chapter-topbar { padding: 14px 0 6px; gap: 4px; }
 }
 
 .edition-picker { position: static; min-width: 0; }
@@ -300,6 +300,10 @@ a { color: var(--accent); text-underline-offset: .15em; }
   white-space: nowrap;
 }
 .edition-current > span { overflow: hidden; text-overflow: ellipsis; }
+@media (max-width: 350px) {
+  .chapter-topbar { gap: 2px; }
+  .edition-current { font-size: 14px; gap: 4px; }
+}
 .edition-current .chev { color: var(--accent); }
 .edition-picker > summary:hover .edition-current,
 .edition-picker[open] .edition-current { color: var(--accent); }
@@ -375,6 +379,7 @@ a { color: var(--accent); text-underline-offset: .15em; }
   cursor: pointer;
 }
 .icon-btn:hover { background: var(--accent-soft); color: var(--accent); }
+body:has(#downloads[open]) { overflow: hidden; }
 
 /* Botão flutuante de modo noturno (páginas sem barra própria) */
 .theme-fab {
