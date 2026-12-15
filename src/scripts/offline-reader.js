@@ -33,7 +33,7 @@ export function populateReader(root, path) {
   script.textContent = JSON.stringify({
     edition, book, chapter, bookDir, bookTitulo: index.titulo, editions, chapterData,
     ...assets, isPdfFallback: false, chapterLink: chapterData.link || null,
-    prevCap, nextCap, prevBookId, nextBookId, introducao: index.introducao || null,
+    prevCap, nextCap, prevBookId, nextBookId,
   });
   if (root === document) {
     document.documentElement.lang = current.idioma || 'pt-BR';
@@ -48,6 +48,13 @@ export function populateReader(root, path) {
     find('.edition-options').append(option);
   }
   find('#nav-book-title').textContent = index.titulo;
+  if (navigator.onLine) {
+    const trail = document.createElement('p');
+    trail.className = 'page-footer edition-trail';
+    trail.append(link(`/${edition}/`, current.edicao), ' › ',
+      link(`/${edition}/${book}/`, 'Índice de ' + (index.tituloIndice || index.titulo)));
+    find('#bottomnav .page-footer').before(trail);
+  }
   find('#nav-ch-num').textContent = chapter;
   find('#book-chapters-data').textContent = JSON.stringify({ ...chapters, [book]: index.capitulos });
   for (const a of root.querySelectorAll('[data-book-id]')) {

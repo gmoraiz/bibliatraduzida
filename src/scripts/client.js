@@ -319,6 +319,14 @@ function showBookChapters(link) {
   if (!grid || !chapters || chapters.length < 2) return false;
   const target = new URL(link.href, window.location.href);
   const [editionId, bookId] = target.pathname.split('/').filter(Boolean);
+  let indexLink = document.getElementById('book-index-link');
+  if (!indexLink) {
+    indexLink = document.createElement('a');
+    indexLink.id = 'book-index-link';
+    indexLink.textContent = 'Ver índice do livro →';
+    grid.before(indexLink);
+  }
+  indexLink.href = `/${editionId}/${bookId}/`;
   const current = pageData.book === bookId && pageData.edition === editionId ? pageData.chapter : null;
   grid.replaceChildren(...chapters.map(n => {
     const a = document.createElement('a');
@@ -523,7 +531,7 @@ function setComparison(ids) {
   const url = new URL(window.location.href);
   updateUrl(url);
   window.history.replaceState(window.history.state, '', url.href);
-  const links = document.querySelectorAll('#nav a[href^="/"], #bottomnav a[href^="/"], #book-selector a[href^="/"]');
+  const links = document.querySelectorAll('#nav a[href^="/"], #bottomnav .pager a, #book-selector a[data-book-id]');
   for (const link of links) {
     const target = new URL(link.href);
     updateUrl(target);

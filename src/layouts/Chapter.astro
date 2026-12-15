@@ -1,6 +1,7 @@
 ---
 import Base from './Base.astro';
 import Downloads from '../components/Downloads.astro';
+import Breadcrumbs from '../components/Breadcrumbs.astro';
 import { getChapterAssets, renderChapterHtml, renderChapterSummary, renderChapterTitleNote } from '../utils/render.js';
 import { CANONICAL_BOOK_CATALOG } from '../data/catalog.js';
 import { chaptersByBook } from '../utils/books.js';
@@ -51,7 +52,6 @@ const pageDataJson = JSON.stringify({
   nextCap,
   prevBookId,
   nextBookId,
-  introducao: bookIndex.introducao || null,
 });
 ---
 <Base {title} {description} {canonical} lang={edition.idioma} {hreflang} {jsonLd} themeFab={false}>
@@ -187,8 +187,8 @@ const pageDataJson = JSON.stringify({
   <div id="compare-grid"></div>
 </div>
 
-<nav id="bottomnav" class="chapter-bottomnav" aria-label="Capítulo anterior e próximo">
-  <div class="pager">
+<div id="bottomnav" class="chapter-bottomnav">
+  <nav class="pager" aria-label="Capítulo anterior e próximo">
     {prevHref
       ? <a id="bot-prev" class="pager-link pager-prev" href={prevHref}><small>Anterior</small><span>‹ {prevLabel}</span></a>
       : <span id="bot-prev" class="pager-link pager-prev dimmed" aria-hidden="true"></span>
@@ -197,15 +197,15 @@ const pageDataJson = JSON.stringify({
       ? <a id="bot-next" class="pager-link pager-next" href={nextHref}><small>Próximo</small><span>{nextLabel} ›</span></a>
       : <span id="bot-next" class="pager-link pager-next dimmed" aria-hidden="true"></span>
     }
-  </div>
+  </nav>
+  {!offline && <Breadcrumbs />}
   <p class="page-footer">
     <a href="#" onclick="window.scrollTo(0,0);return false;">Voltar ao topo</a>
     <span aria-hidden="true"> · </span>
-    <a href="/">Página inicial</a>
-    <span aria-hidden="true"> · </span>
+    {offline && <><a href="/">Página inicial</a><span aria-hidden="true"> · </span></>}
     <a href="mailto:gmoraizsilva@gmail.com">Reportar um problema</a>
   </p>
-</nav>
+</div>
 
 <div id="book-selector" onclick="closeBooksOverlay(event)">
   <div id="book-panel">
