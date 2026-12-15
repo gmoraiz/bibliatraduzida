@@ -1,7 +1,10 @@
 ---
-import { readFileSync } from 'fs';
+import { existsSync, readFileSync } from 'node:fs';
 import Base from '../../../layouts/Base.astro';
-import { getEditionStartUrl } from '../../../utils/chapter.js';
+import IndexBar from '../../../components/IndexBar.astro';
+import { CANONICAL_BOOK_CATALOG } from '../../../data/catalog.js';
+import { indexEntry } from '../../../utils/book-index.js';
+import '../../../styles/indices.css';
 
 export async function getStaticPaths() {
   const editions = JSON.parse(readFileSync('edicoes/index.json', 'utf-8'));
@@ -18,43 +21,120 @@ export async function getStaticPaths() {
       }
       paths.push({
         params: { edicao: edition.id, livro: bookIndex.id },
-        props: { bookIndex, edition: { id: edition.id, edicao: edition.edicao, idioma: edition.idioma || 'pt-BR', startUrl: getEditionStartUrl(edition) } },
+        props: {
+          bookIndex,
+          edition: { id: edition.id, edicao: edition.edicao, idioma: edition.idioma || 'pt-BR' },
+          alternatives: editions
+            .filter(e => e.id !== edition.id && e.livros?.includes(`edicoes/${e.id}/${bookIndex.id}/index.json`))
+            .map(({ id, edicao }) => ({ id, edicao })),
+        },
       });
     }
   }
   return paths;
 }
 
-const { bookIndex, edition } = Astro.props;
+const { bookIndex, edition, alternatives } = Astro.props;
 const { edicao, livro } = Astro.params;
 
+const book = CANONICAL_BOOK_CATALOG.find(book => book.id === livro);
+const name = book?.tituloIndice || bookIndex.titulo;
 const title = `${bookIndex.titulo} — ${edition.edicao} | Bíblia Traduzida`;
 const description = `Capítulos de ${bookIndex.titulo} na tradução ${edition.edicao}. Bíblia Traduzida.`;
-const canonical = `https://bibliatraduzida.com/${edicao}/${livro}/`;
+const path = `/${edicao}/${livro}/`;
+const canonical = new URL(path, Astro.site).href;
+const directory = `edicoes${path}`;
+const intro = bookIndex.introducao;
+const firstLine = intro?.match(/^<p>([^<]+)<\/p>/)?.[1];
+const startsWithTitle = firstLine && firstLine === firstLine.toUpperCase();
+// Nas introduções longas, antecipa o acesso ao fac-símile indicado no fim do texto.
+// Alguns livros compartilham o mesmo PDF.
+const linkedPdf = intro?.match(/href="(\/edicoes\/[^"]+\/introducao\.pdf)"/)?.[1];
+const introPdf = linkedPdf || `/${directory}introducao.pdf`;
+const showPdf = intro && (!linkedPdf || intro.length > 4000) && existsSync(introPdf.slice(1));
+const entries = bookIndex.capitulos.map(n => {
+  const file = directory + n + '.json';
+  return indexEntry(n, existsSync(file) ? JSON.parse(readFileSync(file, 'utf8')) : {});
+});
+const hasSummaries = entries.some(entry => entry.summary || entry.section?.summary || entry.section?.title);
+const psalms = livro === 'salmos';
+const unit = psalms ? 'Salmo' : 'Capítulo';
+const single = entries.length === 1;
+const heading = single ? `${unit} único` : `${entries.length} ${unit.toLowerCase()}s`;
 ---
-<Base {title} {description} {canonical} lang={edition.idioma}>
-<div style="max-width:900px;margin:0 auto;padding:24px 16px;">
-  <nav style="font-size:14px;margin-bottom:16px;">
-    <a href="/">Início</a> &rsaquo;
-    <a href={edition.startUrl}>{edition.edicao}</a> &rsaquo;
-    <span>{bookIndex.titulo}</span>
-  </nav>
-  <h1 style="font-size:1.8rem;margin-bottom:8px;">{bookIndex.titulo}</h1>
-  <p style="color:#666;margin-bottom:24px;">{edition.edicao}</p>
-  {bookIndex.introducao && (
-    <details style="margin-bottom:24px;">
-      <summary style="cursor:pointer;font-weight:bold;">Introdução</summary>
-      <div style="margin-top:12px;line-height:1.7;"><Fragment set:html={bookIndex.introducao} /></div>
-    </details>
-  )}
-  <h2 style="font-size:1.1rem;margin-bottom:12px;">Capítulos</h2>
-  <div style="display:flex;flex-wrap:wrap;gap:8px;">
-    {bookIndex.capitulos.map(n => (
-      <a href={`/${edicao}/${livro}/${n}/`} style="display:inline-block;padding:6px 12px;background:#f7f2e8;border:1px solid #d9cebd;border-radius:4px;text-decoration:none;color:#333;font-size:15px;">{n}</a>
-    ))}
-  </div>
-  <div style="margin-top:32px;font-size:14px;">
-    <a href={`/${edicao}/${livro}/1/`}>Ler do capítulo 1 →</a>
-  </div>
-</div>
+<Base {title} {description} {canonical} lang={edition.idioma} themeFab={false}>
+  <main class="reading-index book-index" lang="pt-BR">
+    <IndexBar />
+    <header class="index-title">
+      <p class="rubric">{book?.grupo}</p>
+      <h1 lang={edition.idioma}>{bookIndex.titulo}</h1>
+    </header>
+    {intro && (
+      <details class="introduction" id="introducao">
+        <summary>Introdução</summary>
+        <div class="intro-links">
+          {showPdf && <a href={introPdf}>Fac-símile (PDF)</a>}
+          <a href="#capitulos">Ir ao índice ↓</a>
+        </div>
+        <div class:list={['intro-text', { 'intro-titled': startsWithTitle }]} lang={edition.idioma} set:html={intro} />
+        <div class="intro-links">
+          <a href="#introducao">Início da introdução ↑</a>
+          <button type="button" hidden>Recolher</button>
+        </div>
+      </details>
+    )}
+    <section id="capitulos" aria-labelledby="chapter-count" tabindex="-1">
+      <h2 id="chapter-count" class:list={{ 'visually-hidden': single }}>{heading}</h2>
+      {hasSummaries && !single && (
+        <div class="index-mode" role="group" aria-label="Exibir índice por">
+          <input class="visually-hidden" type="radio" id="sumarios" name="modo" checked />
+          <label for="sumarios">Sumários</label>
+          <input class="visually-hidden" type="radio" id="numeros" name="modo" />
+          <label for="numeros">Números</label>
+        </div>
+      )}
+      <ol class:list={['chapter-index', { 'three-digits': entries.some(({ n }) => n >= 100) }]} role="list">
+        {entries.map(({ n, summary, caps, section }) => (
+          <li>
+            {single
+              ? <a href={`${path}${n}/`}>Ler capítulo único →</a>
+              : <a href={`${path}${n}/`} aria-label={`${unit} ${n}`}>{n}</a>}
+            {(summary || section?.title || section?.summary) && (
+              <div lang={edition.idioma}>
+                <span class:list={{ caps }} set:html={summary} />
+                {(section?.title || section?.summary) && (
+                  <span class="extra-section">
+                    {section.title && (section.italic ? <em>{section.title}</em> : <strong>{section.title}</strong>)}
+                    <Fragment set:html={section.summary} />
+                  </span>
+                )}
+              </div>
+            )}
+          </li>
+        ))}
+      </ol>
+    </section>
+    {alternatives.length > 0 && (
+      <footer class="index-footer">
+        <h2>{name} em outras edições</h2>
+        <div class="index-links">
+          {alternatives.map(e => <a href={`/${e.id}/${livro}/`}>{e.edicao}</a>)}
+        </div>
+        {entries.length > 10 && <a class="back-top" href="#capitulos">Início do índice ↑</a>}
+      </footer>
+    )}
+  </main>
 </Base>
+
+<script>
+  const intro = document.querySelector<HTMLDetailsElement>('#introducao');
+  const close = intro?.querySelector('button');
+  if (intro && close) {
+    close.hidden = false;
+    close.addEventListener('click', () => {
+      intro.open = false;
+      intro.querySelector('summary')?.focus({ preventScroll: true });
+      intro.scrollIntoView();
+    });
+  }
+</script>
