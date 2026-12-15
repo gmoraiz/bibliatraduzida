@@ -1126,6 +1126,36 @@ a.pager-link:hover span { color: var(--accent); }
 }
 .page-footer a { color: var(--muted); }
 .page-footer a:hover { color: var(--accent); }
+.edition-trail + .page-footer { margin-top: 6px; }
+.trail {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 0 .65em;
+  font-size: 14px;
+  line-height: 1.45;
+  color: var(--muted);
+}
+.trail > * {
+  display: inline-block;
+  padding-block: 7px;
+  overflow-wrap: anywhere;
+}
+.trail a { color: var(--ink-soft); text-decoration: none; }
+.trail a:hover, .trail a:focus-visible { color: var(--accent); text-decoration: underline; }
+.trail > * + *::before {
+  content: "";
+  display: inline-block;
+  width: .36em;
+  height: .36em;
+  border: solid var(--muted);
+  border-width: 1px 1px 0 0;
+  transform: translateY(-.13em) rotate(45deg);
+  margin-right: .8em;
+}
+.chapter-bottomnav .trail { justify-content: center; margin-top: 18px; }
+.chapter-bottomnav .trail + .page-footer { margin-top: 2px; }
+#book-index-link { display: inline-block; padding: 6px 0 14px; }
 
 /* ── Loading / error states ── */
 .loading-msg {

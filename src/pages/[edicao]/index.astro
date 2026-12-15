@@ -1,0 +1,118 @@
+---
+import { readFileSync } from 'node:fs';
+import Base from '../../layouts/Base.astro';
+import IndexBar from '../../components/IndexBar.astro';
+import { CANONICAL_BOOK_CATALOG } from '../../data/catalog.js';
+import { chaptersByBook } from '../../utils/books.js';
+import { getEditionStartUrl } from '../../utils/chapter.js';
+import '../../styles/indices.css';
+
+export async function getStaticPaths() {
+  const editions = JSON.parse(readFileSync('edicoes/index.json', 'utf8'));
+  return editions.filter(e => e.livros?.length).map(edition => ({
+    params: { edicao: edition.id },
+    props: { edition },
+  }));
+}
+
+const { edition } = Astro.props;
+const details = {
+  figueiredo: {
+    title: 'Bíblia do Padre Figueiredo de 1950',
+    heading: 'Bíblia do Padre Figueiredo',
+    caption: 'Português · Edição de 1950',
+    description: 'Tradução da Vulgata por Antônio Pereira de Figueiredo, com as notas e os fac-símiles dos doze volumes da edição de 1950.',
+    source: 'Coleção de 1950 na Alexandria Católica',
+    url: 'https://alexandriacatolica.blogspot.com/2021/01/colecao-biblia-vulgata-pe-figueiredo.html',
+    compare: 'figueiredo-original',
+    label: 'a edição original',
+  },
+  'figueiredo-original': {
+    title: 'Bíblia do Padre Figueiredo original',
+    heading: 'Bíblia do Padre Figueiredo',
+    caption: 'Português · Edição original',
+    description: 'Tradução da Vulgata por Antônio Pereira de Figueiredo, com a grafia e as notas da edição original. Os fac-símiles acompanham cada capítulo.',
+    source: 'Volumes digitalizados da edição original',
+    url: 'https://drive.google.com/drive/folders/1mvO_FCFjprnPMe1lRw9zQQ5FbRCMVkFC',
+    compare: 'figueiredo',
+    label: 'a edição de 1950',
+  },
+  vulgata: {
+    title: 'Vulgata Clementina em latim',
+    heading: 'Vulgata Clementina',
+    caption: 'Latim',
+    description: 'Texto latino da Vulgata Clementina, fonte da tradução portuguesa do Padre Antônio Pereira de Figueiredo.',
+    source: 'Vulgata Clementina no Wikisource',
+    url: 'https://la.wikisource.org/wiki/Vulgata_Clementina',
+    compare: 'figueiredo',
+    label: 'Figueiredo 1950',
+  },
+  'douay-rheims': {
+    title: 'Bíblia Douay-Rheims em inglês',
+    heading: 'Bíblia Douay-Rheims',
+    caption: 'Inglês',
+    description: 'Tradução inglesa da Bíblia na revisão de Richard Challoner, com o texto e as notas do Wikisource.',
+    source: 'Douay-Rheims, Challoner, no Wikisource',
+    url: 'https://en.wikisource.org/wiki/Bible_(Douay-Rheims,_Challoner)',
+    compare: 'vulgata',
+    label: 'a Vulgata',
+  },
+}[edition.id];
+const chapters = chaptersByBook(edition.id);
+const books = CANONICAL_BOOK_CATALOG.filter(book => chapters[book.id]);
+const testaments = [...new Set(books.map(book => book.testamento))];
+const start = getEditionStartUrl(edition);
+---
+<Base title={`${details.title} | Bíblia Traduzida`} description={details.description} canonical={new URL(`/${edition.id}/`, Astro.site).href} themeFab={false}>
+  <main class="reading-index edition-index">
+    <IndexBar />
+    <header class="index-title">
+      <p class="rubric">{details.caption}</p>
+      <h1>{details.heading}</h1>
+      <p class="edition-description">{details.description}</p>
+      <div class="index-links">
+        <a class="start-reading" href={start}>Ler Gênesis 1 <span aria-hidden="true">→</span></a>
+        <a href={`${start}?compare=${details.compare}`}>Comparar com {details.label}</a>
+      </div>
+    </header>
+    <div class="edition-books">
+      {testaments.map((testament, i) => {
+        const section = books.filter(book => book.testamento === testament);
+        const other = i === 0 ? 1 : 0;
+        return (
+          <section id={`testamento-${i}`} tabindex="-1">
+            <div class="testament-heading">
+              <h2>{testament}</h2>
+              {testaments[other] && <a href={`#testamento-${other}`}>{testaments[other]} {i === 0 ? '↓' : '↑'}</a>}
+            </div>
+            {[...new Set(section.map(book => book.grupo))].map(group => (
+              <div class="book-group-index">
+                <h3>{group}</h3>
+                <ul role="list">
+                  {section.filter(book => book.grupo === group).map(book => {
+                    const count = chapters[book.id].length;
+                    const unit = book.id === 'salmos' ? 'salmos' : count === 1 ? 'capítulo' : 'capítulos';
+                    return (
+                      <li>
+                        <a href={`/${edition.id}/${book.id}/`} aria-label={`${book.tituloIndice}, ${count} ${unit}`}>
+                          <span>{book.tituloIndice}</span><small>{count}</small>
+                        </a>
+                      </li>
+                    );
+                  })}
+                </ul>
+              </div>
+            ))}
+          </section>
+        );
+      })}
+    </div>
+    <footer class="index-footer">
+      <h2>Fonte e citação</h2>
+      <p><a href={details.url}>{details.source}</a></p>
+      <p>Exemplo de citação</p>
+      <p>Gênesis 1,1. {edition.edicao}. <cite><a href={start}>Bíblia Traduzida</a></cite>.</p>
+      <a class="back-top" href="#testamento-0">Início do índice ↑</a>
+    </footer>
+  </main>
+</Base>

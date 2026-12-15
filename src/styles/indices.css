@@ -1,0 +1,325 @@
+/* O índice do livro segue a medida do leitor. O catálogo precisa de três colunas. */
+.reading-index {
+  --gutter: clamp(16px, 4vw, 40px);
+  max-width: calc(60rem + 2 * var(--gutter));
+  margin: auto;
+  padding: 6px var(--gutter) 64px;
+  font-size: 17px;
+  overflow-wrap: anywhere;
+}
+.book-index { max-width: calc(45rem + 2 * var(--gutter)); }
+.reading-index :is(a, button, summary):focus-visible,
+.index-mode input:focus-visible + label {
+  outline: 2px solid var(--accent);
+  outline-offset: 2px;
+}
+.reading-index a { text-decoration-thickness: 1px; text-decoration-color: var(--rule-strong); }
+.reading-index a:hover { text-decoration-color: currentColor; }
+.index-bar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  border-bottom: 1px solid var(--rule);
+  padding: 3px 0 7px;
+}
+.index-bar .icon-btn { margin-right: -10px; width: 44px; height: 44px; }
+.index-title {
+  text-align: center;
+  text-wrap: balance;
+  padding: clamp(26px, 4vw, 44px) 0 clamp(24px, 3vw, 34px);
+}
+.rubric, .book-group-index h3 {
+  color: var(--accent);
+  font-size: 13px;
+  letter-spacing: .12em;
+  text-transform: uppercase;
+  font-weight: 600;
+  line-height: 1.55;
+  font-variant-numeric: lining-nums;
+}
+.index-title h1 {
+  font-size: clamp(30px, 5.4vw, 48px);
+  line-height: 1.16;
+  font-weight: 400;
+  margin: 9px auto 0;
+}
+.edition-index h1 { hyphens: none; }
+.edition-description {
+  max-width: 36em;
+  font-style: italic;
+  color: var(--ink-soft);
+  font-size: clamp(17px, 2vw, 19px);
+  line-height: 1.55;
+  margin: 18px auto 0;
+}
+.index-links, .intro-links {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: center;
+  column-gap: 26px;
+  font-size: 16px;
+}
+.index-title .index-links { margin-top: 16px; }
+.index-links a, .back-top, .intro-links a, .intro-links button, .testament-heading a {
+  display: inline-block;
+  padding: 9px 0;
+  line-height: 1.55;
+}
+.index-title .index-links a:not(.start-reading) { color: var(--ink-soft); }
+.index-title .start-reading { font-weight: 600; text-decoration: none; }
+.start-reading span { margin-left: .25em; }
+.index-title .start-reading:hover { text-decoration: underline; }
+.index-footer {
+  text-align: center;
+  color: var(--ink-soft);
+  border-top: 1px solid var(--rule);
+  margin-top: 32px;
+  padding-top: 26px;
+  font-size: 16px;
+}
+.index-footer h2, #chapter-count {
+  color: var(--ink);
+  font-weight: 400;
+  font-size: 23px;
+  line-height: 1.35;
+  text-wrap: balance;
+}
+.index-footer :is(p, .index-links) { margin-top: 10px; }
+.index-footer p + p { margin-top: 20px; font-style: italic; }
+.index-footer p + p + p { margin-top: 2px; font-style: normal; }
+.back-top { margin-top: 18px; font-size: 15px; }
+
+/* Catálogo da edição. Os pontos conduzem à contagem dos capítulos. */
+.edition-books section { border-top: 1px solid var(--rule-strong); }
+.edition-books section + section { margin-top: 40px; }
+.testament-heading {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 0 10px;
+  padding: 17px 0 4px;
+}
+.testament-heading h2 {
+  font-size: clamp(23px, 3vw, 30px);
+  font-weight: 400;
+  line-height: 1.3;
+}
+.testament-heading a { font-size: 15px; font-style: italic; text-wrap: balance; }
+.book-group-index {
+  display: grid;
+  grid-template-columns: 19% 1fr;
+  gap: 4%;
+  margin-top: 20px;
+}
+.book-group-index h3 { padding-top: 12px; text-wrap: balance; }
+.book-group-index ul {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  column-gap: 5%;
+  list-style: none;
+}
+.book-group-index a {
+  display: flex;
+  align-items: baseline;
+  padding: 9px 0;
+  gap: 8px;
+  min-height: 44px;
+  line-height: 1.45;
+  color: var(--ink);
+  text-decoration: none;
+}
+.book-group-index a::before {
+  content: "";
+  flex: 1;
+  order: 1;
+  border-bottom: 1px dotted var(--rule-strong);
+}
+.book-group-index small {
+  order: 2;
+  flex: none;
+  white-space: nowrap;
+  font-size: 15px;
+  color: var(--muted);
+  font-variant-numeric: tabular-nums lining-nums;
+}
+.book-group-index a:is(:hover,:focus-visible) { color: var(--accent); }
+.book-group-index a:hover::before { border-color: currentColor; }
+
+/* Introdução no fluxo da página, com a marcação da própria edição. */
+.introduction { border-block: 1px solid var(--rule); scroll-margin-top: 1rem; }
+.introduction summary {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  cursor: pointer;
+  list-style: none;
+  padding: 12px 0;
+  font-size: 20px;
+  font-style: italic;
+  color: var(--accent);
+}
+.introduction summary::-webkit-details-marker { display: none; }
+.introduction summary::after {
+  content: "";
+  width: 9px;
+  height: 9px;
+  margin: 0 8px 4px;
+  border: solid currentColor;
+  border-width: 0 1.5px 1.5px 0;
+  transform: rotate(45deg);
+}
+.introduction[open] summary::after { transform: rotate(225deg); margin-bottom: -4px; }
+.intro-links { justify-content: space-between; margin-bottom: 14px; font-size: 15px; }
+.intro-links button {
+  border: none;
+  background: none;
+  font: inherit;
+  color: var(--accent);
+  cursor: pointer;
+  text-decoration: underline;
+  text-underline-offset: .15em;
+}
+.intro-text {
+  max-width: var(--measure);
+  font-size: clamp(17px, 2.3vw, 19px);
+  line-height: 1.75;
+  margin: 18px auto 28px;
+}
+.intro-text p + p { margin-top: .45em; text-indent: 1.5em; }
+.intro-text :is(h1,h2,h3,h4), .intro-text p:has(> strong:only-child), .intro-titled > p:first-child {
+  text-align: center;
+  text-indent: 0;
+  text-wrap: balance;
+  font-weight: 600;
+  font-size: 1.05em;
+  line-height: 1.5;
+  margin: 1.4em 0 .8em;
+}
+.intro-titled > p:first-child { font-size: .95em; letter-spacing: .05em; }
+.intro-titled > p:first-child + p { text-indent: 0; }
+.intro-text :is(h1,h2,h3,h4,p):first-child { margin-top: 0; }
+.intro-text :is(small, .footnote, p[id]) { font-size: .86em; color: var(--ink-soft); }
+.intro-text .footnote { display: block; margin-top: .5em; }
+.intro-text [id] { scroll-margin-top: 2rem; }
+.intro-text :target { background: var(--accent-soft); }
+.intro-text p:has(a[href$=".pdf"]) { text-indent: 0; margin-top: 1.4em; font-size: 16px; }
+
+/* Uma lista de links para os dois modos. Capítulos sem sumário ocupam
+   uma célula cada, inclusive entre dois trechos com sumários. */
+#capitulos {
+  display: flex;
+  align-items: baseline;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 8px 12px;
+  padding-top: 18px;
+}
+.index-title + #capitulos { border-top: 1px solid var(--rule); }
+#chapter-count { font-variant-numeric: lining-nums; }
+.index-mode { display: flex; gap: 16px; font-size: 15px; }
+.index-mode label { color: var(--muted); cursor: pointer; padding-block: 10px; }
+.index-mode input:checked + label, .index-mode label:hover {
+  color: var(--accent);
+  text-decoration: underline;
+  text-underline-offset: .42em;
+  text-decoration-thickness: 1px;
+}
+.chapter-index {
+  flex: 0 0 100%;
+  display: grid;
+  grid-template-columns: repeat(10, minmax(0, 1fr));
+  list-style: none;
+  font-size: clamp(16px, 2.3vw, 18px);
+  line-height: 1.6;
+}
+.chapter-index li { position: relative; }
+.chapter-index li > a {
+  display: block;
+  font-size: 21px;
+  font-variant-numeric: lining-nums tabular-nums;
+  text-align: center;
+  padding: 8px 0;
+  white-space: nowrap;
+  text-decoration: none;
+}
+.chapter-index li:hover, .chapter-index li:focus-within { background: var(--accent-soft); }
+.chapter-index li > a::after { content: ""; position: absolute; inset: 0; }
+.reading-index .chapter-index li > a:focus-visible { outline: none; }
+.chapter-index li > a:focus-visible::after { outline: 2px solid var(--accent); outline-offset: -2px; }
+.chapter-index li:has(> div):not(:only-child) {
+  grid-column: 1 / -1;
+  display: grid;
+  grid-template-columns: var(--number-width, 1.7em) minmax(0, 1fr);
+  align-items: baseline;
+  gap: 1.2em;
+  padding: 17px 8px 18px 0;
+  border-top: 1px solid var(--rule);
+}
+.chapter-index.three-digits { --number-width: 2.25em; }
+.chapter-index li:has(> div) > a { text-align: right; padding: 0; line-height: 1.35; }
+#capitulos:has(#numeros:checked) li { display: block; grid-column: auto; border: none; padding: 0; }
+#capitulos:has(#numeros:checked) li > div { display: none; }
+#capitulos:has(#numeros:checked) li > a { text-align: center; padding: 8px 0; line-height: 1.6; }
+.chapter-index li:only-child {
+  grid-column: 1 / -1;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+.chapter-index li:only-child > a {
+  font-size: 17px;
+  font-weight: 600;
+  text-align: center;
+  padding: 10px 0;
+}
+.chapter-index .caps { font-size: .86em; letter-spacing: .025em; }
+.extra-section { display: block; margin-top: .4em; }
+.extra-section :is(em,strong):first-child { margin-right: .5em; }
+.chapter-index :is(.fnref,.fn-direct,.fn-correction) { position: relative; }
+.chapter-index .fn-toggle { min-width: 24px; min-height: 24px; }
+
+/* Sem :has(), mantém as linhas legíveis e esconde o controle de modo. */
+@supports not selector(:has(*)) {
+  .index-mode { display: none; }
+  .chapter-index li:not(:only-child) { grid-column: 1 / -1; padding-block: 10px; }
+  .chapter-index li > a { text-align: left; }
+}
+
+@media (max-width: 940px) {
+  .book-group-index { display: block; margin-top: 12px; }
+  .book-group-index h3 { margin-bottom: 5px; }
+}
+@media (max-width: 710px) {
+  .book-group-index ul { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .book-group-index li:only-child { grid-column: 1 / -1; }
+  .chapter-index { grid-template-columns: repeat(8, minmax(0, 1fr)); }
+}
+@media (max-width: 540px) {
+  .index-bar .trail { font-size: 13px; gap: 0 .48em; }
+  .index-bar .trail > * + *::before { margin-right: .58em; }
+  .index-title .index-links { flex-direction: column; margin-top: 10px; }
+  .index-footer .index-links { flex-direction: column; }
+  .rubric, .book-group-index h3 { font-size: 12px; }
+  .book-group-index a { font-size: 16px; gap: 4px; }
+  .book-group-index small { font-size: 14px; }
+  .testament-heading { align-items: center; column-gap: 6px; }
+  .testament-heading h2 { font-size: clamp(18px, 5.6vw, 23px); }
+  .testament-heading a { text-align: right; line-height: 1.4; font-size: clamp(13px, 3.8vw, 15px); }
+  .index-mode { font-size: 14px; gap: 12px; }
+  #chapter-count { font-size: 20px; }
+  #capitulos { padding-top: 12px; }
+  .chapter-index { grid-template-columns: repeat(6, minmax(0, 1fr)); }
+  .chapter-index li:has(> div):not(:only-child) {
+    grid-template-columns: var(--number-width, 1.4em) minmax(0, 1fr);
+    gap: .9em;
+    padding: 14px 0;
+  }
+  .chapter-index li > a { font-size: 18px; }
+}
+@media (max-width: 370px) {
+  .edition-index h1 { font-size: 27px; }
+  .book-group-index ul { grid-template-columns: 1fr; }
+  .index-mode { gap: 10px; }
+  #chapter-count { font-size: 18px; }
+}

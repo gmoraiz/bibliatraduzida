@@ -1,0 +1,38 @@
+---
+import { CANONICAL_BOOK_CATALOG } from '../data/catalog.js';
+
+const { edicao, livro, capitulo } = Astro.params;
+const editionName = {
+  figueiredo: 'Figueiredo 1950',
+  'figueiredo-original': 'Figueiredo original',
+  vulgata: 'Vulgata',
+  'douay-rheims': 'Douay-Rheims',
+}[edicao];
+const trail = [
+  { name: 'Bíblia Traduzida', path: '/' },
+  { name: editionName, path: `/${edicao}/` },
+];
+if (livro) {
+  const name = CANONICAL_BOOK_CATALOG.find(book => book.id === livro)?.tituloIndice || livro;
+  trail.push({ name, path: `/${edicao}/${livro}/` });
+}
+if (capitulo) {
+  const unit = livro === 'salmos' ? 'Salmo' : 'Capítulo';
+  trail.push({ name: `${unit} ${capitulo}`, path: `/${edicao}/${livro}/${capitulo}/` });
+}
+
+// Os capítulos já têm dados estruturados próprios. Evita repetir a lista em milhares de páginas.
+const schema = !capitulo && {
+  '@context': 'https://schema.org',
+  '@type': 'BreadcrumbList',
+  itemListElement: trail.map(({ name, path }, i) => ({
+    '@type': 'ListItem', position: i + 1, name, item: new URL(path, Astro.site).href,
+  })),
+};
+---
+<nav class="trail" lang="pt-BR" aria-label="Caminho de navegação">
+  {trail.map(({ name, path }, i) => i === trail.length - 1
+    ? <span aria-current="page">{name}</span>
+    : <a href={path}>{name}</a>)}
+</nav>
+{schema && <script type="application/ld+json" set:html={JSON.stringify(schema)}></script>}

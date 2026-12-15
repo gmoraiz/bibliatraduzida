@@ -146,9 +146,9 @@ const homeDataJson = JSON.stringify({ bookTitleMap, editionNameMap });
       <h2>Edições disponíveis</h2>
       <div class="edition-cards">
         {editions.filter(ed => ed.livros?.length).map(ed => (
-          <a href={getEditionStartUrl(ed)} class="edition-card">
+          <a href={`/${ed.id}/`} data-start={getEditionStartUrl(ed)} class="edition-card">
             <strong>{ed.edicao}</strong>
-            <span>{ed.idioma?.startsWith('pt') ? 'Português' : ed.idioma === 'la' ? 'Latim' : 'English'}</span>
+            <span>{ed.idioma?.startsWith('pt') ? 'Português' : ed.idioma === 'la' ? 'Latim' : 'English'} →</span>
           </a>
         ))}
       </div>
@@ -406,6 +406,15 @@ const homeDataJson = JSON.stringify({ bookTitleMap, editionNameMap });
   (function () {
     const homeData = JSON.parse(document.getElementById('home-data').textContent);
     const historyKey = 'biblia:last-navigation';
+
+    // Os pacotes offline incluem os capítulos, mas não as páginas de apresentação.
+    for (const card of document.querySelectorAll('.edition-card[data-start]')) {
+      card.addEventListener('click', event => {
+        if (navigator.onLine || event.ctrlKey || event.metaKey || event.shiftKey || event.altKey) return;
+        event.preventDefault();
+        location.href = card.dataset.start;
+      });
+    }
 
     function getReadings() {
       try {
