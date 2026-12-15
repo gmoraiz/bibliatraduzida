@@ -153,9 +153,6 @@ const homeDataJson = JSON.stringify({ bookTitleMap, editionNameMap });
         ))}
       </div>
     </section>
-    <button type="button" class="download-link" aria-haspopup="dialog" aria-controls="downloads" hidden>
-      Leitura sem internet
-    </button>
     <div id="reading-end" aria-hidden="true"></div>
   </main>
 </div>
@@ -170,19 +167,6 @@ const homeDataJson = JSON.stringify({ bookTitleMap, editionNameMap });
   .home-header { text-align: center; padding: 8px 16px 28px; border-bottom: 1px solid var(--rule); margin-bottom: 28px; }
   .home-header h1 { margin-top: 4px; font-size: 2.1rem; font-weight: 600; color: var(--accent); letter-spacing: .14em; text-transform: uppercase; line-height: 1.15; }
   .home-subtitle { color: var(--ink-soft); font-size: 17px; font-style: italic; margin-top: 6px; }
-
-  .download-link {
-    margin: -12px auto 16px;
-    min-height: 44px;
-    border: 0;
-    background: none;
-    color: var(--accent);
-    font: 600 15px var(--font-text);
-    text-decoration: underline;
-    text-underline-offset: .2em;
-    cursor: pointer;
-  }
-  .download-link:not([hidden]) { display: block; }
 
   /* Edições disponíveis */
   .home-editions { padding: 0 16px; margin-bottom: 28px; }
@@ -280,7 +264,7 @@ const homeDataJson = JSON.stringify({ bookTitleMap, editionNameMap });
       margin: 0;
       padding: 10px 0 calc(12px + env(safe-area-inset-bottom));
     }
-    .home-continue h2 { margin-bottom: 7px; font-size: 16px; }
+    .home-continue h2 { margin-bottom: 7px; }
   }
 
   @media (max-width: 639px) and (prefers-reduced-motion: no-preference) {
