@@ -1,0 +1,216 @@
+import groovy.json.JsonOutput
+import groovy.json.JsonSlurper
+import javax.inject.Inject
+
+plugins {
+    id("com.android.application")
+    id("org.jetbrains.kotlin.plugin.compose")
+}
+
+val repository = rootProject.layout.projectDirectory.dir("../..")
+val chapterFile = repository.file("edicoes/figueiredo/genesis/1.json")
+
+abstract class PrepareReaderAssets : DefaultTask() {
+    @get:Internal abstract val editions: DirectoryProperty
+    @get:InputFile
+    @get:PathSensitive(PathSensitivity.RELATIVE)
+    abstract val labels: RegularFileProperty
+    @get:InputFiles
+    @get:PathSensitive(PathSensitivity.RELATIVE)
+    val jsonFiles: FileTree
+        get() = editions.asFileTree.matching { include("index.json", "*/*/*.json") }
+
+    @get:OutputDirectory abstract val outputDirectory: DirectoryProperty
+    @get:Inject abstract val fileOps: FileSystemOperations
+    private val inlineCall = Regex("""<sup data-nota="([\w-]+)">""")
+
+    // Apenas os cabeçalhos e os rodapés a que eles remetem. Não copiar versículos
+    // nem usar a epígrafe no lugar de um sumário ausente.
+    private fun summary(chapter: Map<*, *>, path: String): Map<String, Any> {
+        val keys = mutableSetOf<String>()
+        fun heading(section: Map<*, *>): MutableMap<String, Any> {
+            val fields = mutableMapOf<String, Any>()
+            for (name in listOf("sumario", "sumarioNota", "sumarioNotaSinal")) {
+                val value = section[name] as? String ?: continue
+                if (value.isNotEmpty()) fields[name] = value
+            }
+            (fields["sumarioNota"] as? String)?.let { keys.add(it) }
+            (fields["sumario"] as? String)?.let { text ->
+                for (call in inlineCall.findAll(text)) keys.add(call.groupValues[1])
+            }
+            return fields
+        }
+
+        val entry = heading(chapter)
+        (chapter["bis"] as? Map<*, *>)?.let { bis ->
+            val section = heading(bis)
+            bis["titulo"]?.let { section["titulo"] = it }
+            bis["tituloEmItalico"]?.let { section["tituloEmItalico"] = it }
+            if (section.isNotEmpty()) entry["bis"] = section
+        }
+        if (keys.isNotEmpty()) {
+            val notes = chapter["notas"] as? Map<*, *>
+            entry["notas"] = keys.associateWith { key ->
+                notes?.get(key) ?: error("Nota de sumário ausente em $path: $key")
+            }
+        }
+        return entry
+    }
+
+    @TaskAction
+    fun prepare() {
+        val selected = mutableSetOf<String>()
+        val parser = JsonSlurper()
+        fun read(path: String): Any {
+            check(selected.add(path)) { "Entrada repetida no acervo: $path" }
+            val file = editions.file(path).get().asFile
+            check(file.isFile) { "Arquivo ausente: $file" }
+            return try {
+                parser.parse(file, "UTF-8") ?: error("Conteúdo nulo")
+            } catch (e: Exception) {
+                throw GradleException("JSON inválido em $file", e)
+            }
+        }
+
+        val catalog = read("index.json") as List<*>
+        // Os nomes curtos da interface (p. ex., “1 João”) são comuns às quatro edições.
+        // Os títulos integrais, grupos, ordem e texto vêm exclusivamente de edicoes/.
+        val titles = Regex("""\bid:\s*'([^']+)',\s*tituloIndice:\s*'([^']+)'""")
+            .findAll(labels.get().asFile.readText()).associate { it.groupValues[1] to it.groupValues[2] }
+        val navigation = mutableListOf<Map<String, Any>>()
+        val indexes = mutableMapOf<String, String>()
+        val editionIds = mutableSetOf<String>()
+        check(catalog.isNotEmpty()) { "Catálogo vazio" }
+        for (entry in catalog) {
+            val edition = entry as Map<*, *>
+            val id = edition["id"] as String
+            check(id.matches(Regex("[a-z0-9-]+")) && editionIds.add(id)) { "Edição inválida ou repetida: $id" }
+            val books = edition["livros"] as List<*>
+            val bookList = mutableListOf<Map<*, *>>()
+            check(books.isNotEmpty()) { "Edição sem livros: $id" }
+            val indexPattern = Regex("edicoes/$id/([a-z0-9-]+)/index[.]json")
+            for (index in books) {
+                val bookId = indexPattern.matchEntire(index as String)?.groupValues?.get(1)
+                    ?: error("Caminho de livro inválido em $id: $index")
+                val book = read("$id/$bookId/index.json") as Map<*, *>
+                val numbers = book["capitulos"] as List<*>
+                check(book["id"] == bookId && numbers.isNotEmpty()) { "Índice incompatível ou vazio: $index" }
+                val fields = listOf("id", "titulo", "tituloIndice", "abreviacao", "grupo", "testamento", "capitulos")
+                bookList += book.filterKeys { it in fields } + mapOf(
+                    "nomeIndice" to (titles[bookId] ?: error("Livro sem nome no catálogo de navegação: $bookId")),
+                    "temIntroducao" to !(book["introducao"] as? String).isNullOrBlank(),
+                )
+                val summaries = mutableMapOf<String, Map<String, Any>>()
+                for (number in numbers) {
+                    check(number is Int && number > 0) { "Número inválido em $index: $number" }
+                    val path = "$id/$bookId/$number.json"
+                    val chapter = read(path) as Map<*, *>
+                    val verses = chapter["versiculos"] as? List<*>
+                    check(chapter["num"] == number && verses?.any {
+                        val verse = it as? Map<*, *> ?: return@any false
+                        verse["n"] is Int && !(verse["texto"] as? String).isNullOrBlank()
+                    } == true) { "Capítulo vazio ou com número incorreto: $path" }
+                    val entry = summary(chapter, path)
+                    if (entry.isNotEmpty()) summaries[number.toString()] = entry
+                }
+                indexes["sumarios/$id/$bookId.json"] = JsonOutput.toJson(summaries)
+            }
+            navigation += mapOf("id" to id, "edicao" to edition["edicao"] as String,
+                "idioma" to edition["idioma"] as String, "livros" to bookList)
+        }
+
+        // Sincronizar somente os caminhos referenciados, inclusive após remoções no catálogo.
+        fileOps.sync {
+            from(jsonFiles) {
+                into("edicoes")
+                exclude { !it.isDirectory && it.path !in selected }
+            }
+            into(outputDirectory)
+            includeEmptyDirs = false
+        }
+        // Na abertura, ler só o índice compacto em vez das 292 introduções.
+        outputDirectory.file("navegacao.json").get().asFile.writeText(JsonOutput.toJson(navigation))
+        for ((path, json) in indexes) {
+            val file = outputDirectory.file(path).get().asFile
+            file.parentFile.mkdirs()
+            file.writeText(json)
+        }
+    }
+}
+
+android {
+    namespace = "com.bibliatraduzida"
+    compileSdk = 37
+
+    defaultConfig {
+        applicationId = "com.bibliatraduzida"
+        minSdk = 23
+        targetSdk = 37
+        versionCode = 3
+        versionName = "0.2.2"
+        testInstrumentationRunner = "androidx.test.runner.AndroidJUnitRunner"
+    }
+
+    buildFeatures { compose = true }
+    compileOptions {
+        sourceCompatibility = JavaVersion.VERSION_17
+        targetCompatibility = JavaVersion.VERSION_17
+    }
+    testOptions.unitTests.isIncludeAndroidResources = true
+
+    buildTypes {
+        release {
+            isMinifyEnabled = true
+            isShrinkResources = true
+            proguardFiles(getDefaultProguardFile("proguard-android-optimize.txt"))
+        }
+    }
+}
+
+androidComponents.onVariants { variant ->
+    val name = variant.name.replaceFirstChar { it.uppercase() }
+    val task = tasks.register<PrepareReaderAssets>("prepare${name}ReaderAssets") {
+        editions.set(repository.dir("edicoes"))
+        labels.set(repository.file("src/data/catalog.js"))
+    }
+    variant.sources.assets?.addGeneratedSourceDirectory(task, PrepareReaderAssets::outputDirectory)
+    tasks.withType<Test>().matching { it.name == "test${name}UnitTest" }.configureEach {
+        val assets = task.flatMap { it.outputDirectory }
+        inputs.dir(assets)
+        systemProperty("reader.assets", assets.get().asFile.absolutePath)
+    }
+}
+
+tasks.withType<Test>().configureEach {
+    val theme = repository.file("shared/tema.json").asFile
+    inputs.file(theme)
+    systemProperty("shared.theme", theme.absolutePath)
+    inputs.files(repository.dir("edicoes").asFileTree.matching { include("index.json", "*/*/*.json") })
+    systemProperty("chapter.file", chapterFile.asFile.absolutePath)
+    systemProperty("robolectric.dependency.repo.url", "https://repo.maven.apache.org/maven2")
+    systemProperty("reader.screenshots", layout.buildDirectory.dir("screenshots").get().asFile.absolutePath)
+    maxHeapSize = "1536m"
+}
+
+dependencies {
+    val composeBom = platform("androidx.compose:compose-bom:2026.03.00")
+    implementation(composeBom)
+    implementation("androidx.activity:activity-compose:1.12.4")
+    implementation("androidx.lifecycle:lifecycle-runtime-compose:2.10.0")
+    implementation("androidx.lifecycle:lifecycle-viewmodel-ktx:2.10.0")
+    implementation("androidx.compose.foundation:foundation")
+    implementation("androidx.compose.material3:material3")
+    implementation("androidx.compose.ui:ui")
+    testImplementation("junit:junit:4.13.2")
+    testImplementation("org.json:json:20250517")
+    testImplementation(composeBom)
+    testImplementation("androidx.compose.ui:ui-test-junit4")
+    testImplementation("org.robolectric:robolectric:4.18.1")
+
+    androidTestImplementation(composeBom)
+    androidTestImplementation("androidx.compose.ui:ui-test-junit4")
+    // A versão transitiva do Compose Test usa InputManager.getInstance, ausente na API 37.
+    androidTestImplementation("androidx.test.espresso:espresso-core:3.7.0")
+    androidTestImplementation("androidx.test.ext:junit:1.3.0")
+    androidTestImplementation("androidx.test:runner:1.7.0")
+}

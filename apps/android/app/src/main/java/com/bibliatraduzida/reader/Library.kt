@@ -1,0 +1,174 @@
+package com.bibliatraduzida.reader
+
+import android.util.Log
+import androidx.activity.compose.BackHandler
+import androidx.compose.animation.AnimatedContent
+import androidx.compose.animation.core.tween
+import androidx.compose.animation.fadeIn
+import androidx.compose.animation.fadeOut
+import androidx.compose.animation.slideInHorizontally
+import androidx.compose.animation.slideOutHorizontally
+import androidx.compose.animation.togetherWith
+import androidx.compose.foundation.layout.Box
+import androidx.compose.foundation.layout.Column
+import androidx.compose.foundation.layout.WindowInsets
+import androidx.compose.foundation.layout.fillMaxSize
+import androidx.compose.foundation.layout.safeDrawing
+import androidx.compose.foundation.layout.windowInsetsPadding
+import androidx.compose.material3.CircularProgressIndicator
+import androidx.compose.material3.MaterialTheme
+import androidx.compose.material3.Surface
+import androidx.compose.material3.Text
+import androidx.compose.material3.TextButton
+import androidx.compose.runtime.Composable
+import androidx.compose.runtime.LaunchedEffect
+import androidx.compose.runtime.getValue
+import androidx.compose.runtime.key
+import androidx.compose.runtime.mutableIntStateOf
+import androidx.compose.runtime.mutableStateOf
+import androidx.compose.runtime.remember
+import androidx.compose.runtime.saveable.rememberSaveable
+import androidx.compose.runtime.saveable.rememberSaveableStateHolder
+import androidx.compose.runtime.setValue
+import androidx.compose.ui.Alignment
+import androidx.compose.ui.Modifier
+import androidx.compose.ui.res.stringResource
+import com.bibliatraduzida.R
+import kotlinx.coroutines.CancellationException
+
+// Apenas o caminho desta atividade. Uma virada de página nunca cria outra tela.
+internal sealed interface Screen {
+    data class Catalog(val edition: String) : Screen
+    data class Contents(val edition: String, val book: String, val expand: Boolean) : Screen
+    data object Reading : Screen
+}
+
+internal data class Visit(val id: Long, val screen: Screen)
+internal val reading = Visit(0L, Screen.Reading)
+
+@Composable
+internal fun Library(reader: ReaderViewModel, state: ReaderState, dark: Boolean) {
+    val path = reader.path
+    val holder = rememberSaveableStateHolder()
+    var showEditions by rememberSaveable { mutableStateOf(false) }
+    val editions = { showEditions = true }
+    fun replace(next: List<Visit>) {
+        for (visit in path) if (visit != reading && visit !in next) holder.removeState(visit.id)
+        reader.path = next
+    }
+    fun open(target: Screen) {
+        // Uma só instância de cada destino. Voltar de um índice aberto pelo leitor
+        // restaura a própria leitura, inclusive o deslocamento dentro do versículo.
+        val remaining = path.filterNot { it.screen == target }
+        replace(remaining + Visit(++reader.serial, target))
+    }
+    fun toReader() = replace(listOf(reading))
+    fun back() {
+        if (path.size > 1) replace(path.dropLast(1)) else toReader()
+    }
+    fun catalog(edition: String) {
+        val previous = path.indexOfFirst { it.screen == Screen.Catalog(edition) }
+        if (previous >= 0) replace(path.take(previous + 1)) else open(Screen.Catalog(edition))
+    }
+    fun contents(edition: String, book: String, expand: Boolean) = open(Screen.Contents(edition, book, expand))
+    fun read(location: Location, anchor: VerseAnchor? = null) {
+        holder.removeState(reading.id)
+        reader.navigate(location, anchor)
+        replace(path.filterNot { it == reading } + reading)
+    }
+
+    BackHandler(enabled = path.size > 1 || path.last() != reading, onBack = ::back)
+    Surface(color = MaterialTheme.colorScheme.background) {
+        Box(Modifier.fillMaxSize().windowInsetsPadding(WindowInsets.safeDrawing), contentAlignment = Alignment.Center) {
+            if (state.editions.isEmpty()) {
+                Loading(state.failed, reader::load)
+                return@Box
+            }
+            if (showEditions) {
+                EditionSheet(state.editions, { showEditions = false }) {
+                    showEditions = false
+                    catalog(it)
+                }
+            }
+            AnimatedContent(
+                targetState = path.last(),
+                transitionSpec = {
+                    val sign = if (targetState.id > initialState.id) 1 else -1
+                    (slideInHorizontally(tween(260)) { sign * it / 10 } + fadeIn(tween(210, 45)))
+                        .togetherWith(slideOutHorizontally(tween(185)) { -sign * it / 16 } + fadeOut(tween(130)))
+                },
+                label = "Navegação",
+            ) { visit ->
+                holder.SaveableStateProvider(visit.id) {
+                    val toggle = { reader.setDark(!dark) }
+                    when (val screen = visit.screen) {
+                        is Screen.Catalog -> {
+                            val edition = state.editions.first { it.id == screen.edition }
+                            val testament = edition.books.find { it.id == state.location.bookId }?.testament
+                                ?: edition.books.first().testament
+                            CatalogScreen(
+                                edition, testament, dark, toggle, ::toReader, ::back, editions,
+                                { book -> contents(edition.id, book.id, false) }, { read(it) },
+                            )
+                        }
+                        is Screen.Contents -> {
+                            val edition = state.editions.first { it.id == screen.edition }
+                            val book = edition.book(screen.book)
+                            LoadBookIndex(reader, edition, book) { index ->
+                                BookScreen(
+                                    state.editions, edition, book, index, screen.expand, dark, toggle,
+                                    ::toReader, ::back, editions, { catalog(edition.id) }, { contents(it, book.id, false) }, ::read,
+                                )
+                            }
+                        }
+                        Screen.Reading -> {
+                            val location = state.location
+                            val chapter = state.pages[location]
+                            if (chapter == null) Loading(state.failed, reader::load)
+                            else key(location.path) {
+                                val edition = state.editions.first { it.id == location.editionId }
+                                ChapterReader(
+                                    state, chapter, reader::navigate, reader::savePosition, reader::hintShown,
+                                    { book, expand -> contents(edition.id, book.id, expand) },
+                                ) {
+                                    LibraryMenu(dark, toggle, editions, edition = { catalog(edition.id) },
+                                        book = { contents(edition.id, location.bookId, false) })
+                                }
+                            }
+                        }
+                    }
+                }
+            }
+        }
+    }
+}
+
+@Composable
+private fun LoadBookIndex(reader: ReaderViewModel, edition: Edition, book: Book, content: @Composable (BookIndex) -> Unit) {
+    var attempt by remember { mutableIntStateOf(0) }
+    var index by remember { mutableStateOf<BookIndex?>(null) }
+    var failed by remember { mutableStateOf(false) }
+    LaunchedEffect(attempt) {
+        failed = false
+        try {
+            index = reader.bookIndex(edition.id, book.id)
+        } catch (cancelled: CancellationException) {
+            throw cancelled
+        } catch (failure: Exception) {
+            Log.e("Reader", "Falha ao abrir ${edition.id}/${book.id}", failure)
+            failed = true
+        }
+    }
+    val data = index
+    if (data != null) content(data) else Loading(failed) { attempt++ }
+}
+
+@Composable
+private fun Loading(failed: Boolean, retry: () -> Unit) {
+    Box(Modifier.fillMaxSize(), contentAlignment = Alignment.Center) {
+        if (failed) Column(horizontalAlignment = Alignment.CenterHorizontally) {
+            Text(stringResource(R.string.read_error), style = MaterialTheme.typography.bodyMedium)
+            TextButton(onClick = retry) { Text(stringResource(R.string.retry)) }
+        } else CircularProgressIndicator()
+    }
+}
