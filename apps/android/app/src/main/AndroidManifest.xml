@@ -6,6 +6,15 @@
         android:roundIcon="@mipmap/ic_launcher_round"
         android:label="@string/app_name"
         android:theme="@style/Theme.BibliaTraduzida">
+        <provider
+            android:name=".reader.PassageImageProvider"
+            android:authorities="${applicationId}.passages"
+            android:exported="false"
+            android:grantUriPermissions="true">
+            <meta-data
+                android:name="android.support.FILE_PROVIDER_PATHS"
+                android:resource="@xml/passage_image_paths" />
+        </provider>
         <activity
             android:name=".MainActivity"
             android:launchMode="singleTop"

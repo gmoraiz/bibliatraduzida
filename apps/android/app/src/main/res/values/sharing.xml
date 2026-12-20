@@ -1,3 +1,32 @@
 <resources>
+    <string name="share_chapter">Compartilhar capítulo</string>
+    <string name="share_selection">Compartilhar</string>
+    <string name="share_text">Texto</string>
+    <string name="share_picture">Imagem</string>
+    <string name="share_pdf">PDF</string>
+    <string name="share_pdf_send">Compartilhar PDF</string>
+    <string name="share_pdf_progress">Preparando PDF · %1$d de %2$d</string>
+    <string name="share_continue">A passagem continua no site</string>
+    <string name="share_continue_at">Continua no versículo %1$s</string>
+    <string name="share_continue_same">O versículo %1$s continua no site</string>
+    <string name="share_image_limit">%1$s. Para ler o capítulo completo, use o PDF.</string>
+    <string name="share_text_limit">%1$s. Para enviar o trecho completo, use Texto.</string>
+    <string name="share_link">Link</string>
+    <string name="share_add_link">Incluir link</string>
+    <string name="share_copy">Copiar</string>
     <string name="share_copied">Trecho copiado</string>
+    <string name="copy_reference">Copiar com referência</string>
+    <string name="share_close">Fechar compartilhamento</string>
+    <string name="share_less">Retirar último versículo</string>
+    <string name="share_more">Acrescentar próximo versículo</string>
+    <string name="share_page">%1$d de %2$d</string>
+    <string name="share_all_pages">Todas as páginas (%1$d)</string>
+    <string name="share_prev_image">Página anterior</string>
+    <string name="share_next_image">Próxima página</string>
+    <string name="share_progress">Gerando imagens · %1$d de %2$d</string>
+    <string name="share_error">Não foi possível preparar o compartilhamento.</string>
+    <plurals name="share_image_count">
+        <item quantity="one">Compartilhar imagem</item>
+        <item quantity="other">Compartilhar %1$d imagens</item>
+    </plurals>
 </resources>
