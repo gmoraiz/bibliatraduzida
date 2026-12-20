@@ -1,0 +1,29 @@
+{
+  "font": "Literata",
+  "light": {
+    "paper": "#fbf9f5",
+    "surface": "#ffffff",
+    "ink": "#1f1b16",
+    "ink-soft": "#3b342c",
+    "muted": "#6f655a",
+    "rule": "#e6dfd3",
+    "rule-strong": "#cdc2b2",
+    "accent": "#9a2f1f",
+    "accent-soft": "#f5e9e3",
+    "verse-marked": "#fff2a8",
+    "correction": "#a12828"
+  },
+  "dark": {
+    "paper": "#171411",
+    "surface": "#211d18",
+    "ink": "#ebe3d6",
+    "ink-soft": "#d6ccbd",
+    "muted": "#a39887",
+    "rule": "#352e27",
+    "rule-strong": "#52483c",
+    "accent": "#e39a83",
+    "accent-soft": "#3a2620",
+    "verse-marked": "#51462a",
+    "correction": "#ffa09a"
+  }
+}

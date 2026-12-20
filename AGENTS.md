@@ -1,3 +1,11 @@
+# Interface web e Android
+
+O site usa Astro e o [app planejado](docs/plano-android.md) usa Kotlin e Jetpack Compose. Para mudanças que afetem telas, texto renderizado, gestos, navegação ou estados visíveis de qualquer uma das plataformas, siga o [roteiro de comparação](docs/android/paridade.md).
+
+- Localize o fluxo no [inventário](docs/android/recursos.md) e confira o mesmo conteúdo e estado nas duas interfaces disponíveis. Compare antes e depois na plataforma alterada. No relato ou PR, inclua os cenários, a evidência e as diferenças intencionais com sua justificativa.
+- Preserve Literata e as cores dos dois temas em [shared/tema.json](shared/tema.json). O layout pode variar para favorecer a leitura, os controles e a acessibilidade nativos. Ao mudar um comportamento de referência, atualize o inventário e o cenário correspondente.
+- Se uma tela ainda não existir ou uma verificação não puder ser executada, identifique a pendência e confira a parte disponível. Não declare paridade sem conferir. Alterações exclusivamente editoriais continuam seguindo as regras abaixo.
+
 # Edição e revisão do texto bíblico
 
 Para pedidos de **revisão**, **separação de capítulos**, **OCR**, **busca no Wikisource** ou **backlog**, siga a [skill editorial do projeto](.agents/skills/biblia/SKILL.md), inclusive quando o usuário escrever só o verbo, o livro e os capítulos.
