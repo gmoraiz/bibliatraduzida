@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" role="img" aria-labelledby="title">
+  <title id="title">Pe. Figueiredo e a Bíblia aberta</title>
+  <path fill="#000000" fill-rule="evenodd" d="
+    M52 151Q60 146 65 137Q49 133 58 114C43 77 44 12 124 12
+    C168 12 195 34 195 82Q195 89 199 94Q203 101 194 109
+    L188 131.4Q186 146 174 155Q146 161 128 174Q92 153 52 151Z
+    M88 115C90 137 119 150 146 146Q161 144 165 131L161 123L171 113
+    L161 83Q158 74 173 66C171 46 156 33 138 33
+    C107 34 90 56 87 81Q60 71 68 95Q71 109 88 115Z
+    M18 168Q81 166 119 193V244Q77 220 18 221Z
+    M238 168Q175 166 137 193V244Q179 220 238 221Z"/>
+</svg>
