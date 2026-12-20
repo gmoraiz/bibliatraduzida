@@ -1,0 +1,13 @@
+<resources>
+    <string name="open_correction">Ver trecho danificado %1$s</string>
+    <string name="correction_occurrence">%1$s, ocorrência %2$d de %3$d</string>
+    <string name="editorial_suggestion">Sugestão editorial</string>
+    <string name="erased_passage">Trecho apagado</string>
+    <string name="back_to_note">Voltar à nota</string>
+    <string name="show_photo">Ver fotografia</string>
+    <string name="photo_request">Carregar fotografia pela internet</string>
+    <string name="photo_loading">Carregando fotografia…</string>
+    <string name="photo_unavailable">Não foi possível carregar a fotografia. Verifique a conexão e tente novamente.</string>
+    <string name="open_page">Ver página no PDF</string>
+    <string name="open_photo">Abrir imagem em tamanho integral</string>
+</resources>

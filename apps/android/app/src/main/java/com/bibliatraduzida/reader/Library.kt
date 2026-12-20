@@ -74,7 +74,7 @@ internal fun Library(reader: ReaderViewModel, state: ReaderState, dark: Boolean)
     fun contents(edition: String, book: String, expand: Boolean) = open(Screen.Contents(edition, book, expand))
     fun read(location: Location, anchor: VerseAnchor? = null) {
         holder.removeState(reading.id)
-        reader.navigate(location, anchor)
+        reader.navigate(location, anchor, highlight = anchor != null)
         replace(path.filterNot { it == reading } + reading)
     }
 
@@ -131,7 +131,7 @@ internal fun Library(reader: ReaderViewModel, state: ReaderState, dark: Boolean)
                                     val edition = state.editions.first { it.id == location.editionId }
                                     ChapterReader(
                                         state, chapter, constraints.maxWidth, constraints.maxHeight,
-                                        reader::navigate, reader::saved, reader::savePosition, reader::hintShown,
+                                        reader::navigate, reader::saved, reader::savePosition, reader::hintShown, reader::clearMark,
                                         { book, expand -> contents(edition.id, book.id, expand) },
                                     ) {
                                         LibraryMenu(dark, toggle, editions, edition = { catalog(edition.id) },

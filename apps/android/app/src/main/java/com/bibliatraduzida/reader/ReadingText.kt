@@ -71,7 +71,7 @@ internal fun ReadingText(
                     continue
                 }
                 val link = LinkAnnotation.Clickable(
-                    tag = call.key,
+                    tag = call.target,
                     styles = TextLinkStyles(
                         // A chamada editorial explícita segue a linha de base (fn-inline na web).
                         style = SpanStyle(
@@ -81,7 +81,7 @@ internal fun ReadingText(
                         focusedStyle = SpanStyle(textDecoration = TextDecoration.Underline),
                         pressedStyle = SpanStyle(background = colors.primaryContainer),
                     ),
-                ) { showNote(call.key) }
+                ) { showNote(call.target) }
                 addLink(link, call.start, call.end)
             }
         }
@@ -90,11 +90,27 @@ internal fun ReadingText(
         Text(text, style = style, modifier = modifier, onTextLayout = { lines?.text = it })
         return
     }
-    val actions = value.calls.map { call ->
-        val sign = value.text.substring(call.start, call.end)
-        CustomAccessibilityAction(stringResource(if (introduction) R.string.follow_link else R.string.open_note, sign)) {
-            showNote(call.key)
-            true
+    val action = stringResource(if (introduction) R.string.follow_link else R.string.open_note)
+    val correction = stringResource(R.string.open_correction)
+    val occurrence = stringResource(R.string.correction_occurrence)
+    val actions = remember(value, action, correction, occurrence, showNote, introduction) {
+        // Uma mesma nota pode apontar para duas lacunas com o mesmo sinal (Dn 13,17).
+        val markers = if (!introduction && value.calls.size > 1 && value.calls.any { it.correction }) {
+            value.calls.filter { it.correction }.map { value.text.substring(it.start, it.end) }
+        } else emptyList()
+        var index = 0
+        value.calls.map { call ->
+            val sign = value.text.substring(call.start, call.end)
+            val label = if (call.correction && !introduction) {
+                val total = markers.count { it == sign }
+                val n = index++
+                val marker = if (total > 1) occurrence.format(sign, markers.take(n + 1).count { it == sign }, total) else sign
+                correction.format(marker)
+            } else action.format(sign)
+            CustomAccessibilityAction(label) {
+                showNote(call.target)
+                true
+            }
         }
     }
     val targets = if (!introduction) remember(value) { NoteTargets() } else null
@@ -148,7 +164,7 @@ private fun Modifier.noteTaps(value: RichText, targets: NoteTargets, open: (Stri
                     (change.position - down.position).getDistance() > viewConfiguration.touchSlop) break
                 if (!change.pressed) {
                     change.consume()
-                    open(call.key)
+                    open(call.target)
                     break
                 }
             }

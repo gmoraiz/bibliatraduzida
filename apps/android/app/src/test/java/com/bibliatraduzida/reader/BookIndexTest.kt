@@ -100,6 +100,15 @@ class BookIndexTest {
         assertEquals(IndexEntry(21), read("vulgata/genesis").entries.single { it.number == 21 })
         val corrected = read("figueiredo-original/romanos").entries.single { it.number == 6 }
         assertTrue(corrected.summary.calls.any { it.key == "ed6sum" && it.correction })
+        val chapter = parseChapter(File(editions, "figueiredo-original/romanos/6.json").readText())
+        assertEquals(chapter.summary, corrected.summary)
+        assertEquals(10, corrected.summary.calls.size)
+        for ((i, call) in corrected.summary.calls.withIndex()) {
+            val note = requireNotNull(corrected.notes.resolveNote(call.target))
+            assertEquals(i, note.initialCorrection)
+            assertEquals(corrected.summary.text.substring(call.start, call.end), note.corrections[i].marker)
+            assertEquals(chapter.notes.resolveNote(call.target), note)
+        }
         val leviticus = read("figueiredo/levitico").entries.single { it.number == 4 }
         assertEquals("fn4_1", leviticus.summary.calls.single().key)
         assertEquals("(1)", leviticus.summary.text.substring(leviticus.summary.superscript.single()))

@@ -20,9 +20,8 @@ data class Verse(
     val printedNumber: String = if (number == 0) "" else number.toString(),
     val heading: RichText = RichText(""),
     val margin: RichText = RichText(""),
+    val section: String = "",
 )
-
-data class Note(val label: RichText, val text: RichText)
 
 data class RichText(
     val text: String,
@@ -33,16 +32,28 @@ data class RichText(
 )
 
 /** Posições no texto visível, em UTF-16, com fim exclusivo como em AnnotatedString. */
-data class NoteCall(val key: String, val start: Int, val end: Int, val correction: Boolean = false)
+data class NoteCall(
+    val key: String,
+    val start: Int,
+    val end: Int,
+    val correctionIndex: Int? = null,
+    val synthetic: Boolean = false,
+) {
+    val correction: Boolean get() = correctionIndex != null || key.endsWith(".png")
+
+    // A chave da nota é estável. Os colchetes de uma mesma nota levam a detalhes distintos.
+    val target: String get() = when {
+        correctionIndex == null -> key
+        key.isEmpty() -> correctionIndex.toString()
+        else -> "$key:$correctionIndex"
+    }
+}
 
 fun parseChapter(json: String): Chapter = ChapterParser(JSONObject(json)).parse()
 
 internal class ChapterParser(private val source: JSONObject) {
     private val entries = source.optJSONObject("notas") ?: JSONObject()
-    private val notes = entries.keys().asSequence().associateWith { key ->
-        val note = entries.getJSONObject(key)
-        Note(parseText(note.getString("rotulo")), parseText(note.getString("texto")))
-    }
+    private val notes = entries.keys().asSequence().associateWith { key -> parseNote(entries.getJSONObject(key)) }
     private val numbered = mutableMapOf<String, Int>()
 
     // O índice recebe somente os cabeçalhos, com o mesmo tratamento das chamadas
@@ -68,6 +79,8 @@ internal class ChapterParser(private val source: JSONObject) {
             // Como em readingVerses, a segunda seção continua a numeração lógica da primeira.
             val offset = verses.lastOrNull()?.number ?: 0
             val headings = mutableListOf<String>()
+            val sectionName = if (section === source) "" else
+                parseText(section.optString("titulo")).text.ifEmpty { "segunda parte" }
             if (section !== source) {
                 sectionTitle(section).takeIf { it.isNotEmpty() }?.let { headings += it }
                 summary(section).takeIf { it.isNotEmpty() }?.let { headings += it }
@@ -92,13 +105,18 @@ internal class ChapterParser(private val source: JSONObject) {
                         val printed = item.opt("numeroImpresso")?.toString() ?: original.toString()
                         val occurrence = (occurrences[number] ?: 0) + 1
                         occurrences[number] = occurrence
-                        val editorial = item.optString("notaEditorial")
-                        val text = passage(withEndnotes(item), editorial)
+                        val margin = item.optString("margem")
+                        // O texto e a anotação marginal consomem a mesma fila de correções.
+                        val remaining = if ('[' in margin) mutableListOf<CorrectionTarget>() else null
+                        val endnotes = endnotes(item)
+                        val text = passage(item.getString("texto"), item.optString("notaEditorial"),
+                            margin, remaining, endnotes)
                         verses += Verse(
                             number, text, occurrence,
                             printedNumber = if (original == 0) "" else printed,
                             heading = if (headings.isEmpty()) emptyText else passage(headings.joinToString("\n")),
-                            margin = passage(item.optString("margem"), editorial, text.calls),
+                            margin = if (margin.isEmpty()) emptyText else parseText(margin, notes.keys, remaining),
+                            section = sectionName,
                         )
                         headings.clear()
                     }
@@ -131,11 +149,10 @@ internal class ChapterParser(private val source: JSONObject) {
         return text + "<sup>" + call(key, sign) + "</sup>"
     }
 
-    private fun withEndnotes(item: JSONObject): String {
+    private fun endnotes(item: JSONObject): Map<String, Int> {
+        if (!item.has("nota") && !item.has("notas")) return emptyMap()
         val raw = item.getString("texto")
-        if (!item.has("nota") && !item.has("notas")) return raw
-        return buildString {
-            append(raw)
+        return buildMap {
             for (field in listOf("nota", "notas")) {
                 val values = when (val value = item.opt(field)) {
                     is JSONArray -> List(value.length()) { value.getString(it) }
@@ -145,38 +162,69 @@ internal class ChapterParser(private val source: JSONObject) {
                 for (key in values.flatMap { it.split(',') }.map { it.trim() }) {
                     if (key.isEmpty()) continue
                     val n = numbered.getOrPut(key) { numbered.size + 1 }
-                    if ("""<sup data-nota="$key">""" !in this) append("<sup>" + call(key, "[$n]") + "</sup>")
+                    if ("""<sup data-nota="$key">""" !in raw) {
+                        require(key in notes) { "Nota ausente: $key" }
+                        put(key, n)
+                    }
                 }
             }
         }
     }
 
-    // A chamada editorial pode estar no próprio trecho entre colchetes, inclusive à margem.
-    private fun passage(raw: String, direct: String = "", previous: List<NoteCall> = emptyList()): RichText {
-        if (raw.isEmpty()) return emptyText
-        if ('[' !in raw) return parseText(raw, notes.keys)
-        val targets = mutableListOf<Pair<String, String>>()
-        fun collect(key: String): Boolean {
-            val items = entries.optJSONObject(key)?.optJSONArray("correcoes") ?: return false
-            val markers = List(items.length()) { index ->
-                val suggestion = items.getJSONObject(index).optString("sugestao").ifEmpty { "trecho apagado" }
-                "[$suggestion]"
-            }
-            for (marker in markers) targets += marker to key
-            return markers.isNotEmpty() && markers.all { it in raw }
+    private fun passage(
+        raw: String,
+        direct: String = "",
+        margin: String = "",
+        remaining: MutableList<CorrectionTarget>? = null,
+        endnotes: Map<String, Int> = emptyMap(),
+    ): RichText {
+        if (raw.isEmpty() && endnotes.isEmpty()) return emptyText
+        if ('[' !in raw && remaining == null) return parseText(raw, notes.keys).withEndnotes(endnotes)
+        val targets = remaining ?: mutableListOf()
+        fun collect(key: String): List<Correction> {
+            val items = notes[key]?.corrections.orEmpty()
+            items.forEachIndexed { i, entry -> targets += CorrectionTarget(key, i, entry.marker) }
+            return items
         }
         if (direct.isNotEmpty()) collect(direct)
-        previous.forEach { collect(it.key) }
         val clean = inlineCall.replace(raw) { match ->
             val (key, sign) = match.destructured
-            if (collect(key) && (sign == "[ed.]" || sign == "(ed.)")) "" else match.value
+            val items = collect(key)
+            // Ocultar a chamada editorial antiga só se cada ocorrência tiver seu próprio trecho.
+            if (items.isNotEmpty() && (sign == "[ed.]" || sign == "(ed.)")) {
+                var available = inlineCall.replace(raw, "") + margin
+                for (entry in items) {
+                    if (entry.marker !in available) return@replace match.value
+                    available = available.replaceFirst(entry.marker, "")
+                }
+                ""
+            } else match.value
         }
-        return parseText(clean, notes.keys, targets)
+        for (key in endnotes.keys) collect(key)
+        return parseText(clean, notes.keys, targets).withEndnotes(endnotes)
     }
 }
 
+// Os números acrescentados pelo leitor recebem links e sobrescrito, mas não fazem
+// parte da citação compartilhada. Uma chamada explícita no JSON permanece intacta.
+private fun RichText.withEndnotes(keys: Map<String, Int>): RichText {
+    if (keys.isEmpty()) return this
+    val links = calls.toMutableList()
+    val raised = superscript.toMutableList()
+    val body = buildString {
+        append(text)
+        for ((key, n) in keys) {
+            val start = length
+            append("[$n]")
+            links += NoteCall(key, start, length, synthetic = true)
+            raised += start until length
+        }
+    }
+    return copy(text = body, calls = links, superscript = raised)
+}
+
 private val emptyText = RichText("")
-private val inlineCall = Regex("""<sup data-nota="([\w-]+)">(.*?)</sup>""")
+private val inlineCall = Regex("""<sup data-nota="([\w-]+)">(.*?)</sup>""", RegexOption.DOT_MATCHES_ALL)
 private val tags = Regex("""<[^>]+>""")
 private val markup = Regex("""<[^>]*>|&(?:amp|lt|gt|nbsp);|\[[^\[\]<>]+\]""")
 private val noteTag = Regex("""<sup data-nota="([\w-]+)">""")
@@ -187,7 +235,7 @@ private data class OpenTag(val name: String, val start: Int, val key: String? = 
 internal fun parseText(
     source: String,
     noteKeys: Set<String> = emptySet(),
-    targets: MutableList<Pair<String, String>>? = null,
+    targets: MutableList<CorrectionTarget>? = null,
     introduction: Boolean = false,
 ): RichText {
     if ('<' !in source && '&' !in source && targets.isNullOrEmpty()) return RichText(source)
@@ -209,10 +257,10 @@ internal fun parseText(
             tag == "&gt;" -> text.append('>')
             tag[0] == '[' -> {
                 if (targets != null && stack.none { it.key != null }) {
-                    val index = targets.indexOfFirst { it.first == tag }
+                    val index = targets.indexOfFirst { it.marker == tag }
                     if (index >= 0) {
-                        val key = targets.removeAt(index).second
-                        calls += NoteCall(key, text.length, text.length + tag.length, correction = true)
+                        val target = targets.removeAt(index)
+                        calls += NoteCall(target.key, text.length, text.length + tag.length, target.index)
                     }
                 }
                 text.append(tag)
@@ -229,7 +277,7 @@ internal fun parseText(
                 val range = open.start until text.length
                 when (open.name) {
                     "a" -> if (open.key != null) {
-                        calls.add(NoteCall(open.key, open.start, text.length, correction = open.key.endsWith(".png")))
+                        calls.add(NoteCall(open.key, open.start, text.length))
                     }
                     "em", "i" -> italics.add(range)
                     "span" -> if (!introduction) italics.add(range)

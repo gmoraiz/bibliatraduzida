@@ -98,13 +98,8 @@ internal fun BookScreen(
             }
             link.startsWith("/edicoes/") -> source("https://bibliatraduzida.com$link")
             else -> {
-                val parts = link.trim('/').split('/')
-                val chapter = parts.getOrNull(2)?.toIntOrNull()
-                val target = editions.find { it.id == parts.first() }?.books?.find { it.id == parts.getOrNull(1) }
-                if (target != null && chapter != null && chapter in target.chapters) {
-                    val verse = link.substringAfter("#v-", "").toIntOrNull()
-                    read(Location(parts.first(), target.id, chapter), verse?.let { VerseAnchor(it, 1) })
-                }
+                val target = editions.readingLink("https://bibliatraduzida.com$link")
+                if (target is ReadingLink.Passage) read(target.location, target.verse)
             }
         }
     }
@@ -231,7 +226,7 @@ internal fun BookScreen(
     }
     noteKey?.let { key ->
         val entry = index.entries.first { it.number == noteChapter }
-        NoteSheet(entry.notes.getValue(key)) { noteKey = null }
+        entry.notes.resolveNote(key)?.let { NoteSheet(it) { noteKey = null } }
     }
 }
 

@@ -118,8 +118,11 @@ class ChapterTest {
 
     @Test
     fun printedNumbersAndHeadingsDoNotChangeLogicalPositions() {
-        val second = read("figueiredo/salmos/9").verses.single { it.number == 22 }
+        val psalm = read("figueiredo/salmos/9").verses
+        val second = psalm.single { it.number == 22 }
         assertEquals("1", second.printedNumber)
+        assertTrue(psalm.filter { it.number < 22 }.all { it.section.isEmpty() })
+        assertTrue(psalm.filter { it.number >= 22 }.all { it.section == "Salmo 10" })
         assertEquals("Salmo 10\nSegundo os hebreus(1)", second.heading.text)
         assertEquals("fn9_22", second.heading.calls.single().key)
         val original = read("figueiredo-original/salmos/118")
@@ -153,6 +156,7 @@ class ChapterTest {
         assertTrue(second.text.endsWith("[2][3]"))
         assertEquals(listOf("fn2_6", "fn2_7"), second.calls.map { it.key })
         assertEquals(listOf("[2]", "[3]"), second.superscript.map { second.text.substring(it) })
+        assertTrue(second.calls.all { it.synthetic })
         val chapter = parseChapter(
             """
             {
@@ -163,6 +167,7 @@ class ChapterTest {
             """.trimIndent(),
         )
         assertEquals("(a) texto[2]", chapter.verses.single().text.text)
+        assertEquals(listOf(false, true), chapter.verses.single().text.calls.map { it.synthetic })
     }
 
     @Test

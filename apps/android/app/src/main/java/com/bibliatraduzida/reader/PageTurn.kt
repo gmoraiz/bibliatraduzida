@@ -70,8 +70,10 @@ internal class PageTurn(private val scope: CoroutineScope, val onTurn: (Int) -> 
     }
 }
 
-internal fun Modifier.pageGestures(turn: PageTurn, focus: FocusManager, hasPrevious: Boolean, hasNext: Boolean): Modifier =
-    pointerInput(turn, focus, hasPrevious, hasNext) {
+internal fun Modifier.pageGestures(
+    turn: PageTurn, focus: FocusManager, hasPrevious: Boolean, hasNext: Boolean, onTap: () -> Unit,
+): Modifier =
+    pointerInput(turn, focus, hasPrevious, hasNext, onTap) {
         val edge = 28.dp.toPx()
         val minFling = 56.dp.toPx()
         val fast = 580.dp.toPx()
@@ -102,7 +104,11 @@ internal fun Modifier.pageGestures(turn: PageTurn, focus: FocusManager, hasPrevi
                 val delta = pointer.position - down.position
                 tracker.addPosition(pointer.uptimeMillis, pointer.position)
                 if (turn.direction == 0) {
-                    if (!pointer.pressed || pointer.uptimeMillis - down.uptimeMillis >= viewConfiguration.longPressTimeoutMillis) break
+                    if (pointer.uptimeMillis - down.uptimeMillis >= viewConfiguration.longPressTimeoutMillis) break
+                    if (!pointer.pressed) {
+                        if (delta.getDistance() < viewConfiguration.touchSlop) onTap()
+                        break
+                    }
                     if (max(abs(delta.x), abs(delta.y)) < viewConfiguration.touchSlop) continue
                     if (abs(delta.x) < 1.5f * abs(delta.y)) break
                     val direction = if (delta.x < 0) 1 else -1

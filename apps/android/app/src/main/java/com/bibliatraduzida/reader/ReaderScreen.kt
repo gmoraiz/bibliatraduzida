@@ -47,9 +47,13 @@ import androidx.compose.runtime.derivedStateOf
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.draw.clipToBounds
+import androidx.compose.ui.draw.drawBehind
 import androidx.compose.ui.draw.rotate
 import androidx.compose.ui.focus.onFocusChanged
 import androidx.compose.ui.graphics.Color
+import androidx.compose.ui.geometry.CornerRadius
+import androidx.compose.ui.geometry.Offset
+import androidx.compose.ui.geometry.Size
 import androidx.compose.ui.input.key.Key
 import androidx.compose.ui.input.key.KeyEventType
 import androidx.compose.ui.input.key.key
@@ -60,6 +64,7 @@ import androidx.compose.ui.layout.onPlaced
 import androidx.compose.ui.layout.positionInParent
 import androidx.compose.ui.layout.onSizeChanged
 import androidx.compose.ui.platform.LocalDensity
+import androidx.compose.ui.platform.LocalContext
 import androidx.compose.ui.platform.LocalFocusManager
 import androidx.compose.ui.platform.testTag
 import androidx.compose.ui.res.painterResource
@@ -70,6 +75,7 @@ import androidx.compose.ui.semantics.customActions
 import androidx.compose.ui.semantics.clearAndSetSemantics
 import androidx.compose.ui.semantics.contentDescription
 import androidx.compose.ui.semantics.heading
+import androidx.compose.ui.semantics.selected
 import androidx.compose.ui.semantics.semantics
 import androidx.compose.ui.text.TextStyle
 import androidx.compose.ui.text.font.FontStyle
@@ -93,6 +99,7 @@ internal fun ChapterReader(
     saved: () -> ReadingPosition?,
     savePosition: (ReadingPosition) -> Unit,
     hintShown: () -> Unit,
+    clearMark: () -> Unit,
     openIndex: (Book, Boolean) -> Unit,
     menu: @Composable () -> Unit,
 ) {
@@ -100,7 +107,23 @@ internal fun ChapterReader(
     val edition = state.editions.first { it.id == location.editionId }
     val previous = edition.neighbor(location, -1)
     val next = edition.neighbor(location, 1)
-    val scroll = rememberReadingScroll(chapter, saved, state.anchor, availableWidth, availableHeight)
+    // Um link inexistente não deve marcar o vizinho da lacuna. A troca de edição
+    // continua a aceitar o versículo mais próximo como ponto de leitura.
+    val markedVerse = remember(chapter, state.marked) {
+        state.marked?.let { anchor ->
+            chapter.verses.firstOrNull { it.number == anchor.number && it.occurrence == anchor.occurrence }
+        }
+    }
+    val anchor = if (state.marked != null && markedVerse == null) null else state.anchor
+    val scroll = rememberReadingScroll(chapter, saved, anchor, availableWidth, availableHeight)
+    val context = LocalContext.current
+    val share: (Verse) -> Unit = remember(chapter, location, clearMark) {
+        { verse ->
+            clearMark()
+            val range = chapter.fullVerseRange(chapter.verses.indexOf(verse))
+            chapter.toSharedPassage(edition, location, range)?.let { context.shareText(it.edition, it.message) }
+        }
+    }
     val list = scroll.list
     val height = with(LocalDensity.current) { barHeight().roundToPx().toFloat() }
     val bar = remember(scroll) {
@@ -146,7 +169,7 @@ internal fun ChapterReader(
             if (hint) BooksHint { hint = false }
         }
         Box(Modifier.fillMaxSize().clipToBounds()
-            .pageGestures(turn, LocalFocusManager.current, previous != null, next != null)) {
+            .pageGestures(turn, LocalFocusManager.current, previous != null, next != null, clearMark)) {
             val target = when (turn.direction) {
                 -1 -> previous
                 1 -> next
@@ -169,13 +192,13 @@ internal fun ChapterReader(
                 // Cada nova geometria precisa de seus próprios resultados de medida do texto.
                 key(scroll) {
                     ChapterPage(edition, location, chapter, list, behavior, sharedBar, menu, openPicker, openNote,
-                        turn, scroll)
+                        turn, scroll, markedVerse?.key, share)
                 }
             }
         }
     }
     // Nenhum painel participa da rolagem nem da virada do capítulo.
-    note?.let { key -> NoteSheet(chapter.notes.getValue(key), onDismiss = { note = null }) }
+    note?.let { chapter.notes.resolveNote(it) }?.let { NoteSheet(it, onDismiss = { note = null }) }
     picker?.let { panel ->
         PickerSheet(panel, state.editions, location, onChoose = { destination ->
             picker = null
@@ -225,6 +248,8 @@ private fun ChapterPage(
     showNote: (String) -> Unit,
     turn: PageTurn? = null,
     scroll: ReadingScroll? = null,
+    selectedKey: String? = null,
+    share: ((Verse) -> Unit)? = null,
 ) {
     val book = edition.book(location.bookId)
     val scope = rememberCoroutineScope()
@@ -260,7 +285,8 @@ private fun ChapterPage(
                     item(key = "title") { ChapterHeading(book, chapter, pick, showNote, scroll?.lines(0)) }
                     itemsIndexed(chapter.verses, key = { _, v -> v.key },
                         contentType = { _, _ -> "verse" }) { i, verse ->
-                        VerseRow(verse, body, showNote, turn, gutter, scroll?.lines(i + 1))
+                        VerseRow(verse, body, showNote, turn, gutter, scroll?.lines(i + 1),
+                            marked = selectedKey != null && selectedKey == verse.key, share = share)
                     }
                     itemsIndexed(chapter.bios) { i, bio ->
                         val lines = scroll?.lines(chapter.verses.size + 1 + i)
@@ -306,6 +332,7 @@ private val Verse.key get() = "$number/$occurrence"
 @Composable
 private fun VerseRow(
     verse: Verse, body: TextStyle, showNote: (String) -> Unit, turn: PageTurn?, column: Dp, lines: ReadingLines?,
+    marked: Boolean, share: ((Verse) -> Unit)?,
 ) {
     val colors = MaterialTheme.colorScheme
     val type = MaterialTheme.typography
@@ -317,14 +344,27 @@ private fun VerseRow(
                 Modifier.onSizeChanged { lines?.headingHeight = it.height }.semantics { heading() }
                     .padding(start = gutter + 10.dp, top = 12.dp, bottom = 6.dp))
         }
-        Row(Modifier.fillMaxWidth()) {
+        val highlight = if (!marked) Modifier else Modifier.drawBehind {
+            // Pintar no espaço entre linhas sem alterar a medida ou a posição salva.
+            val x = 6.dp.toPx()
+            val y = 3.dp.toPx()
+            drawRoundRect(colors.tertiaryContainer, Offset(-x, -y),
+                Size(size.width + 2 * x, size.height + 2 * y), CornerRadius(x))
+        }
+        Row(Modifier.fillMaxWidth().then(highlight)) {
             if (verse.printedNumber.isNotEmpty()) {
                 val label = stringResource(R.string.verse, verse.printedNumber)
+                val action = if (share == null || verse.number <= 0) Modifier else Modifier
+                    .testTag("number-${verse.key}")
+                    .clickable(role = Role.Button, onClickLabel = stringResource(R.string.share_verse)) { share(verse) }
                 Text(
                     text = verse.printedNumber,
                     style = type.labelLarge.copy(fontFeatureSettings = "lnum, tnum"),
                     textAlign = TextAlign.End, color = colors.primary,
-                    modifier = Modifier.alignByBaseline().width(gutter).clearAndSetSemantics { contentDescription = label },
+                    modifier = Modifier.alignByBaseline().width(gutter).then(action).clearAndSetSemantics {
+                        contentDescription = label
+                        if (marked) selected = true
+                    },
                 )
             }
             Box(Modifier.alignByBaseline().padding(start = if (verse.printedNumber.isEmpty()) gutter + 10.dp else 10.dp)) {

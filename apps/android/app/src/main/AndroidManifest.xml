@@ -1,4 +1,6 @@
 <manifest xmlns:android="http://schemas.android.com/apk/res/android">
+    <!-- Somente a fotografia solicitada pelo leitor exige rede. -->
+    <uses-permission android:name="android.permission.INTERNET" />
     <application
         android:icon="@mipmap/ic_launcher"
         android:roundIcon="@mipmap/ic_launcher_round"
@@ -6,10 +8,29 @@
         android:theme="@style/Theme.BibliaTraduzida">
         <activity
             android:name=".MainActivity"
+            android:launchMode="singleTop"
             android:exported="true">
             <intent-filter>
                 <action android:name="android.intent.action.MAIN" />
                 <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+            <!-- Os arquivos de /edicoes/ continuam a abrir fora do leitor. -->
+            <intent-filter android:autoVerify="true">
+                <action android:name="android.intent.action.VIEW" />
+                <category android:name="android.intent.category.DEFAULT" />
+                <category android:name="android.intent.category.BROWSABLE" />
+                <data android:scheme="http" />
+                <data android:scheme="https" />
+                <data android:host="bibliatraduzida.com" />
+                <data android:path="/" />
+                <data android:path="/figueiredo" />
+                <data android:pathPrefix="/figueiredo/" />
+                <data android:path="/figueiredo-original" />
+                <data android:pathPrefix="/figueiredo-original/" />
+                <data android:path="/douay-rheims" />
+                <data android:pathPrefix="/douay-rheims/" />
+                <data android:path="/vulgata" />
+                <data android:pathPrefix="/vulgata/" />
             </intent-filter>
         </activity>
     </application>

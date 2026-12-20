@@ -1,5 +1,6 @@
 package com.bibliatraduzida
 
+import android.content.Intent
 import android.content.pm.ActivityInfo
 import android.os.Build
 import android.os.Bundle
@@ -11,6 +12,7 @@ import androidx.activity.viewModels
 import androidx.compose.foundation.isSystemInDarkTheme
 import androidx.compose.runtime.LaunchedEffect
 import androidx.compose.runtime.getValue
+import androidx.compose.runtime.key
 import androidx.lifecycle.compose.collectAsStateWithLifecycle
 import com.bibliatraduzida.reader.Library
 import com.bibliatraduzida.reader.ReaderViewModel
@@ -19,8 +21,19 @@ import com.bibliatraduzida.ui.ReaderTheme
 class MainActivity : ComponentActivity() {
     private val reader by viewModels<ReaderViewModel>()
 
+    override fun onNewIntent(intent: Intent) {
+        super.onNewIntent(intent)
+        openLink(intent)
+    }
+
+    private fun openLink(intent: Intent) {
+        if (intent.action == Intent.ACTION_VIEW) intent.dataString?.let(reader::openLink)
+    }
+
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
+        // A recriação conserva a rolagem atual, mesmo que a entrada original tenha sido um link.
+        if (savedInstanceState == null) openLink(intent)
         // Usar a tela inteira para que um tablet em janela dividida continue a girar.
         val shortestSide = if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.R) {
             val bounds = windowManager.maximumWindowMetrics.bounds
@@ -37,7 +50,7 @@ class MainActivity : ComponentActivity() {
                 enableEdgeToEdge(statusBarStyle = style, navigationBarStyle = style)
             }
             ReaderTheme(dark) {
-                Library(reader, state, dark)
+                key(state.linkId) { Library(reader, state, dark) }
             }
         }
     }
