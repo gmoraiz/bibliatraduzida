@@ -8,6 +8,8 @@
     <string name="all_editions">Edições disponíveis</string>
     <string name="edition_index">Índice da edição</string>
     <string name="book_index">Índice do livro</string>
+    <string name="edition_pane">Índice da edição %1$s</string>
+    <string name="book_pane">Índice do livro %1$s, %2$s</string>
     <string name="introduction">Introdução</string>
     <string name="to_chapters">Ir ao índice</string>
     <string name="to_intro">Início da introdução</string>

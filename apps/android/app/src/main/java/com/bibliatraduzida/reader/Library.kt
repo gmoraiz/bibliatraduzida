@@ -10,6 +10,7 @@ import androidx.compose.animation.slideInHorizontally
 import androidx.compose.animation.slideOutHorizontally
 import androidx.compose.animation.togetherWith
 import androidx.compose.foundation.layout.Box
+import androidx.compose.foundation.layout.BoxWithConstraints
 import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.WindowInsets
 import androidx.compose.foundation.layout.fillMaxSize
@@ -126,13 +127,16 @@ internal fun Library(reader: ReaderViewModel, state: ReaderState, dark: Boolean)
                             val chapter = state.pages[location]
                             if (chapter == null) Loading(state.failed, reader::load)
                             else key(location.path) {
-                                val edition = state.editions.first { it.id == location.editionId }
-                                ChapterReader(
-                                    state, chapter, reader::navigate, reader::savePosition, reader::hintShown,
-                                    { book, expand -> contents(edition.id, book.id, expand) },
-                                ) {
-                                    LibraryMenu(dark, toggle, editions, edition = { catalog(edition.id) },
-                                        book = { contents(edition.id, location.bookId, false) })
+                                BoxWithConstraints(Modifier.fillMaxSize()) {
+                                    val edition = state.editions.first { it.id == location.editionId }
+                                    ChapterReader(
+                                        state, chapter, constraints.maxWidth, constraints.maxHeight,
+                                        reader::navigate, reader::saved, reader::savePosition, reader::hintShown,
+                                        { book, expand -> contents(edition.id, book.id, expand) },
+                                    ) {
+                                        LibraryMenu(dark, toggle, editions, edition = { catalog(edition.id) },
+                                            book = { contents(edition.id, location.bookId, false) })
+                                    }
                                 }
                             }
                         }

@@ -91,6 +91,7 @@ internal fun Modifier.pageGestures(turn: PageTurn, focus: FocusManager, hasPrevi
             if (awaitPointerEvent(PointerEventPass.Final).changes.any { it.isConsumed }) return@awaitEachGesture
             val tracker = VelocityTracker()
             tracker.addPosition(down.uptimeMillis, down.position)
+            var furthest = 0f
             while (true) {
                 val event = awaitPointerEvent()
                 val pointer = event.changes.singleOrNull()
@@ -110,10 +111,13 @@ internal fun Modifier.pageGestures(turn: PageTurn, focus: FocusManager, hasPrevi
                 }
                 pointer.consume()
                 val distance = -turn.direction * delta.x
+                furthest = max(furthest, distance)
                 turn.progress = (distance / size.width).coerceIn(0f, 1f)
                 if (!pointer.pressed) {
                     val speed = -turn.direction * tracker.calculateVelocity().x
-                    turn.finish(speed > -fast && (turn.progress >= .3f || (distance >= minFling && speed >= fast)))
+                    // Um recuo deliberado também cancela quando o dedo para antes de soltar.
+                    val reversed = furthest - distance >= minFling && speed < fast
+                    turn.finish(!reversed && speed > -fast && (turn.progress >= .3f || (distance >= minFling && speed >= fast)))
                     break
                 }
             }

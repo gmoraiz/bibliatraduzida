@@ -6,6 +6,7 @@ import androidx.compose.foundation.clickable
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.Column
+import androidx.compose.foundation.layout.FlowRow
 import androidx.compose.foundation.layout.PaddingValues
 import androidx.compose.foundation.layout.Row
 import androidx.compose.foundation.layout.Spacer
@@ -15,7 +16,6 @@ import androidx.compose.foundation.layout.height
 import androidx.compose.foundation.layout.heightIn
 import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.layout.size
-import androidx.compose.foundation.layout.width
 import androidx.compose.foundation.layout.widthIn
 import androidx.compose.foundation.lazy.grid.GridCells
 import androidx.compose.foundation.lazy.grid.GridItemSpan
@@ -45,10 +45,12 @@ import androidx.compose.ui.res.painterResource
 import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.semantics.Role
 import androidx.compose.ui.semantics.clearAndSetSemantics
-import androidx.compose.ui.semantics.contentDescription
 import androidx.compose.ui.semantics.heading
+import androidx.compose.ui.semantics.paneTitle
 import androidx.compose.ui.semantics.semantics
 import androidx.compose.ui.semantics.stateDescription
+import androidx.compose.ui.semantics.text
+import androidx.compose.ui.text.AnnotatedString
 import androidx.compose.ui.text.font.FontStyle
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.text.style.LineBreak
@@ -106,7 +108,9 @@ internal fun BookScreen(
             }
         }
     }
-    Column(Modifier.widthIn(max = 730.dp).fillMaxSize(), horizontalAlignment = Alignment.CenterHorizontally) {
+    val pane = stringResource(R.string.book_pane, book.indexTitle, edition.name)
+    Column(Modifier.widthIn(max = 730.dp).fillMaxSize().semantics { paneTitle = pane },
+        horizontalAlignment = Alignment.CenterHorizontally) {
         IndexBar(edition.name, dark, toggleTheme, reader, back, openEditions, if (list.canScrollBackward) ({ jump(0) }) else null, catalog)
         LazyVerticalGrid(
             columns = GridCells.Adaptive(chapterCellSize()), state = list,
@@ -151,15 +155,17 @@ internal fun BookScreen(
                             }
                         }
                     }
-                    itemsIndexed(intro, key = { i, _ -> "intro-$i" }, span = { _, _ -> GridItemSpan(maxLineSpan) }) { i, p ->
+                    itemsIndexed(intro, key = { i, _ -> "intro-$i" }, contentType = { _, _ -> "intro" },
+                        span = { _, _ -> GridItemSpan(maxLineSpan) }) { i, p ->
                         IntroText(
                             p, i, i > 0 && !intro[i - 1].heading, highlight != null && p.id == highlight,
                             follow, Modifier.animateItem(placementSpec = null),
                         )
                     }
                     item("collapse", span = { GridItemSpan(maxLineSpan) }) {
-                        Row(Modifier.padding(vertical = 12.dp), horizontalArrangement = Arrangement.SpaceBetween) {
-                            TextButton({ jump(1) }, Modifier.weight(1f, fill = false).heightIn(min = 48.dp)) {
+                        FlowRow(Modifier.fillMaxWidth().padding(vertical = 12.dp),
+                            horizontalArrangement = Arrangement.SpaceBetween) {
+                            TextButton({ jump(1) }, Modifier.heightIn(min = 48.dp)) {
                                 Text(stringResource(R.string.to_intro), style = type.labelLarge)
                             }
                             TextButton({ expanded = false; highlight = null; list.requestScrollToItem(1) },
@@ -184,6 +190,7 @@ internal fun BookScreen(
             }
             items(
                 index.entries, key = { it.number },
+                contentType = { if (single || showSummaries && it.hasText) "summary" else "number" },
                 span = { entry -> GridItemSpan(if (single || (showSummaries && entry.hasText)) maxLineSpan else 1) },
             ) { entry ->
                 val number = entry.number
@@ -261,16 +268,21 @@ private fun SummaryRow(book: Book, entry: IndexEntry, single: Boolean, choose: (
     val label = stringResource(if (book.id == "salmos") R.string.psalm else R.string.chapter, n)
     Column(
         Modifier.fillMaxWidth().testTag("chapter-$n")
-            .clickable(role = Role.Button, onClickLabel = label, onClick = choose),
+            .clickable(role = Role.Button, onClickLabel = stringResource(R.string.read_start, book.indexTitle, n),
+                onClick = choose).heightIn(min = 48.dp),
     ) {
         if (single) Text(stringResource(R.string.single_chapter),
             Modifier.fillMaxWidth().padding(vertical = 14.dp), color = colors.primary,
             style = type.titleMedium, textAlign = TextAlign.Center)
         else HorizontalDivider(color = colors.outlineVariant)
+        if (!entry.hasText) return@Column
         Row(Modifier.heightIn(min = 48.dp).padding(vertical = 14.dp)) {
+            // A escala não linear do Android amplia os algarismos mais que uma medida de 40 sp.
+            // Manter o rótulo no texto combinado para o leitor de tela também anunciar o sumário.
             if (!single) Text(n.toString(),
-                Modifier.width(with(LocalDensity.current) { (if (book.chapters.size >= 100) 40.sp else 28.sp).toDp() })
-                    .clearAndSetSemantics { contentDescription = label },
+                Modifier.widthIn(min = with(LocalDensity.current) {
+                    type.titleMedium.fontSize.toDp() * if (book.chapters.size >= 100 || n >= 100) 2.5f else 1.75f
+                }).clearAndSetSemantics { text = AnnotatedString(label) },
                 style = type.titleMedium.copy(fontFeatureSettings = "lnum, tnum", lineHeight = 27.sp),
                 color = colors.primary, textAlign = TextAlign.End)
             Column(Modifier.weight(1f).padding(start = if (single) 0.dp else 16.dp),

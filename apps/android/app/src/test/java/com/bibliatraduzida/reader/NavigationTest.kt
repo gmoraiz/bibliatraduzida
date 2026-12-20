@@ -65,6 +65,51 @@ class NavigationTest {
     }
 
     @Test
+    fun reflowAnchorFollowsTheSecondOccurrenceButRejectsRevisedText() {
+        val saved = ReadingPosition(
+            Location("figueiredo", "genesis", 2), 2, 128, -147.75f, VerseAnchor(2, 2),
+            ReadingWidth(1080, 2.625f, 1f), LineAnchor(5, "Outra linha".hashCode(), .25f),
+        )
+        assertEquals(saved, ReadingPosition.decode(saved.encode(), editions))
+        val chapter = parseChapter(
+            """{"num":2,"versiculos":[{"n":0,"texto":"Título"},{"n":2,"texto":"A"},{"n":2,"texto":"Outra linha"}]}""",
+        )
+        assertEquals(3, saved.index(chapter))
+        assertEquals(true, saved.sameVerse(chapter))
+        assertEquals(false, saved.sameVerse(chapter.copy(verses = chapter.verses.take(2))))
+        val revised = chapter.verses.last().copy(text = RichText("Revisão"))
+        assertEquals(false, saved.sameVerse(chapter.copy(verses = chapter.verses.dropLast(1) + revised)))
+        val last = saved.copy(atEnd = true)
+        assertEquals(last, ReadingPosition.decode(last.encode(), editions))
+    }
+
+    @Test
+    fun summaryAndBiographyUseTheirOwnTextWhenReflowing() {
+        val chapter = Chapter(2, RichText("Sumário"), listOf(Verse(1, RichText("Texto"), 1)),
+            emptyMap(), bios = listOf(RichText("Biografia")))
+        val saved = ReadingPosition(Location("figueiredo", "genesis", 2), 0, 241, 0f, null,
+            ReadingWidth(1080, 2.625f, 1f), LineAnchor(4, "Sumário".hashCode(), .4f))
+        assertEquals(true, saved.sameVerse(chapter))
+        assertEquals(false, saved.copy(item = 2).sameVerse(chapter))
+        val bio = saved.copy(item = 2, line = LineAnchor(2, "Biografia".hashCode(), .6f))
+        assertEquals(true, bio.sameVerse(chapter))
+        assertEquals(false, bio.sameVerse(chapter.copy(bios = emptyList())))
+    }
+
+    @Test
+    fun legacyAndMalformedPreferencesAreHandledIndependently() {
+        val legacy = """{"edition":"figueiredo","book":"genesis","chapter":2,"item":1,"offset":94,"bar":-60}"""
+        val expected = ReadingPosition(Location("figueiredo", "genesis", 2), 1, 94, -60f, null)
+        assertEquals(expected, ReadingPosition.decode(legacy, editions))
+        for (broken in listOf(legacy.replace("94", "2147483647"), legacy.replace("94", "-9"),
+            legacy.replace("-60", "\"NaN\""), legacy.replace(":2,", ":2.5,"),
+            expected.copy(verse = VerseAnchor(1, 0)).encode(),
+            expected.copy(width = ReadingWidth(0, 1f, 1f)).encode())) {
+            assertNull(broken, ReadingPosition.decode(broken, editions))
+        }
+    }
+
+    @Test
     fun neighborsFollowIndexInBothDirectionsWithoutWrapping() {
         val edition = editions.first()
         val route = listOf(

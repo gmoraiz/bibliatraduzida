@@ -6,6 +6,8 @@ import androidx.compose.ui.test.assertIsDisplayed
 import androidx.compose.ui.test.assertIsSelected
 import androidx.compose.ui.test.assertTextContains
 import androidx.compose.ui.test.getUnclippedBoundsInRoot
+import androidx.compose.ui.test.hasAnyAncestor
+import androidx.compose.ui.test.hasText
 import androidx.compose.ui.test.hasTestTag
 import androidx.compose.ui.test.isDisplayed
 import androidx.compose.ui.test.junit4.createAndroidComposeRule
@@ -217,7 +219,9 @@ class IndexUiTest {
         compose.onNodeWithTag("book-index").performScrollToNode(hasTestTag("chapter-9"))
         val section = compose.onNodeWithTag("section-9", useUnmergedTree = true)
         section.performScrollTo().assertTextContains("Segundo os hebreus", substring = true)
-        compose.onNodeWithText("Salmo 10", useUnmergedTree = true).assertIsDisplayed()
+        // O capítulo seguinte também anuncia "Salmo 10". Conferir a seção impressa dentro do Salmo 9.
+        compose.onNode(hasText("Salmo 10") and hasAnyAncestor(hasTestTag("chapter-9")),
+            useUnmergedTree = true).assertIsDisplayed()
         compose.capture("22-salmo-9")
         section.performFirstLinkClick()
         compose.onNodeWithText("(1) SEGUNDO OS HEBREUS").assertIsDisplayed()

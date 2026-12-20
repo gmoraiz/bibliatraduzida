@@ -3,6 +3,8 @@ package com.bibliatraduzida.reader
 import androidx.activity.addCallback
 import androidx.activity.findViewTreeOnBackPressedDispatcherOwner
 import androidx.compose.foundation.background
+import androidx.compose.foundation.clickable
+import androidx.compose.foundation.focusGroup
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.Column
@@ -50,14 +52,13 @@ import androidx.compose.ui.platform.LocalView
 import androidx.compose.ui.platform.LocalWindowInfo
 import androidx.compose.ui.platform.testTag
 import androidx.compose.ui.res.painterResource
-import androidx.compose.ui.res.pluralStringResource
 import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.semantics.Role
-import androidx.compose.ui.semantics.clearAndSetSemantics
 import androidx.compose.ui.semantics.contentDescription
 import androidx.compose.ui.semantics.heading
 import androidx.compose.ui.semantics.paneTitle
 import androidx.compose.ui.semantics.semantics
+import androidx.compose.ui.text.style.TextAlign
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
 import com.bibliatraduzida.R
@@ -89,7 +90,14 @@ internal fun PickerSheet(
     val colors = MaterialTheme.colorScheme
     val sheet = rememberModalBottomSheetState(skipPartiallyExpanded = true)
     val scope = rememberCoroutineScope()
-    val height = LocalWindowInfo.current.containerDpSize.height
+    val window = LocalWindowInfo.current.containerDpSize
+    val height = window.height
+    val close: () -> Unit = {
+        scope.launch {
+            sheet.hide()
+            if (!sheet.isVisible) onDismiss()
+        }
+    }
     ModalBottomSheet(
         onDismissRequest = onDismiss,
         sheetState = sheet,
@@ -97,7 +105,9 @@ internal fun PickerSheet(
         contentColor = colors.onSurface,
         tonalElevation = 0.dp,
         sheetMaxWidth = 640.dp,
-        modifier = Modifier.semantics { paneTitle = title },
+        modifier = Modifier.semantics { paneTitle = title }.onEscape {
+            if (gridBook != null && fromList) gridId = null else close()
+        },
     ) {
         if (gridBook != null && fromList) {
             // Registrar na janela da folha, que recebe Voltar antes da atividade.
@@ -114,19 +124,11 @@ internal fun PickerSheet(
             ) {
                 Text(title, Modifier.weight(1f).semantics { heading() }, style = MaterialTheme.typography.titleMedium)
                 if (gridBook != null) {
-                    TextButton(onClick = { gridId = null }, modifier = Modifier.testTag("picker-books")) {
+                    TextButton(onClick = { gridId = null }, modifier = Modifier.testTag("picker-books").heightIn(min = 48.dp)) {
                         Text(stringResource(R.string.picker_all_books), style = MaterialTheme.typography.labelLarge)
                     }
                 }
-                IconButton(
-                    onClick = {
-                        scope.launch {
-                            sheet.hide()
-                            if (!sheet.isVisible) onDismiss()
-                        }
-                    },
-                    modifier = Modifier.testTag("picker-close"),
-                ) {
+                IconButton(onClick = close, modifier = Modifier.testTag("picker-close")) {
                     Icon(painterResource(R.drawable.ic_close), stringResource(R.string.picker_close))
                 }
             }
@@ -139,9 +141,12 @@ internal fun PickerSheet(
                 var testament by rememberSaveable { mutableStateOf(currentBook.testament) }
                 val groups = remember(edition, testament) { testaments.getValue(testament).groupBy { it.group } }
                 val list = key(testament) {
-                    val index = testaments.getValue(testament).indexOf(currentBook)
-                    val groupIndex = groups.keys.indexOf(currentBook.group)
-                    rememberLazyListState(initialFirstVisibleItemIndex = (index + groupIndex).coerceAtLeast(0))
+                    val start = remember(groups, currentBook) {
+                        val index = testaments.getValue(testament).indexOf(currentBook)
+                        val groupIndex = groups.keys.indexOf(currentBook.group)
+                        (index + groupIndex).coerceAtLeast(0)
+                    }
+                    rememberLazyListState(initialFirstVisibleItemIndex = start)
                 }
                 if (gridBook == null) {
                     TestamentTabs(testaments.keys, testament) { testament = it }
@@ -154,13 +159,20 @@ internal fun PickerSheet(
                         }
                     }
                 } else {
-                    Row(Modifier.fillMaxWidth(), horizontalArrangement = Arrangement.SpaceEvenly) {
-                        TextButton({ onIndex(gridBook, false) }, Modifier.testTag("picker-index").heightIn(min = 48.dp)) {
-                            Text(stringResource(R.string.book_index), style = MaterialTheme.typography.labelLarge)
+                    val fullLabel = stringResource(R.string.book_index)
+                    val compact = gridBook.hasIntroduction &&
+                        window.width < with(LocalDensity.current) { 14.sp.toDp() * 13.5f + 52.dp }
+                    Row(Modifier.fillMaxWidth().focusGroup(), horizontalArrangement = Arrangement.SpaceEvenly,
+                        verticalAlignment = Alignment.CenterVertically) {
+                        TextButton({ onIndex(gridBook, false) }, Modifier.testTag("picker-index")
+                            .heightIn(min = 48.dp).semantics { contentDescription = fullLabel }) {
+                            Text(if (compact) stringResource(R.string.picker_index) else fullLabel,
+                                textAlign = TextAlign.Center, style = MaterialTheme.typography.labelLarge)
                         }
                         if (gridBook.hasIntroduction) {
                             TextButton({ onIndex(gridBook, true) }, Modifier.testTag("picker-intro").heightIn(min = 48.dp)) {
-                                Text(stringResource(R.string.introduction), style = MaterialTheme.typography.labelLarge)
+                                Text(stringResource(R.string.introduction), textAlign = TextAlign.Center,
+                                    style = MaterialTheme.typography.labelLarge)
                             }
                         }
                     }
@@ -207,7 +219,7 @@ private fun EditionList(editions: List<Edition>, current: Location, onChoose: (L
 private fun TestamentTabs(testaments: Set<String>, active: String, select: (String) -> Unit) {
     val colors = MaterialTheme.colorScheme
     val compact = LocalDensity.current.fontScale > 1.1f || LocalWindowInfo.current.containerDpSize.width < 360.dp
-    Row(Modifier.fillMaxWidth().selectableGroup().padding(horizontal = 12.dp, vertical = 6.dp)) {
+    Row(Modifier.fillMaxWidth().selectableGroup().focusGroup().padding(horizontal = 12.dp, vertical = 6.dp)) {
         testaments.forEachIndexed { index, name ->
             val selected = active == name
             val old = index == 0
@@ -234,17 +246,19 @@ private fun BookList(groups: Map<String, List<Book>>, state: LazyListState, curr
     val colors = MaterialTheme.colorScheme
     LazyColumn(Modifier.testTag("book-list"), state = state, contentPadding = PaddingValues(bottom = 16.dp)) {
         groups.forEach { (group, books) ->
-            item(key = group) {
+            item(key = group, contentType = "group") {
                 Text(
                     group, color = colors.secondary, style = MaterialTheme.typography.labelLarge,
                     modifier = Modifier.fillMaxWidth().background(colors.background)
                         .padding(horizontal = 20.dp, vertical = 8.dp).semantics { heading() },
                 )
             }
-            items(books, key = { it.id }) { book ->
+            items(books, key = { it.id }, contentType = { "book" }) { book ->
                 val active = book.id == current.id
+                val description = book.accessibleTitle()
                 Row(
                     Modifier.fillMaxWidth().testTag("book-${book.id}")
+                        .semantics { contentDescription = description }
                         .selectable(active, role = Role.Button) { choose(book) }
                         .heightIn(min = 48.dp).padding(horizontal = 20.dp, vertical = 8.dp),
                     verticalAlignment = Alignment.CenterVertically,
@@ -254,13 +268,7 @@ private fun BookList(groups: Map<String, List<Book>>, state: LazyListState, curr
                         color = if (active) colors.primary else colors.onSurface,
                         style = if (active) MaterialTheme.typography.titleMedium else MaterialTheme.typography.bodyMedium,
                     )
-                    val count = book.chapters.size
-                    val description = pluralStringResource(R.plurals.picker_count, count, count)
-                    Text(
-                        count.toString(),
-                        Modifier.padding(start = 12.dp).clearAndSetSemantics { contentDescription = description },
-                        color = colors.secondary, style = MaterialTheme.typography.bodySmall,
-                    )
+                    ChapterCount(book, Modifier.padding(start = 12.dp), short = true)
                 }
             }
         }
@@ -275,7 +283,7 @@ private fun ChapterGrid(book: Book, current: Location, choose: (Int) -> Unit) {
     val active = current.number.takeIf { book.id == current.bookId }
     val position = active?.let { book.chapters.indexOf(it) } ?: 0
     val state = rememberLazyGridState(initialFirstVisibleItemIndex = position.coerceAtLeast(0))
-    val label = stringResource(R.string.picker_chapters, book.shortTitle)
+    val label = if (book.id == "salmos") book.indexTitle else stringResource(R.string.picker_chapters, book.indexTitle)
     val cell = chapterCellSize()
     LazyVerticalGrid(
         columns = GridCells.Adaptive(cell),
@@ -299,7 +307,8 @@ internal fun ChapterNumber(book: Book, number: Int, selected: Boolean = false, i
         Modifier.fillMaxWidth().heightIn(min = 48.dp).clip(RoundedCornerShape(10.dp))
             .background(if (selected) colors.primary else if (inSheet) colors.background else colors.surface)
             .testTag("chapter-$number").semantics { contentDescription = chapter }
-            .selectable(selected, role = Role.Button, onClick = onClick),
+            .then(if (inSheet) Modifier.selectable(selected, role = Role.Button, onClick = onClick)
+                else Modifier.clickable(role = Role.Button, onClick = onClick)),
         contentAlignment = Alignment.Center,
     ) {
         Text(

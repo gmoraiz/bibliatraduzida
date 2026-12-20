@@ -43,7 +43,7 @@ import androidx.compose.runtime.setValue
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.draw.clip
-import androidx.compose.ui.draw.drawBehind
+import androidx.compose.ui.draw.drawWithCache
 import androidx.compose.ui.draw.rotate
 import androidx.compose.ui.geometry.Offset
 import androidx.compose.ui.graphics.PathEffect
@@ -52,7 +52,10 @@ import androidx.compose.ui.platform.testTag
 import androidx.compose.ui.res.painterResource
 import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.semantics.Role
+import androidx.compose.ui.semantics.contentDescription
 import androidx.compose.ui.semantics.heading
+import androidx.compose.ui.semantics.onClick
+import androidx.compose.ui.semantics.paneTitle
 import androidx.compose.ui.semantics.semantics
 import androidx.compose.ui.text.font.FontStyle
 import androidx.compose.ui.text.style.LineBreak
@@ -71,7 +74,7 @@ internal fun CatalogScreen(
     val list = rememberLazyGridState()
     val scope = rememberCoroutineScope()
     val testaments = remember(edition) { edition.books.groupBy { it.testament } }
-    val names = testaments.keys.toList()
+    val names = remember(testaments) { testaments.keys.toList() }
     var selected by rememberSaveable {
         mutableIntStateOf(names.indexOf(testament).coerceAtLeast(0))
     }
@@ -81,7 +84,9 @@ internal fun CatalogScreen(
     val details = remember(edition) { detailsFor(edition.id) }
     val scrolled by remember { derivedStateOf { list.firstVisibleItemIndex > 0 } }
 
-    Column(Modifier.widthIn(max = 900.dp).fillMaxSize(), horizontalAlignment = Alignment.CenterHorizontally) {
+    val pane = stringResource(R.string.edition_pane, edition.name)
+    Column(Modifier.widthIn(max = 900.dp).fillMaxSize().semantics { paneTitle = pane },
+        horizontalAlignment = Alignment.CenterHorizontally) {
         IndexBar(if (scrolled) edition.name else stringResource(R.string.edition_index),
             dark, toggleTheme, reader, back, editions, top.takeIf { scrolled })
         BoxWithConstraints(Modifier.fillMaxSize()) {
@@ -114,7 +119,7 @@ internal fun CatalogScreen(
                     }
                 }
                 groups.forEach { (group, books) ->
-                    item(group, span = { GridItemSpan(maxLineSpan) }) {
+                    item(group, contentType = "group", span = { GridItemSpan(maxLineSpan) }) {
                         Row(
                             Modifier.fillMaxWidth().padding(top = 21.dp, bottom = 6.dp),
                             horizontalArrangement = Arrangement.spacedBy(12.dp),
@@ -124,7 +129,7 @@ internal fun CatalogScreen(
                             HorizontalDivider(Modifier.weight(1f), color = colors.outline)
                         }
                     }
-                    items(books, key = { it.id }) { book ->
+                    items(books, key = { it.id }, contentType = { "book" }) { book ->
                         BookLink(book, Modifier.animateItem(placementSpec = null)) { index(book) }
                     }
                 }
@@ -137,15 +142,21 @@ internal fun CatalogScreen(
 @Composable
 private fun BookLink(book: Book, modifier: Modifier, choose: () -> Unit) {
     val colors = MaterialTheme.colorScheme
+    val description = book.accessibleTitle()
     Row(
         modifier.fillMaxWidth().testTag("edition-book-${book.id}")
+            .semantics { contentDescription = description }
             .clickable(role = Role.Button, onClick = choose).heightIn(min = 48.dp).padding(vertical = 8.dp),
         verticalAlignment = Alignment.CenterVertically,
     ) {
         Box(Modifier.weight(1f), contentAlignment = Alignment.CenterStart) {
-            Spacer(Modifier.fillMaxWidth().padding(end = 6.dp).height(12.dp).drawBehind {
-                drawLine(colors.outline, Offset(0f, size.height), Offset(size.width, size.height), 1.dp.toPx(),
-                    pathEffect = PathEffect.dashPathEffect(floatArrayOf(1.dp.toPx(), 3.dp.toPx())))
+            Spacer(Modifier.fillMaxWidth().padding(end = 6.dp).height(12.dp).drawWithCache {
+                val stroke = 1.dp.toPx()
+                val dots = PathEffect.dashPathEffect(floatArrayOf(stroke, 3 * stroke))
+                onDrawBehind {
+                    drawLine(colors.outline, Offset(0f, size.height), Offset(size.width, size.height), stroke,
+                        pathEffect = dots)
+                }
             })
             Text(book.indexTitle, Modifier.background(colors.background).padding(end = 5.dp),
                 style = MaterialTheme.typography.bodyMedium)
@@ -158,7 +169,9 @@ private fun BookLink(book: Book, modifier: Modifier, choose: () -> Unit) {
 @Composable
 internal fun EditionSheet(editions: List<Edition>, dismiss: () -> Unit, open: (String) -> Unit) {
     val colors = MaterialTheme.colorScheme
+    val title = stringResource(R.string.all_editions)
     ModalBottomSheet(
+        modifier = Modifier.semantics { paneTitle = title }.onEscape(dismiss),
         onDismissRequest = dismiss, sheetState = rememberModalBottomSheetState(skipPartiallyExpanded = true),
         containerColor = colors.background, contentColor = colors.onBackground, tonalElevation = 0.dp,
         sheetMaxWidth = 600.dp,
@@ -166,7 +179,7 @@ internal fun EditionSheet(editions: List<Edition>, dismiss: () -> Unit, open: (S
         Row(Modifier.fillMaxWidth().padding(start = 20.dp, end = 8.dp),
             verticalAlignment = Alignment.CenterVertically) {
             Icon(painterResource(R.drawable.ic_frontispiece), null, Modifier.size(42.dp, 32.dp), colors.primary)
-            Text(stringResource(R.string.all_editions), Modifier.weight(1f).padding(horizontal = 12.dp).semantics { heading() },
+            Text(title, Modifier.weight(1f).padding(horizontal = 12.dp).semantics { heading() },
                 style = MaterialTheme.typography.titleMedium.copy(fontSize = 18.sp, lineHeight = 26.sp))
             IconButton(dismiss) { Icon(painterResource(R.drawable.ic_close), stringResource(R.string.picker_close)) }
         }
@@ -191,7 +204,8 @@ private fun EditionCard(edition: Edition, open: () -> Unit) {
     Column(
         Modifier.padding(vertical = 6.dp).fillMaxWidth().clip(shape).background(colors.surface)
             .border(1.dp, colors.outlineVariant, shape).testTag("card-${edition.id}")
-            .clickable(role = Role.Button, onClick = open).heightIn(min = 114.dp).padding(14.dp),
+            .clickable(role = Role.Button, onClickLabel = stringResource(R.string.edition_index), onClick = open)
+            .heightIn(min = 114.dp).padding(14.dp),
         verticalArrangement = Arrangement.SpaceBetween,
     ) {
         Text(edition.name, style = type.titleMedium)
@@ -242,6 +256,7 @@ private fun EditionHeading(edition: Edition, details: Details, first: Book, star
             verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(12.dp),
         ) {
             Text(stringResource(R.string.read_start, first.indexTitle, first.chapters.first()),
+                Modifier.weight(1f, fill = false), textAlign = TextAlign.Center,
                 style = type.titleMedium, color = colors.background)
             Icon(painterResource(R.drawable.ic_up), null, Modifier.rotate(90f).size(19.dp), colors.background)
         }
@@ -256,10 +271,12 @@ private fun EditionSource(edition: Edition, first: Book, details: Details, top: 
     Column(Modifier.fillMaxWidth().padding(top = 24.dp), horizontalAlignment = Alignment.CenterHorizontally) {
         Ornament()
         IndexHeading(stringResource(R.string.reference))
-        TextButton({ open(details.url) }, Modifier.heightIn(min = 48.dp).testTag("source")) {
+        val external = stringResource(R.string.web_source)
+        TextButton({ open(details.url) }, Modifier.heightIn(min = 48.dp).testTag("source")
+            .semantics { onClick(label = external, action = null) }) {
             Text(stringResource(details.source), Modifier.weight(1f, fill = false), style = type.bodyMedium,
                 textAlign = TextAlign.Center)
-            Icon(painterResource(R.drawable.ic_external), stringResource(R.string.web_source),
+            Icon(painterResource(R.drawable.ic_external), null,
                 Modifier.padding(start = 6.dp).size(18.dp))
         }
         Text(stringResource(R.string.citation), Modifier.padding(top = 12.dp, bottom = 6.dp),

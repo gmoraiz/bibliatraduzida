@@ -1,6 +1,7 @@
 package com.bibliatraduzida.reader
 
 import androidx.compose.foundation.background
+import androidx.compose.foundation.gestures.animateScrollBy
 import androidx.compose.foundation.clickable
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Box
@@ -18,7 +19,7 @@ import androidx.compose.foundation.layout.width
 import androidx.compose.foundation.layout.widthIn
 import androidx.compose.foundation.lazy.LazyColumn
 import androidx.compose.foundation.lazy.LazyListState
-import androidx.compose.foundation.lazy.items
+import androidx.compose.foundation.lazy.itemsIndexed
 import androidx.compose.foundation.lazy.rememberLazyListState
 import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.foundation.text.selection.SelectionContainer
@@ -32,28 +33,40 @@ import androidx.compose.material3.TextButton
 import androidx.compose.material3.TopAppBar
 import androidx.compose.material3.TopAppBarDefaults
 import androidx.compose.material3.TopAppBarScrollBehavior
-import androidx.compose.material3.rememberTopAppBarState
+import androidx.compose.material3.TopAppBarState
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.LaunchedEffect
 import androidx.compose.runtime.getValue
+import androidx.compose.runtime.key
 import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.remember
 import androidx.compose.runtime.rememberCoroutineScope
 import androidx.compose.runtime.saveable.rememberSaveable
 import androidx.compose.runtime.setValue
-import androidx.compose.runtime.snapshotFlow
+import androidx.compose.runtime.derivedStateOf
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.draw.clipToBounds
 import androidx.compose.ui.draw.rotate
 import androidx.compose.ui.focus.onFocusChanged
 import androidx.compose.ui.graphics.Color
+import androidx.compose.ui.input.key.Key
+import androidx.compose.ui.input.key.KeyEventType
+import androidx.compose.ui.input.key.key
+import androidx.compose.ui.input.key.onPreviewKeyEvent
+import androidx.compose.ui.input.key.type
 import androidx.compose.ui.input.nestedscroll.nestedScroll
+import androidx.compose.ui.layout.onPlaced
+import androidx.compose.ui.layout.positionInParent
+import androidx.compose.ui.layout.onSizeChanged
 import androidx.compose.ui.platform.LocalDensity
 import androidx.compose.ui.platform.LocalFocusManager
 import androidx.compose.ui.platform.testTag
 import androidx.compose.ui.res.painterResource
 import androidx.compose.ui.res.stringResource
+import androidx.compose.ui.semantics.CustomAccessibilityAction
+import androidx.compose.ui.semantics.Role
+import androidx.compose.ui.semantics.customActions
 import androidx.compose.ui.semantics.clearAndSetSemantics
 import androidx.compose.ui.semantics.contentDescription
 import androidx.compose.ui.semantics.heading
@@ -62,20 +75,22 @@ import androidx.compose.ui.text.TextStyle
 import androidx.compose.ui.text.font.FontStyle
 import androidx.compose.ui.text.style.TextAlign
 import androidx.compose.ui.text.style.TextOverflow
+import androidx.compose.ui.unit.Dp
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
-import androidx.lifecycle.Lifecycle
-import androidx.lifecycle.compose.LifecycleEventEffect
 import com.bibliatraduzida.R
-import kotlinx.coroutines.flow.filterNotNull
 import kotlinx.coroutines.launch
+import kotlin.math.roundToInt
 
 @OptIn(ExperimentalMaterial3Api::class)
 @Composable
 internal fun ChapterReader(
     state: ReaderState,
     chapter: Chapter,
+    availableWidth: Int,
+    availableHeight: Int,
     navigate: (Location, VerseAnchor?) -> Unit,
+    saved: () -> ReadingPosition?,
     savePosition: (ReadingPosition) -> Unit,
     hintShown: () -> Unit,
     openIndex: (Book, Boolean) -> Unit,
@@ -85,22 +100,14 @@ internal fun ChapterReader(
     val edition = state.editions.first { it.id == location.editionId }
     val previous = edition.neighbor(location, -1)
     val next = edition.neighbor(location, 1)
-    val list = rememberLazyListState(
-        initialFirstVisibleItemIndex = state.resume?.index(chapter) ?: state.anchor?.listIndex(chapter) ?: 0,
-        initialFirstVisibleItemScrollOffset = state.resume?.offset ?: 0,
-    )
-    val bar = rememberTopAppBarState(initialHeightOffset = state.resume?.barOffset ?: 0f)
-    fun position(): ReadingPosition? {
-        if (list.layoutInfo.totalItemsCount == 0) return null
-        val item = list.firstVisibleItemIndex
-        val verse = chapter.verses.getOrNull(item - 1)?.let { VerseAnchor(it.number, it.occurrence) }
-        return ReadingPosition(location, item, list.firstVisibleItemScrollOffset, bar.heightOffset, verse)
+    val scroll = rememberReadingScroll(chapter, saved, state.anchor, availableWidth, availableHeight)
+    val list = scroll.list
+    val height = with(LocalDensity.current) { barHeight().roundToPx().toFloat() }
+    val bar = remember(scroll) {
+        val offset = if (scroll.resized && scroll.barOffset < 0) -height else scroll.barOffset.coerceIn(-height, 0f)
+        TopAppBarState(-height, offset, 0f)
     }
-    // Gravar ao parar a rolagem e ao sair do app, nunca durante a animação da prévia.
-    LaunchedEffect(list) {
-        snapshotFlow { if (list.isScrollInProgress) null else position() }.filterNotNull().collect(savePosition)
-    }
-    LifecycleEventEffect(Lifecycle.Event.ON_PAUSE) { position()?.let(savePosition) }
+    scroll.Track(location, { bar.heightOffset }, { bar.collapsedFraction in 0.001f..0.999f }, savePosition)
     val scope = rememberCoroutineScope()
     val turn = remember {
         PageTurn(scope) { direction ->
@@ -116,16 +123,30 @@ internal fun ChapterReader(
     val behavior = TopAppBarDefaults.enterAlwaysScrollBehavior(bar)
     // No topo, os controles são comuns às duas páginas. Durante a leitura, cada
     // folha leva a própria referência e o estado recolhido da barra.
-    val sharedBar = !list.canScrollBackward && behavior.state.heightOffset == 0f
+    val sharedBar by remember(list, bar) {
+        derivedStateOf { !list.canScrollBackward && bar.heightOffset == 0f }
+    }
     if (hint) LaunchedEffect(sharedBar) {
         if (!sharedBar) hint = false else hintShown()
     }
-    Column(Modifier.fillMaxSize()) {
+    Column(Modifier.fillMaxSize().onPreviewKeyEvent { event ->
+        if (event.type != KeyEventType.KeyDown || note != null || picker != null) return@onPreviewKeyEvent false
+        when (event.key) {
+            Key.PageDown, Key.PageUp -> scope.launch {
+                list.animateScrollBy(list.layoutInfo.viewportSize.height * if (event.key == Key.PageDown) .85f else -.85f)
+            }
+            Key.MoveHome -> scope.launch { list.scrollToItem(0); bar.heightOffset = 0f }
+            Key.MoveEnd -> scope.launch { list.scrollToItem(list.layoutInfo.totalItemsCount - 1) }
+            else -> return@onPreviewKeyEvent false
+        }
+        true
+    }) {
         if (sharedBar) {
             ReaderBar(edition, location, false, behavior, menu, openPicker)
             if (hint) BooksHint { hint = false }
         }
-        Box(Modifier.fillMaxSize().clipToBounds().pageGestures(turn, LocalFocusManager.current, previous != null, next != null)) {
+        Box(Modifier.fillMaxSize().clipToBounds()
+            .pageGestures(turn, LocalFocusManager.current, previous != null, next != null)) {
             val target = when (turn.direction) {
                 -1 -> previous
                 1 -> next
@@ -145,7 +166,11 @@ internal fun ChapterReader(
                 }
             }
             Box(Modifier.fillMaxSize().pageLayer(turn, false, Color.Black)) {
-                ChapterPage(edition, location, chapter, list, behavior, sharedBar, menu, openPicker, openNote, turn)
+                // Cada nova geometria precisa de seus próprios resultados de medida do texto.
+                key(scroll) {
+                    ChapterPage(edition, location, chapter, list, behavior, sharedBar, menu, openPicker, openNote,
+                        turn, scroll)
+                }
             }
         }
     }
@@ -199,6 +224,7 @@ private fun ChapterPage(
     pick: (Picker) -> Unit,
     showNote: (String) -> Unit,
     turn: PageTurn? = null,
+    scroll: ReadingScroll? = null,
 ) {
     val book = edition.book(location.bookId)
     val scope = rememberCoroutineScope()
@@ -211,25 +237,44 @@ private fun ChapterPage(
             val wide = maxWidth > 600.dp
             val body = if (wide) MaterialTheme.typography.bodyLarge.copy(fontSize = 19.sp, lineHeight = 31.sp)
                 else MaterialTheme.typography.bodyLarge
-            LazyColumn(
-                state = list,
-                modifier = Modifier.fillMaxSize().testTag("chapter").nestedScroll(behavior.nestedScrollConnection),
-                contentPadding = PaddingValues(horizontal = if (wide) 24.dp else 16.dp, vertical = 20.dp),
-                verticalArrangement = Arrangement.spacedBy(8.dp),
-            ) {
-                item(key = "title") { ChapterHeading(book, chapter, pick, showNote) }
-                items(chapter.verses, key = { "${it.number}/${it.occurrence}" }) { verse ->
-                    VerseRow(verse, body, showNote, turn)
+            val digits = remember(chapter) { chapter.verses.maxOf { it.printedNumber.length.coerceAtMost(3) } }
+            val gutter = with(LocalDensity.current) { 14.sp.toDp() * (if (digits < 3) 1.56f else 2.14f) }
+            val before = stringResource(R.string.previous_chapter)
+            val after = stringResource(R.string.next_chapter)
+            val turns = remember(turn, before, after) {
+                buildList {
+                    if (turn != null && edition.neighbor(location, -1) != null)
+                        add(CustomAccessibilityAction(before) { turn.step(-1); true })
+                    if (turn != null && edition.neighbor(location, 1) != null)
+                        add(CustomAccessibilityAction(after) { turn.step(1); true })
                 }
-                items(chapter.bios) { bio ->
-                    SelectablePassage(bio, MaterialTheme.typography.bodyMedium, showNote, turn, Modifier.padding(top = 12.dp))
-                }
-                item(key = "end") {
-                    Ornament()
-                    Footer(edition, location, { turn?.step(it) }) {
-                        scope.launch {
-                            list.animateScrollToItem(0)
-                            behavior.state.heightOffset = 0f
+            }
+            Box(Modifier.fillMaxSize()) {
+                LazyColumn(
+                    state = list,
+                    modifier = Modifier.fillMaxSize().testTag("chapter").nestedScroll(behavior.nestedScrollConnection)
+                        .semantics { customActions = turns },
+                    contentPadding = PaddingValues(horizontal = if (wide) 24.dp else 16.dp, vertical = 20.dp),
+                    verticalArrangement = Arrangement.spacedBy(8.dp),
+                ) {
+                    item(key = "title") { ChapterHeading(book, chapter, pick, showNote, scroll?.lines(0)) }
+                    itemsIndexed(chapter.verses, key = { _, v -> v.key },
+                        contentType = { _, _ -> "verse" }) { i, verse ->
+                        VerseRow(verse, body, showNote, turn, gutter, scroll?.lines(i + 1))
+                    }
+                    itemsIndexed(chapter.bios) { i, bio ->
+                        val lines = scroll?.lines(chapter.verses.size + 1 + i)
+                        lines?.headingHeight = with(LocalDensity.current) { 12.dp.roundToPx() }
+                        SelectablePassage(bio, MaterialTheme.typography.bodyMedium, showNote, turn,
+                            Modifier.padding(top = 12.dp), lines)
+                    }
+                    item(key = "end") {
+                        Ornament()
+                        Footer(edition, location, { turn?.step(it) }) {
+                            scope.launch {
+                                list.animateScrollToItem(0)
+                                behavior.state.heightOffset = 0f
+                            }
                         }
                     }
                 }
@@ -245,21 +290,32 @@ private fun SelectablePassage(
     showNote: (String) -> Unit,
     turn: PageTurn?,
     modifier: Modifier = Modifier,
+    lines: ReadingLines? = null,
 ) {
-    SelectionContainer(Modifier.onFocusChanged { if (it.isFocused) turn?.textSelected = true }) {
-        ReadingText(text, style, showNote, modifier)
+    if (turn == null) {
+        ReadingText(text, style, showNote, modifier, preview = true)
+        return
+    }
+    SelectionContainer(Modifier.onFocusChanged { if (it.isFocused) turn.textSelected = true }) {
+        ReadingText(text, style, showNote, modifier, lines = lines)
     }
 }
 
+private val Verse.key get() = "$number/$occurrence"
+
 @Composable
-private fun VerseRow(verse: Verse, body: TextStyle, showNote: (String) -> Unit, turn: PageTurn?) {
+private fun VerseRow(
+    verse: Verse, body: TextStyle, showNote: (String) -> Unit, turn: PageTurn?, column: Dp, lines: ReadingLines?,
+) {
     val colors = MaterialTheme.colorScheme
     val type = MaterialTheme.typography
-    val gutter = with(LocalDensity.current) { (if (verse.printedNumber.length < 3) 22.sp else 32.sp).toDp() }
+    val gutter = if (verse.printedNumber.length <= 3) column else
+        with(LocalDensity.current) { 14.sp.toDp() * (.65f * verse.printedNumber.length) }
     Column(Modifier.fillMaxWidth()) {
         if (verse.heading.text.isNotBlank()) {
             ReadingText(verse.heading, type.bodyMedium.copy(color = colors.onSurfaceVariant), showNote,
-                Modifier.padding(start = gutter + 10.dp, top = 12.dp, bottom = 6.dp))
+                Modifier.onSizeChanged { lines?.headingHeight = it.height }.semantics { heading() }
+                    .padding(start = gutter + 10.dp, top = 12.dp, bottom = 6.dp))
         }
         Row(Modifier.fillMaxWidth()) {
             if (verse.printedNumber.isNotEmpty()) {
@@ -272,7 +328,8 @@ private fun VerseRow(verse: Verse, body: TextStyle, showNote: (String) -> Unit, 
                 )
             }
             Box(Modifier.alignByBaseline().padding(start = if (verse.printedNumber.isEmpty()) gutter + 10.dp else 10.dp)) {
-                SelectablePassage(verse.text, body, showNote, turn, Modifier.testTag("verse-${verse.number}"))
+                val modifier = Modifier.testTag("verse-${verse.number}")
+                SelectablePassage(verse.text, body, showNote, turn, modifier, lines)
             }
         }
         if (verse.margin.text.isNotBlank()) {
@@ -286,6 +343,9 @@ private fun VerseRow(verse: Verse, body: TextStyle, showNote: (String) -> Unit, 
 
 private fun Edition.reference(location: Location) = "${book(location.bookId).shortTitle} ${location.number}"
 
+@Composable
+private fun barHeight() = maxOf(64.dp, with(LocalDensity.current) { 46.sp.toDp() } + 12.dp)
+
 @OptIn(ExperimentalMaterial3Api::class)
 @Composable
 private fun ReaderBar(
@@ -298,11 +358,20 @@ private fun ReaderBar(
 ) {
     val colors = MaterialTheme.colorScheme
     val type = MaterialTheme.typography
+    val compactName = if (pastTitle && LocalDensity.current.fontScale >= 1.5f) {
+        when (edition.id) {
+            "figueiredo" -> "Ed. de 1950"
+            "figueiredo-original" -> "Ed. original"
+            "vulgata" -> "Vulgata"
+            "douay-rheims" -> "Douay-Rheims"
+            else -> edition.name
+        }
+    } else edition.name
     TopAppBar(
         title = {
             Row(
                 Modifier.testTag("open-editions")
-                    .clickable(onClickLabel = stringResource(R.string.picker_editions)) { pick(Picker.Editions) }
+                    .clickable(role = Role.Button, onClickLabel = stringResource(R.string.picker_editions)) { pick(Picker.Editions) }
                     .heightIn(min = 48.dp),
                 verticalAlignment = Alignment.CenterVertically,
             ) {
@@ -311,7 +380,9 @@ private fun ReaderBar(
                         Text(edition.reference(location), style = type.titleMedium, maxLines = 1, overflow = TextOverflow.Ellipsis)
                     }
                     Text(
-                        edition.name, maxLines = if (pastTitle) 1 else 2, overflow = TextOverflow.Ellipsis,
+                        compactName, modifier = if (compactName == edition.name) Modifier else
+                            Modifier.clearAndSetSemantics { contentDescription = edition.name },
+                        maxLines = if (pastTitle) 1 else 2, overflow = TextOverflow.Ellipsis,
                         style = if (pastTitle) type.bodySmall else type.titleMedium,
                         color = if (pastTitle) colors.secondary else colors.onSurfaceVariant,
                     )
@@ -338,17 +409,19 @@ private fun ReaderBar(
             containerColor = colors.background, scrolledContainerColor = colors.background,
         ),
         windowInsets = WindowInsets(0, 0, 0, 0),
-        expandedHeight = maxOf(64.dp, with(LocalDensity.current) { 46.sp.toDp() } + 12.dp),
+        expandedHeight = barHeight(),
         scrollBehavior = behavior,
     )
 }
 
 @Composable
-private fun ChapterHeading(book: Book, chapter: Chapter, pick: (Picker) -> Unit, showNote: (String) -> Unit) {
+private fun ChapterHeading(
+    book: Book, chapter: Chapter, pick: (Picker) -> Unit, showNote: (String) -> Unit, lines: ReadingLines?,
+) {
     val colors = MaterialTheme.colorScheme
     Column(Modifier.fillMaxWidth(), horizontalAlignment = Alignment.CenterHorizontally) {
         Box(
-            Modifier.clickable(onClickLabel = stringResource(R.string.picker_books)) { pick(Picker.Books) }
+            Modifier.clickable(role = Role.Button, onClickLabel = stringResource(R.string.picker_books)) { pick(Picker.Books) }
                 .padding(horizontal = 8.dp).heightIn(min = 48.dp),
             contentAlignment = Alignment.Center,
         ) {
@@ -363,7 +436,7 @@ private fun ChapterHeading(book: Book, chapter: Chapter, pick: (Picker) -> Unit,
                 stringResource(title, chapter.number), style = MaterialTheme.typography.headlineLarge,
                 textAlign = TextAlign.Center,
                 modifier = Modifier.weight(1f, fill = false).semantics { heading() }
-                    .clickable(onClickLabel = stringResource(R.string.picker_chapters, book.shortTitle)) { pick(Picker.Chapters) }
+                    .clickable(role = Role.Button, onClickLabel = stringResource(R.string.picker_chapters, book.shortTitle)) { pick(Picker.Chapters) }
                     .heightIn(min = 48.dp),
             )
             if (chapter.titleNote.text.isNotEmpty()) {
@@ -377,7 +450,8 @@ private fun ChapterHeading(book: Book, chapter: Chapter, pick: (Picker) -> Unit,
                 MaterialTheme.typography.bodyMedium.copy(
                     fontStyle = FontStyle.Italic, textAlign = TextAlign.Center, color = colors.secondary,
                 ),
-                showNote, Modifier.widthIn(max = 540.dp).padding(horizontal = 6.dp),
+                showNote, Modifier.onPlaced { lines?.headingHeight = it.positionInParent().y.roundToInt() }
+                    .widthIn(max = 540.dp).padding(horizontal = 6.dp), lines = lines,
             )
             HorizontalDivider(Modifier.padding(top = 21.dp, bottom = 12.dp).width(48.dp), color = colors.outline)
         }
@@ -398,7 +472,7 @@ private fun Footer(edition: Edition, location: Location, step: (Int) -> Unit, to
             Box(Modifier.weight(1f), contentAlignment = if (forward) Alignment.CenterEnd else Alignment.CenterStart) {
                 if (destination != null) {
                     Column(
-                        Modifier.testTag(if (forward) "next" else "previous").clickable { step(delta) }
+                        Modifier.testTag(if (forward) "next" else "previous").clickable(role = Role.Button) { step(delta) }
                             .heightIn(min = 48.dp).padding(6.dp),
                         horizontalAlignment = if (forward) Alignment.End else Alignment.Start,
                     ) {

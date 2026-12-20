@@ -14,4 +14,6 @@
     <string name="close_note">Fechar nota</string>
     <string name="read_error">Não foi possível abrir o conteúdo salvo.</string>
     <string name="retry">Tentar novamente</string>
+    <string name="previous_chapter">Capítulo anterior</string>
+    <string name="next_chapter">Próximo capítulo</string>
 </resources>

@@ -66,6 +66,23 @@ class NavigationUiTest {
     }
 
     @Test
+    fun deliberateReversalCancelsAndShortFlingAdvances() {
+        val chapter = compose.onNodeWithTag("chapter")
+        chapter.performTouchInput {
+            down(Offset(width * .84f, height * .52f))
+            moveTo(Offset(width * .14f, height * .52f), delayMillis = 150)
+            moveTo(Offset(width * .48f, height * .52f), delayMillis = 140)
+            advanceEventTime(120)
+            up()
+        }
+        waitFor("Capítulo 1")
+        chapter.performTouchInput {
+            swipe(Offset(width * .83f, height * .52f), Offset(width * .58f, height * .52f), 95)
+        }
+        waitFor("Capítulo 2")
+    }
+
+    @Test
     fun selectingTextAndUsingTwoFingersDoNotTurnPages() {
         compose.onNodeWithTag("verse-1", useUnmergedTree = true).performTouchInput {
             longClick(Offset(width * .4f, height * .25f))

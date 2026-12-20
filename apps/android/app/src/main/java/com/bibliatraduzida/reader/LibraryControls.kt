@@ -3,10 +3,9 @@ package com.bibliatraduzida.reader
 import android.content.ActivityNotFoundException
 import android.content.Intent
 import android.widget.Toast
-import androidx.compose.animation.animateColorAsState
-import androidx.compose.animation.core.tween
 import androidx.compose.foundation.background
 import androidx.compose.foundation.clickable
+import androidx.compose.foundation.focusGroup
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.BoxWithConstraints
@@ -35,6 +34,11 @@ import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.draw.clip
 import androidx.compose.ui.draw.rotate
+import androidx.compose.ui.input.key.Key
+import androidx.compose.ui.input.key.KeyEventType
+import androidx.compose.ui.input.key.key
+import androidx.compose.ui.input.key.onPreviewKeyEvent
+import androidx.compose.ui.input.key.type
 import androidx.compose.ui.platform.LocalContext
 import androidx.compose.ui.platform.LocalDensity
 import androidx.compose.ui.platform.testTag
@@ -42,12 +46,11 @@ import androidx.compose.ui.res.painterResource
 import androidx.compose.ui.res.pluralStringResource
 import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.semantics.Role
-import androidx.compose.ui.semantics.clearAndSetSemantics
 import androidx.compose.ui.semantics.contentDescription
 import androidx.compose.ui.semantics.heading
 import androidx.compose.ui.semantics.semantics
+import androidx.compose.ui.text.style.LineBreak
 import androidx.compose.ui.text.style.TextAlign
-import androidx.compose.ui.text.style.TextOverflow
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
 import androidx.core.net.toUri
@@ -78,9 +81,10 @@ internal fun LibraryMenu(
             fun action(label: Int, drawable: Int, tag: String, click: () -> Unit) {
                 val title = stringResource(label)
                 DropdownMenuItem(
-                    text = { Text(title, style = MaterialTheme.typography.bodyMedium, color = colors.onSurface) },
+                    text = { Text(title, Modifier.padding(vertical = 6.dp),
+                        style = MaterialTheme.typography.bodyMedium, color = colors.onSurface) },
                     leadingIcon = { Icon(painterResource(drawable), null, Modifier.size(22.dp), tint = colors.primary) },
-                    modifier = Modifier.testTag(tag).semantics { contentDescription = title },
+                    modifier = Modifier.heightIn(min = 48.dp).testTag(tag).semantics { contentDescription = title },
                     onClick = { expanded = false; click() },
                 )
             }
@@ -109,12 +113,13 @@ internal fun IndexBar(
         }
         Row(
             Modifier.weight(1f).then(if (edition != null)
-                Modifier.clickable(onClickLabel = stringResource(R.string.edition_index), onClick = edition)
+                Modifier.clickable(role = Role.Button, onClickLabel = stringResource(R.string.edition_index), onClick = edition)
                 else Modifier).heightIn(min = 48.dp),
             verticalAlignment = Alignment.CenterVertically,
         ) {
-            Text(title, Modifier.weight(1f, fill = false), maxLines = 2, overflow = TextOverflow.Ellipsis,
-                style = MaterialTheme.typography.titleMedium, color = colors.onSurfaceVariant)
+            Text(title, Modifier.weight(1f, fill = false),
+                style = MaterialTheme.typography.titleMedium.copy(lineBreak = LineBreak.Heading),
+                color = colors.onSurfaceVariant)
             if (edition != null) Icon(painterResource(R.drawable.ic_chevron), null,
                 Modifier.padding(start = 4.dp).rotate(-90f), colors.primary)
         }
@@ -147,14 +152,13 @@ internal fun Segments(
     val colors = MaterialTheme.colorScheme
     BoxWithConstraints(Modifier.fillMaxWidth()) {
         val small = maxWidth < with(LocalDensity.current) { 14.sp.toDp() * (if (icons.isEmpty()) 23.5f else 21f) }
-        Row(Modifier.fillMaxWidth().selectableGroup().clip(RoundedCornerShape(14.dp))
+        Row(Modifier.fillMaxWidth().selectableGroup().focusGroup().clip(RoundedCornerShape(14.dp))
             .background(colors.primaryContainer).padding(4.dp)) {
             labels.forEachIndexed { i, name ->
                 val active = i == selected
-                val background by animateColorAsState(if (active) colors.primary else colors.primaryContainer,
-                    tween(200), label = "Seleção")
-                val ink by animateColorAsState(if (active) colors.background else colors.onSurfaceVariant,
-                    tween(200), label = "Rótulo")
+                // Alternar o par de cores junto. A interpolação torna o texto ilegível no meio da troca.
+                val background = if (active) colors.primary else colors.primaryContainer
+                val ink = if (active) colors.background else colors.onSurfaceVariant
                 Row(
                     Modifier.weight(1f).heightIn(min = 48.dp).clip(RoundedCornerShape(10.dp))
                         .background(background).testTag(tags[i])
@@ -173,13 +177,27 @@ internal fun Segments(
 }
 
 @Composable
+private fun Book.countLabel(): String {
+    val count = chapters.size
+    return pluralStringResource(if (id == "salmos") R.plurals.psalm_count else R.plurals.picker_count, count, count)
+}
+
+// Uma única descrição por botão evita que a contagem esconda o nome do livro no TalkBack.
+@Composable
+internal fun Book.accessibleTitle() = stringResource(R.string.book_with_count, indexTitle, countLabel())
+
+@Composable
 internal fun ChapterCount(book: Book, modifier: Modifier = Modifier, short: Boolean = false) {
-    val size = book.chapters.size
-    val label = pluralStringResource(if (book.id == "salmos") R.plurals.psalm_count else R.plurals.picker_count, size, size)
-    if (short) Text(size.toString(), modifier.clearAndSetSemantics { contentDescription = label },
+    if (short) Text(book.chapters.size.toString(), modifier,
         color = MaterialTheme.colorScheme.secondary,
         style = MaterialTheme.typography.bodySmall.copy(fontFeatureSettings = "lnum, tnum", fontSize = 14.sp))
-    else IndexHeading(label, modifier)
+    else IndexHeading(book.countLabel(), modifier)
+}
+
+internal fun Modifier.onEscape(close: () -> Unit): Modifier = onPreviewKeyEvent { event ->
+    if (event.key != Key.Escape) return@onPreviewKeyEvent false
+    if (event.type == KeyEventType.KeyUp) close()
+    true
 }
 
 @Composable

@@ -2,6 +2,8 @@
     <string name="picker_editions">Escolher edição</string>
     <string name="picker_books">Escolher livro</string>
     <string name="picker_all_books">Livros</string>
+    <string name="picker_index">Índice</string>
+    <string name="book_with_count">%1$s, %2$s</string>
     <string name="picker_chapters">Capítulos de %1$s</string>
     <string name="picker_close">Fechar seleção</string>
     <string name="picker_old">Antigo</string>

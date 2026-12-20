@@ -23,7 +23,6 @@ data class ReaderState(
     val location: Location = Location("figueiredo", "genesis", 1),
     val pages: Map<Location, Chapter> = emptyMap(),
     val anchor: VerseAnchor? = null,
-    val resume: ReadingPosition? = null,
     val showBooksHint: Boolean = false,
     val dark: Boolean? = null,
     val failed: Boolean = false,
@@ -34,10 +33,10 @@ class ReaderViewModel(application: Application) : AndroidViewModel(application) 
     private val current = MutableStateFlow(ReaderState())
     val state = current.asStateFlow()
     private var loading: Job? = null
-    private var saved: ReadingPosition? = null
+    internal var saved: ReadingPosition? = null
+        private set
     internal var path by mutableStateOf(listOf(reading))
     internal var serial = 0L
-
     init {
         load()
     }
@@ -47,27 +46,28 @@ class ReaderViewModel(application: Application) : AndroidViewModel(application) 
 
     fun load() {
         if (current.value.editions.isNotEmpty()) {
-            navigate(current.value.location, current.value.anchor)
+            val state = current.value
+            navigate(state.location, state.anchor)
             return
         }
         loading?.cancel()
         loading = viewModelScope.launch {
             current.update { it.copy(failed = false) }
             try {
-                val catalog = withContext(Dispatchers.IO) {
+                val (catalog, start) = withContext(Dispatchers.IO) {
                     val editions = parseNavigation(read("navegacao.json"))
-                    val position = ReadingPosition.decode(preferences.getString("lastReading", null), editions)
+                    val stored = preferences.all
+                    val position = ReadingPosition.decode(stored["lastReading"] as? String, editions)
                     ReaderState(
                         editions = editions,
                         location = position?.location ?: Location("figueiredo", "genesis", 1),
-                        resume = position,
-                        showBooksHint = !preferences.getBoolean("booksHintSeen", false),
-                        dark = if (preferences.contains("dark")) preferences.getBoolean("dark", false) else null,
-                    )
+                        showBooksHint = stored["booksHintSeen"] != true,
+                        dark = stored["dark"] as? Boolean,
+                    ) to position
                 }
-                saved = catalog.resume
+                saved = start
                 current.value = catalog
-                preload(catalog.location, null, catalog.resume)
+                preload(current.value.location)
             } catch (cancelled: CancellationException) {
                 throw cancelled
             } catch (failure: Exception) {
@@ -83,17 +83,19 @@ class ReaderViewModel(application: Application) : AndroidViewModel(application) 
 
     fun navigate(destination: Location, anchor: VerseAnchor?) {
         loading?.cancel()
-        loading = viewModelScope.launch { preload(destination, anchor) }
+        saved = null
+        current.update { it.copy(location = destination, anchor = anchor) }
+        loading = viewModelScope.launch { preload(destination) }
     }
 
-    private suspend fun preload(destination: Location, anchor: VerseAnchor?, resume: ReadingPosition? = null) {
+    private suspend fun preload(destination: Location) {
         try {
             val edition = current.value.editions.first { it.id == destination.editionId }
             val neighbors = listOfNotNull(edition.neighbor(destination, -1), edition.neighbor(destination, 1))
             // Reaproveitar a prévia ao virar e descartar as páginas que saíram da janela.
             current.update { old ->
                 old.copy(
-                    location = destination, anchor = anchor, resume = resume, failed = false,
+                    failed = false,
                     pages = old.pages.filterKeys { it == destination || it in neighbors },
                 )
             }
