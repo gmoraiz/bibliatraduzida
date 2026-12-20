@@ -1,0 +1,17 @@
+<resources>
+    <string name="app_name">Bíblia Traduzida</string>
+    <string name="chapter">Capítulo %1$d</string>
+    <string name="psalm">Salmo %1$d</string>
+    <string name="verse">Versículo %1$s</string>
+    <string name="margin">À margem</string>
+    <string name="previous">Anterior</string>
+    <string name="next">Próximo</string>
+    <string name="top">Voltar ao início</string>
+    <string name="light_theme">Ativar tema claro</string>
+    <string name="dark_theme">Ativar tema escuro</string>
+    <string name="open_note">Abrir nota %1$s</string>
+    <string name="note">Nota</string>
+    <string name="close_note">Fechar nota</string>
+    <string name="read_error">Não foi possível abrir o conteúdo salvo.</string>
+    <string name="retry">Tentar novamente</string>
+</resources>

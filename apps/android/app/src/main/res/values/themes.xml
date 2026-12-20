@@ -1,0 +1,9 @@
+<resources>
+    <style name="Theme.BibliaTraduzida" parent="android:style/Theme.Material.Light.NoActionBar">
+        <item name="android:windowBackground">@color/paper</item>
+        <item name="android:colorAccent">@color/accent</item>
+        <item name="android:windowNoTitle">true</item>
+    </style>
+    <color name="paper">#fbf9f5</color>
+    <color name="accent">#9a2f1f</color>
+</resources>
