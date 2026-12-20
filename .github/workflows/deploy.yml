@@ -25,6 +25,10 @@ jobs:
       - run: npm ci
       - run: node --test tests/*.test.js
       - run: npm run build
+      - name: Preparar Android App Links
+        env:
+          ANDROID_APP_CERT_SHA256: ${{ vars.ANDROID_APP_CERT_SHA256 }}
+        run: node scripts/assetlinks.mjs
       - uses: actions/upload-pages-artifact@v3
         with:
           path: dist
