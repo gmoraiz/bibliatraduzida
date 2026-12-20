@@ -133,9 +133,9 @@ internal fun Library(reader: ReaderViewModel, state: ReaderState, dark: Boolean)
                                         state, chapter, constraints.maxWidth, constraints.maxHeight,
                                         reader::navigate, reader::saved, reader::savePosition, reader::hintShown, reader::clearMark,
                                         { book, expand -> contents(edition.id, book.id, expand) },
-                                    ) {
+                                    ) { shareChapter ->
                                         LibraryMenu(dark, toggle, editions, edition = { catalog(edition.id) },
-                                            book = { contents(edition.id, location.bookId, false) })
+                                            book = { contents(edition.id, location.bookId, false) }, shareChapter = shareChapter)
                                     }
                                 }
                             }

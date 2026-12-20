@@ -101,8 +101,16 @@ internal fun ChapterReader(
     hintShown: () -> Unit,
     clearMark: () -> Unit,
     openIndex: (Book, Boolean) -> Unit,
-    menu: @Composable () -> Unit,
+    menuContent: @Composable (() -> Unit) -> Unit,
 ) {
+    var sharing by rememberSaveable { mutableStateOf(false) }
+    var selected by rememberSaveable { mutableStateOf<IntArray?>(null) }
+    fun openShare(range: PassageRange?) {
+        clearMark()
+        selected = range?.let { intArrayOf(it.first, it.start, it.last, it.end) }
+        sharing = true
+    }
+    val menu: @Composable () -> Unit = { menuContent { openShare(null) } }
     val location = state.location
     val edition = state.editions.first { it.id == location.editionId }
     val previous = edition.neighbor(location, -1)
@@ -118,11 +126,7 @@ internal fun ChapterReader(
     val scroll = rememberReadingScroll(chapter, saved, anchor, availableWidth, availableHeight)
     val context = LocalContext.current
     val share: (Verse) -> Unit = remember(chapter, location, clearMark) {
-        { verse ->
-            clearMark()
-            val range = chapter.fullVerseRange(chapter.verses.indexOf(verse))
-            chapter.toSharedPassage(edition, location, range)?.let { context.shareText(it.edition, it.message) }
-        }
+        { verse -> openShare(chapter.fullVerseRange(chapter.verses.indexOf(verse))) }
     }
     val list = scroll.list
     val height = with(LocalDensity.current) { barHeight().roundToPx().toFloat() }
@@ -137,6 +141,12 @@ internal fun ChapterReader(
             (if (direction > 0) next else previous)?.let { navigate(it, null) }
         }
     }
+    val selection = remember(scroll) { PassageSelection(list, turn) }
+    SelectionActions(selection, copy = { range, withReference ->
+        chapter.toSharedPassage(edition, location, range)?.let {
+            context.copyPassage(it.reference, if (withReference) it.citation else it.text)
+        }
+    }, share = ::openShare)
     var picker by rememberSaveable { mutableStateOf<Picker?>(null) }
     var note by rememberSaveable { mutableStateOf<String?>(null) }
     val openNote = remember { { key: String -> note = key } }
@@ -192,12 +202,16 @@ internal fun ChapterReader(
                 // Cada nova geometria precisa de seus próprios resultados de medida do texto.
                 key(scroll) {
                     ChapterPage(edition, location, chapter, list, behavior, sharedBar, menu, openPicker, openNote,
-                        turn, scroll, markedVerse?.key, share)
+                        turn, scroll, markedVerse?.key, share, selection)
                 }
             }
         }
     }
     // Nenhum painel participa da rolagem nem da virada do capítulo.
+    if (sharing) {
+        val range = selected?.let { PassageRange(it[0], it[1], it[2], it[3]) }
+        ShareSheet(chapter, edition, location, range, ::openShare) { sharing = false }
+    }
     note?.let { chapter.notes.resolveNote(it) }?.let { NoteSheet(it, onDismiss = { note = null }) }
     picker?.let { panel ->
         PickerSheet(panel, state.editions, location, onChoose = { destination ->
@@ -250,6 +264,7 @@ private fun ChapterPage(
     scroll: ReadingScroll? = null,
     selectedKey: String? = null,
     share: ((Verse) -> Unit)? = null,
+    selection: PassageSelection? = null,
 ) {
     val book = edition.book(location.bookId)
     val scope = rememberCoroutineScope()
@@ -274,7 +289,7 @@ private fun ChapterPage(
                         add(CustomAccessibilityAction(after) { turn.step(1); true })
                 }
             }
-            Box(Modifier.fillMaxSize()) {
+            Box(Modifier.fillMaxSize().selectionViewport(selection)) {
                 LazyColumn(
                     state = list,
                     modifier = Modifier.fillMaxSize().testTag("chapter").nestedScroll(behavior.nestedScrollConnection)
@@ -286,7 +301,8 @@ private fun ChapterPage(
                     itemsIndexed(chapter.verses, key = { _, v -> v.key },
                         contentType = { _, _ -> "verse" }) { i, verse ->
                         VerseRow(verse, body, showNote, turn, gutter, scroll?.lines(i + 1),
-                            marked = selectedKey != null && selectedKey == verse.key, share = share)
+                            marked = selectedKey != null && selectedKey == verse.key, share = share,
+                            selection = selection, index = i)
                     }
                     itemsIndexed(chapter.bios) { i, bio ->
                         val lines = scroll?.lines(chapter.verses.size + 1 + i)
@@ -332,7 +348,7 @@ private val Verse.key get() = "$number/$occurrence"
 @Composable
 private fun VerseRow(
     verse: Verse, body: TextStyle, showNote: (String) -> Unit, turn: PageTurn?, column: Dp, lines: ReadingLines?,
-    marked: Boolean, share: ((Verse) -> Unit)?,
+    marked: Boolean, share: ((Verse) -> Unit)?, selection: PassageSelection?, index: Int,
 ) {
     val colors = MaterialTheme.colorScheme
     val type = MaterialTheme.typography
@@ -345,6 +361,7 @@ private fun VerseRow(
                     .padding(start = gutter + 10.dp, top = 12.dp, bottom = 6.dp))
         }
         val highlight = if (!marked) Modifier else Modifier.drawBehind {
+            if (selection?.range != null) return@drawBehind
             // Pintar no espaço entre linhas sem alterar a medida ou a posição salva.
             val x = 6.dp.toPx()
             val y = 3.dp.toPx()
@@ -369,7 +386,11 @@ private fun VerseRow(
             }
             Box(Modifier.alignByBaseline().padding(start = if (verse.printedNumber.isEmpty()) gutter + 10.dp else 10.dp)) {
                 val modifier = Modifier.testTag("verse-${verse.number}")
-                SelectablePassage(verse.text, body, showNote, turn, modifier, lines)
+                if (selection != null && lines != null) {
+                    ReadingText(verse.text, body, showNote, with(selection) { modifier.row(index, lines) }, lines = lines)
+                } else {
+                    ReadingText(verse.text, body, showNote, modifier, preview = true)
+                }
             }
         }
         if (verse.margin.text.isNotBlank()) {

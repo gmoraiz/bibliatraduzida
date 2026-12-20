@@ -43,3 +43,7 @@ A [Douay-Rheims de 1 Samuel](edicoes/douay-rheims/1-samuel/index.json) tem 31 ca
 Com Node.js e npm instalados, execute `npm ci` e `npm run dev`. O comando `npm run build` gera o site estático em `dist/`. Os fac-símiles já publicados em `edicoes/` continuam nos endereços usados pelo leitor.
 
 Para testar o PWA, execute `npm run build` e `npm run preview`. O [guia de leitura sem internet](docs/leitura-offline.md) explica como baixar as quatro edições e atualizar os livros no aparelho.
+
+## Android
+
+O [leitor Android nativo](apps/android/README.md) começa em Gênesis 1 de 1950 e retoma a última leitura ao reabrir. Inclui as quatro edições offline, com [índices, introduções e sumários](docs/android/indices.md), notas, dois temas e [navegação entre capítulos e livros](docs/android/navegacao.md). O [plano](docs/plano-android.md) prevê [atualizações apenas dos textos alterados](docs/android/acervo.md). O [inventário de recursos](docs/android/recursos.md) e o [roteiro de comparação](docs/android/paridade.md) orientam as mudanças nas duas plataformas.

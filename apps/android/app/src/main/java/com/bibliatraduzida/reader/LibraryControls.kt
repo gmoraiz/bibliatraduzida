@@ -65,6 +65,7 @@ internal fun LibraryMenu(
     edition: (() -> Unit)? = null,
     book: (() -> Unit)? = null,
     top: (() -> Unit)? = null,
+    shareChapter: (() -> Unit)? = null,
 ) {
     var expanded by remember { mutableStateOf(false) }
     val colors = MaterialTheme.colorScheme
@@ -92,6 +93,7 @@ internal fun LibraryMenu(
             if (book != null) action(R.string.book_index, R.drawable.ic_list, "go-book", book)
             if (edition != null) action(R.string.edition_index, R.drawable.ic_library, "go-edition", edition)
             action(R.string.all_editions, R.drawable.ic_grid, "go-editions", editions)
+            if (shareChapter != null) action(R.string.share_chapter, R.drawable.ic_share, "share-chapter", shareChapter)
             if (top != null) action(R.string.page_top, R.drawable.ic_up, "go-top", top)
             HorizontalDivider(color = colors.outlineVariant)
             action(if (dark) R.string.light_theme else R.string.dark_theme,
