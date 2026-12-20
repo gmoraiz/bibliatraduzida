@@ -1,0 +1,13 @@
+<resources>
+    <string name="picker_editions">Escolher edição</string>
+    <string name="picker_books">Escolher livro</string>
+    <string name="picker_all_books">Livros</string>
+    <string name="picker_chapters">Capítulos de %1$s</string>
+    <string name="picker_close">Fechar seleção</string>
+    <string name="picker_old">Antigo</string>
+    <string name="picker_new">Novo</string>
+    <plurals name="picker_count">
+        <item quantity="one">%1$d capítulo</item>
+        <item quantity="other">%1$d capítulos</item>
+    </plurals>
+</resources>
