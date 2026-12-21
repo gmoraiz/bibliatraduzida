@@ -7,7 +7,11 @@ data class Note(
     val text: RichText,
     val corrections: List<Correction> = emptyList(),
     val initialCorrection: Int? = null,
+    val diagrams: List<NoteDiagram> = emptyList(),
 )
+
+/** Caminho nos assets e intervalo da descrição no corpo da nota, com fim exclusivo. */
+data class NoteDiagram(val asset: String, val start: Int, val end: Int)
 
 data class Correction(
     val suggestion: String,
@@ -45,12 +49,19 @@ internal data class CorrectionTarget(val key: String, val index: Int, val marker
 internal fun parseNote(data: JSONObject): Note {
     val label = data.getString("rotulo")
     val text = data.getString("texto")
-    val items = data.optJSONArray("correcoes") ?: return Note(parseText(label), parseText(text))
-    val corrections = List(items.length()) { correction(items.getJSONObject(it)) }
+    val diagrams = if ("<img " in text) mutableListOf<NoteDiagram>() else null
+    val items = data.optJSONArray("correcoes")
+    val corrections = if (items == null) emptyList() else List(items.length()) { correction(items.getJSONObject(it)) }
     // Dentro do rodapé o próprio painel já identifica a nota. Consumir primeiro
     // os colchetes do rótulo e depois os do corpo, inclusive em caso de repetição.
-    val targets = corrections.mapIndexedTo(mutableListOf()) { i, entry -> CorrectionTarget("", i, entry.marker) }
-    return Note(parseText(label, targets = targets), parseText(text, targets = targets), corrections)
+    val targets = if (items == null) null else corrections.mapIndexedTo(mutableListOf()) { i, entry ->
+        CorrectionTarget("", i, entry.marker)
+    }
+    return Note(
+        parseText(label, targets = targets),
+        parseText(text, targets = targets, diagrams = diagrams),
+        corrections, diagrams = diagrams.orEmpty(),
+    )
 }
 
 /** Só os links diretos levam uma posição após a chave editorial da nota. */

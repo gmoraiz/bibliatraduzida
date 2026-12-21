@@ -88,6 +88,47 @@ class SharePassageTest {
     }
 
     @Test
+    fun aComparedVerseCitesItsOwnEditionAndReopensTheSameRowInAllEditions() {
+        val url = "https://bibliatraduzida.com/figueiredo/salmos/9/"
+        val link = catalog.readingLink("${url}?compare=all&v=22") as ReadingLink.Passage
+        val chapters = catalog.associate { it.id to load(link.location.copy(editionId = it.id)) }
+        val row = Comparison(catalog, chapters).rows.single { it.anchor == link.verse }
+        fun share(id: String): SharedPassage {
+            val edition = catalog.single { it.id == id }
+            val location = link.location.copy(editionId = id)
+            val chapter = chapters.getValue(id)
+            val range = chapter.fullVerseRange(chapter.verses.indexOf(row.verses.getValue(id)))
+            return requireNotNull(chapter.toSharedPassage(edition, location, range, link.location, link.compared))
+        }
+        val original = share("figueiredo-original")
+        assertEquals("Livro dos Salmos 9 (Salmo X. segundo os Hebreos.), 1", original.reference)
+        assertEquals("Pe. Figueiredo (original)", original.edition)
+        assertTrue(original.citation.startsWith("1 (f) Porque te apartaste tu, Senhor"))
+        val latin = share("vulgata")
+        assertEquals("Liber Psalmorum 9, 22", latin.reference)
+        assertTrue(latin.citation.startsWith("22 Ut quid, Domine"))
+        assertEquals("${url}?compare=figueiredo-original%2Cvulgata%2Cdouay-rheims&v=22", original.link)
+        assertEquals(original.link, latin.link)
+        assertEquals(original.link, share("figueiredo").link)
+        assertEquals(link, catalog.readingLink(original.link))
+    }
+
+    @Test
+    fun comparisonLinksRequireTheSamePassageAndASelectedEdition() {
+        val primary = Location("figueiredo", "salmos", 118)
+        val edition = catalog.single { it.id == "figueiredo-original" }
+        val location = primary.copy(editionId = edition.id)
+        val chapter = load(location)
+        val ids = listOf(edition.id)
+        val link = "https://bibliatraduzida.com/figueiredo/salmos/118/?compare=figueiredo-original"
+        assertEquals(link, chapter.toSharedPassage(edition, location, null, primary, ids)?.link)
+        assertEquals(link, chapter.toSharedPassage(edition, location, chapter.fullVerseRange(0), primary, ids)?.link)
+        assertNull(chapter.toSharedPassage(edition, location, null, primary, listOf("vulgata")))
+        assertNull(chapter.toSharedPassage(edition, location, null, primary.copy(number = 119), ids))
+        assertNull(chapter.toSharedPassage(edition, location, null, primary.copy(bookId = "genesis"), ids))
+    }
+
+    @Test
     fun sharingTheChapterKeepsAllStanzasAndItsUnnumberedEpigraph() {
         val location = Location("figueiredo-original", "salmos", 118)
         val chapter = load(location)

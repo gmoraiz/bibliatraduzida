@@ -69,6 +69,7 @@ import kotlinx.coroutines.launch
 internal fun CatalogScreen(
     edition: Edition, testament: String, dark: Boolean, toggleTheme: () -> Unit,
     reader: () -> Unit, back: () -> Unit, editions: () -> Unit, index: (Book) -> Unit, read: (Location) -> Unit,
+    compare: (Location, String) -> Unit,
 ) {
     val colors = MaterialTheme.colorScheme
     val list = rememberLazyGridState()
@@ -102,9 +103,8 @@ internal fun CatalogScreen(
                 horizontalArrangement = Arrangement.spacedBy(18.dp),
             ) {
                 item("title", span = { GridItemSpan(maxLineSpan) }) {
-                    EditionHeading(edition, details, first) {
-                        read(Location(edition.id, first.id, first.chapters.first()))
-                    }
+                    val start = Location(edition.id, first.id, first.chapters.first())
+                    EditionHeading(edition, details, first, { read(start) }, { compare(start, it) })
                 }
                 stickyHeader(key = "tabs") {
                     Box(Modifier.fillMaxWidth().background(colors.background).padding(vertical = 6.dp),
@@ -237,7 +237,7 @@ private fun detailsFor(id: String) = when (id) {
 }
 
 @Composable
-private fun EditionHeading(edition: Edition, details: Details, first: Book, start: () -> Unit) {
+private fun EditionHeading(edition: Edition, details: Details, first: Book, start: () -> Unit, compare: (String) -> Unit) {
     val type = MaterialTheme.typography
     val colors = MaterialTheme.colorScheme
     Column(Modifier.fillMaxWidth().padding(top = 26.dp, bottom = 15.dp), horizontalAlignment = Alignment.CenterHorizontally) {
@@ -259,6 +259,15 @@ private fun EditionHeading(edition: Edition, details: Details, first: Book, star
                 Modifier.weight(1f, fill = false), textAlign = TextAlign.Center,
                 style = type.titleMedium, color = colors.background)
             Icon(painterResource(R.drawable.ic_up), null, Modifier.rotate(90f).size(19.dp), colors.background)
+        }
+        val (other, label) = when (edition.id) {
+            "figueiredo" -> "figueiredo-original" to R.string.compare_original
+            "douay-rheims" -> "vulgata" to R.string.compare_vulgata
+            else -> "figueiredo" to R.string.compare_1950
+        }
+        TextButton({ compare(other) }, Modifier.heightIn(min = 48.dp).testTag("start-comparison")) {
+            Icon(painterResource(R.drawable.ic_compare), null, Modifier.size(20.dp))
+            Text(stringResource(label), Modifier.padding(start = 8.dp), style = type.labelLarge, textAlign = TextAlign.Center)
         }
     }
 }

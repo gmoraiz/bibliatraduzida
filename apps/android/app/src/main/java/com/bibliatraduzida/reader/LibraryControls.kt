@@ -66,9 +66,20 @@ internal fun LibraryMenu(
     book: (() -> Unit)? = null,
     top: (() -> Unit)? = null,
     shareChapter: (() -> Unit)? = null,
+    compare: (() -> Unit)? = null,
+    extras: Int = 0,
+    sources: (() -> Unit)? = null,
 ) {
     var expanded by remember { mutableStateOf(false) }
     val colors = MaterialTheme.colorScheme
+    if (compare != null && extras > 0) {
+        val description = pluralStringResource(R.plurals.compare_count, extras, extras)
+        IconButton(compare, Modifier.testTag("compare-count").semantics { contentDescription = description }) {
+            Text("+$extras", style = MaterialTheme.typography.labelLarge, color = colors.primary,
+                modifier = Modifier.background(colors.primaryContainer, RoundedCornerShape(12.dp))
+                    .padding(horizontal = 7.dp, vertical = 3.dp))
+        }
+    }
     Box {
         IconButton({ expanded = true }, Modifier.testTag("open-menu")) {
             Icon(painterResource(R.drawable.ic_menu), stringResource(R.string.menu), tint = colors.primary)
@@ -89,11 +100,14 @@ internal fun LibraryMenu(
                     onClick = { expanded = false; click() },
                 )
             }
+            if (compare != null) action(R.string.compare, R.drawable.ic_compare, "compare", compare)
+            if (sources != null) action(R.string.chapter_sources, R.drawable.ic_document, "sources", sources)
+            if (shareChapter != null) action(R.string.share_chapter, R.drawable.ic_share, "share-chapter", shareChapter)
+            if (compare != null || shareChapter != null) HorizontalDivider(color = colors.outlineVariant)
             if (reader != null) action(R.string.to_reader, R.drawable.ic_book, "go-reader", reader)
             if (book != null) action(R.string.book_index, R.drawable.ic_list, "go-book", book)
             if (edition != null) action(R.string.edition_index, R.drawable.ic_library, "go-edition", edition)
             action(R.string.all_editions, R.drawable.ic_grid, "go-editions", editions)
-            if (shareChapter != null) action(R.string.share_chapter, R.drawable.ic_share, "share-chapter", shareChapter)
             if (top != null) action(R.string.page_top, R.drawable.ic_up, "go-top", top)
             HorizontalDivider(color = colors.outlineVariant)
             action(if (dark) R.string.light_theme else R.string.dark_theme,
@@ -205,9 +219,14 @@ internal fun Modifier.onEscape(close: () -> Unit): Modifier = onPreviewKeyEvent 
 @Composable
 internal fun openSource(): (String) -> Unit {
     val context = LocalContext.current
-    return remember(context) {
+    val pdf = LocalOpenPdf.current
+    return remember(context, pdf) {
         { url ->
-            try {
+            if (isSourcePdf(url)) {
+                pdf(url)
+            } else if (!context.hasNetwork()) {
+                Toast.makeText(context, R.string.source_offline, Toast.LENGTH_LONG).show()
+            } else try {
                 context.startActivity(Intent(Intent.ACTION_VIEW, url.toUri()))
             } catch (_: ActivityNotFoundException) {
                 Toast.makeText(context, R.string.external_unavailable, Toast.LENGTH_LONG).show()

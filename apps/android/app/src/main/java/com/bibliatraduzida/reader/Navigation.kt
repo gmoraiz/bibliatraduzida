@@ -15,6 +15,7 @@ data class Book(
     val chapters: List<Int>,
     val indexTitle: String = shortTitle,
     val hasIntroduction: Boolean = false,
+    val introductionPdf: String = "",
 )
 
 data class Edition(val id: String, val name: String, val language: String, val books: List<Book>) {
@@ -49,6 +50,7 @@ fun parseNavigation(json: String): List<Edition> {
                 List(chapters.length()) { chapters.getInt(it) },
                 indexTitle = book.optString("nomeIndice", shortTitle),
                 hasIntroduction = book.optBoolean("temIntroducao"),
+                introductionPdf = book.optString("pdfIntroducao"),
             )
         })
     }

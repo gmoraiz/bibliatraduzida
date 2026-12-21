@@ -21,6 +21,7 @@ import androidx.compose.material3.Icon
 import androidx.compose.material3.IconButton
 import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.ModalBottomSheet
+import androidx.compose.material3.Text
 import androidx.compose.material3.rememberModalBottomSheetState
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.DisposableEffect
@@ -64,7 +65,7 @@ import kotlinx.coroutines.launch
 
 @OptIn(ExperimentalMaterial3Api::class)
 @Composable
-internal fun NoteSheet(note: Note, onDismiss: () -> Unit) {
+internal fun NoteSheet(note: Note, editionName: String? = null, onDismiss: () -> Unit) {
     val state = rememberModalBottomSheetState(skipPartiallyExpanded = true)
     val scope = rememberCoroutineScope()
     val colors = MaterialTheme.colorScheme
@@ -121,6 +122,10 @@ internal fun NoteSheet(note: Note, onDismiss: () -> Unit) {
                 constraints = Constraints(maxWidth = (constraints.maxWidth - with(LocalDensity.current) { controls.roundToPx() }).coerceAtLeast(1)),
             ).hasVisualOverflow
             Column {
+                if (editionName != null) {
+                    Text(editionName, Modifier.padding(horizontal = 24.dp), style = MaterialTheme.typography.bodySmall,
+                        color = colors.secondary)
+                }
                 Row(
                     Modifier.fillMaxWidth().padding(start = if (nested) 10.dp else 24.dp, end = 10.dp, bottom = 4.dp),
                     verticalAlignment = Alignment.CenterVertically,
@@ -164,6 +169,8 @@ internal fun NoteSheet(note: Note, onDismiss: () -> Unit) {
                             val body = MaterialTheme.typography.bodyMedium.copy(fontSize = 17.sp, lineHeight = 27.sp)
                             if (correction != null) {
                                 CorrectionDetail(correction, if (nested) null else note.text, body)
+                            } else if (note.diagrams.isNotEmpty()) {
+                                IllustratedNote(note, body, open)
                             } else {
                                 SelectionContainer { ReadingText(note.text, body, open, Modifier.testTag("note-text")) }
                             }

@@ -54,16 +54,37 @@ internal class ReadingScroll(
     private val saved: ReadingPosition?,
     anchor: VerseAnchor?,
     anchorOffset: Int,
+    private val comparison: Comparison?,
 ) {
+    private val compared = comparison?.editions?.drop(1)?.map { it.id }.orEmpty()
+    private val rows = comparison?.rows
+    private val last = if (comparison == null) chapter.verses.size + chapter.bios.size + 1
+        else comparison.rows.size + comparison.bioCount + 1
+
+    // Em paralelo o índice pertence à união. Uma lacuna na principal não
+    // remove a linha que outra edição traz para a mesma passagem.
+    fun verseAt(item: Int): VerseAnchor? = if (rows != null) rows.getOrNull(item - 1)?.anchor
+        else chapter.verses.getOrNull(item - 1)?.let { VerseAnchor(it.number, it.occurrence) }
+
+    private fun indexOf(verse: VerseAnchor): Int {
+        if (rows == null) return verse.listIndex(chapter)
+        val index = rows.indexOfFirst { it.anchor.number > verse.number ||
+            (it.anchor.number == verse.number && it.anchor.occurrence >= verse.occurrence) }
+        return if (index < 0) rows.size else index + 1
+    }
+
     val resized = saved?.width != null && saved.width != width
-    private val matches = saved?.sameVerse(chapter) == true
+    private val matches = saved != null && saved.compared == compared &&
+        (if (rows == null) saved.sameVerse(chapter) else saved.verse == null || saved.verse == verseAt(saved.item))
     private val end = matches && saved?.atEnd == true
-    private val line = saved?.line?.takeIf { matches && resized && !end }
-    private val index = if (end) chapter.verses.size + chapter.bios.size + 1
-        else saved?.index(chapter) ?: anchor?.listIndex(chapter) ?: 0
+    private val line = saved?.line?.takeIf { rows == null && matches && resized && !end }
+    private val index = if (end) last else if (saved != null)
+        saved.verse?.let(::indexOf) ?: saved.item.coerceIn(0, last)
+        else anchor?.let(::indexOf) ?: 0
     // Em outra largura, medir o versículo a partir do início antes de ir à linha.
     val list = LazyListState(index, when {
         matches && !end && !resized && saved != null -> saved.offset
+        resized && rows != null && !end && index > 0 -> anchorOffset
         saved == null && anchor != null -> anchorOffset
         else -> 0
     })
@@ -87,8 +108,7 @@ internal class ReadingScroll(
             if (!ready || list.layoutInfo.totalItemsCount == 0) return null
             val item = list.firstVisibleItemIndex
             val offset = list.firstVisibleItemScrollOffset
-            val verse = chapter.verses.getOrNull(item - 1)
-            val text = chapter.readingText(item)?.let {
+            val text = if (rows != null) null else chapter.readingText(item)?.let {
                 layouts[item]?.anchor(
                     offset - list.layoutInfo.beforeContentPadding, it.text.hashCode(),
                     saved?.line?.takeIf { item == index && matches },
@@ -96,8 +116,8 @@ internal class ReadingScroll(
             }
             if (matches && saved?.line != null && item == index && offset == saved.offset && text == null) return null
             return ReadingPosition(
-                location, item, offset, bar(), verse?.let { VerseAnchor(it.number, it.occurrence) },
-                width, text, list.canScrollBackward && !list.canScrollForward,
+                location, item, offset, bar(), verseAt(item),
+                width, text, list.canScrollBackward && !list.canScrollForward, compared,
             )
         }
         LaunchedEffect(this) {
@@ -118,6 +138,7 @@ internal class ReadingScroll(
 @Composable
 internal fun rememberReadingScroll(
     chapter: Chapter, saved: () -> ReadingPosition?, anchor: VerseAnchor?, widthPx: Int, heightPx: Int,
+    comparison: Comparison?,
 ): ReadingScroll {
     val density = LocalDensity.current
     // Em janela dividida, o tamanho da janela pode mudar um quadro antes das restrições
@@ -125,9 +146,9 @@ internal fun rememberReadingScroll(
     val width = ReadingWidth(widthPx, density.density, density.fontScale)
     // O ViewModel fornece a última posição inclusive depois de visitar um índice.
     // Não restaurar uma segunda cópia de pixels pelo Saver padrão da lista.
-    return remember(width, heightPx) {
+    return remember(width, heightPx, comparison) {
         // A lista tem 20 dp de margem e 8 dp entre itens. Ao abrir um link,
         // deixar os 8 dp visíveis sem trazer a última linha cortada do verso anterior.
-        ReadingScroll(chapter, width, saved(), anchor, with(density) { 12.dp.roundToPx() })
+        ReadingScroll(chapter, width, saved(), anchor, with(density) { 12.dp.roundToPx() }, comparison)
     }
 }

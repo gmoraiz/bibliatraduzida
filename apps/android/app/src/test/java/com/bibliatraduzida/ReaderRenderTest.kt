@@ -20,12 +20,15 @@ import androidx.compose.ui.test.onNodeWithTag
 import androidx.compose.ui.test.onNodeWithText
 import androidx.compose.ui.test.performClick
 import androidx.compose.ui.test.performFirstLinkClick
+import androidx.compose.ui.test.performScrollTo
 import androidx.compose.ui.test.performScrollToIndex
 import androidx.compose.ui.test.performScrollToNode
 import androidx.compose.ui.test.performTouchInput
 import androidx.compose.ui.test.swipeDown
 import androidx.compose.ui.test.swipeUp
 import com.bibliatraduzida.reader.parseChapter
+import androidx.lifecycle.ViewModelProvider
+import com.bibliatraduzida.reader.ReaderViewModel
 import java.io.File
 import org.junit.Assert.assertEquals
 import org.junit.Assert.assertTrue
@@ -157,6 +160,9 @@ class ReaderRenderTest {
         compose.onNodeWithText("Gênesis 1").assertIsDisplayed()
         compose.onNodeWithText("Capítulo 1").assertIsNotDisplayed()
         capture("390-retorno")
+        compose.onNodeWithTag("open-chapters").performClick()
+        compose.onNodeWithTag("picker-books").performClick()
+        compose.onNodeWithTag("book-list").assertIsDisplayed()
     }
 
     @Test
@@ -201,5 +207,119 @@ class ReaderRenderTest {
         toggleTheme(dark = true)
         compose.onNodeWithTag("verse-1").assertIsDisplayed()
         capture("1280-escuro")
+    }
+
+    private fun compare(other: String) {
+        compose.onNodeWithTag("open-menu").performClick()
+        compose.onNodeWithTag("compare").performClick()
+        compose.onNodeWithTag("compare-$other").performScrollTo().performClick()
+        compose.onNodeWithTag("compare-done").performClick()
+        waitForTag("comparison-1/1")
+    }
+
+    @Test
+    fun comparisonOnPhone() {
+        compare("vulgata")
+        capture("4-390-duas")
+        compose.onNodeWithTag("comparison-details").performClick()
+        compose.onNodeWithTag("source-vulgata").assertIsDisplayed()
+        capture("4-390-fontes")
+        compose.onNodeWithTag("comparison-details").performClick()
+        compare("all")
+        capture("4-390-quatro")
+        compose.onNodeWithTag("verse-1", true).performFirstLinkClick()
+        compose.onNodeWithText("(1) NO PRINCÍPIO").assertIsDisplayed()
+        capture("4-390-nota")
+        compose.onNodeWithContentDescription("Fechar nota").performClick()
+        toggleTheme(dark = true)
+        RuntimeEnvironment.setFontScale(1.6f)
+        compose.activityRule.scenario.recreate()
+        waitForTag("chapter")
+        compose.onNodeWithTag("chapter").performScrollToIndex(1)
+        compose.onNodeWithTag("number-1/1").assertIsDisplayed()
+        capture("4-390-ampliado")
+        compose.onNodeWithTag("compare-count").performClick()
+        compose.onNodeWithTag("compare-all").assertIsDisplayed()
+        capture("4-390-seletor-grande")
+    }
+
+    @Test
+    @Config(qualifiers = "w800dp-h1024dp-port-mdpi")
+    fun comparisonOnTablet() {
+        compare("vulgata")
+        fun position(tag: String) = compose.onNodeWithTag(tag, true).getUnclippedBoundsInRoot()
+        assertEquals(position("verse-1").top, position("vulgata-verse-1").top)
+        assertTrue(position("verse-1").right < position("vulgata-verse-1").left)
+        capture("4-800-duas")
+        compare("all")
+        waitForTag("figueiredo-original-verse-1")
+        assertTrue(position("verse-1").bottom < position("vulgata-verse-1").top)
+        capture("4-800-quatro")
+        compose.onNodeWithTag("chapter").performScrollToIndex(13)
+        compose.onNodeWithTag("number-13/1").assertIsDisplayed()
+        RuntimeEnvironment.setQualifiers("w1280dp-h800dp-land-mdpi")
+        compose.activityRule.scenario.recreate()
+        waitForTag("comparison-13/1")
+        compose.onNodeWithTag("number-13/1").assertIsDisplayed()
+        assertEquals(position("verse-13").top, position("vulgata-verse-13").top)
+        capture("4-1280-rotacao")
+        compose.onNodeWithTag("chapter").performScrollToIndex(0)
+        capture("4-1280-quatro")
+        compose.onNodeWithTag("remove-vulgata").performClick()
+        waitForTag("comparison-1/1")
+        compose.onNodeWithTag("remove-vulgata").assertDoesNotExist()
+        capture("4-1280-tres")
+    }
+
+    @Test
+    @Config(qualifiers = "w1280dp-h800dp-land-mdpi")
+    fun comparisonPsalmWithResize() {
+        toggleTheme(dark = true)
+        compose.runOnIdle {
+            ViewModelProvider(compose.activity)[ReaderViewModel::class.java].openLink(
+                "https://bibliatraduzida.com/figueiredo/salmos/118/?compare=all&v=100",
+            )
+        }
+        waitForTag("comparison-100/1")
+        compose.onNodeWithTag("number-100/1").assertIsDisplayed()
+        capture("4-1280-salmo118")
+        RuntimeEnvironment.setQualifiers("w510dp-h800dp-port-mdpi")
+        compose.activityRule.scenario.recreate()
+        waitForTag("comparison-100/1")
+        compose.onNodeWithTag("number-100/1").assertIsDisplayed()
+        capture("4-510-salmo118")
+        compose.onNodeWithTag("chapter").performScrollToIndex(177)
+        compose.onNodeWithTag("douay-rheims-number-176/1").assertExists()
+    }
+
+    @Test
+    @Config(qualifiers = "w1280dp-h800dp-land-mdpi")
+    fun comparisonSectionsAndMissingVerse() {
+        fun open(path: String, target: String) {
+            compose.runOnIdle {
+                ViewModelProvider(compose.activity)[ReaderViewModel::class.java].openLink(
+                    "https://bibliatraduzida.com/figueiredo/$path",
+                )
+            }
+            waitForTag(target)
+        }
+        open("salmos/9/?compare=all&v=22", "comparison-22/1")
+        assertEquals(compose.onNodeWithTag("verse-22", true).getUnclippedBoundsInRoot().top,
+            compose.onNodeWithTag("vulgata-verse-22", true).getUnclippedBoundsInRoot().top)
+        capture("4-1280-salmo9")
+        open("deuteronomio/21/?compare=all&v=20", "comparison-20/1")
+        compose.onNodeWithTag("figueiredo-original-verse-20", true).assertDoesNotExist()
+        compose.onNodeWithTag("figueiredo-original-verse-21", true).assertIsDisplayed()
+        capture("4-1280-lacuna")
+        open("jeremias/52/?compare=figueiredo-original", "comparison-title-figueiredo-original")
+        compose.onNodeWithTag("comparison-title-figueiredo-original", true).performFirstLinkClick()
+        waitForTag("noteBody")
+        capture("4-1280-nota-titulo")
+        compose.onNodeWithContentDescription("Fechar nota").performClick()
+        open("levitico/4/?compare=figueiredo-original", "comparison-summary-figueiredo")
+        compose.onNodeWithTag("comparison-summary-figueiredo", true).performFirstLinkClick()
+        waitForTag("noteBody")
+        capture("4-1280-nota-sumario")
+        compose.onNodeWithContentDescription("Fechar nota").performClick()
     }
 }

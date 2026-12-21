@@ -53,7 +53,11 @@ internal class PassageSelection(val list: LazyListState, val turn: PageTurn) {
     private class Row(val lines: ReadingLines) {
         var coords: LayoutCoordinates? = null
     }
-    private val rows = mutableMapOf<Int, Row>()
+    // Uma seleção pertence sempre a uma única edição. O índice no capítulo
+    // pode ser diferente do índice da linha na comparação.
+    private val rows = mutableMapOf<Pair<String?, Int>, Row>()
+    var editionId by mutableStateOf<String?>(null)
+        private set
     var range by mutableStateOf<PassageRange?>(null)
         private set
     var dragging by mutableStateOf(Offset.Unspecified)
@@ -67,16 +71,17 @@ internal class PassageSelection(val list: LazyListState, val turn: PageTurn) {
     }
 
     @Composable
-    fun Modifier.row(index: Int, lines: ReadingLines): Modifier {
+    fun Modifier.row(index: Int, lines: ReadingLines, edition: String? = null): Modifier {
         val row = remember(lines) { Row(lines) }
-        DisposableEffect(row) {
-            rows[index] = row
-            onDispose { if (rows[index] === row) rows.remove(index) }
+        DisposableEffect(row, edition, index) {
+            val key = edition to index
+            rows[key] = row
+            onDispose { if (rows[key] === row) rows.remove(key) }
         }
         val shade = MaterialTheme.colorScheme.primary.copy(alpha = .23f)
         fun localRange(length: Int): TextRange? {
             val r = range ?: return null
-            if (index !in r.first..r.last) return null
+            if (editionId != edition || index !in r.first..r.last) return null
             return TextRange(if (r.first == index) r.start else 0, if (r.last == index) r.end else length)
         }
         return onGloballyPositioned { row.coords = it }.drawBehind {
@@ -89,6 +94,7 @@ internal class PassageSelection(val list: LazyListState, val turn: PageTurn) {
                 val length = lines.text?.layoutInput?.text?.length ?: return@setSelection false
                 if (start !in 0..length || end !in 0..length) return@setSelection false
                 if (start == end) clear() else {
+                    editionId = edition
                     range = PassageRange(index, minOf(start, end), index, maxOf(start, end))
                     turn.textSelected = true
                 }
@@ -105,7 +111,7 @@ internal class PassageSelection(val list: LazyListState, val turn: PageTurn) {
 
     fun handle(first: Boolean): Offset? {
         val r = range ?: return null
-        val row = rows[if (first) r.first else r.last] ?: return null
+        val row = rows[editionId to (if (first) r.first else r.last)] ?: return null
         val layout = row.lines.text ?: return null
         val origin = row.origin() ?: return null
         val index = (if (first) r.start else r.end - 1).coerceIn(0, layout.layoutInput.text.lastIndex.coerceAtLeast(0))
@@ -118,16 +124,18 @@ internal class PassageSelection(val list: LazyListState, val turn: PageTurn) {
         var best: Row? = null
         var index = 0
         var point = Offset.Zero
-        for (item in list.layoutInfo.visibleItemsInfo) {
-            val row = rows[item.index - 1] ?: continue
+        for ((key, row) in rows) {
+            if (!strict && key.first != editionId) continue
             val origin = row.origin() ?: continue
             val layout = row.lines.text ?: continue
+            if (origin.y + layout.size.height < 0 || origin.y > list.layoutInfo.viewportSize.height) continue
             val local = position - origin
             val gap = maxOf(-local.y, local.y - layout.size.height, 0f)
             if (strict && (gap > 0 || local.x !in 0f..layout.size.width.toFloat())) continue
             if (gap < distance) {
                 best = row
-                index = item.index - 1
+                if (strict) editionId = key.first
+                index = key.second
                 distance = gap
                 point = local
             }

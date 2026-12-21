@@ -1,0 +1,5 @@
+<resources>
+    <string name="diagram_title">Esquema %1$d</string>
+    <string name="diagram_enlarge">Ampliar esquema %1$d</string>
+    <string name="diagram_close">Fechar esquema</string>
+</resources>

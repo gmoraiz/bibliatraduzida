@@ -48,12 +48,15 @@ private enum class ShareFormat(val label: Int, val tag: String) {
 @Composable
 internal fun ShareSheet(
     chapter: Chapter, edition: Edition, location: Location, range: PassageRange?,
+    primary: Location = location, compared: List<String> = emptyList(),
     change: (PassageRange) -> Unit, dismiss: () -> Unit,
 ) {
     val context = LocalContext.current
     val colors = MaterialTheme.colorScheme
     val type = MaterialTheme.typography
-    val passage = remember(range, chapter) { chapter.toSharedPassage(edition, location, range) }
+    val passage = remember(range, chapter, edition, location, primary, compared) {
+        chapter.toSharedPassage(edition, location, range, primary, compared)
+    }
     if (passage == null) {
         LaunchedEffect(Unit) { dismiss() }
         return

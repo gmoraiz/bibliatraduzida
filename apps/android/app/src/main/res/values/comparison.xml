@@ -1,0 +1,27 @@
+<resources>
+    <string name="compare">Comparar edições</string>
+    <string name="compare_all">Todas as edições</string>
+    <string name="compare_primary">Principal · %1$s</string>
+    <string name="compare_done">Voltar à leitura</string>
+    <string name="compare_stop">Encerrar comparação</string>
+    <string name="compare_remove">Remover %1$s da comparação</string>
+    <string name="compare_hint">Toque no texto para destacar o versículo em todas as edições. Toque no número para compartilhar.</string>
+    <string name="compare_mark">Destacar nas edições</string>
+    <string name="compare_unmark">Remover destaque</string>
+    <string name="compare_verse">%1$s, %2$s</string>
+    <string name="compare_original">Comparar com a edição original</string>
+    <string name="compare_1950">Comparar com a edição de 1950</string>
+    <string name="compare_vulgata">Comparar com a Vulgata</string>
+    <string name="compare_error">Não foi possível abrir %1$s.</string>
+    <string name="compare_details">Sumários e fontes</string>
+    <string name="compare_pdf">Ver PDF</string>
+    <string name="compare_wiki">Ver no Wikisource</string>
+    <plurals name="compare_count">
+        <item quantity="one">Comparar edições, mais %1$d edição</item>
+        <item quantity="other">Comparar edições, mais %1$d edições</item>
+    </plurals>
+    <plurals name="compare_read">
+        <item quantity="one">Ler em %1$d edição</item>
+        <item quantity="other">Ler em %1$d edições</item>
+    </plurals>
+</resources>

@@ -100,33 +100,39 @@ internal fun ChapterReader(
     savePosition: (ReadingPosition) -> Unit,
     hintShown: () -> Unit,
     clearMark: () -> Unit,
+    mark: (VerseAnchor) -> Unit,
+    changeComparison: (List<String>) -> Unit,
+    retryComparison: () -> Unit,
+    compare: () -> Unit,
     openIndex: (Book, Boolean) -> Unit,
-    menuContent: @Composable (() -> Unit) -> Unit,
+    menuContent: @Composable (() -> Unit, () -> Unit) -> Unit,
 ) {
-    var sharing by rememberSaveable { mutableStateOf(false) }
-    var selected by rememberSaveable { mutableStateOf<IntArray?>(null) }
-    fun openShare(range: PassageRange?) {
-        clearMark()
-        selected = range?.let { intArrayOf(it.first, it.start, it.last, it.end) }
-        sharing = true
-    }
-    val menu: @Composable () -> Unit = { menuContent { openShare(null) } }
     val location = state.location
     val edition = state.editions.first { it.id == location.editionId }
+    val comparison = state.comparison
+    fun source(id: String) = state.pages.getValue(location.copy(editionId = id))
+    var sharing by rememberSaveable { mutableStateOf<String?>(null) }
+    var selected by rememberSaveable { mutableStateOf<IntArray?>(null) }
+    fun openShare(id: String, range: PassageRange?) {
+        clearMark()
+        selected = range?.let { intArrayOf(it.first, it.start, it.last, it.end) }
+        sharing = id
+    }
     val previous = edition.neighbor(location, -1)
     val next = edition.neighbor(location, 1)
     // Um link inexistente não deve marcar o vizinho da lacuna. A troca de edição
     // continua a aceitar o versículo mais próximo como ponto de leitura.
-    val markedVerse = remember(chapter, state.marked) {
-        state.marked?.let { anchor ->
-            chapter.verses.firstOrNull { it.number == anchor.number && it.occurrence == anchor.occurrence }
-        }
+    val markedVerse = state.marked
+    val anchor = remember(chapter, comparison, state.anchor, markedVerse) {
+        val target = state.anchor
+        if (target == null || markedVerse != target ||
+            comparison?.rows?.any { it.anchor == target } == true ||
+            chapter.verses.any { it.number == target.number && it.occurrence == target.occurrence }) target else null
     }
-    val anchor = if (state.marked != null && markedVerse == null) null else state.anchor
-    val scroll = rememberReadingScroll(chapter, saved, anchor, availableWidth, availableHeight)
+    val scroll = rememberReadingScroll(chapter, saved, anchor, availableWidth, availableHeight, comparison)
     val context = LocalContext.current
     val share: (Verse) -> Unit = remember(chapter, location, clearMark) {
-        { verse -> openShare(chapter.fullVerseRange(chapter.verses.indexOf(verse))) }
+        { verse -> openShare(edition.id, chapter.fullVerseRange(chapter.verses.indexOf(verse))) }
     }
     val list = scroll.list
     val height = with(LocalDensity.current) { barHeight().roundToPx().toFloat() }
@@ -143,15 +149,28 @@ internal fun ChapterReader(
     }
     val selection = remember(scroll) { PassageSelection(list, turn) }
     SelectionActions(selection, copy = { range, withReference ->
-        chapter.toSharedPassage(edition, location, range)?.let {
+        val id = selection.editionId ?: edition.id
+        val chosen = state.editions.first { it.id == id }
+        source(id).toSharedPassage(chosen, location.copy(editionId = id), range, location, state.compared)?.let {
             context.copyPassage(it.reference, if (withReference) it.citation else it.text)
         }
-    }, share = ::openShare)
+    }, share = { openShare(selection.editionId ?: edition.id, it) })
     var picker by rememberSaveable { mutableStateOf<Picker?>(null) }
     var note by rememberSaveable { mutableStateOf<String?>(null) }
-    val openNote = remember { { key: String -> note = key } }
-    var hint by rememberSaveable { mutableStateOf(state.showBooksHint) }
+    var noteEdition by rememberSaveable { mutableStateOf(edition.id) }
+    val showNote = remember { { id: String, key: String -> noteEdition = id; note = key } }
+    val openNote = remember { { key: String -> showNote(edition.id, key) } }
+    var hint by rememberSaveable { mutableStateOf(state.showBooksHint && comparison == null) }
     val openPicker = remember { { panel: Picker -> hint = false; picker = panel } }
+    val menu: @Composable () -> Unit = {
+        menuContent({ openShare(edition.id, null) }, { hint = false; compare() })
+    }
+    val parallel = comparison?.let { grid ->
+        ParallelReading(grid, location, selection, markedVerse, showNote,
+            share = { id, index -> openShare(id, source(id).fullVerseRange(index)) },
+            toggle = { if (it == markedVerse) clearMark() else mark(it) },
+            remove = { changeComparison(state.compared - it) }, retry = retryComparison)
+    }
 
     val behavior = TopAppBarDefaults.enterAlwaysScrollBehavior(bar)
     // No topo, os controles são comuns às duas páginas. Durante a leitura, cada
@@ -176,7 +195,7 @@ internal fun ChapterReader(
     }) {
         if (sharedBar) {
             ReaderBar(edition, location, false, behavior, menu, openPicker)
-            if (hint) BooksHint { hint = false }
+            if (hint) BooksHint(Modifier.align(Alignment.CenterHorizontally)) { hint = false }
         }
         Box(Modifier.fillMaxSize().clipToBounds()
             .pageGestures(turn, LocalFocusManager.current, previous != null, next != null, clearMark)) {
@@ -202,40 +221,45 @@ internal fun ChapterReader(
                 // Cada nova geometria precisa de seus próprios resultados de medida do texto.
                 key(scroll) {
                     ChapterPage(edition, location, chapter, list, behavior, sharedBar, menu, openPicker, openNote,
-                        turn, scroll, markedVerse?.key, share, selection)
+                        turn, scroll, markedVerse, share, selection, parallel)
                 }
             }
         }
     }
     // Nenhum painel participa da rolagem nem da virada do capítulo.
-    if (sharing) {
+    sharing?.let { id ->
         val range = selected?.let { PassageRange(it[0], it[1], it[2], it[3]) }
-        ShareSheet(chapter, edition, location, range, ::openShare) { sharing = false }
+        val chosen = state.editions.first { it.id == id }
+        ShareSheet(source(id), chosen, location.copy(editionId = id), range, location, state.compared,
+            { openShare(id, it) }) { sharing = null }
     }
-    note?.let { chapter.notes.resolveNote(it) }?.let { NoteSheet(it, onDismiss = { note = null }) }
+    note?.let { source(noteEdition).notes.resolveNote(it) }?.let {
+        val name = comparison?.editions?.firstOrNull { e -> e.id == noteEdition }?.name
+        NoteSheet(it, name) { note = null }
+    }
     picker?.let { panel ->
         PickerSheet(panel, state.editions, location, onChoose = { destination ->
             picker = null
             if (location != destination) {
                 val anchor = if (destination.bookId == location.bookId && destination.number == location.number) {
-                    chapter.verses.getOrNull(list.firstVisibleItemIndex - 1)?.let { VerseAnchor(it.number, it.occurrence) }
+                    scroll.verseAt(list.firstVisibleItemIndex)
                 } else null
                 navigate(destination, anchor)
             }
         }, onDismiss = { picker = null }, onIndex = { book, expand ->
             picker = null
             openIndex(book, expand)
-        })
+        }, onCompare = { picker = null; compare() })
     }
 }
 
 @Composable
-private fun BooksHint(dismiss: () -> Unit) {
+private fun BooksHint(modifier: Modifier, dismiss: () -> Unit) {
     val colors = MaterialTheme.colorScheme
     val type = MaterialTheme.typography
-    Box(Modifier.padding(start = 10.dp, end = 10.dp, bottom = 6.dp).widthIn(max = 510.dp).testTag("books-hint")) {
-        Box(Modifier.padding(start = 13.dp).size(13.dp).rotate(45f).background(colors.primaryContainer))
-        Column(Modifier.padding(top = 5.dp).background(colors.primaryContainer, RoundedCornerShape(14.dp))
+    Box(modifier.padding(start = 10.dp, end = 10.dp, bottom = 6.dp).widthIn(max = 510.dp).testTag("books-hint")) {
+        Box(Modifier.align(Alignment.BottomCenter).size(13.dp).rotate(45f).background(colors.primaryContainer))
+        Column(Modifier.padding(bottom = 5.dp).background(colors.primaryContainer, RoundedCornerShape(14.dp))
             .padding(start = 16.dp, end = 16.dp, top = 13.dp)) {
             Text(stringResource(R.string.hint_title), style = type.titleMedium, color = colors.primary,
                 modifier = Modifier.semantics { heading() })
@@ -262,9 +286,10 @@ private fun ChapterPage(
     showNote: (String) -> Unit,
     turn: PageTurn? = null,
     scroll: ReadingScroll? = null,
-    selectedKey: String? = null,
+    marked: VerseAnchor? = null,
     share: ((Verse) -> Unit)? = null,
     selection: PassageSelection? = null,
+    parallel: ParallelReading? = null,
 ) {
     val book = edition.book(location.bookId)
     val scope = rememberCoroutineScope()
@@ -273,7 +298,9 @@ private fun ChapterPage(
         horizontalAlignment = Alignment.CenterHorizontally,
     ) {
         if (!sharedBar) ReaderBar(edition, location, list.canScrollBackward, behavior, menu, pick)
-        BoxWithConstraints(Modifier.widthIn(max = 712.dp).fillMaxWidth()) {
+        val columns = parallel?.grid?.editions?.size ?: 1
+        BoxWithConstraints(Modifier.widthIn(max = 712.dp * columns).fillMaxWidth()) {
+            val sideBySide = columns > 1 && maxWidth / columns >= with(LocalDensity.current) { 18.sp.toDp() * 15 + 32.dp }
             val wide = maxWidth > 600.dp
             val body = if (wide) MaterialTheme.typography.bodyLarge.copy(fontSize = 19.sp, lineHeight = 31.sp)
                 else MaterialTheme.typography.bodyLarge
@@ -289,7 +316,8 @@ private fun ChapterPage(
                         add(CustomAccessibilityAction(after) { turn.step(1); true })
                 }
             }
-            Box(Modifier.fillMaxSize().selectionViewport(selection)) {
+            Box(Modifier.widthIn(max = if (sideBySide) maxWidth else 712.dp)
+                .fillMaxSize().align(Alignment.TopCenter).selectionViewport(selection)) {
                 LazyColumn(
                     state = list,
                     modifier = Modifier.fillMaxSize().testTag("chapter").nestedScroll(behavior.nestedScrollConnection)
@@ -297,18 +325,26 @@ private fun ChapterPage(
                     contentPadding = PaddingValues(horizontal = if (wide) 24.dp else 16.dp, vertical = 20.dp),
                     verticalArrangement = Arrangement.spacedBy(8.dp),
                 ) {
-                    item(key = "title") { ChapterHeading(book, chapter, pick, showNote, scroll?.lines(0)) }
-                    itemsIndexed(chapter.verses, key = { _, v -> v.key },
-                        contentType = { _, _ -> "verse" }) { i, verse ->
-                        VerseRow(verse, body, showNote, turn, gutter, scroll?.lines(i + 1),
-                            marked = selectedKey != null && selectedKey == verse.key, share = share,
-                            selection = selection, index = i)
+                    item(key = "title") {
+                        ChapterHeading(book, chapter, pick, showNote, scroll?.lines(0),
+                            showSummary = !sideBySide, divider = parallel == null)
+                        if (parallel != null) ComparisonHeading(parallel, sideBySide)
                     }
-                    itemsIndexed(chapter.bios) { i, bio ->
-                        val lines = scroll?.lines(chapter.verses.size + 1 + i)
-                        lines?.headingHeight = with(LocalDensity.current) { 12.dp.roundToPx() }
-                        SelectablePassage(bio, MaterialTheme.typography.bodyMedium, showNote, turn,
-                            Modifier.padding(top = 12.dp), lines)
+                    if (parallel != null) {
+                        comparisonRows(parallel, sideBySide, body, gutter)
+                    } else {
+                        itemsIndexed(chapter.verses, key = { _, v -> v.key },
+                            contentType = { _, _ -> "verse" }) { i, verse ->
+                            VerseRow(verse, body, showNote, turn, gutter, scroll?.lines(i + 1),
+                                marked = marked?.number == verse.number && marked.occurrence == verse.occurrence, share = share,
+                                selection = selection, index = i)
+                        }
+                        itemsIndexed(chapter.bios) { i, bio ->
+                            val lines = scroll?.lines(chapter.verses.size + 1 + i)
+                            lines?.headingHeight = with(LocalDensity.current) { 12.dp.roundToPx() }
+                            SelectablePassage(bio, MaterialTheme.typography.bodyMedium, showNote, turn,
+                                Modifier.padding(top = 12.dp), lines)
+                        }
                     }
                     item(key = "end") {
                         Ornament()
@@ -326,7 +362,7 @@ private fun ChapterPage(
 }
 
 @Composable
-private fun SelectablePassage(
+internal fun SelectablePassage(
     text: RichText,
     style: TextStyle,
     showNote: (String) -> Unit,
@@ -346,16 +382,17 @@ private fun SelectablePassage(
 private val Verse.key get() = "$number/$occurrence"
 
 @Composable
-private fun VerseRow(
+internal fun VerseRow(
     verse: Verse, body: TextStyle, showNote: (String) -> Unit, turn: PageTurn?, column: Dp, lines: ReadingLines?,
     marked: Boolean, share: ((Verse) -> Unit)?, selection: PassageSelection?, index: Int,
+    edition: Edition? = null, prefix: String = "", showHeading: Boolean = true,
 ) {
     val colors = MaterialTheme.colorScheme
     val type = MaterialTheme.typography
     val gutter = if (verse.printedNumber.length <= 3) column else
         with(LocalDensity.current) { 14.sp.toDp() * (.65f * verse.printedNumber.length) }
     Column(Modifier.fillMaxWidth()) {
-        if (verse.heading.text.isNotBlank()) {
+        if (showHeading && verse.heading.text.isNotBlank()) {
             ReadingText(verse.heading, type.bodyMedium.copy(color = colors.onSurfaceVariant), showNote,
                 Modifier.onSizeChanged { lines?.headingHeight = it.height }.semantics { heading() }
                     .padding(start = gutter + 10.dp, top = 12.dp, bottom = 6.dp))
@@ -370,9 +407,10 @@ private fun VerseRow(
         }
         Row(Modifier.fillMaxWidth().then(highlight)) {
             if (verse.printedNumber.isNotEmpty()) {
-                val label = stringResource(R.string.verse, verse.printedNumber)
+                val number = stringResource(R.string.verse, verse.printedNumber)
+                val label = if (edition == null) number else stringResource(R.string.compare_verse, edition.name, number)
                 val action = if (share == null || verse.number <= 0) Modifier else Modifier
-                    .testTag("number-${verse.key}")
+                    .testTag("${prefix}number-${verse.key}")
                     .clickable(role = Role.Button, onClickLabel = stringResource(R.string.share_verse)) { share(verse) }
                 Text(
                     text = verse.printedNumber,
@@ -385,9 +423,9 @@ private fun VerseRow(
                 )
             }
             Box(Modifier.alignByBaseline().padding(start = if (verse.printedNumber.isEmpty()) gutter + 10.dp else 10.dp)) {
-                val modifier = Modifier.testTag("verse-${verse.number}")
+                val modifier = Modifier.testTag("${prefix}verse-${verse.number}")
                 if (selection != null && lines != null) {
-                    ReadingText(verse.text, body, showNote, with(selection) { modifier.row(index, lines) }, lines = lines)
+                    ReadingText(verse.text, body, showNote, with(selection) { modifier.row(index, lines, edition?.id) }, lines = lines)
                 } else {
                     ReadingText(verse.text, body, showNote, modifier, preview = true)
                 }
@@ -451,11 +489,6 @@ private fun ReaderBar(
                 Icon(painterResource(R.drawable.ic_chevron), null, Modifier.padding(start = 4.dp), tint = colors.primary)
             }
         },
-        navigationIcon = {
-            IconButton(onClick = { pick(Picker.Books) }, modifier = Modifier.testTag("open-books")) {
-                Icon(painterResource(R.drawable.ic_book), stringResource(R.string.picker_books), tint = colors.primary)
-            }
-        },
         actions = {
             IconButton(onClick = { pick(Picker.Chapters) }, modifier = Modifier.testTag("open-chapters")) {
                 Icon(
@@ -478,18 +511,21 @@ private fun ReaderBar(
 @Composable
 private fun ChapterHeading(
     book: Book, chapter: Chapter, pick: (Picker) -> Unit, showNote: (String) -> Unit, lines: ReadingLines?,
+    showSummary: Boolean, divider: Boolean,
 ) {
     val colors = MaterialTheme.colorScheme
     Column(Modifier.fillMaxWidth(), horizontalAlignment = Alignment.CenterHorizontally) {
-        Box(
-            Modifier.clickable(role = Role.Button, onClickLabel = stringResource(R.string.picker_books)) { pick(Picker.Books) }
+        Row(
+            Modifier.testTag("open-books")
+                .clickable(role = Role.Button, onClickLabel = stringResource(R.string.picker_books)) { pick(Picker.Books) }
                 .padding(horizontal = 8.dp).heightIn(min = 48.dp),
-            contentAlignment = Alignment.Center,
+            verticalAlignment = Alignment.CenterVertically,
         ) {
             Text(
-                book.title.uppercase(), color = colors.primary, letterSpacing = 2.sp,
+                book.title.uppercase(), Modifier.weight(1f, fill = false), color = colors.primary, letterSpacing = 2.sp,
                 textAlign = TextAlign.Center, style = MaterialTheme.typography.labelLarge,
             )
+            Icon(painterResource(R.drawable.ic_chevron), null, Modifier.padding(start = 4.dp), tint = colors.primary)
         }
         Row(verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.Center) {
             val title = if (book.id == "salmos") R.string.psalm else R.string.chapter
@@ -500,12 +536,12 @@ private fun ChapterHeading(
                     .clickable(role = Role.Button, onClickLabel = stringResource(R.string.picker_chapters, book.shortTitle)) { pick(Picker.Chapters) }
                     .heightIn(min = 48.dp),
             )
-            if (chapter.titleNote.text.isNotEmpty()) {
+            if (showSummary && chapter.titleNote.text.isNotEmpty()) {
                 ReadingText(chapter.titleNote, MaterialTheme.typography.bodyLarge, showNote, Modifier.padding(start = 6.dp))
             }
         }
         Ornament()
-        if (chapter.summary.text.isNotBlank()) {
+        if (showSummary && chapter.summary.text.isNotBlank()) {
             ReadingText(
                 chapter.summary,
                 MaterialTheme.typography.bodyMedium.copy(
@@ -514,7 +550,7 @@ private fun ChapterHeading(
                 showNote, Modifier.onPlaced { lines?.headingHeight = it.positionInParent().y.roundToInt() }
                     .widthIn(max = 540.dp).padding(horizontal = 6.dp), lines = lines,
             )
-            HorizontalDivider(Modifier.padding(top = 21.dp, bottom = 12.dp).width(48.dp), color = colors.outline)
+            if (divider) HorizontalDivider(Modifier.padding(top = 21.dp, bottom = 12.dp).width(48.dp), color = colors.outline)
         }
     }
 }

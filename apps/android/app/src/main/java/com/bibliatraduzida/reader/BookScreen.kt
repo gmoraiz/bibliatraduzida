@@ -142,7 +142,14 @@ internal fun BookScreen(
                 }
                 if (expanded) {
                     item("jump", span = { GridItemSpan(maxLineSpan) }) {
-                        Box(Modifier.fillMaxWidth(), contentAlignment = Alignment.CenterEnd) {
+                        FlowRow(Modifier.fillMaxWidth(), horizontalArrangement =
+                            if (book.introductionPdf.isEmpty()) Arrangement.End else Arrangement.SpaceBetween) {
+                            if (book.introductionPdf.isNotEmpty()) {
+                                TextButton({ follow(book.introductionPdf) }, Modifier.testTag("intro-pdf").heightIn(min = 48.dp)) {
+                                    Icon(painterResource(R.drawable.ic_document), null, Modifier.size(18.dp))
+                                    Text(stringResource(R.string.compare_pdf), Modifier.padding(start = 6.dp), style = type.labelLarge)
+                                }
+                            }
                             TextButton({ jump(controls) }, Modifier.testTag("intro-jump").heightIn(min = 48.dp)) {
                                 Text(stringResource(R.string.to_chapters), style = type.labelLarge)
                                 Icon(painterResource(R.drawable.ic_up), null,

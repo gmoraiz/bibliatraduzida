@@ -11,16 +11,28 @@ val repository = rootProject.layout.projectDirectory.dir("../..")
 val chapterFile = repository.file("edicoes/figueiredo/genesis/1.json")
 
 abstract class PrepareReaderAssets : DefaultTask() {
+    private val noteDiagrams = setOf(
+        "figueiredo/lucas/3-nota-5-p312.png",
+        "figueiredo/lucas/3-nota-5-p313.png",
+    )
     @get:Internal abstract val editions: DirectoryProperty
     @get:InputFile
     @get:PathSensitive(PathSensitivity.RELATIVE)
     abstract val labels: RegularFileProperty
     @get:InputFiles
     @get:PathSensitive(PathSensitivity.RELATIVE)
-    val jsonFiles: FileTree
-        get() = editions.asFileTree.matching { include("index.json", "*/*/*.json") }
+    val readerFiles: FileTree
+        get() = editions.asFileTree.matching {
+            include("index.json", "*/*/*.json")
+            include(noteDiagrams)
+        }
 
     @get:OutputDirectory abstract val outputDirectory: DirectoryProperty
+    // Somente a presença dos fac-símiles afeta os atalhos. Não empacotar os PDFs.
+    @get:Input
+    val introductions: List<String>
+        get() = editions.asFileTree.matching { include("*/*/introducao.pdf") }
+            .map { "/edicoes/" + it.relativeTo(editions.get().asFile).invariantSeparatorsPath }.sorted()
     @get:Inject abstract val fileOps: FileSystemOperations
     private val inlineCall = Regex("""<sup data-nota="([\w-]+)">""")
 
@@ -73,6 +85,8 @@ abstract class PrepareReaderAssets : DefaultTask() {
         }
 
         val catalog = read("index.json") as List<*>
+        val available = introductions.toSet()
+        val linkedPdf = Regex("""href="(/edicoes/[^"]+/introducao\.pdf)"""")
         // Os nomes curtos da interface (p. ex., “1 João”) são comuns às quatro edições.
         // Os títulos integrais, grupos, ordem e texto vêm exclusivamente de edicoes/.
         val titles = Regex("""\bid:\s*'([^']+)',\s*tituloIndice:\s*'([^']+)'""")
@@ -96,9 +110,14 @@ abstract class PrepareReaderAssets : DefaultTask() {
                 val numbers = book["capitulos"] as List<*>
                 check(book["id"] == bookId && numbers.isNotEmpty()) { "Índice incompatível ou vazio: $index" }
                 val fields = listOf("id", "titulo", "tituloIndice", "abreviacao", "grupo", "testamento", "capitulos")
+                val intro = book["introducao"] as? String ?: ""
+                val shared = linkedPdf.find(intro)?.groupValues?.get(1)
+                val pdf = shared ?: "/edicoes/$id/$bookId/introducao.pdf"
+                // Como no índice web, as remissões curtas já trazem o próprio link.
                 bookList += book.filterKeys { it in fields } + mapOf(
                     "nomeIndice" to (titles[bookId] ?: error("Livro sem nome no catálogo de navegação: $bookId")),
-                    "temIntroducao" to !(book["introducao"] as? String).isNullOrBlank(),
+                    "temIntroducao" to intro.isNotBlank(),
+                    "pdfIntroducao" to if (pdf in available && (shared == null || intro.length > 4000)) pdf else "",
                 )
                 val summaries = mutableMapOf<String, Map<String, Any>>()
                 for (number in numbers) {
@@ -119,9 +138,14 @@ abstract class PrepareReaderAssets : DefaultTask() {
                 "idioma" to edition["idioma"] as String, "livros" to bookList)
         }
 
+        // Só os dois esquemas da nota de Lucas acompanham os textos no APK.
+        for (path in noteDiagrams) {
+            check(editions.file(path).get().asFile.isFile) { "Diagrama ausente: $path" }
+            selected += path
+        }
         // Sincronizar somente os caminhos referenciados, inclusive após remoções no catálogo.
         fileOps.sync {
-            from(jsonFiles) {
+            from(readerFiles) {
                 into("edicoes")
                 exclude { !it.isDirectory && it.path !in selected }
             }
@@ -138,6 +162,24 @@ abstract class PrepareReaderAssets : DefaultTask() {
     }
 }
 
+// Exemplares reais somente no APK de instrumentação. Os testes funcionam em modo avião.
+abstract class PrepareSourceSamples : DefaultTask() {
+    @get:InputFiles
+    @get:PathSensitive(PathSensitivity.RELATIVE)
+    abstract val samples: ConfigurableFileCollection
+    @get:OutputDirectory abstract val outputDirectory: DirectoryProperty
+    @get:Inject abstract val fileOps: FileSystemOperations
+
+    @TaskAction
+    fun copySamples() {
+        fileOps.sync {
+            from(samples)
+            into(outputDirectory)
+            includeEmptyDirs = false
+        }
+    }
+}
+
 android {
     namespace = "com.bibliatraduzida"
     compileSdk = 37
@@ -146,8 +188,8 @@ android {
         applicationId = "com.bibliatraduzida"
         minSdk = 23
         targetSdk = 37
-        versionCode = 6
-        versionName = "0.3.1"
+        versionCode = 8
+        versionName = "0.5.1"
         testInstrumentationRunner = "androidx.test.runner.AndroidJUnitRunner"
     }
 
@@ -174,6 +216,15 @@ androidComponents.onVariants { variant ->
         labels.set(repository.file("src/data/catalog.js"))
     }
     variant.sources.assets?.addGeneratedSourceDirectory(task, PrepareReaderAssets::outputDirectory)
+    variant.androidTest?.sources?.assets?.let { assets ->
+        val prepareSamples = tasks.register<PrepareSourceSamples>("prepare${name}SourceSamples") {
+            samples.from(repository.dir("edicoes").asFileTree.matching {
+                include("figueiredo/genesis/1.pdf", "figueiredo-original/genesis/1.pdf",
+                    "figueiredo/genesis/introducao.pdf", "figueiredo-original/romanos/6.pdf")
+            })
+        }
+        assets.addGeneratedSourceDirectory(prepareSamples, PrepareSourceSamples::outputDirectory)
+    }
     tasks.withType<Test>().matching { it.name == "test${name}UnitTest" }.configureEach {
         val assets = task.flatMap { it.outputDirectory }
         inputs.dir(assets)

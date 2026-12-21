@@ -17,6 +17,7 @@ import androidx.compose.runtime.Composable
 import androidx.compose.runtime.getValue
 import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.remember
+import androidx.compose.runtime.saveable.rememberSaveable
 import androidx.compose.runtime.rememberCoroutineScope
 import androidx.compose.runtime.setValue
 import androidx.compose.ui.Alignment
@@ -80,13 +81,20 @@ internal fun CorrectionDetail(item: Correction, context: RichText?, body: TextSt
 @Composable
 private fun EvidenceLink(title: String, url: String) {
     val open = openSource()
+    val pdf = isSourcePdf(url)
+    // O rodapé é uma janela própria. Manter a nota e sua rolagem sob o PDF.
+    var show by rememberSaveable(url) { mutableStateOf(false) }
+    if (show) PdfDialog(url) { show = false }
     val colors = MaterialTheme.colorScheme
-    Row(Modifier.clickable(role = Role.Button, onClickLabel = stringResource(R.string.web_source)) { open(url) }
+    Row(Modifier.clickable(role = Role.Button, onClickLabel = if (pdf) title else stringResource(R.string.web_source)) {
+        if (pdf) show = true else open(url)
+    }
         .heightIn(min = 48.dp).padding(vertical = 8.dp),
         verticalAlignment = Alignment.CenterVertically,
     ) {
         Text(title, Modifier.weight(1f, fill = false), style = MaterialTheme.typography.bodyMedium, color = colors.primary)
-        Icon(painterResource(R.drawable.ic_external), null, Modifier.padding(start = 6.dp).size(18.dp), colors.primary)
+        Icon(painterResource(if (pdf) R.drawable.ic_document else R.drawable.ic_external), null,
+            Modifier.padding(start = 6.dp).size(18.dp), colors.primary)
     }
 }
 

@@ -24,6 +24,7 @@ data class ReadingPosition(
     val width: ReadingWidth? = null,
     val line: LineAnchor? = null,
     val atEnd: Boolean = false,
+    val compared: List<String> = emptyList(),
 ) {
     // A âncora acompanha o versículo se a edição ganhar linhas. Para o título,
     // biografias e rodapé, que não têm número de versículo, usar o item da lista.
@@ -43,7 +44,7 @@ data class ReadingPosition(
         .put("verse", verse?.number).put("occurrence", verse?.occurrence)
         .put("width", width?.pixels).put("density", width?.density).put("font", width?.fontScale)
         .put("character", line?.character).put("textHash", line?.textHash).put("fraction", line?.fraction)
-        .put("end", atEnd).toString()
+        .put("compare", compared.joinToString(",")).put("end", atEnd).toString()
 
     companion object {
         fun decode(raw: String?, editions: List<Edition>): ReadingPosition? {
@@ -76,6 +77,7 @@ data class ReadingPosition(
                 ReadingPosition(
                     Location(edition.id, book.id, number), item, offset, float("bar").coerceAtMost(0f),
                     verse, width, line, data.optBoolean("end"),
+                    editions.comparisonIds(edition.id, data.optString("compare").split(',')),
                 )
             } catch (_: JSONException) {
                 null

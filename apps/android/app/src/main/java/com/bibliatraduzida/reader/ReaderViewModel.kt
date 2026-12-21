@@ -15,6 +15,8 @@ import androidx.lifecycle.viewModelScope
 import kotlinx.coroutines.CancellationException
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.Job
+import kotlinx.coroutines.async
+import kotlinx.coroutines.awaitAll
 import kotlinx.coroutines.flow.MutableStateFlow
 import kotlinx.coroutines.flow.asStateFlow
 import kotlinx.coroutines.flow.update
@@ -25,6 +27,8 @@ data class ReaderState(
     val editions: List<Edition> = emptyList(),
     val location: Location = Location("figueiredo", "genesis", 1),
     val pages: Map<Location, Chapter> = emptyMap(),
+    val compared: List<String> = emptyList(),
+    val comparison: Comparison? = null,
     val anchor: VerseAnchor? = null,
     val marked: VerseAnchor? = null,
     val linkId: Long = 0,
@@ -70,7 +74,7 @@ class ReaderViewModel(application: Application, savedState: SavedStateHandle) : 
         val index = data.getString("index")?.let { catalog.editions.readingLink("https://bibliatraduzida.com/$it/") }
         serial = data.getLong("serial")
         if (index is ReadingLink.Index) path = listOf(reading, Visit(data.getLong("visit"), index.screen))
-        val marked = if (data.getString("path") == catalog.location.path && data.getInt("verse") > 0)
+        val marked = if (data.getString("path") == catalog.location.path && data.getInt("occurrence") > 0)
             VerseAnchor(data.getInt("verse"), data.getInt("occurrence")) else null
         return catalog.copy(marked = marked, linkId = data.getLong("linkId"))
     }
@@ -80,8 +84,7 @@ class ReaderViewModel(application: Application, savedState: SavedStateHandle) : 
 
     fun load() {
         if (current.value.editions.isNotEmpty()) {
-            val state = current.value
-            navigate(state.location, state.anchor, state.marked != null)
+            reload()
             return
         }
         loading?.cancel()
@@ -95,6 +98,7 @@ class ReaderViewModel(application: Application, savedState: SavedStateHandle) : 
                     ReaderState(
                         editions = editions,
                         location = position?.location ?: Location("figueiredo", "genesis", 1),
+                        compared = position?.compared.orEmpty(),
                         showBooksHint = stored["booksHintSeen"] != true,
                         dark = stored["dark"] as? Boolean,
                     ) to position
@@ -104,7 +108,7 @@ class ReaderViewModel(application: Application, savedState: SavedStateHandle) : 
                 val link = pendingLink?.let { catalog.editions.readingLink(it) }
                 pendingLink = null
                 if (link != null) enter(link)
-                preload(current.value.location)
+                preload()
             } catch (cancelled: CancellationException) {
                 throw cancelled
             } catch (failure: Exception) {
@@ -126,10 +130,7 @@ class ReaderViewModel(application: Application, savedState: SavedStateHandle) : 
         }
         val link = catalog.readingLink(url) ?: return
         enter(link)
-        if (link is ReadingLink.Passage) {
-            loading?.cancel()
-            loading = viewModelScope.launch { preload(link.location) }
-        }
+        if (link is ReadingLink.Passage) reload()
     }
 
     private fun enter(link: ReadingLink) {
@@ -138,45 +139,103 @@ class ReaderViewModel(application: Application, savedState: SavedStateHandle) : 
         if (link is ReadingLink.Passage) {
             saved = null
             current.update { it.copy(location = link.location, anchor = link.verse, marked = link.verse,
-                failed = false, linkId = it.linkId + 1) }
+                compared = link.compared, comparison = null, failed = false, linkId = it.linkId + 1) }
         } else current.update { it.copy(linkId = it.linkId + 1) }
     }
 
-    fun navigate(destination: Location, anchor: VerseAnchor?, highlight: Boolean = false) {
-        loading?.cancel()
+    fun navigate(
+        destination: Location,
+        anchor: VerseAnchor?,
+        highlight: Boolean = false,
+        compared: List<String> = current.value.compared,
+    ) {
         saved = null
-        current.update { it.copy(location = destination, anchor = anchor, marked = if (highlight) anchor else null) }
-        loading = viewModelScope.launch { preload(destination) }
+        current.update {
+            it.copy(location = destination, anchor = anchor, marked = if (highlight) anchor else null,
+                compared = it.editions.comparisonIds(destination.editionId, compared), comparison = null)
+        }
+        reload()
     }
 
-    private suspend fun preload(destination: Location) {
-        try {
-            val edition = current.value.editions.first { it.id == destination.editionId }
-            val neighbors = listOfNotNull(edition.neighbor(destination, -1), edition.neighbor(destination, 1))
-            // Reaproveitar a prévia ao virar e descartar as páginas que saíram da janela.
-            current.update { old ->
-                old.copy(
-                    failed = false,
-                    pages = old.pages.filterKeys { it == destination || it in neighbors },
-                )
+    fun compare(ids: List<String>, anchor: VerseAnchor?) {
+        val state = current.value
+        val compared = state.editions.comparisonIds(state.location.editionId, ids)
+        if (compared == state.compared) return
+        // A última célula da linha pode sair junto com uma edição (Dt 21,20).
+        // Manter a âncora para retomar no vizinho sem destacar outro versículo.
+        val marked = state.marked?.takeIf { target ->
+            (compared + state.location.editionId).any { id ->
+                val chapter = state.pages[state.location.copy(editionId = id)]
+                chapter == null || chapter.verses.any { it.number == target.number && it.occurrence == target.occurrence }
             }
-            for (page in listOf(destination) + neighbors) {
-                if (page in current.value.pages) continue
-                val chapter = withContext(Dispatchers.IO) { parseChapter(read(page.path)) }
-                current.update { it.copy(pages = it.pages + (page to chapter)) }
+        }
+        saved = null
+        current.update { it.copy(compared = compared, comparison = null, anchor = anchor, marked = marked) }
+        reload()
+    }
+
+    fun retryComparison() {
+        current.update { it.copy(comparison = null) }
+        reload()
+    }
+
+    private fun reload() {
+        loading?.cancel()
+        loading = viewModelScope.launch { preload() }
+    }
+
+    private fun readChapter(page: Location): Chapter? = try {
+        parseChapter(read(page.path))
+    } catch (cancelled: CancellationException) {
+        throw cancelled
+    } catch (failure: Exception) {
+        Log.e("Reader", "Falha ao carregar a leitura de ${page.path}", failure)
+        null
+    }
+
+    private suspend fun preload() {
+        val state = current.value
+        val destination = state.location
+        val primary = state.editions.first { it.id == destination.editionId }
+        val editions = listOf(primary) + state.editions.filter { it.id in state.compared }
+        val targets = editions.map { destination.copy(editionId = it.id) }
+        val neighbors = listOfNotNull(primary.neighbor(destination, -1), primary.neighbor(destination, 1))
+        val cache = state.pages.filterKeys { it in targets || it in neighbors }
+        current.update { it.copy(failed = false, pages = cache) }
+
+        // Publicar a grade inteira de uma vez. Uma nova navegação cancela
+        // também o retorno de withContext e impede publicar a seleção antiga.
+        if (targets.size > 1 || destination !in cache) {
+            val (pages, comparison) = withContext(Dispatchers.IO) {
+                val loaded = targets.map { page ->
+                    async { (cache[page] ?: readChapter(page))?.let { page to it } }
+                }.awaitAll().filterNotNull().toMap()
+                val grid = if (editions.size > 1 && destination in loaded)
+                    Comparison(editions, loaded.mapKeys { it.key.editionId }) else null
+                loaded to grid
             }
-        } catch (cancelled: CancellationException) {
-            throw cancelled
-        } catch (failure: Exception) {
-            Log.e("Reader", "Falha ao carregar a leitura de ${destination.path}", failure)
-            current.update { it.copy(failed = destination !in it.pages) }
+            current.update {
+                it.copy(pages = cache + pages, comparison = comparison, failed = destination !in pages)
+            }
+            if (destination !in pages) return
+        }
+        // As prévias durante o gesto continuam usando apenas a edição principal.
+        for (page in neighbors) {
+            if (page in cache) continue
+            val chapter = withContext(Dispatchers.IO) { readChapter(page) } ?: continue
+            current.update { it.copy(pages = it.pages + (page to chapter)) }
         }
     }
 
     fun savePosition(position: ReadingPosition) {
-        if (position.location != current.value.location || saved == position) return
+        val state = current.value
+        if (position.location != state.location || position.compared != state.compared || saved == position) return
         saved = position
         preferences.edit { putString("lastReading", position.encode()) }
+    }
+
+    internal fun mark(verse: VerseAnchor) {
+        current.update { it.copy(marked = verse) }
     }
 
     internal fun clearMark() {

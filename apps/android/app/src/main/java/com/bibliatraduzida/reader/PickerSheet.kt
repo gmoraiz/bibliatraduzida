@@ -75,6 +75,7 @@ internal fun PickerSheet(
     onChoose: (Location) -> Unit,
     onDismiss: () -> Unit,
     onIndex: (Book, Boolean) -> Unit,
+    onCompare: () -> Unit,
 ) {
     val edition = editions.first { it.id == current.editionId }
     val currentBook = edition.book(current.bookId)
@@ -134,7 +135,7 @@ internal fun PickerSheet(
             }
             HorizontalDivider(color = colors.outlineVariant)
             if (initial == Picker.Editions) {
-                EditionList(editions, current, onChoose)
+                EditionList(editions, current, onChoose, onCompare)
             } else {
                 // A lista permanece no mesmo grupo ao voltar da grade, inclusive após rotação.
                 val testaments = remember(edition) { edition.books.groupBy { it.testament } }
@@ -186,7 +187,7 @@ internal fun PickerSheet(
 }
 
 @Composable
-private fun EditionList(editions: List<Edition>, current: Location, onChoose: (Location) -> Unit) {
+private fun EditionList(editions: List<Edition>, current: Location, onChoose: (Location) -> Unit, compare: () -> Unit) {
     val colors = MaterialTheme.colorScheme
     LazyColumn(Modifier.selectableGroup(), contentPadding = PaddingValues(vertical = 12.dp)) {
         items(editions, key = { it.id }) { edition ->
@@ -210,6 +211,14 @@ private fun EditionList(editions: List<Edition>, current: Location, onChoose: (L
                     edition.name, color = if (active) colors.primary else colors.onSurface,
                     style = if (active) MaterialTheme.typography.titleMedium else MaterialTheme.typography.bodyMedium,
                 )
+            }
+        }
+        item {
+            HorizontalDivider(color = colors.outlineVariant)
+            TextButton(compare, Modifier.fillMaxWidth().heightIn(min = 52.dp).testTag("picker-compare")) {
+                Icon(painterResource(R.drawable.ic_compare), null)
+                Text(stringResource(R.string.compare), Modifier.padding(start = 10.dp),
+                    style = MaterialTheme.typography.titleMedium)
             }
         }
     }

@@ -1,5 +1,7 @@
 package com.bibliatraduzida.reader
 
+import java.net.URLEncoder
+
 /** Índices de Chapter.verses e limites UTF-16 do texto visível, com fim exclusivo. */
 internal data class PassageRange(val first: Int, val start: Int, val last: Int, val end: Int)
 
@@ -47,8 +49,12 @@ internal fun Chapter.toSharedPassage(
     edition: Edition,
     location: Location,
     range: PassageRange? = null,
+    primary: Location = location,
+    compared: List<String> = emptyList(),
 ): SharedPassage? {
     if (location.editionId != edition.id || location.number != number || verses.isEmpty()) return null
+    if (primary.bookId != location.bookId || primary.number != location.number) return null
+    if (edition.id != primary.editionId && edition.id !in compared) return null
     val book = edition.books.firstOrNull { it.id == location.bookId } ?: return null
     val (first, start, last, end) = when {
         range == null -> fullVerseRange(0, verses.lastIndex)
@@ -71,16 +77,24 @@ internal fun Chapter.toSharedPassage(
     val chapter = "${book.title} $number"
     val finalVerse = if (selected.size == 1) null else selected.last().first
     val reference = if (range == null) chapter else initial.printedReference(chapter, finalVerse)
-    // A URL pública já aceita o número lógico inicial, inclusive na segunda seção dos Salmos.
-    val link = if (range == null || initial.number <= 0) location.chapterUrl
-        else "${location.chapterUrl}?v=${initial.number}"
+    // A citação é da célula escolhida. O link reabre a comparação na edição
+    // principal e usa o número lógico, inclusive na segunda seção dos Salmos.
+    val link = buildString {
+        append(primary.chapterUrl)
+        if (compared.isNotEmpty()) append("?compare=").append(URLEncoder.encode(compared.joinToString(","), "UTF-8"))
+        if (range != null && initial.number > 0) append(if (compared.isEmpty()) "?v=" else "&v=").append(initial.number)
+    }
     return SharedPassage(reference, edition.name, link, selected.map { it.second }, range == null)
 }
 
 private fun RichText.sliceForSharing(start: Int, end: Int): RichText? {
     // As chamadas geradas pelo leitor são anexadas ao fim pelo ChapterParser.
     val limit = minOf(end, calls.firstOrNull { it.synthetic }?.start ?: text.length)
-    if (start >= limit) return null
+    return if (start >= limit) null else slice(start, limit)
+}
+
+/** Conserva a formatação e os vínculos entre os limites do trecho visível. */
+internal fun RichText.slice(start: Int, limit: Int): RichText {
     if (start == 0 && limit == text.length) return this
 
     fun clip(spans: List<IntRange>) = spans.mapNotNull {

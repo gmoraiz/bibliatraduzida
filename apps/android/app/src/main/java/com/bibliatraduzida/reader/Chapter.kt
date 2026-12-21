@@ -10,6 +10,7 @@ data class Chapter(
     val notes: Map<String, Note>,
     val titleNote: RichText = RichText(""),
     val bios: List<RichText> = emptyList(),
+    val sourceLink: String? = null,
 )
 
 /** number e occurrence identificam a passagem. O número impresso pode repetir ou agrupar vários. */
@@ -130,7 +131,8 @@ internal class ChapterParser(private val source: JSONObject) {
             val sign = source.optString("tituloNotaSinal").ifEmpty { entries.getJSONObject(key).getString("rotulo") }
             call(key, sign)
         }
-        return Chapter(source.getInt("num"), passage(summary(source)), verses, notes, passage(titleNote), bios)
+        val link = source.optString("link").takeIf { it.startsWith("https://") }
+        return Chapter(source.getInt("num"), passage(summary(source)), verses, notes, passage(titleNote), bios, link)
     }
 
     private fun call(key: String, sign: String) = """<sup data-nota="$key">$sign</sup>"""
@@ -230,6 +232,7 @@ private val markup = Regex("""<[^>]*>|&(?:amp|lt|gt|nbsp);|\[[^\[\]<>]+\]""")
 private val noteTag = Regex("""<sup data-nota="([\w-]+)">""")
 private val introLink = Regex("""<a href="([#/][^"]+)"(?: [^>]*)?>""")
 private val alt = Regex("alt=\"([^\"]+)\"")
+private val diagramSource = Regex(" src=\"/(edicoes/[a-z0-9-]+/[a-z0-9-]+/[a-z0-9-]+[.]png)\"")
 private data class OpenTag(val name: String, val start: Int, val key: String? = null)
 
 internal fun parseText(
@@ -237,6 +240,7 @@ internal fun parseText(
     noteKeys: Set<String> = emptySet(),
     targets: MutableList<CorrectionTarget>? = null,
     introduction: Boolean = false,
+    diagrams: MutableList<NoteDiagram>? = null,
 ): RichText {
     if ('<' !in source && '&' !in source && targets.isNullOrEmpty()) return RichText(source)
     val text = StringBuilder()
@@ -268,7 +272,14 @@ internal fun parseText(
             // Na Vulgata, as vozes do Cântico e alguns títulos são texto literal.
             tag[1].isUpperCase() -> text.append(tag)
             tag == "<br>" || tag == "<br/>" || tag == "<br />" -> text.append('\n')
-            tag.startsWith("<img ") -> text.append(requireNotNull(alt.find(tag)).groupValues[1])
+            tag.startsWith("<img ") -> {
+                // A descrição continua no texto, inclusive quando a imagem não está no APK.
+                val start = text.length
+                text.append(requireNotNull(alt.find(tag)).groupValues[1])
+                if (diagrams != null) diagramSource.find(tag)?.let {
+                    diagrams += NoteDiagram(it.groupValues[1], start, text.length)
+                }
+            }
             tag.startsWith("</") -> {
                 val open = stack.removeLastOrNull()
                 require(open != null && open.name == tag.substring(2, tag.lastIndex)) {

@@ -1,0 +1,22 @@
+<resources>
+    <string name="chapter_sources">Fontes do capítulo</string>
+    <string name="source_passage">%1$s %2$d</string>
+    <string name="source_pdf_1950">PDF de 1950</string>
+    <string name="source_pdf_original">PDF original</string>
+    <string name="source_wiki">%1$s no Wikisource</string>
+    <string name="source_hint">O PDF é baixado ao abrir. Enquanto estiver no aparelho, você pode consultá-lo sem internet.</string>
+    <string name="source_offline">Sem conexão. Para abrir o site, conecte-se à internet.</string>
+    <string name="source_no_text">O texto deste capítulo está indisponível.</string>
+    <string name="pdf_loading">Abrindo o PDF…</string>
+    <string name="pdf_offline">Este PDF ainda não está no aparelho. Conecte-se à internet para baixá-lo.</string>
+    <string name="pdf_error">Não foi possível abrir o PDF. Tente de novo em instantes.</string>
+    <string name="pdf_previous">Página anterior</string>
+    <string name="pdf_next">Próxima página</string>
+    <string name="pdf_page">Página %1$d de %2$d</string>
+    <string name="pdf_counter">%1$d / %2$d</string>
+    <string name="pdf_close">Fechar PDF</string>
+    <string name="page_more">Ampliar</string>
+    <string name="page_less">Reduzir</string>
+    <string name="page_fit">Ajustar à largura</string>
+    <string name="page_percent">%1$d%%</string>
+</resources>

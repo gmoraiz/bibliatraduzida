@@ -34,11 +34,34 @@ class ReadingLinkTest {
             assertEquals(book, catalog.readingLink("$base/genesis/1/extra"))
             assertEquals(book, catalog.readingLink("$base/genesis//1"))
             assertEquals(index, catalog.readingLink("$base//1"))
-            for (suffix in listOf("?v=12", "?compare=all&v=12", "#v-12", "#v12")) {
+            for (suffix in listOf("?v=12", "#v-12", "#v12")) {
                 assertEquals(ReadingLink.Passage(Location(edition.id, "genesis", 1), VerseAnchor(12, 1)),
                     catalog.readingLink("$base/genesis/1/$suffix"))
             }
+            assertEquals(
+                ReadingLink.Passage(Location(edition.id, "genesis", 1), VerseAnchor(12, 1),
+                    catalog.map { it.id } - edition.id),
+                catalog.readingLink("$base/genesis/1/?compare=all&v=12"),
+            )
         }
+    }
+
+    @Test
+    fun comparisonRestoresOnlyOtherEditionsInCatalogOrder() {
+        val path = "$site/figueiredo/salmos/9/"
+        val passage = ReadingLink.Passage(Location("figueiredo", "salmos", 9), VerseAnchor(22, 1))
+        val selected = passage.copy(compared = listOf("figueiredo-original", "douay-rheims"))
+        assertEquals(selected, catalog.readingLink(
+            "$path?v=22&compare=douay-rheims,figueiredo,nao-existe,figueiredo-original,douay-rheims",
+        ))
+        assertEquals(selected, catalog.readingLink(
+            "$path?compare=douay-rheims%2Cfigueiredo%2cfigueiredo-original#v-22",
+        ))
+        assertEquals(passage, catalog.readingLink("$path?compare=figueiredo,all,&v=22"))
+        assertEquals(passage, catalog.readingLink("$path?outro=%26compare=all&v=22"))
+        assertEquals(selected.copy(verse = null), catalog.readingLink(
+            "$path?compare=douay-rheims,figueiredo-original",
+        ))
     }
 
     @Test

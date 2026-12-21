@@ -12,10 +12,7 @@ import androidx.compose.animation.togetherWith
 import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.BoxWithConstraints
 import androidx.compose.foundation.layout.Column
-import androidx.compose.foundation.layout.WindowInsets
 import androidx.compose.foundation.layout.fillMaxSize
-import androidx.compose.foundation.layout.safeDrawing
-import androidx.compose.foundation.layout.windowInsetsPadding
 import androidx.compose.material3.CircularProgressIndicator
 import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.Surface
@@ -77,13 +74,18 @@ internal fun Library(reader: ReaderViewModel, state: ReaderState, dark: Boolean)
         reader.navigate(location, anchor, highlight = anchor != null)
         replace(path.filterNot { it == reading } + reading)
     }
+    fun compareFromIndex(location: Location, other: String) {
+        holder.removeState(reading.id)
+        reader.navigate(location, null, compared = listOf(other))
+        replace(path.filterNot { it == reading } + reading)
+    }
 
     BackHandler(enabled = path.size > 1 || path.last() != reading, onBack = ::back)
     Surface(color = MaterialTheme.colorScheme.background) {
-        Box(Modifier.fillMaxSize().windowInsetsPadding(WindowInsets.safeDrawing), contentAlignment = Alignment.Center) {
+        SourceLayout(path.last().id, state.location) {
             if (state.editions.isEmpty()) {
                 Loading(state.failed, reader::load)
-                return@Box
+                return@SourceLayout
             }
             if (showEditions) {
                 EditionSheet(state.editions, { showEditions = false }) {
@@ -110,6 +112,7 @@ internal fun Library(reader: ReaderViewModel, state: ReaderState, dark: Boolean)
                             CatalogScreen(
                                 edition, testament, dark, toggle, ::toReader, ::back, editions,
                                 { book -> contents(edition.id, book.id, false) }, { read(it) },
+                                ::compareFromIndex,
                             )
                         }
                         is Screen.Contents -> {
@@ -125,17 +128,40 @@ internal fun Library(reader: ReaderViewModel, state: ReaderState, dark: Boolean)
                         Screen.Reading -> {
                             val location = state.location
                             val chapter = state.pages[location]
-                            if (chapter == null) Loading(state.failed, reader::load)
-                            else key(location.path) {
-                                BoxWithConstraints(Modifier.fillMaxSize()) {
-                                    val edition = state.editions.first { it.id == location.editionId }
+                            key(location.path) {
+                                // A folha continua na tela enquanto a nova combinação é lida.
+                                var comparing by rememberSaveable { mutableStateOf(false) }
+                                fun change(ids: List<String>) {
+                                    val position = reader.saved
+                                    val anchor = when {
+                                        position == null -> state.anchor
+                                        position.item == 0 -> null
+                                        position.verse != null -> position.verse
+                                        // Biografias e rodapé seguem o último versículo.
+                                        else -> state.comparison?.rows?.lastOrNull()?.anchor
+                                            ?: chapter?.verses?.lastOrNull()?.let { VerseAnchor(it.number, it.occurrence) }
+                                    }
+                                    reader.compare(ids, anchor)
+                                }
+                                if (comparing) ComparisonPicker(state, ::change) { comparing = false }
+                                val edition = state.editions.first { it.id == location.editionId }
+                                if (state.failed && chapter == null) {
+                                    MissingChapter(location, edition, reader::load) {
+                                        contents(edition.id, location.bookId, false)
+                                    }
+                                } else if (chapter == null || (state.compared.isNotEmpty() && state.comparison == null)) {
+                                    Loading(state.failed, reader::load)
+                                } else BoxWithConstraints(Modifier.fillMaxSize()) {
+                                    val sources = chapterSources(state)
                                     ChapterReader(
                                         state, chapter, constraints.maxWidth, constraints.maxHeight,
                                         reader::navigate, reader::saved, reader::savePosition, reader::hintShown, reader::clearMark,
+                                        reader::mark, ::change, reader::retryComparison, { comparing = true },
                                         { book, expand -> contents(edition.id, book.id, expand) },
-                                    ) { shareChapter ->
+                                    ) { shareChapter, compare ->
                                         LibraryMenu(dark, toggle, editions, edition = { catalog(edition.id) },
-                                            book = { contents(edition.id, location.bookId, false) }, shareChapter = shareChapter)
+                                            book = { contents(edition.id, location.bookId, false) }, shareChapter = shareChapter,
+                                            compare = compare, extras = state.compared.size, sources = sources)
                                     }
                                 }
                             }
