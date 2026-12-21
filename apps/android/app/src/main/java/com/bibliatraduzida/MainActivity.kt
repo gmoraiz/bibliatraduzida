@@ -2,6 +2,7 @@ package com.bibliatraduzida
 
 import android.content.Intent
 import android.content.pm.ActivityInfo
+import android.graphics.Color
 import android.os.Build
 import android.os.Bundle
 import androidx.activity.ComponentActivity
@@ -46,8 +47,13 @@ class MainActivity : ComponentActivity() {
             val state by reader.state.collectAsStateWithLifecycle()
             val dark = state.dark ?: isSystemInDarkTheme()
             LaunchedEffect(dark) {
-                val style = SystemBarStyle.auto(0x00000000, 0x66000000) { dark }
-                enableEdgeToEdge(statusBarStyle = style, navigationBarStyle = style)
+                // O modo automático sobrepõe uma camada de contraste ao fundo nos três botões.
+                val navigation = if (dark) SystemBarStyle.dark(Color.TRANSPARENT)
+                    else SystemBarStyle.light(Color.TRANSPARENT, 0x66000000)
+                enableEdgeToEdge(
+                    statusBarStyle = SystemBarStyle.auto(Color.TRANSPARENT, 0x66000000) { dark },
+                    navigationBarStyle = navigation,
+                )
             }
             ReaderTheme(dark) {
                 key(state.linkId) { Library(reader, state, dark) }
