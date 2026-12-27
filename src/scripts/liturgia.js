@@ -334,10 +334,6 @@ function mostrarCelebracoes(dia) {
   const notas = [];
   if (dia.ambito) notas.push(dia.ambito);
   if (dia.grau === 'facultativa') notas.push('Memória facultativa');
-  if (dia.chave === dia.chaveTemporal && !dia.ambito) {
-    const ciclo = dia.ciclo === 'I' || dia.ciclo === 'II' ? ' (ano ' + dia.ciclo + ')' : '';
-    notas.push('Leituras do dia de semana' + ciclo);
-  }
   memoria.textContent = notas.join(' · ');
   memoria.hidden = !notas.length;
   celebracoes.hidden = false;
@@ -438,10 +434,8 @@ function abrirDia() {
     estado.textContent = 'As leituras desta data não estão disponíveis. Escolha outro dia.';
     return;
   }
-  // A troca de memória não muda o ano dominical. Quando se usam as
-  // leituras da semana, o ciclo I ou II aparece junto à escolha.
-  const ciclo = dia.opcoes ? dia.anoDominical : dia.ciclo || dia.anoDominical;
-  atualizarCalendario(data, ciclo);
+  // A barra identifica o ano dominical. O lecionário já aplicou o ciclo ferial.
+  atualizarCalendario(data, dia.anoDominical);
   const quinta = dia.chave === 'quaresma.6.4';
   // O ano já aparece no título da página e a missa da Quinta-feira Santa fica no seletor.
   porId('celebracao').textContent = quinta ? 'Quinta-feira Santa' : dia.titulo.replace(/ — Ano [ABC]$/, '');
