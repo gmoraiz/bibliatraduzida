@@ -24,7 +24,8 @@
 .lit-data, .lit-cal-topo, .lit-mes {
   display: flex; align-items: center; justify-content: space-between;
 }
-.lit-data { max-width: 26rem; margin: auto; }
+/* As setas podem ocupar a margem da leitura. Em telas largas a faixa mede até 26rem. */
+.lit-data { margin-inline: max(-14px, 50% - 13rem); }
 .lit-data svg { fill: none; stroke: currentColor; stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; flex: none; }
 .lit-data .icon-btn, #calendario .icon-btn { height: 48px; width: 48px; color: var(--accent); }
 .lit-data button:disabled, #calendario button:disabled { opacity: .35; cursor: default; }
@@ -33,10 +34,10 @@
   color: var(--accent); cursor: pointer; min-height: 48px;
 }
 #escolher-dia {
-  display: inline-flex; align-items: center; justify-content: center;
-  gap: 6px; padding: 4px 0; line-height: 1.35; font-weight: 600;
+  flex: 1; min-width: 0;
+  padding: 4px 0; line-height: 1.35; font-weight: 600;
 }
-#escolher-dia time { color: inherit; text-wrap: balance; font-size: clamp(.92rem, 3.9vw, 1rem); }
+#escolher-dia time { display: block; color: inherit; text-wrap: balance; font-size: clamp(.92rem, 3.9vw, 1rem); }
 #escolher-dia time::first-letter { text-transform: uppercase; }
 #calendario {
   container-type: inline-size;
