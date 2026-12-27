@@ -1,4 +1,4 @@
-import { calcularCalendario } from './calendario.mjs';
+import { calcularCalendario, deslocarData } from './calendario.mjs';
 
 // Algumas férias mudam por causa da passagem já proclamada no domingo.
 // A chave expõe apenas os ciclos que efetivamente alteram o formulário.
@@ -9,28 +9,27 @@ export function chaveLecionario({ chave, ciclo, anoDominical, data }) {
   } else if (chave === 'quaresma.5.1' && anoDominical === 'C') {
     sufixo = 'C';
   } else if (anoDominical === 'A' && ['comum.18.1', 'comum.18.2'].includes(chave)) {
-    // Mt 14,13-21 no domingo adianta as passagens seguintes. A festa da
-    // Transfiguração em 6 de agosto pode interromper essa sequência.
-    const md = data.slice(5);
-    const domingoFoiFesta = md === (chave === 'comum.18.1' ? '08-07' : '08-08');
-    const segundaFoiFesta = chave === 'comum.18.2' && md === '08-07';
-    if (!domingoFoiFesta && !segundaFoiFesta) sufixo += '.A';
+    // Mt 14,13-21 adianta a sequência apenas se o domingo e os dias
+    // anteriores desta semana mantiveram seus respectivos formulários.
+    const ds = chave === 'comum.18.1' ? 1 : 2;
+    const anterior = n => calcularCalendario(deslocarData(data, n - ds)).chave;
+    if (anterior(0) === 'comum.18.0' && (ds === 1 || anterior(1) === 'comum.18.1')) sufixo += '.A';
   }
   return [chave, sufixo].filter(Boolean).join('.');
 }
 
 // Formulários preparados uma única vez podem ser consultados no navegador
 // sem calendário anual, acesso ao disco ou chamada a um serviço externo.
-export function consultarData(data, indice, preparar = (_, modelo) => modelo) {
-  const calendario = calcularCalendario(data);
+export function consultarData(data, indice, { celebracao, preparar = (_, modelo) => modelo } = {}) {
+  const calendario = calcularCalendario(data, celebracao);
   const id = chaveLecionario(calendario);
   if (!indice.celebracoes[id]) throw new Error('Formulário ausente no Lecionário — ' + id);
-  const base = preparar('celebracoes', indice.celebracoes[id]);
+  const base = preparar('celebracoes', indice.celebracoes[id], id);
   const { chave, diaSemana, segundaLeituraDominical } = calendario;
   const formularios = { ...base.formularios };
   let fonteSegunda;
   if (segundaLeituraDominical) {
-    const extra = indice.segundas[chave] && preparar('segundas', indice.segundas[chave]);
+    const extra = indice.segundas[chave] && preparar('segundas', indice.segundas[chave], chave);
     if (!extra || extra.bloco.referencia !== segundaLeituraDominical)
       throw new Error('Segunda leitura dominical ausente — ' + chave);
     fonteSegunda = extra.fonte;

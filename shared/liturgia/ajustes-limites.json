@@ -126,8 +126,8 @@
       "https://diocesedeuberlandia.org.br/liturgia/2027-08-01/",
       "https://nsraperpetuosocorro.com.br/liturgia?date=2027-08-01"
     ],
-    "datas": [
-      "2027-08-01"
+    "chaves": [
+      "comum.18.0.B"
     ]
   },
   {
@@ -158,8 +158,8 @@
       "https://diocesedeuberlandia.org.br/liturgia/2026-11-27/",
       "https://nsraperpetuosocorro.com.br/liturgia?date=2026-11-27"
     ],
-    "datas": [
-      "2026-11-27"
+    "chaves": [
+      "comum.34.5.II"
     ]
   },
   {
@@ -298,8 +298,8 @@
       "https://diocesedeuberlandia.org.br/liturgia/2026-11-07/",
       "https://nsraperpetuosocorro.com.br/liturgia?date=2026-11-07"
     ],
-    "datas": [
-      "2026-11-07"
+    "chaves": [
+      "comum.31.6.II"
     ]
   },
   {
@@ -349,9 +349,8 @@
       "https://nsraperpetuosocorro.com.br/liturgia?date=2026-06-24",
       "https://nsraperpetuosocorro.com.br/liturgia?date=2027-06-24"
     ],
-    "datas": [
-      "2026-06-24",
-      "2027-06-24"
+    "chaves": [
+      "santos.06-24"
     ]
   },
   {
@@ -370,8 +369,8 @@
       "https://diocesedeuberlandia.org.br/liturgia/2026-10-06/",
       "https://nsraperpetuosocorro.com.br/liturgia?date=2026-10-06"
     ],
-    "datas": [
-      "2026-10-06"
+    "chaves": [
+      "comum.27.2.II"
     ]
   },
   {

@@ -3,7 +3,7 @@ import { readFileSync } from 'node:fs';
 import test from 'node:test';
 import { mapPsalm, mapPsalmRange } from '../scripts/liturgia/salmos.mjs';
 import { chave, interpretar } from '../scripts/liturgia/referencias.mjs';
-import { resolver } from '../scripts/liturgia/cruzar.mjs';
+import { resolver, resolverPorChave } from '../scripts/liturgia/cruzar.mjs';
 import { readingVerses } from '../src/utils/render.js';
 
 function readPsalm(chapter) {
@@ -100,13 +100,13 @@ test('os limites dos cortes são literais, únicos e ordenados em Figueiredo 195
   }
 });
 
-test('citações incompletas só ganham a continuação documentada nos respectivos dias', () => {
-  for (const { referenciaBR, destino, datas } of readData('ajustes-iniciais')) {
-    const result = resolver(referenciaBR, datas?.[0]);
+test('citações incompletas só ganham a continuação documentada nas respectivas celebrações', () => {
+  for (const { referenciaBR, destino, chaves } of readData('ajustes-iniciais')) {
+    const result = resolverPorChave(referenciaBR, chaves?.[0]);
     assert.equal(result.destino, destino, referenciaBR);
     assert.equal(result.estado, 'conferido', referenciaBR);
     assert.deepEqual(result.partesPendentes, []);
-    if (datas) assert.notEqual(resolver(referenciaBR, '2026-01-01').destino, destino);
+    if (chaves) assert.notEqual(resolver(referenciaBR).destino, destino);
   }
   const stephen = resolver('Sl 30(31),3c', '2026-12-26');
   assert.deepEqual(stephen.versiculos.map(v => v.versiculo), [3, 4, 6, 8, 16, 17]);

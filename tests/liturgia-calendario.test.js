@@ -2,6 +2,8 @@ import assert from 'node:assert/strict';
 import test from 'node:test';
 import { readFileSync } from 'node:fs';
 import { advento, calcularCalendario, pascoa } from '../scripts/liturgia/calendario.mjs';
+import { transferenciasExtraordinarias } from '../shared/liturgia/excecoes.mjs';
+import { santoral } from '../shared/liturgia/santoral.mjs';
 
 function conferirChave(data, chave, ciclo = '') {
   const d = calcularCalendario(data);
@@ -13,9 +15,9 @@ function conferirChave(data, chave, ciclo = '') {
 test('a data é civil e estrita, inclusive nos anos seculares e bissextos', () => {
   for (const invalida of [
     null, new Date(), '2050-2-27', '2050-02-27T12:00Z', '2027-02-29', '2100-02-29',
-    '2050-04-31', '2050-01-00', '2050-13-01', '1582-12-31',
+    '2050-04-31', '2050-01-00', '2050-13-01', '1969-12-31',
   ]) assert.throws(() => calcularCalendario(invalida), RangeError);
-  for (const ano of [1582, 10000, '2026', 2026.1, NaN]) {
+  for (const ano of [1969, 10000, '2026', 2026.1, NaN]) {
     assert.throws(() => pascoa(ano), RangeError);
     assert.throws(() => advento(ano), RangeError);
   }
@@ -25,8 +27,8 @@ test('a data é civil e estrita, inclusive nos anos seculares e bissextos', () =
 
 test('Páscoa e Advento calculados nos dois extremos e na projeção para 2050', () => {
   // https://www.census.gov/data/software/x13as/genhol/easter-dates.html
-  assert.equal(pascoa(1818), '1818-03-22');
-  assert.equal(pascoa(1943), '1943-04-25');
+  assert.equal(pascoa(2285), '2285-03-22');
+  assert.equal(pascoa(2038), '2038-04-25');
   assert.equal(pascoa(2026), '2026-04-05');
   assert.equal(pascoa(2027), '2027-03-28');
   assert.equal(pascoa(2050), '2050-04-10');
@@ -122,7 +124,7 @@ test('festas do Senhor aos domingos incluem a segunda leitura e memórias só su
   conferirChave('2027-03-07', 'quaresma.4.0', 'B');
 });
 
-test('confere as 730 celebrações e documenta a divergência de título do Imaculado Coração', () => {
+test('as diferenças frente às amostras são títulos atualizados ou uma celebração alternativa', () => {
   const diferentes = [];
   for (const ano of [2026, 2027]) {
     const arquivo = new URL('../shared/liturgia/fontes/br-' + ano + '.json', import.meta.url);
@@ -130,9 +132,51 @@ test('confere as 730 celebrações e documenta a divergência de título do Imac
     assert.equal(dias.length, 365);
     for (const d of dias) {
       const calculado = calcularCalendario(d.data);
-      if (d.titulo !== calculado.titulo) diferentes.push(d.data);
+      if (d.titulo !== calculado.titulo && !calculado.opcoes?.some(o => o.titulo === d.titulo))
+        diferentes.push(calculado.id ?? calculado.chave);
     }
   }
-  assert.deepEqual(diferentes, ['2026-06-13']);
+  const atualizados = ['pascoa.2.0', 'santos.07-29', 'santos.10-12', 'santos.11-19'];
+  assert.deepEqual(diferentes, [...atualizados, ...atualizados]);
   conferirChave('2026-06-13', 'imaculado-coracao');
+});
+
+test('decisões extraordinárias têm fonte e só alteram a ocorrência documentada', () => {
+  for (const decisao of transferenciasExtraordinarias) {
+    const { origem, destino, motivo, fonte } = decisao;
+    assert.equal(origem.slice(0, 4), destino.slice(0, 4));
+    assert.equal(santoral[origem.slice(5)].grau, 'solenidade');
+    assert.ok(motivo);
+    assert.match(fonte, /^https:\/\//);
+    assert.deepEqual(calcularCalendario(destino).excecao, decisao);
+    assert.notEqual(calcularCalendario(origem).chave, 'santos.' + origem.slice(5));
+  }
+  assert.ok(calcularCalendario('2022-06-23').excecao);
+  assert.notEqual(calcularCalendario('2033-06-23').chave, 'santos.06-24');
+  conferirChave('2033-06-24', 'sagrado-coracao', 'B');
+  assert.match(conferirChave('2033-06-25', 'santos.06-24').previsaoTransferencia, /Sagrado Coração/);
+});
+
+test('celebrações móveis distinguem coincidência facultativa de precedência obrigatória', () => {
+  for (const [data, outra] of [['2026-06-13', 'santos.06-13'], ['2027-06-05', 'santos.06-05'], ['2067-06-11', 'santos.06-11']]) {
+    const { opcoes } = calcularCalendario(data);
+    assert.deepEqual(opcoes.map(o => o.id), ['imaculado-coracao', outra, 'dia']);
+    assert.deepEqual(opcoes.map(o => o.grau), ['facultativa', 'facultativa', 'feria']);
+  }
+  assert.equal(conferirChave('2020-06-01', 'mae-da-igreja').opcoes, undefined);
+  assert.equal(conferirChave('2028-06-24', 'santos.06-24').opcoes, undefined);
+  assert.equal(conferirChave('2066-05-31', 'santos.05-31').opcoes, undefined);
+  assert.match(conferirChave('2050-04-17', 'pascoa.2.0', 'A').titulo, /Divina Misericórdia/);
+});
+
+test('facultativas respeitam o calendário do Brasil, os domingos e os dias privilegiados', () => {
+  const titulo = data => calcularCalendario(data).opcoes?.[1].titulo;
+  assert.match(titulo('2026-09-05'), /Teresa de Calcutá/);
+  assert.match(titulo('2026-10-05'), /Benedito/);
+  assert.match(titulo('2026-10-06'), /Faustina/);
+  assert.match(titulo('2026-10-09'), /Newman/);
+  assert.equal(titulo('2027-09-05'), undefined);
+  assert.equal(titulo('2026-02-27'), undefined);
+  assert.equal(titulo('2026-07-17'), undefined);
+  assert.match(calcularCalendario('2026-07-17').memoriaEmRevisao, /Inácio/);
 });

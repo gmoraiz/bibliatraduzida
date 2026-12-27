@@ -1,6 +1,7 @@
 ---
 import Base from '../layouts/Base.astro';
 import Downloads from '../components/Downloads.astro';
+import { ANO_MINIMO, ANO_MAXIMO } from '../../scripts/liturgia/calendario.mjs';
 import '../styles/liturgia.css';
 ---
 <Base title="Liturgia diária | Bíblia Traduzida"
@@ -17,7 +18,7 @@ import '../styles/liturgia.css';
       <a id="novo-dia" href="/liturgia/" hidden>A data mudou. Ver as leituras de hoje →</a>
     </div>
     <header>
-      <h1>Liturgia diária</h1>
+      <h1><span>Liturgia diária<span id="ciclo"></span></span></h1>
       <div class="lit-data">
         <button id="dia-anterior" class="icon-btn" type="button" aria-label="Dia anterior">
           <svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="m15 5-7 7 7 7"/></svg>
@@ -32,10 +33,7 @@ import '../styles/liturgia.css';
           <svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="m9 5 7 7-7 7"/></svg>
         </button>
       </div>
-      <div class="lit-ciclo">
-        <span id="ciclo"></span>
-        <a href="/liturgia/" id="voltar-hoje" hidden>Voltar a hoje</a>
-      </div>
+      <div id="dia-semana"></div>
       <dialog id="calendario" aria-labelledby="titulo-calendario">
         <div class="lit-cal-topo">
           <strong id="titulo-calendario">Escolher data</strong>
@@ -44,7 +42,7 @@ import '../styles/liturgia.css';
         <div class="lit-mes">
           <button type="button" class="icon-btn" id="mes-anterior" aria-label="Mês anterior">‹</button>
           <select id="mes" aria-label="Mês"></select>
-          <input type="number" id="ano" aria-label="Ano" inputmode="numeric" min="1583" max="9999" required />
+          <input type="number" id="ano" aria-label="Ano" inputmode="numeric" min={ANO_MINIMO} max={ANO_MAXIMO} required />
           <button type="button" class="icon-btn" id="mes-seguinte" aria-label="Próximo mês">›</button>
         </div>
         <div class="lit-semana" aria-hidden="true">
@@ -53,9 +51,13 @@ import '../styles/liturgia.css';
         <div id="dias" role="group" aria-label="Dias do mês"></div>
         <button type="button" id="ir-hoje">Hoje</button>
       </dialog>
-      <h2 id="celebracao"></h2>
+      <div id="celebracoes">
+        <h2 id="celebracao"></h2>
+        <div id="opcoes-celebracao" hidden></div>
+      </div>
+      <p id="memoria" hidden></p>
+      <select id="missa" aria-label="Missa" hidden></select>
       <p>Leituras bíblicas em Pe. Figueiredo (1950)</p>
-      <select id="missa" aria-label="Celebração" hidden></select>
     </header>
     <noscript>Ative o JavaScript para consultar a liturgia pela data do seu aparelho.</noscript>
     <div id="avisos"></div>
@@ -64,7 +66,7 @@ import '../styles/liturgia.css';
     <div id="leituras"></div>
     <footer>
       <a href="#inicio">Voltar ao topo ↑</a>
-      <p>Calendário do Brasil para leitura pessoal. A paróquia pode adotar outras leituras.</p>
+      <p>Projeção do calendário brasileiro atual para leitura pessoal, a partir de {ANO_MINIMO}. A celebração local ou histórica pode ser diferente.</p>
       <a href="https://liturgiadiaria.edicoescnbb.com.br/">Consultar a liturgia da CNBB ↗</a>
     </footer>
   </main>
