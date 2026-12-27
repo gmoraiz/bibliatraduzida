@@ -93,7 +93,8 @@ export function criarCalendario(escolher) {
     porId('data-local').dateTime = data;
     porId('data-local').textContent = dataLonga.format(d);
     abrir.setAttribute('aria-label', 'Escolher data, ' + dataCompleta.format(d));
-    porId('ciclo').textContent = semana.format(d) + (ciclo ? ' · Ano\u00a0' + ciclo : '');
+    porId('ciclo').textContent = ciclo ? ' · Ano\u00a0' + ciclo : '';
+    porId('dia-semana').textContent = semana.format(d);
     for (const [id, delta] of [['dia-anterior', -1], ['dia-seguinte', 1]]) {
       const vizinha = deslocarData(data, delta);
       const botao = porId(id);

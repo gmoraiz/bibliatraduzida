@@ -112,7 +112,6 @@ function conferirData() {
   const outra = dataLocal() !== data;
   const explicita = new URLSearchParams(location.search).has('data');
   porId('novo-dia').hidden = !outra || explicita;
-  porId('voltar-hoje').hidden = !outra || !explicita;
 }
 window.addEventListener('popstate', () => {
   if (location.search !== consulta) abrirDia();
@@ -313,18 +312,37 @@ async function iniciar() {
   abrirDia();
 }
 
-function mostrarOpcoes(dia) {
-  const painel = porId('celebracoes');
-  const resumo = painel.querySelector('summary');
-  const lista = porId('opcoes-celebracao');
+const celebracao = porId('celebracao');
+const opcoes = porId('opcoes-celebracao');
+const escolher = elemento('button');
+escolher.type = 'button';
+escolher.setAttribute('aria-controls', opcoes.id);
+escolher.onclick = () => alternarOpcoes(opcoes.hidden);
+
+function alternarOpcoes(aberta) {
+  opcoes.hidden = !aberta;
+  escolher.setAttribute('aria-expanded', String(aberta));
+}
+
+porId('celebracoes').addEventListener('keydown', event => {
+  if (event.key !== 'Escape' || opcoes.hidden) return;
+  alternarOpcoes(false);
+  escolher.focus();
+});
+
+function mostrarOpcoes(dia, titulo) {
   const memoria = porId('memoria');
   if (dia.memoriaEmRevisao) {
     memoria.textContent = dia.memoriaEmRevisao + ' · Grau da celebração em confirmação.';
     memoria.hidden = false;
   }
-  if (!dia.opcoes) return;
-  painel.hidden = false;
-  resumo.textContent = 'Escolher celebração · ' + dia.opcoes.length + ' opções';
+  if (!dia.opcoes) {
+    celebracao.textContent = titulo;
+    return;
+  }
+  escolher.textContent = titulo;
+  escolher.setAttribute('aria-label', titulo + ', escolher celebração');
+  celebracao.replaceChildren(escolher);
   const notas = [];
   if (dia.ambito) notas.push(dia.ambito);
   if (dia.grau === 'facultativa') notas.push('Memória facultativa');
@@ -335,14 +353,9 @@ function mostrarOpcoes(dia) {
   memoria.textContent = notas.join(' · ');
   memoria.hidden = !notas.length;
   for (const opcao of dia.opcoes) {
-    const titulo = opcao.ambito ? opcao.titulo + ' · ' + opcao.ambito : opcao.titulo;
-    if (opcao.id === dia.id) {
-      const atual = elemento('span', titulo);
-      atual.setAttribute('aria-current', 'true');
-      lista.append(atual);
-      continue;
-    }
-    const link = elemento('a', titulo);
+    if (opcao.id === dia.id) continue;
+    const link = elemento('a', opcao.titulo);
+    if (opcao.ambito) link.append(elemento('small', opcao.ambito));
     const url = new URL(location.pathname, location.origin);
     url.searchParams.set('data', data);
     url.searchParams.set('celebracao', opcao.id);
@@ -352,9 +365,9 @@ function mostrarOpcoes(dia) {
       event.preventDefault();
       history.pushState(null, '', url);
       abrirDia();
-      resumo.focus();
+      escolher.focus();
     };
-    lista.append(link);
+    opcoes.append(link);
   }
 }
 
@@ -365,9 +378,8 @@ function abrirDia() {
   data = valida ? pedido : dataLocal();
   const avisos = porId('avisos');
   avisos.replaceChildren();
-  porId('celebracoes').hidden = true;
-  porId('celebracoes').open = false;
-  porId('opcoes-celebracao').replaceChildren();
+  alternarOpcoes(false);
+  opcoes.replaceChildren();
   porId('memoria').hidden = true;
   missa.hidden = true;
   missa.replaceChildren();
@@ -400,7 +412,7 @@ function abrirDia() {
     }
   } catch {
     atualizarCalendario(data);
-    porId('celebracao').textContent = '';
+    celebracao.textContent = '';
     leituras.replaceChildren();
     atalhos.replaceChildren();
     atalhos.classList.remove('segmented-nav');
@@ -412,9 +424,8 @@ function abrirDia() {
   const ciclo = dia.opcoes ? dia.anoDominical : dia.ciclo || dia.anoDominical;
   atualizarCalendario(data, ciclo);
   const quinta = dia.chave === 'quaresma.6.4';
-  // O ano já acompanha a data e a missa da Quinta-feira Santa fica no seletor.
-  porId('celebracao').textContent = quinta ? 'Quinta-feira Santa' : dia.titulo.replace(/ — Ano [ABC]$/, '');
-  mostrarOpcoes(dia);
+  // O ano já aparece no título da página e a missa da Quinta-feira Santa fica no seletor.
+  mostrarOpcoes(dia, quinta ? 'Quinta-feira Santa' : dia.titulo.replace(/ — Ano [ABC]$/, ''));
   if (dia.conferenciaBrasilPendente) {
     porId('avisos').append(elemento('p', 'Leituras provisórias. Falta confirmar esta seleção no Lecionário brasileiro.', 'lit-aviso'));
   }
