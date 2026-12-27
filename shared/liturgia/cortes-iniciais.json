@@ -1,0 +1,464 @@
+[
+  {
+    "livro": "salmos",
+    "capitulo": 7,
+    "versiculo": 9,
+    "parte": "bc",
+    "de": "Julga-me, Senhor",
+    "fontes": [
+      "https://nsraperpetuosocorro.com.br/liturgia?date=2027-03-13"
+    ],
+    "motivo": "A estrofe pede o julgamento do orante e omite o julgamento dos povos. Página 31."
+  },
+  {
+    "livro": "salmos",
+    "capitulo": 9,
+    "versiculo": 16,
+    "parte": "b",
+    "de": "Cravaram-se as gentes",
+    "fontes": [
+      "https://nsraperpetuosocorro.com.br/liturgia?date=2027-11-20"
+    ],
+    "motivo": "A estrofe começa na queda das nações e inclui o laço que as prende. Página 36."
+  },
+  {
+    "livro": "salmos",
+    "capitulo": 14,
+    "versiculo": 1,
+    "parte": "a",
+    "de": "Senhor, quem habitará",
+    "ate": "no teu tabernáculo?",
+    "fontes": [
+      "https://nsraperpetuosocorro.com.br/liturgia?date=2026-11-17",
+      "https://nsraperpetuosocorro.com.br/liturgia?date=2027-06-22"
+    ],
+    "motivo": "A pergunta sobre o tabernáculo aparece depois da inscrição e antes da pergunta sobre o monte. Página 45."
+  },
+  {
+    "livro": "salmos",
+    "capitulo": 14,
+    "versiculo": 3,
+    "parte": "ab",
+    "ate": "com a sua língua:",
+    "fontes": [
+      "https://nsraperpetuosocorro.com.br/liturgia?date=2026-11-17",
+      "https://nsraperpetuosocorro.com.br/liturgia?date=2027-06-22"
+    ],
+    "motivo": "A primeira parte reúne a verdade interior e o uso da língua. Página 45."
+  },
+  {
+    "livro": "salmos",
+    "capitulo": 14,
+    "versiculo": 3,
+    "parte": "cd",
+    "de": "Nem fêz mal a seu próximo",
+    "fontes": [
+      "https://nsraperpetuosocorro.com.br/liturgia?date=2026-11-17",
+      "https://nsraperpetuosocorro.com.br/liturgia?date=2027-06-22"
+    ],
+    "motivo": "A nova estrofe começa na relação com o próximo. Página 45."
+  },
+  {
+    "livro": "salmos",
+    "capitulo": 14,
+    "versiculo": 4,
+    "parte": "ab",
+    "ate": "<sup data-nota=\"fn14_4\">(2)</sup>",
+    "fontes": [
+      "https://nsraperpetuosocorro.com.br/liturgia?date=2026-11-17",
+      "https://nsraperpetuosocorro.com.br/liturgia?date=2027-06-22"
+    ],
+    "motivo": "A estrofe termina na honra aos que temem o Senhor, antes do juramento. Página 45."
+  },
+  {
+    "livro": "salmos",
+    "capitulo": 16,
+    "versiculo": 1,
+    "parte": "corpo",
+    "de": "Ouve, Senhor, a minha justiça",
+    "fontes": [
+      "https://nsraperpetuosocorro.com.br/liturgia?date=2027-07-06"
+    ],
+    "motivo": "A prece começa após a inscrição e a respectiva nota. Página 50."
+  },
+  {
+    "livro": "salmos",
+    "capitulo": 17,
+    "versiculo": 3,
+    "parte": "a",
+    "ate": "e o meu libertador.",
+    "fontes": [
+      "https://nsraperpetuosocorro.com.br/liturgia?date=2026-03-27",
+      "https://nsraperpetuosocorro.com.br/liturgia?date=2026-10-25",
+      "https://nsraperpetuosocorro.com.br/liturgia?date=2027-08-07",
+      "https://nsraperpetuosocorro.com.br/liturgia?date=2027-10-31"
+    ],
+    "motivo": "O primeiro membro termina no libertador. Nos formulários com 51ab há sobreposição de imagens poéticas em 3a e 3bc. Em 1950 as frases são lidas uma vez, na sequência do impresso. Página 53."
+  },
+  {
+    "livro": "salmos",
+    "capitulo": 17,
+    "versiculo": 3,
+    "parte": "bc",
+    "de": "Êle é meu Deus, meu favorecedor",
+    "fontes": [
+      "https://nsraperpetuosocorro.com.br/liturgia?date=2026-03-27",
+      "https://nsraperpetuosocorro.com.br/liturgia?date=2026-10-25",
+      "https://nsraperpetuosocorro.com.br/liturgia?date=2027-08-07",
+      "https://nsraperpetuosocorro.com.br/liturgia?date=2027-10-31"
+    ],
+    "motivo": "As duas frases seguintes reúnem confiança, proteção e salvação. Página 53."
+  },
+  {
+    "livro": "salmos",
+    "capitulo": 17,
+    "versiculo": 51,
+    "parte": "ab",
+    "ate": "a Davi seu Cristo,",
+    "fontes": [
+      "https://nsraperpetuosocorro.com.br/liturgia?date=2026-10-25",
+      "https://nsraperpetuosocorro.com.br/liturgia?date=2027-08-07",
+      "https://nsraperpetuosocorro.com.br/liturgia?date=2027-10-31"
+    ],
+    "motivo": "O louvor à vitória do rei e à misericórdia para com o ungido termina antes da menção à posteridade. Página 58."
+  },
+  {
+    "livro": "salmos",
+    "capitulo": 21,
+    "versiculo": 18,
+    "parte": "a",
+    "ate": "Contaram todos os meus ossos.",
+    "fontes": [
+      "https://nsraperpetuosocorro.com.br/liturgia?date=2026-03-29"
+    ],
+    "motivo": "O olhar dos espectadores fica fora da estrofe. Página 68."
+  },
+  {
+    "livro": "salmos",
+    "capitulo": 21,
+    "versiculo": 26,
+    "parte": "b",
+    "de": "Eu cumprirei os meus votos",
+    "fontes": [
+      "https://nsraperpetuosocorro.com.br/liturgia?date=2026-11-03"
+    ],
+    "motivo": "A estrofe começa no cumprimento dos votos. Página 69."
+  },
+  {
+    "livro": "salmos",
+    "capitulo": 21,
+    "versiculo": 30,
+    "parte": "a",
+    "ate": "todos os poderosos da terra:",
+    "fontes": [
+      "https://nsraperpetuosocorro.com.br/liturgia?date=2026-11-03"
+    ],
+    "motivo": "A estrofe termina na adoração dos poderosos. Página 70."
+  },
+  {
+    "livro": "salmos",
+    "capitulo": 22,
+    "versiculo": 1,
+    "parte": "corpo",
+    "de": "O Senhor me governa",
+    "fontes": [
+      "https://nsraperpetuosocorro.com.br/liturgia?date=2026-08-19",
+      "https://nsraperpetuosocorro.com.br/liturgia?date=2026-10-11"
+    ],
+    "motivo": "A oração começa após a inscrição. Páginas 70–71."
+  },
+  {
+    "livro": "salmos",
+    "capitulo": 22,
+    "versiculo": 2,
+    "parte": "a",
+    "ate": "Em um lugar de pastos ali me colocou.",
+    "fontes": [
+      "https://nsraperpetuosocorro.com.br/liturgia?date=2026-11-22"
+    ],
+    "motivo": "A primeira parte descreve o repouso nos pastos. Página 71."
+  },
+  {
+    "livro": "salmos",
+    "capitulo": 22,
+    "versiculo": 2,
+    "parte": "b",
+    "de": "Êle me conduziu junto a uma água",
+    "fontes": [
+      "https://nsraperpetuosocorro.com.br/liturgia?date=2026-11-22"
+    ],
+    "motivo": "A segunda parte começa na condução às águas. Página 71."
+  },
+  {
+    "livro": "salmos",
+    "capitulo": 22,
+    "versiculo": 3,
+    "parte": "a",
+    "ate": "Converteu a minha alma.",
+    "fontes": [
+      "https://nsraperpetuosocorro.com.br/liturgia?date=2026-08-19",
+      "https://nsraperpetuosocorro.com.br/liturgia?date=2026-10-11",
+      "https://nsraperpetuosocorro.com.br/liturgia?date=2026-11-22"
+    ],
+    "motivo": "A restauração da alma precede a condução pelas veredas. Página 71."
+  },
+  {
+    "livro": "salmos",
+    "capitulo": 22,
+    "versiculo": 3,
+    "parte": "b",
+    "de": "Levou-me por veredas de justiça",
+    "fontes": [
+      "https://nsraperpetuosocorro.com.br/liturgia?date=2026-08-19",
+      "https://nsraperpetuosocorro.com.br/liturgia?date=2026-10-11"
+    ],
+    "motivo": "A estrofe começa na condução pelas veredas. Página 71."
+  },
+  {
+    "livro": "salmos",
+    "capitulo": 24,
+    "versiculo": 4,
+    "parte": "bc",
+    "de": "Mostra-me, Senhor, os teus caminhos",
+    "datas": [
+      "2026-09-27"
+    ],
+    "fontes": [
+      "https://nsraperpetuosocorro.com.br/liturgia?date=2026-09-27"
+    ],
+    "motivo": "A primeira súplica começa nos caminhos e termina nas veredas. Página 74."
+  },
+  {
+    "livro": "salmos",
+    "capitulo": 29,
+    "versiculo": 12,
+    "parte": "a",
+    "ate": "o meu pranto em gôzo:",
+    "fontes": [
+      "https://nsraperpetuosocorro.com.br/liturgia?date=2026-03-16"
+    ],
+    "motivo": "A transformação do luto encerra o primeiro membro de 12. Página 86."
+  },
+  {
+    "livro": "salmos",
+    "capitulo": 29,
+    "versiculo": 13,
+    "parte": "b",
+    "de": "Senhor Deus meu, eu te louvarei eternamente.",
+    "fontes": [
+      "https://nsraperpetuosocorro.com.br/liturgia?date=2026-03-16"
+    ],
+    "motivo": "A estrofe termina na promessa de louvor eterno. Página 86."
+  },
+  {
+    "livro": "salmos",
+    "capitulo": 30,
+    "versiculo": 3,
+    "parte": "a",
+    "ate": "acode pronto a livrar-me.",
+    "fontes": [
+      "https://nsraperpetuosocorro.com.br/liturgia?date=2026-09-15"
+    ],
+    "motivo": "O pedido de socorro termina antes da imagem do refúgio. Página 86."
+  },
+  {
+    "livro": "salmos",
+    "capitulo": 30,
+    "versiculo": 3,
+    "parte": "bc",
+    "de": "Ache eu em ti um Deus protetor",
+    "fontes": [
+      "https://nsraperpetuosocorro.com.br/liturgia?date=2026-09-15"
+    ],
+    "motivo": "Os membros da segunda estrofe pedem proteção e refúgio. Página 86."
+  },
+  {
+    "livro": "salmos",
+    "capitulo": 30,
+    "versiculo": 3,
+    "parte": "cd",
+    "de": "Ache eu em ti um Deus protetor",
+    "fontes": [
+      "https://nsraperpetuosocorro.com.br/liturgia?date=2026-04-21",
+      "https://nsraperpetuosocorro.com.br/liturgia?date=2026-12-26"
+    ],
+    "motivo": "A estrofe começa com o pedido de proteção e de refúgio. A identificação das partes difere de 15 de setembro. Página 86."
+  },
+  {
+    "livro": "salmos",
+    "capitulo": 30,
+    "versiculo": 7,
+    "parte": "b",
+    "de": "Mas eu no Senhor esperei:",
+    "fontes": [
+      "https://nsraperpetuosocorro.com.br/liturgia?date=2026-04-21"
+    ],
+    "motivo": "A segunda parte afirma a confiança no Senhor. Página 87."
+  },
+  {
+    "livro": "salmos",
+    "capitulo": 30,
+    "versiculo": 8,
+    "parte": "a",
+    "ate": "na tua misericórdia.",
+    "fontes": [
+      "https://nsraperpetuosocorro.com.br/liturgia?date=2026-04-21"
+    ],
+    "motivo": "A seleção fica na alegria da misericórdia. Página 87."
+  },
+  {
+    "livro": "salmos",
+    "capitulo": 30,
+    "versiculo": 8,
+    "parte": "ab",
+    "ate": "Porque viste a minha humilhação,",
+    "fontes": [
+      "https://nsraperpetuosocorro.com.br/liturgia?date=2026-12-26"
+    ],
+    "motivo": "A estrofe inclui o olhar sobre a aflição e termina antes do livramento. Página 87."
+  },
+  {
+    "livro": "salmos",
+    "capitulo": 30,
+    "versiculo": 21,
+    "parte": "ab",
+    "ate": "contra a turbação dos homens.",
+    "fontes": [
+      "https://nsraperpetuosocorro.com.br/liturgia?date=2026-04-21"
+    ],
+    "motivo": "A proteção da face divina se encerra antes da referência ao tabernáculo. Página 89."
+  },
+  {
+    "livro": "salmos",
+    "capitulo": 32,
+    "versiculo": 10,
+    "parte": "ab",
+    "ate": "os intentos dos povos,",
+    "fontes": [
+      "https://nsraperpetuosocorro.com.br/liturgia?date=2026-08-28"
+    ],
+    "motivo": "A estrofe inclui os planos das nações e dos povos, até a cláusula que antecede a dos príncipes. Página 94."
+  },
+  {
+    "livro": "salmos",
+    "capitulo": 35,
+    "versiculo": 7,
+    "parte": "ab",
+    "ate": "como os montes de Deus:",
+    "fontes": [
+      "https://nsraperpetuosocorro.com.br/liturgia?date=2026-07-23"
+    ],
+    "motivo": "Os dois membros citados formam uma única comparação da justiça com os montes. Página 103."
+  },
+  {
+    "livro": "salmos",
+    "capitulo": 39,
+    "versiculo": 8,
+    "parte": "a",
+    "ate": "Eis-aqui venho.",
+    "fontes": [
+      "https://nsraperpetuosocorro.com.br/liturgia?date=2026-03-25"
+    ],
+    "motivo": "A declaração de chegada encerra a estrofe. Página 116."
+  },
+  {
+    "livro": "salmos",
+    "capitulo": 39,
+    "versiculo": 8,
+    "parte": "b",
+    "de": "Na cabeceira do livro",
+    "fontes": [
+      "https://nsraperpetuosocorro.com.br/liturgia?date=2026-03-25"
+    ],
+    "motivo": "A referência ao livro inicia a estrofe seguinte. Página 116."
+  },
+  {
+    "livro": "salmos",
+    "capitulo": 41,
+    "versiculo": 5,
+    "parte": "bcd",
+    "de": "Porque eu passarei ao lugar",
+    "fontes": [
+      "https://nsraperpetuosocorro.com.br/liturgia?date=2026-10-31",
+      "https://nsraperpetuosocorro.com.br/liturgia?date=2027-03-27"
+    ],
+    "motivo": "A caminhada para o tabernáculo e a casa de Deus inclui o júbilo dos peregrinos. Página 122."
+  },
+  {
+    "livro": "salmos",
+    "capitulo": 44,
+    "versiculo": 12,
+    "parte": "a",
+    "ate": "a tua beleza:",
+    "fontes": [
+      "https://nsraperpetuosocorro.com.br/liturgia?date=2026-10-12"
+    ],
+    "motivo": "A citação marca o primeiro membro na beleza da filha. Página 133."
+  },
+  {
+    "livro": "salmos",
+    "capitulo": 44,
+    "versiculo": 12,
+    "parte": "b",
+    "de": "Porque êle é o Senhor teu Deus",
+    "fontes": [
+      "https://nsraperpetuosocorro.com.br/liturgia?date=2026-10-12"
+    ],
+    "motivo": "A outra parte do verso reúne senhorio e homenagem. Página 133."
+  },
+  {
+    "livro": "salmos",
+    "capitulo": 44,
+    "versiculo": 15,
+    "parte": "a",
+    "ate": "<sup data-nota=\"fn44_15\">(11)</sup>",
+    "fontes": [
+      "https://nsraperpetuosocorro.com.br/liturgia?date=2026-10-12"
+    ],
+    "motivo": "Os adornos da princesa precedem a apresentação das suas companheiras. Página 133."
+  },
+  {
+    "livro": "salmos",
+    "capitulo": 44,
+    "versiculo": 15,
+    "parte": "b",
+    "de": "Serão apresentadas ao rei virgens",
+    "fontes": [
+      "https://nsraperpetuosocorro.com.br/liturgia?date=2026-10-12"
+    ],
+    "motivo": "A última estrofe começa na apresentação das companheiras. Página 133."
+  },
+  {
+    "livro": "salmos",
+    "capitulo": 47,
+    "versiculo": 3,
+    "parte": "a",
+    "ate": "com júbilo de tôda a terra",
+    "fontes": [
+      "https://nsraperpetuosocorro.com.br/liturgia?date=2026-07-14"
+    ],
+    "motivo": "A descrição da alegria da terra precede a nomeação de Sião. Página 138."
+  },
+  {
+    "livro": "salmos",
+    "capitulo": 47,
+    "versiculo": 3,
+    "parte": "b",
+    "de": "o monte de Sião",
+    "fontes": [
+      "https://nsraperpetuosocorro.com.br/liturgia?date=2026-07-14"
+    ],
+    "motivo": "Sião introduz a estrofe sobre a cidade do rei. Página 138."
+  },
+  {
+    "livro": "salmos",
+    "capitulo": 49,
+    "versiculo": 16,
+    "parte": "bc",
+    "de": "Por que falas tu dos meus mandamentos",
+    "fontes": [
+      "https://nsraperpetuosocorro.com.br/liturgia?date=2026-07-20"
+    ],
+    "motivo": "O primeiro membro da pergunta vem depois da indicação de quem fala. Página 145."
+  }
+]

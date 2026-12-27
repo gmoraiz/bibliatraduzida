@@ -1,0 +1,179 @@
+[
+  {
+    "referenciaBR": "Os 2,16b.17b.21-22",
+    "livro": "oseias",
+    "destino": "Os 2,14b.15b.19-20",
+    "cortes": [
+      {
+        "capitulo": 2,
+        "versiculo": 14,
+        "parte": "b",
+        "de": "e a levarei à soledade:"
+      },
+      {
+        "capitulo": 2,
+        "versiculo": 15,
+        "parte": "b",
+        "de": "E ali cantará ela cânticos,"
+      }
+    ],
+    "estado": "conferido",
+    "motivo": "A condução ao deserto precede a resposta como nos dias da juventude. As promessas nupciais de 21–22 estão em 19–20 de 1950.",
+    "fontes": [
+      "https://www.liturgia.pt/liturgiadiaria/dia.php?data=2006-02-26"
+    ]
+  },
+  {
+    "referenciaBR": "Sl 145(146),7.8-9a.9bc-10 (R. 1)",
+    "livro": "salmos",
+    "destino": "Sl 145,7.8-9a.9bc-10",
+    "cortes": [
+      {
+        "capitulo": 145,
+        "versiculo": 9,
+        "parte": "a",
+        "ate": "O Senhor guarda os peregrinos,"
+      },
+      {
+        "capitulo": 145,
+        "versiculo": 9,
+        "parte": "bc",
+        "de": "amparará ao órfão, e a viúva:"
+      }
+    ],
+    "estado": "conferido",
+    "motivo": "Os três domingos mencionam a fidelidade antes da justiça no v. 7. A proteção aos estrangeiros termina a segunda estrofe.",
+    "datas": [
+      "2024-11-10",
+      "2025-09-28",
+      "2025-12-14"
+    ],
+    "fontes": [
+      "https://nsraperpetuosocorro.com.br/liturgia?date=2024-11-10",
+      "https://nsraperpetuosocorro.com.br/liturgia?date=2025-09-28",
+      "https://nsraperpetuosocorro.com.br/liturgia?date=2025-12-14"
+    ]
+  },
+  {
+    "referenciaBR": "At 14,21b-27",
+    "livro": "atos-dos-apostolos",
+    "destino": "At 14,20b-26",
+    "cortes": [
+      {
+        "capitulo": 14,
+        "versiculo": 20,
+        "parte": "b",
+        "de": "voltaram para Listra e Icônia"
+      }
+    ],
+    "estado": "conferido",
+    "motivo": "O retorno a Listra está na última frase de 20. O relato da missão e a porta da fé dos gentios encerram 26, antes da permanência com os discípulos.",
+    "fontes": [
+      "https://nsraperpetuosocorro.com.br/liturgia?date=2025-05-18"
+    ]
+  },
+  {
+    "referenciaBR": "Sl 62(63),2abcd.2e-4.5-6.8-9 (R. 2ce)",
+    "livro": "salmos",
+    "destino": "Sl 62,2.3-4.5-6.8-9",
+    "cortes": [],
+    "estado": "conferido",
+    "motivo": "A alusão à terra deserta em 2e inicia a segunda estrofe. É a abertura de 3 em Figueiredo.",
+    "fontes": [
+      "https://nsraperpetuosocorro.com.br/liturgia?date=2025-06-22"
+    ]
+  },
+  {
+    "referenciaBR": "Sl 137(138),1-2a.2bc-3.6-7ab.7c-8 (R. 3a)",
+    "livro": "salmos",
+    "destino": "Sl 137,1-2a.2bc-3.6-7ab.7c-8",
+    "cortes": [
+      {
+        "capitulo": 137,
+        "versiculo": 7,
+        "parte": "ab",
+        "ate": "estendeste a tua mão,"
+      },
+      {
+        "capitulo": 137,
+        "versiculo": 7,
+        "parte": "c",
+        "de": "e me salvou a tua direita."
+      }
+    ],
+    "estado": "conferido",
+    "motivo": "Nesta estrofe o auxílio da mão encerra 7ab. A salvação pela destra inicia 7c.",
+    "fontes": [
+      "https://nsraperpetuosocorro.com.br/liturgia?date=2025-07-27"
+    ]
+  },
+  {
+    "referenciaBR": "Ml 3,19-20a",
+    "livro": "malaquias",
+    "destino": "Ml 4,1-2a",
+    "cortes": [
+      {
+        "capitulo": 4,
+        "versiculo": 2,
+        "parte": "a",
+        "ate": "a salvação nas suas asas:"
+      }
+    ],
+    "estado": "conferido",
+    "motivo": "Em 1950 o dia da fornalha inicia o capítulo 4. O anúncio do sol da justiça termina na salvação sob as asas.",
+    "fontes": [
+      "https://nsraperpetuosocorro.com.br/liturgia?date=2025-11-16"
+    ]
+  },
+  {
+    "referenciaBR": "2Tm 4,6-8.16-18",
+    "livro": "2-timoteo",
+    "destino": "2Tm 4,6-8a.16-18",
+    "cortes": [
+      {
+        "capitulo": 4,
+        "versiculo": 8,
+        "parte": "a",
+        "ate": "amam a sua vinda."
+      }
+    ],
+    "estado": "conferido",
+    "motivo": "A primeira parte termina na vinda de Cristo. O pedido de que Timóteo venha depressa já aparece no fim de 8 em Figueiredo. Retomar na primeira defesa, em 16.",
+    "fontes": [
+      "https://nsraperpetuosocorro.com.br/liturgia?date=2025-10-26"
+    ]
+  },
+  {
+    "referenciaBR": "2Ts 2,16-3,5",
+    "livro": "2-tessalonicenses",
+    "destino": "2Ts 2,15-3,5",
+    "cortes": [],
+    "estado": "conferido",
+    "motivo": "A oração inicial sobre o Senhor e o Pai ocupa 2,15–16 em Figueiredo. O pedido de oração retoma a mesma numeração no capítulo 3.",
+    "fontes": [
+      "https://nsraperpetuosocorro.com.br/liturgia?date=2028-11-12"
+    ]
+  },
+  {
+    "referenciaBR": "1Cor 15,54-58",
+    "livro": "1-corintios",
+    "destino": "1Cor 15,54-58",
+    "cortes": [],
+    "estado": "parcial",
+    "motivo": "No volume XI, p. 448, a incorruptibilidade do corpo corruptível é mencionada em 53, mas não repetida em 54. A leitura do oitavo domingo C traz de novo a imagem em 54. Manter 54–58 e indicar a diferença.",
+    "lacunas": [
+      {
+        "origem": "15,54",
+        "contexto1950": "15,53-54",
+        "problema": "Falta a repetição da imagem do corpo corruptível que se reveste da incorruptibilidade.",
+        "versiculoRelacionado": [
+          15,
+          53
+        ]
+      }
+    ],
+    "fontes": [
+      "https://nsraperpetuosocorro.com.br/liturgia?date=2025-03-02"
+    ]
+  }
+]

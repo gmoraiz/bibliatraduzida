@@ -1,0 +1,212 @@
+[
+  {
+    "origem": "Isa 8:23-9:3",
+    "referenciaBR": "Is 8,23b-9,3",
+    "destino": "Is 9,1-4",
+    "livro": "isaias",
+    "estado": "conferido",
+    "motivo": "O trecho sobre Zabulon e Neftali já abre o capítulo 9 em 1950. A menção a Madian encerra o v. 4. O início litúrgico 8,23b corresponde ao v. 1 inteiro.",
+    "fontes": [
+      "https://liturgia.cancaonova.com/pb/liturgia/3o-domingo-tempo-comum-domingo-2/"
+    ]
+  },
+  {
+    "origem": "Mark 4:35-41",
+    "referenciaBR": "Mc 4,35-41",
+    "destino": "Mc 4,35-40",
+    "livro": "marcos",
+    "estado": "conferido",
+    "motivo": "A travessia começa no v. 35. O v. 40 reúne a pergunta de Jesus sobre a fé e a dos discípulos sobre a obediência do vento e do mar.",
+    "fontes": [
+      "https://liturgia.cancaonova.com/pb/liturgia/sao-joao-bosco-presbitero-memoria-sabado/",
+      "https://diocesedeuberlandia.org.br/liturgia/2027-01-30/",
+      "https://diocesedeuberlandia.org.br/liturgia/2027-06-20/"
+    ]
+  },
+  {
+    "origem": "Acts 14:19-28",
+    "referenciaBR": "At 14,19-28",
+    "destino": "At 14,18-27",
+    "livro": "atos-dos-apostolos",
+    "estado": "conferido",
+    "motivo": "A chegada dos judeus e o apedrejamento de Paulo já estão no v. 18. A permanência junto aos discípulos termina no v. 27.",
+    "fontes": [
+      "https://liturgia.cancaonova.com/pb/liturgia/5a-semana-da-pascoa-terca-feira-8/",
+      "https://diocesedeuberlandia.org.br/liturgia/2027-04-27/"
+    ]
+  },
+  {
+    "origem": "2 Thess 2:1-3a, 14-17",
+    "referenciaBR": "2Ts 2,1-3a.14-17",
+    "destino": "2Ts 2,1-3a.13-16",
+    "livro": "2-tessalonicenses",
+    "cortes": [
+      {"capitulo": 2, "versiculo": 3, "parte": "a", "ate": "de modo algum vos engane:"}
+    ],
+    "estado": "conferido",
+    "motivo": "Encerrar o v. 3 antes da menção à apostasia. Retomar no chamado pelo Evangelho do v. 13 e incluir a exortação final no v. 16. O corte está na página 2 do PDF do capítulo.",
+    "fontes": [
+      "https://liturgia.cancaonova.com/pb/liturgia/21a-semana-tempo-comum-terca-feira-6/"
+    ]
+  },
+  {
+    "origem": "1 Thess 4:13-18",
+    "referenciaBR": "1Ts 4,13-18",
+    "destino": "1Ts 4,12-17",
+    "livro": "1-tessalonicenses",
+    "estado": "conferido",
+    "motivo": "Na forma longa, o ensinamento sobre os que dormem começa no v. 12 e o pedido de consolo mútuo encerra o v. 17.",
+    "fontes": [
+      "https://www.loreto.org.br/wp-content/uploads/2026/10/A-Missa-Ano-A-no-62-32o-Domingo-do-Tempo-Comum-08.11.26.pdf#page=2",
+      "https://diocesedeuberlandia.org.br/liturgia/2027-08-30/"
+    ]
+  },
+  {
+    "origem": "Zechariah 2:14-17",
+    "referenciaBR": "Zc 2,14-17",
+    "destino": "Zc 2,10-13",
+    "livro": "zacarias",
+    "estado": "conferido",
+    "motivo": "O convite à alegria de Sião começa no v. 10 e o silêncio diante do Senhor termina no v. 13. A Diocese de Uberlândia indica esta passagem em 16/07/2027 e escolhe Gl 4,4-7 em 12/12/2026.",
+    "fontes": [
+      "https://diocesedeuberlandia.org.br/liturgia/2027-07-16/",
+      "https://liturgia.cancaonova.com/pb/liturgia/apresentacao-da-bem-aventurada-virgem-maria-memoria-sabado/",
+      "https://diocesedeuberlandia.org.br/liturgia/2026-12-12/"
+    ]
+  },
+  {
+    "origem": "Malachi 3:1-4, 23-24",
+    "referenciaBR": "Ml 3,1-4.23-24",
+    "destino": "Ml 3,1-4; 4,5-6",
+    "livro": "malaquias",
+    "estado": "conferido",
+    "motivo": "Conservar o anúncio do mensageiro até a oferta de Judá e Jerusalém. A promessa de Elias e a reconciliação entre pais e filhos estão no capítulo 4 em 1950.",
+    "fontes": [
+      "https://diocesedeuberlandia.org.br/liturgia/2026-12-23/",
+      "https://diocesedeuberlandia.org.br/liturgia/2027-12-23/"
+    ]
+  },
+  {
+    "origem": "Mark 9:41-50",
+    "referenciaBR": "Mc 9,41-50",
+    "destino": "Mc 9,40-42.44.46-48a.49",
+    "livro": "marcos",
+    "cortes": [
+      {"capitulo": 9, "versiculo": 48, "parte": "a", "ate": "serão salgados no fogo,"}
+    ],
+    "estado": "conferido",
+    "motivo": "Do copo de água ao apelo à paz. A leitura de 20/05/2027 contém uma única ocorrência da frase sobre o verme e o fogo, depois do olho. Omitir as repetições dos vv. 43 e 45 de 1950. No v. 48 terminar antes da frase sobre a vítima e da nota (4), como se vê na página 6 do PDF.",
+    "fontes": [
+      "https://diocesedeuberlandia.org.br/liturgia/2027-05-20/",
+      "https://liturgia.cancaonova.com/pb/liturgia/7o-semana-tempo-comum-quinta-feira/"
+    ]
+  },
+  {
+    "origem": "Gen 32:23-33",
+    "referenciaBR": "Gn 32,23-33",
+    "destino": "Gn 32,22-32",
+    "livro": "genesis",
+    "estado": "conferido",
+    "motivo": "A travessia do Jaboc com a família já começa no v. 22. Incluir a explicação final sobre o nervo da coxa de Jacó no v. 32.",
+    "fontes": [
+      "https://diocesedeuberlandia.org.br/liturgia/2027-07-06/",
+      "https://liturgia.cancaonova.com/pb/liturgia/14a-semana-tempo-comum-terca-feira/"
+    ]
+  },
+  {
+    "origem": "Gen 49:29-32; 50:15-26a",
+    "referenciaBR": "Gn 49,29-32; 50,15-26a",
+    "destino": "Gn 49,29-32; 50,15-25a",
+    "livro": "genesis",
+    "cortes": [
+      {"capitulo": 50, "versiculo": 25, "parte": "a", "ate": "cento e dez anos completos,"}
+    ],
+    "estado": "conferido",
+    "motivo": "A ordem de sepultar Jacó e sua morte ocupam 49,29-32. Retomar com o temor dos irmãos de José em 50,15. Terminar na idade de José ao morrer, antes do embalsamamento e da nota (1), na página 4 do PDF de Gênesis 50.",
+    "fontes": [
+      "https://diocesedeuberlandia.org.br/liturgia/2027-07-10/",
+      "https://liturgia.cancaonova.com/pb/liturgia/14a-semana-tempo-comum-sabado-15072017/"
+    ]
+  },
+  {
+    "origem": "Exod 40:16-21, 34-38",
+    "referenciaBR": "Ex 40,16-21.34-38",
+    "destino": "Ex 40,14-19.32-36",
+    "livro": "exodo",
+    "estado": "conferido",
+    "motivo": "A leitura ferial vai do cumprimento das ordens por Moisés ao véu e depois da nuvem à chama noturna. Em 29/07/2027 a Diocese de Uberlândia usa 1Jo 4,7-16 para a memória dos santos.",
+    "fontes": [
+      "https://liturgia.cancaonova.com/pb/liturgia/17a-semana-tempo-comum-quinta-feira/",
+      "https://diocesedeuberlandia.org.br/liturgia/2027-07-29/"
+    ]
+  },
+  {
+    "origem": "Matt 17:22-27",
+    "referenciaBR": "Mt 17,22-27",
+    "destino": "Mt 17,21-26",
+    "livro": "mateus",
+    "estado": "conferido",
+    "motivo": "O anúncio da entrega do Filho do homem na Galileia começa no v. 21. A instrução a Pedro para pagar o tributo com a moeda do peixe termina no v. 26.",
+    "fontes": [
+      "https://diocesedeuberlandia.org.br/liturgia/2027-08-09/",
+      "https://liturgia.cancaonova.com/pb/liturgia/santa-clara-virgem-memoria-segunda-feira/"
+    ]
+  },
+  {
+    "origem": "Zechariah 2:5-9, 14-15a",
+    "referenciaBR": "Zc 2,5-9.14-15a",
+    "destino": "Zc 2,1-5.10-11a",
+    "livro": "zacarias",
+    "cortes": [
+      {"capitulo": 2, "versiculo": 11, "parte": "a", "ate": "habitarei no meio de ti:"}
+    ],
+    "estado": "conferido",
+    "motivo": "Do homem com o cordel à muralha de fogo, depois do convite à alegria de Sião à promessa de habitar no meio do povo. O limite inclui a segunda promessa, no v. 11, e exclui a indicação de quem enviou o profeta. Ver página 3 do PDF do capítulo.",
+    "fontes": [
+      "https://diocesedeuberlandia.org.br/liturgia/2027-09-25/",
+      "https://arquidiocesedemanaus.org.br/liturgia/25a-semana-do-tempo-comum-27-de-setembro-de-2025/"
+    ]
+  },
+  {
+    "origem": "Malachi 3:13-20b",
+    "referenciaBR": "Ml 3,13-20a",
+    "destino": "Ml 3,13-18; 4,1-2a",
+    "livro": "malaquias",
+    "cortes": [
+      {"capitulo": 4, "versiculo": 2, "parte": "a", "ate": "a salvação nas suas asas:"}
+    ],
+    "estado": "conferido",
+    "motivo": "A referência ferial brasileira termina em 20a, embora o Ambo indique 20b. Em 1950 o dia da fornalha abre o capítulo 4. Parar na salvação sob as asas, antes dos novilhos, na página 1 do PDF de Malaquias 4. Em 07/10/2027 a Diocese de Uberlândia usa At 1,12-14 para Nossa Senhora do Rosário.",
+    "fontes": [
+      "https://liturgia.cancaonova.com/pb/liturgia/27a-semana-tempo-comum-quinta-feira-2/",
+      "https://diocesedeuberlandia.org.br/liturgia/2027-10-07/"
+    ]
+  },
+  {
+    "origem": "Joel 4:12-21",
+    "referenciaBR": "Jl 4,12-21",
+    "destino": "Jl 3,12-21",
+    "livro": "joel",
+    "estado": "conferido",
+    "motivo": "O vale de Josafat e o julgamento das nações abrem o trecho de 1950 em 3,12. A habitação do Senhor em Sião é o fecho de 3,21.",
+    "fontes": [
+      "https://diocesedeuberlandia.org.br/liturgia/2027-10-09/",
+      "https://liturgia.cancaonova.com/pb/liturgia/27a-semana-tempo-comum-sabado-5/"
+    ]
+  },
+  {
+    "origem": "Luke 9:43b-45",
+    "referenciaBR": "Lc 9,43b-45",
+    "destino": "Lc 9,44b-45",
+    "livro": "lucas",
+    "cortes": [
+      {"capitulo": 9, "versiculo": 44, "parte": "b", "de": "E admirando-se todos de tôdas as coisas"}
+    ],
+    "estado": "conferido",
+    "motivo": "Em 1950 o v. 43 termina com a cura do menino. O v. 44 contém o espanto geral, depois a admiração pelo que Jesus fazia e o anúncio da entrega. Começar na admiração, após a primeira oração do v. 44, e concluir no medo de perguntar em 45. Ver página 6 do PDF de Lucas 9.",
+    "fontes": [
+      "https://diocesedeuberlandia.org.br/liturgia/2026-09-26/",
+      "https://diocesedeuberlandia.org.br/liturgia/2027-09-25/"
+    ]
+  }
+]

@@ -1,0 +1,80 @@
+[
+  {
+    "livro": "lucas",
+    "capitulo": 9,
+    "versiculo": 28,
+    "parte": "b",
+    "de": "tomou Jesus consigo",
+    "motivo": "A subida ao monte começa após a indicação temporal de oito dias. Volume X, p. 346.",
+    "fontes": [
+      "https://liturgia.cancaonova.com/pb/liturgia/transfiguracao-do-senhor-festa-quarta-feira/",
+      "https://nsraperpetuosocorro.com.br/liturgia?date=2025-03-16"
+    ]
+  },
+  {
+    "livro": "isaias",
+    "capitulo": 56,
+    "versiculo": 3,
+    "parte": "a",
+    "ate": "me separará de um povo:",
+    "motivo": "A leitura do Advento para na fala do estrangeiro. Página 161 do volume de Isaías.",
+    "fontes": [
+      "https://liturgia.cancaonova.com/pb/liturgia/3a-semana-do-advento-sexta-feira-16122016/"
+    ]
+  },
+  {
+    "livro": "1-corintios",
+    "capitulo": 3,
+    "versiculo": 9,
+    "parte": "c",
+    "de": "Vós sois agricultura de Deus,",
+    "motivo": "Na Dedicação de Latrão celebrada no domingo, a segunda leitura brasileira começa com a imagem da lavoura. Volume XI, p. 398.",
+    "fontes": [
+      "https://liturgia.cancaonova.com/pb/liturgia/dedicacao-da-basilica-latrao-catedral-de-roma-festa-domingo/"
+    ]
+  },
+  {
+    "livro": "salmos",
+    "capitulo": 100,
+    "versiculo": 1,
+    "parte": "corpo",
+    "de": "Eu te cantarei, a ti, Senhor,",
+    "motivo": "Começar após o título e sua chamada. Volume V, 269.",
+    "fontes": [
+      "https://nsraperpetuosocorro.com.br/liturgia?date=2025-09-16"
+    ]
+  },
+  {
+    "livro": "salmos",
+    "capitulo": 130,
+    "versiculo": 1,
+    "parte": "corpo",
+    "de": "Senhor, o meu coração não se ensoberbeceu:",
+    "motivo": "Começar após o título e sua chamada. Volume V, 344.",
+    "fontes": [
+      "https://nsraperpetuosocorro.com.br/liturgia?date=2024-11-04"
+    ]
+  },
+  {
+    "livro": "salmos",
+    "capitulo": 134,
+    "versiculo": 1,
+    "parte": "corpo",
+    "de": "Louvai o nome do Senhor,",
+    "motivo": "Começar após o título e sua chamada. Volume V, 349.",
+    "fontes": [
+      "https://nsraperpetuosocorro.com.br/liturgia?date=2025-07-05"
+    ]
+  },
+  {
+    "livro": "salmos",
+    "capitulo": 140,
+    "versiculo": 1,
+    "parte": "corpo",
+    "de": "Senhor, a ti clamei, escuta-me:",
+    "motivo": "Começar após o título e sua chamada. Volume V, 361–362.",
+    "fontes": [
+      "https://nsraperpetuosocorro.com.br/liturgia?date=2024-05-25"
+    ]
+  }
+]

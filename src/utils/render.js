@@ -80,7 +80,7 @@ export function readingVerses(chapter) {
   const verses = [];
   let headings = [];
   for (const section of [chapter, chapter?.bis].filter(Boolean)) {
-    const offset = verses.at(-1)?.n || 0;
+    const offset = verses[verses.length - 1]?.n || 0;
     const isSecondSection = section === chapter.bis;
     if (isSecondSection && (section.titulo || section.sumario || section.sumarioNota)) headings.push({ section });
     for (const item of section.versiculos || []) {

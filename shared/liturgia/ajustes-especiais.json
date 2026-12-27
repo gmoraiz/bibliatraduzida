@@ -1,0 +1,450 @@
+[
+  {
+    "origem": "Esther C:12, 14-16, 23-25",
+    "referenciaBR": "Est 4,17n.p-r.aa-bb.gg-hh",
+    "lacunas": [
+      {"origem":"4,17p","contexto1950":"14,1-3","problema":"Falta a prostração com as criadas."},
+      {"origem":"4,17aa-bb","contexto1950":"14","problema":"O enunciado de 17aa não tem equivalente seguro."},
+      {"origem":"4,17hh","contexto1950":"14,14-19","problema":"A passagem do luto à alegria não tem equivalente seguro."}
+    ],
+    "correspondenciasParciais": [
+      {"origem":"4,17n","contexto1950":"14,1","tema":"Início da oração"},
+      {"origem":"4,17q-r","contexto1950":"14,3-4","tema":"Súplica da rainha"},
+      {"origem":"4,17gg","contexto1950":"14,13","tema":"Fala diante do leão"},
+      {"origem":"4,17hh","contexto1950":"14,14.19","tema":"Pedido de libertação"}
+    ],
+    "livro": "ester",
+    "destino": null,
+    "cortes": [],
+    "estado": "pendente",
+    "motivo": "A oração está em Ester 14 na edição de 1950. O início de 17n corresponde a 14,1 e a fala diante do leão em 17gg a 14,13. A prostração com as servas em 17p e a conclusão de 17hh não têm correspondência literal segura. Não substituir o trecho pelo capítulo inteiro.",
+    "fontes": [
+      "https://diocesedeuberlandia.org.br/liturgia/2026-02-26/",
+      "https://diocesedeuberlandia.org.br/liturgia/2027-02-18/",
+      "https://carmosaodomingos.com.br/liturgia?data=2027-02-18&mes=2027-02"
+    ]
+  },
+  {
+    "origem": "Ps 23: 1-3a, 3b4, 5, 6",
+    "referenciaBR": "Sl 22(23),1-3a.3b-4.5.6 (R. cf. 1.2c)",
+    "livro": "salmos",
+    "destino": "Sl 22,1b-3a.3b-4.5.6",
+    "cortes": [
+      {"capitulo": 22, "versiculo": 1, "parte": "b", "de": "O Senhor me governa"},
+      {"capitulo": 22, "versiculo": 3, "parte": "a", "ate": "Converteu a minha alma."},
+      {"capitulo": 22, "versiculo": 3, "parte": "b", "de": "Levou-me por veredas de justiça"}
+    ],
+    "estado": "conferido",
+    "motivo": "A fonte brasileira explicita o intervalo 3b-4. O primeiro verso começa após o título. O descanso e a restauração da alma encerram a primeira estrofe. A condução pelas veredas abre a segunda.",
+    "fontes": [
+      "https://diocesedeuberlandia.org.br/liturgia/2026-04-26/"
+    ]
+  },
+  {
+    "origem": "Phiippians 2:12-18",
+    "referenciaBR": "Fl 2,12-18",
+    "livro": "filipenses",
+    "destino": "Fl 2,12-18",
+    "cortes": [],
+    "estado": "conferido",
+    "motivo": "A referência brasileira identifica Filipenses apesar da grafia do nome no Ambo. Em 1950 a exortação à obediência começa em 2,12 e o convite à alegria termina em 2,18.",
+    "fontes": [
+      "https://diocesedeuberlandia.org.br/liturgia/2026-11-04/"
+    ]
+  },
+  {
+    "origem": "Ps 85:9-10-11-12, 13-14",
+    "referenciaBR": "Sl 84(85),9ab-10.11-12.13-14 (R. 8)",
+    "livro": "salmos",
+    "destino": "Sl 84,9ab-10.11-12.13-14",
+    "cortes": [
+      {"capitulo": 84, "versiculo": 9, "parte": "ab", "ate": "Porque êle me anunciará a paz"}
+    ],
+    "estado": "conferido",
+    "motivo": "A leitura do v. 9 termina no anúncio da paz antes dos destinatários. O v. 10 segue na mesma estrofe. As outras duas estrofes correspondem a 11-12 e 13-14.",
+    "fontes": [
+      "https://diocesedeuberlandia.org.br/liturgia/2026-12-06/"
+    ]
+  },
+  {
+    "origem": "Tobit 13:2, 3-4a, 4befghn, 7-8",
+    "referenciaBR": "Tb 13,2.3-4.5.8 (R. 2a)",
+    "livro": "tobias",
+    "destino": "Tb 13,1b-2.3-4.5-6a.10",
+    "cortes": [
+      {"capitulo": 13, "versiculo": 1, "parte": "b", "de": "Tu, Senhor, és grande na eternidade"},
+      {"capitulo": 13, "versiculo": 6, "parte": "a", "ate": "e bendizei-o em temor e tremor:"}
+    ],
+    "estado": "conferido",
+    "motivo": "A abertura do cântico vem após o relato introdutório de 13,1. A ação de graças das nações ocupa 3-4. A terceira estrofe termina na primeira parte de 6. O convite aos escolhidos está em 10, enquanto 8 trata da conversão dos pecadores.",
+    "fontes": [
+      "https://diocesedeuberlandia.org.br/liturgia/2027-09-22/",
+      "https://bomcatolico.com.br/liturgia-diaria/22-de-setembro-de-2027/",
+      "https://arquidiocesedemanaus.org.br/liturgia/25a-semana-do-tempo-comum-24-de-setembro-2/"
+    ]
+  },
+  {
+    "origem": "Ps 98:1, 2-3ab, 3cd-4",
+    "referenciaBR": "Sl 97(98),1.2-3ab.3cd-4 (R. 3a)",
+    "livro": "salmos",
+    "destino": "Sl 97,1b.2-3ab.3cd-4",
+    "cortes": [
+      {"capitulo": 97, "versiculo": 1, "parte": "b", "de": "Cantai ao Senhor um cântico novo"},
+      {"capitulo": 97, "versiculo": 3, "parte": "ab", "ate": "a casa de Israel."},
+      {"capitulo": 97, "versiculo": 3, "parte": "cd", "de": "Viram todos os limites da terra"}
+    ],
+    "estado": "conferido",
+    "motivo": "O v. 1 começa com o cântico, após a indicação de autoria. No v. 3 a menção a Israel termina a segunda estrofe e a visão dos confins da terra inicia a terceira.",
+    "fontes": [
+      "https://diocesedeuberlandia.org.br/liturgia/2027-01-02/",
+      "https://carmosaodomingos.com.br/liturgia?data=2027-01-02&mes=2027-01"
+    ]
+  },
+  {
+    "origem": "Ps 72:1-2, 7-8, 10-11, 12-13.",
+    "referenciaBR": "Sl 71(72),1-2.7-8.10-11.12-13 (R. cf. 11)",
+    "livro": "salmos",
+    "destino": "Sl 71,2.7-8.10-11.12-13",
+    "cortes": [],
+    "estado": "conferido",
+    "motivo": "Em 1950 o v. 1 é a dedicatória a Salomão. O v. 2 reúne os dois pedidos de justiça que abrem o salmo da Epifania.",
+    "fontes": [
+      "https://diocesedeuberlandia.org.br/liturgia/2027-01-03/"
+    ]
+  },
+  {
+    "origem": "Ps 72:1-2, 3-4, 7-8",
+    "referenciaBR": "Sl 71(72),1-2.3-4ab.7-8 (R. Cf. 11)",
+    "livro": "salmos",
+    "destino": "Sl 71,2.3-4ab.7-8",
+    "cortes": [
+      {"capitulo": 71, "versiculo": 4, "parte": "ab", "ate": "os filhos dos pobres:"}
+    ],
+    "estado": "conferido",
+    "motivo": "O v. 2 reúne a primeira estrofe. A segunda termina na defesa dos filhos dos pobres antes da menção ao caluniador.",
+    "fontes": [
+      "https://diocesedeuberlandia.org.br/liturgia/2027-01-05/"
+    ]
+  },
+  {
+    "origem": "Ps 72:1-2, 10, 12-13",
+    "referenciaBR": "Sl 71(72),1-2. 10-11. 12-13 (R. Cf. 11)",
+    "livro": "salmos",
+    "destino": "Sl 71,2.10-11.12-13",
+    "cortes": [],
+    "estado": "conferido",
+    "motivo": "O pedido de justiça e o governo do povo estão no v. 2. A segunda estrofe inclui a oferta de presentes e a adoração dos reis, nos vv. 10 e 11.",
+    "fontes": [
+      "https://diocesedeuberlandia.org.br/liturgia/2027-01-06/"
+    ]
+  },
+  {
+    "origem": "Ps 72:1-2, 14, 15bc, 17",
+    "referenciaBR": "Sl 71(72),1-2.14 e 15bc.17 (R. cf. 11)",
+    "livro": "salmos",
+    "destino": "Sl 71,2.14 e 15bc.17",
+    "cortes": [
+      {"capitulo": 71, "versiculo": 15, "parte": "bc", "de": "e o adorarão por êle mesmo sempre:"}
+    ],
+    "estado": "conferido",
+    "motivo": "O v. 2 contém os dois pedidos iniciais. No v. 15 a oração e a bênção vêm depois da referência ao ouro da Arábia.",
+    "fontes": [
+      "https://diocesedeuberlandia.org.br/liturgia/2027-01-07/"
+    ]
+  },
+  {
+    "origem": "Ps 149:1-2, 3-4, 5-6a, 9b",
+    "referenciaBR": "Sl 149,1-2.3-4.5 e 6a e 9b (R. 4a)",
+    "livro": "salmos",
+    "destino": "Sl 149,1b-2.3-4.5 e 6a e 9b",
+    "cortes": [
+      {"capitulo": 149, "versiculo": 1, "parte": "b", "de": "Cantai ao Senhor um novo cântico"},
+      {"capitulo": 149, "versiculo": 6, "parte": "a", "ate": "na sua bôca:"},
+      {"capitulo": 149, "versiculo": 9, "parte": "b", "de": "Esta glória é reservada", "ate": "todos os seus santos."}
+    ],
+    "estado": "conferido",
+    "motivo": "Omitir a rubrica inicial e o Aleluia final. O louvor nos lábios encerra 6a. A glória dos santos em 9b vem depois da execução do juízo.",
+    "fontes": [
+      "https://diocesedeuberlandia.org.br/liturgia/2027-01-09/"
+    ]
+  },
+  {
+    "origem": "Ps 29:1-2, 3-4, 3, 9-10",
+    "referenciaBR": "Sl 28(29),1a.2.3ac-4.3b.9b-10 (R. 11b)",
+    "livro": "salmos",
+    "destino": "Sl 28,1b.2.3a e 3c-4.3b.9b-10",
+    "cortes": [
+      {"capitulo": 28, "versiculo": 1, "parte": "b", "de": "Trazei ao Senhor, ó filhos de Deus:", "ate": "ó filhos de Deus:"},
+      {"capitulo": 28, "versiculo": 3, "parte": "a", "ate": "Voz do Senhor sôbre as águas,"},
+      {"capitulo": 28, "versiculo": 3, "parte": "c", "de": "O Senhor sôbre muitas águas."},
+      {"capitulo": 28, "versiculo": 3, "parte": "b", "de": "o Deus da majestade", "ate": "trovejou:"},
+      {"capitulo": 28, "versiculo": 9, "parte": "b", "de": "E no seu templo todos anunciarão a sua glória."}
+    ],
+    "estado": "conferido",
+    "motivo": "A invocação inicial vem após o título e termina antes dos cordeiros. O v. 2 contém também a atribuição de glória e honra. Ler primeiro as duas partes de 3 sobre as águas. Após 4, voltar ao trovão em 3b e passar à aclamação no templo em 9b.",
+    "fontes": [
+      "https://diocesedeuberlandia.org.br/liturgia/2027-01-10/"
+    ]
+  },
+  {
+    "origem": "Ps 8:2ab, 5, 6-7, 8-9",
+    "referenciaBR": "Sl 8,2a e 5.6-7.8-9 (R. cf. 7)",
+    "livro": "salmos",
+    "destino": "Sl 8,2a e 5.6-8a.8b-9",
+    "cortes": [
+      {"capitulo": 8, "versiculo": 2, "parte": "a", "ate": "em tôda a terra!"},
+      {"capitulo": 8, "versiculo": 8, "parte": "a", "ate": "debaixo de seus pés,"},
+      {"capitulo": 8, "versiculo": 8, "parte": "b", "de": "as ovelhas e as vacas tôdas:"}
+    ],
+    "estado": "conferido",
+    "motivo": "O nome divino na terra encerra 2a. A submissão de todas as coisas, no fim da segunda estrofe, abre o v. 8 de 1950. A enumeração dos animais começa no mesmo versículo.",
+    "fontes": [
+      "https://diocesedeuberlandia.org.br/liturgia/2027-01-12/"
+    ]
+  },
+  {
+    "origem": "Ps 78:3, 4bc, 6c-7, 8",
+    "referenciaBR": "Sl 77(78),3 e 4bc.6c-7.8 (R. cf. 7c)",
+    "livro": "salmos",
+    "destino": "Sl 77,3 e 4ab.6b-7.8",
+    "cortes": [
+      {"capitulo": 77, "versiculo": 4, "parte": "ab", "ate": "e o seu poder,"},
+      {"capitulo": 77, "versiculo": 6, "parte": "b", "de": "Os filhos que hão de nascer,"}
+    ],
+    "estado": "ampliado",
+    "motivo": "Em 1950 a geração seguinte de 4bc faz parte de uma frase negativa. O trecho foi ampliado até o início de 4 para conservar a negação e termina na menção ao poder do Senhor. Em 6c a ampliação inclui os filhos que hão de nascer, sujeito da ação de contar.",
+    "fontes": [
+      "https://diocesedeuberlandia.org.br/liturgia/2027-01-15/",
+      "https://nsraperpetuosocorro.com.br/liturgia?date=2027-01-15",
+      "https://carmosaodomingos.com.br/liturgia?data=2027-01-15&mes=2026-12"
+    ]
+  },
+  {
+    "origem": "Ps 40:2, 4, 7-8, 8-9, 10",
+    "referenciaBR": "Sl 39(40),2.4ab.7-8a.8b-9.10 (R. 8a.9a)",
+    "livro": "salmos",
+    "destino": "Sl 39,2-3a.4ab.7-8a.8b-9.10",
+    "cortes": [
+      {"capitulo": 39, "versiculo": 3, "parte": "a", "ate": "E ouviu os meus rogos:"},
+      {"capitulo": 39, "versiculo": 4, "parte": "ab", "ate": "canção ao nosso Deus."},
+      {"capitulo": 39, "versiculo": 8, "parte": "a", "ate": "Eis-aqui venho."},
+      {"capitulo": 39, "versiculo": 8, "parte": "b", "de": "Na cabeceira do livro"}
+    ],
+    "estado": "conferido",
+    "motivo": "O clamor atendido se completa no início de 3 em 1950. O cântico novo termina antes da reação dos ouvintes em 4. O anúncio da vinda em 8a precede a menção ao livro em 8b.",
+    "fontes": [
+      "https://diocesedeuberlandia.org.br/liturgia/2027-01-17/"
+    ]
+  },
+  {
+    "origem": "Ps 110:1, 2, 3, 4",
+    "referenciaBR": "Sl 109(110),1.2.3.4 (R. 4bc)",
+    "livro": "salmos",
+    "destino": "Sl 109,1b.2.3.4",
+    "cortes": [
+      {"capitulo": 109, "versiculo": 1, "parte": "b", "de": "Disse o Senhor ao meu Senhor:"}
+    ],
+    "estado": "conferido",
+    "motivo": "A fala do Senhor começa depois do título e da primeira nota. Os vv. 2 a 4 contêm o cetro, o principado e o sacerdócio.",
+    "fontes": [
+      "https://diocesedeuberlandia.org.br/liturgia/2027-01-18/",
+      "https://diocesedeuberlandia.org.br/liturgia/2027-01-20/",
+      "https://diocesedeuberlandia.org.br/liturgia/2027-01-27/"
+    ]
+  },
+  {
+    "origem": "Ps 111:1-2, 4-5, 9, 10c",
+    "referenciaBR": "Sl 110(111), 1-2.4-5.9 e 10c (R. 5b)",
+    "livro": "salmos",
+    "destino": "Sl 110,1-2.4-5.9 e 10c",
+    "cortes": [
+      {"capitulo": 110, "versiculo": 10, "parte": "c", "de": "O seu louvor permanece para sempre."}
+    ],
+    "estado": "conferido",
+    "motivo": "Depois da libertação e da aliança em 9, a leitura retoma apenas a última frase de 10 sobre a duração do louvor.",
+    "fontes": [
+      "https://diocesedeuberlandia.org.br/liturgia/2027-01-19/"
+    ]
+  },
+  {
+    "origem": "Ps 40:7-8a, 8b-9, 10, 17",
+    "referenciaBR": "Sl 39(40),7-8a.8b-9.10.17 (R. cf. 8a.9a)",
+    "livro": "salmos",
+    "destino": "Sl 39,7-8a.8b-9.10.17",
+    "cortes": [
+      {"capitulo": 39, "versiculo": 8, "parte": "a", "ate": "Eis-aqui venho."},
+      {"capitulo": 39, "versiculo": 8, "parte": "b", "de": "Na cabeceira do livro"}
+    ],
+    "estado": "conferido",
+    "motivo": "A primeira estrofe termina no anúncio da vinda em 8a. A segunda começa na menção ao livro em 8b. A última é o convite ao júbilo em 17.",
+    "fontes": [
+      "https://diocesedeuberlandia.org.br/liturgia/2027-01-21/"
+    ]
+  },
+  {
+    "origem": "Ps 96:1-2a, 2b-3, 7-8a, 10",
+    "referenciaBR": "Sl 95(96),1-2a.2b-3.7-8a.10 (R. 3)",
+    "livro": "salmos",
+    "destino": "Sl 95,1b-2a.2b-3.7-8a.10",
+    "cortes": [
+      {"capitulo": 95, "versiculo": 1, "parte": "b", "de": "Cantai ao Senhor um cântico novo"},
+      {"capitulo": 95, "versiculo": 2, "parte": "a", "ate": "bendizei o seu nome:"},
+      {"capitulo": 95, "versiculo": 2, "parte": "b", "de": "Anunciai de dia a sua salvação."},
+      {"capitulo": 95, "versiculo": 8, "parte": "a", "ate": "a glória devida ao seu nome."}
+    ],
+    "estado": "conferido",
+    "motivo": "O cântico em 1 começa após a rubrica. A bênção do nome encerra 2a, o anúncio da salvação inicia 2b. O v. 8 encerra a estrofe antes da entrega de vítimas.",
+    "fontes": [
+      "https://diocesedeuberlandia.org.br/liturgia/2027-01-26/"
+    ]
+  },
+  {
+    "origem": "Ps 67:2-3, 5, 6, 8",
+    "referenciaBR": "Sl 66(67),2-3.5.6.8 (R. 2a)",
+    "livro": "salmos",
+    "destino": "Sl 66,2-3.5.6.8",
+    "cortes": [],
+    "estado": "conferido",
+    "motivo": "A bênção inicial e a salvação de todos os povos estão em 2-3. Os convites ao júbilo e ao louvor vêm em 5 e 6. A bênção final está em 8.",
+    "fontes": [
+      "https://diocesedeuberlandia.org.br/liturgia/2027-01-01/"
+    ]
+  },
+  {
+    "origem": "Ps 2:7bc-8, 10-12a",
+    "referenciaBR": "Sl 2,7-8.10-11 (R.8a)",
+    "livro": "salmos",
+    "destino": "Sl 2,6b-8.10-12a",
+    "cortes": [
+      {"capitulo": 2, "versiculo": 6, "parte": "b", "de": "para promulgar o seu decreto."},
+      {"capitulo": 2, "versiculo": 12, "parte": "a", "ate": "Rendei-lhe homenagem"}
+    ],
+    "estado": "conferido",
+    "motivo": "O decreto que abre a primeira estrofe está no fim de 6 em 1950. O pedido de homenagem que encerra a segunda está no início de 12, antes da advertência sobre a ira.",
+    "fontes": [
+      "https://diocesedeuberlandia.org.br/liturgia/2027-01-04/"
+    ]
+  },
+  {
+    "origem": "Ps 147:12-13, 14-15, 19-20",
+    "referenciaBR": "Sl 147(147B),12-13.14-15.19-20 (R. 12a)",
+    "livro": "salmos",
+    "destino": "Sl 147,12-13.14-15.19-20a",
+    "cortes": [
+      {"capitulo": 147, "versiculo": 20, "parte": "a", "ate": "os seus juízos,"}
+    ],
+    "estado": "conferido",
+    "motivo": "O capítulo de 1950 começa no v. 12 após a epígrafe. As três estrofes terminam nos filhos de Jerusalém, na palavra enviada e nos juízos revelados, antes do Aleluia final.",
+    "fontes": [
+      "https://diocesedeuberlandia.org.br/liturgia/2027-01-08/"
+    ]
+  },
+  {
+    "origem": "Ps 105:1-2, 3-4, 6-7, 8-9",
+    "referenciaBR": "Sl 104(105),1-2.3-4.6-7.8-9 (R. 8a)",
+    "livro": "salmos",
+    "destino": "Sl 104,1-2.3-4.6-7.8-9",
+    "cortes": [],
+    "estado": "conferido",
+    "motivo": "A invocação, o convite a buscar o Senhor, a descendência de Abraão e a aliança correspondem a quatro pares. O v. 5 não entra na leitura.",
+    "fontes": [
+      "https://diocesedeuberlandia.org.br/liturgia/2027-01-13/"
+    ]
+  },
+  {
+    "origem": "Ps 95:6-7c, 8-9, 10-11",
+    "referenciaBR": "Sl 94(95), 6-7.8-9.10-11 (R. 8)",
+    "livro": "salmos",
+    "destino": "Sl 94,6-7.8-9.10-11",
+    "cortes": [],
+    "estado": "conferido",
+    "motivo": "Em 1950 a imagem das ovelhas encerra 7. A exortação a ouvir a voz do Senhor começa em 8. A última estrofe termina na referência ao repouso em 11.",
+    "fontes": [
+      "https://diocesedeuberlandia.org.br/liturgia/2027-01-14/"
+    ]
+  },
+  {
+    "origem": "Ps 19:8, 9, 10, 15",
+    "referenciaBR": "Sl 18(19B),8.9.10.15 (R. cf. Jo 6,63c)",
+    "livro": "salmos",
+    "destino": "Sl 18,8.9.10.15",
+    "cortes": [],
+    "estado": "conferido",
+    "motivo": "A seção litúrgica 19B traz as sentenças sobre a lei, os mandamentos e o temor nos vv. 8 a 10 de 1950. O pedido final sobre as palavras e a meditação está no v. 15.",
+    "fontes": [
+      "https://diocesedeuberlandia.org.br/liturgia/2027-01-16/"
+    ]
+  },
+  {
+    "origem": "Ps 85:8, 10, 11-12, 13-14",
+    "referenciaBR": "Sl 84(85), 8 e 10.11-12.13-14 (R. 11a)",
+    "livro": "salmos",
+    "destino": "Sl 84,8 e 10.11-12.13-14",
+    "cortes": [],
+    "estado": "conferido",
+    "motivo": "A primeira estrofe reúne a súplica de 8 e a salvação próxima de 10. O anúncio de paz do v. 9 pertence a outro recorte.",
+    "fontes": [
+      "https://diocesedeuberlandia.org.br/liturgia/2027-01-22/"
+    ]
+  },
+  {
+    "origem": "Ps 47:2-3, 6-7, 8-9",
+    "referenciaBR": "Sl 46(47),2-3.6-7.8-9 (R. 6)",
+    "livro": "salmos",
+    "destino": "Sl 46,2-3.6-7.8-9",
+    "cortes": [],
+    "estado": "conferido",
+    "motivo": "As aclamações, a subida de Deus e a realeza sobre os povos ocupam três pares de versículos. Omitir 4-5.",
+    "fontes": [
+      "https://diocesedeuberlandia.org.br/liturgia/2027-01-23/"
+    ]
+  },
+  {
+    "origem": "Ps 117:1bc, 2",
+    "referenciaBR": "Sl 116(117),1-2 (R. Mc 16,15)",
+    "livro": "salmos",
+    "destino": "Sl 116,1-2",
+    "cortes": [],
+    "estado": "conferido",
+    "motivo": "O convite ao louvor e a afirmação da fidelidade ocupam os dois versículos do salmo. A referência ao Evangelho identifica o refrão.",
+    "fontes": [
+      "https://diocesedeuberlandia.org.br/liturgia/2027-01-25/"
+    ]
+  },
+  {
+    "origem": "Ps 37:3-4, 5-6, 23-24, 39-40",
+    "referenciaBR": "Sl 36(37),3-4.5-6.23-24.39-40 (R. 39a)",
+    "livro": "salmos",
+    "destino": "Sl 36,3-4.5-6.23-24.39-40",
+    "cortes": [],
+    "estado": "conferido",
+    "motivo": "A leitura reúne quatro pares. O Senhor firma os passos em 23-24 e salva os justos em 39-40.",
+    "fontes": [
+      "https://diocesedeuberlandia.org.br/liturgia/2027-01-29/"
+    ]
+  },
+  {
+    "origem": "Luke 1:69-70, 71-72, 73-75",
+    "referenciaBR": "Lc 1,69-70.71-72.73-75 (R. cf. 68)",
+    "livro": "lucas",
+    "destino": "Lc 1,69-70.71-72.73-75",
+    "cortes": [],
+    "estado": "conferido",
+    "motivo": "O cântico de Zacarias começa na menção ao salvador da casa de Davi e termina no serviço em santidade e justiça. O v. 68 identifica o refrão.",
+    "fontes": [
+      "https://diocesedeuberlandia.org.br/liturgia/2027-01-30/"
+    ]
+  },
+  {
+    "origem": "Ps 95:1-2, 6-7, 7-9",
+    "referenciaBR": "Sl 94(95),1-2.6-7.8-9 (R. 8)",
+    "livro": "salmos",
+    "destino": "Sl 94,1-2.6-7.8-9",
+    "cortes": [],
+    "estado": "conferido",
+    "motivo": "Após a aclamação inicial, a adoração e a imagem das ovelhas estão em 6-7. A exortação a ouvir a voz do Senhor e a lembrança do deserto estão em 8-9, sem repetir 7.",
+    "fontes": [
+      "https://diocesedeuberlandia.org.br/liturgia/2027-01-31/"
+    ]
+  }
+]

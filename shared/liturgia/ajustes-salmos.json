@@ -1,0 +1,284 @@
+[
+  {
+    "referenciaBR": "Sl 15(16),1-2a.5.7-8.9-10.11",
+    "livro": "salmos",
+    "destino": "Sl 15,1b-2.5.7-8.9-10a.10b",
+    "cortes": [
+      {"capitulo": 15, "versiculo": 1, "parte": "b", "de": "Guarda-me, Senhor"},
+      {"capitulo": 15, "versiculo": 10, "parte": "a", "ate": "<sup data-nota=\"fn15_10\">(12)</sup>"},
+      {"capitulo": 15, "versiculo": 10, "parte": "b", "de": "A mim me fizeste conhecer"}
+    ],
+    "estado": "conferido",
+    "motivo": "As duas fontes estendem 2a até a afirmação sobre os bens. Esse membro tem redação diferente em 1950 e leva o recorte até o final de 2. Em 1950 o versículo 10 reúne os dois versos finais da citação brasileira. A primeira parte termina na nota sobre a corrupção. Os caminhos da vida abrem a segunda. Páginas 46, 47 e 49.",
+    "fontes": [
+      "https://diocesedeuberlandia.org.br/liturgia/2026-04-19/",
+      "https://nsraperpetuosocorro.com.br/liturgia?date=2026-04-19"
+    ]
+  },
+  {
+    "referenciaBR": "Sl 24(25),1-3.4bc-5ab.6-7bc.8-9",
+    "livro": "salmos",
+    "destino": "Sl 24,1b-4a.4bc-5.6-7bc.8-9",
+    "cortes": [
+      {"capitulo": 24, "versiculo": 1, "parte": "b", "de": "A ti, Senhor, elevei a minha alma:"},
+      {"capitulo": 24, "versiculo": 4, "parte": "a", "ate": "cometem iniqüidades."},
+      {"capitulo": 24, "versiculo": 4, "parte": "bc", "de": "Mostra-me, Senhor, os teus caminhos"},
+      {"capitulo": 24, "versiculo": 7, "parte": "bc", "de": "Mas lembra-te de mim segundo a tua misericórdia"}
+    ],
+    "estado": "conferido",
+    "motivo": "A primeira estrofe alcança a primeira frase de 4 em 1950. A segunda inclui a espera de todo o dia no fim de 5, apesar da rubrica 5ab. Conservar a leitura impressa “amigos” em 3, que diverge da redação litúrgica. Páginas 73–74.",
+    "fontes": [
+      "https://diocesedeuberlandia.org.br/liturgia/2027-06-02/",
+      "https://nsraperpetuosocorro.com.br/liturgia?date=2027-06-02"
+    ]
+  },
+  {
+    "referenciaBR": "Sl 24(25),4-5ab.8-9.10 e 14",
+    "livro": "salmos",
+    "destino": "Sl 24,4bc-5ab.8-9.10 e 14",
+    "cortes": [
+      {"capitulo": 24, "versiculo": 4, "parte": "bc", "de": "Mostra-me, Senhor, os teus caminhos"},
+      {"capitulo": 24, "versiculo": 5, "parte": "ab", "ate": "Porque tu és o Deus meu salvador,"}
+    ],
+    "estado": "conferido",
+    "motivo": "Em 1950 a súplica que inicia a estrofe vem depois da primeira frase de 4. A paróquia publica o membro 5b indicado na citação e ausente do corpo da página diocesana. Página 74.",
+    "fontes": [
+      "https://diocesedeuberlandia.org.br/liturgia/2026-12-23/",
+      "https://diocesedeuberlandia.org.br/liturgia/2027-12-23/",
+      "https://nsraperpetuosocorro.com.br/liturgia?date=2026-12-23",
+      "https://nsraperpetuosocorro.com.br/liturgia?date=2027-12-23"
+    ]
+  },
+  {
+    "referenciaBR": "Sl 26(27),7-8a.8b-9abc.13-14",
+    "livro": "salmos",
+    "destino": "Sl 26,7-8a.8b-9.13-14",
+    "cortes": [
+      {"capitulo": 26, "versiculo": 8, "parte": "a", "ate": "os meus olhos te buscaram:"},
+      {"capitulo": 26, "versiculo": 8, "parte": "b", "de": "teu rosto hei-de buscar, Senhor."}
+    ],
+    "estado": "conferido",
+    "motivo": "A paróquia publica a continuação de 8 e 9 omitida no corpo da página diocesana. Aqui 9abc inclui a invocação ao Deus salvador e alcança o fim de 9. Página 79.",
+    "fontes": [
+      "https://diocesedeuberlandia.org.br/liturgia/2026-10-01/",
+      "https://nsraperpetuosocorro.com.br/liturgia?date=2026-10-01"
+    ]
+  },
+  {
+    "referenciaBR": "Sl 15(16),1-2a e 5.7-8.9-10.11",
+    "livro": "salmos",
+    "destino": "Sl 15,1b-2a e 5.7-8.9-10a.10b",
+    "cortes": [
+      {
+        "capitulo": 15,
+        "versiculo": 1,
+        "parte": "b",
+        "de": "Guarda-me, Senhor"
+      },
+      {
+        "capitulo": 15,
+        "versiculo": 2,
+        "parte": "a",
+        "ate": "Tu és o meu Deus,"
+      },
+      {
+        "capitulo": 15,
+        "versiculo": 10,
+        "parte": "a",
+        "ate": "<sup data-nota=\"fn15_10\">(12)</sup>"
+      },
+      {
+        "capitulo": 15,
+        "versiculo": 10,
+        "parte": "b",
+        "de": "A mim me fizeste conhecer"
+      }
+    ],
+    "estado": "conferido",
+    "motivo": "Em 1950 o versículo 10 reúne os dois versos finais da citação brasileira. A primeira parte termina na nota sobre a corrupção. Os caminhos da vida abrem a segunda. Páginas 46, 47 e 49.",
+    "fontes": [
+      "https://diocesedeuberlandia.org.br/liturgia/2026-04-06/",
+      "https://diocesedeuberlandia.org.br/liturgia/2026-05-21/",
+      "https://diocesedeuberlandia.org.br/liturgia/2027-03-29/",
+      "https://diocesedeuberlandia.org.br/liturgia/2027-05-13/"
+    ]
+  },
+  {
+    "referenciaBR": "Sl 15(16),1-2a e 5.7-8.11",
+    "livro": "salmos",
+    "destino": "Sl 15,1b-2a e 5.7-8.10b",
+    "cortes": [
+      {
+        "capitulo": 15,
+        "versiculo": 1,
+        "parte": "b",
+        "de": "Guarda-me, Senhor"
+      },
+      {
+        "capitulo": 15,
+        "versiculo": 2,
+        "parte": "a",
+        "ate": "Tu és o meu Deus,"
+      },
+      {
+        "capitulo": 15,
+        "versiculo": 10,
+        "parte": "b",
+        "de": "A mim me fizeste conhecer"
+      }
+    ],
+    "estado": "conferido",
+    "motivo": "Em 1950 o versículo 10 reúne os dois versos finais da citação brasileira. A primeira parte termina na nota sobre a corrupção. Os caminhos da vida abrem a segunda. Páginas 46, 47 e 49.",
+    "fontes": [
+      "https://diocesedeuberlandia.org.br/liturgia/2027-08-14/",
+      "https://diocesedeuberlandia.org.br/liturgia/2027-09-10/"
+    ]
+  },
+  {
+    "referenciaBR": "Sl 15(16),1-2a.4.5 e 8.11",
+    "livro": "salmos",
+    "destino": "Sl 15,1b-2a.4.5 e 8.10b",
+    "cortes": [
+      {
+        "capitulo": 15,
+        "versiculo": 1,
+        "parte": "b",
+        "de": "Guarda-me, Senhor"
+      },
+      {
+        "capitulo": 15,
+        "versiculo": 2,
+        "parte": "a",
+        "ate": "Tu és o meu Deus,"
+      },
+      {
+        "capitulo": 15,
+        "versiculo": 10,
+        "parte": "b",
+        "de": "A mim me fizeste conhecer"
+      }
+    ],
+    "estado": "conferido",
+    "motivo": "Em 1950 o versículo 10 reúne os dois versos finais da citação brasileira. A primeira parte termina na nota sobre a corrupção. Os caminhos da vida abrem a segunda. Páginas 46, 47 e 49.",
+    "fontes": [
+      "https://diocesedeuberlandia.org.br/liturgia/2026-06-10/"
+    ]
+  },
+  {
+    "referenciaBR": "Sl 15(16),5.8.9-10.11",
+    "livro": "salmos",
+    "destino": "Sl 15,5.8.9-10a.10b",
+    "cortes": [
+      {
+        "capitulo": 15,
+        "versiculo": 10,
+        "parte": "a",
+        "ate": "<sup data-nota=\"fn15_10\">(12)</sup>"
+      },
+      {
+        "capitulo": 15,
+        "versiculo": 10,
+        "parte": "b",
+        "de": "A mim me fizeste conhecer"
+      }
+    ],
+    "estado": "conferido",
+    "motivo": "Em 1950 o versículo 10 reúne os dois versos finais da citação brasileira. A primeira parte termina na nota sobre a corrupção. Os caminhos da vida abrem a segunda. Páginas 46, 47 e 49.",
+    "fontes": [
+      "https://diocesedeuberlandia.org.br/liturgia/2027-11-14/"
+    ]
+  },
+  {
+    "referenciaBR": "Sl 26(27),1.3.5.8b-9abc",
+    "livro": "salmos",
+    "destino": "Sl 26,1b.3.5-6a.8b-9abc",
+    "cortes": [
+      {
+        "capitulo": 26,
+        "versiculo": 1,
+        "parte": "b",
+        "de": "O Senhor é a minha luz"
+      },
+      {
+        "capitulo": 26,
+        "versiculo": 6,
+        "parte": "a",
+        "ate": "Na pedra me exaltou:"
+      },
+      {
+        "capitulo": 26,
+        "versiculo": 8,
+        "parte": "b",
+        "de": "teu rosto hei-de buscar, Senhor."
+      },
+      {
+        "capitulo": 26,
+        "versiculo": 9,
+        "parte": "abc",
+        "ate": "nem me desprezes,"
+      }
+    ],
+    "estado": "conferido",
+    "motivo": "A proteção sobre a pedra que encerra a terceira estrofe está no começo do verso 6 de 1950. A última estrofe começa na busca do rosto e termina antes da invocação final. Páginas 78–79.",
+    "fontes": [
+      "https://diocesedeuberlandia.org.br/liturgia/2027-02-05/"
+    ]
+  },
+  {
+    "referenciaBR": "Sl 117(118),1-2.16ab-17.22-23",
+    "livro": "salmos",
+    "destino": "Sl 117,1-2.16-17.22-23",
+    "cortes": [],
+    "estado": "conferido",
+    "motivo": "A aclamação da destra do Senhor que exalta e faz proezas ocupa o versículo 16 inteiro em 1950. A indicação 16ab abrange o mesmo conteúdo na estrofe brasileira. Página 313.",
+    "fontes": [
+      "https://diocesedeuberlandia.org.br/liturgia/2027-03-28/"
+    ]
+  },
+  {
+    "referenciaBR": "Sl 117(118),1 e 14-15.16ab-18.19-21",
+    "livro": "salmos",
+    "destino": "Sl 117,1 e 14-15.16-18.19-21",
+    "cortes": [],
+    "estado": "conferido",
+    "motivo": "A aclamação da destra do Senhor que exalta e faz proezas ocupa o versículo 16 inteiro em 1950. A indicação 16ab abrange o mesmo conteúdo na estrofe brasileira. Página 313.",
+    "fontes": [
+      "https://diocesedeuberlandia.org.br/liturgia/2027-04-03/"
+    ]
+  },
+  {
+    "referenciaBR": "Sl 117(118),2-4.16ab-18.22-24",
+    "livro": "salmos",
+    "destino": "Sl 117,2-4.16-18.22-24",
+    "cortes": [],
+    "estado": "conferido",
+    "motivo": "A aclamação da destra do Senhor que exalta e faz proezas ocupa o versículo 16 inteiro em 1950. A indicação 16ab abrange o mesmo conteúdo na estrofe brasileira. Página 313.",
+    "fontes": [
+      "https://diocesedeuberlandia.org.br/liturgia/2027-04-04/"
+    ]
+  },
+  {
+    "referenciaBR": "Sl 117(118),1.8-9.21-23.26.28cd.29",
+    "livro": "salmos",
+    "destino": "Sl 117,1.8-9.21-23.26a.28ab.29",
+    "cortes": [
+      {
+        "capitulo": 117,
+        "versiculo": 26,
+        "parte": "a",
+        "ate": "Bendito o que vem em Nome do Senhor."
+      },
+      {
+        "capitulo": 117,
+        "versiculo": 28,
+        "parte": "ab",
+        "ate": "Tu és o meu Deus, e a ti te exaltarei."
+      }
+    ],
+    "estado": "conferido",
+    "motivo": "A bênção do que vem corresponde à primeira frase do verso 26. As duas invocações do verso 28 ocupam o início do verso em 1950. A menção ao atendimento da prece e à salvação já ocorre no verso 21. Páginas 314–315.",
+    "fontes": [
+      "https://diocesedeuberlandia.org.br/liturgia/2027-04-18/"
+    ]
+  }
+]
