@@ -1,30 +1,30 @@
 .liturgia {
   max-width: calc(var(--measure) + 36px);
   margin: auto;
-  padding: 8px 18px 48px;
+  padding: 0 18px 48px;
   overflow-wrap: anywhere;
 }
-.lit-barra { display: flex; align-items: center; }
-.lit-barra > a { margin-right: auto; padding: 10px 0; font-size: 1rem; text-decoration: none; }
+.chapter-page.lit-topo { padding-bottom: 0; }
+.lit-edicao { display: flex; flex-direction: column; padding: 4px 0; min-width: 0; }
+.lit-edicao .edition-caption { color: var(--accent); letter-spacing: .12em; }
+.lit-edicao .edition-current { white-space: normal; }
 .liturgia header, .liturgia footer, .liturgia #estado { text-align: center; }
-.liturgia header { padding: 16px 0 22px; }
-.liturgia h1, .liturgia h3 {
+.liturgia header { padding: 16px 0; }
+.liturgia h3 {
   color: var(--accent);
   font-size: .84rem;
   font-weight: 600;
   text-transform: uppercase;
   letter-spacing: .12em;
 }
-.liturgia h1 { display: flex; gap: 1em; align-items: center; text-wrap: balance; }
-.liturgia h1::before, .liturgia h1::after { content: ''; flex: 1; border-top: 1px solid var(--rule-strong); }
-.liturgia time, .liturgia header p, .liturgia footer, .liturgia #estado {
+.liturgia time, #memoria, .liturgia footer, .liturgia #estado {
   font-size: 1rem;
   color: var(--ink-soft);
 }
 .lit-data, .lit-cal-topo, .lit-mes {
   display: flex; align-items: center; justify-content: space-between;
 }
-.lit-data { max-width: 23rem; margin: 10px auto 0; }
+.lit-data { max-width: 26rem; margin: auto; }
 .lit-data svg { fill: none; stroke: currentColor; stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; flex: none; }
 .lit-data .icon-btn, #calendario .icon-btn { height: 48px; width: 48px; color: var(--accent); }
 .lit-data button:disabled, #calendario button:disabled { opacity: .35; cursor: default; }
@@ -34,19 +34,18 @@
 }
 #escolher-dia {
   display: inline-flex; align-items: center; justify-content: center;
-  gap: 8px; padding: 4px 6px; line-height: 1.35; font-weight: 600;
+  gap: 6px; padding: 4px 0; line-height: 1.35; font-weight: 600;
 }
-#escolher-dia time { color: inherit; text-wrap: balance; }
-#dia-semana { font-size: .94rem; color: var(--ink-soft); }
-#dia-semana::first-letter { text-transform: uppercase; }
+#escolher-dia time { color: inherit; text-wrap: balance; font-size: clamp(.92rem, 3.9vw, 1rem); }
+#escolher-dia time::first-letter { text-transform: uppercase; }
 #calendario {
   container-type: inline-size;
   margin: auto; width: min(25rem, calc(100% - 16px)); max-width: none;
   padding: 8px clamp(6px, 3vw, 18px) 12px; background: var(--paper);
   color: var(--ink); border: 1px solid var(--rule-strong); border-radius: 16px;
 }
-#calendario::backdrop { background: rgb(0 0 0 / .4); }
-body:has(#calendario[open]) { overflow: hidden; }
+#calendario::backdrop, #escolha-liturgia::backdrop { background: rgb(0 0 0 / .4); }
+body:has(#calendario[open], #escolha-liturgia[open]) { overflow: hidden; }
 .lit-cal-topo { padding-left: 8px; }
 .lit-mes { gap: 4px; margin: 6px 0 12px; }
 .lit-mes .icon-btn { font-size: 1.5rem; font-family: inherit; }
@@ -76,55 +75,96 @@ body:has(#calendario[open]) { overflow: hidden; }
 #ir-hoje { font-size: 1rem; font-weight: 600; margin-top: 8px; width: 100%; }
 #escolher-dia:hover, #dias button:hover, #ir-hoje:hover { background: var(--accent-soft); }
 #dias button[aria-pressed="true"] { background: var(--accent); color: var(--paper); }
-.liturgia h2 { font-size: clamp(1.5rem, 4vw, 2rem); line-height: 1.28; text-wrap: balance; margin: 8px 0; }
-.liturgia header p, .lit-refrao { font-style: italic; text-wrap: balance; }
-#memoria {
-  color: var(--accent);
-  font: 600 .92rem/1.5 var(--font-text);
-  margin-bottom: 4px;
+#celebracao { text-wrap: balance; margin: 8px 0; }
+#memoria, .lit-refrao { font-style: italic; text-wrap: balance; }
+.lit-escolhas {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  column-gap: 1.25rem;
 }
-#celebracao button, #missa {
+.lit-escolhas button {
   min-height: 48px;
   max-width: 100%;
-  font: inherit;
-  color: inherit;
+  font: 600 1rem/1.4 var(--font-text);
+  color: var(--accent);
   background: transparent;
   border: 0;
   cursor: pointer;
+  text-wrap: balance;
 }
-#celebracao button { text-wrap: balance; overflow-wrap: anywhere; }
-#celebracao button::after {
+.lit-escolhas button:hover { text-decoration: underline; text-underline-offset: .2em; }
+.lit-escolhas button::after {
   content: '';
   display: inline-block;
   width: .4em;
   height: .4em;
-  margin: 0 .1em .2em .45em;
+  margin: 0 .1em .2em .6em;
   border: solid var(--accent);
   border-width: 0 2px 2px 0;
   transform: rotate(45deg);
 }
-#celebracao button[aria-expanded="true"]::after { transform: translateY(.2em) rotate(225deg); }
-#celebracao button:hover, #missa { color: var(--accent); }
-#missa { font: 600 1rem var(--font-text); text-align: center; }
-#opcoes-celebracao {
-  max-width: 28rem;
-  margin: 12px auto;
-  border-bottom: 1px solid var(--rule);
+#escolha-liturgia {
+  margin: auto;
+  width: min(28rem, 100%);
+  max-width: 100%;
+  max-height: 90dvh;
+  overscroll-behavior: contain;
+  border: 1px solid var(--rule);
+  border-radius: 16px;
+  background: var(--paper);
+  color: var(--ink);
 }
-#opcoes-celebracao a {
-  display: flex;
-  flex-direction: column;
-  justify-content: center;
-  min-height: 48px;
+.lit-painel { padding: 0 20px 12px; }
+.lit-painel .lit-cal-topo {
+  position: sticky;
+  top: 0;
+  background: var(--paper);
   padding: 10px 0;
-  border-top: 1px solid var(--rule);
-  text-decoration: none;
-  text-wrap: balance;
-  font-size: 1rem;
-  line-height: 1.5;
+  font-size: 1.125rem;
+  line-height: 1.35;
+  z-index: 1;
 }
-#opcoes-celebracao small { color: var(--ink-soft); font-style: italic; }
-#opcoes-celebracao a:hover { text-decoration: underline; }
+#fechar-escolha { width: 48px; height: 48px; margin-right: -12px; }
+#opcoes-liturgia > * {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  width: 100%;
+  min-height: 56px;
+  padding: 14px 0;
+  background: transparent;
+  border: 0;
+  border-top: 1px solid var(--rule);
+  font: 400 1rem/1.45 var(--font-text);
+  text-align: left;
+  overflow-wrap: anywhere;
+  scroll-margin-top: 5rem;
+  color: var(--ink);
+  text-decoration: none;
+  cursor: pointer;
+}
+#opcoes-liturgia small { display: block; color: var(--ink-soft); font-weight: 400; margin-top: 3px; }
+#opcoes-liturgia > :hover { color: var(--accent); }
+#opcoes-liturgia [aria-current] { font-weight: 600; color: var(--accent); }
+#opcoes-liturgia [aria-current]::after {
+  content: '';
+  flex: none;
+  width: .5em;
+  height: .95em;
+  margin: 0 8px .25em 0;
+  border: solid currentColor;
+  border-width: 0 2px 2px 0;
+  transform: rotate(45deg);
+}
+@media (max-width: 600px) {
+  #escolha-liturgia { width: 100%; margin: auto 0 0; border: 0; border-radius: 18px 18px 0 0; }
+  .lit-painel { padding-bottom: calc(16px + env(safe-area-inset-bottom)); }
+}
+@media (max-width: 600px) and (prefers-reduced-motion: no-preference) {
+  #escolha-liturgia[open] { animation: sheet-up .24s cubic-bezier(.2, .8, .3, 1); }
+}
 .lit-aviso button, .liturgia #estado button {
   font: 600 1rem/1.4 var(--font-text);
   border-radius: 8px;
@@ -168,7 +208,7 @@ body:has(#calendario[open]) { overflow: hidden; }
 .liturgia nav details { border-block: 1px solid var(--rule-strong); }
 .liturgia nav summary { padding: 12px; color: var(--accent); cursor: pointer; font-size: 1rem; text-align: center; }
 .liturgia nav details a { display: flex; justify-content: flex-start; border-top: 1px solid var(--rule); }
-.liturgia nav a:not([aria-current]):hover, .lit-capitulo:hover, .lit-barra > a:hover { text-decoration: underline; }
+.liturgia nav a:not([aria-current]):hover, .lit-capitulo:hover { text-decoration: underline; }
 .liturgia section { padding: 28px 0 18px; }
 /* O destino da âncora recebe foco para continuar a navegação pelo teclado. */
 #leituras section[tabindex="-1"]:focus { outline: none; }

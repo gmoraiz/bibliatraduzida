@@ -236,7 +236,7 @@ async function preencher(corpo, bloco, nome, varios) {
 
 function exibir(dia) {
   cancelarRolagem();
-  const blocos = dia.formularios[missa.value || 'dia'];
+  const blocos = dia.formularios[missa.value];
   const nomes = blocos.map(b => tituloLeitura(b, dia));
   const longas = blocos.length > 5;
   leituras.replaceChildren();
@@ -279,7 +279,7 @@ function exibir(dia) {
   medirBarra();
   estado.textContent = 'Carregando leituras…';
   Promise.all(tarefas).then(() => {
-    if (dia.data !== data || blocos !== dia.formularios[missa.value || 'dia']) return;
+    if (dia.data !== data || blocos !== dia.formularios[missa.value]) return;
     estado.textContent = '';
     if (location.hash.startsWith('#leitura-')) {
       cancelarRolagem();
@@ -312,37 +312,25 @@ async function iniciar() {
   abrirDia();
 }
 
-const celebracao = porId('celebracao');
-const opcoes = porId('opcoes-celebracao');
-const escolher = elemento('button');
-escolher.type = 'button';
-escolher.setAttribute('aria-controls', opcoes.id);
-escolher.onclick = () => alternarOpcoes(opcoes.hidden);
+const celebracoes = porId('outras-celebracoes');
+const painel = porId('escolha-liturgia');
+porId('fechar-escolha').onclick = () => painel.close();
+painel.onclick = event => { if (event.target === painel) painel.close(); };
 
-function alternarOpcoes(aberta) {
-  opcoes.hidden = !aberta;
-  escolher.setAttribute('aria-expanded', String(aberta));
+function abrirEscolha(titulo, opcoes) {
+  porId('titulo-escolha').textContent = titulo;
+  porId('opcoes-liturgia').replaceChildren(...opcoes);
+  painel.showModal();
+  painel.scrollTop = 0;
 }
 
-porId('celebracoes').addEventListener('keydown', event => {
-  if (event.key !== 'Escape' || opcoes.hidden) return;
-  alternarOpcoes(false);
-  escolher.focus();
-});
-
-function mostrarOpcoes(dia, titulo) {
+function mostrarCelebracoes(dia) {
   const memoria = porId('memoria');
   if (dia.memoriaEmRevisao) {
     memoria.textContent = dia.memoriaEmRevisao + ' · Grau da celebração em confirmação.';
     memoria.hidden = false;
   }
-  if (!dia.opcoes) {
-    celebracao.textContent = titulo;
-    return;
-  }
-  escolher.textContent = titulo;
-  escolher.setAttribute('aria-label', titulo + ', escolher celebração');
-  celebracao.replaceChildren(escolher);
+  if (!dia.opcoes) return;
   const notas = [];
   if (dia.ambito) notas.push(dia.ambito);
   if (dia.grau === 'facultativa') notas.push('Memória facultativa');
@@ -352,10 +340,13 @@ function mostrarOpcoes(dia, titulo) {
   }
   memoria.textContent = notas.join(' · ');
   memoria.hidden = !notas.length;
-  for (const opcao of dia.opcoes) {
-    if (opcao.id === dia.id) continue;
-    const link = elemento('a', opcao.titulo);
-    if (opcao.ambito) link.append(elemento('small', opcao.ambito));
+  celebracoes.hidden = false;
+  celebracoes.onclick = () => abrirEscolha('Celebrações do dia', dia.opcoes.map(opcao => {
+    const link = elemento('a');
+    const nome = elemento('span', opcao.titulo);
+    if (opcao.ambito) nome.append(elemento('small', opcao.ambito));
+    link.append(nome);
+    if (opcao.id === dia.id) link.setAttribute('aria-current', 'true');
     const url = new URL(location.pathname, location.origin);
     url.searchParams.set('data', data);
     url.searchParams.set('celebracao', opcao.id);
@@ -363,12 +354,41 @@ function mostrarOpcoes(dia, titulo) {
     link.onclick = event => {
       if (event.button || event.ctrlKey || event.metaKey || event.shiftKey || event.altKey) return;
       event.preventDefault();
+      painel.close();
+      if (opcao.id === dia.id) return;
       history.pushState(null, '', url);
       abrirDia();
-      escolher.focus();
+      celebracoes.focus();
     };
-    opcoes.append(link);
-  }
+    return link;
+  }));
+}
+
+function mostrarMissas(dia, quinta) {
+  const formularios = Object.keys(dia.formularios);
+  if (formularios.length < 2) return;
+  const rotulos = {
+    dia: quinta ? 'Missa da Ceia do Senhor' : 'Missa do dia', crisma: 'Missa do Crisma',
+    vigilia: 'Missa da vigília', noite: 'Missa da noite', aurora: 'Missa da aurora',
+    procissao: 'Procissão de Ramos',
+  };
+  missa.hidden = false;
+  missa.textContent = rotulos.dia;
+  const titulo = formularios.includes('procissao') ? 'Celebrações do dia' : 'Missas do dia';
+  missa.onclick = () => abrirEscolha(titulo, formularios.map(id => {
+    const botao = elemento('button', rotulos[id]);
+    botao.type = 'button';
+    if (id === missa.value) botao.setAttribute('aria-current', 'true');
+    botao.onclick = () => {
+      painel.close();
+      if (id === missa.value) return;
+      missa.value = id;
+      missa.textContent = rotulos[id];
+      history.replaceState(null, '', location.pathname + location.search);
+      exibir(dia);
+    };
+    return botao;
+  }));
 }
 
 function abrirDia() {
@@ -378,12 +398,11 @@ function abrirDia() {
   data = valida ? pedido : dataLocal();
   const avisos = porId('avisos');
   avisos.replaceChildren();
-  alternarOpcoes(false);
-  opcoes.replaceChildren();
+  painel.close();
+  celebracoes.hidden = true;
   porId('memoria').hidden = true;
   missa.hidden = true;
-  missa.replaceChildren();
-  missa.onchange = null;
+  missa.value = 'dia';
   if (!valida && indice) {
     const motivo = Number(pedido.slice(0, 4)) < ANO_MINIMO && /^\d{4}-/.test(pedido) ?
       'O calendário começa em 1º de janeiro de ' + ANO_MINIMO + '.' : 'Data inválida.';
@@ -412,7 +431,7 @@ function abrirDia() {
     }
   } catch {
     atualizarCalendario(data);
-    celebracao.textContent = '';
+    porId('celebracao').textContent = '';
     leituras.replaceChildren();
     atalhos.replaceChildren();
     atalhos.classList.remove('segmented-nav');
@@ -425,26 +444,13 @@ function abrirDia() {
   atualizarCalendario(data, ciclo);
   const quinta = dia.chave === 'quaresma.6.4';
   // O ano já aparece no título da página e a missa da Quinta-feira Santa fica no seletor.
-  mostrarOpcoes(dia, quinta ? 'Quinta-feira Santa' : dia.titulo.replace(/ — Ano [ABC]$/, ''));
+  porId('celebracao').textContent = quinta ? 'Quinta-feira Santa' : dia.titulo.replace(/ — Ano [ABC]$/, '');
+  mostrarCelebracoes(dia);
+  mostrarMissas(dia, quinta);
   if (dia.conferenciaBrasilPendente) {
     porId('avisos').append(elemento('p', 'Leituras provisórias. Falta confirmar esta seleção no Lecionário brasileiro.', 'lit-aviso'));
   }
   if (dia.previsaoTransferencia) porId('avisos').append(elemento('p', dia.previsaoTransferencia, 'lit-aviso'));
-  const formularios = Object.keys(dia.formularios);
-  if (formularios.length > 1) {
-    const rotulos = {
-      dia: quinta ? 'Missa da Ceia do Senhor' : 'Missa do dia', crisma: 'Missa do Crisma',
-      vigilia: 'Missa da vigília', noite: 'Missa da noite', aurora: 'Missa da aurora',
-      procissao: 'Procissão de Ramos',
-    };
-    for (const id of formularios) missa.add(new Option(rotulos[id], id));
-    missa.value = 'dia';
-    missa.hidden = false;
-    missa.onchange = () => {
-      history.replaceState(null, '', location.pathname + location.search);
-      exibir(dia);
-    };
-  }
   exibir(dia);
 }
 

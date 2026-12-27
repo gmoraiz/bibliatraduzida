@@ -3,8 +3,6 @@ import { dataLocal, deslocarData } from '../utils/liturgia.js';
 const porId = id => document.getElementById(id);
 const nomeMes = new Intl.DateTimeFormat('pt-BR', { month: 'long', timeZone: 'UTC' });
 const dataCompleta = new Intl.DateTimeFormat('pt-BR', { dateStyle: 'full', timeZone: 'UTC' });
-const dataLonga = new Intl.DateTimeFormat('pt-BR', { dateStyle: 'long', timeZone: 'UTC' });
-const semana = new Intl.DateTimeFormat('pt-BR', { weekday: 'long', timeZone: 'UTC' });
 
 export function criarCalendario(escolher) {
   const abrir = porId('escolher-dia');
@@ -91,10 +89,10 @@ export function criarCalendario(escolher) {
     selecionada = data;
     const d = new Date(data);
     porId('data-local').dateTime = data;
-    porId('data-local').textContent = dataLonga.format(d);
-    abrir.setAttribute('aria-label', 'Escolher data, ' + dataCompleta.format(d));
+    const descricao = dataCompleta.format(d);
+    porId('data-local').textContent = descricao.replace('-feira', '');
+    abrir.setAttribute('aria-label', 'Escolher data, ' + descricao);
     porId('ciclo').textContent = ciclo ? ' · Ano\u00a0' + ciclo : '';
-    porId('dia-semana').textContent = semana.format(d);
     for (const [id, delta] of [['dia-anterior', -1], ['dia-seguinte', 1]]) {
       const vizinha = deslocarData(data, delta);
       const botao = porId(id);
