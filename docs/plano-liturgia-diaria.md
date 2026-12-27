@@ -33,7 +33,7 @@ São necessárias duas informações. **O calendário** determina as celebraçõ
 
 ## Fontes avaliadas
 
-A [tabela do projeto](liturgia/calendario.md#cobertura-e-fontes) usa exemplos brasileiros com sete formulários provisórios de Portugal. A lista do Ambo serve para comparação. O cálculo é local e independe do Romcal. A tabela abaixo registra as opções avaliadas na fase inicial.
+A [tabela do projeto](liturgia/calendario.md#cobertura-e-fontes) usa exemplos brasileiros com quatro formulários provisórios de Portugal. A lista do Ambo serve para comparação. O cálculo é local e independe do Romcal. A tabela abaixo registra as opções avaliadas na fase inicial.
 
 | Fonte | Uso considerado inicialmente | Limite verificado |
 | --- | --- | --- |

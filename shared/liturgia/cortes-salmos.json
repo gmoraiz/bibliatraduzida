@@ -27,8 +27,8 @@
     "versiculo": 4,
     "parte": "ab",
     "de": "Mostra-me, Senhor, os teus caminhos",
-    "datas": [
-      "2027-01-24"
+    "chaves": [
+      "comum.3.0.B"
     ],
     "fontes": [
       "https://diocesedeuberlandia.org.br/liturgia/2027-01-24/"
@@ -41,13 +41,11 @@
     "versiculo": 4,
     "parte": "bc",
     "de": "Mostra-me, Senhor, os teus caminhos",
-    "datas": [
-      "2026-03-10",
-      "2026-12-14",
-      "2027-02-14",
-      "2027-03-02",
-      "2027-11-28",
-      "2027-12-13"
+    "chaves": [
+      "advento.1.0.C",
+      "advento.3.1",
+      "quaresma.1.0.B",
+      "quaresma.3.2"
     ],
     "fontes": [
       "https://diocesedeuberlandia.org.br/liturgia/2026-03-10/",
@@ -65,14 +63,12 @@
     "versiculo": 5,
     "parte": "ab",
     "ate": "Porque tu és o Deus meu salvador,",
-    "datas": [
-      "2026-03-10",
-      "2026-12-14",
-      "2027-01-24",
-      "2027-02-14",
-      "2027-03-02",
-      "2027-11-28",
-      "2027-12-13"
+    "chaves": [
+      "advento.1.0.C",
+      "advento.3.1",
+      "comum.3.0.B",
+      "quaresma.1.0.B",
+      "quaresma.3.2"
     ],
     "fontes": [
       "https://diocesedeuberlandia.org.br/liturgia/2026-03-10/",
@@ -91,13 +87,11 @@
     "versiculo": 7,
     "parte": "bc",
     "de": "Mas lembra-te de mim segundo a tua misericórdia",
-    "datas": [
-      "2026-03-10",
-      "2026-12-14",
-      "2027-01-24",
-      "2027-02-14",
-      "2027-03-02",
-      "2027-12-13"
+    "chaves": [
+      "advento.3.1",
+      "comum.3.0.B",
+      "quaresma.1.0.B",
+      "quaresma.3.2"
     ],
     "fontes": [
       "https://diocesedeuberlandia.org.br/liturgia/2026-03-10/",

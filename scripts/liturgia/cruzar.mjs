@@ -4,6 +4,8 @@ import { join, resolve } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { readingVerses } from '../../src/utils/render.js';
 import { fonteDiocese, gravar, lerFonte } from './arquivos.mjs';
+import { calcularCalendario } from './calendario.mjs';
+import { chaveLecionario } from './lecionario.mjs';
 import { chave, interpretar, separarReferencia } from './referencias.mjs';
 import { mapPsalmRange } from './salmos.mjs';
 
@@ -117,7 +119,7 @@ function expandir(livro, { de, ate }) {
   return itens;
 }
 
-const aplicavel = (regra, data) => !regra.datas || regra.datas.includes(data);
+const aplicavel = (regra, id) => !regra.chaves || regra.chaves.includes(id);
 
 function temSalto(livro, anterior, atual) {
   const { capitulo: c, versiculo: v, fim } = anterior;
@@ -140,14 +142,21 @@ for (const a of ajustes) {
   porReferencia.get(k).push(a);
 }
 
-export function resolver(referencia, data, assinaturas = carregarAssinaturas()) {
+// Para auditar uma data, obtenha o mesmo identificador que a consulta do dia.
+// Sem data ou chave só se aplicam regras gerais para a passagem.
+export function resolver(referencia, data, assinaturas) {
+  const id = data == null ? undefined : chaveLecionario(calcularCalendario(data));
+  return resolverPorChave(referencia, id, assinaturas);
+}
+
+export function resolverPorChave(referencia, id, assinaturas = carregarAssinaturas()) {
   const { refrao } = separarReferencia(referencia);
   const base = { referencia, ...(refrao ? { refrao } : {}) };
   const avisos = new Set();
   const evidencias = new Set();
   try {
     const k = chave(referencia);
-    const candidatas = (porReferencia.get(k) || []).filter(a => aplicavel(a, data));
+    const candidatas = (porReferencia.get(k) || []).filter(a => aplicavel(a, id));
     if (candidatas.length > 1) throw new Error('Ajustes conflitantes para ' + referencia);
     const a = candidatas[0];
     if (a) {
@@ -165,7 +174,7 @@ export function resolver(referencia, data, assinaturas = carregarAssinaturas()) 
     base.livro = livro;
     const lista = [];
     const faltam = new Set();
-    const opcoes = cortes.filter(c => c.livro === livro && aplicavel(c, data) &&
+    const opcoes = cortes.filter(c => c.livro === livro && aplicavel(c, id) &&
       (!c.referenciaBR || chave(c.referenciaBR) === k));
 
     function partes(item) {
@@ -244,10 +253,11 @@ export function ano(anoCivil, assinaturas = carregarAssinaturas()) {
   return br.map(({ data, titulo, grupos }, i) => {
     if (data !== new Date(inicio + 86400000 * i).toISOString().slice(0, 10) || !ambo.has(data) || !grupos.dia?.length)
       throw new Error('Calendário inconsistente em ' + data);
+    const chaveDia = chaveLecionario(calcularCalendario(data));
     const formularios = {};
     for (const [id, leituras] of Object.entries(grupos)) {
       formularios[id] = leituras.map(([tipo, ref], j) => ({
-        ordem: j + 1, tipo, ...resolver(ref, data, assinaturas),
+        ordem: j + 1, tipo, ...resolverPorChave(ref, chaveDia, assinaturas),
       }));
     }
     // Não alinhar por posição duas missas diferentes. Manter o conjunto

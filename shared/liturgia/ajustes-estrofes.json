@@ -209,8 +209,8 @@
       "https://diocesedeuberlandia.org.br/liturgia/2026-02-01/",
       "https://diocese-sjc.org.br/wp-content/uploads/2026/01/1o-de-fevereiro-de-2026-4o-Domingo-do-Tempo-Comum.pdf#page=1"
     ],
-    "datas": [
-      "2026-02-01"
+    "chaves": [
+      "comum.4.0.A"
     ]
   },
   {
@@ -228,9 +228,9 @@
       "https://diocesedeuberlandia.org.br/liturgia/2026-11-12/",
       "https://diocesedeuberlandia.org.br/liturgia/2027-09-05/"
     ],
-    "datas": [
-      "2026-11-12",
-      "2027-09-05"
+    "chaves": [
+      "comum.23.0.B",
+      "comum.32.4.II"
     ]
   }
 ]

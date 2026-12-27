@@ -25,8 +25,8 @@ export function criarCalendario(escolher) {
     const m = dia.getUTCMonth();
     ano.value = a;
     mes.value = m;
-    porId('mes-anterior').disabled = a === 1583 && m === 0;
-    porId('mes-seguinte').disabled = a === 9999 && m === 11;
+    porId('mes-anterior').disabled = a === Number(ano.min) && m === 0;
+    porId('mes-seguinte').disabled = a === Number(ano.max) && m === 11;
     const total = new Date(Date.UTC(a, m + 1, 0)).getUTCDate();
     const hoje = dataLocal();
     grade.inert = false;

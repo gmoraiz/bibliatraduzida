@@ -1,7 +1,12 @@
-import { mkdirSync, readFileSync, writeFileSync } from 'node:fs';
+import { mkdirSync, readdirSync, readFileSync, writeFileSync } from 'node:fs';
 
 const fontes = new URL('../../shared/liturgia/fontes/', import.meta.url);
 const saida = new URL('../../material/liturgia-1950/', import.meta.url);
+
+export function amostrasBrasileiras() {
+  return readdirSync(fontes).filter(nome => /^br-\d{4}\.json$/.test(nome))
+    .sort().map(nome => nome.slice(0, -5));
+}
 
 export function lerFonte(nome) {
   return JSON.parse(readFileSync(new URL(nome + '.json', fontes), 'utf8'));

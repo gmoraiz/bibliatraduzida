@@ -5,6 +5,12 @@
 // https://diocesejacarezinho.org/wp-content/uploads/2015/04/INTRODUCAO-AO-LECIONARIO.pdf
 // https://www.cnbb.org.br/missal-romano-calendario-proprio-dos-santos-brasil/
 
+import { santoral } from '../../shared/liturgia/santoral.mjs';
+import { transferenciasExtraordinarias } from '../../shared/liturgia/excecoes.mjs';
+
+// Mysterii paschalis, de Paulo VI. O limite superior é o formato AAAA-MM-DD.
+export const ANO_MINIMO = 1970;
+export const ANO_MAXIMO = 9999;
 const diaMs = 86400000;
 const iso = dia => new Date(dia * diaMs).toISOString().slice(0, 10);
 const diaSemana = dia => ((dia + 4) % 7 + 7) % 7;
@@ -13,8 +19,23 @@ const dataCivil = (ano, mes, dia) => Date.UTC(ano, mes - 1, dia) / diaMs;
 const nomes = ['Domingo', 'Segunda-feira', 'Terça-feira', 'Quarta-feira', 'Quinta-feira', 'Sexta-feira', 'Sábado'];
 
 export function validarAno(ano) {
-  if (!Number.isInteger(ano) || ano < 1583 || ano > 9999)
-    throw new RangeError('Use um ano gregoriano entre 1583 e 9999');
+  if (!Number.isInteger(ano) || ano < ANO_MINIMO || ano > ANO_MAXIMO)
+    throw new RangeError(`O calendário litúrgico abrange os anos de ${ANO_MINIMO} a ${ANO_MAXIMO}.`);
+}
+
+export function dataValida(data) {
+  if (typeof data !== 'string' || !/^\d{4}-\d{2}-\d{2}$/.test(data)) return false;
+  const ano = Number(data.slice(0, 4));
+  const instante = Date.parse(data);
+  return ano >= ANO_MINIMO && ano <= ANO_MAXIMO && Number.isFinite(instante) &&
+    new Date(instante).toISOString().startsWith(data);
+}
+
+export function deslocarData(data, dias) {
+  if (!dataValida(data) || !Number.isInteger(dias)) return null;
+  const dia = new Date(Date.parse(data) + dias * diaMs);
+  return dia.getUTCFullYear() >= ANO_MINIMO && dia.getUTCFullYear() <= ANO_MAXIMO
+    ? dia.toISOString().slice(0, 10) : null;
 }
 
 // Computus gregoriano de Meeus/Jones/Butcher, sem aproximações astronômicas.
@@ -41,146 +62,17 @@ export function advento(ano) {
   return iso(domingoAPartirDe(dataCivil(ano, 11, 27)));
 }
 
-// Somente a celebração e a data de referência. As passagens vivem no Lecionário.
-// Uma memória com leituras feriais mantém a chave do dia da semana.
-const santos = {
-  '01-01': 'Solenidade de Santa Maria, Mãe de Deus',
-  '01-02': 'São Basílio Magno e São Gregório Nazianzeno, bispos e doutores',
-  '01-17': 'Santo Antão, abade',
-  '01-21': 'Santa Inês, virgem e mártir',
-  '01-24': 'São Francisco de Sales, bispo e doutor da Igreja',
-  '01-25': 'Festa da Conversão de São Paulo, apóstolo',
-  '01-26': 'Santos Timóteo e Tito, bispos',
-  '01-28': 'São Tomás de Aquino, presbítero e doutor',
-  '01-31': 'São João Bosco, presbítero',
-  '02-02': 'Festa da Apresentação do Senhor',
-  '02-05': 'Santa Águeda, virgem e mártir',
-  '02-06': 'São Paulo Miki e companheiros, mártires',
-  '02-10': 'Santa Escolástica, virgem',
-  '02-14': 'Santos Cirilo, monge, e Metódio, bispo',
-  '02-22': 'Festa da Cátedra de São Pedro, apóstolo',
-  '02-23': 'São Policarpo, bispo e mártir',
-  '03-07': 'Santas Perpétua e Felicidade, mártires',
-  '03-19': 'Solenidade de São José, Esposo da Virgem Maria',
-  '03-25': 'Solenidade da Anunciação do Senhor',
-  '04-07': 'São João Batista de La Salle, presbítero',
-  '04-11': 'Santo Estanislau, bispo e mártir',
-  '04-25': 'Festa de São Marcos, evangelista',
-  '04-29': 'Santa Catarina de Sena, virgem e doutora da Igreja',
-  '05-02': 'Santo Atanásio, bispo e doutor da Igreja',
-  '05-03': 'Festa dos Santos Apóstolos Filipe e Tiago',
-  '05-14': 'Festa de São Matias, apóstolo',
-  '05-26': 'São Filipe Néri, presbítero',
-  '05-31': 'Festa da Visitação de Nossa Senhora',
-  '06-01': 'São Justino, mártir',
-  '06-03': 'São Carlos Lwanga e companheiros, mártires',
-  '06-05': 'São Bonifácio, bispo e mártir',
-  '06-09': 'São José de Anchieta, presbítero',
-  '06-11': 'São Barnabé, apóstolo',
-  '06-13': 'Santo Antônio de Pádua, presbítero e doutor',
-  '06-21': 'São Luís Gonzaga, religioso',
-  '06-24': 'Solenidade do Nascimento de São João Batista',
-  '06-28': 'Santo Irineu, bispo, mártir e doutor da Igreja',
-  '06-29': 'Solenidade dos Santos Apóstolos Pedro e Paulo',
-  '07-03': 'Festa de São Tomé, apóstolo',
-  '07-09': 'Santa Paulina do Coração Agonizante de Jesus, virgem',
-  '07-11': 'São Bento, abade, padroeiro da Europa',
-  '07-15': 'São Boaventura, bispo e doutor da Igreja',
-  '07-16': 'Festa de Nossa Senhora do Carmo',
-  '07-22': 'Festa de Santa Maria Madalena',
-  '07-25': 'Festa de São Tiago, apóstolo',
-  '07-26': 'São Joaquim e Sant\'Ana, pais da Virgem Maria',
-  '07-29': 'Santa Marta, Maria e Lázaro',
-  '07-31': 'Santo Inácio de Loiola, presbítero',
-  '08-01': 'Santo Afonso Maria de Ligório, bispo e doutor',
-  '08-04': 'São João Maria Vianney, presbítero',
-  '08-06': 'Festa da Transfiguração do Senhor',
-  '08-08': 'São Domingos, presbítero',
-  '08-10': 'Festa de São Lourenço, diácono e mártir',
-  '08-11': 'Santa Clara, virgem',
-  '08-13': 'Santa Dulce dos Pobres, virgem',
-  '08-14': 'São Maximiliano Maria Kolbe, presbítero e mártir',
-  '08-15': 'Solenidade da Assunção da Virgem Maria',
-  '08-20': 'São Bernardo, abade e doutor',
-  '08-21': 'São Pio X, papa',
-  '08-22': 'Nossa Senhora Rainha',
-  '08-23': 'Festa de Santa Rosa de Lima, virgem, padroeira da América Latina',
-  '08-24': 'Festa de São Bartolomeu, apóstolo',
-  '08-27': 'Santa Mônica',
-  '08-28': 'Santo Agostinho, bispo e doutor',
-  '08-29': 'Martírio de São João Batista',
-  '09-03': 'São Gregório Magno, papa e doutor da Igreja',
-  '09-08': 'Festa da Natividade de Nossa Senhora',
-  '09-13': 'São João Crisóstomo, bispo e doutor da Igreja',
-  '09-14': 'Festa da Exaltação da Santa Cruz',
-  '09-15': 'Nossa Senhora das Dores',
-  '09-16': 'Santos Cornélio, papa, e Cipriano, bispo, mártires',
-  '09-20': 'Santos André Kim Taegon, presbítero, Paulo Chong Hasang e companheiros, mártires',
-  '09-21': 'Festa de São Mateus, apóstolo e evangelista',
-  '09-23': 'São Pio de Pietrelcina, presbítero',
-  '09-27': 'São Vicente de Paulo, presbítero',
-  '09-29': 'Festa dos Santos Arcanjos Miguel, Gabriel e Rafael',
-  '09-30': 'São Jerônimo, presbítero e doutor da Igreja',
-  '10-01': 'Santa Teresa do Menino Jesus, virgem e doutora',
-  '10-02': 'Santos Anjos da Guarda',
-  '10-03': 'Santos André de Soveral e Ambrósio Francisco Ferro, presbíteros, Mateus Moreira e companheiros, mártires',
-  '10-04': 'São Francisco de Assis',
-  '10-07': 'Nossa Senhora do Rosário',
-  '10-12': 'Solenidade de Nossa Senhora Aparecida, Padroeira do Brasil',
-  '10-15': 'Santa Teresa de Jesus (de Ávila), virgem e doutora',
-  '10-17': 'Santo Inácio de Antioquia, bispo e mártir',
-  '10-18': 'Festa de São Lucas, evangelista',
-  '10-25': 'São Antônio de Sant\'Ana Galvão (Frei Galvão), presbítero',
-  '10-28': 'Festa dos Santos Apóstolos Simão e Judas',
-  '11-01': 'Solenidade de Todos os Santos',
-  '11-02': 'Comemoração de Todos os Fiéis Defuntos',
-  '11-04': 'São Carlos Borromeu, bispo',
-  '11-09': 'Festa da Dedicação da Basílica de Latrão',
-  '11-10': 'São Leão Magno, papa e doutor da Igreja',
-  '11-11': 'São Martinho de Tours, bispo',
-  '11-12': 'São Josafá, bispo e mártir',
-  '11-17': 'Santa Isabel da Hungria, religiosa',
-  '11-19': 'Santos Roque González, Afonso Rodríguez e João de Castillo, presbíteros e mártires',
-  '11-21': 'Apresentação de Nossa Senhora',
-  '11-22': 'Santa Cecília, virgem e mártir',
-  '11-24': 'Santos André Dung-Lac, presbítero, e companheiros, mártires',
-  '11-30': 'Festa de Santo André, apóstolo',
-  '12-03': 'São Francisco Xavier, presbítero',
-  '12-07': 'Santo Ambrósio, bispo e doutor da Igreja',
-  '12-08': 'Solenidade da Imaculada Conceição da Virgem Maria',
-  '12-12': 'Festa de Nossa Senhora de Guadalupe, Padroeira da América',
-  '12-13': 'Santa Luzia, virgem e mártir',
-  '12-14': 'São João da Cruz, presbítero e doutor da Igreja',
-  '12-26': 'Festa de Santo Estêvão, primeiro mártir',
-  '12-27': 'Festa de São João, apóstolo e evangelista',
-  '12-28': 'Festa dos Santos Inocentes, mártires',
-};
-// A precedência independe da grafia do título. Para a escolha das leituras,
-// Finados tem a mesma prioridade das solenidades do calendário geral.
-const solenidadesEFinados = new Set([
-  '01-01', '03-19', '03-25', '06-24', '06-29', '08-15', '10-12', '11-01', '11-02', '12-08',
-]);
-const festasSantos = new Set([
-  '01-25', '02-22', '04-25', '05-03', '05-14', '05-31', '07-03', '07-16', '07-22', '07-25',
-  '08-10', '08-23', '08-24', '09-08', '09-21', '09-29', '10-18', '10-28', '11-30',
-  '12-12', '12-26', '12-27', '12-28',
-]);
-// Aos domingos, acrescenta-se a segunda leitura àquela de uma festa ferial.
-// https://liturgia.cancaonova.com/pb/liturgia/apresentacao-senhor-festa-domingo/
-// https://liturgia.cancaonova.com/pb/liturgia/transfiguracao-senhor-festa-domingo/
-// https://arquisp.org.br/wp-content/uploads/2025/06/Ano-49C-51-EXALTACAO-DA-SANTA-CRUZ.pdf#page=2
-// https://arquisp.org.br/wp-content/uploads/2025/07/Ano-49C-59-DEDICACAO-DA-BASILICA-DO-LATRAO.pdf#page=2
-const festasSenhor = {
-  '02-02': 'Hb 2,14-18', '08-06': '2Pd 1,16-19',
-  '09-14': 'Fl 2,6-11', '11-09': '1Cor 3,9c-11.16-17',
-};
-const memoriasComProprios = new Set([
-  '01-26', '06-11', '07-26', '07-29', '08-22', '08-29', '09-15', '10-02', '10-07', '11-21',
-]);
+// O mesmo calendário anual atende às consultas consecutivas e à exportação.
+// O registro de exceções não interfere no cálculo dos demais anos.
+let ultimoAno;
+function calendarioAnual(ano) {
+  if (ultimoAno?.ano !== ano) ultimoAno = montarAno(ano);
+  return ultimoAno;
+}
 
 // Transferências aplicadas à data de celebração, preservando o identificador
 // da data original no santoral. A data desocupada volta a seguir o temporal.
-function calendarioAnual(ano) {
+function montarAno(ano) {
   const dia = (mes, d) => dataCivil(ano, mes, d);
   const p = domingoPascal(ano);
   const epifania = domingoAPartirDe(dia(1, 2));
@@ -188,21 +80,17 @@ function calendarioAnual(ano) {
   const jose = dia(3, 19);
   const anunciacao = dia(3, 25);
   const todos = dia(11, 1);
-  let joaoBatista = dia(6, 24);
-  // Na coincidência com o Sagrado Coração aplica-se a orientação especial de 2022.
-  // https://www.cnbb.org.br/comissao-liturgia-indicacoes-sobre-calendario-liturgico-2022/
-  if (joaoBatista === p + 68) joaoBatista--;
-  // Em anos como 2038, Corpus Christi ocupa 24/06. Projetar o primeiro dia
-  // livre seguinte, sujeito a determinação específica da Igreja para o ano.
-  // https://www.cultodivino.va/content/dam/cultodivino/pdf/nota-ptrcetto/2025-01-23-Nota-Precetto-PT.pdf#page=1
-  else if (joaoBatista === p + 60) joaoBatista++;
+  const joaoBatista = dia(6, 24);
+  const impedimento = joaoBatista === p + 60 ? 'Corpus Christi' :
+    joaoBatista === p + 68 ? 'O Sagrado Coração de Jesus' : null;
   const transferencias = new Map([
     // São José vai para o sábado anterior a Ramos se coincidir com a Semana
     // Santa. A Anunciação impedida vai para a segunda-feira após a Oitava.
     ['03-19', jose >= p - 7 ? p - 8 : jose + Number(diaSemana(jose) === 0)],
     ['03-25', anunciacao >= p - 7 && anunciacao <= p + 7 ? p + 8 :
       anunciacao + Number(diaSemana(anunciacao) === 0)],
-    ['06-24', joaoBatista],
+    // Nos dois casos o dia seguinte é sexta ou sábado, sem festa do Senhor.
+    ['06-24', impedimento ? joaoBatista + 1 : joaoBatista],
     // São Pedro e São Paulo entre 28/06 e 04/07. Assunção entre 15 e 21/08.
     // https://www.sagradafamiliataubate.com.br/lista_assuntos.php?assunto_id=45&nome_assunto=DIRET
     // https://www.cnbb.org.br/sugestoes-de-musica-para-a-solenidade-da-assuncao-de-nossa-senhora/
@@ -211,8 +99,23 @@ function calendarioAnual(ano) {
     // https://www.cnbb.org.br/dia-2-de-novembro-todos-os-santos-ou-fieis-defuntos/
     ['11-01', diaSemana(todos) === 6 ? todos : domingoAPartirDe(todos)],
   ]);
+  const excecoes = new Map();
+  for (const decisao of transferenciasExtraordinarias) {
+    if (!decisao.origem.startsWith(ano + '-')) continue;
+    const origem = decisao.origem.slice(5);
+    const destino = Date.parse(decisao.destino) / diaMs;
+    transferencias.set(origem, destino);
+    const original = Date.parse(decisao.origem) / diaMs;
+    excecoes.set(destino, { decisao, outraData: original });
+    if (decisao.inversaoLocal) excecoes.set(original, { decisao, outraData: destino });
+  }
+  const celebradas = new Map();
+  for (const [origem, destino] of transferencias) {
+    if (celebradas.has(destino)) throw new Error('Transferências conflitantes em ' + iso(destino));
+    celebradas.set(destino, origem);
+  }
   return {
-    p, epifania, inicioAdvento, transferencias,
+    ano, p, epifania, inicioAdvento, transferencias, celebradas, excecoes, impedimento,
     batismo: epifania + (epifania >= dia(1, 7) ? 1 : 7),
     familia: diaSemana(dia(12, 25)) === 0 ? dia(12, 30) : domingoAPartirDe(dia(12, 26)),
   };
@@ -275,6 +178,10 @@ function temporal(d, md, ano, { p, epifania, inicioAdvento, batismo, familia }) 
     semana = 1 + Math.floor(dist / 7);
     if (dist === 0) titulo = 'Domingo de Páscoa da Ressurreição do Senhor';
     else if (dist < 7) titulo = dia + ' da Oitava de Páscoa';
+    else if (dist === 7) {
+      titulo = '2º Domingo da Páscoa ou da Divina Misericórdia';
+      ciclo = anoDominical;
+    }
     else if (dist === 42 || dist === 49) {
       chave = dist === 42 ? 'ascensao' : 'pentecostes';
       titulo = dist === 42 ? 'Ascensão do Senhor' : 'Pentecostes';
@@ -314,49 +221,89 @@ function temporal(d, md, ano, { p, epifania, inicioAdvento, batismo, familia }) 
     chaveTemporal: chave, cicloTemporal: ciclo };
 }
 
-function aplicarProprio(t, d, md, { transferencias, p }) {
+// Uma memória pode usar exatamente o formulário da féria. O identificador
+// da celebração então muda, mas a chave de leitura continua a do temporal.
+function comOpcoes(t, principal, ...outras) {
+  const feria = { id: 'dia', titulo: t.titulo, chave: t.chave, ciclo: t.ciclo, grau: 'feria' };
+  const opcoes = principal ? [principal, ...outras, feria] : [feria, ...outras];
+  return { ...t, ...opcoes[0], opcoes };
+}
+
+function aplicarProprio(t, d, md, anoBR) {
+  const { celebradas, transferencias, impedimento, p } = anoBR;
   const domingo = t.diaSemana === 0;
-  const origem = [...transferencias].find(([, data]) => data === d)?.[0] ??
-    (transferencias.has(md) ? null : md);
-  const titulo = santos[origem];
-  const memoriaMovel = d === p + 50 || d === p + 69;
-  const senhor = festasSenhor[origem];
+  const origem = celebradas.get(d) ?? (transferencias.has(md) ? null : md);
+  const santo = santoral[origem];
   const privilegiado = d === p - 46 || (d >= p - 7 && d <= p + 7) ||
     (domingo && t.tempo !== 'comum') || ['trindade', 'corpus-christi', 'sagrado-coracao', 'cristo-rei', 'sagrada-familia'].includes(t.chave);
   // A Imaculada Conceição é celebrada no próprio dia mesmo no Advento.
   // https://www.cnbb.org.br/imaculada-conceicao-2o-domingo-advento/
   if (privilegiado && origem !== '12-08' && origem !== '01-01') return t;
-  if (solenidadesEFinados.has(origem) || senhor || (festasSantos.has(origem) && !domingo)) {
+  const grau = santo?.grau;
+  if (grau === 'solenidade' || grau === 'finados' || grau === 'festa-do-senhor' || (grau === 'festa' && !domingo)) {
     const ciclo = origem === '08-06' ? t.anoDominical : '';
-    const aposCorpusChristi = origem === '06-24' && md === '06-25';
-    return { ...t, titulo, chave: 'santos.' + origem, ciclo,
-      ...(aposCorpusChristi ? {
-        previsaoTransferencia: 'Corpus Christi ocupa 24 de junho. A Natividade de São João Batista foi projetada para o primeiro dia livre seguinte, conforme a norma geral n. 60, sujeita a orientação específica para este ano.',
-      } : {}),
-      ...(senhor && domingo ? { segundaLeituraDominical: senhor } : {}) };
+    const resultado = { ...t, titulo: santo.titulo, chave: 'santos.' + origem, grau, ciclo };
+    if (domingo && santo.segundaLeitura) resultado.segundaLeituraDominical = santo.segundaLeitura;
+    if (origem === '06-24' && impedimento && !anoBR.excecoes.has(d)) {
+      resultado.previsaoTransferencia = impedimento + ' ocupa 24 de junho. A Natividade de São João Batista foi projetada para o primeiro dia livre seguinte, conforme a norma geral n. 60, sujeita a orientação específica para este ano.';
+    }
+    return resultado;
   }
-  if (memoriaMovel) {
-    return { ...t, titulo: d === p + 50 ? 'Bem-aventurada Virgem Maria, Mãe da Igreja' :
-      'Imaculado Coração da Bem-aventurada Virgem Maria',
-      chave: d === p + 50 ? 'mae-da-igreja' : 'imaculado-coracao', ciclo: '' };
+
+  // Notificação de 24/03/2018. A Mãe da Igreja prevalece sobre as outras
+  // memórias. Solenidades e festas já foram resolvidas acima.
+  if (d === p + 50) return { ...t, titulo: 'Bem-aventurada Virgem Maria, Mãe da Igreja',
+    chave: 'mae-da-igreja', ciclo: '', grau: 'memoria' };
+  if (domingo || t.tempo === 'quaresma' || md >= '12-17') return t;
+  const fixa = santo && {
+    id: 'santos.' + origem, titulo: santo.titulo, grau,
+    chave: santo.leiturasProprias ? 'santos.' + origem : t.chave,
+    ciclo: santo.leiturasProprias ? '' : t.ciclo,
+  };
+  if (d === p + 69) {
+    const coracao = { id: 'imaculado-coracao', titulo: 'Imaculado Coração da Bem-aventurada Virgem Maria',
+      chave: 'imaculado-coracao', ciclo: '', grau: 'memoria' };
+    // Prot. 2671/98/L. Na coincidência de duas memórias obrigatórias
+    // ambas se tornam facultativas, e também se pode celebrar a féria.
+    if (grau === 'memoria') return comOpcoes(t, { ...coracao, grau: 'facultativa' }, { ...fixa, grau: 'facultativa' });
+    return { ...t, ...coracao };
   }
-  if (!titulo || domingo || t.tempo === 'quaresma' || md >= '12-17') return t;
-  const proprio = memoriasComProprios.has(origem);
-  return { ...t, titulo, ...(proprio ? { chave: 'santos.' + origem, ciclo: '' } : {}) };
+  if (!fixa) return t;
+  if (grau === 'a-confirmar') return { ...t, memoriaEmRevisao: santo.titulo };
+  if (grau === 'facultativa') return comOpcoes(t, null, fixa);
+  return { ...t, ...fixa };
 }
 
-// A chave descreve o formulário de leituras da celebração. As chaves temporais
-// permitem comparar o formulário do próprio dos santos com o que teria sido
-// lido sem a festa. O ciclo vazio identifica leituras anuais.
-export function calcularCalendario(data) {
-  if (typeof data !== 'string' || !/^\d{4}-\d{2}-\d{2}$/.test(data))
-    throw new RangeError('Data civil esperada no formato AAAA-MM-DD');
-  const [ano, mes, dia] = data.split('-').map(Number);
-  validarAno(ano);
-  const d = dataCivil(ano, mes, dia);
-  if (iso(d) !== data) throw new RangeError('Data civil inválida');
-  const md = data.slice(5);
+function celebracaoNacional(d, anoBR, md = iso(d).slice(5)) {
+  const t = temporal(d, md, anoBR.ano, anoBR);
+  return aplicarProprio(t, d, md, anoBR);
+}
+
+// A inversão troca os formulários das duas solenidades, sem trocar a
+// data civil, o dia da semana ou a precedência dos demais dias.
+function decidirExcecao(dia, { decisao, outraData }, anoBR) {
+  const excecao = { ...decisao };
+  if (!decisao.inversaoLocal) return { ...dia, excecao };
+  const local = celebracaoNacional(outraData, anoBR);
+  const opcao = ({ titulo, chave, ciclo }, ambito) => ({
+    id: chave, titulo, chave, ciclo, grau: 'solenidade', ambito,
+  });
+  const opcoes = [opcao(dia, 'Calendário nacional'), opcao(local, decisao.inversaoLocal.condicao)];
+  return { ...dia, ...opcoes[0], opcoes, excecao };
+}
+
+// A chave descreve o formulário de leituras. Só uma das alternativas
+// efetivamente disponíveis nesta data pode substituir a seleção principal.
+export function calcularCalendario(data, celebracao) {
+  if (!dataValida(data)) throw new RangeError('Data civil inválida ou fora do calendário — ' + data);
+  const d = Date.parse(data) / diaMs;
+  const ano = Number(data.slice(0, 4));
   const anoBR = calendarioAnual(ano);
-  const t = temporal(d, md, ano, anoBR);
-  return { data, ...aplicarProprio(t, d, md, anoBR) };
+  const nacional = celebracaoNacional(d, anoBR, data.slice(5));
+  const decisao = anoBR.excecoes.get(d);
+  const dia = decisao ? decidirExcecao(nacional, decisao, anoBR) : nacional;
+  if (!celebracao) return { data, ...dia };
+  const opcao = dia.opcoes?.find(o => o.id === celebracao);
+  if (!opcao) throw new RangeError('Celebração indisponível nesta data');
+  return { data, ...dia, ...opcao };
 }

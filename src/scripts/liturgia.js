@@ -1,4 +1,5 @@
 import { consultarData } from '../../scripts/liturgia/lecionario.mjs';
+import { ANO_MINIMO } from '../../scripts/liturgia/calendario.mjs';
 import { CANONICAL_BOOK_CATALOG } from '../data/catalog.js';
 import { capitulosDoBloco, dataLocal, dataValida, lerBloco, prepararCapitulo, urlCapitulo } from '../utils/liturgia.js';
 import { criarCalendario } from './calendario-liturgia.js';
@@ -95,12 +96,13 @@ window.addEventListener('scroll', acompanharRolagem, { passive: true });
 
 let indice;
 let data;
-let parametroData;
+let consulta;
 const atualizarCalendario = criarCalendario(nova => {
   if (!nova || nova === data) return;
   const url = new URL(location.href);
   if (nova === dataLocal()) url.searchParams.delete('data');
   else url.searchParams.set('data', nova);
+  url.searchParams.delete('celebracao');
   url.hash = '';
   history.pushState(null, '', url);
   abrirDia();
@@ -113,7 +115,7 @@ function conferirData() {
   porId('voltar-hoje').hidden = !outra || !explicita;
 }
 window.addEventListener('popstate', () => {
-  if (new URLSearchParams(location.search).get('data') !== parametroData) abrirDia();
+  if (location.search !== consulta) abrirDia();
 });
 window.addEventListener('pageshow', conferirData);
 document.addEventListener('visibilitychange', conferirData);
@@ -311,29 +313,91 @@ async function iniciar() {
   abrirDia();
 }
 
+function mostrarOpcoes(dia) {
+  const painel = porId('celebracoes');
+  const resumo = painel.querySelector('summary');
+  const lista = porId('opcoes-celebracao');
+  const memoria = porId('memoria');
+  if (dia.memoriaEmRevisao) {
+    memoria.textContent = dia.memoriaEmRevisao + ' · Grau da celebração em confirmação.';
+    memoria.hidden = false;
+  }
+  if (!dia.opcoes) return;
+  painel.hidden = false;
+  resumo.textContent = 'Escolher celebração · ' + dia.opcoes.length + ' opções';
+  const notas = [];
+  if (dia.ambito) notas.push(dia.ambito);
+  if (dia.grau === 'facultativa') notas.push('Memória facultativa');
+  if (dia.chave === dia.chaveTemporal && !dia.ambito) {
+    const ciclo = dia.ciclo === 'I' || dia.ciclo === 'II' ? ' (ano ' + dia.ciclo + ')' : '';
+    notas.push('Leituras do dia de semana' + ciclo);
+  }
+  memoria.textContent = notas.join(' · ');
+  memoria.hidden = !notas.length;
+  for (const opcao of dia.opcoes) {
+    const titulo = opcao.ambito ? opcao.titulo + ' · ' + opcao.ambito : opcao.titulo;
+    if (opcao.id === dia.id) {
+      const atual = elemento('span', titulo);
+      atual.setAttribute('aria-current', 'true');
+      lista.append(atual);
+      continue;
+    }
+    const link = elemento('a', titulo);
+    const url = new URL(location.pathname, location.origin);
+    url.searchParams.set('data', data);
+    url.searchParams.set('celebracao', opcao.id);
+    link.href = url.href;
+    link.onclick = event => {
+      if (event.button || event.ctrlKey || event.metaKey || event.shiftKey || event.altKey) return;
+      event.preventDefault();
+      history.pushState(null, '', url);
+      abrirDia();
+      resumo.focus();
+    };
+    lista.append(link);
+  }
+}
+
 function abrirDia() {
-  parametroData = new URLSearchParams(location.search).get('data');
-  const pedido = parametroData ?? dataLocal();
+  const url = new URL(location.href);
+  const pedido = url.searchParams.get('data') ?? dataLocal();
   const valida = dataValida(pedido);
   data = valida ? pedido : dataLocal();
   const avisos = porId('avisos');
   avisos.replaceChildren();
+  porId('celebracoes').hidden = true;
+  porId('celebracoes').open = false;
+  porId('opcoes-celebracao').replaceChildren();
+  porId('memoria').hidden = true;
   missa.hidden = true;
   missa.replaceChildren();
   missa.onchange = null;
-  conferirData();
   if (!valida && indice) {
-    avisos.append(elemento('p', 'Data inválida. Exibindo as leituras de hoje.', 'lit-aviso'));
-    parametroData = null;
-    history.replaceState(null, '', location.pathname);
+    const motivo = Number(pedido.slice(0, 4)) < ANO_MINIMO && /^\d{4}-/.test(pedido) ?
+      'O calendário começa em 1º de janeiro de ' + ANO_MINIMO + '.' : 'Data inválida.';
+    avisos.append(elemento('p', motivo + ' Exibindo as leituras de hoje.', 'lit-aviso'));
+    url.search = '';
+    url.hash = '';
+    history.replaceState(null, '', url);
   }
+  consulta = location.search;
+  conferirData();
   if (!indice) {
     atualizarCalendario(data);
     return;
   }
   let dia;
   try {
+    const escolha = url.searchParams.get('celebracao');
     dia = consultarData(data, indice);
+    if (escolha && dia.opcoes?.some(o => o.id === escolha)) {
+      dia = consultarData(data, indice, { celebracao: escolha });
+    } else if (escolha) {
+      avisos.append(elemento('p', 'A celebração escolhida não está disponível nesta data. Exibindo a celebração do dia.', 'lit-aviso'));
+      url.searchParams.delete('celebracao');
+      history.replaceState(null, '', url);
+      consulta = location.search;
+    }
   } catch {
     atualizarCalendario(data);
     porId('celebracao').textContent = '';
@@ -343,11 +407,14 @@ function abrirDia() {
     estado.textContent = 'As leituras desta data não estão disponíveis. Escolha outro dia.';
     return;
   }
-  const ciclo = dia.ciclo || dia.anoDominical;
+  // A troca de memória não muda o ano dominical. Quando se usam as
+  // leituras da semana, o ciclo I ou II aparece junto à escolha.
+  const ciclo = dia.opcoes ? dia.anoDominical : dia.ciclo || dia.anoDominical;
   atualizarCalendario(data, ciclo);
   const quinta = dia.chave === 'quaresma.6.4';
   // O ano já acompanha a data e a missa da Quinta-feira Santa fica no seletor.
   porId('celebracao').textContent = quinta ? 'Quinta-feira Santa' : dia.titulo.replace(/ — Ano [ABC]$/, '');
+  mostrarOpcoes(dia);
   if (dia.conferenciaBrasilPendente) {
     porId('avisos').append(elemento('p', 'Leituras provisórias. Falta confirmar esta seleção no Lecionário brasileiro.', 'lit-aviso'));
   }

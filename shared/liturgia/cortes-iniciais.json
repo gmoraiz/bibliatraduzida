@@ -220,8 +220,8 @@
     "versiculo": 4,
     "parte": "bc",
     "de": "Mostra-me, Senhor, os teus caminhos",
-    "datas": [
-      "2026-09-27"
+    "chaves": [
+      "comum.26.0.A"
     ],
     "fontes": [
       "https://nsraperpetuosocorro.com.br/liturgia?date=2026-09-27"

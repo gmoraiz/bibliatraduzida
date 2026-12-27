@@ -1,9 +1,10 @@
 import assert from 'node:assert/strict';
 import test from 'node:test';
 import {
-  ano, carregarAssinaturas, conferirCortes, localizar, recortar, resolver,
+  ajustes, ano, carregarAssinaturas, conferirCortes, cortes, localizar, recortar, resolver,
 } from '../scripts/liturgia/cruzar.mjs';
-import { interpretar } from '../scripts/liturgia/referencias.mjs';
+import { prepararIndice } from '../scripts/liturgia/liturgia.mjs';
+import { chave, interpretar } from '../scripts/liturgia/referencias.mjs';
 
 const revisoes = carregarAssinaturas();
 const dias = [2026, 2027].flatMap(y => ano(y, revisoes));
@@ -65,6 +66,35 @@ test('a mesma citação pode ter estrofes diferentes e um cabeçalho truncado n�
   assert.deepEqual(numeros(abril), [2, 3, 6, 7, 16, 17]);
   assert.equal(abril.refrao, '(R. cf. 2a)');
   assert.deepEqual(numeros(resolver(abril.referencia, '2026-01-01')), [2, 3]);
+});
+
+test('os ajustes e cortes acompanham a celebração em outros anos e nas transferências', () => {
+  const marcos = 'Sl 88(89),2-3';
+  assert.deepEqual(resolver(marcos, '2050-04-25'), resolver(marcos, '2026-04-25'));
+  assert.deepEqual(numeros(resolver(marcos, '2025-04-25')), [2, 3]); // Oitava da Páscoa
+  const joao = 'Sl 138(139),1-3.13-14ab.14c-15';
+  assert.deepEqual(resolver(joao, '2038-06-25'), resolver(joao, '2026-06-24'));
+  assert.notEqual(resolver(joao, '2038-06-24').destino, resolver(joao, '2038-06-25').destino);
+  const salmo = 'Sl 24(25),4ab-5ab.6-7bc.8-9';
+  assert.deepEqual(resolver(salmo, '2042-01-26'), resolver(salmo, '2027-01-24'));
+});
+
+test('cada restrição de ajuste ou corte encontra sua passagem no índice cíclico', () => {
+  const { celebracoes } = prepararIndice();
+  for (const regra of [...ajustes, ...cortes]) {
+    assert.ok(!('datas' in regra));
+    if (!regra.chaves) continue;
+    assert.ok(regra.chaves.length && new Set(regra.chaves).size === regra.chaves.length);
+    for (const id of regra.chaves) {
+      const blocos = Object.values(celebracoes[id].formularios).flat();
+      assert.ok(blocos.some(b => {
+        if (b.livro !== regra.livro || (regra.referenciaBR && chave(b.referencia) !== chave(regra.referenciaBR))) return false;
+        if (regra.destino) return b.destino === regra.destino;
+        return b.versiculos.some(v => v.capitulo === regra.capitulo &&
+          v.versiculo === regra.versiculo && v.parte === regra.parte);
+      }), id);
+    }
+  }
 });
 
 test('partes descontínuas preservam a lacuna dentro do versículo', () => {

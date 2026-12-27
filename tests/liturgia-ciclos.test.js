@@ -10,6 +10,39 @@ const evangelho = data => dia(data).at(-1).referencia;
 const blocos = d => Object.values(d.formularios).flat();
 const indice = JSON.parse(JSON.stringify(prepararIndice()));
 
+test('a escolha muda o formulário apenas quando há leituras próprias', () => {
+  const data = '2026-06-13';
+  const santo = obterLiturgia(data, 'santos.06-13');
+  assert.match(santo.titulo, /Santo Antônio/);
+  assert.deepEqual(santo.formularios, obterLiturgia(data, 'dia').formularios);
+  assert.equal(santo.formularios.dia.at(-1).referencia, 'Mt 5,33-37');
+  assert.equal(evangelho(data), 'Lc 2,41-51');
+  assert.equal(obterLiturgia('2067-06-11', 'santos.06-11').formularios.dia.at(-1).referencia, 'Mt 10,7-13');
+  assert.throws(() => obterLiturgia(data, 'santos.06-11'), RangeError);
+  assert.throws(() => obterLiturgia('1969-12-31'), RangeError);
+  assert.throws(() => gerarAno(1969), RangeError);
+  for (const d of ['2026-10-06', data, '2067-06-11']) {
+    for (const { id } of calcularCalendario(d).opcoes) {
+      assert.deepEqual(consultarData(d, indice, { celebracao: id }), JSON.parse(JSON.stringify(obterLiturgia(d, id))));
+    }
+  }
+});
+
+test('a inversão local das solenidades é restrita às duas datas e preserva o dia civil', () => {
+  const quinta = obterLiturgia('2022-06-23');
+  const sexta = obterLiturgia('2022-06-24');
+  const localQuinta = obterLiturgia(quinta.data, 'sagrado-coracao');
+  const localSexta = obterLiturgia(sexta.data, 'santos.06-24');
+  assert.match(localSexta.ambito, /padroeiro/);
+  assert.equal(localQuinta.diaSemana, 4);
+  assert.equal(localSexta.diaSemana, 5);
+  assert.equal(localSexta.ciclo, '');
+  assert.equal(localQuinta.ciclo, 'C');
+  assert.deepEqual(localSexta.formularios, quinta.formularios);
+  assert.deepEqual(localQuinta.formularios, sexta.formularios);
+  assert.equal(obterLiturgia('2033-06-24').opcoes, undefined);
+});
+
 test('o índice gerado preserva as fontes e os cortes de cada celebração e ciclo', () => {
   assert.equal(Object.keys(indice.celebracoes).length, 758);
   assert.equal(Object.keys(indice.segundas).length, 4);
@@ -36,10 +69,10 @@ test('o índice gerado preserva as fontes e os cortes de cada celebração e cic
 
 test('o índice preserva as ressalvas da fonte e distingue lacunas de mudanças de numeração', () => {
   const modelos = Object.values(indice.celebracoes);
-  assert.equal(modelos.filter(m => m.conferenciaBrasilPendente).length, 7);
+  assert.equal(modelos.filter(m => m.conferenciaBrasilPendente).length, 4);
   const dias = gerarAno(2050);
   assert.deepEqual(dias.filter(d => d.conferenciaBrasilPendente).map(d => d.data),
-    ['2050-06-26', '2050-08-14', '2050-10-30']);
+    ['2050-06-26']);
   assert.deepEqual(pendencias(dias).map(b => [b.data, b.estado]),
     [['2050-03-03', 'pendente'], ['2050-06-09', 'ampliado']]);
   const [ester, salmo, evangelho] = consultarData('2050-03-03', indice).formularios.dia;
@@ -51,13 +84,25 @@ test('o índice preserva as ressalvas da fonte e distingue lacunas de mudanças 
   assert.equal(joao.versiculos.at(-1).versiculo, 59);
 });
 
-test('400 anos civis completos exercitam todas as entradas da tabela', () => {
+test('os boletins de Barretos confirmam três domingos e os refrães brasileiros', () => {
+  for (const [chave, refrao] of [['comum.20.0.A', '(R. 4)'], ['comum.31.0.A', undefined], ['comum.7.0.B', '(R. 5b)']]) {
+    const modelo = indice.celebracoes[chave];
+    assert.match(modelo.fonteModelo, /catedraldebarretos/);
+    assert.equal(modelo.formularios.dia[1].refrao, refrao);
+    assert.ok(!modelo.conferenciaBrasilPendente);
+  }
+});
+
+test('400 anos civis completos exercitam todas as entradas e opções da tabela', () => {
   const usadas = new Set();
   for (let t = Date.UTC(2000, 0, 1); t < Date.UTC(2400, 0, 1); t += 86400000) {
     const data = new Date(t).toISOString().slice(0, 10);
-    const id = chaveLecionario(calcularCalendario(data));
-    assert.ok(indice.celebracoes[id]?.formularios.dia.length, data + ' ' + id);
-    usadas.add(id);
+    const dia = calcularCalendario(data);
+    for (const opcao of dia.opcoes ?? [dia]) {
+      const id = chaveLecionario({ ...dia, ...opcao });
+      assert.ok(indice.celebracoes[id]?.formularios.dia.length, data + ' ' + id);
+      usadas.add(id);
+    }
   }
   assert.deepEqual(usadas, new Set(Object.keys(indice.celebracoes)));
 });

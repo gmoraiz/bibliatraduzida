@@ -2,21 +2,17 @@
 // A consulta no navegador recebe apenas o índice preparado pelo Node.
 import { resolve } from 'node:path';
 import { fileURLToPath } from 'node:url';
-import { fonteDiocese, gravar, lerFonte } from './arquivos.mjs';
+import { amostrasBrasileiras, fonteDiocese, gravar, lerFonte } from './arquivos.mjs';
+import { santoral } from '../../shared/liturgia/santoral.mjs';
 import { calcularCalendario } from './calendario.mjs';
 import { chaveLecionario } from './lecionario.mjs';
 
-const modelos = ['br-2026', 'br-2027', 'complementos', 'ferias-comuns', 'domingos'];
+const modelos = [...amostrasBrasileiras(), 'complementos', 'ferias-comuns', 'domingos'];
 
 // Nas festas do Senhor que substituem o domingo há uma leitura a mais.
 // As referências são brasileiras, mesmo quando o formulário de exemplo
 // foi coletado num dia de semana.
-const dominicais = {
-  '02-02': ['2025-02-02', 'https://liturgia.cancaonova.com/pb/liturgia/apresentacao-senhor-festa-domingo/'],
-  '08-06': ['2028-08-06', 'https://nsraperpetuosocorro.com.br/liturgia?date=2028-08-06'],
-  '09-14': ['2025-09-14', 'https://arquisp.org.br/wp-content/uploads/2025/06/Ano-49C-51-EXALTACAO-DA-SANTA-CRUZ.pdf#page=2'],
-  '11-09': ['2025-11-09', 'https://www.cnbb.org.br/dedicacao-da-basilica-de-latrao/'],
-};
+const fontesDominicais = lerFonte('segundas');
 
 function validar(dia, calendario) {
   if (!dia.grupos?.dia?.length || !dia.titulo || (dia.semana && dia.semana !== calendario.semana) ||
@@ -49,10 +45,11 @@ export function compilar() {
     }
   }
   const segundas = {};
-  for (const [md, [dataModelo, fonte]] of Object.entries(dominicais)) {
-    const { chave, segundaLeituraDominical: referencia } = calcularCalendario(dataModelo);
-    if (chave !== 'santos.' + md || !referencia) throw new Error('Festa do Senhor inválida em ' + dataModelo);
-    segundas[chave] = { dataModelo, fonte, referencia };
+  for (const [md, { segundaLeitura }] of Object.entries(santoral)) {
+    if (!segundaLeitura) continue;
+    const fonte = fontesDominicais[md];
+    if (!fonte) throw new Error('Segunda leitura sem fonte em ' + md);
+    segundas['santos.' + md] = { fonte, referencia: segundaLeitura };
   }
   return { celebracoes: Object.fromEntries([...tabela.keys()].sort().map(k => [k, tabela.get(k)])), segundas };
 }

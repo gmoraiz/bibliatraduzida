@@ -80,6 +80,23 @@ body:has(#calendario[open]) { overflow: hidden; }
 #dias button[aria-pressed="true"] { background: var(--accent); color: var(--paper); }
 .liturgia h2 { font-size: clamp(1.5rem, 4vw, 2rem); line-height: 1.28; text-wrap: balance; margin: 8px 0; }
 .liturgia header p, .lit-refrao { font-style: italic; text-wrap: balance; }
+#celebracoes {
+  margin: 10px auto;
+  max-width: 28rem;
+  font-size: 1rem;
+  border-radius: 10px;
+  border: 1px solid var(--rule-strong);
+  background: var(--surface);
+}
+#celebracoes summary, #opcoes-celebracao > * {
+  min-height: 48px;
+  padding: 12px;
+  line-height: 1.5;
+}
+#celebracoes summary { color: var(--accent); font-weight: 600; cursor: pointer; }
+#opcoes-celebracao > * { display: block; border-top: 1px solid var(--rule); text-decoration: none; }
+#opcoes-celebracao [aria-current] { font-weight: 600; background: var(--accent-soft); }
+#opcoes-celebracao a:hover { text-decoration: underline; }
 .liturgia select, .lit-aviso button, .liturgia #estado button {
   font: 600 1rem/1.4 var(--font-text);
   border-radius: 8px;

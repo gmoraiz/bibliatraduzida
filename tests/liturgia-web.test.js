@@ -19,11 +19,11 @@ test('o dia civil vem do relógio local e o índice do site não contém transcr
 });
 
 test('calendário aceita datas civis reais e rejeita dias inexistentes e parâmetros incompletos', () => {
-  for (const data of ['1583-01-01', '2028-02-29', '9999-12-31']) {
+  for (const data of ['1970-01-01', '2028-02-29', '9999-12-31']) {
     assert.equal(dataValida(data), true);
     assert.ok(dia(data).length);
   }
-  for (const data of ['', 'hoje', '1582-12-31', '2026-02-29', '2026-04-31', '2027-13-01', '10000-01-01']) {
+  for (const data of ['', 'hoje', '1969-12-31', '2026-02-29', '2026-04-31', '2027-13-01', '10000-01-01']) {
     assert.equal(dataValida(data), false);
   }
 });
@@ -34,7 +34,9 @@ test('setas atravessam a virada do ano e fevereiro sem ultrapassar o calendário
   assert.equal(deslocarData('2027-03-01', -1), '2027-02-28');
   assert.equal(deslocarData('2028-03-01', -1), '2028-02-29');
   assert.equal(deslocarData('2028-02-29', 1), '2028-03-01');
-  assert.equal(deslocarData('1583-01-01', -1), null);
+  assert.equal(deslocarData('1970-01-01', -1), null);
+  assert.equal(deslocarData('1969-12-31', 1), null);
+  assert.equal(deslocarData('2027-02-29', 1), null);
   assert.equal(deslocarData('9999-12-31', 1), null);
 });
 

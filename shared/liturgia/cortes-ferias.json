@@ -5,8 +5,8 @@
     "versiculo": 13,
     "parte": "a",
     "ate": "acompanhado dos seus.",
-    "datas": [
-      "2024-01-29"
+    "chaves": [
+      "comum.4.1.II"
     ],
     "motivo": "Encerrar após a partida de Davi com seus homens, antes da ação de Semei. Volume III, p. 171.",
     "fontes": [
@@ -19,8 +19,8 @@
     "versiculo": 7,
     "parte": "a",
     "ate": "no meio dos filhos de Isra[e]l:",
-    "datas": [
-      "2028-08-26"
+    "chaves": [
+      "comum.20.6.II"
     ],
     "motivo": "A leitura termina na promessa de habitar entre os israelitas. Volume VIII, p. 226.",
     "fontes": [
@@ -33,8 +33,8 @@
     "versiculo": 11,
     "parte": "b",
     "de": "Para que o nosso Deus vos faça dignos",
-    "datas": [
-      "2024-08-26"
+    "chaves": [
+      "comum.21.1.II"
     ],
     "motivo": "Começar com o pedido a Deus pela vocação dos destinatários. Volume XII, p. 143.",
     "fontes": [
@@ -47,8 +47,8 @@
     "versiculo": 31,
     "parte": "a",
     "ate": "aos que são melhores.",
-    "datas": [
-      "2024-09-17"
+    "chaves": [
+      "comum.24.2.II"
     ],
     "motivo": "Terminar no convite a aspirar aos dons mais elevados. Volume XI, p. 435.",
     "fontes": [
@@ -61,8 +61,8 @@
     "versiculo": 20,
     "parte": "b",
     "ate": "E tanto que Moisés lá chegou,",
-    "datas": [
-      "2025-07-24"
+    "chaves": [
+      "comum.16.4.I"
     ],
     "motivo": "A leitura inclui a chegada de Moisés ao cume e termina antes da fala do Senhor. Volume I, p. 290.",
     "fontes": [
@@ -75,8 +75,8 @@
     "versiculo": 4,
     "parte": "a",
     "ate": "As obras de Deus são perfeitas,",
-    "datas": [
-      "2025-08-12"
+    "chaves": [
+      "comum.19.2.I"
     ],
     "motivo": "Encerrar na perfeição das obras de Deus. Volume II, p. 259.",
     "fontes": [
@@ -89,8 +89,8 @@
     "versiculo": 8,
     "parte": "b",
     "de": "se propagou com grande boato",
-    "datas": [
-      "2025-08-25"
+    "chaves": [
+      "comum.21.1.I"
     ],
     "motivo": "Começar na propagação da fé, após a menção da Macedônia e da Acaia. Volume XII, p. 128.",
     "fontes": [
@@ -103,8 +103,8 @@
     "versiculo": 12,
     "parte": "b",
     "de": "Eu Dario ordenei êste edito,",
-    "datas": [
-      "2025-09-23"
+    "chaves": [
+      "comum.25.2.I"
     ],
     "motivo": "Retomar na declaração de autoria do edito de Dario. Volume IV, p. 139.",
     "fontes": [
@@ -117,8 +117,8 @@
     "versiculo": 16,
     "parte": "a",
     "ate": "mas acomodai-vos às humildes:",
-    "datas": [
-      "2025-11-04"
+    "chaves": [
+      "comum.31.2.I"
     ],
     "motivo": "Terminar na recomendação de se acomodar às coisas humildes. Volume XI, p. 365.",
     "fontes": [
@@ -131,8 +131,8 @@
     "versiculo": 10,
     "parte": "a",
     "ate": "confunde as línguas dêles:",
-    "datas": [
-      "2024-05-21"
+    "chaves": [
+      "comum.7.2.II"
     ],
     "motivo": "A segunda estrofe termina no pedido de confusão das línguas. Volume V, p. 156.",
     "fontes": [
@@ -145,8 +145,8 @@
     "versiculo": 10,
     "parte": "b",
     "de": "Porque tenho visto a injustiça,",
-    "datas": [
-      "2024-05-21"
+    "chaves": [
+      "comum.7.2.II"
     ],
     "motivo": "A terceira estrofe retoma a denúncia da injustiça na cidade. Volume V, p. 156.",
     "fontes": [
@@ -159,8 +159,8 @@
     "versiculo": 11,
     "parte": "a",
     "ate": "sôbre seus muros a iniqüidade:",
-    "datas": [
-      "2024-05-21"
+    "chaves": [
+      "comum.7.2.II"
     ],
     "motivo": "A terceira estrofe termina com a referência aos muros da cidade. Volume V, p. 156.",
     "fontes": [
@@ -173,8 +173,8 @@
     "versiculo": 10,
     "parte": "abcd",
     "ate": "preparaste a comida de seus habitantes:",
-    "datas": [
-      "2024-06-13"
+    "chaves": [
+      "comum.10.4.II"
     ],
     "motivo": "A primeira estrofe termina na preparação do alimento. Volume V, p. 181.",
     "fontes": [
@@ -187,8 +187,8 @@
     "versiculo": 10,
     "parte": "e",
     "de": "Porque tal é a disposição dela.",
-    "datas": [
-      "2024-06-13"
+    "chaves": [
+      "comum.10.4.II"
     ],
     "motivo": "A segunda estrofe começa na disposição da terra. Volume V, p. 181.",
     "fontes": [
@@ -201,8 +201,8 @@
     "versiculo": 4,
     "parte": "ab",
     "ate": "canção ao nosso Deus.",
-    "datas": [
-      "2025-01-28"
+    "chaves": [
+      "comum.3.2.I"
     ],
     "motivo": "Encerrar a primeira estrofe no cântico novo. Volume V, p. 115.",
     "fontes": [
@@ -215,8 +215,8 @@
     "versiculo": 2,
     "parte": "ab",
     "ate": "quando vieres a mim.",
-    "datas": [
-      "2025-09-16"
+    "chaves": [
+      "comum.24.2.I"
     ],
     "motivo": "A primeira estrofe termina na vinda do Senhor. Volume V, p. 269.",
     "fontes": [
@@ -229,8 +229,8 @@
     "versiculo": 2,
     "parte": "cd",
     "de": "Caminhava eu na inocência",
-    "datas": [
-      "2025-09-16"
+    "chaves": [
+      "comum.24.2.I"
     ],
     "motivo": "Retomar na inocência do coração. Volume V, p. 269.",
     "fontes": [
@@ -243,8 +243,8 @@
     "versiculo": 3,
     "parte": "ab",
     "ate": "diante dos meus olhos causa injusta:",
-    "datas": [
-      "2025-09-16"
+    "chaves": [
+      "comum.24.2.I"
     ],
     "motivo": "A segunda estrofe termina na recusa da injustiça. Volume V, p. 269.",
     "fontes": [

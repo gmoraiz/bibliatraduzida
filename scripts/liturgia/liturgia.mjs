@@ -3,18 +3,16 @@ import { fileURLToPath } from 'node:url';
 import { gravar } from './arquivos.mjs';
 import { validarAno } from './calendario.mjs';
 import { compilar } from './compilar.mjs';
-import { carregarAssinaturas, indiceCSV, pendencias, resolver } from './cruzar.mjs';
+import { carregarAssinaturas, indiceCSV, pendencias, resolverPorChave } from './cruzar.mjs';
 import { consultarData } from './lecionario.mjs';
 
 const tabela = compilar();
 const revisoes = carregarAssinaturas();
 
-// O recorte pertence à passagem usada como modelo, inclusive quando a mesma
-// referência abreviada designa estrofes diferentes em duas celebrações.
-// A data pesquisada determina o formulário, nunca a redação de um modelo.
-function preparar(tipo, modelo) {
-  const { dataModelo } = modelo;
-  const bloco = ([tipo, ref]) => ({ tipo, ...resolver(ref, dataModelo, revisoes) });
+// A chave da celebração e do ciclo distingue estrofes com a mesma citação.
+// A data do exemplo fica disponível apenas para conferência da fonte.
+function preparar(tipo, modelo, id) {
+  const bloco = ([tipo, ref]) => ({ tipo, ...resolverPorChave(ref, id, revisoes) });
   if (tipo === 'segundas') {
     return { fonte: modelo.fonte, bloco: bloco(['2ª leitura', modelo.referencia]) };
   }
@@ -24,8 +22,8 @@ function preparar(tipo, modelo) {
   return { ...origem, formularios };
 }
 
-export function obterLiturgia(data) {
-  return consultarData(data, tabela, preparar);
+export function obterLiturgia(data, celebracao) {
+  return consultarData(data, tabela, { preparar, celebracao });
 }
 
 // Os índices para a web usam o mesmo algoritmo e as mesmas referências.
@@ -33,7 +31,7 @@ export function obterLiturgia(data) {
 export function prepararIndice() {
   const indice = {};
   for (const [tipo, entradas] of Object.entries(tabela)) {
-    indice[tipo] = Object.fromEntries(Object.entries(entradas).map(([k, v]) => [k, preparar(tipo, v)]));
+    indice[tipo] = Object.fromEntries(Object.entries(entradas).map(([k, v]) => [k, preparar(tipo, v, k)]));
   }
   return indice;
 }
