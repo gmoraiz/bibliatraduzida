@@ -6,7 +6,7 @@ Proposta de 27/12/2026 · [Consulta por data implementada](liturgia/calendario.m
 
 O escopo proposto é a Liturgia da Palavra do rito romano atual, segundo o calendário nacional do Brasil, para leitura pessoal. Ficam fora desta etapa a Liturgia das Horas, os textos das demais partes da missa, as particularidades de cada paróquia, a navegação por calendário e o Android. A indicação **“Leituras bíblicas em Pe. Figueiredo (1950)”** deve ficar visível. O Lecionário pode adaptar o início de uma passagem e as ligações entre trechos, conforme a [Introdução ao Lecionário, nn. 119–125](https://diocesejacarezinho.org/wp-content/uploads/2015/04/INTRODUCAO-AO-LECIONARIO.pdf#page=30).
 
-**Preparação já implementada.** O [calendário](../scripts/liturgia/calendario.mjs) calcula a celebração. O [seletor](../scripts/liturgia/lecionario.mjs) consulta um índice reutilizável com os endereços em 1950. A página poderá obter a data local e buscar só os capítulos correspondentes. A consulta funciona sem arquivo anual, página por dia ou API externa.
+**Implementação web.** O [calendário](../scripts/liturgia/calendario.mjs) calcula a celebração. O [seletor](../scripts/liturgia/lecionario.mjs) consulta um índice reutilizável com os endereços em 1950. A [página](../src/pages/liturgia.astro) usa a data local e busca só os capítulos da seleção. A consulta funciona sem arquivo anual, página por dia ou API externa. Os passos de entrega abaixo registram o plano original.
 
 ## Exemplo de 27/12/2026
 
@@ -97,4 +97,4 @@ Um formulário reúne as leituras de uma missa ou celebração específica. Uma 
 | 27/12/2026 com outra edição no histórico | Sempre 1950. Quatro capítulos distintos no conjunto descrito. Nenhum versículo 8–13 de Eclo 3. Três estrofes do salmo. Nota correta no segundo bloco e retorno à mesma posição. |
 | Próximo da meia-noite, sem rede ou com permissão negada | Mesmo dia no fuso local, calendário em cache, avisos precisos por bloco e acesso manual independente da notificação. |
 
-Na implementação, acrescentar o fluxo ao [inventário](android/recursos.md) e ao [roteiro de comparação](android/paridade.md). Registrar antes e depois da web em telefone e janela ampla, nos dois temas, com Literata, fonte ampliada, teclado, notas e modo offline. A liturgia no Android ainda não foi implementada. Esta proposta não altera interfaces.
+O fluxo web I07 está no [inventário](android/recursos.md) e no [roteiro de comparação](android/paridade.md). A [página](../src/pages/liturgia.astro) usa o [índice cíclico](liturgia/calendario.md) e os [textos offline](leitura-offline.md). A revisão editorial anterior à publicação, os lembretes e a comparação seguem em aberto. A liturgia no Android ainda não foi implementada.

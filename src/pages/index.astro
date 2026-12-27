@@ -53,6 +53,13 @@ const homeDataJson = JSON.stringify({ bookTitleMap, editionNameMap });
   <header class="home-header">
     <h1>Bíblia Traduzida</h1>
     <p class="home-subtitle">Tradução do Padre Antônio Pereira de Figueiredo</p>
+    <a class="home-liturgy" href="/liturgia/">
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" aria-hidden="true">
+        <rect x="3" y="5" width="18" height="16" rx="3" />
+        <path d="M7 3v4m10-4v4M3 10h18m-9 3v5m-2-3h4" />
+      </svg>
+      Liturgia de hoje
+    </a>
   </header>
 
   <main class="home-main">
@@ -65,7 +72,7 @@ const homeDataJson = JSON.stringify({ bookTitleMap, editionNameMap });
     </div>
 
     <section class="home-books">
-      <div class="testament-tabs" role="tablist" aria-label="Testamentos" hidden>
+      <div class="testament-tabs segmented-nav" role="tablist" aria-label="Testamentos" hidden>
         {Array.from(booksByTestament.keys()).map((name, i) => (
           <button type="button" role="tab" id={`tab-${i}`} aria-controls={`testament-${i}`}>{name}</button>
         ))}
@@ -167,6 +174,16 @@ const homeDataJson = JSON.stringify({ bookTitleMap, editionNameMap });
   .home-header { text-align: center; padding: 8px 16px 28px; border-bottom: 1px solid var(--rule); margin-bottom: 28px; }
   .home-header h1 { margin-top: 4px; font-size: 2.1rem; font-weight: 600; color: var(--accent); letter-spacing: .14em; text-transform: uppercase; line-height: 1.15; }
   .home-subtitle { color: var(--ink-soft); font-size: 17px; font-style: italic; margin-top: 6px; }
+  .home-liturgy {
+    display: inline-flex; align-items: center; justify-content: center; gap: 9px;
+    min-height: 48px; margin-top: 18px; padding: 6px 18px;
+    border: 1px solid var(--rule-strong); border-radius: 10px;
+    background: var(--accent-soft); font-size: 1rem; font-weight: 600; text-decoration: none;
+  }
+  .home-liturgy:hover { border-color: var(--accent); }
+  @media (min-width: 64em) {
+    .home-liturgy { position: absolute; top: 20px; left: 16px; margin: 0; }
+  }
 
   /* Edições disponíveis */
   .home-editions { padding: 0 16px; margin-bottom: 28px; }
@@ -203,24 +220,7 @@ const homeDataJson = JSON.stringify({ bookTitleMap, editionNameMap });
   .testament-tabs:not([hidden]) {
     display: grid;
     grid-template-columns: repeat(2, 1fr);
-    padding: 4px;
-    border: 1px solid var(--rule);
-    background: var(--accent-soft);
-    border-radius: 12px;
     margin-bottom: 20px;
-  }
-  .testament-tabs button {
-    font: 600 clamp(13px, 3.7vw, 16px)/1.3 var(--font-text);
-    min-height: 44px;
-    border: none;
-    border-radius: 8px;
-    background: transparent;
-    color: var(--ink-soft);
-    cursor: pointer;
-  }
-  .testament-tabs button[aria-selected="true"] {
-    background: var(--accent);
-    color: var(--paper);
   }
   .home-testament[role="tabpanel"] { margin-bottom: 0; }
   .home-testament[role="tabpanel"] > h2 { display: none; }

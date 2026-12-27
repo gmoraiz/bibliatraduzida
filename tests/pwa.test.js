@@ -126,6 +126,32 @@ test('migra o cache antigo e deixa fac-símiles e fotos fora do acervo offline',
   }
 });
 
+test('liturgia offline abre o índice e o capítulo já consultado mesmo sem baixar o livro', async t => {
+  const { publish } = site(t);
+  const book = '/edicoes/figueiredo/genesis/index.json';
+  const text = '/edicoes/figueiredo/genesis/1.json';
+  const files = {
+    '/liturgia/index.html': 'hoje', '/liturgia/indice.json': '{}',
+    '/leitura/index.html': '"OFFLINE_DATA"',
+    '/edicoes/index.json': JSON.stringify([{ id: 'figueiredo', livros: [book.slice(1)] }]),
+    [book]: JSON.stringify({ id: 'genesis', capitulos: [1] }),
+    [text]: JSON.stringify({ num: 1, versiculos: [] }),
+  };
+  let online = true;
+  const read = await publish('liturgia', path => {
+    if (!online) throw new Error('offline');
+    return new Response(files[path]);
+  }, files);
+  for (const path of ['/edicoes/index.json', book, text]) await read(path);
+  online = false;
+  for (const path of ['/liturgia/', '/liturgia/index.html', '/liturgia']) {
+    assert.equal(await (await read(path)).text(), 'hoje');
+  }
+  assert.equal(await (await read('/liturgia/indice.json')).text(), '{}');
+  assert.equal((await (await read(text)).json()).num, 1);
+  assert.equal((await (await read(chapter + '?v=1')).json()).chapterData.num, 1);
+});
+
 test('o download preserva a última revisão completa e substitui apenas o livro alterado', async t => {
   const { caches, publish, bytes } = site(t);
   const file = '/edicoes/figueiredo/genesis/1.json';
