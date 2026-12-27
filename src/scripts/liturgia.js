@@ -1,6 +1,7 @@
 import { consultarData } from '../../scripts/liturgia/lecionario.mjs';
 import { CANONICAL_BOOK_CATALOG } from '../data/catalog.js';
-import { capitulosDoBloco, dataLocal, lerBloco, prepararCapitulo, urlCapitulo } from '../utils/liturgia.js';
+import { capitulosDoBloco, dataLocal, dataValida, lerBloco, prepararCapitulo, urlCapitulo } from '../utils/liturgia.js';
+import { criarCalendario } from './calendario-liturgia.js';
 
 const livros = new Map(CANONICAL_BOOK_CATALOG.map(l => [l.id, l.tituloIndice]));
 const porId = id => document.getElementById(id);
@@ -12,6 +13,64 @@ const estado = porId('estado');
 // As leituras continuam no mesmo documento. O destaque acompanha a seção
 // que alcança a barra, inclusive ao usar Voltar ou rolar sem tocar nos links.
 let alturaBarra = 0;
+let origemRolagem = 0;
+let animacao = 0;
+
+function cancelarRolagem() {
+  if (!animacao) return;
+  cancelAnimationFrame(animacao);
+  animacao = 0;
+  origemRolagem = window.scrollY;
+}
+for (const evento of ['wheel', 'pointerdown', 'touchstart', 'keydown', 'popstate']) {
+  window.addEventListener(evento, cancelarRolagem, { passive: true });
+}
+
+function irParaLeitura(secao) {
+  cancelarRolagem();
+  atalhos.classList.remove('recolhida');
+  secao.focus({ preventScroll: true });
+  const inicio = window.scrollY;
+  const limite = document.documentElement.scrollHeight - innerHeight;
+  const destino = Math.max(0, Math.min(limite, inicio + secao.getBoundingClientRect().top - alturaBarra));
+  const distancia = destino - inicio;
+  if (matchMedia('(prefers-reduced-motion: reduce)').matches || Math.abs(distancia) < 2) {
+    window.scrollTo(0, destino);
+    origemRolagem = window.scrollY;
+    return;
+  }
+  const duracao = Math.min(650, 280 + Math.abs(distancia) * .12);
+  const partida = performance.now();
+  function mover(agora) {
+    const t = Math.max(0, Math.min(1, (agora - partida) / duracao));
+    window.scrollTo(0, inicio + distancia * (1 - Math.cos(Math.PI * t)) / 2);
+    if (t < 1) animacao = requestAnimationFrame(mover);
+    else cancelarRolagem();
+  }
+  animacao = requestAnimationFrame(mover);
+}
+
+function acompanharRolagem() {
+  if (!alturaBarra || animacao) return marcarLeitura();
+  const y = Math.max(0, Math.min(window.scrollY, document.documentElement.scrollHeight - innerHeight));
+  if (leituras.getBoundingClientRect().top > alturaBarra || y < origemRolagem - 5) {
+    atalhos.classList.remove('recolhida');
+    origemRolagem = y;
+  } else if (y > origemRolagem + 12) {
+    atalhos.classList.add('recolhida');
+    origemRolagem = y;
+  }
+  marcarLeitura();
+}
+atalhos.addEventListener('click', event => {
+  const link = event.target.closest('a');
+  if (!link || event.button || event.ctrlKey || event.metaKey || event.shiftKey || event.altKey) return;
+  event.preventDefault();
+  if (location.hash !== link.hash) history.pushState(null, '', link.hash);
+  irParaLeitura(porId(link.hash.slice(1)));
+});
+atalhos.addEventListener('focusin', () => atalhos.classList.remove('recolhida'));
+window.addEventListener('hashchange', () => atalhos.classList.remove('recolhida'));
 function marcarLeitura() {
   if (!atalhos.classList.contains('segmented-nav')) return;
   const secoes = Array.from(leituras.children);
@@ -27,21 +86,35 @@ function medirBarra() {
   const estilo = getComputedStyle(atalhos);
   alturaBarra = estilo.position === 'sticky' ? atalhos.offsetHeight + parseFloat(estilo.top) : 0;
   document.documentElement.style.scrollPaddingTop = alturaBarra + 'px';
+  if (!alturaBarra) atalhos.classList.remove('recolhida');
   marcarLeitura();
 }
 new ResizeObserver(medirBarra).observe(atalhos);
 window.addEventListener('resize', medirBarra);
-window.addEventListener('scroll', marcarLeitura, { passive: true });
+window.addEventListener('scroll', acompanharRolagem, { passive: true });
 
-const agora = new Date();
-const data = dataLocal(agora);
-const dataExtenso = agora.toLocaleDateString('pt-BR', { dateStyle: 'full' });
-porId('data-local').dateTime = data;
-porId('data-local').textContent = dataExtenso;
+let indice;
+let data;
+let parametroData;
+const atualizarCalendario = criarCalendario(nova => {
+  if (!nova || nova === data) return;
+  const url = new URL(location.href);
+  if (nova === dataLocal()) url.searchParams.delete('data');
+  else url.searchParams.set('data', nova);
+  url.hash = '';
+  history.pushState(null, '', url);
+  abrirDia();
+});
 
 function conferirData() {
-  porId('novo-dia').hidden = dataLocal() === data;
+  const outra = dataLocal() !== data;
+  const explicita = new URLSearchParams(location.search).has('data');
+  porId('novo-dia').hidden = !outra || explicita;
+  porId('voltar-hoje').hidden = !outra || !explicita;
 }
+window.addEventListener('popstate', () => {
+  if (new URLSearchParams(location.search).get('data') !== parametroData) abrirDia();
+});
 window.addEventListener('pageshow', conferirData);
 document.addEventListener('visibilitychange', conferirData);
 setInterval(conferirData, 60000);
@@ -161,11 +234,13 @@ async function preencher(corpo, bloco, nome, varios) {
 }
 
 function exibir(dia) {
+  cancelarRolagem();
   const blocos = dia.formularios[missa.value || 'dia'];
   const nomes = blocos.map(b => tituloLeitura(b, dia));
   const longas = blocos.length > 5;
   leituras.replaceChildren();
   atalhos.replaceChildren();
+  atalhos.classList.remove('recolhida');
   atalhos.classList.toggle('segmented-nav', !longas);
   const lista = longas ? elemento('details') : atalhos;
   if (longas) {
@@ -203,9 +278,13 @@ function exibir(dia) {
   medirBarra();
   estado.textContent = 'Carregando leituras…';
   Promise.all(tarefas).then(() => {
-    if (blocos !== dia.formularios[missa.value || 'dia']) return;
+    if (dia.data !== data || blocos !== dia.formularios[missa.value || 'dia']) return;
     estado.textContent = '';
-    if (location.hash.startsWith('#leitura-')) porId(location.hash.slice(1))?.scrollIntoView();
+    if (location.hash.startsWith('#leitura-')) {
+      cancelarRolagem();
+      porId(location.hash.slice(1))?.scrollIntoView({ behavior: 'instant' });
+      origemRolagem = window.scrollY;
+    }
   });
 }
 
@@ -219,9 +298,8 @@ async function iniciar() {
       setTimeout(resolve, 3000);
     });
   }
-  let dia;
   try {
-    dia = consultarData(data, await json('/liturgia/indice.json'));
+    indice = await json('/liturgia/indice.json');
   } catch {
     estado.textContent = navigator.onLine ? 'Não foi possível consultar o calendário desta data. ' :
       'O calendário não está disponível neste aparelho. Conecte-se à internet. ';
@@ -230,8 +308,43 @@ async function iniciar() {
     estado.append(repetir);
     return;
   }
+  abrirDia();
+}
+
+function abrirDia() {
+  parametroData = new URLSearchParams(location.search).get('data');
+  const pedido = parametroData ?? dataLocal();
+  const valida = dataValida(pedido);
+  data = valida ? pedido : dataLocal();
+  const avisos = porId('avisos');
+  avisos.replaceChildren();
+  missa.hidden = true;
+  missa.replaceChildren();
+  missa.onchange = null;
+  conferirData();
+  if (!valida && indice) {
+    avisos.append(elemento('p', 'Data inválida. Exibindo as leituras de hoje.', 'lit-aviso'));
+    parametroData = null;
+    history.replaceState(null, '', location.pathname);
+  }
+  if (!indice) {
+    atualizarCalendario(data);
+    return;
+  }
+  let dia;
+  try {
+    dia = consultarData(data, indice);
+  } catch {
+    atualizarCalendario(data);
+    porId('celebracao').textContent = '';
+    leituras.replaceChildren();
+    atalhos.replaceChildren();
+    atalhos.classList.remove('segmented-nav');
+    estado.textContent = 'As leituras desta data não estão disponíveis. Escolha outro dia.';
+    return;
+  }
   const ciclo = dia.ciclo || dia.anoDominical;
-  porId('data-local').textContent += ' · Ano\u00a0' + ciclo;
+  atualizarCalendario(data, ciclo);
   const quinta = dia.chave === 'quaresma.6.4';
   // O ano já acompanha a data e a missa da Quinta-feira Santa fica no seletor.
   porId('celebracao').textContent = quinta ? 'Quinta-feira Santa' : dia.titulo.replace(/ — Ano [ABC]$/, '');
@@ -250,11 +363,12 @@ async function iniciar() {
     missa.value = 'dia';
     missa.hidden = false;
     missa.onchange = () => {
-      history.replaceState(null, '', location.pathname);
+      history.replaceState(null, '', location.pathname + location.search);
       exibir(dia);
     };
   }
   exibir(dia);
 }
 
+abrirDia();
 iniciar();

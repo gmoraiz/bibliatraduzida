@@ -21,8 +21,63 @@
   font-size: 1rem;
   color: var(--ink-soft);
 }
-.liturgia time { display: block; margin-top: 14px; text-wrap: balance; }
-.liturgia time::first-letter { text-transform: uppercase; }
+.lit-data, .lit-cal-topo, .lit-mes {
+  display: flex; align-items: center; justify-content: space-between;
+}
+.lit-data { max-width: 23rem; margin: 10px auto 0; }
+.lit-data svg { fill: none; stroke: currentColor; stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; flex: none; }
+.lit-data .icon-btn, #calendario .icon-btn { height: 48px; width: 48px; color: var(--accent); }
+.lit-data button:disabled, #calendario button:disabled { opacity: .35; cursor: default; }
+#escolher-dia, #dias button, #ir-hoje {
+  background: transparent; border: 0; border-radius: 8px; font: inherit;
+  color: var(--accent); cursor: pointer; min-height: 48px;
+}
+#escolher-dia {
+  display: inline-flex; align-items: center; justify-content: center;
+  gap: 8px; padding: 4px 6px; line-height: 1.35; font-weight: 600;
+}
+#escolher-dia time { color: inherit; text-wrap: balance; }
+.lit-ciclo { font-size: .94rem; color: var(--ink-soft); }
+#ciclo { display: inline-block; }
+#ciclo::first-letter { text-transform: uppercase; }
+#voltar-hoje { margin-inline-start: .75em; }
+#calendario {
+  container-type: inline-size;
+  margin: auto; width: min(25rem, calc(100% - 16px)); max-width: none;
+  padding: 8px clamp(6px, 3vw, 18px) 12px; background: var(--paper);
+  color: var(--ink); border: 1px solid var(--rule-strong); border-radius: 16px;
+}
+#calendario::backdrop { background: rgb(0 0 0 / .4); }
+body:has(#calendario[open]) { overflow: hidden; }
+.lit-cal-topo { padding-left: 8px; }
+.lit-mes { gap: 4px; margin: 6px 0 12px; }
+.lit-mes .icon-btn { font-size: 1.5rem; font-family: inherit; }
+#calendario :is(input,select) {
+  font: 600 1rem var(--font-text); min-width: 0; padding: 4px;
+  margin: 0; min-height: 44px; border: 1px solid var(--rule-strong);
+  background: var(--surface); border-radius: 8px; color: var(--ink);
+}
+#mes { flex: 1; }
+#ano { width: 5.25em; text-align: center; }
+#dias[inert] { opacity: .45; }
+@media (max-width: 360px) {
+  #calendario .lit-mes button { width: 36px; }
+  #ano { width: 4.6em; }
+}
+.lit-semana, #dias { display: grid; grid-template-columns: repeat(7,minmax(0,1fr)); }
+.lit-semana { font-size: min(.8rem, 6cqi); color: var(--muted); margin-bottom: 6px; }
+#dias button { font-size: min(1rem, 10cqi); color: var(--ink); font-variant-numeric: lining-nums; padding: 0; }
+@container (max-width: 17rem) {
+  .lit-mes { display: grid; grid-template-columns: auto 1fr auto; }
+  #mes, #ano { grid-column: 2; width: 100%; }
+  #mes-anterior, #mes-seguinte { grid-row: 1 / 3; }
+  #mes-seguinte { grid-column: 3; }
+  #calendario :is(input,select) { font-size: min(1rem, 8cqi); }
+}
+#dias [aria-current] { text-decoration: underline; text-underline-offset: .25em; }
+#ir-hoje { font-size: 1rem; font-weight: 600; margin-top: 8px; width: 100%; }
+#escolher-dia:hover, #dias button:hover, #ir-hoje:hover { background: var(--accent-soft); }
+#dias button[aria-pressed="true"] { background: var(--accent); color: var(--paper); }
 .liturgia h2 { font-size: clamp(1.5rem, 4vw, 2rem); line-height: 1.28; text-wrap: balance; margin: 8px 0; }
 .liturgia header p, .lit-refrao { font-style: italic; text-wrap: balance; }
 .liturgia select, .lit-aviso button, .liturgia #estado button {
@@ -44,6 +99,10 @@
 }
 @media (min-height: 30rem) {
   .liturgia .segmented-nav { position: sticky; top: 6px; z-index: 10; }
+  .liturgia .segmented-nav.recolhida:not(:focus-within) { transform: translateY(calc(-100% - 14px)); }
+}
+@media (prefers-reduced-motion: no-preference) {
+  .liturgia .segmented-nav { transition: transform .22s ease; }
 }
 .liturgia .segmented-nav > a {
   display: flex;
@@ -67,6 +126,9 @@
 .liturgia nav details a { display: flex; justify-content: flex-start; border-top: 1px solid var(--rule); }
 .liturgia nav a:not([aria-current]):hover, .lit-capitulo:hover, .lit-barra > a:hover { text-decoration: underline; }
 .liturgia section { padding: 28px 0 18px; }
+/* O destino da âncora recebe foco para continuar a navegação pelo teclado. */
+#leituras section[tabindex="-1"]:focus { outline: none; }
+#leituras section:focus-visible > h3 { text-decoration: underline; text-underline-offset: .3em; }
 .liturgia section + section, .liturgia footer { border-top: 1px solid var(--rule); }
 .liturgia h4 { font-weight: 600; margin: 1em 0 .5em; }
 .lit-referencia { font-size: 1.25rem; line-height: 1.4; font-weight: 600; margin-top: 4px; }

@@ -3,7 +3,7 @@ import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
 import { GET } from '../src/pages/liturgia/indice.json.js';
 import { consultarData } from '../scripts/liturgia/lecionario.mjs';
-import { capitulosDoBloco, dataLocal, lerBloco, prepararCapitulo } from '../src/utils/liturgia.js';
+import { capitulosDoBloco, dataLocal, dataValida, deslocarData, lerBloco, prepararCapitulo } from '../src/utils/liturgia.js';
 
 const indice = await (await GET()).json();
 const dia = data => consultarData(data, indice).formularios.dia;
@@ -16,6 +16,26 @@ test('o dia civil vem do relógio local e o índice do site não contém transcr
   assert.equal(Object.keys(indice.celebracoes).length, 758);
   assert.doesNotMatch(JSON.stringify(indice), /"texto":/);
   assert.equal(consultarData('2050-06-26', indice).conferenciaBrasilPendente, true);
+});
+
+test('calendário aceita datas civis reais e rejeita dias inexistentes e parâmetros incompletos', () => {
+  for (const data of ['1583-01-01', '2028-02-29', '9999-12-31']) {
+    assert.equal(dataValida(data), true);
+    assert.ok(dia(data).length);
+  }
+  for (const data of ['', 'hoje', '1582-12-31', '2026-02-29', '2026-04-31', '2027-13-01', '10000-01-01']) {
+    assert.equal(dataValida(data), false);
+  }
+});
+
+test('setas atravessam a virada do ano e fevereiro sem ultrapassar o calendário', () => {
+  assert.equal(deslocarData('2026-12-31', 1), '2027-01-01');
+  assert.equal(deslocarData('2027-01-01', -1), '2026-12-31');
+  assert.equal(deslocarData('2027-03-01', -1), '2027-02-28');
+  assert.equal(deslocarData('2028-03-01', -1), '2028-02-29');
+  assert.equal(deslocarData('2028-02-29', 1), '2028-03-01');
+  assert.equal(deslocarData('1583-01-01', -1), null);
+  assert.equal(deslocarData('9999-12-31', 1), null);
 });
 
 test('Sagrada Família preserva salto, limite, estrofes e notas dos trechos selecionados', async () => {

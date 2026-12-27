@@ -5,6 +5,21 @@ export function dataLocal(agora = new Date()) {
   return [agora.getFullYear(), dois(agora.getMonth() + 1), dois(agora.getDate())].join('-');
 }
 
+// O fuso já foi aplicado ao escolher o dia local. A partir daqui trabalhamos
+// com datas civis, sem perder um dia em mudanças de fuso ou horário de verão.
+export function dataValida(data) {
+  if (!/^\d{4}-\d{2}-\d{2}$/.test(data) || data < '1583-01-01') return false;
+  const dia = new Date(data);
+  return Number.isFinite(dia.getTime()) && dia.toISOString().startsWith(data);
+}
+
+export function deslocarData(data, dias) {
+  const dia = new Date(data);
+  dia.setUTCDate(dia.getUTCDate() + dias);
+  return dia.getUTCFullYear() >= 1583 && dia.getUTCFullYear() <= 9999
+    ? dia.toISOString().slice(0, 10) : null;
+}
+
 export function capitulosDoBloco(bloco) {
   const capitulos = new Map();
   for (const { capitulo, versiculo } of bloco.versiculos) {
