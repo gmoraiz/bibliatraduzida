@@ -1,6 +1,6 @@
 ---
 import Base from './Base.astro';
-import Downloads from '../components/Downloads.astro';
+import ReaderTopbar from '../components/ReaderTopbar.astro';
 import Breadcrumbs from '../components/Breadcrumbs.astro';
 import { getChapterAssets, renderChapterHtml, renderChapterSummary, renderChapterTitleNote } from '../utils/render.js';
 import { CANONICAL_BOOK_CATALOG } from '../data/catalog.js';
@@ -69,7 +69,7 @@ const pageDataJson = JSON.stringify({
 <div id="page-layout">
 <div id="content-wrapper" class="chapter-page">
 
-<header id="topbar" class="chapter-topbar">
+<ReaderTopbar>
   <details id="edition-picker" class="tool-menu edition-picker">
     <summary title="Trocar de edição">
       <span class="edition-caption">Edição</span>
@@ -84,10 +84,7 @@ const pageDataJson = JSON.stringify({
       ))}
     </div>
   </details>
-  <a href="/" class="icon-btn home-link" aria-label="Página inicial" title="Página inicial"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 10.5 12 3l9 7.5"/><path d="M5.5 9.5V21h13V9.5"/><path d="M9.5 21v-7h5v7"/></svg></a>
-  <Downloads />
-  <button id="theme-toggle-btn" class="icon-btn" type="button" onclick="toggleDarkMode()" aria-pressed="false" aria-label="Alternar modo noturno" title="Ativar modo noturno"></button>
-</header>
+</ReaderTopbar>
 
 <nav id="nav" class="chapter-nav" aria-label="Navegação do capítulo">
   <button type="button" class="book-switch" onclick="openBooks()" aria-haspopup="dialog" title="Escolher outro livro">
@@ -97,7 +94,7 @@ const pageDataJson = JSON.stringify({
   <div class="chapter-heading">
     <details id="chapter-picker" class="tool-menu chapter-picker">
       <summary title="Escolher outro capítulo">
-        <h1>Capítulo <span id="nav-ch-num">{capitulo}</span></h1>
+        <h1 class="reading-title">Capítulo <span id="nav-ch-num">{capitulo}</span></h1>
         <svg class="chev" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="6 9 12 15 18 9"/></svg>
       </summary>
       <div class="chapter-links" id="chapter-links">

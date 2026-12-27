@@ -502,7 +502,7 @@ body:has(#downloads[open]) { overflow: hidden; }
 body:has(#main-area.compare) .chapter-heading > .fnref { display: none; }
 .chapter-picker > summary { padding: 2px 4px; color: var(--ink); }
 .chapter-picker > summary .chev { width: 16px; height: 16px; color: var(--accent); }
-.chapter-picker h1 {
+.reading-title {
   font-size: 34px;
   font-weight: 400;
   line-height: 1.2;
@@ -747,7 +747,7 @@ body:has(#main-area.compare) .nav-summary { display: none; }
 
 @media (max-width: 600px) {
   .chapter-nav { padding-top: 22px; }
-  .chapter-picker h1 { font-size: 30px; }
+  .reading-title { font-size: 30px; }
   .heading-rule { margin: 14px auto 12px; }
   .nav-summary .summary { font-size: 15px; }
   /* Na comparação do celular só os versículos são comparados */

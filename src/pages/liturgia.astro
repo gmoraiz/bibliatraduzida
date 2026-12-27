@@ -1,24 +1,28 @@
 ---
 import Base from '../layouts/Base.astro';
-import Downloads from '../components/Downloads.astro';
+import ReaderTopbar from '../components/ReaderTopbar.astro';
+import editions from '../../edicoes/index.json';
 import { ANO_MINIMO, ANO_MAXIMO } from '../../scripts/liturgia/calendario.mjs';
 import '../styles/liturgia.css';
+
+const edition = editions.find(e => e.id === 'figueiredo')!;
 ---
 <Base title="Liturgia diária | Bíblia Traduzida"
-  description="Leituras bíblicas do dia em Pe. Figueiredo (1950), segundo o calendário litúrgico do Brasil."
+  description={`Leituras bíblicas do dia em ${edition.edicao}, segundo o calendário litúrgico do Brasil.`}
   canonical="https://bibliatraduzida.com/liturgia/" themeFab={false}>
-  <main class="liturgia" id="inicio">
-    <div class="lit-barra">
-      <a href="/">‹ Início</a>
-      <Downloads />
-      <button id="theme-toggle-btn" class="icon-btn" type="button" onclick="toggleDarkMode()"
-        aria-pressed="false" aria-label="Alternar modo noturno" title="Ativar modo noturno"></button>
-    </div>
+  <div id="inicio" class="chapter-page lit-topo">
+    <ReaderTopbar>
+      <div class="lit-edicao">
+        <h1 class="edition-caption">Liturgia diária<span id="ciclo"></span></h1>
+        <span class="edition-current"><span class="visually-hidden">Edição </span>{edition.edicao}</span>
+      </div>
+    </ReaderTopbar>
+  </div>
+  <main class="liturgia">
     <div role="status">
       <a id="novo-dia" href="/liturgia/" hidden>A data mudou. Ver as leituras de hoje →</a>
     </div>
     <header>
-      <h1><span>Liturgia diária<span id="ciclo"></span></span></h1>
       <div class="lit-data">
         <button id="dia-anterior" class="icon-btn" type="button" aria-label="Dia anterior">
           <svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="m15 5-7 7 7 7"/></svg>
@@ -33,7 +37,6 @@ import '../styles/liturgia.css';
           <svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="m9 5 7 7-7 7"/></svg>
         </button>
       </div>
-      <div id="dia-semana"></div>
       <dialog id="calendario" aria-labelledby="titulo-calendario">
         <div class="lit-cal-topo">
           <strong id="titulo-calendario">Escolher data</strong>
@@ -51,14 +54,22 @@ import '../styles/liturgia.css';
         <div id="dias" role="group" aria-label="Dias do mês"></div>
         <button type="button" id="ir-hoje">Hoje</button>
       </dialog>
-      <div id="celebracoes">
-        <h2 id="celebracao"></h2>
-        <div id="opcoes-celebracao" hidden></div>
-      </div>
+      <h2 id="celebracao" class="reading-title"></h2>
       <p id="memoria" hidden></p>
-      <select id="missa" aria-label="Missa" hidden></select>
-      <p>Leituras bíblicas em Pe. Figueiredo (1950)</p>
+      <div class="lit-escolhas">
+        <button id="outras-celebracoes" type="button" aria-haspopup="dialog" aria-controls="escolha-liturgia" hidden>Outras celebrações</button>
+        <button id="missa" type="button" aria-haspopup="dialog" aria-controls="escolha-liturgia" hidden></button>
+      </div>
     </header>
+    <dialog id="escolha-liturgia" aria-labelledby="titulo-escolha">
+      <div class="lit-painel">
+        <div class="lit-cal-topo">
+          <strong id="titulo-escolha"></strong>
+          <button id="fechar-escolha" type="button" class="icon-btn" aria-label="Fechar">✕</button>
+        </div>
+        <div id="opcoes-liturgia"></div>
+      </div>
+    </dialog>
     <noscript>Ative o JavaScript para consultar a liturgia pela data do seu aparelho.</noscript>
     <div id="avisos"></div>
     <nav id="atalhos" aria-label="Ir para a leitura"></nav>

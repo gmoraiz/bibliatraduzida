@@ -40,6 +40,17 @@ test('setas atravessam a virada do ano e fevereiro sem ultrapassar o calendário
   assert.equal(deslocarData('9999-12-31', 1), null);
 });
 
+test('a solenidade de São Pedro e São Paulo oferece duas missas e a segunda-feira seguinte tem uma', () => {
+  const domingo = consultarData('2026-06-28', indice);
+  assert.equal(domingo.opcoes, undefined);
+  assert.deepEqual(Object.keys(domingo.formularios), ['vigilia', 'dia']);
+  assert.equal(domingo.formularios.vigilia[0].referencia, 'At 3,1-10');
+  assert.equal(domingo.formularios.dia[0].referencia, 'At 12,1-11');
+  const segunda = consultarData('2026-06-29', indice);
+  assert.equal(segunda.opcoes, undefined);
+  assert.deepEqual(Object.keys(segunda.formularios), ['dia']);
+});
+
 test('Sagrada Família preserva salto, limite, estrofes e notas dos trechos selecionados', async () => {
   const [primeira, salmo] = dia('2026-12-27');
   const linhas = await lerBloco(primeira, carregar);
