@@ -1,0 +1,251 @@
+[
+  {
+    "livro": "salmos",
+    "capitulo": 23,
+    "versiculo": 1,
+    "parte": "corpo",
+    "de": "Do Senhor é a terra",
+    "fontes": [
+      "https://diocesedeuberlandia.org.br/liturgia/2027-01-28/"
+    ],
+    "motivo": "A oração começa após a inscrição e sua chamada de nota. Página 72."
+  },
+  {
+    "livro": "salmos",
+    "capitulo": 23,
+    "versiculo": 4,
+    "parte": "ab",
+    "ate": "em vão a sua alma,",
+    "fontes": [
+      "https://diocesedeuberlandia.org.br/liturgia/2027-01-28/"
+    ],
+    "motivo": "A estrofe termina antes da cláusula sobre juramento. Páginas 72–73."
+  },
+  {
+    "livro": "salmos",
+    "capitulo": 24,
+    "versiculo": 4,
+    "parte": "ab",
+    "de": "Mostra-me, Senhor, os teus caminhos",
+    "datas": [
+      "2027-01-24"
+    ],
+    "fontes": [
+      "https://diocesedeuberlandia.org.br/liturgia/2027-01-24/"
+    ],
+    "motivo": "As duas súplicas iniciam a estrofe. A oração anterior no mesmo número impresso pertence ao fim do verso precedente na liturgia. Página 74."
+  },
+  {
+    "livro": "salmos",
+    "capitulo": 24,
+    "versiculo": 4,
+    "parte": "bc",
+    "de": "Mostra-me, Senhor, os teus caminhos",
+    "datas": [
+      "2026-03-10",
+      "2026-12-14",
+      "2027-02-14",
+      "2027-03-02",
+      "2027-11-28",
+      "2027-12-13"
+    ],
+    "fontes": [
+      "https://diocesedeuberlandia.org.br/liturgia/2026-03-10/",
+      "https://diocesedeuberlandia.org.br/liturgia/2027-02-14/",
+      "https://diocesedeuberlandia.org.br/liturgia/2027-03-02/",
+      "https://diocesedeuberlandia.org.br/liturgia/2027-11-28/",
+      "https://nsraperpetuosocorro.com.br/liturgia?date=2026-12-14",
+      "https://nsraperpetuosocorro.com.br/liturgia?date=2027-12-13"
+    ],
+    "motivo": "A estrofe começa nas súplicas sobre os caminhos e as veredas. A numeração das partes difere da de 24 de janeiro. Página 74."
+  },
+  {
+    "livro": "salmos",
+    "capitulo": 24,
+    "versiculo": 5,
+    "parte": "ab",
+    "ate": "Porque tu és o Deus meu salvador,",
+    "datas": [
+      "2026-03-10",
+      "2026-12-14",
+      "2027-01-24",
+      "2027-02-14",
+      "2027-03-02",
+      "2027-11-28",
+      "2027-12-13"
+    ],
+    "fontes": [
+      "https://diocesedeuberlandia.org.br/liturgia/2026-03-10/",
+      "https://diocesedeuberlandia.org.br/liturgia/2027-01-24/",
+      "https://diocesedeuberlandia.org.br/liturgia/2027-02-14/",
+      "https://diocesedeuberlandia.org.br/liturgia/2027-03-02/",
+      "https://diocesedeuberlandia.org.br/liturgia/2027-11-28/",
+      "https://nsraperpetuosocorro.com.br/liturgia?date=2026-12-14",
+      "https://nsraperpetuosocorro.com.br/liturgia?date=2027-12-13"
+    ],
+    "motivo": "A estrofe inclui a invocação ao Deus salvador e termina antes da espera de todo o dia. Página 74."
+  },
+  {
+    "livro": "salmos",
+    "capitulo": 24,
+    "versiculo": 7,
+    "parte": "bc",
+    "de": "Mas lembra-te de mim segundo a tua misericórdia",
+    "datas": [
+      "2026-03-10",
+      "2026-12-14",
+      "2027-01-24",
+      "2027-02-14",
+      "2027-03-02",
+      "2027-12-13"
+    ],
+    "fontes": [
+      "https://diocesedeuberlandia.org.br/liturgia/2026-03-10/",
+      "https://diocesedeuberlandia.org.br/liturgia/2027-01-24/",
+      "https://diocesedeuberlandia.org.br/liturgia/2027-02-14/",
+      "https://diocesedeuberlandia.org.br/liturgia/2027-03-02/",
+      "https://nsraperpetuosocorro.com.br/liturgia?date=2026-12-14",
+      "https://nsraperpetuosocorro.com.br/liturgia?date=2027-12-13"
+    ],
+    "motivo": "A estrofe omite a súplica sobre os pecados da juventude e conserva a lembrança segundo a misericórdia. Página 74."
+  },
+  {
+    "livro": "salmos",
+    "capitulo": 26,
+    "versiculo": 1,
+    "parte": "corpo",
+    "de": "O Senhor é a minha luz",
+    "fontes": [
+      "https://diocesedeuberlandia.org.br/liturgia/2027-02-05/",
+      "https://diocesedeuberlandia.org.br/liturgia/2027-03-22/",
+      "https://diocesedeuberlandia.org.br/liturgia/2027-04-09/"
+    ],
+    "motivo": "A oração começa após a inscrição. Página 78."
+  },
+  {
+    "livro": "salmos",
+    "capitulo": 50,
+    "versiculo": 6,
+    "parte": "a",
+    "ate": "o mal diante dos teus olhos:",
+    "fontes": [
+      "https://diocesedeuberlandia.org.br/liturgia/2027-02-10/",
+      "https://diocesedeuberlandia.org.br/liturgia/2027-08-03/"
+    ],
+    "motivo": "A confissão da culpa termina antes da justificação do juízo. Página 147."
+  },
+  {
+    "livro": "salmos",
+    "capitulo": 50,
+    "versiculo": 6,
+    "parte": "bc",
+    "de": "Para que sejas justificado",
+    "fontes": [
+      "https://diocesedeuberlandia.org.br/liturgia/2027-08-03/"
+    ],
+    "motivo": "A estrofe seguinte retoma a justificação do juízo, após a confissão. Página 147."
+  },
+  {
+    "livro": "salmos",
+    "capitulo": 50,
+    "versiculo": 21,
+    "parte": "ab",
+    "ate": "oferendas, e holocaustos:",
+    "fontes": [
+      "https://diocesedeuberlandia.org.br/liturgia/2027-03-06/"
+    ],
+    "motivo": "A seleção termina antes da oferta dos bezerros. Página 150."
+  },
+  {
+    "livro": "salmos",
+    "capitulo": 103,
+    "versiculo": 1,
+    "parte": "corpo",
+    "de": "Bendiz, ó alma minha, ao Senhor:",
+    "fontes": [
+      "https://diocesedeuberlandia.org.br/liturgia/2027-02-08/"
+    ],
+    "motivo": "A bênção começa após a inscrição. Página 276."
+  },
+  {
+    "livro": "salmos",
+    "capitulo": 103,
+    "versiculo": 1,
+    "parte": "ab",
+    "de": "Bendiz, ó alma minha, ao Senhor:",
+    "ate": "te tens engrandecido poderosamente.",
+    "fontes": [
+      "https://diocesedeuberlandia.org.br/liturgia/2027-05-16/"
+    ],
+    "motivo": "A primeira estrofe reúne a bênção e o louvor da grandeza divina, sem a inscrição nem a frase sobre vestes. Página 276."
+  },
+  {
+    "livro": "salmos",
+    "capitulo": 103,
+    "versiculo": 2,
+    "parte": "a",
+    "ate": "Coberto de lume como de vestidura:",
+    "fontes": [
+      "https://diocesedeuberlandia.org.br/liturgia/2027-02-08/",
+      "https://diocesedeuberlandia.org.br/liturgia/2027-05-16/"
+    ],
+    "motivo": "O primeiro membro termina antes da referência ao céu. Páginas 276–277."
+  },
+  {
+    "livro": "salmos",
+    "capitulo": 103,
+    "versiculo": 24,
+    "parte": "a",
+    "ate": "as tuas obras, Senhor!",
+    "fontes": [
+      "https://diocesedeuberlandia.org.br/liturgia/2027-05-16/"
+    ],
+    "motivo": "O primeiro membro louva as obras. A seleção ac salta o trecho sobre a sabedoria. Página 279."
+  },
+  {
+    "livro": "salmos",
+    "capitulo": 103,
+    "versiculo": 24,
+    "parte": "c",
+    "de": "cheia está a terra",
+    "fontes": [
+      "https://diocesedeuberlandia.org.br/liturgia/2027-05-16/"
+    ],
+    "motivo": "O último membro retoma a terra e conserva a chamada de nota no fim do verso. Página 279."
+  },
+  {
+    "livro": "salmos",
+    "capitulo": 103,
+    "versiculo": 29,
+    "parte": "bc",
+    "de": "Tirar-lhe-ás o espírito",
+    "fontes": [
+      "https://diocesedeuberlandia.org.br/liturgia/2027-05-16/"
+    ],
+    "motivo": "O trecho começa na retirada do espírito e termina no retorno ao pó. Página 280."
+  },
+  {
+    "livro": "salmos",
+    "capitulo": 103,
+    "versiculo": 35,
+    "parte": "c",
+    "de": "Bendiz, ó alma minha, ao Senhor.",
+    "fontes": [
+      "https://diocesedeuberlandia.org.br/liturgia/2027-02-08/",
+      "https://diocesedeuberlandia.org.br/liturgia/2027-05-16/"
+    ],
+    "motivo": "A estrofe toma somente a bênção do fim do verso. Página 280."
+  },
+  {
+    "livro": "salmos",
+    "capitulo": 117,
+    "versiculo": 27,
+    "parte": "a",
+    "ate": "nos manifestou a sua luz.",
+    "fontes": [
+      "https://diocesedeuberlandia.org.br/liturgia/2027-04-02/",
+      "https://diocesedeuberlandia.org.br/liturgia/2027-12-02/"
+    ],
+    "motivo": "A primeira parte termina antes da ordem sobre a festa. Páginas 314–315."
+  }
+]

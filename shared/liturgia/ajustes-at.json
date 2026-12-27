@@ -1,0 +1,215 @@
+[
+  {
+    "origem": "2 Samuel 18:9-10, 14b, 24-25a, 30-19:3",
+    "referenciaBR": "2Sm 18,9-10.14b.24-25a.30-19,3",
+    "livro": "2-samuel",
+    "destino": "2Sm 18,9-10.14b.24-25a.30-19,2",
+    "cortes": [
+      {
+        "capitulo": 18,
+        "versiculo": 14,
+        "parte": "b",
+        "de": "Tomou pois na mão três lanças,",
+        "ate": "o coração de Absalão:"
+      },
+      {
+        "capitulo": 18,
+        "versiculo": 25,
+        "parte": "a",
+        "ate": "traz alguma boa nova."
+      }
+    ],
+    "estado": "conferido",
+    "motivo": "A ação de Joab e a resposta do rei à sentinela delimitam os dois cortes. O pranto de Davi, em 19,1 na leitura, começa em 18,33 na edição de 1950. A vitória convertida em luto encerra 19,2. Ver cap. 18, p. 3 e cap. 18, p. 4 no PDF de 1950.",
+    "fontes": [
+      "https://diocesedeuberlandia.org.br/liturgia/2026-02-03/"
+    ]
+  },
+  {
+    "origem": "Deut 8:2-3, 14b-16a",
+    "referenciaBR": "Dt 8,2-3.14b-16a",
+    "livro": "deuteronomio",
+    "destino": "Dt 8,2-3.12a.14b-16a",
+    "trechos": [
+      {"de":[8,2],"ate":[8,3],"grupo":1},
+      {"de":[8,12,"a"],"ate":[8,12,"a"],"grupo":2},
+      {"de":[8,14,"b"],"ate":[8,16,"a"],"grupo":2}
+    ],
+    "cortes": [
+      {"capitulo":8,"versiculo":12,"parte":"a","ate":"Não suceda que"},
+      {"capitulo":8,"versiculo":14,"parte":"b","de":"te não lembres do Senhor teu Deus"}
+    ],
+    "estado": "ampliado",
+    "motivo": "Incluir a negação de 8,12 antes de 14b e sinalizar o salto. Em 1950, isolar 14b inverteria a exortação a não esquecer o Senhor. Ampliação proposta para revisão editorial.",
+    "fontes": [
+      "https://diocesedeuberlandia.org.br/liturgia/2026-06-04/"
+    ]
+  },
+  {
+    "origem": "Hosea 2:16, 17c-18, 21-22",
+    "referenciaBR": "Os 2,16.17b-18.21-22",
+    "livro": "oseias",
+    "destino": "Os 2,14.15b-16.19-20",
+    "cortes": [
+      {
+        "capitulo": 2,
+        "versiculo": 15,
+        "parte": "b",
+        "de": "E ali cantará ela cânticos,"
+      }
+    ],
+    "estado": "conferido",
+    "motivo": "A ida ao deserto e a resposta da juventude estão em 2,14 e na segunda parte de 2,15. Os nomes do esposo aparecem em 2,16. As promessas de casamento e fidelidade estão em 2,19-20. Ver cap. 2, p. 3 no PDF de 1950.",
+    "fontes": [
+      "https://diocesedeuberlandia.org.br/liturgia/2026-07-06/"
+    ]
+  },
+  {
+    "origem": "Micah 5:1-4a",
+    "referenciaBR": "Mq 5,1-4a",
+    "livro": "miqueias",
+    "destino": "Mq 5,2-5a",
+    "cortes": [
+      {
+        "capitulo": 5,
+        "versiculo": 5,
+        "parte": "a",
+        "ate": "E êle será a paz:"
+      }
+    ],
+    "estado": "conferido",
+    "motivo": "O anúncio a Belém começa em 5,2 na edição de 1950. A declaração de paz abre 5,5 e antecede a menção aos assírios. Ver cap. 5, p. 2 no PDF de 1950.",
+    "fontes": [
+      "https://diocesedeuberlandia.org.br/liturgia/2026-09-08/"
+    ]
+  },
+  {
+    "origem": "Num 21:4b-9",
+    "referenciaBR": "Nm 21,4b-9",
+    "livro": "numeros",
+    "destino": "Nm 21,4-9",
+    "cortes": [],
+    "estado": "conferido",
+    "motivo": "Apesar de 4b na referência, o texto proclamado inclui a partida do monte Hor, o desvio em torno de Edom e a impaciência do povo. O conjunto ocupa o v. 4 inteiro na edição de 1950.",
+    "fontes": [
+      "https://diocesedeuberlandia.org.br/liturgia/2026-09-14/",
+      "https://liturgia.cancaonova.com/pb/liturgia/exaltacao-da-santa-cruz-festa-quinta-feira/"
+    ]
+  },
+  {
+    "origem": "Isa 63:16b-17, 19b; 64:2-7",
+    "referenciaBR": "Is 63,16b-17.19b;64,2b-7",
+    "livro": "isaias",
+    "destino": "Is 63,16b-17;64,1.3b-8",
+    "cortes": [
+      {
+        "capitulo": 63,
+        "versiculo": 16,
+        "parte": "b",
+        "de": "Tu, Senhor, és nosso pai,"
+      },
+      {
+        "capitulo": 64,
+        "versiculo": 3,
+        "parte": "b",
+        "de": "Tu desceste, e os montes"
+      }
+    ],
+    "estado": "conferido",
+    "motivo": "A invocação em 63,16 começa depois de Abraão e Israel. A súplica para que os céus se abram (63,19b) está em 64,1 na edição de 1950. A descida (64,2b) aparece em 64,3b e a imagem do barro encerra 64,8. Ver cap. 63, p. 5 e cap. 64, p. 2 no PDF de 1950.",
+    "fontes": [
+      "https://diocesedeuberlandia.org.br/liturgia/2026-11-29/"
+    ]
+  },
+  {
+    "origem": "Tobit 3:1-11a, 16-17a",
+    "referenciaBR": "Tb 3,1-11a.16-17a",
+    "lacunas": [{"origem":"3,11a","contexto1950":"3,10-13","problema":"As circunstâncias da oração de Sara diferem."}],
+    "correspondenciasParciais": [{"origem":"3,16-17a","contexto1950":"3,24-25","tema":"Envio de Rafael"}],
+    "livro": "tobias",
+    "destino": null,
+    "cortes": [],
+    "estado": "pendente",
+    "motivo": "O envio de Rafael corresponde a 3,24-25 na edição de 1950. Já a oração de Sara à janela (3,11a) difere do relato do jejum por três dias e da bênção em 3,10-13. Usar diretamente 3,16-17 traria outra parte da oração.",
+    "fontes": [
+      "https://diocesedeuberlandia.org.br/liturgia/2027-06-02/"
+    ]
+  },
+  {
+    "origem": "Tobit 6:10-11; 7:1bcde, 9-17; 8:4-9a",
+    "referenciaBR": "Tb 6,10-11; 7,1.9-17; 8,4-9a",
+    "lacunas": [{"origem":"8,9a","contexto1950":"8,9-11","problema":"Falta a transição entre a oração dos esposos e a abertura da sepultura."}],
+    "livro": "tobias",
+    "destino": null,
+    "cortes": [],
+    "estado": "pendente",
+    "motivo": "Em 1950 a oração dos esposos chega a 8,10. O repouso dos dois (8,9a na leitura) não aparece entre a oração e a cena seguinte, a abertura da sepultura em 8,11. O v. 9 de 1950 ainda contém a oração de Tobias.",
+    "fontes": [
+      "https://diocesedeuberlandia.org.br/liturgia/2027-06-03/"
+    ]
+  },
+  {
+    "origem": "Exod 33:7-11; 34:5b-9, 28",
+    "referenciaBR": "Ex 33,7-11; 34,5b.28",
+    "livro": "exodo",
+    "destino": "Ex 33,7-11;34,5b-9.28",
+    "cortes": [
+      {
+        "capitulo": 34,
+        "versiculo": 5,
+        "parte": "b",
+        "de": "Moisés se pôs na sua presença,"
+      }
+    ],
+    "estado": "conferido",
+    "motivo": "A referência publicada salta de 34,5b para 28, mas o texto da própria leitura inclui 6-9. O trecho começa com a invocação por Moisés e mantém o anúncio da misericórdia, a adoração e a súplica antes dos quarenta dias. Ver cap. 34, p. 2 no PDF de 1950.",
+    "fontes": [
+      "https://diocesedeuberlandia.org.br/liturgia/2027-07-27/",
+      "https://liturgia.cancaonova.com/pb/liturgia/17a-semana-tempo-comum-terca-feira/"
+    ]
+  },
+  {
+    "origem": "Num 11:4b-15",
+    "referenciaBR": "Nm 11,4b-15",
+    "livro": "numeros",
+    "destino": "Nm 11,4-15",
+    "cortes": [],
+    "estado": "ampliado",
+    "motivo": "Na edição de 1950 a lamentação começa com a multidão e a adesão dos filhos de Israel aparece no meio da mesma frase. Conservar o v. 4 inteiro com aviso, pois isolar os filhos de Israel excluiria a lamentação.",
+    "fontes": [
+      "https://diocesedeuberlandia.org.br/liturgia/2027-08-02/"
+    ]
+  },
+  {
+    "origem": "Haggai 2:1-9",
+    "referenciaBR": "Ag 1,15b-2,9",
+    "livro": "ageu",
+    "destino": "Ag 2,1b-10",
+    "cortes": [
+      {
+        "capitulo": 2,
+        "versiculo": 1,
+        "parte": "b",
+        "de": "no ano segundo do reinado de Dario."
+      }
+    ],
+    "estado": "conferido",
+    "motivo": "A data do reinado de Dario está no fim de 2,1 na edição de 1950. A referência ao sétimo mês abre 2,2 e a promessa de paz encerra 2,10. Ver cap. 2, p. 1 no PDF de 1950.",
+    "fontes": [
+      "https://diocesedeuberlandia.org.br/liturgia/2027-09-24/"
+    ]
+  },
+  {
+    "origem": "Zephaniah 3:14-18a",
+    "referenciaBR": "Sf 3,14-18a",
+    "lacunas": [{"origem":"3,18a","contexto1950":"3,17-18","problema":"Não se localizou a menção aos dias de festa."}],
+    "livro": "sofonias",
+    "destino": null,
+    "cortes": [],
+    "estado": "pendente",
+    "motivo": "A alusão aos dias de festa em 3,18a não consta de 3,17-18 na edição de 1950. O v. 17 termina no louvor e o v. 18 começa com a reunião dos que se afastaram da lei. Não incluir esse outro assunto.",
+    "fontes": [
+      "https://diocesedeuberlandia.org.br/liturgia/2027-12-12/"
+    ]
+  }
+]

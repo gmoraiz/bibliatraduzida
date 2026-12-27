@@ -56,7 +56,7 @@ export function buildPwa(output) {
       shell.push(path);
     } else if (path.startsWith('/edicoes/') && path.endsWith('.json')) {
       revisions[path] = revision(read(file));
-    } else if (path === '/leitura/index.html') {
+    } else if (['/leitura/index.html', '/liturgia/index.html', '/liturgia/indice.json'].includes(path)) {
       shell.push(path);
     } else if (path !== '/index.html' && path.endsWith('/index.html')) {
       revisions[path.slice(0, -'index.html'.length)] = revision(read(file));

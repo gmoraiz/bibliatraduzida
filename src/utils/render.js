@@ -80,7 +80,7 @@ export function readingVerses(chapter) {
   const verses = [];
   let headings = [];
   for (const section of [chapter, chapter?.bis].filter(Boolean)) {
-    const offset = verses.at(-1)?.n || 0;
+    const offset = verses[verses.length - 1]?.n || 0;
     const isSecondSection = section === chapter.bis;
     if (isSecondSection && (section.titulo || section.sumario || section.sumarioNota)) headings.push({ section });
     for (const item of section.versiculos || []) {
@@ -105,7 +105,7 @@ function verseMarkup(text = '') {
   return text.replace(/<(Sponsa|Sponsus|Chorus(?: Fratrum| Adolescentularum)?)>/g, '&lt;$1&gt;');
 }
 
-export function renderVerseHtml(item, notes, numbered, prefix, comparison = false) {
+export function renderVerseHtml(item, notes, numbered, prefix, comparison = false, chapterUrl = '') {
   const verseId = `v${item.n}`;
   const name = comparison ? `${verseId}_${prefix}` : verseId;
   const popupBase = `popup_${prefix}_${verseId}_`;
@@ -150,7 +150,10 @@ export function renderVerseHtml(item, notes, numbered, prefix, comparison = fals
     }
     return renderVerseHtml({ ...heading, n: item.n }, notes, numbered, key, comparison) + '<br>';
   }).join('');
-  return `${headings}<span class="vnum"><a href="#${verseId}" name="${name}" onclick="onVerseNumberClick(event,${item.n});return false;">${escapeHtmlAttr(number)}</a></span>${text}${endnotes}${margin}`;
+  const link = chapterUrl
+    ? `href="${escapeHtmlAttr(chapterUrl)}?v=${item.n}" aria-label="Abrir versículo ${escapeHtmlAttr(number)} no capítulo"`
+    : `href="#${verseId}" name="${name}" onclick="onVerseNumberClick(event,${item.n});return false;"`;
+  return `${headings}<span class="vnum"><a ${link}>${escapeHtmlAttr(number)}</a></span>${text}${endnotes}${margin}`;
 }
 
 export function renderChapterHtml(chapter, prefix = 'main') {

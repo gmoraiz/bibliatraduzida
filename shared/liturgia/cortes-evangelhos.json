@@ -1,0 +1,52 @@
+[
+  {
+    "livro": "mateus",
+    "capitulo": 1,
+    "versiculo": 24,
+    "parte": "a",
+    "ate": "lhe havia mandado,",
+    "motivo": "A leitura de São José termina na obediência ao anjo. A oração seguinte sobre receber a esposa fica fora do trecho. Ver página 7 do PDF de Mateus 1.",
+    "fontes": [
+      "https://diocesedeuberlandia.org.br/liturgia/2026-03-19/",
+      "https://diocesedeuberlandia.org.br/liturgia/2027-03-19/"
+    ]
+  },
+  {
+    "livro": "mateus",
+    "capitulo": 5,
+    "versiculo": 12,
+    "parte": "a",
+    "ate": "copioso nos Céus:",
+    "motivo": "Terminar na recompensa nos céus, antes da comparação com os profetas. Manter a comparação nas leituras que indicam o v. 12 inteiro. Ver página 6 do PDF de Mateus 5.",
+    "fontes": [
+      "https://diocesedeuberlandia.org.br/liturgia/2026-02-01/",
+      "https://diocesedeuberlandia.org.br/liturgia/2026-11-01/",
+      "https://diocesedeuberlandia.org.br/liturgia/2027-11-07/"
+    ]
+  },
+  {
+    "livro": "mateus",
+    "capitulo": 20,
+    "versiculo": 16,
+    "parte": "a",
+    "ate": "e primeiros os últimos:",
+    "motivo": "A conclusão da parábola termina com a inversão entre primeiros e últimos. A frase sobre os chamados e os escolhidos e a nota (7) ficam fora do trecho. Ver página 4 do PDF de Mateus 20.",
+    "fontes": [
+      "https://diocesedeuberlandia.org.br/liturgia/2026-08-19/",
+      "https://diocesedeuberlandia.org.br/liturgia/2026-09-20/",
+      "https://diocesedeuberlandia.org.br/liturgia/2027-08-18/"
+    ]
+  },
+  {
+    "livro": "lucas",
+    "capitulo": 4,
+    "versiculo": 22,
+    "parte": "a",
+    "ate": "que saiam da sua boca,",
+    "motivo": "A leitura da sinagoga termina com a admiração pelas palavras de Jesus, antes da pergunta sobre José. Ver página 3 do PDF de Lucas 4.",
+    "fontes": [
+      "https://diocesedeuberlandia.org.br/liturgia/2026-01-08/",
+      "https://diocesedeuberlandia.org.br/liturgia/2027-01-07/"
+    ]
+  }
+]

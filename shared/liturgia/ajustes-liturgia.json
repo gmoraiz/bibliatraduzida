@@ -1,0 +1,354 @@
+[
+  {
+    "referenciaBR": "Eclo 3,3-7.14-17a",
+    "livro": "eclesiastico",
+    "destino": "Eclo 3,3-7.14-17a",
+    "estado": "conferido",
+    "motivo": "A numeração litúrgica corresponde à sequência de 1950, volume VI, pp. 198–199. Cortar após a edificação da casa.",
+    "fontes": [
+      "https://diocesedeuberlandia.org.br/liturgia/2026-12-27/"
+    ]
+  },
+  {
+    "referenciaBR": "Sl 127,1-2.3.4-5",
+    "livro": "salmos",
+    "destino": "Sl 127,1-2.3.4-5",
+    "estado": "conferido",
+    "motivo": "O primeiro verso litúrgico começa depois do título. As três estrofes não incluem o sexto versículo.",
+    "fontes": [
+      "https://diocesedeuberlandia.org.br/liturgia/2026-12-27/"
+    ]
+  },
+  {
+    "referenciaBR": "2Tm 4,6-8.17-18",
+    "livro": "2-timoteo",
+    "destino": "2Tm 4,6-8a.17-18",
+    "cortes": [
+      {
+        "capitulo": 4,
+        "versiculo": 8,
+        "parte": "a",
+        "ate": "amam a sua vinda."
+      }
+    ],
+    "estado": "conferido",
+    "motivo": "O pedido para vir depressa já está no fim de 4,8 em 1950. A liturgia termina o primeiro segmento na vinda de Cristo.",
+    "fontes": [
+      "https://diocesedeuberlandia.org.br/liturgia/2026-06-28/"
+    ]
+  },
+  {
+    "referenciaBR": "2Tm 4,10-17b",
+    "livro": "2-timoteo",
+    "destino": "2Tm 4,9-17b",
+    "cortes": [
+      {
+        "capitulo": 4,
+        "versiculo": 17,
+        "parte": "b",
+        "ate": "a ouvissem todos os gentios,"
+      }
+    ],
+    "estado": "conferido",
+    "motivo": "Demas já aparece no versículo 9 em 1950. Encerrar antes do livramento da boca do leão.",
+    "fontes": [
+      "https://diocesedeuberlandia.org.br/liturgia/2027-10-18/"
+    ]
+  },
+  {
+    "referenciaBR": "At 7,51-8,1a",
+    "livro": "atos-dos-apostolos",
+    "destino": "At 7,51-59",
+    "estado": "conferido",
+    "motivo": "A aprovação da morte de Estêvão por Saulo já faz parte do último versículo do capítulo 7 em 1950.",
+    "fontes": [
+      "https://diocesedeuberlandia.org.br/liturgia/2027-04-13/"
+    ]
+  },
+  {
+    "referenciaBR": "At 8,1b-8",
+    "livro": "atos-dos-apostolos",
+    "destino": "At 8,1-8",
+    "estado": "conferido",
+    "motivo": "A perseguição em Jerusalém inicia 8,1 em 1950. Não repetir o fim do capítulo anterior.",
+    "fontes": [
+      "https://diocesedeuberlandia.org.br/liturgia/2027-04-14/"
+    ]
+  },
+  {
+    "referenciaBR": "At 12,24-13,5a",
+    "livro": "atos-dos-apostolos",
+    "destino": "At 12,24-13,5",
+    "estado": "conferido",
+    "motivo": "A versão publicada inclui o auxílio de João, última oração do versículo 5 em 1950.",
+    "fontes": [
+      "https://diocesedeuberlandia.org.br/liturgia/2027-04-21/"
+    ]
+  },
+  {
+    "referenciaBR": "At 2,1-11b",
+    "livro": "atos-dos-apostolos",
+    "destino": "At 2,1-11",
+    "estado": "conferido",
+    "motivo": "O testemunho das maravilhas de Deus na própria língua encerra o versículo 11 de 1950.",
+    "fontes": [
+      "https://diocesedeuberlandia.org.br/liturgia/2027-05-16/"
+    ]
+  },
+  {
+    "referenciaBR": "1Cor 15,20-27a",
+    "livro": "1-corintios",
+    "destino": "1Cor 15,20-26a",
+    "cortes": [
+      {
+        "capitulo": 15,
+        "versiculo": 26,
+        "parte": "a",
+        "ate": "debaixo dos pés dêle."
+      }
+    ],
+    "estado": "conferido",
+    "motivo": "A sujeição de tudo sob os pés de Cristo está em 15,26 de 1950. Omitir o começo da explicação seguinte.",
+    "fontes": [
+      "https://diocesedeuberlandia.org.br/liturgia/2027-08-15/"
+    ]
+  },
+  {
+    "referenciaBR": "Gn 22,1-2.9a.10-13.15-18",
+    "livro": "genesis",
+    "destino": "Gn 22,1-2.9.10-13.15-18",
+    "estado": "conferido",
+    "motivo": "A colocação sobre a lenha do altar encerra o v. 9 de Figueiredo.",
+    "fontes": [
+      "https://diocesedeuberlandia.org.br/liturgia/2027-02-21/"
+    ]
+  },
+  {
+    "referenciaBR": "Gn 37,3-4.12-13a.17b-28",
+    "livro": "genesis",
+    "destino": "Gn 37,3-4.12-13.17b-28",
+    "cortes": [
+      {
+        "capitulo": 37,
+        "versiculo": 17,
+        "parte": "b",
+        "de": "Partiu pois José atrás"
+      }
+    ],
+    "estado": "conferido",
+    "motivo": "A fala de Israel ocupa todo o 13 em 1950. Retomar na partida de José.",
+    "fontes": [
+      "https://diocesedeuberlandia.org.br/liturgia/2027-02-26/"
+    ]
+  },
+  {
+    "referenciaBR": "Mc 1,21b-28",
+    "livro": "marcos",
+    "destino": "Mc 1,21-28",
+    "estado": "conferido",
+    "motivo": "A indicação de Cafarnaum está no começo de 21 em 1950 e também consta da introdução litúrgica.",
+    "fontes": [
+      "https://diocesedeuberlandia.org.br/liturgia/2027-01-12/"
+    ]
+  },
+  {
+    "referenciaBR": "Mc 12,28b-34",
+    "livro": "marcos",
+    "destino": "Mc 12,28ac-34",
+    "cortes": [
+      {"capitulo":12,"versiculo":28,"parte":"a","ate":"Então se chegou um dos escribas,"},
+      {"capitulo":12,"versiculo":28,"parte":"c","de":"lhe perguntou qual era o primeiro"}
+    ],
+    "estado": "conferido",
+    "motivo": "A aproximação e a pergunta do escriba estão separadas em 1950 por uma oração adicional sobre a discussão. Manter os dois trechos do mesmo versículo com uma omissão sinalizada entre eles.",
+    "fontes": [
+      "https://diocesedeuberlandia.org.br/liturgia/2026-03-13/",
+      "https://diocesedeuberlandia.org.br/liturgia/2027-03-05/",
+      "https://diocesedeuberlandia.org.br/liturgia/2027-06-03/",
+      "https://diocesedeuberlandia.org.br/liturgia/2027-10-31/"
+    ]
+  },
+  {
+    "referenciaBR": "Sl 117(118),2-4.13-15.22-24",
+    "livro": "salmos",
+    "destino": "Sl 117,2-4.13-15.22-24",
+    "estado": "conferido",
+    "motivo": "A estrofe termina nas tendas, antes da destra do Senhor.",
+    "fontes": [
+      "https://diocesedeuberlandia.org.br/liturgia/2026-04-12/"
+    ]
+  },
+  {
+    "referenciaBR": "Sl 138(139),1-3.13-14ab-23-24",
+    "livro": "salmos",
+    "destino": "Sl 138,1b-3.13-14ab.23-24",
+    "cortes": [
+      {
+        "capitulo": 138,
+        "versiculo": 1,
+        "parte": "b",
+        "de": "Senhor, provaste-me,"
+      },
+      {
+        "capitulo": 138,
+        "versiculo": 14,
+        "parte": "ab",
+        "ate": "Maravilhosas são as tuas obras,"
+      }
+    ],
+    "estado": "conferido",
+    "motivo": "O cabeçalho usa hífen depois de 14ab. As estrofes saltam para 23 e 24.",
+    "fontes": [
+      "https://diocesedeuberlandia.org.br/liturgia/2026-09-10/"
+    ]
+  },
+  {
+    "referenciaBR": "Sl 95(96),1.2a.3.4-5.7-8.9-10a.c",
+    "livro": "salmos",
+    "destino": "Sl 95,1b.3.4-5.7-8.9-10a.10c",
+    "trechos": [
+      {
+        "de": [
+          95,
+          1,
+          "b"
+        ],
+        "ate": [
+          95,
+          1,
+          "b"
+        ]
+      },
+      {
+        "de": [
+          95,
+          3
+        ],
+        "ate": [
+          95,
+          3
+        ]
+      },
+      {
+        "de": [
+          95,
+          4
+        ],
+        "ate": [
+          95,
+          5
+        ]
+      },
+      {
+        "de": [
+          95,
+          7
+        ],
+        "ate": [
+          95,
+          8
+        ]
+      },
+      {
+        "de": [
+          95,
+          9
+        ],
+        "ate": [
+          95,
+          10,
+          "a"
+        ],
+        "grupo": 5
+      },
+      {
+        "de": [
+          95,
+          10,
+          "c"
+        ],
+        "ate": [
+          95,
+          10,
+          "c"
+        ],
+        "grupo": 5
+      }
+    ],
+    "cortes": [
+      {
+        "capitulo": 95,
+        "versiculo": 1,
+        "parte": "b",
+        "de": "Cantai ao Senhor um cântico novo:"
+      },
+      {
+        "capitulo": 95,
+        "versiculo": 10,
+        "parte": "a",
+        "ate": "que o Senhor reinou."
+      },
+      {
+        "capitulo": 95,
+        "versiculo": 10,
+        "parte": "c",
+        "de": "Julgará os povos com eqüidade."
+      }
+    ],
+    "estado": "conferido",
+    "motivo": "O canto de toda a terra está no v. 1. As estrofes omitem a parte do v. 10 sobre a estabilidade da terra.",
+    "fontes": [
+      "https://diocesedeuberlandia.org.br/liturgia/2026-10-18/"
+    ]
+  },
+  {
+    "referenciaBR": "Sl 102(103),1-2.3-4.8.",
+    "refrao": "(R. 1a)",
+    "livro": "salmos",
+    "destino": "Sl 102,1b-2.3-4.8 e 10",
+    "cortes": [
+      {
+        "capitulo": 102,
+        "versiculo": 1,
+        "parte": "b",
+        "de": "Bendiz, ó alma minha,"
+      }
+    ],
+    "estado": "conferido",
+    "motivo": "Cabeçalho truncado após o 8. A terceira estrofe também contém o versículo 10.",
+    "fontes": [
+      "https://diocesedeuberlandia.org.br/liturgia/2026-12-09/",
+      "https://nsraperpetuosocorro.com.br/liturgia?date=2026-12-09"
+    ]
+  },
+  {
+    "referenciaBR": "1Cor 4,6b-15",
+    "livro": "1-corintios",
+    "destino": "1Cor 4,6-15",
+    "estado": "conferido",
+    "motivo": "A leitura inclui a aplicação do exemplo a Paulo e Apolo, já no início do 6.",
+    "fontes": [
+      "https://diocesedeuberlandia.org.br/liturgia/2026-09-05/"
+    ]
+  },
+  {
+    "referenciaBR": "Jo 15,26-16,4a",
+    "livro": "joao",
+    "destino": "Jo 15,26-16,4",
+    "estado": "conferido",
+    "motivo": "A lembrança das palavras de Jesus encerra 16,4 em 1950.",
+    "fontes": [
+      "https://diocesedeuberlandia.org.br/liturgia/2026-05-11/"
+    ]
+  },
+  {
+    "referenciaBR": "Ap 12,1.5.13a.15-16a",
+    "livro": "apocalipse",
+    "destino": "Ap 12,1.5.13.15-16a",
+    "estado": "conferido",
+    "motivo": "A perseguição ocupa todo o versículo 13 em 1950. A leitura termina com o socorro da terra.",
+    "fontes": [
+      "https://diocesedeuberlandia.org.br/liturgia/2027-10-12/"
+    ]
+  }
+]

@@ -78,6 +78,11 @@ async function readContent(path, revision) {
   } catch {
     if (saved) return saved;
     if (path.endsWith('.json')) return Response.error();
+    // A liturgia já consultou o texto e os índices, mesmo sem abrir o HTML.
+    if (build.packagesUrl && path.startsWith('/figueiredo/')) {
+      const chapter = await downloaded(path, cache);
+      if (chapter) return chapter;
+    }
     return new Response('<!doctype html><html lang="pt-BR"><meta charset="utf-8">' +
       '<meta name="viewport" content="width=device-width, initial-scale=1">' +
       '<title>Leitura offline</title><p>Esta página ainda não foi salva neste aparelho.</p>' +
@@ -116,7 +121,7 @@ async function packageList(index) {
   return Response.json(list);
 }
 
-async function downloaded(path) {
+async function downloaded(path, visits) {
   if (path.startsWith('/edicoes/') && path.endsWith('.json')) {
     const [text] = await readFiles([path]);
     if (text) return new Response(text, { headers: { 'Content-Type': 'application/json' } });
@@ -126,7 +131,12 @@ async function downloaded(path) {
   if (!match) return;
   const [, edition, book, number] = match;
   const dir = `/edicoes/${edition}/${book}/`;
-  const [text, index, catalog] = await readFiles([dir + number + '.json', dir + 'index.json', '/edicoes/index.json']);
+  const files = [dir + number + '.json', dir + 'index.json', '/edicoes/index.json'];
+  // Um download pausado pode ter apenas o catálogo no IndexedDB.
+  const stored = visits ? await readFiles(files).catch(() => []) : await readFiles(files);
+  const [text, index, catalog] = visits
+    ? await Promise.all(files.map(async (file, i) => stored[i] || (await visits.match(file))?.text()))
+    : stored;
   if (!text || !index || !catalog) return;
   const chapters = {};
   for (const pack of await getPackages()) {
@@ -143,6 +153,7 @@ async function downloaded(path) {
 
 async function serve(request, path) {
   if (path.endsWith('/index.html')) path = path.slice(0, -'index.html'.length);
+  if (path === '/liturgia/' || path === '/liturgia') path = '/liturgia/index.html';
   if (build.shell.includes(path)) {
     return await (await appCache()).match(path) || fetch(request);
   }

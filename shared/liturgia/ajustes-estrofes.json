@@ -1,0 +1,236 @@
+[
+  {
+    "referenciaBR": "Sl 89(90),2.3-4.10.14.16 (R. 1)",
+    "livro": "salmos",
+    "destino": "Sl 89,2.3-4.10.14.16",
+    "cortes": [],
+    "estado": "conferido",
+    "motivo": "O início trata da eternidade de Deus. O v. 4 termina na vigília noturna. A referência à duração da vida ocupa todo o v. 10. Os pedidos de misericórdia e pelas obras de Deus estão em 14 e 16.",
+    "fontes": [
+      "https://diocesedeuberlandia.org.br/liturgia/2026-06-02/"
+    ]
+  },
+  {
+    "referenciaBR": "Sl 89(90),3-4.5-6.12-13.14 e 17 (R.1)",
+    "livro": "salmos",
+    "destino": "Sl 89,3-4.5-6.12-13.14 e 17",
+    "cortes": [],
+    "estado": "conferido",
+    "motivo": "A imagem da vigília fecha o primeiro par. A passagem dos anos e a erva ocupam o segundo. Os pedidos por sabedoria e misericórdia terminam na bênção das obras em 17, sem incluir 15 e 16.",
+    "fontes": [
+      "https://diocesedeuberlandia.org.br/liturgia/2026-09-24/",
+      "https://diocesedeuberlandia.org.br/liturgia/2026-09-26/"
+    ]
+  },
+  {
+    "referenciaBR": "Sl 89(90),3-4.12-13.14 e 17 (R. 14)",
+    "livro": "salmos",
+    "destino": "Sl 89,3-4.12-13.14 e 17",
+    "cortes": [],
+    "estado": "conferido",
+    "motivo": "A vigília da noite encerra 4. A súplica por sabedoria recomeça em 12. O pedido sobre o trabalho das mãos em 17 completa a estrofe de 14.",
+    "fontes": [
+      "https://diocesedeuberlandia.org.br/liturgia/2027-08-26/"
+    ]
+  },
+  {
+    "referenciaBR": "Sl 89(90),12-13.14-15.16-17 (R. cf. 14)",
+    "livro": "salmos",
+    "destino": "Sl 89,12-13.14-15.16-17",
+    "cortes": [],
+    "estado": "conferido",
+    "motivo": "A súplica por sabedoria e o pedido de retorno abrem a primeira estrofe. A misericórdia e a alegria ocupam a segunda. A obra dos servos e a das suas mãos encerram a terceira.",
+    "fontes": [
+      "https://diocesedeuberlandia.org.br/liturgia/2027-10-10/"
+    ]
+  },
+  {
+    "referenciaBR": "Sl 94(95),1-2.3-5.6-7 (R. 1Cor 16,22b e Ap 22,20c)",
+    "livro": "salmos",
+    "destino": "Sl 94,1-2.3-5.6-7",
+    "cortes": [],
+    "estado": "conferido",
+    "motivo": "A referência termina na imagem das ovelhas sob o cuidado do pastor. A exortação a ouvir sua voz começa no v. 8 da edição de 1950 e fica fora deste formulário.",
+    "fontes": [
+      "https://diocesedeuberlandia.org.br/liturgia/2026-11-28/"
+    ]
+  },
+  {
+    "referenciaBR": "Sl 114(115),1-2.3-4.5-6.8-9 (R. 9)",
+    "livro": "salmos",
+    "destino": "Sl 114,1-2.3-4.5-6.8-9",
+    "cortes": [],
+    "estado": "conferido",
+    "motivo": "Apesar do número entre parênteses, a oração ouvida, os laços da morte e o caminhar na terra dos vivos identificam o arquivo 114 de 1950. O v. 7 sobre o repouso da alma fica fora do recorte.",
+    "fontes": [
+      "https://diocesedeuberlandia.org.br/liturgia/2027-07-01/",
+      "https://diocesedeuberlandia.org.br/liturgia/2027-09-12/"
+    ]
+  },
+  {
+    "referenciaBR": "Sl 129(130),1-2.3-4.5-6.7-8 (R. 3)",
+    "livro": "salmos",
+    "destino": "Sl 129,1b-2.3-4ab.4c-6a.6b-8",
+    "cortes": [
+      {"capitulo": 129, "versiculo": 1, "parte": "b", "de": "Desde o mais profundo clamei a ti, Senhor:"},
+      {"capitulo": 129, "versiculo": 4, "parte": "ab", "ate": "a minha confiança. <sup data-nota=\"fn129_4\">(3)</sup>"},
+      {"capitulo": 129, "versiculo": 4, "parte": "c", "de": "A minha alma está confiada na sua palavra:"},
+      {"capitulo": 129, "versiculo": 6, "parte": "a", "ate": "Desde a vigília da manhã até à noite:"},
+      {"capitulo": 129, "versiculo": 6, "parte": "b", "de": "Espere Israel no Senhor."}
+    ],
+    "estado": "conferido",
+    "motivo": "O clamor começa após a epígrafe. O v. 4 reúne a confiança após o perdão e a espera da palavra. O v. 6 contém a vigília e já introduz o apelo a Israel. A imagem da vigília ocorre uma única vez em 1950.",
+    "fontes": [
+      "https://diocesedeuberlandia.org.br/liturgia/2026-02-27/",
+      "https://diocesedeuberlandia.org.br/liturgia/2027-02-19/"
+    ]
+  },
+  {
+    "referenciaBR": "Sl 129(130),1-2.3-4ab.5-6.7-8 (R. cf. 7)",
+    "livro": "salmos",
+    "destino": "Sl 129,1b-2.3-4ab.4c-6a.6b-8",
+    "cortes": [
+      {"capitulo": 129, "versiculo": 1, "parte": "b", "de": "Desde o mais profundo clamei a ti, Senhor:"},
+      {"capitulo": 129, "versiculo": 4, "parte": "ab", "ate": "a minha confiança. <sup data-nota=\"fn129_4\">(3)</sup>"},
+      {"capitulo": 129, "versiculo": 4, "parte": "c", "de": "A minha alma está confiada na sua palavra:"},
+      {"capitulo": 129, "versiculo": 6, "parte": "a", "ate": "Desde a vigília da manhã até à noite:"},
+      {"capitulo": 129, "versiculo": 6, "parte": "b", "de": "Espere Israel no Senhor."}
+    ],
+    "estado": "conferido",
+    "motivo": "A segunda estrofe termina na confiança, conservando a chamada (3). A espera da palavra abre a terceira ainda no v. 4. A vigília em 6a precede o apelo a Israel em 6b, sem repetir o texto.",
+    "fontes": [
+      "https://diocesedeuberlandia.org.br/liturgia/2026-03-22/"
+    ]
+  },
+  {
+    "referenciaBR": "Sl 129(130),1-2.3-4ab.4c-6.7-8 (R. 7)",
+    "livro": "salmos",
+    "destino": "Sl 129,1b-2.3-4ab.4c-6a.6b-8",
+    "cortes": [
+      {"capitulo": 129, "versiculo": 1, "parte": "b", "de": "Desde o mais profundo clamei a ti, Senhor:"},
+      {"capitulo": 129, "versiculo": 4, "parte": "ab", "ate": "a minha confiança. <sup data-nota=\"fn129_4\">(3)</sup>"},
+      {"capitulo": 129, "versiculo": 4, "parte": "c", "de": "A minha alma está confiada na sua palavra:"},
+      {"capitulo": 129, "versiculo": 6, "parte": "a", "ate": "Desde a vigília da manhã até à noite:"},
+      {"capitulo": 129, "versiculo": 6, "parte": "b", "de": "Espere Israel no Senhor."}
+    ],
+    "estado": "conferido",
+    "motivo": "O corte após a chamada (3) separa a confiança e a espera da palavra no v. 4. O apelo a Israel em 6b introduz a última estrofe. A imagem da vigília aparece uma só vez em 1950.",
+    "fontes": [
+      "https://diocesedeuberlandia.org.br/liturgia/2027-06-06/"
+    ]
+  },
+  {
+    "referenciaBR": "Sl 129(130),1-2.3-4ab.7-8 (R. 3)",
+    "livro": "salmos",
+    "destino": "Sl 129,1b-2.3-4ab.6b-8",
+    "cortes": [
+      {"capitulo": 129, "versiculo": 1, "parte": "b", "de": "Desde o mais profundo clamei a ti, Senhor:"},
+      {"capitulo": 129, "versiculo": 4, "parte": "ab", "ate": "a minha confiança. <sup data-nota=\"fn129_4\">(3)</sup>"},
+      {"capitulo": 129, "versiculo": 6, "parte": "b", "de": "Espere Israel no Senhor."}
+    ],
+    "estado": "conferido",
+    "motivo": "O clamor inicial vem após a inscrição. A segunda estrofe termina na confiança, antes da espera da palavra. A última recomeça no apelo a Israel no fim de 6, sem interpolar a espera e a vigília da estrofe omitida.",
+    "fontes": [
+      "https://diocesedeuberlandia.org.br/liturgia/2027-10-05/"
+    ]
+  },
+  {
+    "referenciaBR": "Sl 129(130),1-2.3-4.5-6 (R. 7)",
+    "livro": "salmos",
+    "destino": "Sl 129,1b-2.3-4ab.4c-6a",
+    "cortes": [
+      {"capitulo": 129, "versiculo": 1, "parte": "b", "de": "Desde o mais profundo clamei a ti, Senhor:"},
+      {"capitulo": 129, "versiculo": 4, "parte": "ab", "ate": "a minha confiança. <sup data-nota=\"fn129_4\">(3)</sup>"},
+      {"capitulo": 129, "versiculo": 4, "parte": "c", "de": "A minha alma está confiada na sua palavra:"},
+      {"capitulo": 129, "versiculo": 6, "parte": "a", "ate": "Desde a vigília da manhã até à noite:"}
+    ],
+    "estado": "conferido",
+    "motivo": "A terceira estrofe começa na espera da palavra no fim de 4. Termina na vigília em 6a. O apelo a Israel em 6b pertence à estrofe seguinte, omitida neste dia.",
+    "fontes": [
+      "https://diocesedeuberlandia.org.br/liturgia/2027-10-14/"
+    ]
+  },
+  {
+    "referenciaBR": "Sl 145(146),1-2.3-4.5-6 (R. 5a)",
+    "livro": "salmos",
+    "destino": "Sl 145,2ab.2c-4.5-6",
+    "cortes": [
+      {"capitulo": 145, "versiculo": 2, "parte": "ab", "ate": "por quanto tempo eu viver."},
+      {"capitulo": 145, "versiculo": 2, "parte": "c", "de": "Não queirais confiar nos príncipes:"}
+    ],
+    "estado": "conferido",
+    "motivo": "O v. 1 de 1950 é uma inscrição. O louvor da alma e a promessa de cantar estão juntos em 2. A advertência sobre os príncipes abre a segunda estrofe no fim do mesmo verso. A criação do mar encerra a última.",
+    "fontes": [
+      "https://diocesedeuberlandia.org.br/liturgia/2026-07-30/"
+    ]
+  },
+  {
+    "referenciaBR": "Sl 145(146),2.5-6.7.8-9a (R. 2a)",
+    "livro": "salmos",
+    "destino": "Sl 145,2b.5-7a.7b.8-9a",
+    "cortes": [
+      {"capitulo": 145, "versiculo": 2, "parte": "b", "de": "eu louvarei ao Senhor, durante a minha vida:", "ate": "por quanto tempo eu viver."},
+      {"capitulo": 145, "versiculo": 7, "parte": "a", "ate": "O que guarda verdade para sempre,"},
+      {"capitulo": 145, "versiculo": 7, "parte": "b", "de": "faz justiça aos que sofrem injúria:"},
+      {"capitulo": 145, "versiculo": 9, "parte": "a", "ate": "O Senhor guarda os peregrinos,"}
+    ],
+    "estado": "conferido",
+    "motivo": "O louvor durante a vida começa no meio de 2 e termina antes dos príncipes. A fidelidade em 7a conclui a estrofe sobre a criação. Após a justiça e a libertação, o recorte termina na proteção dos peregrinos.",
+    "fontes": [
+      "https://diocesedeuberlandia.org.br/liturgia/2027-06-15/"
+    ]
+  },
+  {
+    "referenciaBR": "Sl 145(146),5-6.7.8-9a.9bc-10 (R. 2a)",
+    "livro": "salmos",
+    "destino": "Sl 145,5-6.7b.8-9a.9bc-10",
+    "cortes": [
+      {"capitulo": 145, "versiculo": 7, "parte": "b", "de": "faz justiça aos que sofrem injúria:"},
+      {"capitulo": 145, "versiculo": 9, "parte": "a", "ate": "O Senhor guarda os peregrinos,"},
+      {"capitulo": 145, "versiculo": 9, "parte": "bc", "de": "amparará ao órfão, e a viúva:"}
+    ],
+    "estado": "conferido",
+    "motivo": "A primeira estrofe vai até a criação do mar. A segunda começa na justiça aos oprimidos. O v. 9 muda de estrofe após a proteção dos peregrinos e antes do amparo ao órfão e à viúva.",
+    "fontes": [
+      "https://diocesedeuberlandia.org.br/liturgia/2027-08-20/"
+    ]
+  },
+  {
+    "referenciaBR": "Sl 145(146),7.8-9a.9bc-10 (R. Mt 5,3)",
+    "livro": "salmos",
+    "destino": "Sl 145,7.8-9a.9bc-10",
+    "cortes": [
+      {"capitulo": 145, "versiculo": 9, "parte": "a", "ate": "O Senhor guarda os peregrinos,"},
+      {"capitulo": 145, "versiculo": 9, "parte": "bc", "de": "amparará ao órfão, e a viúva:"}
+    ],
+    "estado": "conferido",
+    "motivo": "Neste dia a leitura inclui a fidelidade no início de 7, antes da justiça aos oprimidos. No v. 9 a proteção dos peregrinos fecha a segunda estrofe.",
+    "fontes": [
+      "https://diocesedeuberlandia.org.br/liturgia/2026-02-01/",
+      "https://diocese-sjc.org.br/wp-content/uploads/2026/01/1o-de-fevereiro-de-2026-4o-Domingo-do-Tempo-Comum.pdf#page=1"
+    ],
+    "datas": [
+      "2026-02-01"
+    ]
+  },
+  {
+    "referenciaBR": "Sl 145(146),7.8-9a.9bc-10 (R. 5a)",
+    "livro": "salmos",
+    "destino": "Sl 145,7b.8-9a.9bc-10",
+    "cortes": [
+      {"capitulo": 145, "versiculo": 7, "parte": "b", "de": "faz justiça aos que sofrem injúria:"},
+      {"capitulo": 145, "versiculo": 9, "parte": "a", "ate": "O Senhor guarda os peregrinos,"},
+      {"capitulo": 145, "versiculo": 9, "parte": "bc", "de": "amparará ao órfão, e a viúva:"}
+    ],
+    "estado": "conferido",
+    "motivo": "Nestes dias o texto começa na justiça aos oprimidos, após a menção à fidelidade no início de 7. O v. 9 se divide entre a proteção dos peregrinos e o auxílio ao órfão e à viúva.",
+    "fontes": [
+      "https://diocesedeuberlandia.org.br/liturgia/2026-11-12/",
+      "https://diocesedeuberlandia.org.br/liturgia/2027-09-05/"
+    ],
+    "datas": [
+      "2026-11-12",
+      "2027-09-05"
+    ]
+  }
+]

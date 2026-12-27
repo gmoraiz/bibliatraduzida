@@ -1,0 +1,301 @@
+[
+  {
+    "referenciaBR": "Sl 88(89),2-3",
+    "livro": "salmos",
+    "destino": "Sl 88,2-3.6-7.16-17",
+    "estado": "conferido",
+    "motivo": "A referência na Diocese termina em 3. O corpo da página inclui a comparação nos céus e o júbilo do povo. A outra publicação explicita os três intervalos.",
+    "fontes": [
+      "https://diocesedeuberlandia.org.br/liturgia/2026-04-25/",
+      "https://nsraperpetuosocorro.com.br/liturgia?date=2026-04-25"
+    ],
+    "datas": [
+      "2026-04-25"
+    ],
+    "refrao": "(R. cf. 2a)"
+  },
+  {
+    "referenciaBR": "Sl 97(98),1.2-3ab.3c",
+    "livro": "salmos",
+    "destino": "Sl 97,1.2-3ab.3cd-4.5-6",
+    "estado": "conferido",
+    "motivo": "A referência na Diocese termina durante o v. 3. A página continua até os instrumentos em 6. A segunda fonte dá todos os intervalos.",
+    "fontes": [
+      "https://diocesedeuberlandia.org.br/liturgia/2026-10-15/",
+      "https://nsraperpetuosocorro.com.br/liturgia?date=2026-10-15"
+    ],
+    "datas": [
+      "2026-10-15"
+    ],
+    "refrao": "(R. 2a)"
+  },
+  {
+    "referenciaBR": "Sl 1,1-2.3.4",
+    "livro": "salmos",
+    "destino": "Sl 1,1-2.3.4 e 6",
+    "estado": "conferido",
+    "motivo": "A última estrofe sobre os caminhos dos justos e dos ímpios termina em 6 e salta o v. 5, apesar de a referência na Diocese terminar em 4.",
+    "fontes": [
+      "https://diocesedeuberlandia.org.br/liturgia/2026-11-16/",
+      "https://nsraperpetuosocorro.com.br/liturgia?date=2026-11-16"
+    ],
+    "datas": [
+      "2026-11-16"
+    ],
+    "refrao": "(R. Ap 2,7b)"
+  },
+  {
+    "referenciaBR": "Sl 149,1-2.3-4.5-6a",
+    "livro": "salmos",
+    "destino": "Sl 149,1-2.3-4.5-6a e 9b",
+    "estado": "conferido",
+    "motivo": "A segunda fonte completa a última estrofe com a glória dos santos. O v. 6 termina no louvor antes das espadas.",
+    "fontes": [
+      "https://diocesedeuberlandia.org.br/liturgia/2026-11-19/",
+      "https://nsraperpetuosocorro.com.br/liturgia?date=2026-11-19"
+    ],
+    "datas": [
+      "2026-11-19"
+    ],
+    "refrao": "(R. Ap 5,10)"
+  },
+  {
+    "referenciaBR": "Sl 80(81),3-4.5-6ab.6c-8a.10-11b",
+    "livro": "salmos",
+    "destino": "Sl 80,3-4.5-6ab.6c-8a.10-11ab",
+    "estado": "parcial",
+    "motivo": "O v. 11 inclui a identificação do Senhor e a libertação do Egito, antes da boca aberta. No v. 6 a menção explícita à saída do Egito não se encontra em 1950.",
+    "fontes": [
+      "https://diocesedeuberlandia.org.br/liturgia/2027-05-30/",
+      "https://nsraperpetuosocorro.com.br/liturgia?date=2027-05-30"
+    ],
+    "lacunas": [
+      {
+        "origem": "6b",
+        "contexto1950": "80,6",
+        "problema": "A saída do Egito consta da nota (3) do v. 6 e do texto do v. 11. Conferido no volume V, pp. 231–232.",
+        "nota1950": "fn80_6",
+        "versiculoRelacionado": [
+          80,
+          11
+        ]
+      }
+    ]
+  },
+  {
+    "referenciaBR": "Sl 148,1-2.11-13a.13c-14",
+    "livro": "salmos",
+    "destino": "Sl 148,1-2.11-12.14 (até o povo)",
+    "trechos": [
+      {
+        "de": [
+          148,
+          1
+        ],
+        "ate": [
+          148,
+          2
+        ],
+        "grupo": 1
+      },
+      {
+        "de": [
+          148,
+          11
+        ],
+        "ate": [
+          148,
+          12
+        ],
+        "grupo": 2
+      },
+      {
+        "de": [
+          148,
+          14,
+          "corpo"
+        ],
+        "ate": [
+          148,
+          14,
+          "corpo"
+        ],
+        "grupo": 3
+      }
+    ],
+    "estado": "conferido",
+    "motivo": "O convite ao louvor de 13a encerra o v. 12 de 1950. O v. 13 contém a frase omitida e 13c abre o v. 14. Parar antes do Aleluia final.",
+    "fontes": [
+      "https://diocesedeuberlandia.org.br/liturgia/2027-08-23/",
+      "https://nsraperpetuosocorro.com.br/liturgia?date=2027-08-23"
+    ],
+    "cortes": [
+      {
+        "capitulo": 148,
+        "versiculo": 14,
+        "parte": "corpo",
+        "ate": "o povo que se lhe aproxima."
+      }
+    ]
+  },
+  {
+    "referenciaBR": "Sl 96(97),1 e 2b.5-6.10.11-12",
+    "livro": "salmos",
+    "destino": "Sl 96,1-2.5-6.10.11-12",
+    "estado": "conferido",
+    "motivo": "Em 2b a estrofe inclui as nuvens e a escuridão, além da justiça e do juízo, e corresponde ao v. 2 inteiro de 1950.",
+    "fontes": [
+      "https://diocesedeuberlandia.org.br/liturgia/2027-08-27/",
+      "https://nsraperpetuosocorro.com.br/liturgia?date=2027-08-27"
+    ]
+  },
+  {
+    "referenciaBR": "Sl 115(116B),12-13.15-16bc.17-18",
+    "livro": "salmos",
+    "destino": "Sl 115,12-13.15-16a e 16c.17-18",
+    "trechos": [
+      {
+        "de": [
+          115,
+          12
+        ],
+        "ate": [
+          115,
+          13
+        ],
+        "grupo": 1
+      },
+      {
+        "de": [
+          115,
+          15
+        ],
+        "ate": [
+          115,
+          16,
+          "a"
+        ],
+        "grupo": 2
+      },
+      {
+        "de": [
+          115,
+          16,
+          "c"
+        ],
+        "ate": [
+          115,
+          16,
+          "c"
+        ],
+        "grupo": 2
+      },
+      {
+        "de": [
+          115,
+          17
+        ],
+        "ate": [
+          115,
+          18
+        ],
+        "grupo": 4
+      }
+    ],
+    "estado": "conferido",
+    "motivo": "Na Ceia do Senhor a estrofe menciona o servo e a ruptura dos laços. Usar a primeira declaração de serviço e omitir a repetição com referência à escrava. Em Corpus Christi de 2027 a menção à mãe é explícita.",
+    "fontes": [
+      "https://diocesedeuberlandia.org.br/liturgia/2026-04-02/",
+      "https://nsraperpetuosocorro.com.br/liturgia?date=2026-04-02",
+      "https://diocesedeuberlandia.org.br/liturgia/2027-03-25/",
+      "https://diocesedeuberlandia.org.br/liturgia/2027-05-27/"
+    ],
+    "cortes": [
+      {
+        "capitulo": 115,
+        "versiculo": 16,
+        "parte": "a",
+        "ate": "porque sou teu servo:"
+      },
+      {
+        "capitulo": 115,
+        "versiculo": 16,
+        "parte": "c",
+        "de": "Rompeste os meus laços:"
+      }
+    ],
+    "datas": [
+      "2026-04-02",
+      "2027-03-25"
+    ]
+  },
+  {
+    "referenciaBR": "Sl 97(98),1. 2-3ab.3c-4",
+    "livro": "salmos",
+    "destino": "Sl 97,1.2-3ab.3cd-4",
+    "estado": "conferido",
+    "motivo": "A referência abrevia 3c-4. A terceira estrofe traz as duas linhas de 3cd e a aclamação da terra.",
+    "fontes": [
+      "https://diocesedeuberlandia.org.br/liturgia/2026-05-26/"
+    ]
+  },
+  {
+    "referenciaBR": "Sl 80(81),3-4.5-6ab.10-11ab",
+    "livro": "salmos",
+    "destino": "Sl 80,3-4.5-6ab.10-11ab",
+    "estado": "parcial",
+    "motivo": "O testemunho de José aparece em 6. A saída do Egito só aparece em 11 no JSON de 1950.",
+    "fontes": [
+      "https://diocesedeuberlandia.org.br/liturgia/2027-07-30/"
+    ],
+    "lacunas": [
+      {
+        "origem": "6b",
+        "contexto1950": "80,6",
+        "problema": "A saída do Egito consta da nota (3) do v. 6 e do texto do v. 11. Conferido no volume V, pp. 231–232.",
+        "nota1950": "fn80_6",
+        "versiculoRelacionado": [
+          80,
+          11
+        ]
+      }
+    ]
+  },
+  {
+    "referenciaBR": "Sl 83(84),3.4.5.10.11",
+    "livro": "salmos",
+    "destino": "Sl 83,3.4.5 e 10.11",
+    "estado": "conferido",
+    "motivo": "Os vv. 5 e 10 aparecem na mesma estrofe apesar do ponto.",
+    "fontes": [
+      "https://diocesedeuberlandia.org.br/liturgia/2026-02-10/",
+      "https://nsraperpetuosocorro.com.br/liturgia?date=2026-02-10"
+    ]
+  },
+  {
+    "referenciaBR": "Sl 117(118),1.8-9.19-21.25-27a",
+    "livro": "salmos",
+    "destino": "Sl 117,1 e 8-9.19-21.25-27a",
+    "estado": "conferido",
+    "motivo": "Os vv. 1 e 8-9 formam a primeira estrofe.",
+    "fontes": [
+      "https://diocesedeuberlandia.org.br/liturgia/2026-12-03/",
+      "https://nsraperpetuosocorro.com.br/liturgia?date=2026-12-03"
+    ]
+  },
+  {
+    "referenciaBR": "1Sm 2,1.4-5.6-7.8abc",
+    "datas": [
+      "2026-01-13"
+    ],
+    "refrao": "(R. 1a)",
+    "livro": "1-samuel",
+    "destino": "1Sm 2,1.4-5.6-7.8abcd",
+    "estado": "conferido",
+    "motivo": "A estrofe inclui a entronização, embora a referência termine em 8abc. O título da página paroquial identifica 8abcd e o refrão.",
+    "fontes": [
+      "https://diocesedeuberlandia.org.br/liturgia/2026-01-13/",
+      "https://nsraperpetuosocorro.com.br/liturgia?date=2026-01-13"
+    ]
+  }
+]

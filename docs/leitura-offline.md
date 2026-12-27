@@ -7,6 +7,15 @@ consultados na comparação. A primeira visita por link direto também é salva
 quando o serviço offline assume o controle. A instalação precisa terminar com
 internet. O modo de desenvolvimento do Astro não registra o serviço.
 
+A instalação inclui `/liturgia/` e seu índice de leituras. Para consultar um
+dia ainda não aberto sem internet, conclua o download dos livros antes de
+desconectar. A liturgia usa Pe. Figueiredo (1950) mesmo com outra edição
+no histórico. Com o serviço ativo, cada consulta salva os capítulos lidos,
+os índices dos livros e o catálogo. Assim, **Abrir capítulo** também funciona
+sem conexão. Se faltar texto, reconecte e toque em **Tentar novamente**.
+Um aviso de revisão indica uma pendência editorial ou um corte incompatível
+com o texto instalado. O acesso à CNBB requer internet.
+
 - `biblia-traduzida-app-<versão>` guarda a página inicial, os ícones, o manifesto,
   o CSS, o JavaScript e o índice de revisões. O build calcula a versão a partir
   dos arquivos publicados.

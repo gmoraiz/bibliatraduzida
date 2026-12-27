@@ -1,0 +1,507 @@
+[
+  {
+    "referenciaBR": "Mc 8,34-9,1",
+    "livro": "marcos",
+    "destino": "Mc 8,34-39",
+    "estado": "conferido",
+    "motivo": "A afirmação sobre a vinda do Reino encerra o capítulo 8 em 1950. Mc 9,1 já narra a Transfiguração. Volume X, p. 234.",
+    "fontes": [
+      "https://nsraperpetuosocorro.com.br/liturgia?date=2028-02-18",
+      "https://nsraperpetuosocorro.com.br/liturgia?date=2025-02-21"
+    ]
+  },
+  {
+    "referenciaBR": "Mc 9,2-10",
+    "livro": "marcos",
+    "destino": "Mc 9,1-9",
+    "estado": "conferido",
+    "motivo": "A Transfiguração começa em 9,1 e a discussão sobre a ressurreição termina em 9,9, antes da pergunta sobre Elias. Volume X, pp. 235–236.",
+    "fontes": [
+      "https://nsraperpetuosocorro.com.br/liturgia?date=2027-02-21",
+      "https://nsraperpetuosocorro.com.br/liturgia?date=2027-08-06"
+    ]
+  },
+  {
+    "referenciaBR": "Mc 9,2-13",
+    "livro": "marcos",
+    "destino": "Mc 9,1-12",
+    "estado": "conferido",
+    "motivo": "A Transfiguração começa em 9,1 e a resposta sobre Elias se encerra em 9,12. Volume X, pp. 235–236.",
+    "fontes": [
+      "https://nsraperpetuosocorro.com.br/liturgia?date=2028-02-19",
+      "https://nsraperpetuosocorro.com.br/liturgia?date=2023-02-18"
+    ]
+  },
+  {
+    "referenciaBR": "Mc 9,14-29",
+    "livro": "marcos",
+    "destino": "Mc 9,13-28a",
+    "cortes": [
+      {
+        "capitulo": 9,
+        "versiculo": 28,
+        "parte": "a",
+        "ate": "senão à força de oração,"
+      }
+    ],
+    "estado": "conferido",
+    "motivo": "A cena da multidão começa em 13. A resposta aos discípulos termina na oração antes da menção do jejum, na p. 238 do volume X.",
+    "fontes": [
+      "https://nsraperpetuosocorro.com.br/liturgia?date=2028-02-21",
+      "https://nsraperpetuosocorro.com.br/liturgia?date=2025-02-24"
+    ]
+  },
+  {
+    "referenciaBR": "Mc 9,30-37",
+    "livro": "marcos",
+    "destino": "Mc 9,29-36",
+    "estado": "conferido",
+    "motivo": "O trecho vai da travessia da Galileia até o acolhimento da criança. A fala de João começa no v. 37. Volume X, p. 238.",
+    "fontes": [
+      "https://nsraperpetuosocorro.com.br/liturgia?date=2024-05-21",
+      "https://nsraperpetuosocorro.com.br/liturgia?date=2027-05-18",
+      "https://nsraperpetuosocorro.com.br/liturgia?date=2027-09-19"
+    ]
+  },
+  {
+    "referenciaBR": "Mc 9,38-40",
+    "livro": "marcos",
+    "destino": "Mc 9,37-39",
+    "estado": "conferido",
+    "motivo": "Começar na fala de João e terminar antes do copo de água. Volume X, pp. 238–239.",
+    "fontes": [
+      "https://nsraperpetuosocorro.com.br/liturgia?date=2024-05-22",
+      "https://nsraperpetuosocorro.com.br/liturgia?date=2027-05-19"
+    ]
+  },
+  {
+    "referenciaBR": "Mc 9,38-43.45.47-48",
+    "livro": "marcos",
+    "destino": "Mc 9,37-42.44.46-47",
+    "estado": "conferido",
+    "motivo": "Começar na fala de João. Em 1950, os vv. 43 e 45 repetem o fim de 47. A leitura brasileira preserva a frase sobre o verme e o fogo apenas após o olho. Volume X, pp. 238–239.",
+    "fontes": [
+      "https://nsraperpetuosocorro.com.br/liturgia?date=2027-09-26"
+    ]
+  },
+  {
+    "referenciaBR": "Jó 38,1.12-21.40,3-5",
+    "livro": "jo",
+    "destino": "Jó 38,1.12-21; 39,33-35",
+    "estado": "conferido",
+    "motivo": "A resposta de Jó sobre a mão na boca ocupa 39,33-35 em 1950. O texto de 40,3-5 é outra fala de Deus. Volume IV, p. 443.",
+    "fontes": [
+      "https://nsraperpetuosocorro.com.br/liturgia?date=2024-10-04"
+    ]
+  },
+  {
+    "referenciaBR": "Sl 11(12),2-3.4-5.7-8a (R. 8a)",
+    "livro": "salmos",
+    "destino": "Sl 11,2-3.4-5.7-8",
+    "estado": "conferido",
+    "motivo": "O pedido de proteção contra esta geração até o fim ocupa todo o v. 8. Volume V, p. 41.",
+    "fontes": [
+      "https://nsraperpetuosocorro.com.br/liturgia?date=2028-02-19"
+    ]
+  },
+  {
+    "referenciaBR": "Sl 48(49),2-3.6-7.8-10.11 (R. Mt 5,3)",
+    "livro": "salmos",
+    "destino": "Sl 48,2-3.6-7.8-11a.11b",
+    "cortes": [
+      {
+        "capitulo": 48,
+        "versiculo": 11,
+        "parte": "a",
+        "ate": "Não verá a morte,"
+      },
+      {
+        "capitulo": 48,
+        "versiculo": 11,
+        "parte": "b",
+        "de": "quando vir morrer os sábios:"
+      }
+    ],
+    "estado": "conferido",
+    "motivo": "A terceira estrofe vai até a menção da morte no começo do v. 11. A seguinte começa com a morte dos sábios. Volume V, pp. 141–142.",
+    "fontes": [
+      "https://nsraperpetuosocorro.com.br/liturgia?date=2024-05-22"
+    ]
+  },
+  {
+    "referenciaBR": "Sl 48(49),14-15ab.15cd-16.17-18.19-20 (R. Mt 5,3)",
+    "livro": "salmos",
+    "destino": "Sl 48,14-15ab.15d-16.17-18.19-20",
+    "cortes": [
+      {
+        "capitulo": 48,
+        "versiculo": 15,
+        "parte": "ab",
+        "ate": "E êles serão pasto da morte."
+      },
+      {
+        "capitulo": 48,
+        "versiculo": 15,
+        "parte": "d",
+        "de": "E passada a sua glória"
+      }
+    ],
+    "estado": "conferido",
+    "motivo": "A primeira estrofe termina na morte que apascenta as ovelhas. A segunda retoma o fim do v. 15, após a frase sobre o domínio dos justos. Volume V, pp. 142–143.",
+    "fontes": [
+      "https://nsraperpetuosocorro.com.br/liturgia?date=2024-05-23"
+    ]
+  },
+  {
+    "referenciaBR": "Sl 24(25),4bc-5ab.8-9.10 e 14 (R. 4b)",
+    "livro": "salmos",
+    "destino": "Sl 24,4bc-5ab.8-9.10 e 14",
+    "cortes": [
+      {
+        "capitulo": 24,
+        "versiculo": 4,
+        "parte": "bc",
+        "de": "Mostra-me, Senhor, os teus caminhos"
+      },
+      {
+        "capitulo": 24,
+        "versiculo": 5,
+        "parte": "ab",
+        "ate": "Porque tu és o Deus meu salvador,"
+      }
+    ],
+    "estado": "conferido",
+    "motivo": "O pedido para aprender os caminhos do Senhor termina na invocação do Deus salvador. Volume V, p. 74.",
+    "fontes": [
+      "https://nsraperpetuosocorro.com.br/liturgia?date=2024-06-06"
+    ]
+  },
+  {
+    "referenciaBR": "Sl 26(27),7-8a.8b-9.13-14 (R. 8b)",
+    "livro": "salmos",
+    "destino": "Sl 26,7-8.9b.13-14",
+    "cortes": [
+      {
+        "capitulo": 26,
+        "versiculo": 9,
+        "parte": "b",
+        "de": "E não te retires do teu servo"
+      }
+    ],
+    "estado": "conferido",
+    "motivo": "A procura da face divina ocupa todo o v. 8. A segunda estrofe retoma o v. 9 no pedido pelo servo. Volume V, p. 79.",
+    "fontes": [
+      "https://nsraperpetuosocorro.com.br/liturgia?date=2024-06-14"
+    ]
+  },
+  {
+    "referenciaBR": "Sl 15(16),1-2a e 5.7-8.9-10 (R. cf. 5a)",
+    "livro": "salmos",
+    "destino": "Sl 15,1b-2a e 5.7-8.9-10a",
+    "cortes": [
+      {
+        "capitulo": 15,
+        "versiculo": 1,
+        "parte": "b",
+        "de": "Guarda-me, Senhor"
+      },
+      {
+        "capitulo": 15,
+        "versiculo": 2,
+        "parte": "a",
+        "ate": "Tu és o meu Deus,"
+      },
+      {
+        "capitulo": 15,
+        "versiculo": 10,
+        "parte": "a",
+        "ate": "<sup data-nota=\"fn15_10\">(12)</sup>"
+      }
+    ],
+    "estado": "conferido",
+    "motivo": "O pedido de proteção vem após o título. O trecho do v. 2 termina na profissão de fé. A última estrofe vai até a corrupção e conserva a chamada (12), antes dos caminhos da vida. Volume V, pp. 46–49.",
+    "fontes": [
+      "https://nsraperpetuosocorro.com.br/liturgia?date=2024-06-15"
+    ]
+  },
+  {
+    "referenciaBR": "Sl 83(84),3.4.5-6a e 8a.11 (R. 2)",
+    "livro": "salmos",
+    "destino": "Sl 83,3.4.5-6a e 8b.11",
+    "cortes": [
+      {
+        "capitulo": 83,
+        "versiculo": 6,
+        "parte": "a",
+        "ate": "que de ti espera socorro:"
+      },
+      {
+        "capitulo": 83,
+        "versiculo": 8,
+        "parte": "b",
+        "de": "irão de virtude",
+        "ate": "em virtude:"
+      }
+    ],
+    "estado": "conferido",
+    "motivo": "A terceira estrofe reúne a espera de socorro no início do v. 6 e o progresso de virtude em virtude no meio do v. 8. Volume V, p. 237.",
+    "fontes": [
+      "https://nsraperpetuosocorro.com.br/liturgia?date=2024-07-27",
+      "https://nsraperpetuosocorro.com.br/liturgia?date=2025-07-31"
+    ]
+  },
+  {
+    "referenciaBR": "Sl 58(59),2-3.4-5a.10-11.17.18 (R. 17d)",
+    "livro": "salmos",
+    "destino": "Sl 58,2-3.4-5a.10-12a.17.18",
+    "cortes": [
+      {
+        "capitulo": 58,
+        "versiculo": 5,
+        "parte": "a",
+        "ate": "é causa disto, Senhor:"
+      },
+      {
+        "capitulo": 58,
+        "versiculo": 12,
+        "parte": "a",
+        "ate": "acêrca dos meus inimigos,"
+      }
+    ],
+    "estado": "conferido",
+    "motivo": "A segunda estrofe termina na declaração de inocência. A terceira vai até a primeira menção dos inimigos no v. 12. Volume V, pp. 167–168.",
+    "fontes": [
+      "https://nsraperpetuosocorro.com.br/liturgia?date=2024-07-31"
+    ]
+  },
+  {
+    "referenciaBR": "Sl 138(139),1-3.7-8.9-10.13-14ab (R. 24b)",
+    "livro": "salmos",
+    "destino": "Sl 138,1b-4a.7-8.9-10.13-14ab",
+    "cortes": [
+      {
+        "capitulo": 138,
+        "versiculo": 1,
+        "parte": "b",
+        "de": "Senhor, provaste-me,"
+      },
+      {
+        "capitulo": 138,
+        "versiculo": 4,
+        "parte": "a",
+        "ate": "E previste todos os meus caminhos:"
+      },
+      {
+        "capitulo": 138,
+        "versiculo": 14,
+        "parte": "ab",
+        "ate": "Maravilhosas são as tuas obras,"
+      }
+    ],
+    "estado": "conferido",
+    "motivo": "A primeira estrofe começa após o título e vai até os caminhos no v. 4. A última termina no louvor às obras de Deus. Volume V, pp. 356–358.",
+    "fontes": [
+      "https://nsraperpetuosocorro.com.br/liturgia?date=2024-10-04"
+    ]
+  },
+  {
+    "referenciaBR": "Sl 138(139),1-3.4-6 (R. 1)",
+    "livro": "salmos",
+    "destino": "Sl 138,1b-4a.4b-6",
+    "cortes": [
+      {
+        "capitulo": 138,
+        "versiculo": 1,
+        "parte": "b",
+        "de": "Senhor, provaste-me,"
+      },
+      {
+        "capitulo": 138,
+        "versiculo": 4,
+        "parte": "a",
+        "ate": "E previste todos os meus caminhos:"
+      },
+      {
+        "capitulo": 138,
+        "versiculo": 4,
+        "parte": "b",
+        "de": "Ainda quando não está a palavra"
+      }
+    ],
+    "estado": "conferido",
+    "motivo": "A primeira estrofe começa após o título e vai até os caminhos no v. 4. A segunda começa com a palavra ainda por dizer. Volume V, pp. 356–357.",
+    "fontes": [
+      "https://nsraperpetuosocorro.com.br/liturgia?date=2025-08-26"
+    ]
+  },
+  {
+    "referenciaBR": "Sl 21(22),26b-27.28 e 30.31-32 (R. cf. 27b)",
+    "livro": "salmos",
+    "destino": "Sl 21,26-27.28 e 30.31-32",
+    "estado": "conferido",
+    "motivo": "Nesta data, o texto indicado por 26b inclui o louvor na assembleia e o cumprimento dos votos, ou seja, o v. 26 inteiro em 1950.",
+    "fontes": [
+      "https://nsraperpetuosocorro.com.br/liturgia?date=2025-02-04"
+    ],
+    "datas": [
+      "2025-02-04"
+    ]
+  },
+  {
+    "referenciaBR": "Sl 28(29),1a e 2.3ac-4.3b e 9b-10 (R. 11b)",
+    "livro": "salmos",
+    "destino": "Sl 28,1b e 2.3ac-4.3b e 9b-10",
+    "cortes": [
+      {
+        "capitulo": 28,
+        "versiculo": 1,
+        "parte": "b",
+        "de": "Trazei ao Senhor, ó filhos",
+        "ate": "ó filhos de Deus:"
+      },
+      {
+        "capitulo": 28,
+        "versiculo": 3,
+        "parte": "a",
+        "ate": "Voz do Senhor sôbre as águas,"
+      },
+      {
+        "capitulo": 28,
+        "versiculo": 3,
+        "parte": "c",
+        "de": "O Senhor sôbre muitas águas."
+      },
+      {
+        "capitulo": 28,
+        "versiculo": 3,
+        "parte": "b",
+        "de": "o Deus da majestade",
+        "ate": "trovejou:"
+      },
+      {
+        "capitulo": 28,
+        "versiculo": 9,
+        "parte": "b",
+        "de": "E no seu templo todos anunciarão a sua glória."
+      }
+    ],
+    "estado": "conferido",
+    "motivo": "A invocação aos filhos de Deus precede a menção dos cordeiros, que fica de fora. O trovão do v. 3b ocorre na última estrofe, seguido da aclamação no templo. Volume V, pp. 82–84.",
+    "fontes": [
+      "https://nsraperpetuosocorro.com.br/liturgia?date=2025-02-18"
+    ]
+  },
+  {
+    "referenciaBR": "Sl 145(146),2ab.6c-7.8-9a.9bc-10 (R. 1)",
+    "livro": "salmos",
+    "destino": "Sl 145,2b.7.8-9a.9bc-10",
+    "cortes": [
+      {
+        "capitulo": 145,
+        "versiculo": 2,
+        "parte": "b",
+        "de": "eu louvarei ao Senhor, durante a minha vida:",
+        "ate": "por quanto tempo eu viver."
+      },
+      {
+        "capitulo": 145,
+        "versiculo": 9,
+        "parte": "a",
+        "ate": "O Senhor guarda os peregrinos,"
+      },
+      {
+        "capitulo": 145,
+        "versiculo": 9,
+        "parte": "bc",
+        "de": "amparará ao órfão,"
+      }
+    ],
+    "estado": "conferido",
+    "motivo": "A primeira estrofe ocupa o meio do v. 2. A afirmação de fidelidade de 6c abre o v. 7. A última estrofe começa com o amparo ao órfão. Volume V, pp. 371–372.",
+    "fontes": [
+      "https://nsraperpetuosocorro.com.br/liturgia?date=2023-06-09"
+    ]
+  },
+  {
+    "referenciaBR": "Ez 1,2-5.24-28c",
+    "livro": "ezequiel",
+    "destino": "Ez 1,2-5.24-2,1a",
+    "cortes": [
+      {
+        "capitulo": 2,
+        "versiculo": 1,
+        "parte": "a",
+        "ate": "com o meu rosto em terra,"
+      }
+    ],
+    "estado": "conferido",
+    "motivo": "A queda diante da glória divina abre o capítulo 2 em Figueiredo. Encerrar antes da voz. Volume VIII, p. 56.",
+    "fontes": [
+      "https://nsraperpetuosocorro.com.br/liturgia?date=2024-08-12"
+    ]
+  },
+  {
+    "referenciaBR": "Gn 2,4b-9.15-17",
+    "livro": "genesis",
+    "destino": "Gn 2,4-9.15-17",
+    "estado": "ampliado",
+    "motivo": "Conservar o v. 4 inteiro. A primeira parte inclui o céu e a terra, antecedentes do pronome na segunda parte da frase em Figueiredo. Volume I, p. 35.",
+    "fontes": [
+      "https://nsraperpetuosocorro.com.br/liturgia?date=2025-02-12"
+    ]
+  },
+  {
+    "referenciaBR": "Tb 1,3;2,1a-8",
+    "livro": "tobias",
+    "destino": "Tb 1,1-3; 2,1-8",
+    "estado": "ampliado",
+    "motivo": "O caminho da verdade e as esmolas de Tobias ocupam os vv. 2 e 3. O v. 1 identifica o sujeito e acrescenta detalhes de sua origem. A festa e o banquete ocupam 2,1 em Figueiredo. Volume IV, pp. 205 e 208.",
+    "fontes": [
+      "https://nsraperpetuosocorro.com.br/liturgia?date=2029-06-04"
+    ]
+  },
+  {
+    "referenciaBR": "Tb 11,5-17",
+    "livro": "tobias",
+    "destino": null,
+    "estado": "pendente",
+    "motivo": "O v. 17 traz o louvor de Tobias pela cura. Sara chega sete dias depois, no v. 18, e falta a bênção que recebe na leitura brasileira. Volume IV, pp. 229–230.",
+    "fontes": [
+      "https://nsraperpetuosocorro.com.br/liturgia?date=2023-06-09"
+    ],
+    "lacunas": [
+      {
+        "origem": "11,17",
+        "contexto1950": "11,17-21",
+        "problema": "Falta a bênção de Sara em casa de Tobias."
+      }
+    ],
+    "correspondenciasParciais": [
+      {
+        "origem": "11,5-17",
+        "contexto1950": "11,5-18",
+        "tema": "Espera de Ana, cura de Tobias e chegada de Sara"
+      }
+    ]
+  },
+  {
+    "referenciaBR": "Tb 12,1.5-15.20",
+    "livro": "tobias",
+    "destino": "Tb 12,1.5-15.20-21",
+    "estado": "conferido",
+    "motivo": "O desaparecimento de Rafael ocupa o v. 21 em Figueiredo. O v. 20 fala em contar as maravilhas de Deus. A nota (1) registra a variante grega que manda escrevê-las. Volume IV, p. 232.",
+    "fontes": [
+      "https://nsraperpetuosocorro.com.br/liturgia?date=2023-06-10"
+    ]
+  },
+  {
+    "referenciaBR": "Tb 13,2.6.7.8 (R. 2a)",
+    "livro": "tobias",
+    "destino": "Tb 13,2.6.9.10",
+    "estado": "conferido",
+    "motivo": "A alegria da alma e o convite aos eleitos para louvar a Deus ocupam os vv. 9 e 10, após a exortação aos pecadores. Volume IV, pp. 232–233.",
+    "fontes": [
+      "https://nsraperpetuosocorro.com.br/liturgia?date=2023-06-10"
+    ]
+  }
+]

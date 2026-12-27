@@ -1,0 +1,419 @@
+[
+  {
+    "referenciaBR": "Sl 2,1-3.4-6.7-9 (R. cf. 12d)",
+    "livro": "salmos",
+    "destino": "Sl 2,1-3.4-6a.6b-9",
+    "cortes": [
+      {"capitulo": 2, "versiculo": 6, "parte": "a", "ate": "seu monte santo,"},
+      {"capitulo": 2, "versiculo": 6, "parte": "b", "de": "para promulgar o seu decreto."}
+    ],
+    "estado": "conferido",
+    "motivo": "O fim de 6 em 1950 já introduz a promulgação do decreto, que abre a terceira estrofe. O corte separa as duas falas sem repetir o versículo.",
+    "fontes": [
+      "https://diocesedeuberlandia.org.br/liturgia/2026-04-13/"
+    ]
+  },
+  {
+    "referenciaBR": "Sl 2,6-7.8-9.10-11 (R. 7)",
+    "livro": "salmos",
+    "destino": "Sl 2,6-7.8-9.10-12a",
+    "cortes": [
+      {"capitulo": 2, "versiculo": 12, "parte": "a", "ate": "Rendei-lhe homenagem"}
+    ],
+    "estado": "conferido",
+    "motivo": "A última estrofe chega à homenagem do início de 12 em 1950 e termina antes da advertência.",
+    "fontes": [
+      "https://diocesedeuberlandia.org.br/liturgia/2026-05-01/",
+      "https://diocesedeuberlandia.org.br/liturgia/2027-04-23/",
+      "https://nsraperpetuosocorro.com.br/liturgia?date=2026-05-01",
+      "https://nsraperpetuosocorro.com.br/liturgia?date=2027-04-23"
+    ]
+  },
+  {
+    "referenciaBR": "Sl 4,2-3.4-5.7-8 (R. 7)",
+    "livro": "salmos",
+    "destino": "Sl 4,2-3.4-5.6b-8",
+    "cortes": [
+      {"capitulo": 4, "versiculo": 6, "parte": "b", "de": "Muitos dizem:"}
+    ],
+    "estado": "conferido",
+    "motivo": "A pergunta sobre os bens inicia o verso litúrgico 7 na segunda parte de 6 em 1950. A alegria do coração e a colheita ocupam o restante da estrofe.",
+    "fontes": [
+      "https://diocesedeuberlandia.org.br/liturgia/2026-06-09/"
+    ]
+  },
+  {
+    "referenciaBR": "Sl 4,2.4.7.9 (R. 7a)",
+    "livro": "salmos",
+    "destino": "Sl 4,2.4.6b-7a.9-10",
+    "cortes": [
+      {"capitulo": 4, "versiculo": 6, "parte": "b", "de": "Muitos dizem:"},
+      {"capitulo": 4, "versiculo": 7, "parte": "a", "ate": "o lume do teu rosto:"}
+    ],
+    "estado": "conferido",
+    "motivo": "O verso litúrgico 7 começa na pergunta ao fim de 6 e termina na luz do rosto em 7. A última estrofe inclui o repouso de 9 e a confiança de 10.",
+    "fontes": [
+      "https://diocesedeuberlandia.org.br/liturgia/2027-04-11/"
+    ]
+  },
+  {
+    "referenciaBR": "Sl 48 (49),6-7.8-10.17-18.19-20 (R. Mt 5,3)",
+    "livro": "salmos",
+    "destino": "Sl 48,6-7.8-11a.17-18.19-20",
+    "cortes": [
+      {"capitulo": 48, "versiculo": 11, "parte": "a", "ate": "Não verá a morte,"}
+    ],
+    "estado": "conferido",
+    "motivo": "A imagem da vida sem fim alcança a primeira oração de 11 em 1950, antes da menção aos sábios. A nota 6 de 1950 explica a ligação. A paróquia confirma o fim de 20 sobre a luz, ausente no corpo da página diocesana.",
+    "fontes": [
+      "https://diocesedeuberlandia.org.br/liturgia/2027-09-17/",
+      "https://nsraperpetuosocorro.com.br/liturgia?date=2027-09-17"
+    ]
+  },
+  {
+    "referenciaBR": "Sl 62(63),2.3-4.5-6 (R. 2b)",
+    "livro": "salmos",
+    "destino": "Sl 62,2-3a.3b-4.5-6",
+    "cortes": [
+      {"capitulo": 62, "versiculo": 3, "parte": "a", "ate": "e sem água:"},
+      {"capitulo": 62, "versiculo": 3, "parte": "b", "de": "Porque em teu santuário"}
+    ],
+    "estado": "conferido",
+    "motivo": "A primeira estrofe inclui a terra sem água do início de 3 em 1950. A segunda começa com a contemplação no santuário.",
+    "fontes": [
+      "https://diocesedeuberlandia.org.br/liturgia/2026-05-30/"
+    ]
+  },
+  {
+    "referenciaBR": "Sl 62(63),2.3-4.5-6.8-9 (R. 2b)",
+    "livro": "salmos",
+    "destino": "Sl 62,2-3a.3b-4.5-6.8-9",
+    "cortes": [
+      {"capitulo": 62, "versiculo": 3, "parte": "a", "ate": "e sem água:"},
+      {"capitulo": 62, "versiculo": 3, "parte": "b", "de": "Porque em teu santuário"}
+    ],
+    "estado": "conferido",
+    "motivo": "A primeira estrofe inclui a terra sem água do início de 3 em 1950. A segunda começa com a contemplação no santuário.",
+    "fontes": [
+      "https://diocesedeuberlandia.org.br/liturgia/2026-07-22/"
+    ]
+  },
+  {
+    "referenciaBR": "Sl 62(63),2.3-4.5-6.7-8 (R. 2b)",
+    "livro": "salmos",
+    "destino": "Sl 62,2-3a.3b-4.5-6.7-8",
+    "cortes": [
+      {"capitulo": 62, "versiculo": 3, "parte": "a", "ate": "e sem água:"},
+      {"capitulo": 62, "versiculo": 3, "parte": "b", "de": "Porque em teu santuário"}
+    ],
+    "estado": "conferido",
+    "motivo": "A primeira estrofe inclui a terra sem água do início de 3 em 1950. A segunda começa com a contemplação no santuário.",
+    "fontes": [
+      "https://diocesedeuberlandia.org.br/liturgia/2026-11-08/"
+    ]
+  },
+  {
+    "referenciaBR": "Sl 77(78),3.4bc.23-24.25.54 (R. 24b)",
+    "livro": "salmos",
+    "destino": "Sl 77,3 e 4ab.23-24.25 e 54a",
+    "cortes": [
+      {"capitulo": 77, "versiculo": 4, "parte": "ab", "ate": "e o seu poder,"},
+      {"capitulo": 77, "versiculo": 54, "parte": "a", "ate": "monte que êle adquiriu com a sua destra."}
+    ],
+    "estado": "conferido",
+    "motivo": "Em 1º de agosto o trecho de 4 inclui a frase sobre não ocultar e termina no poder do Senhor. A última estrofe une o pão de 25 à chegada ao monte em 54, antes da expulsão das nações.",
+    "fontes": [
+      "https://diocesedeuberlandia.org.br/liturgia/2027-08-01/",
+      "https://nsraperpetuosocorro.com.br/liturgia?date=2027-08-01"
+    ],
+    "datas": [
+      "2027-08-01"
+    ]
+  },
+  {
+    "referenciaBR": "Sl 83(84),3.4.5-6.12 (R. 2)",
+    "livro": "salmos",
+    "destino": "Sl 83,3.4.5-6.12-13a",
+    "cortes": [
+      {"capitulo": 83, "versiculo": 13, "parte": "a", "ate": "àqueles que andam em inocência:"}
+    ],
+    "estado": "conferido",
+    "motivo": "O final da estrofe sobre a graça e os bens dos justos ocupa o início de 13 em 1950. A bem-aventurança seguinte fica de fora.",
+    "fontes": [
+      "https://diocesedeuberlandia.org.br/liturgia/2026-09-11/"
+    ]
+  },
+  {
+    "referenciaBR": "Sl 83(84),3.4.5-6a",
+    "refrao": "(R. Ap 21,3b)",
+    "livro": "salmos",
+    "destino": "Sl 83,3.4.5-6a e 8b",
+    "cortes": [
+      {"capitulo": 83, "versiculo": 6, "parte": "a", "ate": "que de ti espera socorro:"},
+      {"capitulo": 83, "versiculo": 8, "parte": "b", "de": "irão de virtude em virtude", "ate": "irão de virtude em virtude:"}
+    ],
+    "estado": "conferido",
+    "motivo": "A paróquia completa a referência com 6a e 8a (R. Ap 21,3b). A diocese traz as duas linhas. O avanço dos peregrinos ocupa a parte central de 8 em 1950.",
+    "fontes": [
+      "https://diocesedeuberlandia.org.br/liturgia/2026-11-27/",
+      "https://nsraperpetuosocorro.com.br/liturgia?date=2026-11-27"
+    ],
+    "datas": [
+      "2026-11-27"
+    ]
+  },
+  {
+    "referenciaBR": "Sl 90(91),1-2.3-4.5-6.10-11 (R. 11)",
+    "livro": "salmos",
+    "destino": "Sl 90,1-2.3-5a.5b-6.10-11",
+    "cortes": [
+      {"capitulo": 90, "versiculo": 5, "parte": "a", "ate": "te cercará a sua verdade:"},
+      {"capitulo": 90, "versiculo": 5, "parte": "b", "de": "Não terás temor de espanto noturno."}
+    ],
+    "estado": "conferido",
+    "motivo": "O escudo no início de 5 em 1950 encerra a estrofe sobre a proteção. O restante de 5 inicia a estrofe sobre o temor noturno.",
+    "fontes": [
+      "https://diocesedeuberlandia.org.br/liturgia/2026-10-02/"
+    ]
+  },
+  {
+    "referenciaBR": "Sl 90(91),1-2.3-4.14-15ab (R. cf. 2b)",
+    "livro": "salmos",
+    "destino": "Sl 90,1-2.3-5a.14-15ab",
+    "cortes": [
+      {"capitulo": 90, "versiculo": 5, "parte": "a", "ate": "te cercará a sua verdade:"},
+      {"capitulo": 90, "versiculo": 15, "parte": "ab", "ate": "com êle estou na tribulação:"}
+    ],
+    "estado": "conferido",
+    "motivo": "O escudo em 5a de 1950 encerra a estrofe sobre a proteção. O texto termina na presença de Deus na tribulação, antes da promessa de libertação.",
+    "fontes": [
+      "https://diocesedeuberlandia.org.br/liturgia/2027-07-05/"
+    ]
+  },
+  {
+    "referenciaBR": "Sl 90(91),1-2.14-15ab.15c-16 (R. 2b)",
+    "livro": "salmos",
+    "destino": "Sl 90,1-2.14-15ab.15c-16",
+    "cortes": [
+      {"capitulo": 90, "versiculo": 15, "parte": "ab", "ate": "com êle estou na tribulação:"},
+      {"capitulo": 90, "versiculo": 15, "parte": "c", "de": "Livrá-lo-ei, e glorificá-lo-ei."}
+    ],
+    "estado": "conferido",
+    "motivo": "A presença de Deus na tribulação encerra 15ab. A promessa de libertação e glória abre a última estrofe.",
+    "fontes": [
+      "https://diocesedeuberlandia.org.br/liturgia/2026-06-01/"
+    ]
+  },
+  {
+    "referenciaBR": "Sl 99(100),2.3.5 (R. 2a)",
+    "livro": "salmos",
+    "destino": "Sl 99,2.3.5",
+    "cortes": [],
+    "estado": "conferido",
+    "motivo": "O convite à terra inteira inicia 2 em 1950. A estrofe sobre o rebanho vem em 3 e a bondade em 5, sem o convite a entrar nos átrios de 4.",
+    "fontes": [
+      "https://diocesedeuberlandia.org.br/liturgia/2026-05-09/",
+      "https://diocesedeuberlandia.org.br/liturgia/2026-06-14/"
+    ]
+  },
+  {
+    "referenciaBR": "Sl 99(100),2.3.4.5 (R. 2c)",
+    "livro": "salmos",
+    "destino": "Sl 99,2.3.4.5",
+    "cortes": [],
+    "estado": "conferido",
+    "motivo": "O título ocupa 1 em 1950. A aclamação da terra inteira e o serviço do Senhor estão juntos em 2. As demais estrofes correspondem a 3, 4 e 5.",
+    "fontes": [
+      "https://diocesedeuberlandia.org.br/liturgia/2026-05-28/",
+      "https://diocesedeuberlandia.org.br/liturgia/2026-10-19/",
+      "https://diocesedeuberlandia.org.br/liturgia/2026-11-26/"
+    ]
+  },
+  {
+    "referenciaBR": "Sl 111(112),1-2.5-6.7-8.9(R. 5a)",
+    "livro": "salmos",
+    "destino": "Sl 111,1-2.5-7a.7bc-8.9",
+    "cortes": [
+      {"capitulo": 111, "versiculo": 7, "parte": "a", "ate": "A memória do justo será eterna:"},
+      {"capitulo": 111, "versiculo": 7, "parte": "bc", "de": "Não temerá ouvir palavra má."}
+    ],
+    "estado": "conferido",
+    "motivo": "Em 1950 a lembrança do justo abre 7 e fecha a estrofe anterior. O restante de 7 inicia a estrofe sobre as notícias más e a confiança.",
+    "fontes": [
+      "https://diocesedeuberlandia.org.br/liturgia/2026-08-10/"
+    ]
+  },
+  {
+    "referenciaBR": "Sl 111(112),1-2.7bc-8.9 (R. cf. 7c)",
+    "livro": "salmos",
+    "destino": "Sl 111,1-2.7bc-8.9",
+    "cortes": [
+      {"capitulo": 111, "versiculo": 7, "parte": "bc", "de": "Não temerá ouvir palavra má."}
+    ],
+    "estado": "conferido",
+    "motivo": "A estrofe começa pelas notícias más depois da lembrança do justo no início de 7 e inclui a confiança e a firmeza até o fim de 8.",
+    "fontes": [
+      "https://diocesedeuberlandia.org.br/liturgia/2027-06-01/"
+    ]
+  },
+  {
+    "referenciaBR": "Sl 111(112),1-2.3-4.5-6 (R. 1)",
+    "livro": "salmos",
+    "destino": "Sl 111,1-2.3-4.5-7a",
+    "cortes": [
+      {"capitulo": 111, "versiculo": 7, "parte": "a", "ate": "A memória do justo será eterna:"}
+    ],
+    "estado": "conferido",
+    "motivo": "A afirmação sobre a memória do justo ao início de 7 em 1950 conclui a estrofe litúrgica de 5-6.",
+    "fontes": [
+      "https://diocesedeuberlandia.org.br/liturgia/2026-11-14/"
+    ]
+  },
+  {
+    "referenciaBR": "Sl 111(112),4-5.6-7.8a.9 (R.4b.3b)",
+    "livro": "salmos",
+    "destino": "Sl 111,4-5.6-7.8a e 9",
+    "cortes": [
+      {"capitulo": 111, "versiculo": 8, "parte": "a", "ate": "Não será comovido"}
+    ],
+    "estado": "conferido",
+    "motivo": "O trecho de 8 sobre a firmeza do coração inclui a ausência de temor até a menção aos inimigos. O verso 9 completa a mesma estrofe.",
+    "fontes": [
+      "https://diocesedeuberlandia.org.br/liturgia/2026-02-08/",
+      "https://nsraperpetuosocorro.com.br/liturgia?date=2026-02-08"
+    ]
+  },
+  {
+    "referenciaBR": "Sl 111(112),1-2.5-6.8a",
+    "refrao": "(R. 1a)",
+    "livro": "salmos",
+    "destino": "Sl 111,1-2.5-7a.8a e 9",
+    "cortes": [
+      {"capitulo": 111, "versiculo": 7, "parte": "a", "ate": "A memória do justo será eterna:"},
+      {"capitulo": 111, "versiculo": 8, "parte": "a", "ate": "Não será comovido"}
+    ],
+    "estado": "conferido",
+    "motivo": "A paróquia completa a referência com 8a e 9 (R. 1a), ambos presentes no corpo diocesano. Em 1950 a memória do justo abre 7. Para 8a seguem-se o limite do título completo e o texto diocesano, que omite os inimigos.",
+    "fontes": [
+      "https://diocesedeuberlandia.org.br/liturgia/2026-11-07/",
+      "https://nsraperpetuosocorro.com.br/liturgia?date=2026-11-07"
+    ],
+    "datas": [
+      "2026-11-07"
+    ]
+  },
+  {
+    "referenciaBR": "Sl 117 (118),1-2.16ab-17.28 (R. 1)",
+    "livro": "salmos",
+    "destino": "Sl 117,1-2.16-17.28ab",
+    "cortes": [
+      {"capitulo": 117, "versiculo": 28, "parte": "ab", "ate": "Tu és o meu Deus, e a ti te exaltarei."}
+    ],
+    "estado": "conferido",
+    "motivo": "O verso 16 litúrgico inclui as duas menções às proezas e a exaltação entre elas. A última estrofe termina na dupla invocação de 28, antes da ação de graças pelo atendimento.",
+    "fontes": [
+      "https://diocesedeuberlandia.org.br/liturgia/2026-09-17/",
+      "https://nsraperpetuosocorro.com.br/liturgia?date=2026-09-17"
+    ]
+  },
+  {
+    "referenciaBR": "Sl 138(139),1-3.4-6.7-8.9-10 (R. 24b)",
+    "livro": "salmos",
+    "destino": "Sl 138,1b-4a.4b-6.7-8.9-10",
+    "cortes": [
+      {"capitulo": 138, "versiculo": 1, "parte": "b", "de": "Senhor, provaste-me,"},
+      {"capitulo": 138, "versiculo": 4, "parte": "a", "ate": "todos os meus caminhos:"},
+      {"capitulo": 138, "versiculo": 4, "parte": "b", "de": "Ainda quando não está a palavra"}
+    ],
+    "estado": "conferido",
+    "motivo": "O título de 1 fica de fora. A primeira estrofe vai até os caminhos ao início de 4 em 1950 e a segunda começa na imagem da palavra.",
+    "fontes": [
+      "https://diocesedeuberlandia.org.br/liturgia/2027-11-08/"
+    ]
+  },
+  {
+    "referenciaBR": "Sl 138(139),1-3.13-14ab.14c-15 (R. 14a)",
+    "livro": "salmos",
+    "destino": "Sl 138,1b-4a.13-14a.14c-15",
+    "cortes": [
+      {"capitulo": 138, "versiculo": 1, "parte": "b", "de": "Senhor, provaste-me,"},
+      {"capitulo": 138, "versiculo": 4, "parte": "a", "ate": "todos os meus caminhos:"},
+      {"capitulo": 138, "versiculo": 14, "parte": "a", "ate": "tens sido engrandecido:"},
+      {"capitulo": 138, "versiculo": 14, "parte": "c", "de": "e a minha alma o conhece muito."}
+    ],
+    "estado": "conferido",
+    "motivo": "A primeira estrofe vai da oração após o título até os caminhos em 4. Em 24 de junho o louvor litúrgico de 14ab termina antes da menção às obras. O segmento sobre a alma abre a estrofe seguinte, com a redação própria de 1950.",
+    "fontes": [
+      "https://diocesedeuberlandia.org.br/liturgia/2026-06-24/",
+      "https://diocesedeuberlandia.org.br/liturgia/2027-06-24/",
+      "https://nsraperpetuosocorro.com.br/liturgia?date=2026-06-24",
+      "https://nsraperpetuosocorro.com.br/liturgia?date=2027-06-24"
+    ],
+    "datas": [
+      "2026-06-24",
+      "2027-06-24"
+    ]
+  },
+  {
+    "referenciaBR": "Sl 138(139),1-3.13-14ab.14c-15 (R. 24b)",
+    "livro": "salmos",
+    "destino": "Sl 138,1b-4a.13-14ab.14c-15",
+    "cortes": [
+      {"capitulo": 138, "versiculo": 1, "parte": "b", "de": "Senhor, provaste-me,"},
+      {"capitulo": 138, "versiculo": 4, "parte": "a", "ate": "todos os meus caminhos:"},
+      {"capitulo": 138, "versiculo": 14, "parte": "ab", "ate": "Maravilhosas são as tuas obras,"},
+      {"capitulo": 138, "versiculo": 14, "parte": "c", "de": "e a minha alma o conhece muito."}
+    ],
+    "estado": "conferido",
+    "motivo": "A primeira estrofe vai da oração após o título até os caminhos em 4. Em 6 de outubro a paróquia preserva o louvor das obras em 14b e a linha sobre o íntimo em 14c. Ambas faltam no corpo da página diocesana. Conserva-se a redação de 1950.",
+    "fontes": [
+      "https://diocesedeuberlandia.org.br/liturgia/2026-10-06/",
+      "https://nsraperpetuosocorro.com.br/liturgia?date=2026-10-06"
+    ],
+    "datas": [
+      "2026-10-06"
+    ]
+  },
+  {
+    "referenciaBR": "Sl 138 (139),7-8.9-10.11-12ab (R. 1a)",
+    "livro": "salmos",
+    "destino": "Sl 138,7-8.9-10.11-12ab",
+    "cortes": [
+      {"capitulo": 138, "versiculo": 12, "parte": "ab", "ate": "a noite será iluminada como o dia:"}
+    ],
+    "estado": "conferido",
+    "motivo": "O trecho litúrgico termina na comparação da noite com o dia, antes da recapitulação sobre luz e trevas.",
+    "fontes": [
+      "https://diocesedeuberlandia.org.br/liturgia/2027-08-25/"
+    ]
+  },
+  {
+    "referenciaBR": "Sl 143 (144),1.2.9-10 (R. 1a)",
+    "livro": "salmos",
+    "destino": "Sl 143,1b.2.9-10a",
+    "cortes": [
+      {"capitulo": 143, "versiculo": 1, "parte": "b", "de": "Bendito seja o Senhor Deus meu"},
+      {"capitulo": 143, "versiculo": 10, "parte": "a", "ate": "Davi teu servo"}
+    ],
+    "estado": "conferido",
+    "motivo": "A bênção segue o título de 1. O cântico termina na libertação de Davi, antes da menção à espada e da nota correspondente.",
+    "fontes": [
+      "https://diocesedeuberlandia.org.br/liturgia/2026-01-21/",
+      "https://nsraperpetuosocorro.com.br/liturgia?date=2026-01-21"
+    ]
+  },
+  {
+    "referenciaBR": "Sl 143(144),1a e 2abc.3-4 (R. 1a)",
+    "livro": "salmos",
+    "destino": "Sl 143,1a e 2abc.3-4",
+    "cortes": [
+      {"capitulo": 143, "versiculo": 1, "parte": "a", "de": "Bendito seja o Senhor Deus meu", "ate": "Senhor Deus meu,"},
+      {"capitulo": 143, "versiculo": 2, "parte": "abc", "ate": "Protetor meu, e nêle esperei:"}
+    ],
+    "estado": "conferido",
+    "motivo": "A bênção exclui o título e a imagem da batalha. A estrofe reúne a invocação e os atributos divinos até a confiança no protetor.",
+    "fontes": [
+      "https://diocesedeuberlandia.org.br/liturgia/2026-09-25/"
+    ]
+  }
+]
