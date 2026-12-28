@@ -1,4 +1,5 @@
 import assert from 'node:assert/strict';
+import { createHash } from 'node:crypto';
 import { readFile, stat } from 'node:fs/promises';
 import { fileURLToPath } from 'node:url';
 import test from 'node:test';
@@ -14,7 +15,14 @@ test('a aba do navegador e o PWA usam o retrato do lançador', async () => {
   assert.deepEqual(icons.map(i => [i.sizes, i.purpose]), [
     ['192x192', 'any'], ['512x512', 'any'], ['512x512', 'maskable'],
   ]);
-  for (const { src, sizes, purpose } of [...icons, { src: 'icons/icon-180.png', sizes: '180x180' }]) {
+  const layout = await readFile(arquivo('src/layouts/Base.astro'), 'utf8');
+  assert.match(layout, /<link rel="manifest" href="\/manifest\.webmanifest">/);
+  const apple = layout.match(/<link rel="apple-touch-icon"[^>]*href="\/([^"]+)"/)[1];
+  assert.equal(apple.split('?')[0], 'icons/icon-180.png');
+  for (const { src: url, sizes, purpose } of [...icons, { src: apple, sizes: '180x180' }]) {
+    const src = url.split('?')[0];
+    const hash = createHash('sha256').update(await readFile(web + src)).digest('hex').slice(0, 12);
+    assert.equal(url, src + '?v=' + hash, 'Atualize os endereços com node scripts/versionar-icones.mjs');
     const image = sharp(web + src);
     const size = parseInt(sizes, 10);
     const { width, height, format } = await image.metadata();
@@ -28,9 +36,8 @@ test('a aba do navegador e o PWA usam o retrato do lançador', async () => {
     }
     assert.deepEqual(await readFile(web + src), await readFile(arquivo(src)));
   }
-  const layout = await readFile(arquivo('src/layouts/Base.astro'), 'utf8');
   const favicons = [...layout.matchAll(/<link rel="icon"[^>]*href="([^"]+)"/g)];
-  assert.deepEqual(favicons.map(match => match[1]), ['/icons/icon-192.png']);
+  assert.deepEqual(favicons.map(match => match[1]), ['/' + icons[0].src]);
 });
 
 test('o fundo padrão do Android, do Google Play e do iOS tem o mesmo tom de pergaminho', async () => {

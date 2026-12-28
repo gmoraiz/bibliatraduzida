@@ -1,5 +1,20 @@
 # Leitura sem internet
 
+## Atualização do ícone instalado
+
+Mantenha o endereço `/manifest.webmanifest`, o escopo e a URL de início.
+Ao gerar os ícones, `node scripts/gerar-icones.mjs` acrescenta às URLs uma
+versão calculada a partir de cada PNG. Se os arquivos de `public/icons/`
+forem substituídos diretamente, execute `node scripts/versionar-icones.mjs`.
+O serviço offline instala os PNGs junto com o manifesto e localiza cada
+arquivo pelo caminho, mesmo quando o endereço inclui a versão.
+
+Após publicar, abra o PWA conectado à internet. No [Chrome para Android](https://developer.chrome.com/blog/improvements-to-web-app-updates),
+a atualização do ícone pode pedir confirmação. No [Safari do iOS](https://web.dev/learn/pwa/update),
+se o ícone antigo persistir, adicione o site novamente à Tela de Início.
+Confira a nova instalação antes de remover a anterior, pois o histórico e os
+livros baixados podem ficar separados.
+
 ## Leituras salvas automaticamente
 
 O leitor guarda as páginas abertas, as prévias de capítulos carregadas e os JSONs

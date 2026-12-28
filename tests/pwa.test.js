@@ -99,6 +99,24 @@ test('instalação limpa abre Gênesis 1 e Literata sem rede antes de qualquer v
   assert.deepEqual(requests, []);
 });
 
+test('uma instalação anterior recebe o manifesto e os ícones versionados mesmo ao reabrir offline', async t => {
+  const { publish } = site(t);
+  const offline = () => { throw new Error('offline'); };
+  const old = await publish('antes', offline, {
+    '/manifest.webmanifest': '{"icons":[{"src":"icons/icon-192.png"}]}',
+    '/icons/icon-192.png': 'anterior',
+  });
+  assert.equal(await (await old('/icons/icon-192.png')).text(), 'anterior');
+  const manifest = readFileSync(new URL('../public/manifest.webmanifest', import.meta.url), 'utf8');
+  const read = await publish('depois', offline, {
+    '/manifest.webmanifest': manifest, '/icons/icon-180.png': 'Apple', '/icons/icon-512.png': 'grande',
+  });
+  const { icons } = await (await read('/manifest.webmanifest')).json();
+  assert.deepEqual(await Promise.all(icons.map(async ({ src }) => (await read('/' + src)).text())),
+    ['retrato', 'grande', 'retrato']);
+  assert.equal(await (await read('/icons/icon-180.png?v=nova')).text(), 'Apple');
+});
+
 test('uma retomada sem cópia oferece Gênesis 1 e permite repetir sem redirecionar à raiz', async t => {
   const { publish } = site(t);
   const path = '/vulgata/genesis/2/';

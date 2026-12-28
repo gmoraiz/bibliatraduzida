@@ -71,6 +71,7 @@ for (const pasta of [join(raiz, 'public/icons'), join(raiz, 'icons')]) {
   }
   await writeFile(join(pasta, 'maskable-512.png'), maskable)
 }
+await import('./versionar-icones.mjs')
 
 const caminho = svg.match(/\bd="([^"]+)"/)[1].trim().replace(/\s+/g, ' ')
 await writeFile(join(res, 'drawable/ic_notification.xml'), `<vector xmlns:android="http://schemas.android.com/apk/res/android"
