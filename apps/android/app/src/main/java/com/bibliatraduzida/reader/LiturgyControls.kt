@@ -52,6 +52,7 @@ internal fun LiturgyBar(
             }
         },
         actions = {
+            LiturgyReminderButton()
             if (day != null) IconButton({
                 val choice = if (day.options.isNotEmpty()) "&celebracao=${day.celebration}" else ""
                 context.shareText(day.title, "https://bibliatraduzida.com/liturgia/?data=$date$choice")

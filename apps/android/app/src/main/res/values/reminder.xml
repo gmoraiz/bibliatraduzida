@@ -1,0 +1,10 @@
+<resources>
+    <string name="reminder_title">Lembrete da liturgia</string>
+    <string name="reminder_enable">Receber todos os dias</string>
+    <string name="reminder_time">Horário</string>
+    <string name="reminder_hint">Toque na notificação para abrir as leituras do dia, mesmo sem internet. A economia de bateria pode atrasar o aviso.</string>
+    <string name="reminder_blocked">O Android bloqueou as notificações da liturgia. Para receber o lembrete, permita as notificações nos ajustes.</string>
+    <string name="reminder_settings">Abrir ajustes</string>
+    <string name="reminder_done">Fechar</string>
+    <string name="reminder_message">Toque para ler a liturgia de hoje.</string>
+</resources>
