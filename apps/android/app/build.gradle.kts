@@ -1,6 +1,8 @@
 import groovy.json.JsonOutput
 import groovy.json.JsonSlurper
 import javax.inject.Inject
+import java.security.MessageDigest
+import java.util.HexFormat
 
 plugins {
     id("com.android.application")
@@ -11,6 +13,7 @@ val repository = rootProject.layout.projectDirectory.dir("../..")
 val chapterFile = repository.file("edicoes/figueiredo/genesis/1.json")
 
 abstract class PrepareReaderAssets : DefaultTask() {
+    @get:Input abstract val revision: Property<Long>
     private val noteDiagrams = setOf(
         "figueiredo/lucas/3-nota-5-p312.png",
         "figueiredo/lucas/3-nota-5-p313.png",
@@ -93,6 +96,7 @@ abstract class PrepareReaderAssets : DefaultTask() {
             .findAll(labels.get().asFile.readText()).associate { it.groupValues[1] to it.groupValues[2] }
         val navigation = mutableListOf<Map<String, Any>>()
         val indexes = mutableMapOf<String, String>()
+        val hashes = mutableMapOf<String, String>()
         val editionIds = mutableSetOf<String>()
         check(catalog.isNotEmpty()) { "Catálogo vazio" }
         for (entry in catalog) {
@@ -133,6 +137,13 @@ abstract class PrepareReaderAssets : DefaultTask() {
                     if (entry.isNotEmpty()) summaries[number.toString()] = entry
                 }
                 indexes["sumarios/$id/$bookId.json"] = JsonOutput.toJson(summaries)
+                val digest = MessageDigest.getInstance("SHA-256")
+                for (name in listOf("index") + numbers.map { it.toString() }) {
+                    val source = editions.file("$id/$bookId/$name.json").get().asFile
+                    digest.update(source.readText().replace("\r\n", "\n").toByteArray())
+                    digest.update(0.toByte())
+                }
+                hashes["$id/$bookId"] = HexFormat.of().formatHex(digest.digest())
             }
             navigation += mapOf("id" to id, "edicao" to edition["edicao"] as String,
                 "idioma" to edition["idioma"] as String, "livros" to bookList)
@@ -154,11 +165,33 @@ abstract class PrepareReaderAssets : DefaultTask() {
         }
         // Na abertura, ler só o índice compacto em vez das 292 introduções.
         outputDirectory.file("navegacao.json").get().asFile.writeText(JsonOutput.toJson(navigation))
+        outputDirectory.file("revisao.json").get().asFile.writeText(JsonOutput.toJson(
+            mapOf("revision" to revision.get(), "books" to hashes)))
         for ((path, json) in indexes) {
             val file = outputDirectory.file(path).get().asFile
             file.parentFile.mkdirs()
             file.writeText(json)
         }
+    }
+}
+
+// O calendário e os recortes são calculados pelos mesmos módulos usados no site.
+abstract class PrepareLiturgyAssets : DefaultTask() {
+    @get:Input abstract val node: Property<String>
+    @get:InputFile
+    @get:PathSensitive(PathSensitivity.RELATIVE)
+    abstract val script: RegularFileProperty
+    @get:InputFiles
+    @get:PathSensitive(PathSensitivity.RELATIVE)
+    abstract val sources: ConfigurableFileCollection
+    @get:OutputDirectory abstract val outputDirectory: DirectoryProperty
+    @get:Inject abstract val commands: ExecOperations
+    @get:Inject abstract val fileOps: FileSystemOperations
+
+    @TaskAction
+    fun prepare() {
+        fileOps.delete { delete(outputDirectory) }
+        commands.exec { commandLine(node.get(), script.get().asFile, outputDirectory.get().asFile) }
     }
 }
 
@@ -188,12 +221,15 @@ android {
         applicationId = "com.bibliatraduzida"
         minSdk = 23
         targetSdk = 37
-        versionCode = 8
-        versionName = "0.5.1"
+        versionCode = 9
+        versionName = "0.5.2"
         testInstrumentationRunner = "androidx.test.runner.AndroidJUnitRunner"
     }
 
-    buildFeatures { compose = true }
+    buildFeatures {
+        compose = true
+        buildConfig = true
+    }
     compileOptions {
         sourceCompatibility = JavaVersion.VERSION_17
         targetCompatibility = JavaVersion.VERSION_17
@@ -204,7 +240,13 @@ android {
         release {
             isMinifyEnabled = true
             isShrinkResources = true
-            proguardFiles(getDefaultProguardFile("proguard-android-optimize.txt"))
+            proguardFiles(getDefaultProguardFile("proguard-android-optimize.txt"), "proguard-rules.pro")
+        }
+        create("benchmark") {
+            initWith(getByName("release"))
+            signingConfig = signingConfigs.getByName("debug")
+            applicationIdSuffix = ".benchmark"
+            matchingFallbacks += "release"
         }
     }
 }
@@ -213,9 +255,21 @@ androidComponents.onVariants { variant ->
     val name = variant.name.replaceFirstChar { it.uppercase() }
     val task = tasks.register<PrepareReaderAssets>("prepare${name}ReaderAssets") {
         editions.set(repository.dir("edicoes"))
+        revision.set(providers.exec {
+            workingDir(repository)
+            commandLine("git", "show", "-s", "--format=%ct", "HEAD")
+        }.standardOutput.asText.map { it.trim().toLong() })
         labels.set(repository.file("src/data/catalog.js"))
     }
     variant.sources.assets?.addGeneratedSourceDirectory(task, PrepareReaderAssets::outputDirectory)
+    val liturgy = tasks.register<PrepareLiturgyAssets>("prepare${name}LiturgyAssets") {
+        node.set(providers.gradleProperty("nodeExecutable").orElse("node"))
+        script.set(repository.file("apps/android/scripts/liturgia.mjs"))
+        sources.from(repository.dir("scripts/liturgia"), repository.dir("shared/liturgia"),
+            repository.file("src/utils/render.js"),
+            repository.dir("edicoes/figueiredo").asFileTree.matching { include("*/*.json") })
+    }
+    variant.sources.assets?.addGeneratedSourceDirectory(liturgy, PrepareLiturgyAssets::outputDirectory)
     variant.androidTest?.sources?.assets?.let { assets ->
         val prepareSamples = tasks.register<PrepareSourceSamples>("prepare${name}SourceSamples") {
             samples.from(repository.dir("edicoes").asFileTree.matching {
@@ -229,6 +283,9 @@ androidComponents.onVariants { variant ->
         val assets = task.flatMap { it.outputDirectory }
         inputs.dir(assets)
         systemProperty("reader.assets", assets.get().asFile.absolutePath)
+        val liturgyAssets = liturgy.flatMap { it.outputDirectory }
+        inputs.dir(liturgyAssets)
+        systemProperty("liturgy.assets", liturgyAssets.get().asFile.absolutePath)
     }
 }
 
@@ -246,6 +303,7 @@ tasks.withType<Test>().configureEach {
 dependencies {
     val composeBom = platform("androidx.compose:compose-bom:2026.03.00")
     implementation(composeBom)
+    implementation("androidx.work:work-runtime:2.10.5")
     implementation("androidx.activity:activity-compose:1.12.4")
     implementation("androidx.lifecycle:lifecycle-runtime-compose:2.10.0")
     implementation("androidx.lifecycle:lifecycle-viewmodel-ktx:2.10.0")

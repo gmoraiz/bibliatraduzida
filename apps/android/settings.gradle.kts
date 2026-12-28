@@ -14,4 +14,4 @@ dependencyResolutionManagement {
 }
 
 rootProject.name = "BibliaTraduzida"
-include(":app")
+include(":app", ":macrobenchmark")
