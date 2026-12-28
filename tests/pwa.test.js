@@ -3,7 +3,7 @@ import { inventory, readFiles, removeTexts, savePackage } from '../src/utils/off
 import { downloadSize, downloadState } from '../src/utils/downloads.js';
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { webcrypto } from 'node:crypto';
+import { createHash, webcrypto } from 'node:crypto';
 import { readFileSync, mkdtempSync, mkdirSync, writeFileSync, rmSync } from 'node:fs';
 import { tmpdir } from 'node:os';
 import { dirname, join } from 'node:path';
@@ -168,6 +168,12 @@ test('o download preserva a última revisão completa e substitui apenas o livro
     [file]: JSON.stringify({ texto: 'anterior' }),
   };
   const initial = await publish('um', offline, files);
+  const manifest = () => JSON.parse(bytes('/textos.json'));
+  const android = manifest();
+  assert.equal(android.schema, 1);
+  assert.equal(android.minApp, 9);
+  assert.ok(android.revision > 0);
+  assert.deepEqual(Object.keys(android.books), ['figueiredo/genesis', 'vulgata/genesis']);
   const list = await (await initial('/pwa-pacotes.json')).json();
   assert.equal(list.length, 3);
   const summary = await (await initial('/pwa-pacotes.json?resumo')).json();
@@ -193,6 +199,7 @@ test('o download preserva a última revisão completa e substitui apenas o livro
   assert.equal(old.size, 3);
   assert.equal(downloadState(summary, old).state, 'complete');
   const layout = await publish('nova-interface', offline, files);
+  assert.deepEqual(manifest().books, android.books);
   const unchanged = await (await layout('/pwa-pacotes.json?resumo')).json();
   assert.equal(downloadState(unchanged, old).state, 'complete');
   caches.open('biblia-traduzida-leituras').put(chapter, new Response('HTML anterior'));
@@ -210,6 +217,11 @@ test('o download preserva a última revisão completa e substitui apenas o livro
   assert.match(downloadSize(update.size), /[1-9]\d* kB/);
   const previous = old.get(pack.id);
   const data = bytes(pack.url);
+  const changed = manifest().books;
+  assert.deepEqual(changed['vulgata/genesis'], android.books['vulgata/genesis']);
+  assert.notEqual(changed[pack.id].revision, android.books[pack.id].revision);
+  assert.equal(changed[pack.id].url, pack.url);
+  assert.equal(changed[pack.id].sha256, createHash('sha256').update(data).digest('hex'));
   await assert.rejects(savePackage(pack, data.subarray(1), previous, signal), /Pacote inválido/);
   const bad = { ...pack, files: { ...pack.files, [file]: 'incorreta' } };
   await assert.rejects(savePackage(bad, data, previous, signal), /Texto inválido/);

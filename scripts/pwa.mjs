@@ -2,7 +2,8 @@ import { buildSync } from 'esbuild';
 import { fileURLToPath } from 'node:url';
 import { gzipSync } from 'node:zlib';
 import { createHash } from 'node:crypto';
-import { mkdirSync, readFileSync, readdirSync, writeFileSync } from 'node:fs';
+import { existsSync, mkdirSync, readFileSync, readdirSync, writeFileSync } from 'node:fs';
+import { execFileSync } from 'node:child_process';
 import { join, sep } from 'node:path';
 
 // Mesma assinatura usada pelo leitor para conferir uma página ou um JSON salvo.
@@ -10,10 +11,15 @@ function revision(bytes) {
   return createHash('sha256').update(bytes).digest('hex').slice(0, 24);
 }
 
-function buildPackages(output, read, revisions) {
+export function buildPackages(output, read, revisions, publication) {
   const directory = join(output, 'pacotes');
   mkdirSync(directory, { recursive: true });
   const packages = [];
+  const books = {};
+  const navigation = [];
+  const labels = Object.fromEntries(Array.from(
+    readFileSync(new URL('../src/data/catalog.js', import.meta.url), 'utf8')
+      .matchAll(/\bid:\s*'([^']+)',\s*tituloIndice:\s*'([^']+)'/g), m => [m[1], m[2]]));
   function pack(id, label, paths, chapters) {
     const files = Object.fromEntries(paths.map(path => [path, read(path).toString('utf8')]));
     const bytes = gzipSync(JSON.stringify(files));
@@ -22,14 +28,29 @@ function buildPackages(output, read, revisions) {
     writeFileSync(join(output, url), bytes);
     const storage = paths.reduce((sum, path) => sum + Buffer.byteLength(files[path]), 0);
     packages.push({ id, label, url, revision: hash, size: bytes.length, storage, chapters });
+    if (chapters) {
+      // Mesma ordem e normalização do APK, independentemente do gzip e do checkout.
+      const digest = createHash('sha256');
+      for (const text of Object.values(files)) digest.update(text.replaceAll('\r\n', '\n')).update('\0');
+      books[id] = { url, size: bytes.length, storage, revision: digest.digest('hex'),
+        sha256: createHash('sha256').update(bytes).digest('hex') };
+    }
   }
 
   const catalog = '/edicoes/index.json';
   pack('catalogo', 'Catálogo', [catalog]);
   for (const edition of JSON.parse(read(catalog))) {
+    const livros = [];
+    navigation.push({ id: edition.id, edicao: edition.edicao, idioma: edition.idioma, livros });
     for (const file of edition.livros) {
       const book = JSON.parse(read(file));
       const id = edition.id + '/' + book.id;
+      const intro = book.introducao || '';
+      const shared = intro.match(/href="(\/edicoes\/[^"]+\/introducao\.pdf)"/)?.[1];
+      const pdf = shared || '/edicoes/' + id + '/introducao.pdf';
+      const { introducao, ...metadata } = book;
+      livros.push({ ...metadata, nomeIndice: labels[book.id], temIntroducao: !!intro.trim(),
+        pdfIntroducao: (!shared || intro.length > 4000) && existsSync(join(output, pdf)) ? pdf : '' });
       const paths = ['/' + file, ...book.capitulos.map(n => `/edicoes/${id}/${n}.json`)];
       if (paths.some(path => !revisions[path])) throw new Error('Livro incompleto: ' + id);
       pack(id, edition.edicao + ' · ' + (book.tituloIndice || book.titulo), paths, book.capitulos);
@@ -38,6 +59,11 @@ function buildPackages(output, read, revisions) {
   const body = JSON.stringify(packages);
   const url = `/pacotes/lista.${revision(body)}.json`;
   writeFileSync(join(output, url), body);
+  const release = publication ?? Number(execFileSync('git', ['show', '-s', '--format=%ct', 'HEAD'],
+    { cwd: fileURLToPath(new URL('..', import.meta.url)), encoding: 'utf8' }));
+  writeFileSync(join(output, 'textos.json'), JSON.stringify({
+    schema: 1, minApp: 9, revision: release, navigation, books,
+  }));
   return url;
 }
 
