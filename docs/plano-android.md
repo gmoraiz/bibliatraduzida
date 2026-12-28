@@ -1,8 +1,8 @@
 # Bíblia Traduzida no Android
 
-**Decisão de 20/12/2026 — Android nativo com Kotlin, Jetpack Compose e Material 3.** O site continua com Astro e o PWA atual. Cada plataforma terá sua própria interface. O repositório compartilha o acervo, a identidade visual e os casos de teste. O aplicativo abre as quatro edições em modo avião desde a instalação. Uma etapa futura permitirá baixar apenas as revisões posteriores.
+**Decisão de 20/12/2026 — Android nativo com Kotlin, Jetpack Compose e Material 3.** O site continua com Astro e o PWA atual. Cada plataforma tem sua própria interface. O repositório compartilha o acervo, a identidade visual e os casos de teste. O aplicativo abre as quatro edições em modo avião desde a instalação. A versão 0.5.2 permite consultar as revisões e baixar os livros atualizados.
 
-O [projeto Android](../apps/android/README.md) inclui os 5.336 capítulos das quatro edições. A versão 0.5.1 abre em Gênesis 1 de 1950 no primeiro acesso e retoma a última passagem e as edições escolhidas nas aberturas seguintes. Os índices, as introduções, as explicações editoriais, a comparação e a criação de imagens e PDFs funcionam em modo avião. Consulte o [primeiro leitor](android/leitor-inicial.md), a [navegação](android/navegacao.md), os [índices](android/indices.md), o [refinamento do leitor](android/refinamento.md), os [links, citações e notas](android/passagens.md), o [compartilhamento](android/compartilhamento.md), a [comparação de edições](android/comparacao.md) e a [consulta às fontes](android/fontes.md).
+O [projeto Android](../apps/android/README.md) inclui os 5.336 capítulos das quatro edições. A versão 0.5.2 abre em Gênesis 1 de 1950 no primeiro acesso e retoma a última passagem e as edições escolhidas nas aberturas seguintes. Os índices, as introduções, as explicações editoriais, a comparação e a criação de imagens e PDFs funcionam em modo avião. Consulte o [primeiro leitor](android/leitor-inicial.md), a [navegação](android/navegacao.md), os [índices](android/indices.md), o [refinamento do leitor](android/refinamento.md), os [links, citações e notas](android/passagens.md), o [compartilhamento](android/compartilhamento.md), a [comparação de edições](android/comparacao.md), a [consulta às fontes](android/fontes.md) e a [atualização por livro](android/acervo.md).
 
 | Para trabalhar em | Abrir |
 | --- | --- |
@@ -46,7 +46,7 @@ Cada etapa deve poder ser demonstrada e testada sozinha. Usar os códigos do inv
 | 4. [Comparação adaptativa](android/comparacao.md) | C01–C04, N07, I04, L04–L05 | Duas a quatro edições em janelas compactas e amplas. Alterar a seleção, girar e abrir notas sem perder a referência. |
 | 5.1. [Fontes e mídia](android/fontes.md) | M01–M04 | Consultar PDFs sob demanda, ampliar diagramas offline, abrir o Wikisource e oferecer saída quando faltar texto. |
 | 5.2. [Atualização por livro](android/acervo.md) | O02–O04 | Aplicar uma revisão de um único livro, simular interrupção e confirmar leitura offline depois da atualização. |
-| 6. Teste interno | Todas as telas disponíveis | Validar instalação limpa e atualização sobre uma versão anterior, fluidez, acessibilidade e diferenças visuais em aparelhos reais. |
+| 6. [Teste interno](android/teste-interno.md) | Todas as telas disponíveis | Validar instalação limpa e atualização sobre uma versão anterior, fluidez, acessibilidade e diferenças visuais em aparelhos reais. Há resultados dos emuladores e do [Galaxy S26 no BrowserStack](android/teste-interno.md#galaxy-s26-no-browserstack). |
 
 **Manter Gênesis 1 e a nota (1) como cenário de regressão.** Antes de ampliar os componentes, repetir o fluxo de rolagem, abertura e retorno em aparelho. A primeira versão pública deve incluir as quatro edições completas e o atualizador de textos.
 

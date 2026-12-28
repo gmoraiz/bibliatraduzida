@@ -6,6 +6,12 @@ O site usa Astro e o [app planejado](docs/plano-android.md) usa Kotlin e Jetpack
 - Preserve Literata e as cores dos dois temas em [shared/tema.json](shared/tema.json). O layout pode variar para favorecer a leitura, os controles e a acessibilidade nativos. Ao mudar um comportamento de referência, atualize o inventário e o cenário correspondente.
 - Se uma tela ainda não existir ou uma verificação não puder ser executada, identifique a pendência e confira a parte disponível. Não declare paridade sem conferir. Alterações exclusivamente editoriais continuam seguindo as regras abaixo.
 
+## Entrega do APK pelo Google Drive
+
+O usuário autoriza, sem nova confirmação, o envio do APK deste projeto para a raiz de Meu Drive no Google Drive pessoal dele. Use sempre o nome `bibliatraduzida.apk` e mantenha o acesso privado.
+
+Se o arquivo já existir, envie o APK como nova versão do mesmo arquivo para substituir a anterior e preservar o link. Na primeira entrega com esse nome, se houver apenas a versão anterior `Biblia-Traduzida-Liturgia.apk`, renomeie-a para `bibliatraduzida.apk` e atualize-a. Se nenhum dos dois existir, crie o arquivo. Confira a conclusão do envio e informe o link ao usuário.
+
 # Edição e revisão do texto bíblico
 
 Para pedidos de **revisão**, **separação de capítulos**, **OCR**, **busca no Wikisource** ou **backlog**, siga a [skill editorial do projeto](.agents/skills/biblia/SKILL.md), inclusive quando o usuário escrever só o verbo, o livro e os capítulos.

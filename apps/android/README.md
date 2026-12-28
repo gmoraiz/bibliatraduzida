@@ -4,6 +4,8 @@ Abra esta pasta como projeto no Android Studio dentro do checkout completo. O pr
 
 ## Compilar e testar
 
+O Gradle usa Node.js para gerar o calendário da liturgia com os módulos do site. A geração funciona sem instalar pacotes do npm. Use `node` no PATH ou passe `"-PnodeExecutable=C:\caminho\node.exe"` ao Gradle.
+
 Use JDK 21, Android SDK Platform 37.0 e Build Tools 36.0.0. O Gradle localiza o SDK por `ANDROID_HOME` ou pelo `local.properties` do Android Studio. A primeira compilação e a primeira execução dos testes resolvem dependências na rede. O aplicativo instalado lê as quatro edições em modo avião.
 
 No PowerShell, a partir de `apps/android/`, execute os blocos necessários.
@@ -17,6 +19,49 @@ No PowerShell, a partir de `apps/android/`, execute os blocos necessários.
 O terceiro comando requer um dispositivo Android ou emulador iniciado. Em Linux ou macOS, use `sh gradlew` no lugar de `.\gradlew.bat`. O APK fica em `app/build/outputs/apk/debug/app-debug.apk`. Os relatórios locais ficam em `app/build/reports/tests/testDebugUnitTest/`.
 
 Os testes locais de interface usam Robolectric e geram imagens em `app/build/screenshots/`. Para refazer as capturas mesmo sem alterações, execute `.\gradlew.bat :app:testDebugUnitTest --rerun`. As dependências de teste não entram no aplicativo.
+
+### Liturgia diária
+
+Toque no aviso **Liturgia de hoje** ao abrir o aplicativo ou na primeira opção do menu, **Liturgia diária**. Toque na data para escolher um dia no calendário e confirmar com **OK**. Use as setas ou deslize para a esquerda para avançar um dia e para a direita para voltar. Use **Outras celebrações** e o nome da missa quando houver alternativas. A liturgia usa Pe. Figueiredo (1950) e funciona em modo avião.
+
+O aviso dura oito segundos por padrão. Uma borda discreta indica o tempo até ele sumir. Ele volta a cada nova entrada no leitor, mesmo se você já consultou a liturgia. Toque no X para dispensá-lo até amanhã. Ao consultar a liturgia, sua leitura continua salva até você abrir um capítulo. Veja o [funcionamento e a comparação com a web](../../docs/android/liturgia.md).
+
+### Teste interno da etapa 6
+
+Consulte o [registro do teste interno](../../docs/android/teste-interno.md) e a [galeria local](build/etapa6/conferencia.html). As capturas, os APKs e os relatórios em `build/` são temporários.
+
+Para conferir a instalação, use um emulador descartável sem o app, no tema claro, com modo avião ativado e Wi-Fi desligado. O [script](scripts/testar_instalacao.py) usa Python 3 e ADB. Ele recusa um emulador que já tem o leitor, deixa o APK instalado e não apaga dados. Execute cada linha em um emulador vazio, trocando os identificadores e o caminho da versão anterior conforme necessário. Os dois APKs de debug precisam ter a mesma assinatura.
+
+```powershell
+$apk = "app/build/outputs/apk/debug/app-debug.apk"
+python scripts/testar_instalacao.py emulator-5554 $apk --saida build/etapa6/limpa
+python scripts/testar_instalacao.py emulator-5556 $apk --anterior build/etapa51/biblia-traduzida-0.5.1-debug.apk --saida build/etapa6/atualizacao
+```
+
+Com o APK de debug instalado, use o emulador de teste em modo avião para incluir a consulta sem rede. O percurso longo registra 100 trocas por ações de acessibilidade, cinco aberturas da nota (1) e 20 comparações de Salmos 118. Faça as capturas em outra execução para não misturar a gravação com a medição.
+
+```powershell
+adb -s emulator-5554 install -r app/build/outputs/apk/androidTest/debug/app-debug-androidTest.apk
+adb -s emulator-5554 shell am instrument -w -e exercise true -e evidence true com.bibliatraduzida.test/androidx.test.runner.AndroidJUnitRunner
+adb -s emulator-5554 shell am instrument -w -e class com.bibliatraduzida.ReaderExerciseTest#hundredTurnsAndFourEditions -e exercise true -e endurance true com.bibliatraduzida.test/androidx.test.runner.AndroidJUnitRunner
+adb -s emulator-5554 logcat -d -s ReaderExercise:I
+```
+
+Para medir o tempo até o texto de Gênesis 1 e os quadros da rolagem de Salmos 118 com quatro edições, use o [Macrobenchmark](macrobenchmark/src/main/java/com/bibliatraduzida/macrobenchmark/ReadingBenchmark.kt). O alvo tem otimização de release, assinatura local de debug e pacote próprio `com.bibliatraduzida.benchmark`. O perfil por shell só é ativado nessa variante. Execute sem outras tarefas pesadas e com apenas o aparelho de teste conectado, desbloqueado e com API 29 ou posterior.
+
+```powershell
+.\gradlew.bat :macrobenchmark:connectedBenchmarkAndroidTest
+```
+
+Em emulador, acrescente `"-Pandroid.testInstrumentationRunnerArguments.androidx.benchmark.suppressErrors=EMULATOR"` apenas para exercitar o roteiro. Guarde o JSON e os rastreamentos em `macrobenchmark/build/outputs/connected_android_test_additional_output/`. As metas do plano exigem medições em hardware físico.
+
+### Textos e atualizações na versão 0.5.2
+
+[APK local de teste](build/etapa52/biblia-traduzida-0.5.2-debug.apk) · [Capturas web e Android](build/etapa52/conferencia.html)
+
+Abra **Menu → Textos e atualizações → Verificar atualizações**. A verificação consulta o catálogo e informa quais livros mudaram e o tamanho da transferência. Para iniciar o download, escolha **Atualizar textos**. Você pode fechar o painel e continuar lendo. Depois da instalação, escolha **Reabrir passagem** para manter o ponto da leitura. **Remover atualizações** volta aos textos do APK após confirmação.
+
+Compile dentro do repositório Git. O APK e o site identificam a publicação pelo horário do commit. A consulta online depende da publicação de `/textos.json` e dos pacotes no Pages. Veja os [testes e limites da etapa 5.2](../../docs/android/acervo.md#etapa-52-no-android-052).
 
 ### Fontes na versão 0.5.1
 
@@ -61,7 +106,7 @@ O argumento `exercise` habilita o percurso cronometrado, que fica fora da execu�
 
 ## Leitura e índices
 
-- A versão 0.5.1 começa em [Gênesis 1 de 1950](../../edicoes/figueiredo/genesis/1.json). A dica da primeira abertura mostra como escolher outro livro e comparar edições. Nas aberturas seguintes, a leitura volta à última passagem e às edições escolhidas. Para acessar os 73 livros, toque no nome do livro no início do capítulo ou abra a grade da barra e toque em **Livros**. O nome da edição à esquerda troca a tradução da mesma passagem.
+- A versão 0.5.2 começa em [Gênesis 1 de 1950](../../edicoes/figueiredo/genesis/1.json). A dica da primeira abertura mostra como escolher outro livro e comparar edições. Nas aberturas seguintes, a leitura volta à última passagem e às edições escolhidas. Para acessar os 73 livros, toque no nome do livro no início do capítulo ou abra a grade da barra e toque em **Livros**. O nome da edição à esquerda troca a tradução da mesma passagem.
 - Use o menu do cabeçalho para mudar o tema, abrir os índices ou consultar as quatro edições. No índice da edição, escolha o testamento e o livro. No índice do livro estão a introdução, os sumários e os números disponíveis. O botão de livro nessa barra retorna à leitura. No leitor, o título do capítulo e a grade na barra abrem a seleção rápida com atalhos para o índice e a introdução. Arraste para a esquerda para avançar e para a direita para voltar. O rodapé mostra os destinos e permite retornar ao topo.
 - `MainActivity` mantém celulares em retrato e deixa a orientação dos tablets a cargo do sistema a partir de 600 dp na menor dimensão. `Library` mantém o caminho de volta desta atividade e o estado de cada tela. Uma virada de página não acrescenta uma tela ao caminho.
 - O Gradle percorre o [catálogo](../../edicoes/index.json), valida e sincroniza os JSONs referenciados e gera `navegacao.json` e um arquivo compacto de sumários por livro. O [acervo](../../docs/android/acervo.md) continua na raiz do repositório. Os testes percorrem todos os capítulos e introduções.

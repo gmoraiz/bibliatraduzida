@@ -2,7 +2,29 @@
 
 [Plano de trabalho](../plano-android.md) · [Recursos do leitor](recursos.md) · [Conferência das plataformas](paridade.md)
 
-**Compromisso do app** — toda versão inclui os JSONs da revisão publicada escolhida para aquela compilação. A primeira leitura, inclusive de um livro nunca aberto, funciona em modo avião. O atualizador previsto permitirá baixar revisões posteriores sem reinstalar o app nem baixar novamente todo o acervo.
+**Compromisso do app** — toda versão inclui os JSONs da revisão publicada escolhida para aquela compilação. A primeira leitura, inclusive de um livro nunca aberto, funciona em modo avião. O leitor pode baixar revisões posteriores por livro.
+
+## Etapa 5.2 no Android 0.5.2
+
+Em **Menu → Textos e atualizações**, a folha inferior segue o padrão da comparação. **Fechar** e **Verificar atualizações** ficam juntos no rodapé. Se faltar largura com fonte ampliada, os botões podem ocupar duas linhas. A data da revisão identifica os textos instalados. A data da última verificação só aparece depois de uma consulta concluída com sucesso. Uma nova tentativa que falhe conserva essa data.
+
+Se o servidor responder HTTP 404 ou 410 à consulta de `/textos.json`, o painel informa que o catálogo ainda está indisponível. Se a resposta for ao pedido de um livro, o leitor pode consultar o catálogo novamente. A mensagem de falta de internet depende de falha de transporte e ausência de rede no Android. Há mensagens próprias para erro do serviço, gravação no aparelho, espaço insuficiente e validação.
+
+Uma nova revisão aparece com os livros de cada edição e o tamanho a baixar. A seta circular permite verificar novamente. **Atualizar textos** inicia um trabalho único do WorkManager. Fechar o painel mantém a tarefa. **Pausar** conserva pacotes completos e validados. O livro interrompido recomeça do início. Se todos os arquivos já estiverem prontos, **Concluir atualização** usa a cópia local. A passagem aberta conserva sua revisão até **Reabrir passagem** ou uma nova abertura do processo. A remoção exige confirmação e preserva as preferências de leitura.
+
+O [build do site](../../scripts/pwa.mjs) grava `/textos.json` após gerar os pacotes do PWA. O Android consulta a origem HTTPS fixa do projeto, sem redirecionamentos. O manifesto traz o esquema, a versão mínima do aplicativo, a navegação e as assinaturas dos livros. O horário do commit em segundos identifica a publicação. Gere o site e o APK a partir de commits identificados e publique em ordem crescente. Duas versões com o mesmo horário não avançam a revisão. O hash do conteúdo cobre o índice seguido dos capítulos em ordem, em UTF-8 com CRLF convertido em LF e um byte nulo após cada arquivo. Outra assinatura SHA-256 cobre os bytes gzip servidos pelo Pages.
+
+O [validador](../../apps/android/app/src/main/java/com/bibliatraduzida/reader/TextRelease.kt) confere caminhos, limites, assinaturas, capítulos e notas, e refaz os sumários. O [armazenamento](../../apps/android/app/src/main/java/com/bibliatraduzida/reader/TextStore.kt) guarda os livros por assinatura em área privada excluída do backup. A troca do manifesto ativo usa uma renomeação atômica no mesmo diretório. Uma nova instalação do APK reaproveita a revisão local mais recente quando todos os livros continuam disponíveis. Na abertura do processo, o leitor descarta arquivos temporários e diretórios sem referência.
+
+### Repetir a verificação
+
+1. Na raiz, execute `node --test tests/pwa.test.js` e `npm run build` com Node 20 ou posterior.
+2. No PowerShell, defina `$env:ANDROID_TEXT_PACKAGES = (Resolve-Path dist).Path` e entre em `apps/android`.
+3. Execute `.\gradlew.bat :app:testDebugUnitTest --tests "*TextStoreTest" --rerun`. A variável habilita a verificação de todos os pacotes gerados contra o APK. Os demais testes usam uma revisão temporária de Gênesis de 1950. Interrompem a escrita e a ativação, reabrem o armazenamento, conferem passagem, nota e índice sem rede e simulam falta de espaço, pacote truncado, esquema incompatível, atualização do APK e remoção.
+
+O PWA oferece baixar a coleção inteira. O Android já inclui os textos e só oferece buscar revisões. A [comparação local](../../apps/android/build/etapa52/conferencia.html) usa Gênesis 1 de 1950 no Chrome e no Robolectric em 390 × 844, 800 × 1.024 e 1.280 × 800. Inclui tema escuro no tablet e fonte ampliada na janela larga. O ensaio local com os 292 pacotes gerados pelo empacotador do PWA confirmou assinaturas e equivalência dos índices.
+
+Na revisão do painel, o tablet virtual de 600 × 1.024 abriu Gênesis 6 de 1950. Em modo avião, a verificação informou falta de conexão. Com o Wi-Fi restaurado, o site respondia, mas o catálogo público devolvia HTTP 404 antes da publicação. O app informou que o catálogo estava indisponível. Fechar e reabrir o painel retirou o aviso anterior sem perder a passagem. Falta conferir o download após a publicação, o ciclo completo em aparelho físico, TalkBack e a janela dividida.
 
 ## O que entra no APK 0.3.0
 
@@ -12,7 +34,7 @@ O índice derivado `assets/navegacao.json` reúne identificadores, nomes, idioma
 
 Na [etapa 2.2](indices.md), o build também extrai de `src/data/catalog.js` os nomes curtos em português usados pelo site. A ordem, os títulos de leitura, os grupos e o conteúdo vêm de `edicoes/`. O catálogo de navegação indica se existe introdução. Ao abrir o índice de um livro, o app lê o respectivo `index.json` e `assets/sumarios/<edição>/<livro>.json` em uma corrotina de E/S. As 292 tabelas geradas têm 667.243 bytes antes da compressão e 276.609 bytes comprimidos no APK desta revisão. Cada uma inclui somente capítulos com cabeçalho, suas seções e as notas necessárias às chamadas. A lista de capítulos do livro determina a ordem inclusive nas lacunas. Não é preciso abrir os 150 capítulos dos Salmos para montar o índice.
 
-Ao implementar atualizações por livro, regenerar ou distribuir esses mesmos dados junto da revisão que lhes deu origem. O manifesto e o atualizador ficam para a etapa 5.2. Na [etapa 5.1](fontes.md), o APK inclui os dois diagramas de Lucas 3 e preserva suas descrições. Os fac-símiles ficam no cache privado após a primeira consulta. O catálogo registra os atalhos de introdução disponíveis.
+Na [etapa 5.1](fontes.md), o APK inclui os dois diagramas de Lucas 3 e preserva suas descrições. Os fac-símiles ficam no cache privado após a primeira consulta. O catálogo registra os atalhos de introdução disponíveis.
 
 Na [etapa 3](passagens.md), os dados de cada correção vêm do próprio capítulo ou da nota já incluída no índice de sumários. A descrição e a explicação estão disponíveis sem rede. A permissão `INTERNET` atende à consulta explícita da fotografia em HTTPS. O aplicativo mantém em memória apenas a imagem do detalhe enquanto estiver aberto. Desde a etapa 5.1, a página indicada no PDF abre sobre a nota. Os links externos e a imagem integral abrem no navegador. O aplicativo usa a permissão normal `ACCESS_NETWORK_STATE` para identificar falta de rede.
 
@@ -25,7 +47,7 @@ Na [etapa 3](passagens.md), os dados de cada correção vêm do próprio capítu
 
 ## Atualizações escolhidas pelo leitor
 
-**Unidade inicial proposta — livro de uma edição.** Se um capítulo de Gênesis de 1950 mudar, baixar apenas o pacote desse livro e os metadados que mudaram. Os outros 291 livros das quatro edições permanecem locais. Uma mudança só na interface deve transferir zero pacotes de texto. Essa estratégia aproveita o formato atual do PWA. O tamanho do bloco dentro do APK pode ser diferente da unidade baixada.
+**A unidade de atualização é um livro de uma edição.** Se um capítulo de Gênesis de 1950 mudar, basta baixar o manifesto e o pacote desse livro. Os outros 291 livros das quatro edições permanecem locais. Uma mudança só na interface dispensa a transferência de pacotes de texto.
 
 | Situação | Comportamento esperado |
 | --- | --- |
