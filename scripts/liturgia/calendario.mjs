@@ -221,8 +221,22 @@ function temporal(d, md, ano, { p, epifania, inicioAdvento, batismo, familia }) 
     chaveTemporal: chave, cicloTemporal: ciclo };
 }
 
-// Uma memória pode usar exatamente o formulário da féria. O identificador
-// da celebração então muda, mas a chave de leitura continua a do temporal.
+// Uma escolha explícita pode ter leituras sugeridas, mesmo quando a
+// memória, celebrada em dia útil, normalmente acompanha a féria.
+function opcaoDoSanto(md, santo, tempo) {
+  const id = 'santos.' + md;
+  const propria = santo.grau === 'festa' || santo.leiturasProprias;
+  const ciclo = santo.consultaPascal && tempo === 'pascoa' ? 'pascoa' : '';
+  return { id, titulo: santo.titulo, grau: santo.grau, chave: propria ? id : 'consulta.' + md, ciclo };
+}
+
+const memoriasMoveis = {
+  50: { id: 'mae-da-igreja', chave: 'mae-da-igreja', ciclo: '', grau: 'memoria',
+    titulo: 'Bem-aventurada Virgem Maria, Mãe da Igreja' },
+  69: { id: 'imaculado-coracao', chave: 'imaculado-coracao', ciclo: '', grau: 'memoria',
+    titulo: 'Imaculado Coração da Bem-aventurada Virgem Maria' },
+};
+
 function comOpcoes(t, principal, ...outras) {
   const feria = { id: 'dia', titulo: t.titulo, chave: t.chave, ciclo: t.ciclo, grau: 'feria' };
   const opcoes = principal ? [principal, ...outras, feria] : [feria, ...outras];
@@ -252,17 +266,11 @@ function aplicarProprio(t, d, md, anoBR) {
 
   // Notificação de 24/03/2018. A Mãe da Igreja prevalece sobre as outras
   // memórias. Solenidades e festas já foram resolvidas acima.
-  if (d === p + 50) return { ...t, titulo: 'Bem-aventurada Virgem Maria, Mãe da Igreja',
-    chave: 'mae-da-igreja', ciclo: '', grau: 'memoria' };
+  if (d === p + 50) return { ...t, ...memoriasMoveis[50] };
   if (domingo || t.tempo === 'quaresma' || md >= '12-17') return t;
-  const fixa = santo && {
-    id: 'santos.' + origem, titulo: santo.titulo, grau,
-    chave: santo.leiturasProprias ? 'santos.' + origem : t.chave,
-    ciclo: santo.leiturasProprias ? '' : t.ciclo,
-  };
+  const fixa = santo && opcaoDoSanto(origem, santo, t.tempo);
   if (d === p + 69) {
-    const coracao = { id: 'imaculado-coracao', titulo: 'Imaculado Coração da Bem-aventurada Virgem Maria',
-      chave: 'imaculado-coracao', ciclo: '', grau: 'memoria' };
+    const coracao = memoriasMoveis[69];
     // Prot. 2671/98/L. Na coincidência de duas memórias obrigatórias
     // ambas se tornam facultativas, e também se pode celebrar a féria.
     if (grau === 'memoria') return comOpcoes(t, { ...coracao, grau: 'facultativa' }, { ...fixa, grau: 'facultativa' });
@@ -271,12 +279,38 @@ function aplicarProprio(t, d, md, anoBR) {
   if (!fixa) return t;
   if (grau === 'a-confirmar') return { ...t, memoriaEmRevisao: santo.titulo };
   if (grau === 'facultativa') return comOpcoes(t, null, fixa);
-  return { ...t, ...fixa };
+  if (santo.leiturasProprias) return { ...t, ...fixa };
+  return { ...t, id: fixa.id, titulo: fixa.titulo, grau };
 }
 
 function celebracaoNacional(d, anoBR, md = iso(d).slice(5)) {
   const t = temporal(d, md, anoBR.ano, anoBR);
   return aplicarProprio(t, d, md, anoBR);
+}
+
+// Consultar o dia civil original depois de resolver as transferências.
+// Uma solenidade transferida pode ter ocupado a data de outra festa.
+// Não reintroduzir a solenidade na data que ficou livre.
+function incluirConsultas(dia, md, distanciaPascoa) {
+  const santo = santoral[md];
+  const extras = [];
+  if (santo && ['memoria', 'facultativa', 'festa'].includes(santo.grau)) {
+    const opcao = opcaoDoSanto(md, santo, dia.tempo);
+    if (opcao.id !== dia.id && opcao.id !== dia.chave && !dia.opcoes?.some(o => o.id === opcao.id)) {
+      if (santo.solenidadeLocal && dia.chave.startsWith('comum.') && dia.diaSemana === 0) {
+        opcao.chave = 'local.' + md;
+        opcao.grau = 'solenidade';
+        opcao.ambito = 'Solenidade onde é padroeiro principal ou titular da igreja';
+      }
+      extras.push(opcao);
+    }
+  }
+  const movel = memoriasMoveis[distanciaPascoa];
+  if (movel && dia.chave !== movel.chave) extras.push(movel);
+  if (!extras.length) return dia;
+  const { id = 'dia', titulo, chave, ciclo, grau } = dia;
+  const opcoes = dia.opcoes ?? [{ id, titulo, chave, ciclo, ...(grau && { grau }) }];
+  return { ...dia, id, opcoes: [...opcoes, ...extras.map(o => ({ ...o, somenteConsulta: true }))] };
 }
 
 // A inversão troca os formulários das duas solenidades, sem trocar a
@@ -299,11 +333,16 @@ export function calcularCalendario(data, celebracao) {
   const d = Date.parse(data) / diaMs;
   const ano = Number(data.slice(0, 4));
   const anoBR = calendarioAnual(ano);
-  const nacional = celebracaoNacional(d, anoBR, data.slice(5));
+  const md = data.slice(5);
+  const nacional = celebracaoNacional(d, anoBR, md);
   const decisao = anoBR.excecoes.get(d);
-  const dia = decisao ? decidirExcecao(nacional, decisao, anoBR) : nacional;
+  const dia = incluirConsultas(decisao ? decidirExcecao(nacional, decisao, anoBR) : nacional, md, d - anoBR.p);
   if (!celebracao) return { data, ...dia };
   const opcao = dia.opcoes?.find(o => o.id === celebracao);
   if (!opcao) throw new RangeError('Celebração indisponível nesta data');
+  if (opcao.somenteConsulta) {
+    const { segundaLeituraDominical, previsaoTransferencia, ambito, ...contexto } = dia;
+    return { data, ...contexto, ...opcao };
+  }
   return { data, ...dia, ...opcao };
 }

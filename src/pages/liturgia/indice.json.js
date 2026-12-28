@@ -6,7 +6,9 @@ import { pathToFileURL } from 'node:url';
 export async function GET() {
   const url = pathToFileURL(resolve('scripts/liturgia/liturgia.mjs'));
   const { prepararIndice } = await import(/* @vite-ignore */ url.href);
-  const auditoria = new Set(['fontes', 'fonteModelo', 'fontesComplementares', 'motivo', 'dataModelo', 'partesPendentes']);
+  // O seletor permite consultar a fonte de cada formulário, inclusive
+  // quando uma festa do próprio coincide com o domingo.
+  const auditoria = new Set(['fontes', 'fontesComplementares', 'motivo', 'dataModelo', 'partesPendentes']);
   const json = JSON.stringify(prepararIndice(), (key, value) => auditoria.has(key) ? undefined : value);
   return new Response(json, { headers: { 'Content-Type': 'application/json' } });
 }

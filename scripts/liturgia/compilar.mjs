@@ -4,6 +4,7 @@ import { resolve } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { amostrasBrasileiras, fonteDiocese, gravar, lerFonte } from './arquivos.mjs';
 import { santoral } from '../../shared/liturgia/santoral.mjs';
+import { consultas, consultasPascais, solenidadesLocais } from '../../shared/liturgia/fontes/consultas.mjs';
 import { calcularCalendario } from './calendario.mjs';
 import { chaveLecionario } from './lecionario.mjs';
 
@@ -43,6 +44,22 @@ export function compilar() {
       const { grupos, conferenciaBrasilPendente, fontesComplementares } = dia;
       tabela.set(id, { dataModelo: dia.data, fonteModelo, conferenciaBrasilPendente, fontesComplementares, grupos });
     }
+  }
+  // As sugestões não são amostras de um dia civil. Não participam da
+  // escolha da missa nacional nem substituem seus formulários feriais.
+  function incluir(id, modelo, local = false) {
+    const tipos = ['1ª leitura', 'Salmo', ...(local ? ['2ª leitura'] : []), 'Evangelho'];
+    const { leituras, selecao, fonteModelo } = modelo ?? {};
+    if (!selecao || !fonteModelo?.startsWith('https://') ||
+        leituras?.length !== tipos.length || leituras.some(ref => !ref.trim()))
+      throw new Error('Seleção de leituras incompleta em ' + id);
+    tabela.set(id, { fonteModelo, selecao, grupos: { dia: tipos.map((tipo, i) => [tipo, leituras[i]]) } });
+  }
+  for (const [md, santo] of Object.entries(santoral)) {
+    if (santo.leiturasProprias || !['memoria', 'facultativa'].includes(santo.grau)) continue;
+    incluir('consulta.' + md, consultas[md]);
+    if (santo.consultaPascal) incluir('consulta.' + md + '.pascoa', consultasPascais[md]);
+    if (santo.solenidadeLocal) incluir('local.' + md, solenidadesLocais[md], true);
   }
   const segundas = {};
   for (const [md, { segundaLeitura }] of Object.entries(santoral)) {

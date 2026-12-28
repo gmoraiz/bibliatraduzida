@@ -1,0 +1,79 @@
+[
+  {
+    "livro": "1-corintios",
+    "capitulo": 2,
+    "versiculo": 10,
+    "parte": "a",
+    "ate": "pelo seu espírito:",
+    "motivo": "A revelação pelo Espírito encerra a leitura antes da explicação de 10b.",
+    "fontes": [
+      "https://liturgia.pt/leccionarios/santoral/7_17_Doutores.pdf"
+    ]
+  },
+  {
+    "livro": "salmos",
+    "capitulo": 30,
+    "versiculo": 16,
+    "parte": "bc",
+    "de": "Livra-me das mãos dos meus inimigos",
+    "motivo": "A última estrofe começa com a súplica de libertação.",
+    "fontes": [
+      "https://liturgia.pt/leccionarios/santoral/7_15_Martires.pdf"
+    ]
+  },
+  {
+    "livro": "apocalipse",
+    "capitulo": 12,
+    "versiculo": 12,
+    "parte": "a",
+    "ate": "e vós os que habitais neles.",
+    "motivo": "O convite à alegria precede o lamento sobre a terra e o mar.",
+    "fontes": [
+      "https://liturgia.pt/leccionarios/santoral/7_15_Martires.pdf"
+    ]
+  },
+  {
+    "livro": "2-timoteo",
+    "capitulo": 2,
+    "versiculo": 22,
+    "parte": "b",
+    "de": "segue a justiça",
+    "motivo": "A leitura de Santo Irineu começa com a exortação positiva.",
+    "fontes": [
+      "https://liturgia.pt/leccionarios/santoral/7_06_Jun.pdf"
+    ]
+  },
+  {
+    "livro": "1-tessalonicenses",
+    "capitulo": 2,
+    "versiculo": 2,
+    "parte": "b",
+    "de": "tivemos liberdade em nosso Deus",
+    "motivo": "O início para São Pio X vem depois da referência a Filipos.",
+    "fontes": [
+      "https://liturgia.pt/leccionarios/santoral/7_08_Ago.pdf"
+    ]
+  },
+  {
+    "livro": "isaias",
+    "capitulo": 66,
+    "versiculo": 14,
+    "parte": "c",
+    "ate": "a favor de seus servos,",
+    "motivo": "Para Santa Teresa do Menino Jesus, a leitura termina com a ação de Deus a favor de seus servos.",
+    "fontes": [
+      "https://liturgia.pt/leccionarios/santoral/7_10_Out.pdf"
+    ]
+  },
+  {
+    "livro": "isaias",
+    "capitulo": 8,
+    "versiculo": 10,
+    "parte": "c",
+    "de": "Porque Deus é conosco.",
+    "motivo": "Em Nossa Senhora de Loreto, a citação isolada de 8,10c conserva a frase sobre o Emanuel.",
+    "fontes": [
+      "https://www.catholic-resources.org/Lectionary/2002USL-Sanctoral.htm"
+    ]
+  }
+]

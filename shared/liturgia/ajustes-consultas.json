@@ -1,0 +1,37 @@
+[
+  {
+    "referenciaBR": "Sl 97(98),1.2-3a.3b-4.5-6",
+    "livro": "salmos",
+    "destino": "Sl 97,1.2-3ab.3cd-4.5-6",
+    "estado": "conferido",
+    "motivo": "O corpo do salmo de São José de Anchieta inclui a casa de Israel na segunda estrofe. A terceira começa pelos confins da terra, apesar da letra indicada no cabeçalho.",
+    "fontes": ["https://paroquiadatrindade.com/liturgia/?h=20260609"]
+  },
+  {
+    "referenciaBR": "Sl 111(112),1-2.3-4.5-7a.7b-8.9",
+    "livro": "salmos",
+    "destino": "Sl 111,1-2.3-4.5-7ab.7c-8.9",
+    "cortes": [
+      {"capitulo": 111, "versiculo": 7, "parte": "ab", "ate": "Não temerá ouvir palavra má. <sup data-nota=\"fn111_7\">(4)</sup>"},
+      {"capitulo": 111, "versiculo": 7, "parte": "c", "de": "O seu coração está sempre aparelhado"}
+    ],
+    "estado": "conferido",
+    "motivo": "Para São Vicente de Paulo, a terceira estrofe inclui as notícias más. A quarta começa pela confiança no Senhor.",
+    "fontes": ["https://paroquiadatrindade.com/liturgia/?h=20240927"]
+  },
+  {
+    "referenciaBR": "Sl 111(112),1-2.3-4.5-6.7-8.9",
+    "livro": "salmos",
+    "destino": "Sl 111,1-2.3-4.5-7a.7bc-8.9",
+    "cortes": [
+      {"capitulo": 111, "versiculo": 7, "parte": "a", "ate": "A memória do justo será eterna:"},
+      {"capitulo": 111, "versiculo": 7, "parte": "bc", "de": "Não temerá ouvir palavra má."}
+    ],
+    "estado": "conferido",
+    "motivo": "A terceira estrofe termina com a memória do justo em 7a de 1950. A quarta começa pelas notícias más, como em Sl 111 de 10/08/2026.",
+    "fontes": [
+      "https://liturgia.pt/leccionarios/santoral/7_19_Santos.pdf#page=21",
+      "https://diocesedeuberlandia.org.br/liturgia/2026-08-10/"
+    ]
+  }
+]
