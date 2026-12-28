@@ -13,7 +13,8 @@ const carregar = (livro, numero) => prepararCapitulo(ler(livro, numero));
 test('o dia civil vem do relógio local e o índice do site não contém transcrições', () => {
   assert.equal(dataLocal(new Date(2026, 0, 9, 23, 59)), '2026-01-09');
   assert.equal(dataLocal(new Date(2026, 0, 10, 0, 0)), '2026-01-10');
-  assert.equal(Object.keys(indice.celebracoes).length, 758);
+  assert.equal(Object.keys(indice.celebracoes).length, 848);
+  for (const modelo of Object.values(indice.celebracoes)) assert.match(modelo.fonteModelo, /^https:\/\//);
   assert.doesNotMatch(JSON.stringify(indice), /"texto":/);
   assert.equal(consultarData('2050-06-26', indice).conferenciaBrasilPendente, true);
 });
@@ -42,7 +43,10 @@ test('setas atravessam a virada do ano e fevereiro sem ultrapassar o calendário
 
 test('a solenidade de São Pedro e São Paulo oferece duas missas e a segunda-feira seguinte tem uma', () => {
   const domingo = consultarData('2026-06-28', indice);
-  assert.equal(domingo.opcoes, undefined);
+  assert.deepEqual(domingo.opcoes.map(o => o.id), ['dia', 'santos.06-28']);
+  const irineu = consultarData('2026-06-28', indice, { celebracao: 'santos.06-28' });
+  assert.deepEqual(Object.keys(irineu.formularios), ['dia']);
+  assert.equal(irineu.formularios.dia[0].referencia, '2Tm 2,22b-26');
   assert.deepEqual(Object.keys(domingo.formularios), ['vigilia', 'dia']);
   assert.equal(domingo.formularios.vigilia[0].referencia, 'At 3,1-10');
   assert.equal(domingo.formularios.dia[0].referencia, 'At 12,1-11');

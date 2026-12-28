@@ -332,15 +332,23 @@ function mostrarCelebracoes(dia) {
   }
   if (!dia.opcoes) return;
   const notas = [];
-  if (dia.ambito) notas.push(dia.ambito);
-  if (dia.grau === 'facultativa') notas.push('Memória facultativa');
+  if (dia.somenteConsulta) notas.push('Para consulta');
+  else if (dia.ambito) notas.push(dia.ambito);
+  else if (dia.grau === 'facultativa') notas.push('Memória facultativa');
+  if (dia.selecao) notas.push(dia.selecao);
   memoria.textContent = notas.join(' · ');
+  if (dia.somenteConsulta || dia.selecao) {
+    const fonte = elemento('a', 'Fonte das leituras ↗');
+    fonte.href = dia.fonteModelo;
+    memoria.append(' · ', fonte);
+  }
   memoria.hidden = !notas.length;
   celebracoes.hidden = false;
-  celebracoes.onclick = () => abrirEscolha('Celebrações do dia', dia.opcoes.map(opcao => {
+  celebracoes.onclick = () => abrirEscolha('Celebrações', dia.opcoes.map(opcao => {
     const link = elemento('a');
     const nome = elemento('span', opcao.titulo);
-    if (opcao.ambito) nome.append(elemento('small', opcao.ambito));
+    const detalhe = [opcao.somenteConsulta && 'Para consulta', opcao.ambito].filter(Boolean).join(' · ');
+    if (detalhe) nome.append(elemento('small', detalhe));
     link.append(nome);
     if (opcao.id === dia.id) link.setAttribute('aria-current', 'true');
     const url = new URL(location.pathname, location.origin);

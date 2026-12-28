@@ -163,9 +163,16 @@ test('celebrações móveis distinguem coincidência facultativa de precedência
     assert.deepEqual(opcoes.map(o => o.id), ['imaculado-coracao', outra, 'dia']);
     assert.deepEqual(opcoes.map(o => o.grau), ['facultativa', 'facultativa', 'feria']);
   }
-  assert.equal(conferirChave('2020-06-01', 'mae-da-igreja').opcoes, undefined);
-  assert.equal(conferirChave('2028-06-24', 'santos.06-24').opcoes, undefined);
-  assert.equal(conferirChave('2066-05-31', 'santos.05-31').opcoes, undefined);
+  for (const [data, principal, consulta] of [
+    ['2020-06-01', 'mae-da-igreja', 'santos.06-01'],
+    ['2028-06-24', 'santos.06-24', 'imaculado-coracao'],
+    ['2066-05-31', 'santos.05-31', 'mae-da-igreja'],
+  ]) {
+    const dia = conferirChave(data, principal);
+    assert.equal(dia.opcoes[1].id, consulta);
+    assert.equal(calcularCalendario(data, consulta).somenteConsulta, true);
+    assert.ok(!dia.somenteConsulta);
+  }
   assert.match(conferirChave('2050-04-17', 'pascoa.2.0', 'A').titulo, /Divina Misericórdia/);
 });
 
@@ -175,8 +182,13 @@ test('facultativas respeitam o calendário do Brasil, os domingos e os dias priv
   assert.match(titulo('2026-10-05'), /Benedito/);
   assert.match(titulo('2026-10-06'), /Faustina/);
   assert.match(titulo('2026-10-09'), /Newman/);
-  assert.equal(titulo('2027-09-05'), undefined);
-  assert.equal(titulo('2026-02-27'), undefined);
+  assert.match(titulo('2027-09-05'), /Teresa de Calcutá/);
+  assert.match(titulo('2026-02-27'), /Gregório de Narek/);
+  for (const data of ['2027-09-05', '2026-02-27']) {
+    const dia = calcularCalendario(data);
+    assert.equal(dia.chave, dia.chaveTemporal);
+    assert.equal(dia.opcoes[1].somenteConsulta, true);
+  }
   assert.equal(titulo('2026-07-17'), undefined);
   assert.match(calcularCalendario('2026-07-17').memoriaEmRevisao, /Inácio/);
 });

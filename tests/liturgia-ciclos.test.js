@@ -10,12 +10,14 @@ const evangelho = data => dia(data).at(-1).referencia;
 const blocos = d => Object.values(d.formularios).flat();
 const indice = JSON.parse(JSON.stringify(prepararIndice()));
 
-test('a escolha muda o formulário apenas quando há leituras próprias', () => {
+test('a escolha distingue a memória mariana, a seleção do santo e a féria', () => {
   const data = '2026-06-13';
   const santo = obterLiturgia(data, 'santos.06-13');
   assert.match(santo.titulo, /Santo Antônio/);
-  assert.deepEqual(santo.formularios, obterLiturgia(data, 'dia').formularios);
-  assert.equal(santo.formularios.dia.at(-1).referencia, 'Mt 5,33-37');
+  assert.equal(santo.formularios.dia.length, 3);
+  assert.equal(santo.formularios.dia.at(-1).referencia, 'Lc 10,1-9');
+  assert.ok(!santo.somenteConsulta);
+  assert.equal(obterLiturgia(data, 'dia').formularios.dia.at(-1).referencia, 'Mt 5,33-37');
   assert.equal(evangelho(data), 'Lc 2,41-51');
   assert.equal(obterLiturgia('2067-06-11', 'santos.06-11').formularios.dia.at(-1).referencia, 'Mt 10,7-13');
   assert.throws(() => obterLiturgia(data, 'santos.06-11'), RangeError);
@@ -26,6 +28,58 @@ test('a escolha muda o formulário apenas quando há leituras próprias', () => 
       assert.deepEqual(consultarData(d, indice, { celebracao: id }), JSON.parse(JSON.stringify(obterLiturgia(d, id))));
     }
   }
+});
+
+test('domingo prevalece e a consulta usa a solenidade local documentada, sem antecipação', () => {
+  const data = '2027-06-13';
+  const domingo = obterLiturgia(data);
+  assert.equal(domingo.chaveLecionario, 'comum.11.0.B');
+  assert.deepEqual(domingo.opcoes.map(o => o.id), ['dia', 'santos.06-13']);
+  assert.deepEqual(obterLiturgia(data, 'dia').formularios, domingo.formularios);
+  const santo = obterLiturgia(data, 'santos.06-13');
+  assert.equal(santo.somenteConsulta, true);
+  assert.match(santo.fonteModelo, /arquidioceseolindarecife/);
+  assert.deepEqual(santo.formularios.dia.map(b => b.referencia),
+    ['Is 61,1-3a', 'Sl 88(89),2-3.4-5.21-22.25.27', '1Cor 2,1-10a', 'Lc 10,1-9']);
+  const segunda = santo.formularios.dia[2];
+  assert.match(recortar(segunda.livro, segunda.versiculos.at(-1)), /pelo seu espírito:$/);
+  assert.throws(() => obterLiturgia('2027-06-12', 'santos.06-13'), RangeError);
+  assert.equal(obterLiturgia('2028-06-13').chaveLecionario, 'comum.10.2.II');
+  assert.equal(obterLiturgia('2038-06-13').chave, 'pentecostes');
+  assert.equal(obterLiturgia('2038-06-13', 'santos.06-13').formularios.dia[0].referencia, 'At 13,26-33');
+});
+
+test('consulta recupera o próprio, a seleção do santo ou o Comum, inclusive na Páscoa', () => {
+  for (const [data, id, primeira] of [
+    ['2026-12-27', 'santos.12-27', '1Jo 1,1-4'],
+    ['2027-09-05', 'santos.09-05', 'Is 58,6-11'],
+    ['2026-10-04', 'santos.10-04', 'Gl 6,14-18'],
+    ['2019-06-09', 'santos.06-09', '1Cor 9,16-19.22-23'],
+    ['1973-06-03', 'santos.06-03', 'Ap 21,5-7'],
+    ['2026-07-26', 'santos.07-26', 'Eclo 44,1.10-15'],
+  ]) {
+    const consulta = consultarData(data, indice, { celebracao: id });
+    assert.ok(consulta.somenteConsulta, data);
+    assert.equal(consulta.formularios.dia[0].referencia, primeira);
+    assert.deepEqual(consulta, JSON.parse(JSON.stringify(obterLiturgia(data, id))));
+    assert.notDeepEqual(consulta.formularios, obterLiturgia(data).formularios);
+  }
+});
+
+test('cada seleção respeita a divisão das estrofes e a numeração de 1950', () => {
+  const salmo = data => obterLiturgia(data, 'santos.' + data.slice(5)).formularios.dia[1];
+  const estrofe = (bloco, n) => bloco.versiculos.filter(v => v.grupo === n)
+    .map(v => recortar(bloco.livro, v)).join(' ');
+  const anchieta = salmo('2019-06-09');
+  assert.match(estrofe(anchieta, 2), /casa de Israel\.$/);
+  assert.match(estrofe(anchieta, 3), /^Viram todos os limites/);
+  const dulce = salmo('2028-08-13');
+  const vicente = salmo('2026-09-27');
+  assert.match(estrofe(dulce, 4), /^Não temerá ouvir palavra má/);
+  assert.match(estrofe(vicente, 3), /Não temerá ouvir palavra má/);
+  assert.match(estrofe(vicente, 4), /^O seu coração está sempre aparelhado/);
+  const monica = obterLiturgia('2028-08-27', 'santos.08-27').formularios.dia[0];
+  assert.deepEqual(monica.versiculos.map(v => v.versiculo), [1, 2, 3, 4, 16, 17, 18, 19, 20, 21]);
 });
 
 test('a inversão local das solenidades é restrita às duas datas e preserva o dia civil', () => {
@@ -44,10 +98,15 @@ test('a inversão local das solenidades é restrita às duas datas e preserva o 
 });
 
 test('o índice gerado preserva as fontes e os cortes de cada celebração e ciclo', () => {
-  assert.equal(Object.keys(indice.celebracoes).length, 758);
+  assert.equal(Object.values(indice.celebracoes).filter(m => m.dataModelo).length, 758);
   assert.equal(Object.keys(indice.segundas).length, 4);
   for (const [k, modelo] of Object.entries(indice.celebracoes)) {
-    assert.equal(chaveLecionario(calcularCalendario(modelo.dataModelo)), k);
+    if (modelo.dataModelo) assert.equal(chaveLecionario(calcularCalendario(modelo.dataModelo)), k);
+    else {
+      assert.match(k, /^(consulta|local)\./);
+      assert.ok(modelo.selecao);
+      assert.ok(blocos(modelo).every(b => !b.avisos.length), k);
+    }
     assert.match(modelo.fonteModelo, /^https:\/\//);
     for (const b of blocos(modelo)) {
       assert.ok(b.livro, k + ' ' + b.referencia);
@@ -98,6 +157,11 @@ test('400 anos civis completos exercitam todas as entradas e opções da tabela'
   for (let t = Date.UTC(2000, 0, 1); t < Date.UTC(2400, 0, 1); t += 86400000) {
     const data = new Date(t).toISOString().slice(0, 10);
     const dia = calcularCalendario(data);
+    if (dia.opcoes) {
+      assert.equal(dia.opcoes[0].id, dia.id, data);
+      assert.equal(new Set(dia.opcoes.map(o => o.id)).size, dia.opcoes.length, data);
+      assert.ok(!dia.somenteConsulta, data);
+    }
     for (const opcao of dia.opcoes ?? [dia]) {
       const id = chaveLecionario({ ...dia, ...opcao });
       assert.ok(indice.celebracoes[id]?.formularios.dia.length, data + ' ' + id);
