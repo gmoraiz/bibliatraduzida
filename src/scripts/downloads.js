@@ -1,13 +1,11 @@
 import { inventory, removeTexts, savePackage } from '../utils/offline-store.js';
 import { downloadSize, downloadState } from '../utils/downloads.js';
+import { showLoading } from './loading.js';
 
 const toggle = document.querySelector('#download-toggle');
-const tip = document.querySelector('.download-tip');
-const hintKey = 'biblia:download-hint';
-const hintLimit = 2;
-let offeredOnPage = false;
 const panel = document.querySelector('#downloads');
 const status = panel.querySelector('[role=status]');
+showLoading(status, 'Preparando a leitura sem internet…', 6);
 const info = panel.querySelector('[data-info]');
 const description = panel.querySelector('[data-description]');
 const rows = panel.querySelectorAll('[data-edition]');
@@ -23,44 +21,11 @@ let saved;
 let controller;
 let refreshId = 0;
 
-function dismissHint() {
-  if (tip.contains(document.activeElement)) toggle.focus({ preventScroll: true });
-  tip.hidden = true;
-  toggle.removeAttribute('aria-describedby');
-}
-
-function offerDownload() {
-  if (offeredOnPage || panel.open || !navigator.onLine || document.hidden || window.scrollY > 0) return;
-  if (document.querySelector('.tool-menu[open], #book-selector.open, .fn-popup.active, #intro-modal.open, #pdf-modal.open')) return;
-  try {
-    const shown = Number(localStorage.getItem(hintKey)) || 0;
-    if (shown >= hintLimit) return;
-    localStorage.setItem(hintKey, String(shown + 1));
-  } catch { return; }
-  // Retomar o foco ou recuperar a conexão não consome a segunda dica.
-  offeredOnPage = true;
-  tip.hidden = false;
-  toggle.setAttribute('aria-describedby', 'download-hint');
-  document.addEventListener('click', dismissHint, { once: true });
-  window.addEventListener('scroll', dismissHint, { once: true, passive: true });
-  window.addEventListener('pagehide', dismissHint, { once: true });
-  setTimeout(() => { if (!tip.matches(':focus-within, :hover')) dismissHint(); }, 10000);
-}
-
-document.addEventListener('keydown', event => {
-  if (event.key === 'Escape' && !tip.hidden) dismissHint();
+toggle.addEventListener('click', () => {
+  panel.showModal();
+  panel.scrollTop = 0;
+  refresh();
 });
-
-for (const button of document.querySelectorAll('[aria-controls="downloads"]')) {
-  button.hidden = false;
-  button.onclick = () => {
-    offeredOnPage = true;
-    dismissHint();
-    panel.showModal();
-    panel.scrollTop = 0;
-    refresh();
-  };
-}
 finish.onclick = panel.querySelector('[data-close]').onclick = () => panel.close();
 panel.onclick = event => { if (event.target === panel) panel.close(); };
 panel.onclose = () => { details.open = false; };
@@ -76,8 +41,6 @@ function renderShortcut(state, done, total) {
   toggle.classList.toggle('pending', !running && state !== 'complete');
   toggle.classList.toggle('downloading', running);
   toggle.style.setProperty('--progress', (done / total * 100) + '%');
-  if (state !== 'new' || running) dismissHint();
-  else offerDownload();
 }
 
 function render(message = '') {
@@ -148,7 +111,6 @@ async function refresh(message) {
     render(message);
   } catch {
     if (id !== refreshId) return;
-    dismissHint();
     toggle.classList.remove('pending', 'downloading');
     toggle.title = 'Leitura sem internet';
     toggle.setAttribute('aria-label', 'Downloads · ' + toggle.title);
@@ -197,8 +159,6 @@ async function change(clear = false) {
   controller = new AbortController();
   refreshId++;
   if (clear) {
-    // Quem removeu os livros já conhece o atalho.
-    try { localStorage.setItem(hintKey, String(hintLimit)); } catch {}
     action.hidden = finish.hidden = remove.hidden = true;
     status.textContent = 'Removendo textos…';
   } else render();

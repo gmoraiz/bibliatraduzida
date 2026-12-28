@@ -36,17 +36,12 @@ export function configureComparisonPicker(picker, editions, onChange) {
 }
 
 export function addRemoveComparisonButton(header, edition, remove) {
-  let actions = header.querySelector('.chapter-header-actions');
-  if (!actions) {
-    actions = document.createElement('div');
-    actions.className = 'chapter-header-actions';
-    header.append(actions);
-  }
   const button = document.createElement('button');
   button.type = 'button';
   button.className = 'ver-original-btn compare-undo-btn';
-  button.textContent = '✕ Desfazer comparação';
+  button.textContent = '✕';
+  button.title = 'Desfazer comparação com ' + edition.edicao;
   button.setAttribute('aria-label', 'Desfazer comparação com ' + edition.edicao);
   button.onclick = () => remove(edition.id);
-  actions.append(button);
+  header.append(button);
 }

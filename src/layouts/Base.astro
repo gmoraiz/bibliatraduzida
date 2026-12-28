@@ -23,6 +23,7 @@ const {
 } = Astro.props;
 
 import '../styles/global.css';
+import '../styles/reader.css';
 ---
 <!DOCTYPE html>
 <html lang={lang}>
@@ -54,12 +55,23 @@ import '../styles/global.css';
   <meta name="apple-mobile-web-app-title" content="Biblia Traduzida">
   <link rel="manifest" href="/manifest.webmanifest">
   <link rel="icon" type="image/png" sizes="192x192" href="/icons/icon-192.png">
+  <link rel="icon" type="image/svg+xml" sizes="any" href="/icons/favicon.svg">
   <link rel="apple-touch-icon" sizes="180x180" href="/icons/icon-180.png">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Literata:ital,opsz,wght@0,7..72,400;0,7..72,600;1,7..72,400&display=swap" rel="stylesheet">
+  <script is:inline>
+    // Evita pintar o início e o tema claro antes da retomada.
+    if (matchMedia('(display-mode: standalone)').matches || navigator.standalone) {
+      document.documentElement.classList.add('installed');
+      if (location.pathname === '/' || location.pathname === '/index.html') {
+        document.documentElement.classList.add('resuming');
+        setTimeout(() => document.documentElement.classList.remove('resuming'), 4000);
+      }
+    }
+  </script>
 </head>
 <body>
+  <script is:inline>
+    try { if (localStorage.getItem('biblia:theme') === 'dark') document.body.classList.add('dark-mode'); } catch {}
+  </script>
   <slot />
   {themeFab && (
     <!-- Botão flutuante de modo noturno (páginas sem barra própria) -->

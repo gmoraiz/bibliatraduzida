@@ -73,12 +73,12 @@ export function buildPwa(output) {
     entryPoints: [fileURLToPath(new URL('../public/service-worker.js', import.meta.url))],
     bundle: true, write: false, format: 'iife',
   }).outputFiles[0].text;
-  const shell = ['/', '/manifest.webmanifest', '/icons/icon-180.png', '/icons/icon-192.png', '/icons/icon-512.png'];
+  const shell = ['/', '/manifest.webmanifest'];
   const revisions = {};
 
   for (const file of readdirSync(output, { recursive: true }).sort()) {
     const path = '/' + file.split(sep).join('/');
-    if (path.startsWith('/_astro/') && /\.(css|js)$/.test(path)) {
+    if (/^\/icons\/[^/]+\.(png|svg)$/.test(path) || (path.startsWith('/_astro/') && /\.(css|js|ttf)$/.test(path))) {
       shell.push(path);
     } else if (path.startsWith('/edicoes/') && path.endsWith('.json')) {
       revisions[path] = revision(read(file));
@@ -92,12 +92,17 @@ export function buildPwa(output) {
   const packagesUrl = revisions['/edicoes/index.json'] && buildPackages(output, read, revisions);
   if (packagesUrl) shell.push(packagesUrl);
 
+  // A primeira leitura acompanha a instalação. A rota do capítulo permanece
+  // no índice, para continuar respeitando as revisões e os livros baixados.
+  const firstChapter = '/figueiredo/genesis/1/';
+  if (revisions[firstChapter]) shell.push(firstChapter + 'index.html');
+
   // O índice só contém caminhos e assinaturas. O acervo continua sob demanda.
   const index = JSON.stringify(revisions);
   const indexUrl = `/pwa-revisoes.${revision(index)}.json`;
   writeFileSync(join(output, indexUrl), index);
   const assets = shell.map(path => [path, revision(read(path === '/' ? 'index.html' : path))]);
   const version = revision(JSON.stringify([worker, assets, indexUrl]));
-  const build = { version, shell, indexUrl, packagesUrl };
+  const build = { version, shell, indexUrl, packagesUrl, firstChapter };
   writeFileSync(join(output, 'service-worker.js'), `self.BIBLIA_BUILD = ${JSON.stringify(build)};\n${worker}`);
 }

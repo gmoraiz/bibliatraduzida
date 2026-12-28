@@ -1,4 +1,5 @@
 import { readFiles, signature } from '../src/utils/offline-store.js';
+import theme from '../shared/tema.json';
 
 // O build do Astro injeta a versão, os arquivos da interface e o índice de revisões.
 const build = self.BIBLIA_BUILD;
@@ -15,6 +16,10 @@ async function install() {
     if (!await matchesRevision(await cache.match(path), path.split('.').at(-2))) {
       throw new Error('Índice de leitura divergente');
     }
+  }
+  const first = await cache.match(build.firstChapter + 'index.html');
+  if (first && !await matchesRevision(first, (await getRevisions())[build.firstChapter])) {
+    throw new Error('Revisão divergente no primeiro capítulo');
   }
   await self.skipWaiting();
 }
@@ -39,7 +44,7 @@ async function retireCache(name, readings) {
     const url = new URL(request.url);
     if (url.origin !== self.location.origin) continue;
     const path = url.pathname;
-    const asset = path.startsWith('/_astro/') && /\.(js|css)$/.test(path);
+    const asset = path.startsWith('/_astro/') && /\.(js|css|ttf)$/.test(path);
     const reading = legacy && index[path];
     if (!reading && !(asset && !build.shell.includes(path))) continue;
     if (await readings.match(path)) continue;
@@ -65,6 +70,32 @@ async function matchesRevision(response, revision) {
   return await signature(await response.clone().arrayBuffer()) === revision;
 }
 
+function offlinePage() {
+  // A raiz do aplicativo instalado tentaria abrir esta mesma página.
+  // Recarregar mantém a consulta e o fragmento, que não chega ao worker.
+  const font = build.shell.find(path => path.includes('literata_regular') && path.endsWith('.ttf'));
+  return new Response(`<!doctype html><html lang="pt-BR"><head><meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Leitura sem internet | Bíblia Traduzida</title>
+    <style>
+      ${font ? `@font-face{font-family:Literata;src:url("${font}")}` : ''}
+      body{background:${theme.light.paper};color:${theme.light.ink};--accent:${theme.light.accent};
+        font:18px/1.65 Literata,Georgia,serif;margin:12vh auto;padding:0 20px;max-width:34rem}
+      body.dark{background:${theme.dark.paper};color:${theme.dark.ink};--accent:${theme.dark.accent}}
+      h1{font-size:1.75rem;line-height:1.35}
+      a,button{display:inline-flex;align-items:center;min-height:48px;color:var(--accent);
+        background:none;border:0;font:inherit;padding:0 16px;cursor:pointer}
+      button{background:var(--accent);color:${theme.light.paper};border-radius:10px}
+      .dark button{color:${theme.dark.paper}}
+    </style></head><body>
+    <script>try{if(localStorage.getItem('biblia:theme')==='dark')document.body.classList.add('dark')}catch{}</script>
+    <main><h1>Leitura sem internet</h1>
+    <p>Esta página ainda não foi salva neste aparelho. Conecte-se à internet e tente novamente.</p>
+    <button type="button" onclick="location.reload()">Tentar novamente</button>
+    <a href="${build.firstChapter}">Abrir Gênesis 1</a></main></body></html>`,
+    { status: 503, headers: { 'Content-Type': 'text/html; charset=utf-8' } });
+}
+
 async function readContent(path, revision) {
   const cache = await caches.open(READINGS);
   const saved = await cache.match(path);
@@ -74,7 +105,10 @@ async function readContent(path, revision) {
   // não deve apagar a última cópia nem impedir a leitura da resposta recebida.
   let response;
   try {
-    response = await fetch(path, { cache: 'no-cache' });
+    if (!saved && path === build.firstChapter) {
+      response = await (await appCache()).match(path + 'index.html');
+    }
+    response ||= await fetch(path, { cache: 'no-cache' });
   } catch {
     if (saved) return saved;
     if (path.endsWith('.json')) return Response.error();
@@ -83,11 +117,7 @@ async function readContent(path, revision) {
       const chapter = await downloaded(path, cache);
       if (chapter) return chapter;
     }
-    return new Response('<!doctype html><html lang="pt-BR"><meta charset="utf-8">' +
-      '<meta name="viewport" content="width=device-width, initial-scale=1">' +
-      '<title>Leitura offline</title><p>Esta página ainda não foi salva neste aparelho.</p>' +
-      '<a href="/">Voltar à página inicial</a></html>',
-      { status: 503, headers: { 'Content-Type': 'text/html; charset=utf-8' } });
+    return offlinePage();
   }
   // Durante a publicação o servidor ainda pode entregar arquivos de outra versão.
   if (!response.ok || !await matchesRevision(response, revision)) return saved || response;

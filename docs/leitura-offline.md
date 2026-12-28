@@ -7,7 +7,7 @@ consultados na comparação. A primeira visita por link direto também é salva
 quando o serviço offline assume o controle. A instalação precisa terminar com
 internet. O modo de desenvolvimento do Astro não registra o serviço.
 
-A instalação inclui `/liturgia/` e seu índice de leituras. Para consultar um
+A instalação inclui a fonte Literata, Gênesis 1 de 1950, `/liturgia/` e seu índice de leituras. Para consultar um
 dia ainda não aberto sem internet, conclua o download dos livros antes de
 desconectar. A liturgia usa Pe. Figueiredo (1950) mesmo com outra edição
 no histórico. Com o serviço ativo, cada consulta salva os capítulos lidos,
@@ -28,22 +28,21 @@ com o texto instalado. O acesso à CNBB requer internet.
   Preserva outros caches, inclusive os reservados a downloads. Os PDFs e as
   imagens do acervo continuam dependendo da internet.
 
-O navegador ou o usuário ainda podem remover os dados do site. A página inicial
-guarda o histórico de leitura separadamente. Uma entrada no histórico, por si
+O PWA instalado abre a última leitura, incluindo edições em comparação e
+posição no versículo. Sem histórico válido, começa em Gênesis 1 de 1950.
+A consulta à liturgia e aos índices preserva a posição. Um link direto abre
+seu próprio destino. No navegador, **Continuar lendo** oferece os quatro
+livros recentes. O histórico fica separado do cache.
+
+O navegador ou o usuário ainda podem remover os dados do site. Uma entrada no histórico, por si
 só, não confirma que o capítulo esteja salvo.
 
 ## Baixar todos os textos
 
-Na página inicial ou em qualquer capítulo, toque na **seta de download**
-ao lado do botão de tema. O atalho **Leitura sem internet**, depois das
-edições na página inicial, abre o mesmo painel. No celular, arraste o painel
-para baixo para fechar.
-
-Quem ainda não baixou os livros vê a dica até duas vezes por navegador,
-em páginas ou visitas diferentes. A bolinha vermelha indica que há textos para baixar, um download
-pausado ou uma atualização disponível. Durante a transferência, um círculo
-mostra o progresso no próprio ícone. Quando todos os textos estão em dia,
-o ícone fica sem marca.
+Na barra ampla, use o ícone de download. Em telas menores, abra **Menu → Textos e atualizações**. A bolinha no ícone ou no menu
+indica que há textos para baixar, um download pausado ou uma atualização
+disponível. Durante a transferência, um círculo mostra o progresso no ícone
+do download. No celular, arraste o painel para baixo para fechar.
 
 Confira o tamanho por edição e escolha **Baixar tudo**. Você pode fechar
 o painel durante o download. Mantenha a página aberta até a conclusão.
@@ -105,10 +104,9 @@ e das estruturas de armazenamento.
 ### Como verificar
 
 1. Execute `node --test tests/*.test.js`, `npm run build` e `npm run preview`.
-   Use o endereço local do preview. Em um perfil novo, confira a dica ao lado
-   do ícone de download. Dispense a dica e recarregue para vê-la pela segunda
-   vez. Dispense e recarregue de novo. Só a bolinha deve ficar.
-   Teste o painel na página inicial e pelo cabeçalho de um capítulo.
+   No endereço local do preview, abra o painel pelo ícone ou pelo menu na página inicial
+   e no capítulo. Confira a indicação de pendência. Depois da instalação do
+   serviço, abra pelo ícone sem rede e confira Gênesis 1 em um perfil novo.
 2. Teste uma visita direta com comparação sem baixar o acervo. Abra a mesma
    passagem em outra aba sem rede e confira texto, estilos e comparação.
 3. Simule pouco espaço livre, depois restaure a cota. Inicie o download,

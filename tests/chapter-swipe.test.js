@@ -26,3 +26,9 @@ test('um gesto curto e rápido avança, mas um toque impreciso não', () => {
   assert.equal(shouldTurn(70, 390, 0.1), false);
   assert.equal(shouldTurn(20, 390, 1.5), false);
 });
+
+test('a virada de capítulo ou dia cancela ao inverter ou recuar e parar', () => {
+  assert.equal(shouldTurn(150, 390, 0, 205), true);
+  assert.equal(shouldTurn(150, 390, 0, 206), false);
+  assert.equal(shouldTurn(150, 390, -1.2, 180), false);
+});

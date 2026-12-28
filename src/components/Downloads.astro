@@ -1,29 +1,13 @@
 ---
 import editions from '../../edicoes/index.json';
 ---
-<div class="download-shortcut" lang="pt-BR">
-  <button class="icon-btn" id="download-toggle" type="button" aria-haspopup="dialog"
-    aria-controls="downloads" aria-label="Downloads para leitura sem internet" title="Leitura sem internet">
-    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor"
-      stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-      <path d="M12 3v12m-5-5 5 5 5-5M4 15v4a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-4" />
-    </svg>
-  </button>
-  <div class="download-tip" hidden>
-    <button type="button" id="download-hint" aria-haspopup="dialog" aria-controls="downloads">
-      Baixe os livros para ler sem internet.
-    </button>
-    <button type="button" data-dismiss aria-label="Dispensar dica">✕</button>
-  </div>
-</div>
-
 <dialog id="downloads" aria-labelledby="download-title" lang="pt-BR">
   <div class="download-sheet">
     <div class="download-heading">
       <h2 id="download-title">Leitura sem internet</h2>
       <button type="button" class="icon-btn" data-close aria-label="Fechar downloads">✕</button>
     </div>
-    <p role="status">Preparando a leitura sem internet…</p>
+    <p role="status"></p>
     <div data-info hidden>
       <p data-description></p>
       <progress hidden aria-label="Livros atualizados neste aparelho"></progress>
@@ -53,84 +37,6 @@ import editions from '../../edicoes/index.json';
 </script>
 
 <style>
-  .download-shortcut { position: relative; flex: none; display: flex; }
-  .download-shortcut .icon-btn { position: relative; }
-  .download-shortcut .pending::after {
-    content: '';
-    position: absolute;
-    top: 4px;
-    right: 4px;
-    width: 12px;
-    height: 12px;
-    background: #dc362f;
-    border: 2px solid var(--paper);
-    border-radius: 50%;
-  }
-  #download-toggle.downloading::after {
-    content: '';
-    position: absolute;
-    inset: 3px;
-    border-radius: 50%;
-    background: conic-gradient(var(--accent) var(--progress), var(--rule) 0);
-    mask: radial-gradient(closest-side, transparent calc(100% - 2px), black 100%);
-  }
-
-  .download-tip:not([hidden]) {
-    display: flex;
-    align-items: center;
-    position: absolute;
-    z-index: 100;
-    top: calc(100% + 8px);
-    right: -38px;
-    width: min(218px, 100vw - 32px);
-    background: var(--accent);
-    color: var(--paper);
-    border-radius: 10px;
-    box-shadow: 0 6px 16px rgb(31 27 22 / 14%);
-  }
-  .download-tip::before {
-    content: '';
-    position: absolute;
-    right: 52px;
-    top: -6px;
-    width: 12px;
-    height: 12px;
-    background: inherit;
-    transform: rotate(45deg);
-  }
-  .download-tip button {
-    border: 0;
-    background: none;
-    color: inherit;
-    cursor: pointer;
-    font: 400 14px/1.35 var(--font-text);
-    min-height: 40px;
-  }
-  .download-tip button:focus-visible { outline: 2px solid currentColor; outline-offset: -4px; }
-  #download-hint { padding: 7px 0 7px 14px; text-align: left; text-wrap: balance; }
-  [data-dismiss] { flex: none; width: 40px; }
-  /* No leitor, uma linha entre a barra e o nome do livro. */
-  :global(.chapter-topbar) .download-tip:not([hidden]) {
-    width: max-content;
-    max-width: calc(100vw - 24px);
-    top: calc(100% + 3px);
-    right: -36px;
-    border-radius: 8px;
-  }
-  :global(.chapter-topbar) .download-tip button { min-height: 30px; font-size: 13px; }
-  :global(.chapter-topbar) #download-hint { padding: 5px 0 5px 12px; }
-  :global(.chapter-topbar) [data-dismiss] { width: 34px; }
-  /* Na página inicial a dica cabe na própria barra, sem cobrir o título. */
-  @media (max-width: 899px), (min-width: 1080px) {
-    :global(.home-bar) .download-tip:not([hidden]) {
-      width: min(206px, 100vw - 108px);
-      right: calc(100% + 6px);
-      top: 50%;
-      transform: translateY(-50%);
-    }
-    :global(.home-bar) .download-tip::before { right: -5px; top: calc(50% - 6px); }
-  }
-
   #downloads {
     margin: auto;
     padding: 0;

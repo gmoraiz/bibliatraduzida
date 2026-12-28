@@ -117,6 +117,15 @@ test('uma falha de acesso mantém o outro capítulo e as âncoras da leitura', a
   assert.ok(linhas.at(-1).html);
 });
 
+test('as setas de 1 João remetem ao primeiro versículo de cada capítulo no dia dos Santos Inocentes', async () => {
+  const primeira = dia('2026-12-28')[0];
+  const linhas = await lerBloco(primeira, carregar);
+  assert.equal(primeira.livro, '1-joao');
+  const destinos = linhas.filter(l => l.novoCapitulo).map(l => [l.capitulo, l.versiculo]);
+  assert.deepEqual(destinos, [[1, 5], [2, 1]]);
+  assert.deepEqual(destinos, [...capitulosDoBloco(primeira)]);
+});
+
 test('uma lacuna de Ester não autoriza buscar o capítulo 4 nem inventar um versículo', async () => {
   const bloco = dia('2050-03-03')[0];
   assert.deepEqual([...capitulosDoBloco(bloco)], [[14, null]]);

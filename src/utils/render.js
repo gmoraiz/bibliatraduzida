@@ -137,7 +137,7 @@ export function renderVerseHtml(item, notes, numbered, prefix, comparison = fals
     const note = text + endnotes;
     return (item.chamadaAntes ? [note, title] : [title, note]).filter(Boolean).join(' ');
   }
-  const margin = item.margem ? `<small class="verse-margin">À margem — ${linkCorrections(item.margem, passageRefs)}</small>` : '';
+  const margin = item.margem ? `<small class="verse-margin"><strong>À margem</strong> ${linkCorrections(item.margem, passageRefs)}</small>` : '';
   const number = item.n === 0 ? '' : (item.numeroImpresso ?? item.n);
   const headings = (item.headings || []).map((heading, i) => {
     const key = `${prefix}_${verseId}_h${i}`;
@@ -299,7 +299,7 @@ export function bindFootnotes() {
 }
 
 // No celular a nota abre como painel inferior: arrastar para baixo fecha.
-const SHEET_MEDIA = '(max-width: 600px)';
+const SHEET_MEDIA = '(max-width: 1024px)';
 const SHEET_CLOSE_DISTANCE = 80;
 
 function bindSheetDrag() {

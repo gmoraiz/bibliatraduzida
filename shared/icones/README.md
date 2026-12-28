@@ -21,7 +21,7 @@ A [camada adaptativa](../../apps/android/app/src/main/res/mipmap-anydpi-v26/ic_l
 
 ## Origem e manutenção
 
-O [retrato oval do site](../../public/pe.figueiredo.png), de 292 × 417 px, serviu como referência para a edição por IA. A imagem ampliada reconstitui detalhes da gravura e prolonga os ombros. Para consulta histórica, use o original. O [livro do Android anterior](historico/ic_bible.xml) está preservado aqui. Os ícones do site e do PWA continuam em [public/icons](../../public/icons/).
+O [retrato oval do site](../../public/pe.figueiredo.png), de 292 × 417 px, serviu como referência para a edição por IA. A imagem ampliada reconstitui detalhes da gravura e prolonga os ombros. Para consulta histórica, use o original. O [livro do Android anterior](historico/ic_bible.xml) está preservado aqui. O site e o PWA usam [public/icons](../../public/icons/). O favicon combina a silhueta de notificação com o fundo do lançador. Os PNGs de 180, 192 e 512 px seguem o recorte do Google Play. A versão `maskable-512.png` tem margem adicional para as máscaras do sistema.
 
 Para refazer os recursos a partir do PNG e do SVG, na raiz do monorepo com as dependências do npm instaladas, execute
 
@@ -30,13 +30,13 @@ node scripts/gerar-icones.mjs
 node --test tests/icones.test.js tests/tema.test.js
 ```
 
-O [gerador](../../scripts/gerar-icones.mjs) grava o PNG do Google Play, os três PNGs do catálogo iOS e os recursos do Android. A prévia apresenta simulações estáticas. Confira a instalação pelo [cenário O05](../../docs/android/paridade.md) antes de atualizar as evidências.
+O [gerador](../../scripts/gerar-icones.mjs) grava o PNG do Google Play, os três PNGs do catálogo iOS, os recursos do Android e os ícones da web em `public/icons/` e `icons/`. A prévia apresenta simulações estáticas. Confira a instalação pelo [cenário O05](../../docs/android/paridade.md) antes de atualizar as evidências.
 
 ## Conferência da instalação
 
 As [capturas lado a lado](android.png) mostram recortes do emulador Pixel 8 com API 37, 1.080 × 2.400 px e 420 dpi. A gaveta e a tela de informações do aplicativo mostram o livro na versão 0.2.3 e o retrato na 0.3.0. Na abertura a frio em tema claro, o Android exibiu a camada do retrato diretamente sobre o papel do leitor. O [sistema decide se exibe o fundo do ícone conforme o contraste](https://developer.android.com/develop/ui/views/launch/splash-screen). Para a web, a referência é o [PNG de 192 px](../../public/icons/icon-192.png) do manifesto local.
 
-A comparação cobre apenas o ícone. O site preserva o enquadramento antigo até a futura troca. As demais máscaras, as cores temáticas e as aparências do iOS na prévia são simulações. Faltam a conferência em aparelhos físicos e a importação no Xcode.
+A comparação cobre apenas o ícone. A captura histórica da web mostra o enquadramento anterior à adoção do retrato do Android. As demais máscaras, as cores temáticas e as aparências do iOS na prévia são simulações. Faltam a conferência em aparelhos físicos e a importação no Xcode.
 
 Os [testes dos arquivos](../../tests/icones.test.js) medem o rosto nas cinco densidades e verificam os formatos do Google Play e do catálogo iOS. O maior raio medido até a altura do queixo foi de 30,41 dp, dentro dos 33 dp protegidos. No Android, o [teste com Robolectric](../../apps/android/app/src/test/java/com/bibliatraduzida/LauncherIconTest.kt) renderiza as duas camadas temáticas e verifica os vazados da miniatura. Para repeti-lo no PowerShell, em `apps/android`, execute
 

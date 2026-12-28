@@ -48,6 +48,10 @@ export function populateReader(root, path) {
     find('.edition-options').append(option);
   }
   find('#nav-book-title').textContent = index.titulo;
+  find('#chapter-unit').textContent = book === 'salmos' ? 'Salmo' : 'Capítulo';
+  find('#compare-principal').textContent = current.edicao;
+  find('[data-book-index]').href = `/${edition}/${book}/`;
+  find('[data-edition-index]').href = `/${edition}/`;
   if (navigator.onLine) {
     const trail = document.createElement('p');
     trail.className = 'page-footer edition-trail';
@@ -60,28 +64,14 @@ export function populateReader(root, path) {
   for (const a of root.querySelectorAll('[data-book-id]')) {
     a.href = `/${edition}/${a.dataset.bookId}/1/`;
     a.classList.toggle('current-book', a.dataset.bookId === book);
+    a.querySelector('small').textContent = chapters[a.dataset.bookId]?.length ?? '';
   }
-  const links = find('#chapter-links');
-  if (index.introducao) {
-    find('#intro-content').innerHTML = index.introducao;
-    const intro = link('#', 'Introdução');
-    intro.className = 'intro-link';
-    intro.onclick = () => { window.openIntro(); return false; };
-    links.append(intro);
-  }
-  for (const n of index.capitulos) {
-    const a = link(`/${edition}/${book}/${n}/`, n);
-    if (n === chapter) {
-      a.className = 'current';
-      a.setAttribute('aria-current', 'page');
-    }
-    links.append(a);
-  }
+  if (index.introducao) find('#intro-content').innerHTML = index.introducao;
   function pager(side, adjacent, other, edge) {
     const target = adjacent == null ? other : book;
     const n = adjacent ?? chapters[other]?.at(edge);
     if (n == null) return;
-    const label = adjacent == null ? find(`[data-book-id="${other}"]`)?.textContent : 'Capítulo ' + n;
+    const label = adjacent == null ? find(`[data-book-id="${other}"] span`)?.textContent : 'Capítulo ' + n;
     const a = link(`/${edition}/${target}/${n}/`, '');
     a.id = 'bot-' + side;
     a.className = 'pager-link pager-' + side;
@@ -102,9 +92,10 @@ export function populateReader(root, path) {
   action(chapterData.link, 'Wikisource', 'link');
   action(assets.pdfOldUrl, 'PDF original', 'original');
   action(assets.pdfUrl, 'PDF 1950', 'recent');
+  if (!find('#action-bar .action-btn')) find('[data-sheet="action-bar"]').remove();
   find('.chapter-heading').insertAdjacentHTML('beforeend', renderChapterTitleNote(chapterData, 'main'));
   const summary = renderChapterSummary(chapterData, 'main');
   if (summary) find('#nav').insertAdjacentHTML('beforeend',
-    `<div class="nav-summary"><hr class="heading-rule"><div class="summary">${summary}</div></div>`);
+    `<div class="nav-summary"><div class="summary">${summary}</div></div>`);
   find('#content').insertAdjacentHTML('beforeend', renderChapterHtml(chapterData));
 }

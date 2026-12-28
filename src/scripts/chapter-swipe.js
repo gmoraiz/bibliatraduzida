@@ -11,7 +11,9 @@ export function swipeDirection(dx, dy) {
   return dx < 0 ? 'next' : 'prev';
 }
 
-export function shouldTurn(distance, width, speed) {
+export function shouldTurn(distance, width, speed, furthest = distance) {
+  // Um recuo deliberado cancela a virada mesmo após soltar o dedo em repouso.
+  if (speed < -0.55 || (furthest - distance >= 56 && speed < 0.55)) return false;
   return distance >= width * 0.3 || (distance >= 56 && speed > 0.55);
 }
 
@@ -34,7 +36,7 @@ async function fetchPreview(path) {
   const page = document.createElement('div');
   page.className = 'chapter-page';
   page.append(...source.querySelectorAll('#topbar, #nav, #col-primary, #bottomnav'));
-  page.querySelectorAll('.tool-menu > div, .fn-popup, .pdf-fallback-header > :not(.summary), script, iframe, dialog, .download-tip')
+  page.querySelectorAll('.tool-menu > nav, .fn-popup, .pdf-fallback-header > :not(.summary), script, iframe, dialog')
     .forEach(node => node.remove());
   page.querySelectorAll('[id], [name]').forEach(node => {
     node.removeAttribute('id');
@@ -43,27 +45,16 @@ async function fetchPreview(path) {
   return page;
 }
 
-function showPreview(link, previous, pending) {
+export function showPageTurn(previous, content, moving, top = 0) {
   const layer = document.createElement('div');
   layer.className = previous ? 'chapter-preview previous' : 'chapter-preview';
+  layer.style.top = top + 'px';
   layer.setAttribute('aria-hidden', 'true');
   layer.inert = true;
   const sheet = document.createElement('div');
-  const label = document.createElement('p');
-  label.className = 'chapter-preview-label';
-  label.textContent = link.querySelector('span').textContent;
-  sheet.append(label);
+  sheet.append(content);
   layer.append(sheet);
   document.body.append(layer);
-  pending.then(page => {
-    if (!page || !layer.isConnected) return;
-    const icon = page.querySelector('.icon-btn[aria-pressed]');
-    if (icon) icon.innerHTML = document.getElementById('theme-toggle-btn').innerHTML;
-    const download = page.querySelector('.download-shortcut button');
-    const current = document.getElementById('download-toggle');
-    if (download && current) download.classList.toggle('pending', current.classList.contains('pending'));
-    label.replaceWith(page);
-  });
 
   // Ao voltar, a folha atual sai por cima da anterior. Ao avançar,
   // a nova folha cobre a atual. Todas seguem o mesmo relógio do gesto.
@@ -78,7 +69,7 @@ function showPreview(link, previous, pending) {
   document.documentElement.classList.add('turning-chapter');
   const motions = [slide(layer, previous ? -100 : 100, 0)];
   if (previous) motions.push(slide(sheet, 78, 0));
-  for (const node of document.querySelectorAll('#topbar, #nav, #main-area, #bottomnav')) {
+  for (const node of document.querySelectorAll(moving)) {
     motions.push(slide(node, 0, previous ? 100 : -22));
   }
   return {
@@ -126,6 +117,30 @@ export function initChapterSwipe() {
   if (document.readyState === 'complete') preload();
   else window.addEventListener('load', preload, { once: true });
 
+  bindPageSwipe(reader, {
+    area: '#main-area, .nav-summary',
+    links,
+    show(link, previous) {
+      const label = document.createElement('p');
+      label.className = 'chapter-preview-label';
+      label.textContent = link.querySelector('span').textContent;
+      const top = window.scrollY <= 0 ? document.getElementById('topbar').getBoundingClientRect().bottom : 0;
+      preview(link).then(page => {
+        if (!page || !label.isConnected) return;
+        const bar = page.querySelector('.chapter-topbar');
+        if (bar) bar.style.display = top ? 'none' : '';
+        label.replaceWith(page);
+      });
+      return showPageTurn(previous, label, '#nav, #main-area, #bottomnav', top);
+    },
+    open(link) { window.location.assign(link.href); },
+  });
+}
+
+// Capítulos e dias da liturgia usam os mesmos limites e cancelamentos.
+export function bindPageSwipe(reader, { area, links, show, open }) {
+  if (!window.PointerEvent || !reader.animate) return;
+  const reduced = matchMedia('(prefers-reduced-motion: reduce)');
   let drag = null;
   function reset() {
     drag?.view?.remove();
@@ -146,14 +161,14 @@ export function initChapterSwipe() {
 
   reader.addEventListener('pointerdown', event => {
     if (drag || event.pointerType !== 'touch' || !event.isPrimary || !reader.classList.contains('swipe-enabled')) return;
-    if (!event.target.closest('#main-area, .nav-summary')) return;
+    if (!event.target.closest(area)) return;
     if (event.clientX < EDGE || event.clientX > innerWidth - EDGE) return;
     if (event.target.closest('a, button, input, summary, .fnref, .fn-popup, .pdfjs-canvas-wrap')) return;
-    if (document.querySelector('.fn-popup.active, .tool-menu[open], #pdf-modal.open, #pdf-panel.open, #book-selector.open, #intro-modal.open')) return;
+    if (document.querySelector('dialog[open], .fn-popup.active, .tool-menu[open], #pdf-modal.open, #pdf-panel.open, #intro-modal.open')) return;
     if (!window.getSelection().isCollapsed) return;
     drag = {
       id: event.pointerId, x: event.clientX, y: event.clientY, width: innerWidth,
-      sampleX: event.clientX, sampleTime: event.timeStamp,
+      sampleX: event.clientX, sampleTime: event.timeStamp, furthest: 0,
     };
   });
 
@@ -164,11 +179,12 @@ export function initChapterSwipe() {
     if (!drag.link) {
       const direction = swipeDirection(dx, event.clientY - drag.y);
       if (!direction) return;
-      if (!links[direction]) return reset();
+      if (!links[direction] || links[direction].disabled || event.timeStamp - drag.sampleTime > 500) return reset();
       drag.link = links[direction];
       drag.sign = direction === 'prev' ? 1 : -1;
-      if (!reduced.matches) drag.view = showPreview(drag.link, direction === 'prev', preview(drag.link));
+      if (!reduced.matches) drag.view = show(drag.link, direction === 'prev');
     }
+    drag.furthest = Math.max(drag.furthest, dx * drag.sign);
     if (event.timeStamp - drag.sampleTime > 100) {
       drag.sampleTime = event.timeStamp;
       drag.sampleX = event.clientX;
@@ -186,11 +202,12 @@ export function initChapterSwipe() {
     turn.ending = true;
     const distance = (event.clientX - turn.x) * turn.sign;
     const speed = (event.clientX - turn.sampleX) * turn.sign / Math.max(1, event.timeStamp - turn.sampleTime);
-    const commit = shouldTurn(distance, turn.width, speed);
+    const commit = shouldTurn(distance, turn.width, speed, turn.furthest);
     if (turn.view && distance > 0) await turn.view.finish(commit);
     if (drag !== turn) return;
     if (!commit) return reset();
-    window.location.assign(turn.link.href);
+    open(turn.link);
+    if (!turn.link.href) return reset();
     // O navegador pode cancelar uma navegação. Não deixe a prévia sobre o leitor.
     setTimeout(() => { if (drag === turn) reset(); }, 4000);
   });

@@ -8,6 +8,31 @@ const arquivo = caminho => fileURLToPath(new URL('../' + caminho, import.meta.ur
 const arte = arquivo('shared/icones/');
 const res = arquivo('apps/android/app/src/main/res/');
 
+test('o site e o PWA usam o retrato do lançador e a silhueta da notificação', async () => {
+  const web = arquivo('public/');
+  const { icons } = JSON.parse(await readFile(web + 'manifest.webmanifest', 'utf8'));
+  assert.deepEqual(icons.map(i => [i.sizes, i.purpose]), [
+    ['192x192', 'any'], ['512x512', 'any'], ['512x512', 'maskable'],
+  ]);
+  for (const { src, sizes, purpose } of [...icons, { src: 'icons/icon-180.png', sizes: '180x180' }]) {
+    const image = sharp(web + src);
+    const size = parseInt(sizes, 10);
+    const { width, height, format } = await image.metadata();
+    assert.deepEqual([width, height, format], [size, size, 'png']);
+    assert.ok((await image.stats()).isOpaque);
+    const pixels = await image.removeAlpha().raw().toBuffer();
+    assert.equal(pixels.subarray(0, 3).toString('hex'), 'e4cd83');
+    if (purpose !== 'maskable') {
+      const expected = await sharp(arte + 'ios/AppIcon.appiconset/AppIcon.png').resize(size).raw().toBuffer();
+      assert.ok(pixels.equals(expected), src);
+    }
+    assert.deepEqual(await readFile(web + src), await readFile(arquivo(src)));
+  }
+  const favicon = await readFile(web + 'icons/favicon.svg', 'utf8');
+  const mini = await readFile(arte + 'miniatura.svg', 'utf8');
+  assert.equal(favicon.match(/\bd="([^"]+)"/)[1], mini.match(/\bd="([^"]+)"/)[1]);
+});
+
 test('o fundo padrão do Android, do Google Play e do iOS tem o mesmo tom de pergaminho', async () => {
   const xml = await readFile(res + 'values/launcher.xml', 'utf8');
   assert.match(xml, /name="launcher_background">#e4cd83</i);

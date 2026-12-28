@@ -1,15 +1,21 @@
 import { consultarData } from '../../scripts/liturgia/lecionario.mjs';
 import { ANO_MINIMO } from '../../scripts/liturgia/calendario.mjs';
 import { CANONICAL_BOOK_CATALOG } from '../data/catalog.js';
-import { capitulosDoBloco, dataLocal, dataValida, lerBloco, prepararCapitulo, urlCapitulo } from '../utils/liturgia.js';
+import { capitulosDoBloco, dataLocal, dataValida, deslocarData, lerBloco, prepararCapitulo, tituloCelebracao, urlCapitulo } from '../utils/liturgia.js';
 import { criarCalendario } from './calendario-liturgia.js';
+import { bindPageSwipe, showPageTurn } from './chapter-swipe.js';
+import { shareLink } from './share-link.js';
+import { showLoading, skeleton } from './loading.js';
 
 const livros = new Map(CANONICAL_BOOK_CATALOG.map(l => [l.id, l.tituloIndice]));
 const porId = id => document.getElementById(id);
 const missa = porId('missa');
 const leituras = porId('leituras');
 const atalhos = porId('atalhos');
+const abas = porId('abas-liturgia');
+const escolherLeitura = porId('escolher-leitura');
 const estado = porId('estado');
+const compartilhar = porId('compartilhar-liturgia');
 
 // As leituras continuam no mesmo documento. O destaque acompanha a seção
 // que alcança a barra, inclusive ao usar Voltar ou rolar sem tocar nos links.
@@ -63,41 +69,52 @@ function acompanharRolagem() {
   }
   marcarLeitura();
 }
-atalhos.addEventListener('click', event => {
+function seguirLeitura(event) {
   const link = event.target.closest('a');
   if (!link || event.button || event.ctrlKey || event.metaKey || event.shiftKey || event.altKey) return;
   event.preventDefault();
+  painel.close();
   if (location.hash !== link.hash) history.pushState(null, '', link.hash);
   irParaLeitura(porId(link.hash.slice(1)));
-});
+}
+abas.addEventListener('click', seguirLeitura);
 atalhos.addEventListener('focusin', () => atalhos.classList.remove('recolhida'));
 window.addEventListener('hashchange', () => atalhos.classList.remove('recolhida'));
 function marcarLeitura() {
-  if (!atalhos.classList.contains('segmented-nav')) return;
+  if (atalhos.hidden) return;
   const secoes = Array.from(leituras.children);
-  const indice = secoes.findLastIndex(secao => secao.getBoundingClientRect().top <= alturaBarra + 1);
-  const atual = atalhos.children[Math.max(0, indice)];
-  const anterior = atalhos.querySelector('[aria-current]');
+  const topo = atalhos.classList.contains('recolhida') ? 0 : alturaBarra;
+  const fim = window.scrollY > 0 && window.scrollY + innerHeight >= document.documentElement.scrollHeight - 1;
+  const indice = fim ? secoes.length - 1 : secoes.findLastIndex(secao => secao.getBoundingClientRect().top <= topo + 1);
+  const atual = abas.children[Math.max(0, indice)];
+  const anterior = abas.querySelector('[aria-current]');
   if (atual === anterior) return;
   anterior?.removeAttribute('aria-current');
   atual.setAttribute('aria-current', 'location');
 }
 
 function medirBarra() {
+  // A mesma regra do Android protege os nomes quando a fonte é ampliada.
+  const quantidade = abas.childElementCount;
+  if (quantidade) {
+    const fonte = parseFloat(getComputedStyle(abas.firstElementChild).fontSize);
+    abas.hidden = quantidade > 5 || atalhos.clientWidth < fonte * quantidade * 5.7;
+    escolherLeitura.hidden = !abas.hidden;
+  }
   const estilo = getComputedStyle(atalhos);
   alturaBarra = estilo.position === 'sticky' ? atalhos.offsetHeight + parseFloat(estilo.top) : 0;
   document.documentElement.style.scrollPaddingTop = alturaBarra + 'px';
   if (!alturaBarra) atalhos.classList.remove('recolhida');
   marcarLeitura();
 }
-new ResizeObserver(medirBarra).observe(atalhos);
+new ResizeObserver(() => requestAnimationFrame(medirBarra)).observe(atalhos);
 window.addEventListener('resize', medirBarra);
 window.addEventListener('scroll', acompanharRolagem, { passive: true });
 
 let indice;
 let data;
 let consulta;
-const atualizarCalendario = criarCalendario(nova => {
+const definirDia = criarCalendario(nova => {
   if (!nova || nova === data) return;
   const url = new URL(location.href);
   if (nova === dataLocal()) url.searchParams.delete('data');
@@ -105,8 +122,26 @@ const atualizarCalendario = criarCalendario(nova => {
   url.searchParams.delete('celebracao');
   url.hash = '';
   history.pushState(null, '', url);
+  window.scrollTo({ top: 0, behavior: 'instant' });
   abrirDia();
 });
+
+// A data adota o estilo do nome do livro se couber inteira entre as setas.
+const rotuloData = porId('data-local');
+function ajustarData() {
+  rotuloData.classList.add('lit-maiusculas');
+  for (const espaco of [2, 1, .5, 0]) {
+    rotuloData.style.setProperty('--espaco-data', espaco / 14 + 'em');
+    if (rotuloData.scrollWidth <= rotuloData.clientWidth) return;
+  }
+  rotuloData.classList.remove('lit-maiusculas');
+}
+function atualizarCalendario(data, ciclo) {
+  definirDia(data, ciclo);
+  ajustarData();
+}
+new ResizeObserver(() => requestAnimationFrame(ajustarData)).observe(rotuloData);
+document.fonts.ready.then(ajustarData);
 
 function conferirData() {
   const outra = dataLocal() !== data;
@@ -196,12 +231,61 @@ function tituloLeitura(bloco, dia) {
   return bloco.tipo;
 }
 
+bindPageSwipe(document.querySelector('.liturgia'), {
+  area: '#leituras',
+  links: { prev: porId('dia-anterior'), next: porId('dia-seguinte') },
+  show(_, anterior) {
+    // A prévia não muda a consulta nem cria uma segunda cópia dos IDs das notas.
+    const vizinha = deslocarData(data, anterior ? -1 : 1);
+    const rotulo = new Date(vizinha).toLocaleDateString('pt-BR', { dateStyle: 'full', timeZone: 'UTC' });
+    const previa = elemento('div', '', 'liturgia lit-previa');
+    const cabecalho = elemento('header');
+    cabecalho.append(elemento('p', rotulo.replace('-feira', '')));
+    previa.append(cabecalho);
+    try {
+      const dia = consultarData(vizinha, indice);
+      cabecalho.append(elemento('h2', tituloCelebracao(dia), 'reading-title'));
+      const bloco = dia.formularios.dia[0];
+      const secao = elemento('section');
+      const corpo = elemento('div');
+      secao.append(elemento('h3', tituloLeitura(bloco, dia)), elemento('p', bloco.referencia, 'lit-referencia'));
+      previa.append(secao);
+      preencher(corpo, bloco, livros.get(bloco.livro), capitulosDoBloco(bloco).size > 1).then(() => {
+        corpo.querySelectorAll('.fn-popup').forEach(el => el.remove());
+        corpo.querySelectorAll('[id]').forEach(el => el.removeAttribute('id'));
+        secao.append(corpo);
+      });
+    } catch {
+      // Mesmo sem a leitura, é possível navegar até a data.
+    }
+    return showPageTurn(anterior, previa, '.lit-topo, main.liturgia');
+  },
+  open(botao) { botao.click(); },
+});
+
+function linkCapitulo(livro, numero, versiculo, titulo = '') {
+  const capitulo = livros.get(livro) + ' ' + numero;
+  const link = elemento('a', titulo || capitulo, 'lit-capitulo');
+  link.append(porId('seta-capitulo').content.cloneNode(true));
+  link.href = urlCapitulo(livro, numero) + (versiculo ? '?v=' + versiculo : '');
+  link.setAttribute('aria-label', (titulo ? titulo + '. ' : '') + 'Abrir ' + capitulo + ' na Bíblia');
+  return link;
+}
+
 async function preencher(corpo, bloco, nome, varios) {
+  if (bloco.versiculos.length) {
+    corpo.setAttribute('aria-busy', 'true');
+    corpo.replaceChildren(skeleton(Math.min(7, bloco.versiculos.length + 2)));
+  }
   const linhas = await lerBloco(bloco, carregar);
   corpo.replaceChildren();
   for (const linha of linhas) {
     const { capitulo, versiculo, erro } = linha;
-    if (varios && linha.novoCapitulo) corpo.append(elemento('h4', nome + ' ' + capitulo));
+    if (varios && linha.novoCapitulo) {
+      const subtitulo = elemento('h4');
+      subtitulo.append(linkCapitulo(bloco.livro, capitulo, versiculo));
+      corpo.append(subtitulo);
+    }
     if (erro === 'acesso') {
       if (linha.novoCapitulo) {
         const mensagem = navigator.onLine ? 'Não foi possível carregar este capítulo.' :
@@ -232,52 +316,60 @@ async function preencher(corpo, bloco, nome, varios) {
     p.innerHTML = linha.html;
     corpo.append(p);
   }
+  corpo.removeAttribute('aria-busy');
 }
 
 function exibir(dia) {
   cancelarRolagem();
   const blocos = dia.formularios[missa.value];
   const nomes = blocos.map(b => tituloLeitura(b, dia));
-  const longas = blocos.length > 5;
   leituras.replaceChildren();
-  atalhos.replaceChildren();
+  abas.replaceChildren();
+  atalhos.hidden = false;
   atalhos.classList.remove('recolhida');
-  atalhos.classList.toggle('segmented-nav', !longas);
-  const lista = longas ? elemento('details') : atalhos;
-  if (longas) {
-    lista.append(elemento('summary', 'Ir para uma das ' + blocos.length + ' leituras'));
-    atalhos.append(lista);
-  }
+  escolherLeitura.textContent = 'Ir para uma das ' + blocos.length + ' leituras';
+  escolherLeitura.onclick = () => abrirEscolha(escolherLeitura.textContent, Array.from(abas.children, (aba, i) => {
+    const opcao = aba.cloneNode(false);
+    const nome = elemento('span', nomes[i]);
+    nome.append(elemento('small', leituras.children[i].querySelector('.lit-referencia').textContent));
+    opcao.append(nome);
+    opcao.onclick = seguirLeitura;
+    return opcao;
+  }));
   const tarefas = blocos.map((bloco, i) => {
     const secao = elemento('section');
     secao.id = 'leitura-' + bloco.ordem;
     secao.tabIndex = -1;
     const { livro, referencia, refrao } = bloco;
     const citacao = refrao ? referencia.replace(refrao, '').trim() : referencia;
-    const atalho = elemento('a', longas ? nomes[i] + ' · ' + citacao : nomes[i].replace(' responsorial', ''));
+    const atalho = elemento('a', nomes[i].replace(' responsorial', ''));
     atalho.href = '#' + secao.id;
-    if (longas) atalho.onclick = () => { lista.open = false; };
-    lista.append(atalho);
+    atalho.style.flexGrow = Math.max(6, atalho.textContent.length);
+    abas.append(atalho);
 
     const nome = livros.get(livro);
-    secao.append(elemento('h3', nomes[i]), elemento('p', citacao, 'lit-referencia'));
+    const capitulos = capitulosDoBloco(bloco);
+    const ref = elemento('p', '', 'lit-referencia');
+    if (capitulos.size === 1 && bloco.versiculos.length) {
+      const [numero, v] = capitulos.entries().next().value;
+      ref.append(linkCapitulo(livro, numero, v, citacao));
+    } else ref.textContent = citacao;
+    secao.append(elemento('h3', nomes[i]), ref);
     if (refrao) secao.append(elemento('p', refrao, 'lit-refrao'));
     if (bloco.avisos.length) secao.append(aviso(bloco));
 
-    const capitulos = capitulosDoBloco(bloco);
-    const corpo = elemento('div', bloco.versiculos.length ? 'Carregando…' : '');
+    // Uma correspondência pendente pode remeter a outro capítulo em 1950.
+    for (const [numero, v] of capitulos) {
+      if (v === null) secao.append(linkCapitulo(livro, numero, v));
+    }
+    const corpo = elemento('div');
     corpo.tabIndex = -1;
     secao.append(corpo);
-    for (const [numero, v] of capitulos) {
-      const link = elemento('a', `Abrir capítulo · ${nome} ${numero} →`, 'lit-capitulo');
-      link.href = urlCapitulo(livro, numero) + (v ? '?v=' + v : '');
-      secao.append(link);
-    }
     leituras.append(secao);
     return preencher(corpo, bloco, nome, capitulos.size > 1);
   });
   medirBarra();
-  estado.textContent = 'Carregando leituras…';
+  showLoading(estado, 'Carregando leituras…');
   Promise.all(tarefas).then(() => {
     if (dia.data !== data || blocos !== dia.formularios[missa.value]) return;
     estado.textContent = '';
@@ -290,7 +382,7 @@ function exibir(dia) {
 }
 
 async function iniciar() {
-  estado.textContent = 'Consultando o calendário…';
+  showLoading(estado, 'Consultando o calendário…', 10);
   // No primeiro acesso direto, dê tempo ao serviço para assumir a página
   // antes de buscar o índice e os textos. A leitura dispensa a instalação.
   if (import.meta.env.PROD && navigator.serviceWorker && !navigator.serviceWorker.controller) {
@@ -340,7 +432,7 @@ function mostrarCelebracoes(dia) {
   if (dia.somenteConsulta || dia.selecao) {
     const fonte = elemento('a', 'Fonte das leituras ↗');
     fonte.href = dia.fonteModelo;
-    memoria.append(' · ', fonte);
+    memoria.append(fonte);
   }
   memoria.hidden = !notas.length;
   celebracoes.hidden = false;
@@ -369,13 +461,13 @@ function mostrarCelebracoes(dia) {
 }
 
 function mostrarMissas(dia, quinta) {
-  const formularios = Object.keys(dia.formularios);
-  if (formularios.length < 2) return;
   const rotulos = {
-    dia: quinta ? 'Missa da Ceia do Senhor' : 'Missa do dia', crisma: 'Missa do Crisma',
+    dia: quinta ? 'Missa da Ceia do Senhor' : 'Missa do dia',
     vigilia: 'Missa da vigília', noite: 'Missa da noite', aurora: 'Missa da aurora',
-    procissao: 'Procissão de Ramos',
+    crisma: 'Missa do Crisma', procissao: 'Procissão de Ramos',
   };
+  const formularios = Object.keys(rotulos).filter(id => dia.formularios[id]);
+  if (formularios.length < 2) return;
   missa.hidden = false;
   missa.textContent = rotulos.dia;
   const titulo = formularios.includes('procissao') ? 'Celebrações do dia' : 'Missas do dia';
@@ -395,6 +487,14 @@ function mostrarMissas(dia, quinta) {
   }));
 }
 
+function compartilharDia(dia) {
+  // Mesmo em /liturgia/ sem consulta, o link deve continuar abrindo este dia.
+  const destino = new URL('/liturgia/', location.origin);
+  destino.searchParams.set('data', dia.data);
+  if (dia.opcoes) destino.searchParams.set('celebracao', dia.id);
+  shareLink(dia.titulo, destino.href, 'da liturgia');
+}
+
 function abrirDia() {
   const url = new URL(location.href);
   const pedido = url.searchParams.get('data') ?? dataLocal();
@@ -403,6 +503,7 @@ function abrirDia() {
   const avisos = porId('avisos');
   avisos.replaceChildren();
   painel.close();
+  compartilhar.hidden = true;
   celebracoes.hidden = true;
   porId('memoria').hidden = true;
   missa.hidden = true;
@@ -437,8 +538,8 @@ function abrirDia() {
     atualizarCalendario(data);
     porId('celebracao').textContent = '';
     leituras.replaceChildren();
-    atalhos.replaceChildren();
-    atalhos.classList.remove('segmented-nav');
+    atalhos.hidden = true;
+    abas.replaceChildren();
     estado.textContent = 'As leituras desta data não estão disponíveis. Escolha outro dia.';
     return;
   }
@@ -446,7 +547,9 @@ function abrirDia() {
   atualizarCalendario(data, dia.anoDominical);
   const quinta = dia.chave === 'quaresma.6.4';
   // O ano já aparece no título da página e a missa da Quinta-feira Santa fica no seletor.
-  porId('celebracao').textContent = quinta ? 'Quinta-feira Santa' : dia.titulo.replace(/ — Ano [ABC]$/, '');
+  porId('celebracao').textContent = tituloCelebracao(dia);
+  compartilhar.hidden = false;
+  compartilhar.onclick = () => compartilharDia(dia);
   mostrarCelebracoes(dia);
   mostrarMissas(dia, quinta);
   if (dia.conferenciaBrasilPendente) {

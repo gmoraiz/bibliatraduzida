@@ -1,4 +1,4 @@
-const CACHE_VERSION = 'v9';
+const CACHE_VERSION = 'v10';
 const CACHE_NAME = `biblia-traduzida-${CACHE_VERSION}`;
 
 const APP_SHELL = [
@@ -13,6 +13,8 @@ const APP_SHELL = [
   './icons/icon-512.png',
   './icons/icon-192.png',
   './icons/icon-180.png',
+  './icons/favicon.svg',
+  './icons/maskable-512.png',
   './edicoes/index.json',
 ];
 

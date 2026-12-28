@@ -7,13 +7,15 @@ import { bindFootnotes, getChapterAssets, numberedNotes, readingVerses, renderCh
 
 import { addRemoveComparisonButton, configureComparisonPicker, parseComparison } from '../utils/comparison.js';
 import { initChapterSwipe } from './chapter-swipe.js';
+import { initBookPicker, initReaderNavigation } from './reader-navigation.js';
+import { readingPosition, restorePosition, trackReading } from './reading-position.js';
 import { populateReader } from './offline-reader.js';
+import { showLoading, skeleton } from './loading.js';
 
 const THEME_STORAGE_KEY = 'biblia:theme';
 const THEME_ICON_MOON = '<svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.5 13.2A8.5 8.5 0 1 1 10.8 3.5a6.6 6.6 0 0 0 9.7 9.7z"/></svg>';
 const THEME_ICON_SUN = '<svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2.5v2M12 19.5v2M4.6 4.6l1.4 1.4M18 18l1.4 1.4M2.5 12h2M19.5 12h2M4.6 19.4L6 18M18 6l1.4-1.4"/></svg>';
 const INSTALL_POPUP_STORAGE_KEY = 'biblia:hide-install-popup-until';
-const NAV_STORAGE_KEY = 'biblia:last-navigation';
 const INSTALL_POPUP_DISMISS_DAYS = 7;
 const INSTALL_POPUP_MODE_NATIVE = 'native';
 const INSTALL_POPUP_MODE_IOS_MANUAL = 'ios-manual';
@@ -49,9 +51,11 @@ function applyTheme(theme) {
   document.body.classList.toggle('dark-mode', isDark);
   const btn = document.getElementById('theme-toggle-btn');
   if (!btn) return;
-  btn.innerHTML = isDark ? THEME_ICON_SUN : THEME_ICON_MOON;
+  const label = isDark ? 'Ativar tema claro' : 'Ativar tema escuro';
+  btn.innerHTML = (isDark ? THEME_ICON_SUN : THEME_ICON_MOON) + (btn.closest('#topbar') ? label : '');
+  document.querySelector('meta[name="theme-color"]').content = getComputedStyle(document.body).getPropertyValue('--paper').trim();
   btn.setAttribute('aria-pressed', String(isDark));
-  btn.title = isDark ? 'Ativar modo claro' : 'Ativar modo noturno';
+  btn.title = label;
 }
 
 function initTheme() {
@@ -64,30 +68,6 @@ function toggleDarkMode() {
   const next = document.body.classList.contains('dark-mode') ? 'light' : 'dark';
   applyTheme(next);
   try { localStorage.setItem(THEME_STORAGE_KEY, next); } catch (_) {}
-}
-
-// ── NAVIGATION STORAGE ─────────────────────────────────────────
-
-function saveNavigationToStorage() {
-  try {
-    // Lê diretamente do DOM — mais seguro que depender do cache de módulo
-    const el = document.getElementById('page-data');
-    if (!el) return;
-    const data = JSON.parse(el.textContent || '{}');
-    if (!data.edition || !data.book || !data.chapter) return;
-    const entry = { editionId: data.edition, bookId: data.book, chapter: data.chapter };
-
-    const raw = localStorage.getItem(NAV_STORAGE_KEY);
-    let entries = [];
-    try { const parsed = JSON.parse(raw); entries = Array.isArray(parsed) ? parsed : (parsed ? [parsed] : []); } catch (_) {}
-
-    // Remove entrada duplicada (mesmo livro, qualquer edição) e insere no início
-    entries = entries.filter(e => e.bookId !== entry.bookId);
-    entries.unshift(entry);
-    entries = entries.slice(0, 4);
-
-    localStorage.setItem(NAV_STORAGE_KEY, JSON.stringify(entries));
-  } catch (_) {}
 }
 
 // ── INSTALL POPUP ─────────────────────────────────────────────
@@ -130,11 +110,11 @@ function setInstallPopupContent(mode) {
   if (!popup || !textEl || !installBtn || !closeBtn) return;
   popup.dataset.installMode = mode;
   if (mode === INSTALL_POPUP_MODE_IOS_MANUAL) {
-    textEl.innerHTML = 'Instale o app <strong>Biblia Traduzida</strong>. No iPhone/iPad, toque em <strong>Compartilhar</strong> e depois em <strong>Adicionar à Tela de Início</strong>.';
+    textEl.innerHTML = 'Instale o app <strong>Bíblia Traduzida</strong>. No iPhone/iPad, toque em <strong>Compartilhar</strong> e depois em <strong>Adicionar à Tela de Início</strong>.';
     installBtn.textContent = 'Entendi';
     closeBtn.textContent = 'Não mostrar novamente';
   } else {
-    textEl.innerHTML = 'Instale o app <strong>Biblia Traduzida</strong> para acessá-la mais rápido.';
+    textEl.innerHTML = 'Instale o app <strong>Bíblia Traduzida</strong> para retomar a leitura ao abrir.';
     installBtn.textContent = 'Instalar';
     closeBtn.textContent = 'Agora não';
   }
@@ -283,85 +263,11 @@ function onEditionChange(editionId) {
   const url = new URL(path, window.location.href);
   const ids = compareEditionIds.filter(id => id !== editionId);
   if (ids.length) url.searchParams.set('compare', ids.join(','));
+  if (edition.hasBook) {
+    const { verse } = readingPosition(compareEditionIds);
+    if (verse) url.hash = 'ler-' + verse;
+  }
   window.location.href = url.href;
-}
-
-// ── BOOK SELECTOR ─────────────────────────────────────────────
-
-function openBooks() {
-  setBookPanelView('list');
-  document.getElementById('book-selector')?.classList.add('open');
-}
-
-// Escolher um livro mostra a grade de capítulos antes de abrir a leitura.
-let bookChaptersData = null;
-
-function setBookPanelView(view, title) {
-  const list = document.getElementById('book-list-content');
-  const chapters = document.getElementById('book-chapters');
-  if (list) list.hidden = view !== 'list';
-  if (chapters) chapters.hidden = view !== 'chapters';
-  const back = document.querySelector('#book-panel .book-back');
-  if (back) back.hidden = view !== 'chapters' || !list;
-  const heading = document.getElementById('book-panel-title');
-  if (heading) heading.textContent = title || 'Selecione um livro';
-  document.getElementById('book-panel')?.scrollTo(0, 0);
-}
-
-function showBookChapters(link) {
-  if (!bookChaptersData) {
-    try { bookChaptersData = JSON.parse(document.getElementById('book-chapters-data')?.textContent || '{}'); }
-    catch (_) { bookChaptersData = {}; }
-  }
-  const chapters = bookChaptersData[link.dataset.bookId];
-  const grid = document.getElementById('book-chapter-grid');
-  // Livros de um só capítulo (ou sem dados) abrem direto.
-  if (!grid || !chapters || chapters.length < 2) return false;
-  const target = new URL(link.href, window.location.href);
-  const [editionId, bookId] = target.pathname.split('/').filter(Boolean);
-  let indexLink = document.getElementById('book-index-link');
-  if (!indexLink) {
-    indexLink = document.createElement('a');
-    indexLink.id = 'book-index-link';
-    indexLink.textContent = 'Ver índice do livro →';
-    grid.before(indexLink);
-  }
-  indexLink.href = `/${editionId}/${bookId}/`;
-  const current = pageData.book === bookId && pageData.edition === editionId ? pageData.chapter : null;
-  grid.replaceChildren(...chapters.map(n => {
-    const a = document.createElement('a');
-    a.href = `/${editionId}/${bookId}/${n}/${target.search}`;
-    a.textContent = String(n);
-    if (n === current) {
-      a.className = 'current';
-      a.setAttribute('aria-current', 'page');
-    }
-    return a;
-  }));
-  setBookPanelView('chapters', link.textContent.trim());
-  document.getElementById('book-selector').classList.add('open');
-  return true;
-}
-
-function showBookList() {
-  setBookPanelView('list');
-}
-
-function initBookChapterLinks() {
-  document.addEventListener('click', event => {
-    const link = event.target.closest('a[data-book-id]');
-    if (!link || event.button !== 0 || event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
-    if (link.classList.contains('unavailable') || link.getAttribute('aria-disabled') === 'true') return;
-    if (showBookChapters(link)) event.preventDefault();
-  });
-}
-
-function closeBooks() {
-  document.getElementById('book-selector')?.classList.remove('open');
-}
-
-function closeBooksOverlay(e) {
-  if (e.target === document.getElementById('book-selector')) closeBooks();
 }
 
 // ── COMPARE MODE ──────────────────────────────────────────────
@@ -381,9 +287,7 @@ function renderCompareGrid(ch1, bookDir1, compareEntries) {
   }
 
   const numCols = 1 + compareEntries.length;
-  grid.className = grid.className.replace(/\bcg-cols-\d+\b/g, '').trim();
-  grid.classList.add(`cg-cols-${numCols}`);
-
+  grid.style.setProperty('--columns', numCols);
   const currentEdition = (pageData.editions || []).find(e => e.id === pageData.edition);
 
   const makeHeaderCell = (ed, ch, bookDir) => {
@@ -402,11 +306,13 @@ function renderCompareGrid(ch1, bookDir1, compareEntries) {
       buttonsHtml += `<button class="ver-original-btn" onclick="openPdfPanel('${ch.link}', 'Ver no Wikisource', 'link')">Ver no Wikisource</button>`;
     }
     if (hasPdf && pdfUrl) {
-      buttonsHtml += `<button class="ver-original-btn" onclick="openPdfPanel('${pdfUrl}', 'Ver PDF 1950', 'recent')">Ver PDF 1950</button>`;
-      buttonsHtml += `<button class="ver-original-btn" onclick="openPdfPanel('${pdfOldUrl}', 'Ver PDF original', 'original')">Ver PDF original</button>`;
+      const original = ed.id === 'figueiredo-original';
+      buttonsHtml += `<button class="ver-original-btn" onclick="openPdfPanel('${original ? pdfOldUrl : pdfUrl}', 'Ver PDF ${original ? 'original' : '1950'}', '${original ? 'original' : 'recent'}')">Ver PDF</button>`;
     }
     const actionsHtml = buttonsHtml ? `<div class="chapter-header-actions">${buttonsHtml}</div>` : '';
-    div.innerHTML = `<div class="cg-edition-label">${ed?.edicao || ''}</div><div class="cg-chapter-title">Capítulo ${ch.num}${titleNote ? ' ' + titleNote : ''}</div><div class="cg-summary-text">${chapterSummary}</div>${actionsHtml}`;
+    div.innerHTML = `<div class="cg-edition-label">${ed?.edicao || ''}</div>${titleNote}<div class="cg-summary-text">${chapterSummary}</div>${actionsHtml}`;
+    const source = div.querySelector('.ver-original-btn');
+    if (source) source.setAttribute('aria-label', source.textContent + ' · ' + ed.edicao);
     return div;
   };
 
@@ -429,8 +335,6 @@ function renderCompareGrid(ch1, bookDir1, compareEntries) {
   );
 
   const allNums = [...new Set(allVersesList.flatMap(vs => vs.map(v => v.n)))].sort((a, b) => a - b);
-  // No celular os cabeçalhos somem; cada versículo leva o nome da sua edição.
-  const labeledColumns = new Set();
   const editionLabels = [currentEdition, ...compareEntries.map(entry =>
     (pageData.editions || []).find(e => e.id === entry.editionId))].map(ed => ed?.edicao || '');
 
@@ -445,13 +349,12 @@ function renderCompareGrid(ch1, bookDir1, compareEntries) {
       cell.className = 'cg-cell';
       cell.dataset.col = String(col);
       if (item) {
-        // O nome da edição aparece só no primeiro versículo de cada coluna.
-        if (!labeledColumns.has(col)) {
-          cell.dataset.edicao = editionLabels[col];
-          labeledColumns.add(col);
-        }
+        cell.dataset.edicao = editionLabels[col];
         comparisonVerses.set(cell, { item, notas });
         cell.innerHTML = `<p class="verse compare-verse" data-v="${item.n}">${renderVerseHtml(item, notas, notaKeys, `cg${col + 1}`, true)}</p>`;
+        for (const number of cell.querySelectorAll('.vnum a')) {
+          number.setAttribute('aria-label', editionLabels[col] + ', versículo ' + number.textContent);
+        }
       }
       grid.appendChild(cell);
     }
@@ -482,7 +385,9 @@ async function loadCompareChapter() {
   const grid = document.getElementById('compare-grid');
   if (!grid) return;
 
-  grid.innerHTML = '<p class="loading-msg" style="grid-column:1/-1">Carregando…</p>';
+  grid.style.setProperty('--columns', compareEditionIds.length + 1);
+  showLoading(grid, 'Carregando edições…', 9);
+  for (const id of compareEditionIds) grid.append(skeleton(9));
 
   const ch1 = pageData.chapterData;
   const bookDir1 = pageData.bookDir;
@@ -509,20 +414,42 @@ async function loadCompareChapter() {
   highlightSelectedVerses(parseInt(new URL(window.location.href).searchParams.get('v'), 10));
 }
 
-function removeComparison(id) {
-  setComparison(compareEditionIds.filter(selected => selected !== id));
-  document.querySelector('#compare-picker summary')?.focus({ preventScroll: true });
+function focusComparison() {
+  const controls = document.querySelectorAll('[data-sheet="compare-picker"], #reader-menu summary');
+  [...controls].find(control => control.offsetWidth)?.focus({ preventScroll: true });
 }
 
-function setComparison(ids) {
+function removeComparison(id) {
+  setComparison(compareEditionIds.filter(selected => selected !== id));
+  focusComparison();
+}
+
+// O leitor Compose reserva 15 vezes o corpo da fonte e 32 px para o número.
+function updateComparisonLayout() {
+  const area = document.getElementById('main-area');
+  const columns = compareEditionIds.length + 1;
+  const size = parseFloat(getComputedStyle(document.documentElement).fontSize);
+  const stacked = columns > 1 && area.clientWidth + 32 < columns * (15 * 1.125 * size + 32);
+  document.getElementById('content-wrapper').classList.toggle('stacked', stacked);
+}
+
+let comparisonAnchor;
+async function setComparison(ids) {
+  // A grade é reconstruída a cada seleção. Conserve o ponto da leitura mesmo
+  // se a próxima opção for marcada antes de a anterior terminar de carregar.
+  comparisonAnchor ??= readingPosition(compareEditionIds);
   compareEditionIds = ids;
   syncComparisonPicker(ids);
-  const count = document.querySelector('#compare-picker .compare-count');
-  if (count) count.textContent = ids.length ? String(ids.length) : '';
+  const count = document.getElementById('compare-count');
+  count.hidden = !ids.length;
+  count.querySelector('span').textContent = '+' + ids.length;
+  count.setAttribute('aria-label', 'Comparar edições, ' + ids.length + (ids.length === 1 ? ' adicional' : ' adicionais'));
+  document.getElementById('compare-end').hidden = !ids.length;
+  document.getElementById('compare-done').textContent = ids.length ? `Ler em ${ids.length + 1} edições` : 'Voltar à Bíblia';
   const area = document.getElementById('main-area');
   area.classList.toggle('compare', ids.length > 0);
   area.classList.toggle('single', ids.length === 0);
-  document.getElementById('content-wrapper').classList.toggle('compare-all', ids.length > 1);
+  updateComparisonLayout();
 
   const updateUrl = target => {
     if (ids.length) target.searchParams.set('compare', ids.join(','));
@@ -531,15 +458,18 @@ function setComparison(ids) {
   const url = new URL(window.location.href);
   updateUrl(url);
   window.history.replaceState(window.history.state, '', url.href);
-  const links = document.querySelectorAll('#nav a[href^="/"], #bottomnav .pager a, #book-selector a[data-book-id]');
+  const links = document.querySelectorAll('#bottomnav .pager-link[href], #book-selector a[data-book-id]');
   for (const link of links) {
     const target = new URL(link.href);
     updateUrl(target);
     link.href = target.pathname + target.search;
   }
 
-  if (ids.length) return loadCompareChapter();
-  document.getElementById('compare-grid').replaceChildren();
+  if (ids.length) await loadCompareChapter();
+  else document.getElementById('compare-grid').replaceChildren();
+  if (ids !== compareEditionIds) return;
+  if (comparisonAnchor.y) restorePosition(comparisonAnchor, ids);
+  comparisonAnchor = null;
 }
 
 // ── PDF VIEWER STATE ──────────────────────────────────────────
@@ -598,7 +528,8 @@ function updatePdfViewerToolbar(viewerKey) {
 function setPdfViewerStatus(viewerKey, text, isError = false) {
   const dom = getPdfViewerDom(viewerKey);
   if (!dom || !dom.status) return;
-  dom.status.textContent = text || '';
+  if (text && !isError) showLoading(dom.status, text, 12);
+  else dom.status.textContent = text || '';
   dom.status.classList.toggle('error-msg', Boolean(isError && text));
 }
 
@@ -734,6 +665,8 @@ async function renderPdfViewerDocument(viewerKey, options = {}) {
         viewport: renderViewport,
         transform: outputScale !== 1 ? [outputScale, 0, 0, outputScale, 0, 0] : null,
       }).promise;
+      if (viewer.token !== token) return;
+      if (n === 1) setPdfViewerStatus(viewerKey, '');
 
       if (!hasExplicitCenter && !centeredOnFirstPage && n === 1) {
         centerPdfViewerHorizontallyAtTop(viewerKey);
@@ -897,7 +830,9 @@ async function openPdfPanel(url, label, panelType = 'pdf') {
   if (!frame || !panel) return;
   if (label) document.getElementById('pdf-panel-title').textContent = getPanelIconByLabel(label) + ' ' + label;
   frame.src = url;
+  const fromShortcut = document.activeElement.closest('.chapter-tools');
   panel.classList.add('open');
+  if (fromShortcut) document.getElementById('pdf-panel-close').focus({ preventScroll: true });
 }
 
 function closePdfPanel() {
@@ -958,9 +893,10 @@ function closeIntroOverlay(e) {
 // ── KEYBOARD SHORTCUTS ────────────────────────────────────────
 
 document.addEventListener('keydown', (e) => {
-  if (e.key === 'Escape' && !document.querySelector('#downloads[open]')) {
-    closePdfPanel(); closePdfModal(); closeIntro(); closeBooks();
-  }
+  if (e.key !== 'Escape' || document.querySelector('dialog[open], .tool-menu[open]')) return;
+  if (isPdfModalOpen()) closePdfModal();
+  else if (document.querySelector('#pdf-panel.open')) closePdfPanel();
+  else closeIntro();
 });
 
 // ── POPSTATE ──────────────────────────────────────────────────
@@ -1000,10 +936,6 @@ function switchInlinePdfFallback(type) {
 // ── EXPOSE ON WINDOW ──────────────────────────────────────────
 
 window.toggleDarkMode = toggleDarkMode;
-window.openBooks = openBooks;
-window.showBookList = showBookList;
-window.closeBooks = closeBooks;
-window.closeBooksOverlay = closeBooksOverlay;
 window.onVerseNumberClick = onVerseNumberClick;
 window.onEditionChange = onEditionChange;
 
@@ -1025,11 +957,10 @@ window.switchInlinePdfFallback = switchInlinePdfFallback;
 // ── FLOATING DARK MODE BUTTON (scroll behavior for mobile) ─────
 
 function initFabScrollBehavior() {
-  const fab = document.getElementById('theme-toggle-btn');
+  const fab = document.querySelector('.theme-fab');
   if (!fab) return;
   const THRESHOLD = 80;
-  let isMobile = () => window.innerWidth < 640;
-  let lastScrollY = window.scrollY;
+  const isMobile = () => window.innerWidth < 640;
 
   function updateFabVisibility() {
     if (!isMobile()) {
@@ -1042,7 +973,6 @@ function initFabScrollBehavior() {
     } else {
       fab.classList.remove('fab-hidden');
     }
-    lastScrollY = scrollY;
   }
 
   window.addEventListener('scroll', updateFabVisibility, { passive: true });
@@ -1056,26 +986,47 @@ async function initVerseAndCompareFromUrl() {
   const params = new URLSearchParams(window.location.search);
   const picker = document.getElementById('compare-picker');
   if (picker) {
+    // Ao entrar ou sair da comparação, o botão que abriu o painel pode ter sumido.
+    picker.addEventListener('close', () => {
+      if (document.activeElement !== document.body && !picker.contains(document.activeElement)) return;
+      focusComparison();
+    });
+    window.addEventListener('resize', updateComparisonLayout);
+    new ResizeObserver(updateComparisonLayout).observe(document.getElementById('main-area'));
+    const grid = document.getElementById('compare-grid');
+    grid.addEventListener('click', event => {
+      const verse = event.target.closest('.compare-verse');
+      if (!verse || event.target.closest('button, a, .fn-popup') || !window.getSelection()?.isCollapsed) return;
+      const mark = !verse.classList.contains('highlighted');
+      for (const other of grid.querySelectorAll('.compare-verse')) {
+        other.classList.toggle('highlighted', mark && verse.dataset.v === other.dataset.v);
+      }
+    });
+    document.getElementById('compare-end').onclick = () => { picker.close(); setComparison([]); };
+    const summary = document.getElementById('compare-summary');
+    summary.onclick = () => summary.setAttribute('aria-expanded', String(summary.getAttribute('aria-expanded') !== 'true'));
     const editions = pageData.editions.filter(edition => edition.id !== pageData.edition);
     syncComparisonPicker = configureComparisonPicker(picker, editions, setComparison);
     if (params.has('compare')) await setComparison(parseComparison(params.get('compare'), editions));
   }
 
-  const verse = parseInt(params.get('v'), 10);
+  const reading = location.hash.match(/^#ler-(\d+)$/);
+  if (reading) history.replaceState(history.state, '', location.pathname + location.search);
+  const verse = parseInt(params.get('v') || reading?.[1], 10);
   if (!Number.isFinite(verse) || verse <= 0) return;
   const container = compareEditionIds.length ? '#compare-grid' : '#content';
   const element = document.querySelector(`${container} .verse[data-v="${verse}"]`);
   if (element) {
-    highlightSelectedVerses(verse);
-    element.scrollIntoView({ behavior: 'smooth', block: 'start' });
+    if (!reading) highlightSelectedVerses(verse);
+    await document.fonts?.ready;
+    element.scrollIntoView({ behavior: 'instant', block: 'start' });
   }
 }
 
 // Usar DOMContentLoaded garante que o DOM está pronto mesmo em
 // dev mode (Vite pode executar módulos antes de DOMContentLoaded).
 
-// Menus suspensos (Capítulos, Comparar): só um aberto por vez; fecham com
-// clique fora ou Esc.
+// Fechar o menu ao sair dele ou pressionar Esc.
 function initToolMenus() {
   const menus = () => document.querySelectorAll('details.tool-menu[open]');
   document.addEventListener('click', event => {
@@ -1097,7 +1048,7 @@ function initSheetDrag(panel, close) {
   if (!panel) return;
   let drag = null;
   panel.addEventListener('touchstart', event => {
-    if (!window.matchMedia('(max-width: 600px)').matches || panel.scrollTop > 0 || event.touches.length !== 1) return;
+    if (!window.matchMedia('(max-width: 1024px)').matches || panel.scrollTop > 0 || event.touches.length !== 1) return;
     if (event.target.closest('[data-pending]')) return;
     drag = { startY: event.touches[0].clientY, distance: 0 };
   }, { passive: true });
@@ -1141,21 +1092,30 @@ function runInit() {
   }, true);
   bindFootnotes();
   try { initToolMenus(); } catch (_) {}
-  try { initBookChapterLinks(); } catch (_) {}
+  initReaderNavigation(pageData);
+  initBookPicker(pageData);
   try {
-    initSheetDrag(document.getElementById('book-panel'), closeBooks);
+    for (const sheet of document.querySelectorAll('.reader-sheet')) {
+      initSheetDrag(sheet, () => sheet.close());
+    }
     initSheetDrag(document.getElementById('intro-panel'), closeIntro);
     const downloads = document.getElementById('downloads');
     initSheetDrag(downloads, () => downloads.close());
   } catch (_) {}
-  try { initTheme(); } catch (_) {}
+  initTheme();
+  window.addEventListener('pageshow', event => { if (event.persisted) initTheme(); });
   try { initFabScrollBehavior(); } catch (_) {}
   try { initInstallPopup(); } catch (_) {}
   try { initPdfModalGestures(); } catch (_) {}
   try { initPdfPinchGestures(); } catch (_) {}
-  try { initVerseAndCompareFromUrl(); } catch (_) {}
-  if (pageData.chapter && !pageData.isPdfFallback) initChapterSwipe();
-  try { saveNavigationToStorage(); } catch (_) {}
+  if (pageData.chapter && !pageData.isPdfFallback) {
+    initChapterSwipe();
+    const resuming = location.hash === '#retomar';
+    trackReading(pageData, () => compareEditionIds, initVerseAndCompareFromUrl());
+    if (resuming && isRunningStandaloneMode()) {
+      import('./liturgy-invitation.js').then(({ offerLiturgy }) => offerLiturgy());
+    }
+  }
   try { registerPwaServiceWorker(); } catch (_) {}
 }
 

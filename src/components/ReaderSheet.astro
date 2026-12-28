@@ -1,0 +1,14 @@
+---
+import Icon from './ReaderIcon.astro';
+const { id, title } = Astro.props;
+---
+<dialog {id} class="reader-sheet" aria-labelledby={id + '-title'} lang="pt-BR" closedby="any">
+  <div class="sheet-heading">
+    <h2 id={id + '-title'}>{title}</h2>
+    <slot name="header" />
+    <form method="dialog">
+      <button class="icon-btn" type="submit" aria-label="Fechar"><Icon name="close" /></button>
+    </form>
+  </div>
+  <slot />
+</dialog>

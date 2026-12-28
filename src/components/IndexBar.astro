@@ -1,8 +1,58 @@
 ---
-import Breadcrumbs from './Breadcrumbs.astro';
+import ReaderTopbar from './ReaderTopbar.astro';
+import Icon from './ReaderIcon.astro';
+
+const { name, testament } = Astro.props;
+const { edicao, livro } = Astro.params;
+const editionUrl = `/${edicao}/${testament === 'Novo Testamento' ? '#testamento-1' : ''}`;
 ---
-<div class="index-bar">
-  <Breadcrumbs />
-  <button class="icon-btn" id="theme-toggle-btn" type="button" onclick="toggleDarkMode()"
-    aria-pressed="false" aria-label="Alternar modo noturno" title="Ativar modo noturno"></button>
-</div>
+<ReaderTopbar mode="index">
+  <a href={livro ? editionUrl : '/'} class="icon-btn index-back" aria-label="Voltar" title="Voltar">
+    <Icon name="up" />
+  </a>
+  {livro
+    ? <a class="index-context" href={editionUrl} aria-label={`Índice da edição ${name}`}>
+        {name}
+        <Icon name="chevron" size={18} />
+      </a>
+    : <span class="index-context" data-edition-name={name}>Índice da edição</span>}
+</ReaderTopbar>
+
+<script>
+  const index = document.querySelector<HTMLElement>('.reading-index')!;
+  const bar = index.querySelector<HTMLElement>('#topbar')!;
+  const dock = index.querySelector<HTMLElement>('.testament-dock');
+  const heading = index.querySelector<HTMLElement>('[data-edition-name]');
+  const label = heading?.textContent;
+  let visibility: IntersectionObserver | undefined;
+  // Uma edição extensa pode ocupar mais de uma linha com a letra ampliada.
+  const measure = new ResizeObserver(entries => {
+    for (const { target } of entries) {
+      if (dock && target === dock) {
+        if (dock.querySelector('.testament-tabs:not([hidden])')) {
+          index.style.setProperty('--tabs-height', dock.offsetHeight + 'px');
+        }
+        continue;
+      }
+      index.style.setProperty('--index-bar-height', bar.offsetHeight + 'px');
+      if (heading) {
+        visibility?.disconnect();
+        visibility = new IntersectionObserver(([entry]) => {
+          heading.textContent = entry.isIntersecting ? label! : heading.dataset.editionName!;
+        }, { rootMargin: `-${bar.offsetHeight + 1}px 0px 0px` });
+        visibility.observe(index.querySelector('.index-title')!);
+      }
+    }
+  });
+  measure.observe(bar);
+  if (dock) measure.observe(dock);
+
+  // Se a visita começou por um link externo, a seta continua no próprio site.
+  if (history.length > 1 && document.referrer && new URL(document.referrer).origin === location.origin) {
+    index.querySelector<HTMLAnchorElement>('.index-back')!.addEventListener('click', event => {
+      if (event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
+      event.preventDefault();
+      history.back();
+    });
+  }
+</script>

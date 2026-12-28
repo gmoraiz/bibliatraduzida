@@ -2,6 +2,8 @@
 import { readFileSync } from 'node:fs';
 import Base from '../../layouts/Base.astro';
 import IndexBar from '../../components/IndexBar.astro';
+import Breadcrumbs from '../../components/Breadcrumbs.astro';
+import Icon from '../../components/ReaderIcon.astro';
 import { CANONICAL_BOOK_CATALOG } from '../../data/catalog.js';
 import { chaptersByBook } from '../../utils/books.js';
 import { getEditionStartUrl } from '../../utils/chapter.js';
@@ -45,7 +47,7 @@ const details = {
     source: 'Vulgata Clementina no Wikisource',
     url: 'https://la.wikisource.org/wiki/Vulgata_Clementina',
     compare: 'figueiredo',
-    label: 'Figueiredo 1950',
+    label: 'a edição de 1950',
   },
   'douay-rheims': {
     title: 'Bíblia Douay-Rheims em inglês',
@@ -64,55 +66,74 @@ const testaments = [...new Set(books.map(book => book.testamento))];
 const start = getEditionStartUrl(edition);
 ---
 <Base title={`${details.title} | Bíblia Traduzida`} description={details.description} canonical={new URL(`/${edition.id}/`, Astro.site).href} themeFab={false}>
-  <main class="reading-index edition-index">
-    <IndexBar />
-    <header class="index-title">
-      <p class="rubric">{details.caption}</p>
-      <h1>{details.heading}</h1>
-      <p class="edition-description">{details.description}</p>
-      <div class="index-links">
-        <a class="start-reading" href={start}>Ler Gênesis 1 <span aria-hidden="true">→</span></a>
-        <a href={`${start}?compare=${details.compare}`}>Comparar com {details.label}</a>
-      </div>
-    </header>
-    <div class="edition-books">
-      {testaments.map((testament, i) => {
-        const section = books.filter(book => book.testamento === testament);
-        const other = i === 0 ? 1 : 0;
-        return (
-          <section id={`testamento-${i}`} tabindex="-1">
-            <div class="testament-heading">
-              <h2>{testament}</h2>
-              {testaments[other] && <a href={`#testamento-${other}`}>{testaments[other]} {i === 0 ? '↓' : '↑'}</a>}
-            </div>
-            {[...new Set(section.map(book => book.grupo))].map(group => (
-              <div class="book-group-index">
-                <h3>{group}</h3>
-                <ul role="list">
-                  {section.filter(book => book.grupo === group).map(book => {
-                    const count = chapters[book.id].length;
-                    const unit = book.id === 'salmos' ? 'salmos' : count === 1 ? 'capítulo' : 'capítulos';
-                    return (
-                      <li>
-                        <a href={`/${edition.id}/${book.id}/`} aria-label={`${book.tituloIndice}, ${count} ${unit}`}>
-                          <span>{book.tituloIndice}</span><small>{count}</small>
-                        </a>
-                      </li>
-                    );
-                  })}
-                </ul>
-              </div>
+  <div id="inicio" class="reading-index edition-index">
+    <IndexBar name={edition.edicao} />
+    <main class="index-content">
+      <header class="index-title">
+        <p class="rubric">{details.caption}</p>
+        <h1>{details.heading}</h1>
+        <p class="edition-description">{details.description}</p>
+        <div class="index-links">
+          <a class="start-reading" href={start}>
+            Ler Gênesis 1
+            <Icon name="up" size={19} />
+          </a>
+          <a href={`${start}?compare=${details.compare}`}>
+            <Icon name="compare" size={20} />
+            Comparar com {details.label}
+          </a>
+        </div>
+      </header>
+      <div class="edition-books">
+        <div class="testament-dock">
+          <div class="testament-tabs segmented-nav" role="tablist" aria-label="Testamentos" hidden>
+            {testaments.map((name, i) => (
+              <button type="button" role="tab" id={`tab-${i}`} aria-controls={`testamento-${i}`} aria-label={name}>
+                <span>{name.split(' ')[0]}<span class="tab-suffix"> Testamento</span></span>
+              </button>
             ))}
-          </section>
-        );
-      })}
-    </div>
-    <footer class="index-footer">
-      <h2>Fonte e citação</h2>
-      <p><a href={details.url}>{details.source}</a></p>
-      <p>Exemplo de citação</p>
-      <p>Gênesis 1,1. {edition.edicao}. <cite><a href={start}>Bíblia Traduzida</a></cite>.</p>
-      <a class="back-top" href="#testamento-0">Início do índice ↑</a>
-    </footer>
-  </main>
+          </div>
+        </div>
+        {testaments.map((testament, i) => {
+          const section = books.filter(book => book.testamento === testament);
+          return (
+            <section id={`testamento-${i}`}>
+              <h2>{testament}</h2>
+              {[...new Set(section.map(book => book.grupo))].map(group => (
+                <div class="book-group-index">
+                  <h3>{group}</h3>
+                  <ul role="list">
+                    {section.filter(book => book.grupo === group).map(book => {
+                      const count = chapters[book.id].length;
+                      const unit = book.id === 'salmos' ? 'salmos' : count === 1 ? 'capítulo' : 'capítulos';
+                      return (
+                        <li>
+                          <a href={`/${edition.id}/${book.id}/`} aria-label={`${book.tituloIndice}, ${count} ${unit}`}>
+                            <span>{book.tituloIndice}</span><small>{count}</small>
+                          </a>
+                        </li>
+                      );
+                    })}
+                  </ul>
+                </div>
+              ))}
+            </section>
+          );
+        })}
+      </div>
+      <footer class="index-footer">
+        <hr class="heading-rule" aria-hidden="true" />
+        <h2>Fonte e citação</h2>
+        <p><a href={details.url}>{details.source} <span aria-hidden="true">↗</span></a></p>
+        <p>Exemplo de citação</p>
+        <p>Gênesis 1,1. {edition.edicao}. <cite><a href={start}>Bíblia Traduzida</a></cite>.</p>
+        <a class="back-top" href="#inicio"><Icon name="up" size={18} />Voltar ao início</a>
+        <Breadcrumbs />
+      </footer>
+    </main>
+  </div>
 </Base>
+
+<script>
+  import '../../scripts/testament-tabs.js';
+</script>

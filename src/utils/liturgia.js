@@ -1,5 +1,9 @@
 import { numberedNotes, readingVerses, renderVerseHtml } from './render.js';
 
+export function tituloCelebracao(dia) {
+  return dia.chave === 'quaresma.6.4' ? 'Quinta-feira Santa' : dia.titulo.replace(/ — Ano [ABC]$/, '');
+}
+
 export function dataLocal(agora = new Date()) {
   const dois = n => String(n).padStart(2, '0');
   return [agora.getFullYear(), dois(agora.getMonth() + 1), dois(agora.getDate())].join('-');

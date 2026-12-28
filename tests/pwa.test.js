@@ -46,7 +46,9 @@ function site(t) {
     for (const [path, body] of Object.entries({
       '/index.html': version, '/manifest.webmanifest': '{}',
       '/icons/icon-180.png': '', '/icons/icon-192.png': '', '/icons/icon-512.png': '',
+      '/icons/favicon.svg': 'miniatura', '/icons/maskable-512.png': 'retrato',
       ['/_astro/' + version + '.css']: version,
+      ['/_astro/literata_regular.' + version + '.ttf']: version,
       [chapter + 'index.html']: version, [json]: '{}',
       '/edicoes/test.pdf': '', '/edicoes/test.png': '', ...files,
     })) {
@@ -78,6 +80,47 @@ function site(t) {
   return { caches, publish, bytes: path => readFileSync(join(output, path)) };
 }
 
+test('instalação limpa abre Gênesis 1 e Literata sem rede antes de qualquer visita', async t => {
+  const { publish, caches } = site(t);
+  const requests = [];
+  const read = await publish('pwa', path => {
+    requests.push(path);
+    throw new Error('offline');
+  });
+  assert.equal(await (await read('/')).text(), 'pwa');
+  assert.equal(await (await read('/icons/favicon.svg')).text(), 'miniatura');
+  assert.equal(await (await read('/icons/maskable-512.png')).text(), 'retrato');
+  assert.equal(await (await read('/_astro/literata_regular.pwa.ttf')).text(), 'pwa');
+  assert.equal(await (await read(chapter + '#retomar')).text(), 'pwa');
+  assert.equal(await (await read(chapter + 'index.html?v=2')).text(), 'pwa');
+  assert.equal(await (await read(chapter.slice(0, -1))).text(), 'pwa');
+  assert.equal(await caches.open('biblia-traduzida-leituras').match(chapter).text(), 'pwa');
+  assert.deepEqual(requests, []);
+});
+
+test('uma retomada sem cópia oferece Gênesis 1 e permite repetir sem redirecionar à raiz', async t => {
+  const { publish } = site(t);
+  const path = '/vulgata/genesis/2/';
+  const resume = path + '?compare=figueiredo#retomar';
+  let online = false;
+  const read = await publish('nova', url => {
+    assert.equal(url, path);
+    if (!online) throw new Error('offline');
+    return new Response('Genesis II');
+  }, { [path + 'index.html']: 'Genesis II' });
+  const error = await read(resume);
+  assert.equal(error.status, 503);
+  const html = await error.text();
+  assert.doesNotMatch(html, /href="\/"/);
+  assert.ok(html.includes('href="' + chapter + '"'));
+  assert.match(html, /location\.reload\(\)">Tentar novamente/);
+  assert.equal(await (await read(chapter)).text(), 'nova');
+  online = true;
+  assert.equal(await (await read(resume)).text(), 'Genesis II');
+  online = false;
+  assert.equal(await (await read(resume)).text(), 'Genesis II');
+});
+
 test('atualização preserva leituras, versões de CSS ainda usadas e downloads pessoais', async t => {
   const { caches, publish } = site(t);
   const initial = await publish('a', path => new Response(path === json ? '{}' : 'a'));
@@ -97,6 +140,7 @@ test('atualização preserva leituras, versões de CSS ainda usadas e downloads 
   assert.ok(caches.open('biblia-traduzida-downloads').match('/livro'));
   assert.equal(await (await updated('/')).text(), 'b');
   assert.equal(await (await updated('/_astro/a.css')).text(), 'a');
+  assert.equal(await (await updated('/_astro/literata_regular.a.ttf')).text(), 'a');
   assert.equal(await (await updated(json)).text(), '{}');
   assert.deepEqual(requests, []);
   assert.equal(await (await updated(chapter + '?compare=vulgata')).text(), 'a');
@@ -128,14 +172,18 @@ test('migra o cache antigo e deixa fac-símiles e fotos fora do acervo offline',
 
 test('liturgia offline abre o índice e o capítulo já consultado mesmo sem baixar o livro', async t => {
   const { publish } = site(t);
+  // Gênesis 1 já vem na instalação. Aqui o HTML precisa ser montado dos JSONs.
+  const second = '/figueiredo/genesis/2/';
   const book = '/edicoes/figueiredo/genesis/index.json';
-  const text = '/edicoes/figueiredo/genesis/1.json';
+  const text = '/edicoes/figueiredo/genesis/2.json';
   const files = {
     '/liturgia/index.html': 'hoje', '/liturgia/indice.json': '{}',
     '/leitura/index.html': '"OFFLINE_DATA"',
     '/edicoes/index.json': JSON.stringify([{ id: 'figueiredo', livros: [book.slice(1)] }]),
-    [book]: JSON.stringify({ id: 'genesis', capitulos: [1] }),
-    [text]: JSON.stringify({ num: 1, versiculos: [] }),
+    [second + 'index.html']: 'HTML não visitado',
+    [book]: JSON.stringify({ id: 'genesis', capitulos: [1, 2] }),
+    '/edicoes/figueiredo/genesis/1.json': JSON.stringify({ num: 1, versiculos: [] }),
+    [text]: JSON.stringify({ num: 2, versiculos: [] }),
   };
   let online = true;
   const read = await publish('liturgia', path => {
@@ -148,8 +196,8 @@ test('liturgia offline abre o índice e o capítulo já consultado mesmo sem bai
     assert.equal(await (await read(path)).text(), 'hoje');
   }
   assert.equal(await (await read('/liturgia/indice.json')).text(), '{}');
-  assert.equal((await (await read(text)).json()).num, 1);
-  assert.equal((await (await read(chapter + '?v=1')).json()).chapterData.num, 1);
+  assert.equal((await (await read(text)).json()).num, 2);
+  assert.equal((await (await read(second + '?v=1')).json()).chapterData.num, 2);
 });
 
 test('o download preserva a última revisão completa e substitui apenas o livro alterado', async t => {

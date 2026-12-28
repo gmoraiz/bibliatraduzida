@@ -1,6 +1,7 @@
 ---
 import Base from '../layouts/Base.astro';
 import ReaderTopbar from '../components/ReaderTopbar.astro';
+import Icon from '../components/ReaderIcon.astro';
 import editions from '../../edicoes/index.json';
 import { ANO_MINIMO, ANO_MAXIMO } from '../../scripts/liturgia/calendario.mjs';
 import '../styles/liturgia.css';
@@ -10,12 +11,16 @@ const edition = editions.find(e => e.id === 'figueiredo')!;
 <Base title="Liturgia diária | Bíblia Traduzida"
   description={`Leituras bíblicas do dia em ${edition.edicao}, segundo o calendário litúrgico do Brasil.`}
   canonical="https://bibliatraduzida.com/liturgia/" themeFab={false}>
-  <div id="inicio" class="chapter-page lit-topo">
-    <ReaderTopbar>
+  <div id="inicio" class="lit-topo">
+    <ReaderTopbar mode="liturgia">
       <div class="lit-edicao">
-        <h1 class="edition-caption">Liturgia diária<span id="ciclo"></span></h1>
-        <span class="edition-current"><span class="visually-hidden">Edição </span>{edition.edicao}</span>
+        <h1>Liturgia diária<span id="ciclo"></span></h1>
+        <span><span class="visually-hidden">Edição </span>{edition.edicao}</span>
       </div>
+      <button type="button" class="icon-btn" id="compartilhar-liturgia" hidden
+        aria-label="Compartilhar link da liturgia" title="Compartilhar link da liturgia">
+        <Icon name="share" size={24} />
+      </button>
     </ReaderTopbar>
   </div>
   <main class="liturgia">
@@ -25,19 +30,19 @@ const edition = editions.find(e => e.id === 'figueiredo')!;
     <header>
       <div class="lit-data">
         <button id="dia-anterior" class="icon-btn" type="button" aria-label="Dia anterior">
-          <svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="m15 5-7 7 7 7"/></svg>
+          <Icon name="chevron" size={24} />
         </button>
         <button id="escolher-dia" type="button" aria-haspopup="dialog" aria-controls="calendario">
           <time id="data-local"></time>
         </button>
         <button id="dia-seguinte" class="icon-btn" type="button" aria-label="Próximo dia">
-          <svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="m9 5 7 7-7 7"/></svg>
+          <Icon name="chevron" size={24} />
         </button>
       </div>
       <dialog id="calendario" aria-labelledby="titulo-calendario">
         <div class="lit-cal-topo">
           <strong id="titulo-calendario">Escolher data</strong>
-          <button type="button" class="icon-btn" id="fechar-calendario" aria-label="Fechar calendário">✕</button>
+          <button type="button" class="icon-btn" id="fechar-calendario" aria-label="Fechar calendário"><Icon name="close" /></button>
         </div>
         <div class="lit-mes">
           <button type="button" class="icon-btn" id="mes-anterior" aria-label="Mês anterior">‹</button>
@@ -62,15 +67,19 @@ const edition = editions.find(e => e.id === 'figueiredo')!;
       <div class="lit-painel">
         <div class="lit-cal-topo">
           <strong id="titulo-escolha"></strong>
-          <button id="fechar-escolha" type="button" class="icon-btn" aria-label="Fechar">✕</button>
+          <button id="fechar-escolha" type="button" class="icon-btn" aria-label="Fechar"><Icon name="close" /></button>
         </div>
         <div id="opcoes-liturgia"></div>
       </div>
     </dialog>
     <noscript>Ative o JavaScript para consultar a liturgia pela data do seu aparelho.</noscript>
     <div id="avisos"></div>
-    <nav id="atalhos" aria-label="Ir para a leitura"></nav>
+    <nav id="atalhos" aria-label="Ir para a leitura" hidden>
+      <div id="abas-liturgia" class="segmented-nav"></div>
+      <button id="escolher-leitura" type="button" aria-haspopup="dialog" aria-controls="escolha-liturgia" hidden></button>
+    </nav>
     <p id="estado" role="status"></p>
+    <template id="seta-capitulo"><Icon name="up" size={28} /></template>
     <div id="leituras"></div>
     <footer>
       <a href="#inicio">Voltar ao topo ↑</a>

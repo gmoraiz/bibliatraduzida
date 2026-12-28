@@ -1,0 +1,48 @@
+---
+import ReaderSheet from './ReaderSheet.astro';
+import { CANONICAL_BOOK_CATALOG } from '../data/catalog.js';
+const { chapters, home = false } = Astro.props;
+const { edicao, livro } = Astro.params;
+const groups = new Map();
+if (!home) for (const book of CANONICAL_BOOK_CATALOG) {
+  if (!groups.has(book.testamento)) groups.set(book.testamento, new Map());
+  const testament = groups.get(book.testamento);
+  if (!testament.has(book.grupo)) testament.set(book.grupo, []);
+  testament.get(book.grupo).push(book);
+}
+---
+<ReaderSheet id="book-selector" title="Escolher livro">
+  {!home && <button slot="header" class="book-back" type="button" hidden>Livros</button>}
+  {!home && <div id="book-list-content">
+    <div class="segmented-nav" role="tablist" aria-label="Testamentos">
+      {Array.from(groups.keys()).map((name, i) => (
+        <button type="button" role="tab" id={`list-tab-${i}`} aria-controls={`list-books-${i}`} aria-label={name}>
+          {name.split(' ')[0]}<span>&nbsp;Testamento</span>
+        </button>
+      ))}
+    </div>
+    {Array.from(groups.values()).map((testament, i) => (
+      <div id={`list-books-${i}`} class="testament-section" role="tabpanel" aria-labelledby={`list-tab-${i}`}>
+        {Array.from(testament.entries()).map(([name, books]) => (
+          <section class="book-group">
+            <h3>{name}</h3>
+            {books.map(book => (
+              <a data-book-id={book.id} href={`/${edicao}/${book.id}/1/`}
+                class:list={[{ 'current-book': book.id === livro }]}>
+                <span>{book.tituloIndice}</span><small>{chapters[book.id]?.length}</small>
+              </a>
+            ))}
+          </section>
+        ))}
+      </div>
+    ))}
+  </div>}
+  <div id="book-chapters" hidden>
+    <nav aria-label="Sobre o livro">
+      <a id="book-index-link">Índice do livro</a>
+      <button class="intro-link" type="button" hidden>Introdução</button>
+    </nav>
+    <div class="chapter-links book-chapter-grid" id="book-chapter-grid"></div>
+  </div>
+</ReaderSheet>
+<script id="book-chapters-data" type="application/json" set:html={JSON.stringify(chapters)}></script>

@@ -2,6 +2,8 @@
 import { existsSync, readFileSync } from 'node:fs';
 import Base from '../../../layouts/Base.astro';
 import IndexBar from '../../../components/IndexBar.astro';
+import Breadcrumbs from '../../../components/Breadcrumbs.astro';
+import Icon from '../../../components/ReaderIcon.astro';
 import { CANONICAL_BOOK_CATALOG } from '../../../data/catalog.js';
 import { indexEntry } from '../../../utils/book-index.js';
 import '../../../styles/indices.css';
@@ -63,67 +65,78 @@ const single = entries.length === 1;
 const heading = single ? `${unit} único` : `${entries.length} ${unit.toLowerCase()}s`;
 ---
 <Base {title} {description} {canonical} lang={edition.idioma} themeFab={false}>
-  <main class="reading-index book-index" lang="pt-BR">
-    <IndexBar />
-    <header class="index-title">
-      <p class="rubric">{book?.grupo}</p>
-      <h1 lang={edition.idioma}>{bookIndex.titulo}</h1>
-    </header>
-    {intro && (
-      <details class="introduction" id="introducao">
-        <summary>Introdução</summary>
-        <div class="intro-links">
-          {showPdf && <a href={introPdf}>Fac-símile (PDF)</a>}
-          <a href="#capitulos">Ir ao índice ↓</a>
-        </div>
-        <div class:list={['intro-text', { 'intro-titled': startsWithTitle }]} lang={edition.idioma} set:html={intro} />
-        <div class="intro-links">
-          <a href="#introducao">Início da introdução ↑</a>
-          <button type="button" hidden>Recolher</button>
-        </div>
-      </details>
-    )}
-    <section id="capitulos" aria-labelledby="chapter-count" tabindex="-1">
-      <h2 id="chapter-count" class:list={{ 'visually-hidden': single }}>{heading}</h2>
-      {hasSummaries && !single && (
-        <div class="index-mode" role="group" aria-label="Exibir índice por">
-          <input class="visually-hidden" type="radio" id="sumarios" name="modo" checked />
-          <label for="sumarios">Sumários</label>
-          <input class="visually-hidden" type="radio" id="numeros" name="modo" />
-          <label for="numeros">Números</label>
-        </div>
+  <div id="inicio" class="reading-index book-index" lang="pt-BR">
+    <IndexBar name={edition.edicao} testament={book?.testamento} />
+    <main class="index-content">
+      <header class="index-title">
+        <p class="rubric">{book?.grupo}</p>
+        <h1 lang={edition.idioma}>{bookIndex.titulo}</h1>
+        <hr class="heading-rule" aria-hidden="true" />
+      </header>
+      {intro && (
+        <details class="introduction" id="introducao">
+          <summary>Introdução</summary>
+          <div class="intro-links">
+            {showPdf && <a href={introPdf}><Icon name="document" size={18} />Fac-símile (PDF)</a>}
+            <a href="#capitulos">Ir ao índice <Icon name="up" size={17} /></a>
+          </div>
+          <div class:list={['intro-text', { 'intro-titled': startsWithTitle }]} lang={edition.idioma} set:html={intro} />
+          <div class="intro-links">
+            <a href="#introducao">Início da introdução</a>
+            <button type="button" hidden>Recolher</button>
+          </div>
+        </details>
       )}
-      <ol class:list={['chapter-index', { 'three-digits': entries.some(({ n }) => n >= 100) }]} role="list">
-        {entries.map(({ n, summary, caps, section }) => (
-          <li>
-            {single
-              ? <a href={`${path}${n}/`}>Ler capítulo único →</a>
-              : <a href={`${path}${n}/`} aria-label={`${unit} ${n}`}>{n}</a>}
-            {(summary || section?.title || section?.summary) && (
-              <div lang={edition.idioma}>
-                <span class:list={{ caps }} set:html={summary} />
-                {(section?.title || section?.summary) && (
-                  <span class="extra-section">
-                    {section.title && (section.italic ? <em>{section.title}</em> : <strong>{section.title}</strong>)}
-                    <Fragment set:html={section.summary} />
-                  </span>
-                )}
-              </div>
-            )}
-          </li>
-        ))}
-      </ol>
-    </section>
-    {alternatives.length > 0 && (
-      <footer class="index-footer">
-        <h2>{name} em outras edições</h2>
-        <div class="index-links">
-          {alternatives.map(e => <a href={`/${e.id}/${livro}/`}>{e.edicao}</a>)}
-        </div>
-        {entries.length > 10 && <a class="back-top" href="#capitulos">Início do índice ↑</a>}
-      </footer>
-    )}
-  </main>
+      <section id="capitulos" aria-labelledby="chapter-count" tabindex="-1">
+        <h2 id="chapter-count" class:list={{ 'visually-hidden': single }}>{heading}</h2>
+        {hasSummaries && !single && (
+          <div class="index-mode segmented-nav" role="group" aria-label="Exibir índice por">
+            <input class="visually-hidden" type="radio" id="sumarios" name="modo" checked />
+            <label for="sumarios">
+              <Icon name="list" size={18} />
+              Sumários
+            </label>
+            <input class="visually-hidden" type="radio" id="numeros" name="modo" />
+            <label for="numeros">
+              <Icon name="grid" size={18} />
+              Números
+            </label>
+          </div>
+        )}
+        <ol class:list={['chapter-index', { 'three-digits': entries.some(({ n }) => n >= 100) }]} role="list">
+          {entries.map(({ n, summary, caps, section }) => (
+            <li>
+              {single
+                ? <a href={`${path}${n}/`}>Ler capítulo único</a>
+                : <a href={`${path}${n}/`} aria-label={`${unit} ${n}`}>{n}</a>}
+              {(summary || section?.title || section?.summary) && (
+                <div lang={edition.idioma}>
+                  <span class:list={{ caps }} set:html={summary} />
+                  {(section?.title || section?.summary) && (
+                    <span class="extra-section">
+                      {section.title && (section.italic ? <em>{section.title}</em> : <strong>{section.title}</strong>)}
+                      <Fragment set:html={section.summary} />
+                    </span>
+                  )}
+                </div>
+              )}
+            </li>
+          ))}
+        </ol>
+      </section>
+      {alternatives.length > 0 && (
+        <footer class="index-footer">
+          <hr class="heading-rule" aria-hidden="true" />
+          <h2>{name} em outras edições</h2>
+          <div class="index-links">
+            {alternatives.map(e => <a href={`/${e.id}/${livro}/`}>{e.edicao}<Icon name="chevron" size={24} /></a>)}
+          </div>
+          <a class="back-top" href="#inicio"><Icon name="up" size={18} />Voltar ao início</a>
+          <Breadcrumbs />
+        </footer>
+      )}
+    </main>
+  </div>
 </Base>
 
 <script>
@@ -131,6 +144,10 @@ const heading = single ? `${unit} único` : `${entries.length} ${unit.toLowerCas
   const close = intro?.querySelector('button');
   if (intro && close) {
     close.hidden = false;
+    if (location.hash === '#introducao') intro.open = true;
+    window.addEventListener('hashchange', () => {
+      if (location.hash === '#introducao') intro.open = true;
+    });
     close.addEventListener('click', () => {
       intro.open = false;
       intro.querySelector('summary')?.focus({ preventScroll: true });

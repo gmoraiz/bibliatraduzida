@@ -1,0 +1,267 @@
+import { resumeHref } from './reading-position.js';
+import { shareLink } from './share-link.js';
+
+// Mover os próprios controles mantém os eventos e o progresso do download.
+function initShortcuts(bar, menu) {
+  const tools = bar.querySelector('.desktop-tools');
+  const actions = document.querySelector('.chapter-tools');
+  const edition = document.getElementById('edition-picker');
+  const shortcuts = [...menu.querySelectorAll('[data-shortcut]')].map(button => {
+    const slot = document.createComment('atalho');
+    button.before(slot);
+    button.title ||= button.textContent.trim();
+    return { button, slot };
+  });
+  let layout;
+  const observer = new ResizeObserver(() => {
+    let next = 'menu';
+    if (tools.offsetHeight) {
+      next = menu.offsetHeight ? 'tablet' : actions?.offsetWidth ? 'corner' : 'bar';
+    }
+    if (layout === next) return;
+    layout = next;
+    menu.open = false;
+    for (const { button, slot } of shortcuts) {
+      const target = button.dataset.shortcut;
+      if (layout === 'menu' || (layout === 'tablet' && target !== 'navigation') ||
+          (layout === 'corner' && target === 'compact')) slot.after(button);
+      else if (target === 'edition') edition.append(button);
+      else if (layout === 'corner' && target === 'chapter') actions.append(button);
+      else tools.append(button);
+    }
+  });
+  observer.observe(tools);
+  observer.observe(menu);
+  if (actions) observer.observe(actions);
+}
+
+export function initReaderNavigation(page) {
+  const bar = document.getElementById('topbar');
+  const menu = document.getElementById('reader-menu');
+  if (!menu) return;
+  initShortcuts(bar, menu);
+
+  if (document.documentElement.classList.contains('installed') && Math.min(screen.width, screen.height) < 600) {
+    // Nem todo navegador permite controlar a orientação em modo instalado.
+    screen.orientation?.lock?.('portrait-primary').catch(() => {});
+  }
+  // O download inclui os capítulos, mas os índices completos dependem de visita prévia.
+  for (const link of document.querySelectorAll('#edition-sheet [data-start]')) {
+    link.addEventListener('click', event => {
+      if (navigator.onLine || event.ctrlKey || event.metaKey || event.shiftKey || event.altKey) return;
+      event.preventDefault();
+      location.assign(link.dataset.start);
+    });
+  }
+  function refreshResume() {
+    for (const link of document.querySelectorAll('[data-resume]')) link.href = resumeHref();
+  }
+  refreshResume();
+  window.addEventListener('pageshow', refreshResume);
+  window.addEventListener('storage', refreshResume);
+
+  // Devolver o foco ao controle visível antes de abrir outra folha.
+  menu.addEventListener('click', event => {
+    if (!event.target.closest('button,a')) return;
+    menu.open = false;
+    menu.querySelector('summary').focus({ preventScroll: true });
+  }, true);
+  menu.addEventListener('focusout', event => {
+    if (event.relatedTarget && !menu.contains(event.relatedTarget)) menu.open = false;
+  });
+  for (const opener of document.querySelectorAll('[data-sheet]')) {
+    opener.addEventListener('click', () => {
+      opener.closest('dialog')?.close();
+      const sheet = document.getElementById(opener.dataset.sheet);
+      sheet.showModal();
+      sheet.scrollTop = 0;
+    });
+  }
+  for (const sheet of document.querySelectorAll('.reader-sheet')) {
+    sheet.addEventListener('click', event => {
+      if (event.target !== sheet) return;
+      const rect = sheet.getBoundingClientRect();
+      if (event.clientY < rect.top || event.clientY > rect.bottom ||
+          event.clientX < rect.left || event.clientX > rect.right) sheet.close();
+    });
+  }
+  for (const top of document.querySelectorAll('[data-top]')) {
+    top.addEventListener('click', event => {
+      event.preventDefault();
+      window.scrollTo(0, 0);
+      bar.querySelector('button, a, summary')?.focus({ preventScroll: true });
+    });
+  }
+  if (!page.chapter) return;
+  const hint = document.getElementById('reader-hint');
+  if (location.hash === '#retomar' && document.documentElement.classList.contains('installed')) {
+    try {
+      if (!localStorage.getItem('biblia:last-navigation') && !localStorage.getItem('biblia:reader-hint')) {
+        localStorage.setItem('biblia:reader-hint', '1');
+        hint.hidden = false;
+        const dismiss = () => { hint.hidden = true; };
+        hint.querySelector('button').onclick = dismiss;
+        document.querySelector('.book-switch').addEventListener('click', dismiss, { once: true });
+        bar.addEventListener('click', dismiss, { once: true });
+        window.addEventListener('scroll', dismiss, { once: true, passive: true });
+      }
+    } catch {}
+  }
+  document.querySelector('#edition-picker [aria-current]')?.addEventListener('click', event => {
+    event.preventDefault();
+    document.getElementById('edition-picker').close();
+  });
+  const sources = document.getElementById('action-bar');
+  // Reaproveitar também as fontes montadas pelo leitor offline.
+  const shortcut = document.getElementById('source-shortcut');
+  for (const source of sources?.querySelectorAll('.action-btn') || []) {
+    const button = shortcut.content.firstElementChild.cloneNode(true);
+    button.title = source.textContent;
+    button.append(...source.cloneNode(true).childNodes);
+    button.onclick = () => source.click();
+    shortcut.before(button);
+  }
+  sources?.addEventListener('click', event => {
+    if (event.target.closest('.action-btn')) event.currentTarget.close();
+  });
+  document.getElementById('share-chapter').addEventListener('click', () => {
+    const link = new URL(location.href);
+    link.searchParams.delete('v');
+    link.hash = '';
+    shareLink(document.title, link.href, 'do capítulo');
+  });
+
+  const title = document.getElementById('chapter-picker');
+  const book = document.querySelector('.current-book span')?.textContent || page.bookTitulo;
+  bar.querySelector('.edition-current').dataset.reference = book + ' ' + page.chapter;
+  document.getElementById('open-chapters').setAttribute('aria-label', 'Capítulos de ' + book);
+  let lastY = window.scrollY;
+  function scroll() {
+    const y = Math.max(0, window.scrollY);
+    bar.classList.toggle('past-title', title.getBoundingClientRect().bottom < bar.offsetHeight);
+    if (document.querySelector('dialog[open], .fn-popup.active, #intro-modal.open, #pdf-modal.open')) return;
+    if (y === 0 || y < lastY - 5) {
+      bar.classList.remove('bar-hidden');
+      lastY = y;
+    } else if (y > lastY + 12) {
+      menu.open = false;
+      bar.classList.add('bar-hidden');
+      lastY = y;
+    }
+  }
+  document.addEventListener('reading-restored', event => {
+    bar.classList.toggle('bar-hidden', event.detail.hidden);
+    lastY = window.scrollY;
+    scroll();
+  });
+  window.addEventListener('scroll', scroll, { passive: true });
+  window.addEventListener('pageshow', scroll);
+  scroll();
+}
+
+export function initBookPicker(page) {
+  const sheet = document.getElementById('book-selector');
+  if (!sheet) return;
+  const chapters = JSON.parse(document.getElementById('book-chapters-data').textContent);
+  const list = document.getElementById('book-list-content');
+  const numbers = document.getElementById('book-chapters');
+  const grid = document.getElementById('book-chapter-grid');
+  const heading = document.getElementById('book-selector-title');
+  const back = sheet.querySelector('.book-back');
+  const intro = sheet.querySelector('.intro-link');
+  const tabs = [...sheet.querySelectorAll('[role=tab]')];
+  const current = sheet.querySelector('.current-book');
+  let fromList, lastBook, listScroll;
+
+  function select(tab) {
+    for (const item of tabs) {
+      item.setAttribute('aria-selected', String(item === tab));
+      item.tabIndex = item === tab ? 0 : -1;
+      document.getElementById(item.getAttribute('aria-controls')).hidden = item !== tab;
+    }
+    sheet.scrollTop = 0;
+  }
+  for (const tab of tabs) {
+    tab.onclick = () => select(tab);
+    tab.onkeydown = event => {
+      if (!['ArrowLeft', 'ArrowRight', 'Home', 'End'].includes(event.key)) return;
+      event.preventDefault();
+      const next = event.key === 'Home' ? tabs[0] : event.key === 'End' ? tabs[1] : tabs.find(item => item !== tab);
+      select(next);
+      next.focus();
+    };
+  }
+
+  function showBooks() {
+    const returning = sheet.open && fromList;
+    list.hidden = false;
+    numbers.hidden = true;
+    back.hidden = true;
+    heading.textContent = 'Escolher livro';
+    if (!sheet.open) sheet.showModal();
+    if (returning) {
+      sheet.scrollTop = listScroll;
+      lastBook.focus({ preventScroll: true });
+    } else {
+      select(tabs.find(tab => tab.getAttribute('aria-controls') === current?.closest('[role=tabpanel]')?.id) || tabs[0]);
+      const group = current?.closest('.book-group');
+      if (group) sheet.scrollTop = Math.max(0, group.offsetTop - 160);
+      tabs.find(t => t.tabIndex === 0).focus({ preventScroll: true });
+    }
+  }
+
+  function showChapters(link, direct = false) {
+    if (!link) return false;
+    const bookId = link.dataset.bookId;
+    const nums = chapters[bookId];
+    if (!nums?.length || (!direct && nums.length === 1)) return false;
+    const target = new URL(link.href);
+    const editionId = target.pathname.split('/')[1];
+    const base = '/' + editionId + '/' + bookId + '/';
+    const active = page.book === bookId && page.edition === editionId;
+    fromList = list && !direct;
+    lastBook = link;
+    listScroll = sheet.scrollTop;
+    if (list) list.hidden = true;
+    if (back) back.hidden = false;
+    numbers.hidden = false;
+    heading.textContent = (link.querySelector('span') || link).textContent.trim();
+    document.getElementById('book-index-link').href = base;
+    intro.hidden = !active || !document.getElementById('intro-content')?.textContent.trim();
+    grid.replaceChildren(...nums.map(n => {
+      const a = document.createElement('a');
+      a.href = base + n + '/' + target.search;
+      a.textContent = String(n);
+      if (active && n === page.chapter) {
+        a.className = 'current';
+        a.setAttribute('aria-current', 'page');
+      }
+      return a;
+    }));
+    if (!sheet.open) sheet.showModal();
+    const selected = grid.querySelector('.current') || grid.firstElementChild;
+    selected.focus({ preventScroll: true });
+    sheet.scrollTop = Math.max(0, selected.offsetTop - sheet.clientHeight / 2);
+    return true;
+  }
+
+  if (list) {
+    back.onclick = showBooks;
+    document.querySelector('.book-switch').onclick = showBooks;
+    for (const id of ['open-chapters', 'chapter-picker']) {
+      document.getElementById(id).onclick = () => showChapters(current, true);
+    }
+    sheet.addEventListener('cancel', event => {
+      if (!numbers.hidden && fromList) {
+        event.preventDefault();
+        showBooks();
+      }
+    });
+    intro.onclick = () => { sheet.close(); window.openIntro(); };
+  }
+  document.addEventListener('click', event => {
+    const link = event.target.closest('a[data-book-id]');
+    if (!link || event.button !== 0 || event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
+    if (showChapters(link)) event.preventDefault();
+  });
+}

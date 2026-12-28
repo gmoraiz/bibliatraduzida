@@ -1,13 +1,21 @@
-/* O índice do livro segue a medida do leitor. O catálogo precisa de três colunas. */
+/* Medidas de CatalogScreen e BookScreen, com colunas ajustadas à fonte. */
 .reading-index {
-  --gutter: clamp(16px, 4vw, 40px);
-  max-width: calc(60rem + 2 * var(--gutter));
-  margin: auto;
-  padding: 6px var(--gutter) 64px;
-  font-size: 17px;
+  --gutter: 20px;
+  --index-bar-height: 64px;
+  --tabs-height: 68px;
+  font-size: 1rem;
+  line-height: 1.5625;
   overflow-wrap: anywhere;
 }
-.book-index { max-width: calc(45rem + 2 * var(--gutter)); }
+.index-content {
+  max-width: 900px;
+  margin: auto;
+  padding: 0 var(--gutter) 28px;
+}
+.book-index .index-content { --gutter: 18px; max-width: 730px; }
+@media (min-width: 601px) {
+  .edition-index { --gutter: 32px; }
+}
 .reading-index :is(a, button, summary):focus-visible,
 .index-mode input:focus-visible + label {
   outline: 2px solid var(--accent);
@@ -15,122 +23,163 @@
 }
 .reading-index a { text-decoration-thickness: 1px; text-decoration-color: var(--rule-strong); }
 .reading-index a:hover { text-decoration-color: currentColor; }
-.index-bar {
+.reading-index .index-back { margin-left: -12px; color: var(--accent); }
+.index-context {
+  flex: 1;
+  min-width: 0;
   display: flex;
   align-items: center;
-  justify-content: space-between;
-  border-bottom: 1px solid var(--rule);
-  padding: 3px 0 7px;
+  min-height: 48px;
+  gap: 4px;
+  color: var(--ink-soft);
+  text-decoration: none;
+  text-wrap: balance;
+  font: 600 1rem/1.44 var(--font-text);
 }
-.index-bar .icon-btn { margin-right: -10px; width: 44px; height: 44px; }
+.index-context svg, a.index-context:hover { color: var(--accent); }
+:is(.index-context, .index-back, .index-links, .index-mode, .intro-links) svg { flex: none; }
+.index-context svg, .index-back svg, .index-footer .index-links svg { transform: rotate(-90deg); }
+.index-title .start-reading svg { transform: rotate(90deg); }
+.intro-links [href="#capitulos"] svg { transform: rotate(180deg); }
+
 .index-title {
   text-align: center;
   text-wrap: balance;
-  padding: clamp(26px, 4vw, 44px) 0 clamp(24px, 3vw, 34px);
+  padding-top: 24px;
 }
 .rubric, .book-group-index h3 {
   color: var(--accent);
-  font-size: 13px;
-  letter-spacing: .12em;
+  font-size: .8125rem;
+  letter-spacing: .11em;
   text-transform: uppercase;
   font-weight: 600;
-  line-height: 1.55;
+  line-height: 1.615;
   font-variant-numeric: lining-nums;
 }
 .index-title h1 {
-  font-size: clamp(30px, 5.4vw, 48px);
-  line-height: 1.16;
-  font-weight: 400;
-  margin: 9px auto 0;
+  font-size: 2rem;
+  line-height: 1.345;
+  font-weight: 600;
+  margin-top: 8px;
 }
-.edition-index h1 { hyphens: none; }
+.edition-index .index-title { padding: 26px 0 15px; }
+.edition-index h1 { margin-top: 9px; font-size: 1.8125rem; }
 .edition-description {
-  max-width: 36em;
+  max-width: 540px;
   font-style: italic;
   color: var(--ink-soft);
-  font-size: clamp(17px, 2vw, 19px);
-  line-height: 1.55;
-  margin: 18px auto 0;
+  margin: 14px auto;
 }
 .index-links, .intro-links {
   display: flex;
-  flex-wrap: wrap;
-  justify-content: center;
   align-items: center;
-  column-gap: 26px;
-  font-size: 16px;
+  justify-content: center;
+  flex-wrap: wrap;
+  column-gap: 18px;
 }
-.index-title .index-links { margin-top: 16px; }
-.index-links a, .back-top, .intro-links a, .intro-links button, .testament-heading a {
-  display: inline-block;
-  padding: 9px 0;
-  line-height: 1.55;
+.index-links { flex-direction: column; }
+.index-links a, .back-top, .intro-links :is(a, button) {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  min-height: 48px;
+  padding: 6px 0;
+  font-weight: 600;
+  font-size: .875rem;
+  line-height: 1.5;
+  text-decoration: none;
 }
-.index-title .index-links a:not(.start-reading) { color: var(--ink-soft); }
-.index-title .start-reading { font-weight: 600; text-decoration: none; }
-.start-reading span { margin-left: .25em; }
+.index-title .start-reading {
+  gap: 12px;
+  padding: 8px 22px;
+  background: var(--accent);
+  color: var(--paper);
+  border-radius: 24px;
+  font-size: 1rem;
+  font-variant-numeric: lining-nums;
+}
 .index-title .start-reading:hover { text-decoration: underline; }
+.index-links a:not(.start-reading):hover, .back-top:hover, .intro-links :is(a, button):hover {
+  text-decoration: underline;
+}
+
 .index-footer {
   text-align: center;
-  color: var(--ink-soft);
-  border-top: 1px solid var(--rule);
-  margin-top: 32px;
-  padding-top: 26px;
-  font-size: 16px;
+  padding-top: 14px;
 }
+.edition-index .index-footer { padding-top: 24px; }
 .index-footer h2, #chapter-count {
-  color: var(--ink);
-  font-weight: 400;
-  font-size: 23px;
-  line-height: 1.35;
+  font-weight: 600;
+  font-size: 1.25rem;
+  line-height: 1.45;
   text-wrap: balance;
 }
-.index-footer :is(p, .index-links) { margin-top: 10px; }
-.index-footer p + p { margin-top: 20px; font-style: italic; }
-.index-footer p + p + p { margin-top: 2px; font-style: normal; }
-.back-top { margin-top: 18px; font-size: 15px; }
-
-/* Catálogo da edição. Os pontos conduzem à contagem dos capítulos. */
-.edition-books section { border-top: 1px solid var(--rule-strong); }
-.edition-books section + section { margin-top: 40px; }
-.testament-heading {
-  display: flex;
-  align-items: baseline;
+.index-footer .index-links { margin-top: 12px; }
+.index-footer .index-links a {
+  width: 100%;
+  padding: 8px 4px;
+  min-height: 54px;
+  border-bottom: 1px solid var(--rule);
   justify-content: space-between;
-  gap: 0 10px;
-  padding: 17px 0 4px;
-}
-.testament-heading h2 {
-  font-size: clamp(23px, 3vw, 30px);
+  text-align: left;
   font-weight: 400;
-  line-height: 1.3;
+  font-size: 1rem;
 }
-.testament-heading a { font-size: 15px; font-style: italic; text-wrap: balance; }
-.book-group-index {
-  display: grid;
-  grid-template-columns: 19% 1fr;
-  gap: 4%;
-  margin-top: 20px;
+.index-footer h2 + p a { display: inline-block; padding: 12px 0; }
+.index-footer p + p { margin: 12px 0 6px; font-style: italic; color: var(--muted); }
+.index-footer p + p + p { color: inherit; margin: 0; font-style: normal; }
+.back-top { margin-top: 14px; }
+.index-footer .trail { justify-content: center; margin-top: 12px; }
+
+/* As abas ficam logo abaixo da barra, inclusive com a fonte ampliada. */
+.edition-books { container-type: inline-size; scroll-margin-top: var(--index-bar-height); }
+.testament-dock {
+  position: sticky;
+  top: var(--index-bar-height);
+  padding-block: 6px;
+  z-index: 2;
+  background: var(--paper);
 }
-.book-group-index h3 { padding-top: 12px; text-wrap: balance; }
+.edition-books .testament-tabs {
+  margin-inline: auto;
+  max-width: 530px;
+}
+.edition-books [role=tabpanel] > h2 { display: none; }
+.edition-books :is(section, a) {
+  scroll-margin-top: calc(var(--index-bar-height) + var(--tabs-height));
+}
+@container (max-width: 20.56rem) {
+  .testament-dock .tab-suffix { display: none; }
+}
+.book-group-index h3 {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 21px 0 6px;
+  text-wrap: balance;
+}
+.book-group-index h3::after {
+  content: '';
+  flex: 1;
+  border-top: 1px solid var(--rule-strong);
+}
 .book-group-index ul {
   display: grid;
-  grid-template-columns: repeat(3, minmax(0, 1fr));
-  column-gap: 5%;
+  grid-template-columns: repeat(auto-fill, minmax(min(100%, 10.1rem), 1fr));
+  column-gap: 18px;
   list-style: none;
 }
 .book-group-index a {
   display: flex;
   align-items: baseline;
-  padding: 9px 0;
-  gap: 8px;
-  min-height: 44px;
-  line-height: 1.45;
+  min-height: 48px;
+  padding: 11px 0;
+  gap: 3px;
   color: var(--ink);
   text-decoration: none;
 }
 .book-group-index a::before {
-  content: "";
+  content: '';
   flex: 1;
   order: 1;
   border-bottom: 1px dotted var(--rule-strong);
@@ -138,8 +187,7 @@
 .book-group-index small {
   order: 2;
   flex: none;
-  white-space: nowrap;
-  font-size: 15px;
+  font-size: .875rem;
   color: var(--muted);
   font-variant-numeric: tabular-nums lining-nums;
 }
@@ -147,15 +195,16 @@
 .book-group-index a:hover::before { border-color: currentColor; }
 
 /* Introdução no fluxo da página, com a marcação da própria edição. */
-.introduction { border-block: 1px solid var(--rule); scroll-margin-top: 1rem; }
+.introduction { border-block: 1px solid var(--rule); }
 .introduction summary {
   display: flex;
   align-items: center;
   justify-content: space-between;
   cursor: pointer;
   list-style: none;
-  padding: 12px 0;
-  font-size: 20px;
+  padding: 10px 4px;
+  min-height: 58px;
+  font-size: 1.125rem;
   font-style: italic;
   color: var(--accent);
 }
@@ -170,20 +219,20 @@
   transform: rotate(45deg);
 }
 .introduction[open] summary::after { transform: rotate(225deg); margin-bottom: -4px; }
-.intro-links { justify-content: space-between; margin-bottom: 14px; font-size: 15px; }
+.intro-links { justify-content: space-between; margin-bottom: 14px; }
 .intro-links button {
   border: none;
   background: none;
-  font: inherit;
+  font-family: inherit;
   color: var(--accent);
   cursor: pointer;
-  text-decoration: underline;
+  text-decoration: none;
   text-underline-offset: .15em;
 }
 .intro-text {
   max-width: var(--measure);
-  font-size: clamp(17px, 2.3vw, 19px);
-  line-height: 1.75;
+  font-size: 1.125rem;
+  line-height: 1.67;
   margin: 18px auto 28px;
 }
 .intro-text p + p { margin-top: .45em; text-indent: 1.5em; }
@@ -201,125 +250,84 @@
 .intro-text :is(h1,h2,h3,h4,p):first-child { margin-top: 0; }
 .intro-text :is(small, .footnote, p[id]) { font-size: .86em; color: var(--ink-soft); }
 .intro-text .footnote { display: block; margin-top: .5em; }
-.intro-text [id] { scroll-margin-top: 2rem; }
 .intro-text :target { background: var(--accent-soft); }
-.intro-text p:has(a[href$=".pdf"]) { text-indent: 0; margin-top: 1.4em; font-size: 16px; }
+.intro-text p:has(a[href$=".pdf"]) { text-indent: 0; margin-top: 1.4em; font-size: 1rem; }
 
 /* Uma lista de links para os dois modos. Capítulos sem sumário ocupam
    uma célula cada, inclusive entre dois trechos com sumários. */
 #capitulos {
-  display: flex;
-  align-items: baseline;
-  flex-wrap: wrap;
-  justify-content: space-between;
-  gap: 8px 12px;
-  padding-top: 18px;
+  container-type: inline-size;
+  padding-top: 16px;
+  text-align: center;
 }
-.index-title + #capitulos { border-top: 1px solid var(--rule); }
+.book-index :is(#capitulos, #introducao, .intro-text [id], .chapter-index a) {
+  scroll-margin-top: calc(var(--index-bar-height) + 8px);
+}
 #chapter-count { font-variant-numeric: lining-nums; }
-.index-mode { display: flex; gap: 16px; font-size: 15px; }
-.index-mode label { color: var(--muted); cursor: pointer; padding-block: 10px; }
-.index-mode input:checked + label, .index-mode label:hover {
-  color: var(--accent);
-  text-decoration: underline;
-  text-underline-offset: .42em;
-  text-decoration-thickness: 1px;
+#capitulos .index-mode { margin: 14px auto 0; max-width: 420px; }
+.index-mode label { gap: 8px; }
+@container (max-width: 18.375rem) {
+  .index-mode svg { display: none; }
 }
 .chapter-index {
-  flex: 0 0 100%;
   display: grid;
-  grid-template-columns: repeat(10, minmax(0, 1fr));
+  grid-template-columns: repeat(auto-fill, minmax(min(100%, max(48px, 2.25rem + 12px)), 1fr));
+  column-gap: 6px;
+  margin-top: 16px;
   list-style: none;
-  font-size: clamp(16px, 2.3vw, 18px);
-  line-height: 1.6;
+  text-align: left;
+  font-size: 1.0625rem;
+  line-height: 1.59;
 }
-.chapter-index li { position: relative; }
+.chapter-index li { position: relative; padding: 3px 0; }
 .chapter-index li > a {
-  display: block;
-  font-size: 21px;
+  display: grid;
+  place-content: center;
+  min-height: 48px;
+  padding: 6px 0;
+  font: 600 1rem/1.44 var(--font-text);
   font-variant-numeric: lining-nums tabular-nums;
-  text-align: center;
-  padding: 8px 0;
-  white-space: nowrap;
   text-decoration: none;
+  color: var(--ink);
+  background: var(--surface);
+  border-radius: 10px;
 }
-.chapter-index li:hover, .chapter-index li:focus-within { background: var(--accent-soft); }
-.chapter-index li > a::after { content: ""; position: absolute; inset: 0; }
+.chapter-index li > a::after { content: ''; position: absolute; inset: 0; border-radius: inherit; }
 .reading-index .chapter-index li > a:focus-visible { outline: none; }
 .chapter-index li > a:focus-visible::after { outline: 2px solid var(--accent); outline-offset: -2px; }
-.chapter-index li:has(> div):not(:only-child) {
+.chapter-index li > a:hover::after { background: var(--accent-soft); z-index: -1; }
+.chapter-index li > a:hover { background: var(--accent-soft); }
+.chapter-index.three-digits { --number-width: 2.5rem; }
+#capitulos:has(#numeros:checked) li > div { display: none; }
+#capitulos:not(:has(#numeros:checked)) li:has(> div):not(:only-child) {
   grid-column: 1 / -1;
   display: grid;
-  grid-template-columns: var(--number-width, 1.7em) minmax(0, 1fr);
+  grid-template-columns: var(--number-width, 1.75rem) minmax(0, 1fr);
   align-items: baseline;
-  gap: 1.2em;
-  padding: 17px 8px 18px 0;
+  gap: 1rem;
+  padding: 14px 0;
   border-top: 1px solid var(--rule);
 }
-.chapter-index.three-digits { --number-width: 2.25em; }
-.chapter-index li:has(> div) > a { text-align: right; padding: 0; line-height: 1.35; }
-#capitulos:has(#numeros:checked) li { display: block; grid-column: auto; border: none; padding: 0; }
-#capitulos:has(#numeros:checked) li > div { display: none; }
-#capitulos:has(#numeros:checked) li > a { text-align: center; padding: 8px 0; line-height: 1.6; }
-.chapter-index li:only-child {
-  grid-column: 1 / -1;
-  display: flex;
-  flex-direction: column;
-  gap: 8px;
-}
+#capitulos:not(:has(#numeros:checked)) li:has(> div):not(:only-child) > a,
 .chapter-index li:only-child > a {
-  font-size: 17px;
-  font-weight: 600;
-  text-align: center;
-  padding: 10px 0;
+  display: block;
+  text-align: right;
+  min-height: 0;
+  padding: 0;
+  background: none;
+  color: var(--accent);
+  line-height: 1.6875;
+  border-radius: 0;
 }
-.chapter-index .caps { font-size: .86em; letter-spacing: .025em; }
-.extra-section { display: block; margin-top: .4em; }
+.chapter-index li:only-child { grid-column: 1 / -1; }
+.chapter-index li:only-child > a { padding: 14px 0; text-align: center; }
+.chapter-index .caps { font-size: .9375rem; letter-spacing: .023em; line-height: 1.67; }
+.extra-section { display: block; margin-top: 6px; }
 .extra-section :is(em,strong):first-child { margin-right: .5em; }
 .chapter-index :is(.fnref,.fn-direct,.fn-correction) { position: relative; }
 .chapter-index .fn-toggle { min-width: 24px; min-height: 24px; }
 
-/* Sem :has(), mantém as linhas legíveis e esconde o controle de modo. */
 @supports not selector(:has(*)) {
-  .index-mode { display: none; }
-  .chapter-index li:not(:only-child) { grid-column: 1 / -1; padding-block: 10px; }
-  .chapter-index li > a { text-align: left; }
-}
-
-@media (max-width: 940px) {
-  .book-group-index { display: block; margin-top: 12px; }
-  .book-group-index h3 { margin-bottom: 5px; }
-}
-@media (max-width: 710px) {
-  .book-group-index ul { grid-template-columns: repeat(2, minmax(0, 1fr)); }
-  .book-group-index li:only-child { grid-column: 1 / -1; }
-  .chapter-index { grid-template-columns: repeat(8, minmax(0, 1fr)); }
-}
-@media (max-width: 540px) {
-  .index-bar .trail { font-size: 13px; gap: 0 .48em; }
-  .index-bar .trail > * + *::before { margin-right: .58em; }
-  .index-title .index-links { flex-direction: column; margin-top: 10px; }
-  .index-footer .index-links { flex-direction: column; }
-  .rubric, .book-group-index h3 { font-size: 12px; }
-  .book-group-index a { font-size: 16px; gap: 4px; }
-  .book-group-index small { font-size: 14px; }
-  .testament-heading { align-items: center; column-gap: 6px; }
-  .testament-heading h2 { font-size: clamp(18px, 5.6vw, 23px); }
-  .testament-heading a { text-align: right; line-height: 1.4; font-size: clamp(13px, 3.8vw, 15px); }
-  .index-mode { font-size: 14px; gap: 12px; }
-  #chapter-count { font-size: 20px; }
-  #capitulos { padding-top: 12px; }
-  .chapter-index { grid-template-columns: repeat(6, minmax(0, 1fr)); }
-  .chapter-index li:has(> div):not(:only-child) {
-    grid-template-columns: var(--number-width, 1.4em) minmax(0, 1fr);
-    gap: .9em;
-    padding: 14px 0;
-  }
-  .chapter-index li > a { font-size: 18px; }
-}
-@media (max-width: 370px) {
-  .edition-index h1 { font-size: 27px; }
-  .book-group-index ul { grid-template-columns: 1fr; }
-  .index-mode { gap: 10px; }
-  #chapter-count { font-size: 18px; }
+  #capitulos .index-mode { display: none; }
+  .chapter-index li { grid-column: 1 / -1; padding-block: 10px; }
 }

@@ -1,4 +1,7 @@
 ---
+import Icon from '../components/ReaderIcon.astro';
+import ReaderSheet from '../components/ReaderSheet.astro';
+import BookPicker from '../components/BookPicker.astro';
 import Base from './Base.astro';
 import ReaderTopbar from '../components/ReaderTopbar.astro';
 import Breadcrumbs from '../components/Breadcrumbs.astro';
@@ -25,15 +28,7 @@ const prevLabel = prevCap !== null ? `Capítulo ${prevCap}` : prevBookId ? bookN
 const nextHref = nextCap !== null ? `/${edicao}/${livro}/${nextCap}/` : nextFirst != null ? `/${edicao}/${nextBookId}/${nextFirst}/` : null;
 const nextLabel = nextCap !== null ? `Capítulo ${nextCap}` : nextBookId ? bookName(nextBookId) : '';
 
-const booksByTestamentAndGroup = new Map();
-for (const cat of CANONICAL_BOOK_CATALOG) {
-  const t = cat.testamento;
-  const g = cat.grupo;
-  if (!booksByTestamentAndGroup.has(t)) booksByTestamentAndGroup.set(t, new Map());
-  const gMap = booksByTestamentAndGroup.get(t);
-  if (!gMap.has(g)) gMap.set(g, []);
-  gMap.get(g).push(cat);
-}
+const sources = offline || Boolean(!isPdfFallback && (chapterData.link || hasPdf));
 
 const pageDataJson = JSON.stringify({
   edition: edition.id,
@@ -58,7 +53,7 @@ const pageDataJson = JSON.stringify({
 
 <div id="install-popup" class="install-popup" role="dialog" aria-live="polite" aria-label="Instalar aplicativo" hidden>
   <div class="install-popup-content">
-    <p class="install-popup-text">Instale o app <strong>Biblia Traduzida</strong> para acessá-la mais rápido.</p>
+    <p class="install-popup-text">Instale o app <strong>Bíblia Traduzida</strong> para retomar a leitura ao abrir.</p>
     <div class="install-popup-actions">
       <button id="install-popup-install" class="install-popup-btn" type="button">Instalar</button>
       <button id="install-popup-close" class="install-popup-btn install-popup-btn-secondary" type="button">Agora não</button>
@@ -69,68 +64,76 @@ const pageDataJson = JSON.stringify({
 <div id="page-layout">
 <div id="content-wrapper" class="chapter-page">
 
-<ReaderTopbar>
-  <details id="edition-picker" class="tool-menu edition-picker">
-    <summary title="Trocar de edição">
-      <span class="edition-caption">Edição</span>
-      <span class="edition-current"><span>{edition.edicao}</span><svg class="chev" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="6 9 12 15 18 9"/></svg></span>
-    </summary>
-    <div class="edition-options" role="group" aria-label="Edições">
-      {allEditions.map(e => (
-        <a class="edition-option"
-          href={e.hasBook ? `/${e.id}/${livro}/${capitulo}/` : e.startUrl}
-          aria-current={e.id === edition.id ? 'true' : undefined}
-          onclick={e.id === edition.id ? 'return false;' : `onEditionChange('${e.id}'); return false;`}>{e.edicao}</a>
-      ))}
-    </div>
-  </details>
+<ReaderTopbar {canCompare} {sources}>
+  <button type="button" class="edition-picker" data-sheet="edition-picker" aria-haspopup="dialog" title="Trocar de edição">
+    <span class="edition-current">
+      <span>{edition.edicao}</span>
+    </span>
+    <Icon name="chevron" size={18} />
+  </button>
 </ReaderTopbar>
+<ReaderSheet id="edition-picker" title="Escolher edição">
+  <div class="edition-options" role="group" aria-label="Edições">
+    {allEditions.map(e => (
+      <a class="edition-option"
+        href={e.hasBook ? `/${e.id}/${livro}/${capitulo}/` : e.startUrl}
+        aria-current={e.id === edition.id ? 'true' : undefined}
+        onclick={e.id === edition.id ? 'return false;' : `onEditionChange('${e.id}'); return false;`}>{e.edicao}</a>
+    ))}
+  </div>
+  {canCompare && <button type="button" class="edition-compare" data-sheet="compare-picker" aria-haspopup="dialog">
+    <Icon name="compare" />Comparar edições
+  </button>}
+</ReaderSheet>
 
+<aside id="reader-hint" lang="pt-BR" hidden>
+  <strong>Livros e edições</strong>
+  <p>Toque no nome do livro abaixo para mudar de livro ou capítulo. Para comparar traduções, <span class="hint-menu">abra o menu à direita</span><span class="hint-edition">abra o seletor de edição</span> e escolha “Comparar edições”.</p>
+  <button type="button">Entendi</button>
+</aside>
 <nav id="nav" class="chapter-nav" aria-label="Navegação do capítulo">
-  <button type="button" class="book-switch" onclick="openBooks()" aria-haspopup="dialog" title="Escolher outro livro">
+  <button type="button" class="book-switch" aria-haspopup="dialog" title="Escolher outro livro">
     <span id="nav-book-title">{bookIndex.titulo}</span>
     <svg class="chev" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="6 9 12 15 18 9"/></svg>
   </button>
   <div class="chapter-heading">
-    <details id="chapter-picker" class="tool-menu chapter-picker">
-      <summary title="Escolher outro capítulo">
-        <h1 class="reading-title">Capítulo <span id="nav-ch-num">{capitulo}</span></h1>
-        <svg class="chev" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="6 9 12 15 18 9"/></svg>
-      </summary>
-      <div class="chapter-links" id="chapter-links">
-        {bookIndex.introducao && (
-          <a href="#" class="intro-link" onclick="openIntro(); return false;">Introdução</a>
-        )}
-        {bookIndex.capitulos.map(n => (
-          n === parseInt(capitulo)
-            ? <a class="current" aria-current="page" href={`/${edicao}/${livro}/${n}/`}>{n}</a>
-            : <a href={`/${edicao}/${livro}/${n}/`}>{n}</a>
-        ))}
-      </div>
-    </details>
+    <h1 class="reading-title">
+      <button id="chapter-picker" type="button" aria-haspopup="dialog" title="Escolher capítulo">
+        <span id="chapter-unit">{livro === 'salmos' ? 'Salmo' : 'Capítulo'}</span> <span id="nav-ch-num">{capitulo}</span>
+      </button>
+    </h1>
     <Fragment set:html={renderChapterTitleNote(chapterData, 'main')} />
   </div>
+  <hr class="heading-rule" aria-hidden="true" />
   {!isPdfFallback && summaryHtml && (
     <div class="nav-summary">
-      <hr class="heading-rule" />
       <div class="summary" set:html={summaryHtml} />
     </div>
   )}
 </nav>
 
-{!isPdfFallback && (canCompare || chapterData.link || hasPdf) && (
-  /* Ações do capítulo: linha discreta no computador, barra fixa no celular */
-  <div id="action-bar" role="toolbar" aria-label="Ações do capítulo">
-    {canCompare && (
-      <details id="compare-picker" class="tool-menu action-menu">
-        <summary class="action-btn compare-toggle-btn">Comparar<span class="compare-count" aria-label="edições em comparação"></span></summary>
-        <div class="compare-options" role="group" aria-label="Edições para comparação"></div>
-      </details>
-    )}
+{canCompare && (
+  <ReaderSheet id="compare-picker" title="Comparar edições">
+    <Icon slot="header" name="compare" />
+    <p class="compare-main">Principal · <span id="compare-principal">{edition.edicao}</span></p>
+    <div class="compare-options" role="group" aria-label="Edições para comparação"></div>
+    <p class="compare-help">Toque no texto para destacar o versículo em todas as edições. Toque no número para compartilhar.</p>
+    <button id="compare-end" type="button" hidden>Encerrar comparação</button>
+    <form method="dialog"><button id="compare-done" type="submit">Voltar à Bíblia</button></form>
+  </ReaderSheet>
+)}
+<div class="chapter-tools" role="group" aria-label="Ações do capítulo" lang="pt-BR">
+  {canCompare && <button type="button" data-sheet="compare-picker" aria-haspopup="dialog">
+    <Icon name="compare" size={20} />Comparar
+  </button>}
+  {sources && <template id="source-shortcut"><button type="button"><Icon name="document" size={20} /></button></template>}
+</div>
+{sources && (
+  <ReaderSheet id="action-bar" title="Fontes do capítulo">
     {chapterData.link && <button type="button" class="action-btn" onclick={`openPdfPanel('${chapterData.link}', 'Ver no Wikisource', 'link')`}><span class="long">Ver no </span>Wikisource</button>}
     {hasPdf && <button type="button" class="action-btn" onclick={`openPdfPanel('${pdfOldUrl}', 'Ver PDF original', 'original')`}><span class="long">Ver </span>PDF original</button>}
     {hasPdf && <button type="button" class="action-btn" onclick={`openPdfPanel('${pdfUrl}', 'Ver PDF 1950', 'recent')`}><span class="long">Ver </span>PDF 1950</button>}
-  </div>
+  </ReaderSheet>
 )}
 
 <div id="main-area" class="single">
@@ -181,6 +184,9 @@ const pageDataJson = JSON.stringify({
     <div id="col-compare-header"></div>
     <div id="content-compare"></div>
   </div>
+  <button id="compare-summary" type="button" aria-expanded="false" aria-controls="compare-grid">
+    Sumários e fontes <Icon name="chevron" size={18} />
+  </button>
   <div id="compare-grid"></div>
 </div>
 
@@ -190,6 +196,7 @@ const pageDataJson = JSON.stringify({
       ? <a id="bot-prev" class="pager-link pager-prev" href={prevHref}><small>Anterior</small><span>‹ {prevLabel}</span></a>
       : <span id="bot-prev" class="pager-link pager-prev dimmed" aria-hidden="true"></span>
     }
+    <a href="#topbar" class="icon-btn pager-top" data-top title="Voltar ao topo" aria-label="Voltar ao topo"><Icon name="up" /></a>
     {nextHref
       ? <a id="bot-next" class="pager-link pager-next" href={nextHref}><small>Próximo</small><span>{nextLabel} ›</span></a>
       : <span id="bot-next" class="pager-link pager-next dimmed" aria-hidden="true"></span>
@@ -197,50 +204,27 @@ const pageDataJson = JSON.stringify({
   </nav>
   {!offline && <Breadcrumbs />}
   <p class="page-footer">
-    <a href="#" onclick="window.scrollTo(0,0);return false;">Voltar ao topo</a>
-    <span aria-hidden="true"> · </span>
-    {offline && <><a href="/">Página inicial</a><span aria-hidden="true"> · </span></>}
+    {offline && <><a class="home-link" href="/">Página inicial</a><span aria-hidden="true"> · </span></>}
     <a href="mailto:gmoraizsilva@gmail.com">Reportar um problema</a>
   </p>
 </div>
 
-<div id="book-selector" onclick="closeBooksOverlay(event)">
-  <div id="book-panel">
-    <h2>
-      <button type="button" class="book-back" onclick="showBookList()" aria-label="Voltar aos livros" hidden>‹</button>
-      <span id="book-panel-title">Selecione um livro</span>
-      <button class="close-btn" onclick="closeBooks()" aria-label="Fechar">&#x2715;</button>
-    </h2>
-    <div id="book-list-content">
-      {Array.from(booksByTestamentAndGroup.entries()).map(([testamento, grupoMap]) => (
-        <div class="testament-section">
-          <div class="testament-title">{testamento}</div>
-          {Array.from(grupoMap.entries()).map(([grupo, books]) => (
-            <div class="book-group">
-              <div class="group-label">{grupo}</div>
-              {books.map(book => (
-                <a
-                  data-book-id={book.id}
-                  href={`/${edicao}/${book.id}/1/`}
-                  class={book.id === livro ? 'current-book' : undefined}
-                >{book.tituloIndice}</a>
-              ))}
-            </div>
-          ))}
-        </div>
-      ))}
-    </div>
-    <div id="book-chapters" hidden>
-      <div class="chapter-links book-chapter-grid" id="book-chapter-grid"></div>
-    </div>
-  </div>
-</div>
+<BookPicker {chapters} />
 
-<script id="book-chapters-data" type="application/json" set:html={JSON.stringify(chapters)}></script>
+<aside id="lit-invitation" lang="pt-BR" hidden>
+  <svg class="lit-progress" width="100%" height="100%" aria-hidden="true">
+    <rect x="0" y="0" width="100%" height="100%" rx="18" pathLength="100" />
+  </svg>
+  <a href="/liturgia/">
+    <Icon name="calendar" size={24} />
+    <span><strong>Liturgia de hoje</strong><span id="lit-invitation-name"></span></span>
+  </a>
+  <button class="icon-btn" type="button" aria-label="Dispensar por hoje"><Icon name="close" /></button>
+</aside>
 
 <div id="intro-modal" onclick="closeIntroOverlay(event)">
   <div id="intro-panel">
-    <button class="close-btn" onclick="closeIntro()">&#x2715;</button>
+    <button class="close-btn" aria-label="Fechar introdução" onclick="closeIntro()">&#x2715;</button>
     <div id="intro-content">
       {bookIndex.introducao && <Fragment set:html={bookIndex.introducao} />}
     </div>
