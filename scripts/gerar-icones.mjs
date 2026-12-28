@@ -64,14 +64,12 @@ const svg = await readFile(join(arte, 'miniatura.svg'), 'utf8')
 // um círculo de 80% do lado, com margem para o cabelo e as orelhas.
 const maskable = await sharp(camada).extract({ left: 192, top: 192, width: 1056, height: 1056 })
   .flatten({ background: fundo }).resize(512).png().toBuffer()
-const favicon = svg.replace('<path ', `<rect width="256" height="256" rx="48" fill="${fundo}"/>\n  <path `)
 for (const pasta of [join(raiz, 'public/icons'), join(raiz, 'icons')]) {
   await mkdir(pasta, { recursive: true })
   for (const px of [180, 192, 512]) {
     await sharp(cor).resize(px).png().toFile(join(pasta, `icon-${px}.png`))
   }
   await writeFile(join(pasta, 'maskable-512.png'), maskable)
-  await writeFile(join(pasta, 'favicon.svg'), favicon)
 }
 
 const caminho = svg.match(/\bd="([^"]+)"/)[1].trim().replace(/\s+/g, ' ')

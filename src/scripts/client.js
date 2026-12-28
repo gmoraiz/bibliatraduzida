@@ -214,8 +214,12 @@ async function registerPwaServiceWorker() {
 
 // ── VERSE CLICK ───────────────────────────────────────────────
 
-function highlightSelectedVerses(verseNumber) {
+function clearVerseMark() {
   document.querySelectorAll('.verse.verse-marked').forEach(el => el.classList.remove('verse-marked'));
+}
+
+function highlightSelectedVerses(verseNumber) {
+  clearVerseMark();
   if (!verseNumber) return;
   const main = document.querySelector(`#content .verse[data-v="${verseNumber}"]`);
   if (main) main.classList.add('verse-marked');
@@ -411,7 +415,6 @@ async function loadCompareChapter() {
   if (selection !== compareEditionIds) return;
   renderCompareGrid(ch1, bookDir1, compareEntries);
   checkEvidenceImages(grid);
-  highlightSelectedVerses(parseInt(new URL(window.location.href).searchParams.get('v'), 10));
 }
 
 function focusComparison() {
@@ -984,6 +987,11 @@ function initFabScrollBehavior() {
 
 async function initVerseAndCompareFromUrl() {
   const params = new URLSearchParams(window.location.search);
+  // O número seleciona uma nova passagem para compartilhar. Os demais cliques
+  // dispensam a marca visual sem alterar o link nem consumir a ação do usuário.
+  document.addEventListener('click', event => {
+    if (!event.target.closest('.vnum a')) clearVerseMark();
+  });
   const picker = document.getElementById('compare-picker');
   if (picker) {
     // Ao entrar ou sair da comparação, o botão que abriu o painel pode ter sumido.
@@ -997,7 +1005,7 @@ async function initVerseAndCompareFromUrl() {
     grid.addEventListener('click', event => {
       const verse = event.target.closest('.compare-verse');
       if (!verse || event.target.closest('button, a, .fn-popup') || !window.getSelection()?.isCollapsed) return;
-      const mark = !verse.classList.contains('highlighted');
+      const mark = !verse.matches('.highlighted, .verse-marked');
       for (const other of grid.querySelectorAll('.compare-verse')) {
         other.classList.toggle('highlighted', mark && verse.dataset.v === other.dataset.v);
       }

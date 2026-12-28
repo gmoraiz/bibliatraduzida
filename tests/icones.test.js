@@ -8,7 +8,7 @@ const arquivo = caminho => fileURLToPath(new URL('../' + caminho, import.meta.ur
 const arte = arquivo('shared/icones/');
 const res = arquivo('apps/android/app/src/main/res/');
 
-test('o site e o PWA usam o retrato do lançador e a silhueta da notificação', async () => {
+test('a aba do navegador e o PWA usam o retrato do lançador', async () => {
   const web = arquivo('public/');
   const { icons } = JSON.parse(await readFile(web + 'manifest.webmanifest', 'utf8'));
   assert.deepEqual(icons.map(i => [i.sizes, i.purpose]), [
@@ -28,9 +28,9 @@ test('o site e o PWA usam o retrato do lançador e a silhueta da notificação',
     }
     assert.deepEqual(await readFile(web + src), await readFile(arquivo(src)));
   }
-  const favicon = await readFile(web + 'icons/favicon.svg', 'utf8');
-  const mini = await readFile(arte + 'miniatura.svg', 'utf8');
-  assert.equal(favicon.match(/\bd="([^"]+)"/)[1], mini.match(/\bd="([^"]+)"/)[1]);
+  const layout = await readFile(arquivo('src/layouts/Base.astro'), 'utf8');
+  const favicons = [...layout.matchAll(/<link rel="icon"[^>]*href="([^"]+)"/g)];
+  assert.deepEqual(favicons.map(match => match[1]), ['/icons/icon-192.png']);
 });
 
 test('o fundo padrão do Android, do Google Play e do iOS tem o mesmo tom de pergaminho', async () => {

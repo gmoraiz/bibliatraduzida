@@ -295,7 +295,8 @@
 .chapter-index li > a::after { content: ''; position: absolute; inset: 0; border-radius: inherit; }
 .reading-index .chapter-index li > a:focus-visible { outline: none; }
 .chapter-index li > a:focus-visible::after { outline: 2px solid var(--accent); outline-offset: -2px; }
-.chapter-index li > a:hover::after { background: var(--accent-soft); z-index: -1; }
+/* O ::after estende o link sobre o sumário. Pintar a linha mantém o alvo acima do texto. */
+.chapter-index li:has(> a:hover),
 .chapter-index li > a:hover { background: var(--accent-soft); }
 .chapter-index.three-digits { --number-width: 2.5rem; }
 #capitulos:has(#numeros:checked) li > div { display: none; }

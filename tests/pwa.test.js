@@ -45,8 +45,8 @@ function site(t) {
     output = join(root, version);
     for (const [path, body] of Object.entries({
       '/index.html': version, '/manifest.webmanifest': '{}',
-      '/icons/icon-180.png': '', '/icons/icon-192.png': '', '/icons/icon-512.png': '',
-      '/icons/favicon.svg': 'miniatura', '/icons/maskable-512.png': 'retrato',
+      '/icons/icon-180.png': '', '/icons/icon-192.png': 'retrato', '/icons/icon-512.png': '',
+      '/icons/maskable-512.png': 'retrato',
       ['/_astro/' + version + '.css']: version,
       ['/_astro/literata_regular.' + version + '.ttf']: version,
       [chapter + 'index.html']: version, [json]: '{}',
@@ -89,7 +89,7 @@ test('instalação limpa abre Gênesis 1 e Literata sem rede antes de qualquer v
   });
   assert.equal(await (await read('/')).text(), 'pwa');
   assert.equal(await (await read('/#inicio')).text(), 'pwa');
-  assert.equal(await (await read('/icons/favicon.svg')).text(), 'miniatura');
+  assert.equal(await (await read('/icons/icon-192.png')).text(), 'retrato');
   assert.equal(await (await read('/icons/maskable-512.png')).text(), 'retrato');
   assert.equal(await (await read('/_astro/literata_regular.pwa.ttf')).text(), 'pwa');
   assert.equal(await (await read(chapter + '#retomar')).text(), 'pwa');

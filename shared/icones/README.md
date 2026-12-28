@@ -11,7 +11,7 @@ Cabelo, orelhas e queixo ficam dentro do círculo seguro. As bordas podem cortar
 | Uso | Arquivo | Aplicação |
 | --- | --- | --- |
 | Retrato | [Matriz transparente](figueiredo.png) | PNG de 1.254 × 1.254 px. Conservar a proporção e a direção do olhar. |
-| Miniatura | [Vetor de uma cor](miniatura.svg) | A linha do cabelo, a gola e o livro aberto distinguem o símbolo. Para usos entre 16 e 24 px, preferir esta versão. |
+| Miniatura | [Vetor de uma cor](miniatura.svg) | A linha do cabelo, a gola e o livro aberto distinguem o símbolo. Reservado à notificação e ao ícone temático do Android. |
 | Google Play | [PNG de 512 px](google-play.png) | Enviar o quadrado inteiro, sem arredondar ou adicionar sombra. [Especificação do Google Play](https://developer.android.com/distribute/google-play/resources/icon-design-specifications). |
 | iPhone e iPad | [AppIcon.appiconset](ios/AppIcon.appiconset/Contents.json) | Copiar a pasta para `Assets.xcassets` no projeto futuro. No [catálogo do Xcode](https://developer.apple.com/documentation/xcode/configuring-your-app-icon) usar *Single Size*. Padrão opaco, escuro com fundo transparente e tonalizado em cinza, todos com 1.024 px. O Xcode gera as reduções. |
 | Android | [Manifesto](../../apps/android/app/src/main/AndroidManifest.xml) e [recursos](../../apps/android/app/src/main/res/) | Ícones normal e redondo nas cinco densidades de mdpi a xxxhdpi. O sistema usa o ícone do aplicativo na [abertura a partir do Android 12](https://developer.android.com/develop/ui/views/launch/splash-screen). |
@@ -21,7 +21,7 @@ A [camada adaptativa](../../apps/android/app/src/main/res/mipmap-anydpi-v26/ic_l
 
 ## Origem e manutenção
 
-O [retrato oval do site](../../public/pe.figueiredo.png), de 292 × 417 px, serviu como referência para a edição por IA. A imagem ampliada reconstitui detalhes da gravura e prolonga os ombros. Para consulta histórica, use o original. O [livro do Android anterior](historico/ic_bible.xml) está preservado aqui. O site e o PWA usam [public/icons](../../public/icons/). O favicon combina a silhueta de notificação com o fundo do lançador. Os PNGs de 180, 192 e 512 px seguem o recorte do Google Play. A versão `maskable-512.png` tem margem adicional para as máscaras do sistema.
+O [retrato oval do site](../../public/pe.figueiredo.png), de 292 × 417 px, serviu como referência para a edição por IA. A imagem ampliada reconstitui detalhes da gravura e prolonga os ombros. Para consulta histórica, use o original. O [livro do Android anterior](historico/ic_bible.xml) está preservado aqui. O site e o PWA usam [public/icons](../../public/icons/). A aba do navegador usa o mesmo retrato de 192 px do PWA, com fundo amarelo. Os PNGs de 180, 192 e 512 px seguem o recorte do Google Play. A versão `maskable-512.png` tem margem adicional para as máscaras do sistema.
 
 Para refazer os recursos a partir do PNG e do SVG, na raiz do monorepo com as dependências do npm instaladas, execute
 
