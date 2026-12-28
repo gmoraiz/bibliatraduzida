@@ -9,3 +9,6 @@ node_modules/
 nul
 dist/
 .astro/
+
+# O diagnóstico bruto do BrowserStack inclui vídeo e registros do aparelho.
+/diagnostic_logs.zip

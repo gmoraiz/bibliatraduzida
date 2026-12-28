@@ -4,10 +4,12 @@ import android.os.Debug
 import android.os.SystemClock
 import android.util.Log
 import androidx.compose.ui.geometry.Offset
+import androidx.compose.ui.semantics.SemanticsActions
 import androidx.compose.ui.test.assertIsDisplayed
 import androidx.compose.ui.test.hasTestTag
 import androidx.compose.ui.test.junit4.createAndroidComposeRule
 import androidx.compose.ui.test.onAllNodesWithText
+import androidx.compose.ui.test.onNodeWithContentDescription
 import androidx.compose.ui.test.onNodeWithTag
 import androidx.compose.ui.test.onNodeWithText
 import androidx.compose.ui.test.performClick
@@ -16,7 +18,9 @@ import androidx.compose.ui.test.performScrollToIndex
 import androidx.compose.ui.test.performScrollToNode
 import androidx.compose.ui.test.performTouchInput
 import androidx.compose.ui.test.swipe
+import androidx.lifecycle.ViewModelProvider
 import androidx.test.platform.app.InstrumentationRegistry
+import com.bibliatraduzida.reader.ReaderViewModel
 import com.bibliatraduzida.reader.parseBookIndex
 import com.bibliatraduzida.reader.parseChapter
 import org.junit.Assume.assumeTrue
@@ -59,6 +63,58 @@ class ReaderExerciseTest {
 
     private fun capture(name: String) {
         if (arguments.getString("evidence") == "true") measure("capture-$name") { compose.capture(name) }
+    }
+
+    // Manter o ensaio longo separado das capturas e do percurso curto da etapa 2.3.
+    @Test
+    fun hundredTurnsAndFourEditions() {
+        assumeTrue(arguments.getString("endurance") == "true")
+        visible("Capítulo 1")
+        val context = InstrumentationRegistry.getInstrumentation().targetContext
+        val next = context.getString(R.string.next_chapter)
+        val previous = context.getString(R.string.previous_chapter)
+        for (step in 1..100) {
+            val label = if (step <= 50) next else previous
+            val turn = compose.onNodeWithTag("chapter").fetchSemanticsNode()
+                .config[SemanticsActions.CustomActions].single { it.label == label }
+            val number = when {
+                step < 50 -> step + 1
+                step == 50 -> 1 // Êxodo
+                else -> 101 - step
+            }
+            measure("step-$step") {
+                compose.runOnIdle { check(turn.action()) }
+                visible("Capítulo $number")
+            }
+        }
+        compose.onNodeWithText("GÊNESIS").assertIsDisplayed()
+        repeat(5) { i ->
+            measure("genesis-note-$i") {
+                compose.onNodeWithTag("verse-1", true).performFirstLinkClick()
+                compose.waitForTag("noteBody")
+            }
+            compose.onNodeWithContentDescription("Fechar nota").performClick()
+        }
+        tap("open-books")
+        compose.choose("book-list", "book-salmos")
+        compose.choose("chapter-grid", "chapter-118")
+        visible("Salmo 118")
+        tap("open-menu")
+        tap("compare")
+        compose.waitForTag("compare-all")
+        val reader = compose.runOnIdle { ViewModelProvider(compose.activity)[ReaderViewModel::class.java] }
+        repeat(20) { i ->
+            measure("four-$i") {
+                tap("compare-all")
+                compose.waitForTag("compare-count")
+            }
+            check(reader.state.value.comparison?.chapters?.size == 4)
+            tap("compare-all")
+            compose.waitForTag("chapter")
+            compose.onNodeWithTag("compare-count").assertDoesNotExist()
+        }
+        tap("compare-done")
+        visible("Salmo 118")
     }
 
     @Test

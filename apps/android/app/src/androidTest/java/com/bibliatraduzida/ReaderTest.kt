@@ -5,6 +5,8 @@ import androidx.compose.ui.semantics.SemanticsProperties
 import androidx.compose.ui.test.assertIsDisplayed
 import androidx.compose.ui.test.assertIsNotDisplayed
 import androidx.compose.ui.test.getUnclippedBoundsInRoot
+import androidx.compose.ui.test.hasContentDescription
+import androidx.compose.ui.test.hasText
 import androidx.compose.ui.test.isDisplayed
 import androidx.compose.ui.test.junit4.createAndroidComposeRule
 import androidx.compose.ui.test.onNodeWithContentDescription
@@ -84,7 +86,9 @@ class ReaderTest {
 
     @Test
     fun reversingScrollRevealsEditionAndReferenceAwayFromTheTop() {
-        val edition = compose.onNodeWithText("Pe. Figueiredo (1950)")
+        // Com fonte ampliada a barra compacta mantém o nome completo na descrição.
+        val name = "Pe. Figueiredo (1950)"
+        val edition = compose.onNode(hasText(name) or hasContentDescription(name))
         edition.assertIsDisplayed()
         val chapter = compose.onNodeWithTag("chapter")
         chapter.performScrollToIndex(12)
