@@ -1,0 +1,30 @@
+<resources>
+    <string name="liturgy_daily">Liturgia diária</string>
+    <string name="liturgy_today">Liturgia de hoje</string>
+    <string name="liturgy_close">Dispensar aviso de hoje</string>
+    <string name="liturgy_open">Abrir a liturgia de hoje</string>
+    <string name="liturgy_cycle">Liturgia diária · Ano %1$s</string>
+    <string name="liturgy_previous">Dia anterior</string>
+    <string name="liturgy_next">Próximo dia</string>
+    <string name="liturgy_new_day">A data mudou. Ver as leituras de hoje →</string>
+    <string name="liturgy_error_date">Data inválida. Exibindo as leituras de hoje.</string>
+    <string name="liturgy_error_minimum">O calendário começa em 1º de janeiro de 1970. Exibindo as leituras de hoje.</string>
+    <string name="liturgy_error_choice">A celebração escolhida não está disponível nesta data. Exibindo a celebração do dia.</string>
+    <string name="liturgy_error_readings">Não foi possível consultar as leituras desta data.</string>
+    <string name="liturgy_error_excerpt">%1$s %2$d,%3$d — Não foi possível confirmar o trecho nesta versão. Verifique as atualizações dos textos.</string>
+    <string name="liturgy_error_chapter">Não foi possível carregar este capítulo.</string>
+    <string name="liturgy_celebrations">Celebrações</string>
+    <string name="liturgy_others">Outras celebrações</string>
+    <string name="liturgy_masses">Missas do dia</string>
+    <string name="liturgy_ceremonies">Celebrações do dia</string>
+    <plurals name="liturgy_sections">
+        <item quantity="one">Ir para a leitura</item>
+        <item quantity="other">Ir para uma das %1$d leituras</item>
+    </plurals>
+    <string name="liturgy_source">Fonte das leituras</string>
+    <string name="liturgy_jump">Trecho omitido</string>
+    <string name="liturgy_chapter">Abrir %1$s %2$d na Bíblia</string>
+    <string name="liturgy_footer">Projeção do calendário brasileiro atual para leitura pessoal, a partir de 1970. A celebração local ou histórica pode ser diferente.</string>
+    <string name="liturgy_cnbb">Consultar a liturgia da CNBB</string>
+    <string name="liturgy_share">Compartilhar link da liturgia</string>
+</resources>

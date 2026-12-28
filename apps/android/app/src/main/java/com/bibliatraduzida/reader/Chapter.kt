@@ -72,7 +72,7 @@ internal class ChapterParser(private val source: JSONObject) {
         )
     }
 
-    fun parse(): Chapter {
+    fun parse(onVerse: ((Verse, JSONObject) -> Unit)? = null): Chapter {
         val verses = mutableListOf<Verse>()
         val bios = mutableListOf<RichText>()
         val occurrences = mutableMapOf<Int, Int>()
@@ -103,22 +103,15 @@ internal class ChapterParser(private val source: JSONObject) {
                     else -> {
                         val original = item.getInt("n")
                         val number = offset + original
-                        val printed = item.opt("numeroImpresso")?.toString() ?: original.toString()
                         val occurrence = (occurrences[number] ?: 0) + 1
                         occurrences[number] = occurrence
-                        val margin = item.optString("margem")
-                        // O texto e a anotação marginal consomem a mesma fila de correções.
-                        val remaining = if ('[' in margin) mutableListOf<CorrectionTarget>() else null
-                        val endnotes = endnotes(item)
-                        val text = passage(item.getString("texto"), item.optString("notaEditorial"),
-                            margin, remaining, endnotes)
-                        verses += Verse(
-                            number, text, occurrence,
-                            printedNumber = if (original == 0) "" else printed,
+                        val verse = verse(
+                            item, number, item.getString("texto"), occurrence,
                             heading = if (headings.isEmpty()) emptyText else passage(headings.joinToString("\n")),
-                            margin = if (margin.isEmpty()) emptyText else parseText(margin, notes.keys, remaining),
                             section = sectionName,
                         )
+                        verses += verse
+                        onVerse?.invoke(verse, item)
                         headings.clear()
                     }
                 }
@@ -133,6 +126,33 @@ internal class ChapterParser(private val source: JSONObject) {
         }
         val link = source.optString("link").takeIf { it.startsWith("https://") }
         return Chapter(source.getInt("num"), passage(summary(source)), verses, notes, passage(titleNote), bios, link)
+    }
+
+    // O recorte usa a mesma numeração de notas do capítulo completo, mas só
+    // a marcação contida no intervalo escolhido participa da renderização.
+    fun verse(
+        item: JSONObject,
+        number: Int,
+        raw: String,
+        occurrence: Int,
+        heading: RichText = emptyText,
+        section: String = "",
+        includeEndnotes: Boolean = true,
+    ): Verse {
+        val original = item.getInt("n")
+        val printed = item.opt("numeroImpresso")?.toString() ?: original.toString()
+        val margin = item.optString("margem")
+        // O texto e a anotação marginal consomem a mesma fila de correções.
+        val remaining = if ('[' in margin) mutableListOf<CorrectionTarget>() else null
+        val endnotes = if (includeEndnotes) endnotes(item, raw) else emptyMap()
+        val text = passage(raw, item.optString("notaEditorial"), margin, remaining, endnotes)
+        return Verse(
+            number, text, occurrence,
+            printedNumber = if (original == 0) "" else printed,
+            heading = heading,
+            margin = if (margin.isEmpty()) emptyText else parseText(margin, notes.keys, remaining),
+            section = section,
+        )
     }
 
     private fun call(key: String, sign: String) = """<sup data-nota="$key">$sign</sup>"""
@@ -151,9 +171,8 @@ internal class ChapterParser(private val source: JSONObject) {
         return text + "<sup>" + call(key, sign) + "</sup>"
     }
 
-    private fun endnotes(item: JSONObject): Map<String, Int> {
+    private fun endnotes(item: JSONObject, raw: String): Map<String, Int> {
         if (!item.has("nota") && !item.has("notas")) return emptyMap()
-        val raw = item.getString("texto")
         return buildMap {
             for (field in listOf("nota", "notas")) {
                 val values = when (val value = item.opt(field)) {
