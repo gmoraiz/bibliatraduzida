@@ -41,9 +41,12 @@ export function initReaderNavigation(page) {
   if (!menu) return;
   initShortcuts(bar, menu);
 
-  if (document.documentElement.classList.contains('installed') && Math.min(screen.width, screen.height) < 600) {
-    // Nem todo navegador permite controlar a orientação em modo instalado.
-    screen.orientation?.lock?.('portrait-primary').catch(() => {});
+  if (document.documentElement.classList.contains('installed')) {
+    bar.querySelector('.home-link')?.setAttribute('href', '/#inicio');
+    if (Math.min(screen.width, screen.height) < 600) {
+      // Nem todo navegador permite controlar a orientação em modo instalado.
+      screen.orientation?.lock?.('portrait-primary').catch(() => {});
+    }
   }
   // O download inclui os capítulos, mas os índices completos dependem de visita prévia.
   for (const link of document.querySelectorAll('#edition-sheet [data-start]')) {

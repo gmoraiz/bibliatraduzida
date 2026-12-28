@@ -1,6 +1,6 @@
 /* Barra, menu e seletores usados também nos índices e na liturgia. */
 html.resuming body { visibility: hidden; }
-.installed :is(.home-link, .trail > a[href="/"]) { display: none; }
+.installed :is(.chapter-bottomnav .home-link, .trail > a[href="/"]) { display: none; }
 .installed .trail > a[href="/"] + *::before { display: none; }
 body:has(dialog[open]) { overflow: hidden; }
 .chapter-topbar {
@@ -153,6 +153,8 @@ body:has(dialog[open]) { overflow: hidden; }
 /* A largura útil da barra diminui quando o fac-símile está aberto. */
 .desktop-tools, .icon-btn[data-resume] span, #open-chapters span, .hint-edition { display: none; }
 @container topbar (min-width: 37.5rem) {
+  .edition-picker { margin-right: .5rem; }
+  [data-mode=chapter] .desktop-tools { margin-left: auto; }
   .chapter-topbar:not([data-mode=home]) .desktop-tools {
     display: flex;
     min-height: 48px;

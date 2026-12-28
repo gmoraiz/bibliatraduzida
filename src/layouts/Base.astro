@@ -61,7 +61,7 @@ import '../styles/reader.css';
     // Evita pintar o início e o tema claro antes da retomada.
     if (matchMedia('(display-mode: standalone)').matches || navigator.standalone) {
       document.documentElement.classList.add('installed');
-      if (location.pathname === '/' || location.pathname === '/index.html') {
+      if ((location.pathname === '/' || location.pathname === '/index.html') && location.hash !== '#inicio') {
         document.documentElement.classList.add('resuming');
         setTimeout(() => document.documentElement.classList.remove('resuming'), 4000);
       }

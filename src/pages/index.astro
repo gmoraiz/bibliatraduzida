@@ -97,8 +97,8 @@ const homeDataJson = JSON.stringify({ bookTitleMap, editionNameMap });
   import '../scripts/testament-tabs.js';
   import { resumeHref } from '../scripts/reading-position.js';
 
-  // O ícone das instalações antigas também aponta para a raiz do site.
-  if (document.documentElement.classList.contains('installed')) {
+  // A raiz retoma a leitura. A casinha do PWA pede explicitamente o índice.
+  if (document.documentElement.classList.contains('installed') && location.hash !== '#inicio') {
     location.replace(resumeHref());
   } else {
     interface Reading { chapter: number; bookId: string; editionId: string; compare?: string[] }

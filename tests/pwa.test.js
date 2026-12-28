@@ -88,6 +88,7 @@ test('instalação limpa abre Gênesis 1 e Literata sem rede antes de qualquer v
     throw new Error('offline');
   });
   assert.equal(await (await read('/')).text(), 'pwa');
+  assert.equal(await (await read('/#inicio')).text(), 'pwa');
   assert.equal(await (await read('/icons/favicon.svg')).text(), 'miniatura');
   assert.equal(await (await read('/icons/maskable-512.png')).text(), 'retrato');
   assert.equal(await (await read('/_astro/literata_regular.pwa.ttf')).text(), 'pwa');
