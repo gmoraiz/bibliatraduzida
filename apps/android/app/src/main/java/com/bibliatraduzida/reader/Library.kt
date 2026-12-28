@@ -19,6 +19,8 @@ import androidx.compose.material3.Surface
 import androidx.compose.material3.Text
 import androidx.compose.material3.TextButton
 import androidx.compose.runtime.Composable
+import androidx.compose.runtime.CompositionLocalProvider
+import androidx.compose.runtime.compositionLocalOf
 import androidx.compose.runtime.LaunchedEffect
 import androidx.compose.runtime.getValue
 import androidx.compose.runtime.key
@@ -31,6 +33,7 @@ import androidx.compose.runtime.setValue
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.res.stringResource
+import androidx.lifecycle.compose.collectAsStateWithLifecycle
 import com.bibliatraduzida.R
 import kotlinx.coroutines.CancellationException
 
@@ -38,28 +41,59 @@ import kotlinx.coroutines.CancellationException
 internal sealed interface Screen {
     data class Catalog(val edition: String) : Screen
     data class Contents(val edition: String, val book: String, val expand: Boolean) : Screen
+    data class Liturgy(val date: String? = null, val celebration: String? = null, val section: Int? = null) : Screen
     data object Reading : Screen
 }
 
 internal data class Visit(val id: Long, val screen: Screen)
 internal val reading = Visit(0L, Screen.Reading)
+internal val LocalOpenLiturgy = compositionLocalOf<(() -> Unit)?> { null }
 
 @Composable
 internal fun Library(reader: ReaderViewModel, state: ReaderState, dark: Boolean) {
+    var updates by rememberSaveable { mutableStateOf(false) }
+    val progress by TextUpdates.progress.collectAsStateWithLifecycle()
+    val installed = progress.status?.installed
+    val changed = installed != null && installed.revision != state.revision
+    val pending = progress.action == TextAction.INSTALL || progress.status?.pending != null || changed
+    LaunchedEffect(installed?.revision, state.revision) {
+        if (installed != null && !installed.updated && changed && state.editions.isNotEmpty()) {
+            reader.applyTexts(installed)
+        }
+    }
+    if (updates) TextPanel(state.revision, progress, reader::applyTexts) {
+        updates = false
+        TextUpdates.dismissResult()
+    }
+    val menu = remember(pending) { TextMenu(pending) { updates = true } }
+    Surface(color = MaterialTheme.colorScheme.background) {
+        CompositionLocalProvider(LocalTextMenu provides menu) {
+            LibraryContent(reader, state, dark)
+        }
+    }
+}
+
+@Composable
+private fun LibraryContent(reader: ReaderViewModel, state: ReaderState, dark: Boolean) {
     val path = reader.path
     val holder = rememberSaveableStateHolder()
     var showEditions by rememberSaveable { mutableStateOf(false) }
     val editions = { showEditions = true }
     fun replace(next: List<Visit>) {
-        for (visit in path) if (visit != reading && visit !in next) holder.removeState(visit.id)
+        if (next.last() != reading) reader.dismissInvitation(forToday = false)
+        for (visit in reader.path) if (visit != reading && visit !in next) holder.removeState(visit.id)
         reader.path = next
     }
     fun open(target: Screen) {
         // Uma só instância de cada destino. Voltar de um índice aberto pelo leitor
         // restaura a própria leitura, inclusive o deslocamento dentro do versículo.
-        val remaining = path.filterNot { it.screen == target }
+        // O menu é compartilhado entre as telas. Ler o caminho no momento do toque.
+        val remaining = reader.path.filterNot {
+            it.screen == target || (target is Screen.Liturgy && it.screen is Screen.Liturgy)
+        }
         replace(remaining + Visit(++reader.serial, target))
     }
+    fun liturgy() = open(Screen.Liturgy())
     fun toReader() = replace(listOf(reading))
     fun back() {
         if (path.size > 1) replace(path.dropLast(1)) else toReader()
@@ -71,7 +105,8 @@ internal fun Library(reader: ReaderViewModel, state: ReaderState, dark: Boolean)
     fun contents(edition: String, book: String, expand: Boolean) = open(Screen.Contents(edition, book, expand))
     fun read(location: Location, anchor: VerseAnchor? = null) {
         holder.removeState(reading.id)
-        reader.navigate(location, anchor, highlight = anchor != null)
+        val comparisons = if (path.last().screen is Screen.Liturgy) emptyList() else state.compared
+        reader.navigate(location, anchor, highlight = anchor != null, compared = comparisons)
         replace(path.filterNot { it == reading } + reading)
     }
     fun compareFromIndex(location: Location, other: String) {
@@ -81,7 +116,7 @@ internal fun Library(reader: ReaderViewModel, state: ReaderState, dark: Boolean)
     }
 
     BackHandler(enabled = path.size > 1 || path.last() != reading, onBack = ::back)
-    Surface(color = MaterialTheme.colorScheme.background) {
+    CompositionLocalProvider(LocalOpenLiturgy provides { liturgy() }) {
         SourceLayout(path.last().id, state.location) {
             if (state.editions.isEmpty()) {
                 Loading(state.failed, reader::load)
@@ -105,6 +140,10 @@ internal fun Library(reader: ReaderViewModel, state: ReaderState, dark: Boolean)
                 holder.SaveableStateProvider(visit.id) {
                     val toggle = { reader.setDark(!dark) }
                     when (val screen = visit.screen) {
+                        is Screen.Liturgy -> LiturgyScreen(
+                            screen, reader, state.editions.first { it.id == "figueiredo" },
+                            dark, toggle, editions, ::toReader, ::back, ::read,
+                        )
                         is Screen.Catalog -> {
                             val edition = state.editions.first { it.id == screen.edition }
                             val testament = edition.books.find { it.id == state.location.bookId }?.testament
@@ -165,6 +204,15 @@ internal fun Library(reader: ReaderViewModel, state: ReaderState, dark: Boolean)
                                     }
                                 }
                             }
+                        }
+                    }
+                }
+            }
+            if (path.last() == reading && state.pages[state.location] != null) {
+                reader.invitation?.let { invitation ->
+                    key(invitation) {
+                        LiturgyInvitation(invitation.date, reader.liturgy, ::liturgy) { forToday ->
+                            if (reader.invitation === invitation) reader.dismissInvitation(forToday)
                         }
                     }
                 }

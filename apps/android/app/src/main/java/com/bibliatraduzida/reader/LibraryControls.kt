@@ -9,11 +9,13 @@ import androidx.compose.foundation.focusGroup
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.BoxWithConstraints
+import androidx.compose.foundation.layout.PaddingValues
 import androidx.compose.foundation.layout.Row
 import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.layout.heightIn
 import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.layout.size
+import androidx.compose.foundation.layout.sizeIn
 import androidx.compose.foundation.selection.selectable
 import androidx.compose.foundation.selection.selectableGroup
 import androidx.compose.foundation.shape.RoundedCornerShape
@@ -23,6 +25,7 @@ import androidx.compose.material3.HorizontalDivider
 import androidx.compose.material3.Icon
 import androidx.compose.material3.IconButton
 import androidx.compose.material3.MaterialTheme
+import androidx.compose.material3.MenuDefaults
 import androidx.compose.material3.Text
 import androidx.compose.material3.TextButton
 import androidx.compose.runtime.Composable
@@ -49,6 +52,7 @@ import androidx.compose.ui.semantics.Role
 import androidx.compose.ui.semantics.contentDescription
 import androidx.compose.ui.semantics.heading
 import androidx.compose.ui.semantics.semantics
+import androidx.compose.ui.semantics.stateDescription
 import androidx.compose.ui.text.style.LineBreak
 import androidx.compose.ui.text.style.TextAlign
 import androidx.compose.ui.unit.dp
@@ -71,18 +75,33 @@ internal fun LibraryMenu(
     sources: (() -> Unit)? = null,
 ) {
     var expanded by remember { mutableStateOf(false) }
+    val updates = LocalTextMenu.current
+    val liturgy = LocalOpenLiturgy.current
     val colors = MaterialTheme.colorScheme
     if (compare != null && extras > 0) {
         val description = pluralStringResource(R.plurals.compare_count, extras, extras)
-        IconButton(compare, Modifier.testTag("compare-count").semantics { contentDescription = description }) {
-            Text("+$extras", style = MaterialTheme.typography.labelLarge, color = colors.primary,
+        // Em 200% o número precisa de mais largura que o ícone de tamanho fixo.
+        Box(
+            Modifier.testTag("compare-count").semantics { contentDescription = description }
+                .clip(RoundedCornerShape(50)).clickable(role = Role.Button, onClick = compare)
+                .sizeIn(minWidth = 48.dp, minHeight = 48.dp),
+            contentAlignment = Alignment.Center,
+        ) {
+            Text("+$extras", style = MaterialTheme.typography.labelLarge, color = colors.primary, maxLines = 1,
                 modifier = Modifier.background(colors.primaryContainer, RoundedCornerShape(12.dp))
                     .padding(horizontal = 7.dp, vertical = 3.dp))
         }
     }
     Box {
-        IconButton({ expanded = true }, Modifier.testTag("open-menu")) {
+        val notice = stringResource(R.string.text_notice)
+        IconButton({ expanded = true }, Modifier.testTag("open-menu").semantics {
+            if (updates.pending) stateDescription = notice
+        }) {
             Icon(painterResource(R.drawable.ic_menu), stringResource(R.string.menu), tint = colors.primary)
+        }
+        if (updates.pending) {
+            Box(Modifier.align(Alignment.TopEnd).padding(top = 6.dp, end = 6.dp).size(7.dp)
+                .background(colors.primary, RoundedCornerShape(50)))
         }
         DropdownMenu(
             expanded = expanded, onDismissRequest = { expanded = false },
@@ -90,16 +109,24 @@ internal fun LibraryMenu(
             shape = RoundedCornerShape(14.dp),
         ) {
             @Composable
-            fun action(label: Int, drawable: Int, tag: String, click: () -> Unit) {
+            fun action(label: Int, drawable: Int, tag: String, click: () -> Unit, featured: Boolean = false) {
                 val title = stringResource(label)
+                val modifier = if (featured) Modifier.padding(start = 8.dp, end = 8.dp, bottom = 4.dp)
+                    .clip(RoundedCornerShape(10.dp)).background(colors.primary) else Modifier
                 DropdownMenuItem(
                     text = { Text(title, Modifier.padding(vertical = 6.dp),
-                        style = MaterialTheme.typography.bodyMedium, color = colors.onSurface) },
-                    leadingIcon = { Icon(painterResource(drawable), null, Modifier.size(22.dp), tint = colors.primary) },
-                    modifier = Modifier.heightIn(min = 48.dp).testTag(tag).semantics { contentDescription = title },
+                        style = if (featured) MaterialTheme.typography.titleMedium else MaterialTheme.typography.bodyMedium) },
+                    leadingIcon = { Icon(painterResource(drawable), null, Modifier.size(22.dp)) },
+                    colors = MenuDefaults.itemColors(
+                        textColor = if (featured) colors.surface else colors.onSurface,
+                        leadingIconColor = if (featured) colors.surface else colors.primary,
+                    ),
+                    contentPadding = if (featured) PaddingValues(horizontal = 8.dp) else MenuDefaults.DropdownMenuItemContentPadding,
+                    modifier = modifier.heightIn(min = 48.dp).testTag(tag).semantics { contentDescription = title },
                     onClick = { expanded = false; click() },
                 )
             }
+            if (liturgy != null) action(R.string.liturgy_daily, R.drawable.ic_calendar, "go-liturgy", liturgy, featured = true)
             if (compare != null) action(R.string.compare, R.drawable.ic_compare, "compare", compare)
             if (sources != null) action(R.string.chapter_sources, R.drawable.ic_document, "sources", sources)
             if (shareChapter != null) action(R.string.share_chapter, R.drawable.ic_share, "share-chapter", shareChapter)
@@ -110,6 +137,7 @@ internal fun LibraryMenu(
             action(R.string.all_editions, R.drawable.ic_grid, "go-editions", editions)
             if (top != null) action(R.string.page_top, R.drawable.ic_up, "go-top", top)
             HorizontalDivider(color = colors.outlineVariant)
+            action(R.string.text_updates, R.drawable.ic_update, "text-updates", updates.open)
             action(if (dark) R.string.light_theme else R.string.dark_theme,
                 if (dark) R.drawable.ic_sun else R.drawable.ic_moon, "change-theme", toggleTheme)
         }

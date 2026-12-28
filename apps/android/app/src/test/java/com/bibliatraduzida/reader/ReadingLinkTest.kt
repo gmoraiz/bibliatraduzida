@@ -47,6 +47,14 @@ class ReadingLinkTest {
     }
 
     @Test
+    fun liturgyKeepsTheDateCelebrationAndReadingWithoutClaimingTheIndexFile() {
+        assertEquals(ReadingLink.Index(Screen.Liturgy()), catalog.readingLink("$site/liturgia/"))
+        assertEquals(ReadingLink.Index(Screen.Liturgy("2026-06-13", "santos.06-13", 3)),
+            catalog.readingLink("$site/liturgia?data=2026-06-13&celebracao=santos.06-13#leitura-3"))
+        assertNull(catalog.readingLink("$site/liturgia/indice.json"))
+    }
+
+    @Test
     fun comparisonRestoresOnlyOtherEditionsInCatalogOrder() {
         val path = "$site/figueiredo/salmos/9/"
         val passage = ReadingLink.Passage(Location("figueiredo", "salmos", 9), VerseAnchor(22, 1))

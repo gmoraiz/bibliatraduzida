@@ -31,6 +31,14 @@ internal fun List<Edition>.readingLink(url: String): ReadingLink? {
     if (uri.scheme !in listOf("https", "http") || !uri.rawAuthority.equals(DOMAIN, ignoreCase = true)) return null
     val path = uri.rawPath.orEmpty()
     if (path.isEmpty() || path == "/") return ReadingLink.Resume
+    // Separar os parâmetros antes de decodificar uma vírgula ou um & no valor.
+    val query = uri.rawQuery?.split('&').orEmpty()
+    fun parameter(name: String) = query.firstOrNull { it.startsWith("$name=") }
+        ?.let { URLDecoder.decode(it.substringAfter('='), "UTF-8") }
+    if (path == "/liturgia/" || path == "/liturgia") {
+        val section = uri.rawFragment?.takeIf { it.startsWith("leitura-") }?.removePrefix("leitura-")
+        return ReadingLink.Index(Screen.Liturgy(parameter("data"), parameter("celebracao"), section?.positiveNumber()))
+    }
     val parts = path.removePrefix("/").removeSuffix("/").split('/', limit = 4)
     val edition = find { it.id == parts[0] } ?: return null
     val book = edition.books.find { it.id == parts.getOrNull(1) }
@@ -39,11 +47,6 @@ internal fun List<Edition>.readingLink(url: String): ReadingLink? {
     if (parts.size != 3 || chapter == null || chapter !in book.chapters) {
         return ReadingLink.Index(Screen.Contents(edition.id, book.id, expand = false))
     }
-    // O URLSearchParams do site codifica a vírgula como %2C. Separar os
-    // parâmetros antes de decodificá-los para manter um %26 dentro do valor.
-    val query = uri.rawQuery?.split('&').orEmpty()
-    fun parameter(name: String) = query.firstOrNull { it.startsWith("$name=") }
-        ?.let { URLDecoder.decode(it.substringAfter('='), "UTF-8") }
     val compare = parameter("compare")
     val requested = if (compare == "all") map { it.id } else compare.orEmpty().split(',')
     // A web compartilha ?v=22. As introduções também usam #v-22.

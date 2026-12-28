@@ -21,6 +21,7 @@ import kotlinx.coroutines.flow.MutableStateFlow
 import kotlinx.coroutines.flow.asStateFlow
 import kotlinx.coroutines.flow.update
 import kotlinx.coroutines.launch
+import kotlinx.coroutines.sync.withLock
 import kotlinx.coroutines.withContext
 
 data class ReaderState(
@@ -35,6 +36,7 @@ data class ReaderState(
     val showBooksHint: Boolean = false,
     val dark: Boolean? = null,
     val failed: Boolean = false,
+    val revision: Long = 0,
 )
 
 class ReaderViewModel(application: Application, savedState: SavedStateHandle) : AndroidViewModel(application) {
@@ -48,6 +50,23 @@ class ReaderViewModel(application: Application, savedState: SavedStateHandle) : 
     internal var path by mutableStateOf(listOf(reading))
     internal var serial = 0L
     private val session = savedState.get<Bundle>("session")
+    internal val liturgy = LiturgyCalendar { application.assets.open(it) }
+    // Uma nova abertura reinicia o prazo mesmo que o aviso anterior ainda esteja visível.
+    internal class Invitation(val date: String)
+    internal var invitation by mutableStateOf<Invitation?>(null)
+        private set
+
+    internal fun resumeInvitation() {
+        if (path.last() != reading || current.value.editions.isEmpty()) return
+        val today = liturgyToday()
+        invitation = if (preferences.getString("liturgySeen", null) == today) null else Invitation(today)
+    }
+
+    internal fun dismissInvitation(forToday: Boolean) {
+        val date = invitation?.date ?: return
+        invitation = null
+        if (forToday) preferences.edit { putString("liturgySeen", date) }
+    }
 
     init {
         // Somente para a tarefa nos Recentes. Uma abertura nova continua a ler
@@ -58,6 +77,7 @@ class ReaderViewModel(application: Application, savedState: SavedStateHandle) : 
             val index = when (val screen = visit.screen) {
                 is Screen.Catalog -> screen.edition
                 is Screen.Contents -> "${screen.edition}/${screen.book}"
+                is Screen.Liturgy -> "liturgia"
                 Screen.Reading -> null
             }
             bundleOf(
@@ -79,8 +99,46 @@ class ReaderViewModel(application: Application, savedState: SavedStateHandle) : 
         return catalog.copy(marked = marked, linkId = data.getLong("linkId"))
     }
 
-    private fun read(path: String) = getApplication<Application>().assets
-        .open(path).bufferedReader().use { it.readText() }
+    private lateinit var texts: TextSnapshot
+
+    private fun read(path: String) = texts.read(path) {
+        getApplication<Application>().assets.open(it).bufferedReader().use { input -> input.readText() }
+    }
+
+    internal suspend fun liturgyReadingsFor(day: LiturgyDay, mass: String): List<LiturgyReading> =
+        withContext(Dispatchers.IO) {
+            liturgyReadings(day.forms.getValue(mass)) { book, chapter ->
+                read(Location("figueiredo", book, chapter).path)
+            }
+        }
+
+    internal fun applyTexts(snapshot: TextSnapshot) {
+        loading?.cancel()
+        loading = viewModelScope.launch {
+            val editions = withContext(Dispatchers.IO) { parseNavigation(snapshot.navigation) }
+            val previous = current.value
+            val position = saved?.let { ReadingPosition.decode(it.encode(), editions) }
+            texts = snapshot
+            saved = position
+            path = listOf(reading)
+            current.value = previous.copy(
+                revision = snapshot.revision, editions = editions,
+                location = position?.location ?: editions.startAt(previous.location),
+                pages = emptyMap(), comparison = null, compared = position?.compared.orEmpty(),
+                anchor = null, marked = null, linkId = previous.linkId + 1,
+            )
+            viewModelScope.launch(Dispatchers.IO) {
+                TextUpdates.lock.withLock { TextUpdates.store(getApplication()).cleanUnused() }
+            }
+            preload()
+        }
+    }
+
+    private fun List<Edition>.startAt(target: Location): Location {
+        val edition = find { it.id == target.editionId } ?: first()
+        val book = edition.books.find { it.id == target.bookId } ?: edition.books.first()
+        return Location(edition.id, book.id, target.number.takeIf { it in book.chapters } ?: book.chapters.first())
+    }
 
     fun load() {
         if (current.value.editions.isNotEmpty()) {
@@ -92,12 +150,14 @@ class ReaderViewModel(application: Application, savedState: SavedStateHandle) : 
             current.update { it.copy(failed = false) }
             try {
                 val (catalog, start) = withContext(Dispatchers.IO) {
+                    texts = TextUpdates.store(getApplication()).snapshot()
                     val editions = parseNavigation(read("navegacao.json"))
                     val stored = preferences.all
                     val position = ReadingPosition.decode(stored["lastReading"] as? String, editions)
                     ReaderState(
+                        revision = texts.revision,
                         editions = editions,
-                        location = position?.location ?: Location("figueiredo", "genesis", 1),
+                        location = position?.location ?: editions.startAt(Location("figueiredo", "genesis", 1)),
                         compared = position?.compared.orEmpty(),
                         showBooksHint = stored["booksHintSeen"] != true,
                         dark = stored["dark"] as? Boolean,
@@ -106,6 +166,7 @@ class ReaderViewModel(application: Application, savedState: SavedStateHandle) : 
                 saved = start
                 current.value = restoreSession(catalog)
                 val link = pendingLink?.let { catalog.editions.readingLink(it) }
+                if (pendingLink == null) resumeInvitation()
                 pendingLink = null
                 if (link != null) enter(link)
                 preload()
@@ -134,6 +195,7 @@ class ReaderViewModel(application: Application, savedState: SavedStateHandle) : 
     }
 
     private fun enter(link: ReadingLink) {
+        dismissInvitation(forToday = false)
         // Descartar seletores e notas da visita anterior inclusive no mesmo capítulo.
         path = if (link is ReadingLink.Index) listOf(reading, Visit(++serial, link.screen)) else listOf(reading)
         if (link is ReadingLink.Passage) {
@@ -207,8 +269,13 @@ class ReaderViewModel(application: Application, savedState: SavedStateHandle) : 
         // também o retorno de withContext e impede publicar a seleção antiga.
         if (targets.size > 1 || destination !in cache) {
             val (pages, comparison) = withContext(Dispatchers.IO) {
-                val loaded = targets.map { page ->
-                    async { (cache[page] ?: readChapter(page))?.let { page to it } }
+                val loaded = targets.mapIndexed { index, page ->
+                    async {
+                        // Uma revisão pode retirar um capítulo ainda presente nos assets do APK.
+                        val book = editions[index].books.find { it.id == page.bookId }
+                        if (book == null || page.number !in book.chapters) null
+                        else (cache[page] ?: readChapter(page))?.let { page to it }
+                    }
                 }.awaitAll().filterNotNull().toMap()
                 val grid = if (editions.size > 1 && destination in loaded)
                     Comparison(editions, loaded.mapKeys { it.key.editionId }) else null

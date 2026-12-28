@@ -119,9 +119,9 @@ private fun ChapterSource(edition: Edition, chapter: Chapter, location: Location
     val pdf = edition.id in printedEditions
     val url = if (pdf) location.chapterPdf(edition.id) else chapter.sourceLink ?: return
     val open = openSource()
-    val label = stringResource(if (pdf) R.string.compare_pdf else R.string.web_source)
+    val label = if (pdf) stringResource(pdfTitle(url)) else stringResource(R.string.source_wiki, edition.name)
     TextButton({ open(url) }, Modifier.heightIn(min = 48.dp).testTag("source-${edition.id}")
-        .semantics { onClick(label, action = null) }) {
+        .semantics { contentDescription = label }) {
         Text(stringResource(if (pdf) R.string.compare_pdf else R.string.compare_wiki),
             style = MaterialTheme.typography.labelLarge)
         Icon(painterResource(if (pdf) R.drawable.ic_document else R.drawable.ic_external), null,

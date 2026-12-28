@@ -1,5 +1,6 @@
 package com.bibliatraduzida.reader
 
+import androidx.activity.compose.ReportDrawn
 import androidx.compose.foundation.background
 import androidx.compose.foundation.gestures.animateScrollBy
 import androidx.compose.foundation.clickable
@@ -107,6 +108,8 @@ internal fun ChapterReader(
     openIndex: (Book, Boolean) -> Unit,
     menuContent: @Composable (() -> Unit, () -> Unit) -> Unit,
 ) {
+    // Informar o primeiro quadro com a leitura pronta, após o carregamento da edição e da comparação.
+    ReportDrawn()
     val location = state.location
     val edition = state.editions.first { it.id == location.editionId }
     val comparison = state.comparison
@@ -386,6 +389,7 @@ internal fun VerseRow(
     verse: Verse, body: TextStyle, showNote: (String) -> Unit, turn: PageTurn?, column: Dp, lines: ReadingLines?,
     marked: Boolean, share: ((Verse) -> Unit)?, selection: PassageSelection?, index: Int,
     edition: Edition? = null, prefix: String = "", showHeading: Boolean = true,
+    preview: Boolean = selection == null,
 ) {
     val colors = MaterialTheme.colorScheme
     val type = MaterialTheme.typography
@@ -427,7 +431,7 @@ internal fun VerseRow(
                 if (selection != null && lines != null) {
                     ReadingText(verse.text, body, showNote, with(selection) { modifier.row(index, lines, edition?.id) }, lines = lines)
                 } else {
-                    ReadingText(verse.text, body, showNote, modifier, preview = true)
+                    ReadingText(verse.text, body, showNote, modifier, preview = preview)
                 }
             }
         }
@@ -443,7 +447,7 @@ internal fun VerseRow(
 private fun Edition.reference(location: Location) = "${book(location.bookId).shortTitle} ${location.number}"
 
 @Composable
-private fun barHeight() = maxOf(64.dp, with(LocalDensity.current) { 46.sp.toDp() } + 12.dp)
+internal fun barHeight() = maxOf(64.dp, with(LocalDensity.current) { 46.sp.toDp() } + 12.dp)
 
 @OptIn(ExperimentalMaterial3Api::class)
 @Composable
@@ -530,7 +534,7 @@ private fun ChapterHeading(
         Row(verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.Center) {
             val title = if (book.id == "salmos") R.string.psalm else R.string.chapter
             Text(
-                stringResource(title, chapter.number), style = MaterialTheme.typography.headlineLarge,
+                stringResource(title, chapter.number), style = MaterialTheme.typography.headlineMedium,
                 textAlign = TextAlign.Center,
                 modifier = Modifier.weight(1f, fill = false).semantics { heading() }
                     .clickable(role = Role.Button, onClickLabel = stringResource(R.string.picker_chapters, book.shortTitle)) { pick(Picker.Chapters) }

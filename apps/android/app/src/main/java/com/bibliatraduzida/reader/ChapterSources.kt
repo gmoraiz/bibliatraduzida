@@ -88,8 +88,10 @@ internal fun chapterSources(state: ReaderState): (() -> Unit)? {
                 Spacer(Modifier.height(12.dp))
                 links.forEach { (id, url) ->
                     val pdf = isSourcePdf(url)
-                    val edition = state.editions.first { it.id == id }
-                    val label = if (pdf) stringResource(pdfTitle(url)) else stringResource(R.string.source_wiki, edition.name)
+                    val label = if (pdf) stringResource(pdfTitle(url)) else {
+                        val edition = state.editions.first { it.id == id }
+                        stringResource(R.string.source_wiki, edition.name)
+                    }
                     Row(Modifier.fillMaxWidth().clip(RoundedCornerShape(12.dp)).clickable(role = Role.Button) {
                         dismiss()
                         open(url)

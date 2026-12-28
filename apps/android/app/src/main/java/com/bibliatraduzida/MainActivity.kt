@@ -21,6 +21,20 @@ import com.bibliatraduzida.ui.ReaderTheme
 
 class MainActivity : ComponentActivity() {
     private val reader by viewModels<ReaderViewModel>()
+    private var returningFromBackground = false
+
+    // Só a mesma Activity voltando do segundo plano conta como nova abertura.
+    // Aguardar onResume para que um link recebido por onNewIntent tenha prioridade.
+    override fun onStop() {
+        super.onStop()
+        returningFromBackground = true
+    }
+
+    override fun onResume() {
+        super.onResume()
+        if (returningFromBackground) reader.resumeInvitation()
+        returningFromBackground = false
+    }
 
     override fun onNewIntent(intent: Intent) {
         super.onNewIntent(intent)
@@ -28,7 +42,10 @@ class MainActivity : ComponentActivity() {
     }
 
     private fun openLink(intent: Intent) {
-        if (intent.action == Intent.ACTION_VIEW) intent.dataString?.let(reader::openLink)
+        if (intent.action == Intent.ACTION_VIEW) {
+            returningFromBackground = false
+            intent.dataString?.let(reader::openLink)
+        }
     }
 
     override fun onCreate(savedInstanceState: Bundle?) {

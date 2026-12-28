@@ -22,6 +22,8 @@ private val literata = FontFamily(
 
 private val typography = Typography(
     headlineLarge = TextStyle(fontFamily = literata, fontSize = 32.sp, lineHeight = 43.sp, fontWeight = FontWeight.SemiBold),
+    headlineMedium = TextStyle(fontFamily = literata, fontSize = 28.sp, lineHeight = 38.sp, fontWeight = FontWeight.SemiBold),
+    titleLarge = TextStyle(fontFamily = literata, fontSize = 18.sp, lineHeight = 26.sp, fontWeight = FontWeight.SemiBold),
     titleMedium = TextStyle(fontFamily = literata, fontSize = 16.sp, lineHeight = 23.sp, fontWeight = FontWeight.SemiBold),
     bodyLarge = TextStyle(fontFamily = literata, fontSize = 18.sp, lineHeight = 30.sp),
     bodyMedium = TextStyle(fontFamily = literata, fontSize = 16.sp, lineHeight = 25.sp),
