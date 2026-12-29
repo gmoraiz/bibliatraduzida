@@ -74,12 +74,6 @@ export function pena(x0, y0, x1, y1, larg, { base = .55, b = 0, ponta = .5 } = {
     `C${P(1 - r * .35, -h * .98)} ${P(1, -h * ponta)} ${P(1, 0)}C${P(1, h * ponta)} ${P(1 - r * .35, h * .98)} ${P(1 - r, h + b * .4)}` +
     `C${P(.6, h + b)} ${P(.3, h + b * .6)} ${P(0, h * base)}Z`;
 }
-// Folha pontuda dos dois lados.
-export function folha(x0, y0, x1, y1, larg) {
-  const [, P] = regua(x0, y0, x1, y1);
-  const h = larg * .68;
-  return `M${P(0, 0)}C${P(.22, -h)} ${P(.62, -h)} ${P(1, 0)}C${P(.62, h)} ${P(.22, h)} ${P(0, 0)}Z`;
-}
 // Chama em S. O sentido 1 curva a ponta para a direita e o -1, para a esquerda.
 export function chama(x, y, alt, larg, sentido = 1) {
   const P = (u, v) => f(x + larg * sentido * u) + ' ' + f(y - alt * v);

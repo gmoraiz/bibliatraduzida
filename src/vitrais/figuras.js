@@ -4,7 +4,7 @@ import { atos } from './atos.js';
 import { evangelhos } from './evangelhos.js';
 import { paulinas } from './paulinas.js';
 import { menores } from './profetas.js';
-import { Vitral, chama, circ, escama, espelhar, f, folha, mover, pena, polar, poli, ret, setor } from './vidro.js';
+import { Vitral, chama, circ, escama, espelhar, f, mover, pena, polar, poli, ret, setor } from './vidro.js';
 
 // ── Peças comuns ──
 function halo(v, x, y, r, { anel = ['br', 'ru'], n = 16 } = {}) {
@@ -38,47 +38,6 @@ function ondas(v, y, desvio) {
 }
 
 // ── Antigo Testamento ──
-// As tábuas da Lei na sarça que arde e não se consome.
-function pentateuco() {
-  const v = new Vitral(196, 7);
-  v.par('ru', chama(15, 176, 88, 25, 1), chama(29, 172, 126, 34, -1));
-  v.vidro('ru', chama(50, 166, 164, 44, 1));
-  v.par('la', chama(20, 178, 72, 19, -1), chama(35, 172, 104, 25, 1));
-  v.vidro('la', chama(50, 166, 132, 30, -1));
-  v.par('ou', chama(25.6, 180, 50, 14, -1), chama(41, 166, 88, 17, 1));
-  v.vidro('ou', chama(50, 160, 104, 18, 1));
-  v.vidro('ma1', 'M44.6 196C46.4 187 45.6 179 40 170L45.4 167.6C48 172 49.4 175 50 179C50.6 175 52 172 54.6 167.6L60 170C54.4 179 53.6 187 55.4 196Z');
-  v.contorno('M43 176C36 177.4 28 178 20 175.6', 'M45.4 184C39 185.6 33 187.4 27 190', 'M57 176C64 177.4 72 178 80 175.6', 'M54.6 184C61 185.6 67 187.4 73 190');
-  const folhas = [
-    [38, 176.6, 28.6, 166, 8.6], [30.6, 177.6, 18.6, 167.4, 9], [23, 176.6, 8.6, 173.4, 9],
-    [27.6, 178, 14.6, 184.4, 9], [37, 179, 27.4, 184.6, 8], [36, 187, 24.6, 194.4, 8.6],
-  ];
-  for (const [x0, y0, x1, y1, l] of folhas) {
-    v.par('ve', folha(x0, y0, x1, y1, l)).parTinta(`M${x0} ${y0}L${f(x0 + (x1 - x0) * .74)} ${f(y0 + (y1 - y0) * .74)}`);
-  }
-  v.par('ou3', 'M22.6 168V110C22.6 101.6 28.4 95.6 36 95.6C43.6 95.6 49.4 101.6 49.4 110V168Z');
-  v.par('br', 'M25.8 165V110.4C25.8 103.4 30.2 98.9 36 98.9C41.8 98.9 46.2 103.4 46.2 110.4V165Z');
-  // Cada algarismo tem largura e traços próprios.
-  const letras = {
-    I: [0, (x, y) => `M${f(x)} ${f(y)}V${f(y + 6.8)}`],
-    V: [4, (x, y) => `M${f(x)} ${f(y)}L${f(x + 2)} ${f(y + 6.8)}L${f(x + 4)} ${f(y)}`],
-    X: [4, (x, y) => `M${f(x)} ${f(y)}L${f(x + 4)} ${f(y + 6.8)}M${f(x + 4)} ${f(y)}L${f(x)} ${f(y + 6.8)}`],
-  };
-  function romano(numero, cx, y) {
-    const largura = [...numero].reduce((soma, letra) => soma + letras[letra][0] + 2, -2);
-    let x = cx - largura / 2;
-    return [...numero].map(letra => {
-      const [l, tracar] = letras[letra];
-      const d = tracar(x, y);
-      x += l + 2;
-      return d;
-    });
-  }
-  ['I', 'II', 'III', 'IV', 'V'].forEach((n, i) => v.tinta(romano(n, 36, 107.6 + i * 11)));
-  ['VI', 'VII', 'VIII', 'IX', 'X'].forEach((n, i) => v.tinta(romano(n, 64, 107.6 + i * 11)));
-  return v;
-}
-
 // A harpa e a coroa de Davi.
 const FLORAO = 'M-2 0C-2 -3 -2.4 -4.4 -3.6 -5C-6.6 -4.2 -7.2 -8.8 -4.4 -9.5C-3 -9.8 -2.2 -9.2 -1.8 -8.6C-2.7 -11.4 -1.5 -13.8 0 -16' +
   'C1.5 -13.8 2.7 -11.4 1.8 -8.6C2.2 -9.2 3 -9.8 4.4 -9.5C7.2 -8.8 6.6 -4.2 3.6 -5C2.4 -4.4 2 -3 2 0Z';
@@ -234,6 +193,6 @@ function apocalipse() {
 }
 
 export const figuras = {
-  pentateuco, poeticos, maiores, menores,
+  poeticos, maiores, menores,
   evangelhos, 'atos-dos-apostolos': atos, paulinas, catolicas, apocalipse,
 };

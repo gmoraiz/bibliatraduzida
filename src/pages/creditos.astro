@@ -1,5 +1,6 @@
 ---
 import Base from '../layouts/Base.astro';
+import criacao from '../vitrais/pentateuco.webp?url';
 import paulo from '../vitrais/paulinas.webp?url';
 ---
 <Base
@@ -20,6 +21,34 @@ import paulo from '../vitrais/paulinas.webp?url';
       No computador, as janelas da página inicial acendem quando você aponta um livro.
       Aqui estão as fontes das imagens usadas nesses vitrais. Os demais desenhos são próprios do site.
     </p>
+
+    <section aria-labelledby="pentateuco">
+      <h2 id="pentateuco">Pentateuco</h2>
+      <div class="iluminura">
+        <dl>
+          <dt>Obra</dt>
+          <dd>
+            <a href="https://www.clevelandart.org/art/2008.2.1.a" hreflang="en">A Criação e a Crucificação na inicial de Gênesis</a>,
+            fólio 1r de uma Bíblia do sul da França, por volta de 1275 a 1300.
+            Tinta, têmpera e ouro sobre pergaminho.
+          </dd>
+          <dt>Imagem</dt>
+          <dd>
+            Cleveland Museum of Art, John L. Severance Fund, 2008.2.1.a.
+            <a href="https://creativecommons.org/publicdomain/zero/1.0/deed.pt-br" rel="license">CC0</a>.
+          </dd>
+          <dt>Adaptação</dt>
+          <dd>
+            Os sete medalhões da Criação formam a letra I que abre o texto latino.
+            Recortamos essa faixa para a janela dos cinco livros do Pentateuco.
+            A altura da janela determina quantas cenas aparecem abaixo dos nomes.
+            Em repouso, vê-se o desenho dos contornos.
+          </dd>
+        </dl>
+        <img src={criacao} width="344" height="1472" loading="lazy"
+          alt="Sete medalhões dourados mostram os dias da Criação, entre duas faixas azuis e rosas." />
+      </div>
+    </section>
 
     <section aria-labelledby="profetas-menores">
       <h2 id="profetas-menores">Profetas Menores</h2>
@@ -146,10 +175,12 @@ import paulo from '../vitrais/paulinas.webp?url';
   h2 { font-size: 1.375rem; margin-top: 2rem; }
   p, dl { margin-top: .8em; }
   .iluminura { display: flex; align-items: center; gap: 1.25rem; }
-  .iluminura img { width: 32%; height: auto; margin-top: 1rem; }
+  .iluminura img { width: min(25%, 7rem); height: auto; margin-top: 1rem; }
+  #paulinas + .iluminura img { width: 32%; }
   @media (max-width: 32rem) {
     .iluminura { display: block; }
-    .iluminura img { width: min(100%, 15rem); display: block; margin-inline: auto; }
+    .iluminura img { width: 8rem; display: block; margin-inline: auto; }
+    #paulinas + .iluminura img { width: min(100%, 15rem); }
   }
   dt { margin-top: 1.1em; color: var(--muted); font-size: .9375rem; }
   dd { margin: .15em 0 0; }

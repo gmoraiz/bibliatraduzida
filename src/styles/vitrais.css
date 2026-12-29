@@ -41,6 +41,34 @@
 .home-glass .base { --cor: var(--chumbo); stroke: currentColor; stroke-width: 7; }
 .home-glass .sombra { fill: currentColor; }
 
+/* A inicial do Pentateuco sobe do peitoril por trás dos cinco nomes. O quadro
+   mede a área livre abaixo deles para encaixar medalhões inteiros. */
+.home-glass [data-scene="pentateuco"] {
+  container: criacao / size;
+  inset: calc(var(--names) + 5px) 4% 0;
+  width: auto;
+  height: auto;
+}
+.home-glass [data-scene="pentateuco"] :is(.campo, .foto) {
+  /* Altura dos últimos três círculos no recorte de 430 × 1840. */
+  --trecho: 794;
+  position: absolute;
+  inset: auto 0 0;
+  width: 100%;
+  height: calc(100% * 1840 / var(--trecho));
+  object-fit: cover;
+}
+/* Em janelas baixas cabem dois círculos inteiros. Nas altas cabem quatro. */
+@container criacao (aspect-ratio > 1 / 1.9) {
+  .home-glass [data-scene="pentateuco"] :is(.campo, .foto) { --trecho: 531; }
+}
+@container criacao (aspect-ratio < 1 / 2.5) {
+  .home-glass [data-scene="pentateuco"] :is(.campo, .foto) { --trecho: 1057; }
+}
+.home-glass [data-scene="pentateuco"] .foto { filter: contrast(1.16) saturate(1.15); }
+.home-glass [data-scene="pentateuco"] .campo { --risco: var(--fio); stroke-width: 3.2; }
+.home-glass [data-scene="pentateuco"] .tinta { stroke-width: 2; }
+
 /* Dijon, ms. 132, f. 2r. O contorno e a reprodução têm o mesmo enquadramento. */
 .home-glass [data-scene="menores"] .ve1 { --cor: #3e5b45; }
 .home-glass [data-scene="menores"] .ve2 { --cor: #759574; }

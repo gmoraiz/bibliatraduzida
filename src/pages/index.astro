@@ -475,6 +475,13 @@ const homeDataJson = JSON.stringify({ bookTitleMap, editionNameMap });
       mask: var(--below), var(--band), var(--column);
       mask-composite: intersect, add;
     }
+    /* O traço do Pentateuco fica à vista. O véu aparece só com a cor. */
+    .home-window[data-window="pentateuco"] .home-glass::after {
+      --below: linear-gradient(#000 var(--names), transparent calc(var(--names) + 5px));
+      --column: linear-gradient(90deg, transparent 5%, #000 11% 89%, transparent 95%);
+      background: color-mix(in srgb, #d3a05c 20%, var(--paper));
+      opacity: calc(.45 * var(--luz));
+    }
     /* O pergaminho já dá contraste aos nomes. Ao acender, o véu e o halo largo
        cedem lugar à textura até o friso da iluminura. */
     .home-window:is([data-window="menores"], [data-window="paulinas"]) .home-glass::after {

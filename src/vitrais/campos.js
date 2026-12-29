@@ -1,5 +1,6 @@
-// Vidro de fundo de cada janela. Tem 500 de altura e se apoia no peitoril (y = 500).
+// Vidro de fundo de cada janela. Salvo a iluminura do Pentateuco, tem 500 de altura.
 // A parte de cima é cortada conforme a altura da tela.
+import { pentateuco } from './pentateuco.js';
 import { Vitral, circ, f, mover, poli, polar, ret, setor } from './vidro.js';
 
 const X0 = 9.6;
@@ -36,12 +37,6 @@ function gloria(v, cy, cores, aneis) {
     v.vidro('ou', circ(50, cy, aneis[0]));
   });
   return v;
-}
-
-// A luz da sarça.
-function pentateuco() {
-  const v = gloria(new Vitral(500, 21), 420, ['az', 'az', 'vi'], [20, 62, 104, 150, 202, 262, 332, 420]);
-  return cercadura(v, ['ru', 've']);
 }
 
 // A árvore de Jessé. Duas cepas sobem pelos lados, com parras, uvas e as coroas dos reis.

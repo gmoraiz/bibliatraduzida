@@ -42,6 +42,21 @@ test('toda janela tem um vitral e toda cena pertence a uma janela ou a um livro'
   }
 });
 
+test('os cinco livros do Pentateuco compartilham a mesma iluminura de fundo', async () => {
+  const janela = janelas.find(p => p.id === 'pentateuco');
+  const livros = janela.groups.flatMap(g => g.books.map(b => b.id));
+  assert.equal(livros.length, 5);
+  assert.deepEqual(livros.filter(temCena), [], 'uma cena de livro encobriria a inicial');
+  const { larg, alt, foto } = campos.pentateuco();
+  assert.equal(foto, new URL('../src/vitrais/pentateuco.webp', import.meta.url).href);
+  const { width, height } = await sharp(readFileSync(new URL(foto))).metadata();
+  assert.equal(width * alt, height * larg);
+  const html = await cena('pentateuco');
+  assert.ok(html.startsWith(`<svg class="campo" viewBox="0 0 ${larg} ${alt}" preserveAspectRatio="xMidYMax slice">`));
+  assert.equal(html.match(/<img /g)?.length, 1);
+  assert.ok(html.endsWith(`<img class="foto" alt="" loading="lazy" src="${foto}">`));
+});
+
 test('o contorno dos Profetas Menores tem o mesmo enquadramento da iluminura', async () => {
   const { larg, alt } = figuras.menores();
   const imagem = readFileSync(new URL('../src/vitrais/profetas-menores.webp', import.meta.url));

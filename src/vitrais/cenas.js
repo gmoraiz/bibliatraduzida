@@ -19,8 +19,10 @@ export async function cena(id) {
     const { LARGURA, ALTURA, evangelistas } = await baixar();
     return quadro('campo', 'slice', nicho()) + quadro('figura santo', 'meet', { larg: LARGURA, alt: ALTURA, svg: evangelistas[id] });
   }
+  const campo = campos[id]();
   const figura = figuras[id]?.();
   // A fotografia fica fora do layout até a janela acender. Só então o navegador a baixa.
-  const foto = figura?.foto ? `<img class="foto" alt="" loading="lazy" src="${figura.foto}">` : '';
-  return quadro('campo', 'slice', campos[id]()) + (figura ? quadro('figura', 'meet', figura) : '') + foto;
+  const fonte = figura?.foto ?? campo.foto;
+  const foto = fonte ? `<img class="foto" alt="" loading="lazy" src="${fonte}">` : '';
+  return quadro('campo', 'slice', campo) + (figura ? quadro('figura', 'meet', figura) : '') + foto;
 }
