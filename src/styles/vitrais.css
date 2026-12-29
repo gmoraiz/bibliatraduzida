@@ -41,13 +41,30 @@
 .home-glass .base { --cor: var(--chumbo); stroke: currentColor; stroke-width: 7; }
 .home-glass .sombra { fill: currentColor; }
 
-/* Dijon, ms. 132, f. 2r. O contorno e a reprodução têm o mesmo enquadramento.
-   Só as duas faixas do friso sobem pelas laterais, deixando livre o vidro dos nomes. */
+/* Dijon, ms. 132, f. 2r. O contorno e a reprodução têm o mesmo enquadramento. */
 .home-glass [data-scene="menores"] .ve1 { --cor: #3e5b45; }
 .home-glass [data-scene="menores"] .ve2 { --cor: #759574; }
 .home-glass [data-scene="menores"] .ve3 { --cor: #93ad91; }
 .home-glass [data-scene="menores"] .ou2 { --cor: #d4ae68; }
 .home-glass [data-scene="menores"] .ru2 { --cor: #993e28; }
+/* O pergaminho ocupa as 78 unidades entre os frisos. Só o miolo do vidro
+   perde opacidade, deixando as mandorlas como marca-d'água. */
+[data-window="menores"] .home-glass::before {
+  --borda: #b58249;
+  --folha: #f2dfb9;
+  content: '';
+  position: absolute;
+  inset: 0 11%;
+  opacity: var(--luz);
+  background:
+    url('../vitrais/pergaminho.svg') center bottom / 100% auto repeat-y,
+    linear-gradient(90deg, var(--borda), var(--folha) 18% 82%, var(--borda));
+}
+.dark-mode [data-window="menores"] .home-glass::before {
+  --borda: #7c4a28;
+  --folha: #342116;
+}
+.home-glass [data-scene="menores"] .campo > g { opacity: calc(100% - .88 * var(--luz)); }
 .home-glass [data-scene="menores"] .figura {
   inset: calc(var(--names) + 6px) 4% 0;
   width: 92%;
