@@ -59,12 +59,22 @@ test('Atos mantém o mesmo vidro dos Evangelhos e dos quatro evangelistas', asyn
   }
 });
 
-test('Evangelhos e Atos têm fotografias próprias com o enquadramento do desenho, baixadas sob demanda', async () => {
-  for (const [id, arquivo] of [['evangelhos', 'evangelhos.webp'], ['atos-dos-apostolos', 'atos.webp']]) {
+test('as catorze Epístolas Paulinas compartilham o retrato de São Paulo', () => {
+  const cartas = janelas.find(p => p.id === 'paulinas').groups[0].books;
+  assert.equal(cartas.length, 14);
+  assert.ok(cartas.every(carta => !temCena(carta.id)));
+});
+
+test('as reproduções sob demanda têm o mesmo enquadramento dos desenhos', async () => {
+  for (const [id, arquivo] of [
+    ['evangelhos', 'evangelhos.webp'],
+    ['atos-dos-apostolos', 'atos.webp'],
+    ['paulinas', 'paulinas.webp'],
+  ]) {
     const { larg, alt, foto } = figuras[id]();
     assert.equal(foto, new URL('../src/vitrais/' + arquivo, import.meta.url).href);
     const { width, height, hasAlpha } = await sharp(readFileSync(new URL(foto))).metadata();
-    assert.ok(hasAlpha, id + ' deve deixar o vidro de losangos à vista');
+    if (id !== 'paulinas') assert.ok(hasAlpha, id + ' deve deixar o vidro de losangos à vista');
     assert.ok(Math.abs(width * alt / larg - height) < 1, id + ' tem enquadramentos diferentes');
     const html = await cena(id);
     assert.ok(html.includes(`<svg class="figura" viewBox="0 0 ${larg} ${alt}"`), id);

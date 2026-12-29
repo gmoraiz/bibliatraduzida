@@ -99,13 +99,14 @@ test('instalação limpa abre Gênesis 1 e Literata sem rede antes de qualquer v
   assert.deepEqual(requests, []);
 });
 
-test('os evangelistas, os vitrais e a iluminura ficam fora da instalação e são guardados no primeiro uso', async t => {
+test('os evangelistas, os vitrais e as iluminuras ficam fora da instalação e são guardados no primeiro uso', async t => {
   const { publish } = site(t);
   const requests = [];
   const obras = {
     '/_astro/evangelistas.pwa.js': 'vitrais',
     '/_astro/evangelhos.pwa.webp': 'evangelhos',
     '/_astro/atos.pwa.webp': 'pentecostes',
+    '/_astro/paulinas.pwa.webp': 'paulo',
     '/_astro/profetas-menores.pwa.webp': 'iluminura',
   };
   const read = await publish('pwa', request => {

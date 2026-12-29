@@ -2,6 +2,7 @@
 // A ordem das peças é a ordem de pintura.
 import { atos } from './atos.js';
 import { evangelhos } from './evangelhos.js';
+import { paulinas } from './paulinas.js';
 import { menores } from './profetas.js';
 import { Vitral, chama, circ, escama, espelhar, f, folha, mover, pena, polar, poli, ret, setor } from './vidro.js';
 
@@ -10,22 +11,6 @@ function halo(v, x, y, r, { anel = ['br', 'ru'], n = 16 } = {}) {
   const passo = 360 / n;
   v.vidro('ou2', circ(x, y, r));
   for (let i = 0; i < n; i++) v.vidro(anel[i % 2], setor(x, y, r * .8, r, i * passo, (i + 1) * passo));
-}
-
-// Livro aberto, visto de frente. (cx, y) é o alto da lombada.
-function livroAberto(v, cx, y, l, a, capa) {
-  const w = l / 2;
-  const P = (dx, dy) => f(cx + dx) + ' ' + f(y + dy);
-  for (const s of [-1, 1]) {
-    v.vidro(capa, `M${P(0, 2)}C${P(s * w * .3, -3)} ${P(s * w * .7, -3.4)} ${P(s * (w + 2.6), -1)}L${P(s * (w + 2.6), a + .6)}` +
-      `C${P(s * w * .7, a - 1.6)} ${P(s * w * .3, a - .6)} ${P(0, a + 3.4)}Z`);
-    v.vidro('br', `M${P(0, 2)}C${P(s * w * .3, -3)} ${P(s * w * .7, -3.4)} ${P(s * w, -1.4)}L${P(s * w, a - 2)}` +
-      `C${P(s * w * .7, a - 4.2)} ${P(s * w * .3, a - 3.6)} ${P(0, a)}Z`);
-    for (let i = 0; i < 4; i++) {
-      const k = 3.4 + i * (a - 6) / 4;
-      v.tinta(`M${P(s * w * .16, k + .1)}C${P(s * w * .4, k - 2)} ${P(s * w * .66, k - 2.4)} ${P(s * w * .84, k - 1.7)}`);
-    }
-  }
 }
 
 // Rosto e cabelo, com centro em (50, 42).
@@ -176,16 +161,6 @@ function maiores() {
 }
 
 // ── Novo Testamento ──
-// A espada e o livro.
-function paulinas() {
-  const v = new Vitral(54, 29);
-  v.vidro('br', 'M24 42.6L88 43.2L97 46L88 48.8L24 49.4Z').tinta('M28 46H90');
-  v.vidro('ou', 'M20.4 38.4C20.4 36.4 25.4 36.4 25.4 38.4V53.6C25.4 55.6 20.4 55.6 20.4 53.6Z', circ(6.2, 46, 3.6));
-  v.vidro('ru', 'M9.6 44L20.4 43.4V48.6L9.6 48Z').tinta('M13 44V48', 'M16.6 43.6V48.4');
-  livroAberto(v, 54, 5.4, 60, 29, 'ru');
-  return v;
-}
-
 // A barca, com as chaves de Pedro na vela.
 const CHAVE = [
   'M-1.7 -22H10.4V-18H7V-15H10.4V-11H1.7V13H-1.7Z',

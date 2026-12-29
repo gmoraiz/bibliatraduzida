@@ -184,7 +184,7 @@ export function nicho() {
   return cercadura(v, ['ve', 'ru']);
 }
 
-// A luz do caminho de Damasco, que vem do alto.
+// A luz do caminho de Damasco fica como marca-d'água no pergaminho.
 function paulinas() {
   const v = new Vitral(500, 27);
   const cy = -40;
@@ -199,7 +199,21 @@ function paulinas() {
       }
     }
   });
-  return cercadura(v, ['az', 'ru']);
+  // Um filete de ouro acompanha as lancetas de vidro até o peitoril.
+  v.par('ou2', ret(4, 0, 5.6, 500));
+  v.vidro('ou2', ret(X0, 496, L, 4));
+  v.juntar(() => {
+    for (let y = 500; y > 0; y -= 20) {
+      v.par('az1', ret(4.3, y - 20, 4, 20));
+      v.par('ru2', poli([4.3, y - 20], [8.3, y - 20], [8.3, y - 13], [6.3, y - 9], [4.3, y - 13]));
+      v.par('ou3', poli([6.3, y - 14], [8.3, y - 10], [6.3, y - 6], [4.3, y - 10]));
+    }
+    for (let x = 10; x < 90; x += 10) {
+      v.vidro('az1', ret(x, 497.5, 10, 2.5));
+      v.vidro('ru2', poli([x + 2, 498], [x + 5, 496.5], [x + 8, 498], [x + 5, 500]));
+    }
+  });
+  return v;
 }
 
 // A rede dos pescadores.

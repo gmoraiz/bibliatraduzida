@@ -1,5 +1,6 @@
 ---
 import Base from '../layouts/Base.astro';
+import paulo from '../vitrais/paulinas.webp?url';
 ---
 <Base
   title="Créditos dos vitrais · Bíblia Traduzida"
@@ -103,6 +104,29 @@ import Base from '../layouts/Base.astro';
         </dd>
       </dl>
     </section>
+
+    <section aria-labelledby="paulinas">
+      <h2 id="paulinas">Epístolas Paulinas</h2>
+      <div class="iluminura">
+        <dl>
+          <dt>Obra</dt>
+          <dd>
+            <a href="https://commons.wikimedia.org/wiki/File:Paulus_St_Gallen.jpg">São Paulo escrevendo</a>,
+            iluminura de um manuscrito das cartas do apóstolo, do início do século IX,
+            atribuído ao mosteiro de São Galo. Württembergische Landesbibliothek,
+            Stuttgart, HB II 54. Domínio público.
+          </dd>
+          <dt>Adaptação</dt>
+          <dd>
+            Traçamos os contornos do retrato para a janela em repouso. Quando ela acende,
+            aparece a reprodução do Wikimedia Commons. Criamos a moldura de losangos
+            dourados que acompanha os nomes das catorze cartas.
+          </dd>
+        </dl>
+        <img src={paulo} width="596" height="814" loading="lazy"
+          alt="São Paulo sentado, com a folha apoiada na mão esquerda, escreve com a direita." />
+      </div>
+    </section>
   </main>
 </Base>
 
@@ -121,6 +145,12 @@ import Base from '../layouts/Base.astro';
   h1 { font-size: 1.8rem; margin-top: 1.6rem; }
   h2 { font-size: 1.375rem; margin-top: 2rem; }
   p, dl { margin-top: .8em; }
+  .iluminura { display: flex; align-items: center; gap: 1.25rem; }
+  .iluminura img { width: 32%; height: auto; margin-top: 1rem; }
+  @media (max-width: 32rem) {
+    .iluminura { display: block; }
+    .iluminura img { width: min(100%, 15rem); display: block; margin-inline: auto; }
+  }
   dt { margin-top: 1.1em; color: var(--muted); font-size: .9375rem; }
   dd { margin: .15em 0 0; }
 </style>
