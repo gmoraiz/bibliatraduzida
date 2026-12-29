@@ -1,9 +1,12 @@
 package com.bibliatraduzida
 
 import android.content.Context
+import android.content.Intent
 import android.content.pm.ActivityInfo
 import android.graphics.Bitmap
 import android.graphics.Canvas
+import android.net.ConnectivityManager
+import android.net.NetworkCapabilities
 import android.view.inspector.WindowInspector
 import androidx.activity.compose.setContent
 import androidx.lifecycle.Lifecycle
@@ -65,9 +68,12 @@ import org.junit.rules.RuleChain
 import org.junit.runner.RunWith
 import org.robolectric.RobolectricTestRunner
 import org.robolectric.RuntimeEnvironment
+import org.robolectric.Shadows.shadowOf
 import org.robolectric.annotation.Config
 import org.robolectric.annotation.GraphicsMode
+import org.robolectric.shadows.ShadowNetworkCapabilities
 import org.robolectric.shadows.ShadowSystemClock
+import org.robolectric.shadows.ShadowToast
 
 @RunWith(RobolectricTestRunner::class)
 @Config(sdk = [35], qualifiers = "w390dp-h844dp-port-mdpi")
@@ -136,6 +142,46 @@ class ReaderRenderTest {
         compose.onNodeWithTag("open-menu").performClick()
         compose.onNodeWithTag("text-updates").performScrollTo().performClick()
         waitForTag("updates-close")
+    }
+
+    private fun privacyMenu(name: String) {
+        compose.onNodeWithTag("open-menu").performClick()
+        val link = compose.onNodeWithTag("privacy-policy").performScrollTo()
+        link.assertIsDisplayed().assertContentDescriptionEquals("Política de privacidade").assertHasClickAction()
+        capture(name)
+        link.performClick()
+        compose.onNodeWithTag("privacy-policy").assertDoesNotExist()
+        compose.onNodeWithTag("chapter").assertIsDisplayed()
+    }
+
+    @Test
+    fun privacyPolicyOpensInBrowser() {
+        val network = compose.activity.getSystemService(ConnectivityManager::class.java)
+        shadowOf(network).setNetworkCapabilities(network.activeNetwork,
+            shadowOf(ShadowNetworkCapabilities.newInstance()).addCapability(NetworkCapabilities.NET_CAPABILITY_INTERNET))
+        privacyMenu("390-privacidade")
+        val intent = shadowOf(compose.activity).nextStartedActivity
+        assertEquals(Intent.ACTION_VIEW, intent.action)
+        assertEquals("https://bibliatraduzida.com/privacidade/", intent.dataString)
+    }
+
+    @Test
+    @Config(qualifiers = "w800dp-h1024dp-port-mdpi")
+    fun privacyOfflineTablet() {
+        toggleTheme(dark = true)
+        val network = compose.activity.getSystemService(ConnectivityManager::class.java)
+        shadowOf(network).setNetworkCapabilities(network.activeNetwork, ShadowNetworkCapabilities.newInstance())
+        privacyMenu("800-privacidade-escuro")
+        assertEquals(compose.activity.getString(R.string.source_offline), ShadowToast.getTextOfLatestToast())
+    }
+
+    @Test
+    @Config(qualifiers = "w1280dp-h800dp-land-mdpi")
+    fun privacyLargeText() {
+        RuntimeEnvironment.setFontScale(2f)
+        compose.activityRule.scenario.recreate()
+        waitForChapter()
+        privacyMenu("1280-privacidade-ampliado")
     }
 
     private val model get() = ViewModelProvider(compose.activity)[ReaderViewModel::class.java]

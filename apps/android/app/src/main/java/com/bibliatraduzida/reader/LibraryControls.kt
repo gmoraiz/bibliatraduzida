@@ -77,6 +77,7 @@ internal fun LibraryMenu(
     var expanded by remember { mutableStateOf(false) }
     val updates = LocalTextMenu.current
     val liturgy = LocalOpenLiturgy.current
+    val open = openSource()
     val colors = MaterialTheme.colorScheme
     if (compare != null && extras > 0) {
         val description = pluralStringResource(R.plurals.compare_count, extras, extras)
@@ -140,6 +141,8 @@ internal fun LibraryMenu(
             action(R.string.text_updates, R.drawable.ic_update, "text-updates", updates.open)
             action(if (dark) R.string.light_theme else R.string.dark_theme,
                 if (dark) R.drawable.ic_sun else R.drawable.ic_moon, "change-theme", toggleTheme)
+            action(R.string.privacy_policy, R.drawable.ic_external, "privacy-policy",
+                { open("https://bibliatraduzida.com/privacidade/") })
         }
     }
 }

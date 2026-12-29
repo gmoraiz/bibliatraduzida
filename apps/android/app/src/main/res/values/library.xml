@@ -1,6 +1,7 @@
 <resources>
     <string name="to_reader">Voltar à leitura</string>
     <string name="menu">Abrir menu</string>
+    <string name="privacy_policy">Política de privacidade</string>
     <string name="hint_title">Livros e edições</string>
     <string name="hint_body">Toque no nome do livro abaixo para mudar de livro ou capítulo. Para comparar traduções, abra o menu à direita e escolha “Comparar edições”.</string>
     <string name="got_it">Entendi</string>
