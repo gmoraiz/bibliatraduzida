@@ -57,23 +57,6 @@ export function setor(cx, cy, r1, r2, g1, g2) {
   return `M${canto(r2, g1)}A${f(r2)} ${f(r2)} 0 ${maior} 1 ${canto(r2, g2)}L${canto(r1, g2)}${dentro}Z`;
 }
 
-// Régua ao longo do segmento: t anda da base à ponta e n se afasta para o lado.
-function regua(x0, y0, x1, y1) {
-  const L = Math.hypot(x1 - x0, y1 - y0);
-  const ux = (x1 - x0) / L;
-  const uy = (y1 - y0) / L;
-  return [L, (t, n) => f(x0 + ux * L * t - uy * n) + ' ' + f(y0 + uy * L * t + ux * n)];
-}
-
-// Pena da base (x0, y0) à ponta arredondada (x1, y1). b desloca a barriga para um lado.
-export function pena(x0, y0, x1, y1, larg, { base = .55, b = 0, ponta = .5 } = {}) {
-  const [L, P] = regua(x0, y0, x1, y1);
-  const h = larg / 2;
-  const r = h * 1.25 / L;
-  return `M${P(0, -h * base)}C${P(.3, -h + b * .6)} ${P(.6, -h + b)} ${P(1 - r, -h + b * .4)}` +
-    `C${P(1 - r * .35, -h * .98)} ${P(1, -h * ponta)} ${P(1, 0)}C${P(1, h * ponta)} ${P(1 - r * .35, h * .98)} ${P(1 - r, h + b * .4)}` +
-    `C${P(.6, h + b)} ${P(.3, h + b * .6)} ${P(0, h * base)}Z`;
-}
 // Chama em S. O sentido 1 curva a ponta para a direita e o -1, para a esquerda.
 export function chama(x, y, alt, larg, sentido = 1) {
   const P = (u, v) => f(x + larg * sentido * u) + ' ' + f(y - alt * v);

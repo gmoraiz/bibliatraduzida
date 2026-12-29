@@ -1,6 +1,7 @@
 ---
 import Base from '../layouts/Base.astro';
 import criacao from '../vitrais/pentateuco.webp?url';
+import isaias from '../vitrais/profetas-maiores.webp?url';
 import paulo from '../vitrais/paulinas.webp?url';
 ---
 <Base
@@ -47,6 +48,40 @@ import paulo from '../vitrais/paulinas.webp?url';
         </dl>
         <img src={criacao} width="344" height="1472" loading="lazy"
           alt="Sete medalhões dourados mostram os dias da Criação, entre duas faixas azuis e rosas." />
+      </div>
+    </section>
+
+    <section aria-labelledby="profetas-maiores">
+      <h2 id="profetas-maiores">Profetas Maiores</h2>
+      <div class="iluminura">
+        <dl>
+          <dt>Obra</dt>
+          <dd>
+            <a href="https://commons.wikimedia.org/wiki/File:VISIO_YSAIAE_FILII_AMOS,_Lettrine_enlumin%C3%A9e_%22V%22_%28Ms_129,_f._5_R%29.jpg">Isaías na inicial V</a>
+            dos comentários de São Jerônimo sobre Isaías. Iluminura do século XII,
+            da abadia de Cister. Biblioteca Municipal de Dijon, ms. 129, fólio 5r.
+            Domínio público.
+          </dd>
+          <dt>Imagem</dt>
+          <dd>
+            Reprodução via Wikimedia Commons.
+            <a href="https://creativecommons.org/publicdomain/zero/1.0/deed.pt-br" rel="license">CC0</a>.
+          </dd>
+          <dt>Adaptação</dt>
+          <dd>
+            Recortamos a inicial e redesenhamos seus contornos para a janela em repouso.
+            As folhas do V inspiraram os frisos e o florão acima de Isaías.
+          </dd>
+          <dt>A flor de Jessé</dt>
+          <dd>
+            O florão representa a flor que brota da raiz de Jessé em
+            <a href="/figueiredo/isaias/11/?v=1">Isaías 11,1</a>. O versículo está escrito
+            em latim no rolo que o profeta segura. A nota (1) da edição de 1950 cita
+            São Jerônimo, que vê na vara a Virgem Maria e na flor, Cristo.
+          </dd>
+        </dl>
+        <img src={isaias} width="567" height="728" loading="lazy"
+          alt="Dentro da letra V, Isaías, de manto verde, aponta para a esquerda e segura um rolo aberto." />
       </div>
     </section>
 
@@ -176,11 +211,12 @@ import paulo from '../vitrais/paulinas.webp?url';
   p, dl { margin-top: .8em; }
   .iluminura { display: flex; align-items: center; gap: 1.25rem; }
   .iluminura img { width: min(25%, 7rem); height: auto; margin-top: 1rem; }
-  #paulinas + .iluminura img { width: 32%; }
+  :is(#profetas-maiores, #paulinas) + .iluminura img { width: 32%; }
+  #profetas-maiores + .iluminura img { clip-path: polygon(0 0, 100% 0, 100% 16%, 95.5% 100%, 0 100%); }
   @media (max-width: 32rem) {
     .iluminura { display: block; }
     .iluminura img { width: 8rem; display: block; margin-inline: auto; }
-    #paulinas + .iluminura img { width: min(100%, 15rem); }
+    :is(#profetas-maiores, #paulinas) + .iluminura img { width: min(100%, 15rem); }
   }
   dt { margin-top: 1.1em; color: var(--muted); font-size: .9375rem; }
   dd { margin: .15em 0 0; }

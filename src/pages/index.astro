@@ -484,15 +484,15 @@ const homeDataJson = JSON.stringify({ bookTitleMap, editionNameMap });
     }
     /* O pergaminho já dá contraste aos nomes. Ao acender, o véu e o halo largo
        cedem lugar à textura até o friso da iluminura. */
-    .home-window:is([data-window="menores"], [data-window="paulinas"]) .home-glass::after {
+    .home-window:is([data-window="maiores"], [data-window="menores"], [data-window="paulinas"]) .home-glass::after {
       --below: linear-gradient(#000 var(--names), transparent calc(var(--names) + 6px));
       opacity: calc(74% - .74 * var(--luz));
     }
-    .home-window:is([data-window="menores"], [data-window="paulinas"]) .home-book-list a {
+    .home-window:is([data-window="maiores"], [data-window="menores"], [data-window="paulinas"]) .home-book-list a {
       --halo: color-mix(in srgb, transparent var(--luz), var(--paper));
       text-shadow: 0 0 2px var(--paper), 0 0 3px var(--halo), 0 0 5px var(--halo);
     }
-    .home-window:is([data-window="menores"], [data-window="paulinas"]) .home-book-list a:is(:hover, .marked) {
+    .home-window:is([data-window="maiores"], [data-window="menores"], [data-window="paulinas"]) .home-book-list a:is(:hover, .marked) {
       text-shadow: 0 0 2px var(--paper), 0 0 2px var(--paper), 0 0 5px var(--paper);
     }
     /* As duas cartas aos Tessalonicenses ficam entre os filetes do vitral. */

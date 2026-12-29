@@ -2,9 +2,10 @@
 // A ordem das peças é a ordem de pintura.
 import { atos } from './atos.js';
 import { evangelhos } from './evangelhos.js';
+import { maiores } from './isaias.js';
 import { paulinas } from './paulinas.js';
 import { menores } from './profetas.js';
-import { Vitral, chama, circ, escama, espelhar, f, mover, pena, polar, poli, ret, setor } from './vidro.js';
+import { Vitral, circ, escama, f, mover, poli, ret, setor } from './vidro.js';
 
 // ── Peças comuns ──
 function halo(v, x, y, r, { anel = ['br', 'ru'], n = 16 } = {}) {
@@ -12,23 +13,6 @@ function halo(v, x, y, r, { anel = ['br', 'ru'], n = 16 } = {}) {
   v.vidro('ou2', circ(x, y, r));
   for (let i = 0; i < n; i++) v.vidro(anel[i % 2], setor(x, y, r * .8, r, i * passo, (i + 1) * passo));
 }
-
-// Rosto e cabelo, com centro em (50, 42).
-function rosto(v, ajuste = {}) {
-  const t = d => mover(d, { cx: 50, cy: 42, ...ajuste });
-  const dois = d => [t(d), t(espelhar(d))];
-  v.vidro('pe', t('M46.4 50H53.6V58.6C52 61 48 61 46.4 58.6Z'));
-  v.vidro('pe', t('M50 30.6C45.4 30.4 42.8 34 43 39.6C43.2 47.4 46 54.4 50 54.4C54 54.4 56.8 47.4 57 39.6C57.2 34 54.6 30.4 50 30.6Z'));
-  v.vidro('ma', dois('M50 27C42.4 26.2 37.8 31 38 38.6C38.2 45 35.8 50 37.2 57C41.4 59 45.6 56.4 46 51.6C43.6 47.4 42.6 42.6 43.4 38C44.4 34.8 47.4 33.6 50 33.4Z'));
-  v.tinta(dois('M45.6 29.6C41.6 32.4 41 37 41 41.6C41 47 39.8 51 40.4 55.4'), dois('M45 38.6C46.2 37.4 47.8 37.4 49 38.4'),
-    dois('M45.2 41C46.4 39.8 47.8 39.8 48.8 41.2'));
-  v.tinta(t('M50.8 39.4L51.2 45C50.6 46.2 49.4 46.2 48.8 45.4'), t('M47.6 48.8C49 49.8 51 49.8 52.4 48.8')).cheio(dois(circ(47.1, 41, .85)));
-}
-
-const olho = (x, y, g = 0, s = 1) => [
-  mover('M-2.6 0C-1.4 -1.9 1.4 -1.9 2.6 0C1.4 1.9 -1.4 1.9 -2.6 0Z', { x, y, s, g }),
-  circ(x, y, .95 * s),
-];
 
 // Ondas em escamas, com três arcos concêntricos.
 function ondas(v, y, desvio) {
@@ -68,54 +52,6 @@ function poeticos() {
   for (const [x, y] of [[33, 49.6], [40, 54], [47.6, 57.4], [55.6, 58.2], [63.4, 56.4], [70.6, 52.4]]) v.vidro('ru', circ(x, y, 2));
   v.tinta('M24.6 43.6C19.6 41.8 15.4 45 15.6 49.6C15.8 52.8 19.4 53.6 20.4 51');
   coroa(v, 50, 34, 1.12);
-  return v;
-}
-
-// O serafim de Isaías sobre a roda de Ezequiel, cheia de olhos.
-function maiores() {
-  const v = new Vitral(192, 19);
-  const [cx, cy] = [50, 156];
-  v.par('la', chama(12, 191, 34, 13, -1)).par('ou', chama(21, 191, 20, 9, 1));
-  v.vidro('az', circ(cx, cy, 34));
-  for (let i = 0; i < 16; i++) v.vidro(i % 2 ? 'az' : 'ou', setor(cx, cy, 26, 34, i * 22.5 - 11.25, i * 22.5 + 11.25));
-  for (let i = 0; i < 8; i++) {
-    const [branco, pupila] = olho(...polar(cx, cy, 30, i * 45), i * 45, 1.25);
-    v.vidro('br3', branco).cheio(pupila);
-  }
-  for (let i = 0; i < 8; i++) v.vidro(i % 2 ? 'ru' : 'vi', setor(cx, cy, 15.6, 26, i * 45, i * 45 + 45));
-  for (let i = 0; i < 16; i++) v.vidro(i % 2 ? 'ou' : 'br', setor(cx, cy, 12, 15.6, i * 22.5, i * 22.5 + 22.5));
-  for (let i = 0; i < 8; i++) v.vidro('ve', setor(cx, cy, 5, 12, i * 45 + 22.5, i * 45 + 67.5));
-  for (let i = 0; i < 8; i++) v.vidro('ou', pena(...polar(cx, cy, 6, i * 45), ...polar(cx, cy, 27, i * 45), 3.6, { base: .8, ponta: .9 }));
-  v.vidro('ou', circ(cx, cy, 7)).vidro('ru', circ(cx, cy, 3.6));
-  // Asas dos lados, em leque, e as de cima fechando em ogiva sobre a cabeça.
-  function leque(cor, raio, larg, penas) {
-    for (const [g, ate] of penas) v.par(cor, pena(...polar(38, 72, raio, g), ...polar(38, 72, ate, g), larg, { ponta: .22 }));
-  }
-  leque('ru', 6, 9.6, [[-78, 34], [-95, 34.6], [-112, 37], [-128, 42.6], [-143, 48], [-157, 51]]);
-  leque('ou', 4, 8.4, [[-86, 20], [-106, 21], [-126, 23.4], [-145, 26]]);
-  const ogiva = [
-    [31, 66, 5.4, 52, 0], [30.6, 63, 7, 40, 0], [31, 60, 11, 28, .6], [32, 58, 17.6, 17.6, 1.2],
-    [33.4, 57, 26.4, 8.8, 2], [35.6, 57, 37, 3, 3], [39, 58, 48.6, .6, 4],
-  ];
-  for (const [x0, y0, x1, y1, b] of ogiva) v.par('la', pena(x0, y0, x1, y1, 9.6, { ponta: .2, b, base: .6 }));
-  for (const [x0, y0, x1, y1, b] of [[33, 65, 16.6, 50, 0], [33, 62, 20, 39.6, .6], [34, 60, 26, 31, 1.4]]) {
-    v.par('ou', pena(x0, y0, x1, y1, 8.4, { ponta: .22, b }));
-  }
-  const olhos = [[13.4, 33.4, 57], [20, 23.6, 71], [28.4, 15.8, 82]];
-  for (const [g, ate] of [[-112, 30], [-128, 35], [-143, 40]]) olhos.push([...polar(38, 72, ate, g), g + 90]);
-  for (const [x, y, g] of olhos) {
-    const [branco, pupila] = olho(x, y, g, 1.1);
-    v.par('br3', branco).cheio(pupila, espelhar(pupila));
-  }
-  // Asas da frente, fechadas sobre o corpo.
-  for (const [x0, x1, y] of [[40, 35.6, 117], [42.6, 40, 122.6], [45.4, 44.6, 126], [48, 49, 128]]) {
-    v.par('ru', pena(x0, 72, x1, y, 7.2, { base: .7, ponta: .3 }));
-  }
-  for (const [x0, x1, y] of [[40.6, 37.4, 94], [43.6, 42, 98], [46.8, 46.6, 100.6]]) {
-    v.par('ou', pena(x0, 68, x1, y, 6.6, { base: .8, ponta: .3 }));
-  }
-  halo(v, 50, 55, 18);
-  rosto(v, { y: 13, s: .92 });
   return v;
 }
 

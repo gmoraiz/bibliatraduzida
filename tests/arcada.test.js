@@ -57,6 +57,13 @@ test('os cinco livros do Pentateuco compartilham a mesma iluminura de fundo', as
   assert.ok(html.endsWith(`<img class="foto" alt="" loading="lazy" src="${foto}">`));
 });
 
+test('os seis livros dos Profetas Maiores compartilham a inicial de Isaías', async () => {
+  const profetas = janelas.find(p => p.id === 'maiores').groups[0].books;
+  assert.equal(profetas.length, 6);
+  assert.ok(profetas.every(livro => !temCena(livro.id)));
+  assert.match(await cena('maiores'), /<svg class="florao".*<svg class="figura"/);
+});
+
 test('o contorno dos Profetas Menores tem o mesmo enquadramento da iluminura', async () => {
   const { larg, alt } = figuras.menores();
   const imagem = readFileSync(new URL('../src/vitrais/profetas-menores.webp', import.meta.url));
@@ -81,15 +88,16 @@ test('as catorze Epístolas Paulinas compartilham o retrato de São Paulo', () =
 });
 
 test('as reproduções sob demanda têm o mesmo enquadramento dos desenhos', async () => {
-  for (const [id, arquivo] of [
-    ['evangelhos', 'evangelhos.webp'],
-    ['atos-dos-apostolos', 'atos.webp'],
+  for (const [id, arquivo, sobreLosangos] of [
+    ['maiores', 'profetas-maiores.webp'],
+    ['evangelhos', 'evangelhos.webp', true],
+    ['atos-dos-apostolos', 'atos.webp', true],
     ['paulinas', 'paulinas.webp'],
   ]) {
     const { larg, alt, foto } = figuras[id]();
     assert.equal(foto, new URL('../src/vitrais/' + arquivo, import.meta.url).href);
     const { width, height, hasAlpha } = await sharp(readFileSync(new URL(foto))).metadata();
-    if (id !== 'paulinas') assert.ok(hasAlpha, id + ' deve deixar o vidro de losangos à vista');
+    if (sobreLosangos) assert.ok(hasAlpha, id + ' deve deixar o vidro de losangos à vista');
     assert.ok(Math.abs(width * alt / larg - height) < 1, id + ' tem enquadramentos diferentes');
     const html = await cena(id);
     assert.ok(html.includes(`<svg class="figura" viewBox="0 0 ${larg} ${alt}"`), id);

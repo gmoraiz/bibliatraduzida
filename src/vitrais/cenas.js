@@ -21,8 +21,9 @@ export async function cena(id) {
   }
   const campo = campos[id]();
   const figura = figuras[id]?.();
+  const florao = figura?.florao ? quadro('florao', 'meet', figura.florao) : '';
   // A fotografia fica fora do layout até a janela acender. Só então o navegador a baixa.
   const fonte = figura?.foto ?? campo.foto;
   const foto = fonte ? `<img class="foto" alt="" loading="lazy" src="${fonte}">` : '';
-  return quadro('campo', 'slice', campo) + (figura ? quadro('figura', 'meet', figura) : '') + foto;
+  return quadro('campo', 'slice', campo) + florao + (figura ? quadro('figura', 'meet', figura) : '') + foto;
 }

@@ -104,7 +104,7 @@ function poeticos() {
   return cercadura(v, ['ru', 'az']);
 }
 
-// Roda dentro de roda.
+// As rodas de Ezequiel ficam como marca-d'água no pergaminho de Isaías.
 function maiores() {
   const v = new Vitral(500, 24);
   const r = L / 2;
@@ -119,7 +119,14 @@ function maiores() {
       v.contorno(circ(50, y, r));
     }
   });
-  return cercadura(v, ['ou', 'az']);
+  // Os brotos do V de Dijon sobem pelas duas margens.
+  v.par('ou2', ret(4, 0, 5.6, 500));
+  for (let y = 500; y > 0; y -= 32) {
+    v.par('ve1', ret(4.8, y - 32, 4, 32));
+    v.par('ou3', mover('M6.8 0Q2 -8 6.8 -16Q11.6 -24 6.8 -32Q9 -24 6.8 -16Q4.6 -8 6.8 0Z', { y }));
+    v.par('ru2', circ(6.8, y - 16, 2.1));
+  }
+  return v;
 }
 
 // A mandorla de Dijon se repete na trama do vidro. Nas junções, rubis e folhas.

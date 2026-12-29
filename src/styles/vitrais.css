@@ -69,29 +69,64 @@
 .home-glass [data-scene="pentateuco"] .campo { --risco: var(--fio); stroke-width: 3.2; }
 .home-glass [data-scene="pentateuco"] .tinta { stroke-width: 2; }
 
-/* Dijon, ms. 132, f. 2r. O contorno e a reprodução têm o mesmo enquadramento. */
-.home-glass [data-scene="menores"] .ve1 { --cor: #3e5b45; }
+/* Manuscritos de Dijon. O pergaminho corre entre os frisos das duas janelas.
+   Só o miolo perde opacidade, deixando o vidro como marca-d'água. */
+.home-glass :is([data-scene="maiores"], [data-scene="menores"]) .ve1 { --cor: #3e5b45; }
 .home-glass [data-scene="menores"] .ve2 { --cor: #759574; }
 .home-glass [data-scene="menores"] .ve3 { --cor: #93ad91; }
-.home-glass [data-scene="menores"] .ou2 { --cor: #d4ae68; }
-.home-glass [data-scene="menores"] .ru2 { --cor: #993e28; }
-/* O pergaminho ocupa as 78 unidades entre os frisos. Só o miolo do vidro
-   perde opacidade, deixando as mandorlas como marca-d'água. */
-[data-window="menores"] .home-glass::before {
+.home-glass :is([data-scene="maiores"], [data-scene="menores"]) .ou2 { --cor: #d4ae68; }
+.home-glass :is([data-scene="maiores"], [data-scene="menores"]) .ru2 { --cor: #993e28; }
+:is([data-window="maiores"], [data-window="menores"]) .home-glass::before {
   --borda: #b58249;
   --folha: #f2dfb9;
   content: '';
   position: absolute;
-  inset: 0 11%;
+  inset: 0 var(--margem, 11%);
   opacity: var(--luz);
   background:
-    url('../vitrais/pergaminho.svg') center bottom / 100% auto repeat-y,
+    url('../vitrais/pergaminho.svg') center bottom / var(--trama, 100%) auto repeat-y,
     linear-gradient(90deg, var(--borda), var(--folha) 18% 82%, var(--borda));
 }
-.dark-mode [data-window="menores"] .home-glass::before {
+.dark-mode :is([data-window="maiores"], [data-window="menores"]) .home-glass::before {
   --borda: #7c4a28;
   --folha: #342116;
 }
+
+/* Isaías, ms. 129, f. 5r. Só o grão central da textura entre os ramos. */
+[data-window="maiores"] .home-glass::before { --margem: 9%; --trama: 130%; }
+.home-glass [data-scene="maiores"] {
+  container-type: size;
+  --inicial: 90cqw;
+}
+.home-glass [data-scene="maiores"] .campo { stroke-width: .65; }
+.home-glass [data-scene="maiores"] .campo > g { opacity: calc(100% - .93 * var(--luz)); }
+.home-glass [data-scene="maiores"] .florao {
+  --base: calc(var(--inicial) * 1040 / 810);
+  position: absolute;
+  inset: calc(var(--names) + 4px) 0 var(--base);
+  margin: auto;
+  width: 65%;
+  height: min(56cqw, 100% - var(--names) - 4px - var(--base));
+  opacity: calc(100% - .14 * var(--luz));
+}
+.home-glass [data-scene="maiores"] .figura { stroke-width: 6.5; }
+.home-glass [data-scene="maiores"] .figura .tinta { stroke-width: 5; }
+.home-glass [data-scene="maiores"] :is(.figura, .foto) {
+  position: absolute;
+  inset: auto 0 0 4%;
+  margin: auto;
+  width: min(var(--inicial), (100cqh - var(--names) - 6px) * 810 / 1040);
+  height: auto;
+}
+.home-glass [data-scene="maiores"] .foto {
+  /* A inicial seguinte entra na margem direita do fólio. */
+  clip-path: polygon(3% 8%, 14% 7%, 14% 4%, 22.5% .8%, 24% 3%, 41% 2%, 41% 7.5%,
+    47% 7.5%, 53% 10%, 55% 13%, 67% 13%, 67% 5.5%, 100% 6%, 99% 16%, 94% 16%,
+    92% 99%, 2% 99%, 2.5% 44%, 0 44%, 0 42%, 2.5% 42%);
+  filter: contrast(1.18) brightness(1.12);
+}
+
+/* Cristo e os doze profetas, ms. 132, f. 2r. */
 .home-glass [data-scene="menores"] .campo > g { opacity: calc(100% - .88 * var(--luz)); }
 .home-glass [data-scene="menores"] .figura {
   inset: calc(var(--names) + 6px) 4% 0;
