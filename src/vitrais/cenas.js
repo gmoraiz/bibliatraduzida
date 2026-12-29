@@ -13,8 +13,8 @@ const CORES = {
 
 export const temCena = id => Object.hasOwn(CORES, id) || Object.hasOwn(campos, id);
 
-const quadro = (classe, encaixe, vitral) =>
-  `<svg class="${classe}" viewBox="0 0 100 ${vitral.alt}" preserveAspectRatio="xMidYMax ${encaixe}">${vitral.svg}</svg>`;
+const quadro = (classe, encaixe, { larg = 100, alt, svg }) =>
+  `<svg class="${classe}" viewBox="0 0 ${larg} ${alt}" preserveAspectRatio="xMidYMax ${encaixe}">${svg}</svg>`;
 
 export function cena(id) {
   const campo = CORES[id] ? campos.evangelhos(...CORES[id]) : campos[id]();

@@ -15,6 +15,7 @@ import ReaderSheet from './ReaderSheet.astro';
       </a>
     ))}
   </nav>
+  <a class="credits" href="/creditos/">Créditos dos vitrais</a>
 </ReaderSheet>
 <style>
   :global(#edition-sheet), :global(#edition-sheet .sheet-heading) { background: var(--paper); }
@@ -27,7 +28,7 @@ import ReaderSheet from './ReaderSheet.astro';
     gap: 12px;
     padding: 10px 18px 12px;
   }
-  a {
+  nav a {
     display: flex;
     flex-direction: column;
     justify-content: space-between;
@@ -41,7 +42,7 @@ import ReaderSheet from './ReaderSheet.astro';
     font: 600 1rem/1.45 var(--font-text);
     text-decoration: none;
   }
-  a:is(:hover, :focus-visible) { border-color: var(--accent); }
+  nav a:is(:hover, :focus-visible) { border-color: var(--accent); }
   span {
     display: flex;
     align-items: center;
@@ -49,5 +50,18 @@ import ReaderSheet from './ReaderSheet.astro';
     color: var(--muted);
     font-size: .8125rem;
     font-weight: 400;
+  }
+  /* Os vitrais só aparecem no início do desktop. */
+  .credits { display: none; }
+  @media (min-width: 64em) {
+    .credits {
+      display: flex;
+      align-items: center;
+      width: fit-content;
+      min-height: 44px;
+      margin: 0 18px 8px;
+      color: var(--muted);
+      font-size: .875rem;
+    }
   }
 </style>

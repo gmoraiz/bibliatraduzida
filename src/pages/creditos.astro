@@ -1,0 +1,60 @@
+---
+import Base from '../layouts/Base.astro';
+---
+<Base
+  title="Créditos dos vitrais · Bíblia Traduzida"
+  description="Conheça as obras, os autores e as fotografias que deram origem aos vitrais da página inicial da Bíblia Traduzida."
+  canonical="https://bibliatraduzida.com/creditos/"
+  themeFab={false}
+>
+  <main>
+    <header>
+      <a href="/">Bíblia Traduzida</a>
+      <button class="icon-btn" id="theme-toggle-btn" type="button" onclick="toggleDarkMode()"
+        aria-pressed="false" aria-label="Tema escuro"></button>
+    </header>
+
+    <h1>Créditos dos vitrais</h1>
+    <p>
+      No computador, as janelas da página inicial acendem quando você aponta um livro.
+      Aqui estão as fontes das imagens usadas nesses vitrais. Os demais desenhos são próprios do site.
+    </p>
+
+    <section aria-labelledby="profetas-menores">
+      <h2 id="profetas-menores">Profetas Menores</h2>
+      <dl>
+        <dt>Obra</dt>
+        <dd>
+          <a href="https://commons.wikimedia.org/wiki/File:IESUS_ET_DUODECIM_PROPHETAE_MINORES,_enluminure_(Ms_132,_f._2_R).jpg">Cristo e os doze profetas menores</a>,
+          iluminura do século XII em um manuscrito dos comentários de São Jerônimo.
+          Biblioteca Municipal de Dijon, ms. 132, fólio 2r. Domínio público.
+        </dd>
+        <dt>Adaptação</dt>
+        <dd>
+          Redesenhamos os contornos de Cristo e dos doze profetas para a janela em repouso.
+          Quando ela acende, aparece a iluminura digitalizada, disponível no Wikimedia Commons.
+          O friso acompanha os nomes dos livros e o vidro repete a forma da mandorla que envolve Cristo.
+        </dd>
+      </dl>
+    </section>
+  </main>
+</Base>
+
+<style>
+  main {
+    width: min(var(--measure), 100% - 2rem);
+    margin: 0 auto;
+    padding: 1rem 0 4rem;
+    overflow-wrap: anywhere;
+  }
+  header, header a { display: flex; align-items: center; gap: .5rem; }
+  header { justify-content: space-between; border-bottom: 1px solid var(--rule); padding-bottom: .5rem; }
+  header a { min-height: 48px; font-weight: 600; text-decoration: none; line-height: 1.3; }
+  header a:hover { text-decoration: underline; }
+  h1, h2 { line-height: 1.3; text-wrap: balance; font-weight: 600; }
+  h1 { font-size: 1.8rem; margin-top: 1.6rem; }
+  h2 { font-size: 1.375rem; margin-top: 2rem; }
+  p, dl { margin-top: .8em; }
+  dt { margin-top: 1.1em; color: var(--muted); font-size: .9375rem; }
+  dd { margin: .15em 0 0; }
+</style>

@@ -1,6 +1,7 @@
 import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
 import test from 'node:test';
+import sharp from 'sharp';
 import { buildArcade } from '../src/data/arcade.js';
 import { CANONICAL_BOOK_CATALOG } from '../src/data/catalog.js';
 import { campos } from '../src/vitrais/campos.js';
@@ -38,6 +39,14 @@ test('toda janela tem um vitral e toda cena pertence a uma janela ou a um livro'
     assert.ok(ids.includes(id) || livros.includes(id), 'Vitral sem uso: ' + id);
     assert.ok(temCena(id), 'Figura sem cena: ' + id);
   }
+});
+
+test('o contorno dos Profetas Menores tem o mesmo enquadramento da iluminura', async () => {
+  const { larg, alt } = figuras.menores();
+  const imagem = readFileSync(new URL('../src/vitrais/profetas-menores.webp', import.meta.url));
+  const { width, height } = await sharp(imagem).metadata();
+  assert.ok(Math.abs(width * alt / larg - height) < 1, 'o desenho e a imagem não se sobrepõem');
+  assert.match(await cena('menores'), /<svg class="figura"[^>]*preserveAspectRatio="xMidYMax meet"/);
 });
 
 test('os vitrais têm medidas válidas, estilos existentes e recortes sem conflito', () => {

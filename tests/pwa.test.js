@@ -99,6 +99,24 @@ test('instalação limpa abre Gênesis 1 e Literata sem rede antes de qualquer v
   assert.deepEqual(requests, []);
 });
 
+test('a iluminura fica fora da instalação e é guardada no primeiro uso', async t => {
+  const { publish } = site(t);
+  const requests = [];
+  const read = await publish('pwa', request => {
+    requests.push(new URL(request.url).pathname);
+    return new Response('vitrais');
+  }, {
+    '/_astro/arcade.pwa.js': 'arcada',
+    '/_astro/profetas-menores.pwa.webp': 'iluminura',
+  });
+  assert.equal(await (await read('/_astro/arcade.pwa.js')).text(), 'arcada');
+  assert.deepEqual(requests, []);
+  for (let i = 0; i < 2; i++) {
+    assert.equal(await (await read('/_astro/profetas-menores.pwa.webp')).text(), 'vitrais');
+  }
+  assert.deepEqual(requests, ['/_astro/profetas-menores.pwa.webp']);
+});
+
 test('uma instalação anterior recebe o manifesto e os ícones versionados mesmo ao reabrir offline', async t => {
   const { publish } = site(t);
   const offline = () => { throw new Error('offline'); };

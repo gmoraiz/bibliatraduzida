@@ -188,7 +188,16 @@ async function serve(request, path) {
     return await (await appCache()).match(path) || fetch(request);
   }
   if (path.startsWith('/_astro/')) {
-    return await (await caches.open(READINGS)).match(path) || fetch(request);
+    const cache = await caches.open(READINGS);
+    const saved = await cache.match(path);
+    if (saved) return saved;
+    const response = await fetch(request);
+    // O que fica fora da instalação, como a iluminura dos Profetas Menores, é guardado no primeiro uso.
+    if (response.ok) {
+      try { await cache.put(path, response.clone()); }
+      catch (error) { console.warn('Não foi possível guardar o arquivo', path, error); }
+    }
+    return response;
   }
   // O cabeçalho só compara as revisões dos livros. As assinaturas de cada
   // capítulo são necessárias apenas ao iniciar ou retomar o download.

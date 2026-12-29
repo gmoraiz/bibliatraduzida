@@ -1,5 +1,6 @@
-// Figuras das janelas e de alguns livros, apoiadas no peitoril. São desenhos próprios,
-// a partir da iconografia tradicional. A ordem das peças é a ordem de pintura.
+// Figuras das janelas e de alguns livros, apoiadas no peitoril.
+// A ordem das peças é a ordem de pintura.
+import { menores } from './profetas.js';
 import { Vitral, chama, circ, elip, escama, espelhar, f, folha, mecha, mover, pena, polar, poli, ret, setor } from './vidro.js';
 
 // ── Peças comuns ──
@@ -191,42 +192,6 @@ function maiores() {
   }
   halo(v, 50, 55, 18);
   rosto(v, { y: 13, s: .92 });
-  return v;
-}
-
-// Jonas sai da boca do peixe.
-function menores() {
-  const v = new Vitral(86, 23);
-  ondas(v, 72, 0);
-  // Cauda e barbatana.
-  v.vidro('ve', 'M82 38C86 31 84 20 76.6 11.6C85 10.6 90 14 91.6 20C93 13 96 9.4 99.4 8C100.4 22 98 37 91 48Z');
-  v.tinta('M88.6 38C90.6 30 90 24 85.6 16.6', 'M91.4 38.6C94.4 30 96 22 96.6 14.6');
-  v.vidro('ve', 'M50 24C54 12 66 8 75 12.4C71.4 17 71.6 24 76 31Z');
-  v.tinta('M57 21.6C60 16.4 64 14 69 13.6', 'M63.4 24C64.6 19.6 67 17 70.6 15.4');
-  const corpo = 'M21 40C26 29 38 21.4 52 21.4C66 21.4 76 29 84 36L91.6 46C86 61 70 71.4 52 71.4C38 71.4 27 67 21 59C27 58 34 56 38.6 50C34 45.4 27.6 42 21 40Z';
-  v.vidro('az', corpo).recorte(corpo, () => {
-    for (let k = 7; k >= 0; k--) for (let i = 0; i < 6; i++) {
-      const y = 22 + i * 8.6 + (k % 2 ? 4.3 : 0);
-      v.vidro(k % 3 === 1 ? 've' : 'az', mover(escama(0, 0, 8.6, 9.4), { x: 44 + k * 6, y, g: -90 }));
-    }
-    v.vidro('br', 'M20 60C40 63 70 62 92 48V80H20Z').tinta('M52 62V72', 'M61 61V71', 'M70 58.6V68', 'M79 54.6V63');
-  }).contorno(corpo);
-  v.vidro('ve2', 'M21 40C26 29 36 22 47 21.6C53 34 53.4 52 47.4 71.2C36 70.6 27 67 21 59C27 58 34 56 38.6 50C34 45.4 27.6 42 21 40Z');
-  v.vidro('br3', circ(39, 34, 4.4)).cheio(circ(38.4, 34.2, 2.2));
-  v.tinta('M33.6 29.6C36.6 26.6 41.4 26.4 44.4 29', 'M43 44C44.4 50 43.8 57 41.4 63.6');
-  v.vidro('ve3', folha(53, 52, 70, 63, 9)).tinta('M55 53.4L66 60.4');
-  // Jonas, em oração.
-  v.vidro('ru', 'M26 59C20.6 52 16 45 14 38C15.6 33.6 21.4 32.6 24.6 34.6C27 40 31.6 45.6 37 50C33.6 55.4 30 58 26 59Z');
-  v.tinta('M19 40C21.4 46 25 51.6 29.4 56', 'M23 38C26 44 29.4 48 33.4 51.6');
-  v.vidro('ru', 'M16.4 37.4C11 36.4 7.4 32.6 5.6 26.6L9.4 25.2C11 29.6 13.6 32.2 18 33Z', 'M22 35C26.4 33 29 29.4 29.6 24.4L33.6 25.2C33 32 29.4 37.4 24.6 40Z');
-  v.vidro('pe', folha(7.8, 27, 5.2, 18, 4.4), folha(31.2, 26, 34, 17, 4.4));
-  halo(v, 19, 24.6, 8.4, { n: 10 });
-  v.vidro('pe', elip(19, 24.4, 3.9, 4.9));
-  v.vidro('ma', 'M14.8 25C13.6 18.4 24.4 18.4 23.2 25C22.4 22.4 20.8 21.4 19 21.4C17.2 21.4 15.6 22.4 14.8 25Z',
-    'M15.6 26.4C16.6 28 21.4 28 22.4 26.4C22.6 30 20.8 32.2 19 32.2C17.2 32.2 15.4 30 15.6 26.4Z');
-  v.cheio(circ(17.4, 24.6, .6), circ(20.6, 24.6, .6));
-  ondas(v, 80, 10);
-  ondas(v, 88, 0);
   return v;
 }
 

@@ -388,6 +388,10 @@ const homeDataJson = JSON.stringify({ bookTitleMap, editionNameMap });
       transition: --luz .5s ease;
     }
     .home-window.lit { --luz: 100%; }
+    /* Dar mais altura à iluminura sem reduzir os alvos nas telas de toque. */
+    @media (pointer: fine) {
+      .home-window[data-window="menores"] { --row: clamp(1.125rem, 2.87svh, 1.8rem); }
+    }
     .home-group { position: relative; margin: 0; }
     .home-group h3 {
       justify-content: center;
@@ -469,6 +473,9 @@ const homeDataJson = JSON.stringify({ bookTitleMap, editionNameMap });
       background: var(--paper);
       mask: var(--below), var(--band), var(--column);
       mask-composite: intersect, add;
+    }
+    .home-window[data-window="menores"] .home-glass::after {
+      --below: linear-gradient(#000 var(--names), transparent calc(var(--names) + 6px));
     }
   }
   @media (min-width: 64em) and (prefers-reduced-motion: reduce) {

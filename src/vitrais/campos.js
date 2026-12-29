@@ -126,23 +126,20 @@ function maiores() {
   return cercadura(v, ['ou', 'az']);
 }
 
-// O mar de Jonas.
+// A mandorla de Dijon se repete na trama do vidro. Nas junções, rubis e folhas.
 function menores() {
   const v = new Vitral(500, 25);
-  const onda = L / 1.5;
-  function agua(y, desvio) {
-    let d = '';
-    for (let x = X0 - onda + desvio; x < X1 + onda; x += onda) {
-      const P = (t, a) => f(x + onda * t) + ' ' + f(y + a);
-      d += (d ? '' : 'M' + P(0, 0)) + `C${P(.2, -8)} ${P(.32, -8)} ${P(.5, 0)}C${P(.68, 8)} ${P(.8, 8)} ${P(1, 0)}`;
-    }
-    return d + `L${f(X1 + 60)} 520L${f(X0 - 60)} 520Z`;
-  }
+  const ogiva = (x, y, l, a) => `M${x} ${y - a}Q${x + 2 * l} ${y} ${x} ${y + a}Q${x - 2 * l} ${y} ${x} ${y - a}Z`;
   v.recorte(MIOLO, () => {
-    v.vidro('az3', MIOLO);
-    for (let y = -14, i = 0; y < 510; y += 29, i++) {
-      const desvio = i % 2 ? 0 : L / 3;
-      v.vidro('br', agua(y, desvio)).vidro(['az', 've', 'az'][i % 3], agua(y + 3.6, desvio));
+    v.vidro('ve1', MIOLO);
+    for (let y = 480; y > -40; y -= 68) {
+      v.par('ve2', ogiva(10, y, 12, 34));
+      v.vidro('ou2', ogiva(50, y, 28, 34));
+      v.vidro('ve3', ogiva(50, y, 24, 30));
+      v.par('br2', ogiva(10, y + 34, 12, 21));
+      v.par('ru2', ogiva(10, y + 34, 6, 12));
+      v.par('ou2', circ(22, y, 3));
+      v.vidro('ru2', poli([50, y - 42], [58, y - 34], [50, y - 26], [42, y - 34]));
     }
   });
   return cercadura(v, ['ve', 'ru']);
