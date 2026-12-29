@@ -1,6 +1,7 @@
 ---
 import Base from '../layouts/Base.astro';
 import criacao from '../vitrais/pentateuco.webp?url';
+import uncao from '../vitrais/historicos.webp?url';
 import isaias from '../vitrais/profetas-maiores.webp?url';
 import paulo from '../vitrais/paulinas.webp?url';
 ---
@@ -48,6 +49,34 @@ import paulo from '../vitrais/paulinas.webp?url';
         </dl>
         <img src={criacao} width="344" height="1472" loading="lazy"
           alt="Sete medalhões dourados mostram os dias da Criação, entre duas faixas azuis e rosas." />
+      </div>
+    </section>
+
+    <section aria-labelledby="historicos">
+      <h2 id="historicos">Livros Históricos</h2>
+      <div class="iluminura">
+        <dl>
+          <dt>Obra</dt>
+          <dd>
+            <a href="https://www.clevelandart.org/art/1985.82" hreflang="en">Samuel unge Davi</a>,
+            inicial de um saltério do nordeste da França, por volta de 1270 a 1290.
+            Tinta, têmpera e ouro sobre pergaminho.
+          </dd>
+          <dt>Imagem</dt>
+          <dd>
+            Cleveland Museum of Art, John L. Severance Fund, 1985.82.
+            <a href="https://creativecommons.org/publicdomain/zero/1.0/deed.pt-br" rel="license">CC0</a>.
+          </dd>
+          <dt>Adaptação</dt>
+          <dd>
+            A letra D que abre o Salmo 26 em latim guarda a cena narrada em
+            <a href="/figueiredo/1-samuel/16/?v=13">1 Samuel 16,13</a>.
+            A inicial aparece abaixo de 2 Macabeus. Uma faixa de folhas douradas
+            sobre azul, retirada do mesmo fólio, emoldura os dezesseis livros.
+          </dd>
+        </dl>
+        <img src={uncao} width="596" height="584" loading="lazy"
+          alt="Dentro da letra D, Samuel derrama óleo sobre a cabeça de Davi, que se inclina de mãos postas." />
       </div>
     </section>
 
@@ -211,12 +240,12 @@ import paulo from '../vitrais/paulinas.webp?url';
   p, dl { margin-top: .8em; }
   .iluminura { display: flex; align-items: center; gap: 1.25rem; }
   .iluminura img { width: min(25%, 7rem); height: auto; margin-top: 1rem; }
-  :is(#profetas-maiores, #paulinas) + .iluminura img { width: 32%; }
+  :is(#historicos, #profetas-maiores, #paulinas) + .iluminura img { width: 32%; }
   #profetas-maiores + .iluminura img { clip-path: polygon(0 0, 100% 0, 100% 16%, 95.5% 100%, 0 100%); }
   @media (max-width: 32rem) {
     .iluminura { display: block; }
     .iluminura img { width: 8rem; display: block; margin-inline: auto; }
-    :is(#profetas-maiores, #paulinas) + .iluminura img { width: min(100%, 15rem); }
+    :is(#historicos, #profetas-maiores, #paulinas) + .iluminura img { width: min(100%, 15rem); }
   }
   dt { margin-top: 1.1em; color: var(--muted); font-size: .9375rem; }
   dd { margin: .15em 0 0; }

@@ -316,7 +316,8 @@ const homeDataJson = JSON.stringify({ bookTitleMap, editionNameMap });
       --gap: clamp(14px, 1.8vw, 26px);
       --pane: calc((min(100vw, var(--app-width)) - 40px - 2 * var(--edge) - var(--gap)) / 8);
       --rise: min(var(--pane) / 2, max(10.2svh, 3.9rem));
-      --row: clamp(1.125rem, 3.4svh, 2.125rem);
+      --row-base: clamp(1.125rem, 3.4svh, 2.125rem);
+      --row: var(--row-base);
       --pad: clamp(4px, 1.1svh, 10px);
       position: relative;
       display: grid;
@@ -388,8 +389,15 @@ const homeDataJson = JSON.stringify({ bookTitleMap, editionNameMap });
       transition: --luz .5s ease;
     }
     .home-window.lit { --luz: 100%; }
+    /* Os Históricos dão a altura à arcada. Reservar a altura original mesmo
+       quando as dezesseis linhas se aproximam para dar lugar à inicial. */
+    .home-window[data-window="historicos"] {
+      min-height: calc(var(--rise) + var(--rows) * var(--row-base) + 2 * var(--pad));
+      padding-bottom: max(3.25rem, .38 * var(--pane));
+    }
     /* Dar mais altura à iluminura sem reduzir os alvos nas telas de toque. */
     @media (pointer: fine) {
+      .home-window[data-window="historicos"] { --row: clamp(1.125rem, 2.6svh, 1.75rem); }
       .home-window[data-window="menores"] { --row: clamp(1.125rem, 2.87svh, 1.8rem); }
       .home-window[data-window="paulinas"] { --row: clamp(1.125rem, 2.56svh, 1.75rem); }
     }
@@ -400,7 +408,8 @@ const homeDataJson = JSON.stringify({ bookTitleMap, editionNameMap });
       height: var(--rise);
       margin-bottom: var(--pad);
       padding: 0 12% calc(var(--rise) * .32 - .75rem);
-      font: 600 clamp(.6875rem, .86vw, .75rem)/1.35 var(--font-text);
+      /* Com a fonte ampliada, cada título ainda precisa caber no próprio arco. */
+      font: 600 min(var(--pane) / 9.5, clamp(.6875rem, .86vw, .75rem))/1.35 var(--font-text);
       letter-spacing: clamp(.036em, .17vw - 1.3px, .083em);
     }
     .home-group h3::after { content: none; }
@@ -482,17 +491,24 @@ const homeDataJson = JSON.stringify({ bookTitleMap, editionNameMap });
       background: color-mix(in srgb, #d3a05c 20%, var(--paper));
       opacity: calc(.45 * var(--luz));
     }
+    /* O véu suaviza os ramos em repouso e o pergaminho ao acender,
+       sem cobrir os frisos ou a inicial. */
+    .home-window[data-window="historicos"] .home-glass::after {
+      inset-inline: 11%;
+      mask: linear-gradient(#000 var(--names), transparent calc(var(--names) + 3px));
+      opacity: calc(20% + .48 * var(--luz));
+    }
     /* O pergaminho já dá contraste aos nomes. Ao acender, o véu e o halo largo
        cedem lugar à textura até o friso da iluminura. */
     .home-window:is([data-window="maiores"], [data-window="menores"], [data-window="paulinas"]) .home-glass::after {
       --below: linear-gradient(#000 var(--names), transparent calc(var(--names) + 6px));
       opacity: calc(74% - .74 * var(--luz));
     }
-    .home-window:is([data-window="maiores"], [data-window="menores"], [data-window="paulinas"]) .home-book-list a {
+    .home-window:is([data-window="historicos"], [data-window="maiores"], [data-window="menores"], [data-window="paulinas"]) .home-book-list a {
       --halo: color-mix(in srgb, transparent var(--luz), var(--paper));
       text-shadow: 0 0 2px var(--paper), 0 0 3px var(--halo), 0 0 5px var(--halo);
     }
-    .home-window:is([data-window="maiores"], [data-window="menores"], [data-window="paulinas"]) .home-book-list a:is(:hover, .marked) {
+    .home-window:is([data-window="historicos"], [data-window="maiores"], [data-window="menores"], [data-window="paulinas"]) .home-book-list a:is(:hover, .marked) {
       text-shadow: 0 0 2px var(--paper), 0 0 2px var(--paper), 0 0 5px var(--paper);
     }
     /* As duas cartas aos Tessalonicenses ficam entre os filetes do vitral. */

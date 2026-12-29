@@ -57,6 +57,13 @@ test('os cinco livros do Pentateuco compartilham a mesma iluminura de fundo', as
   assert.ok(html.endsWith(`<img class="foto" alt="" loading="lazy" src="${foto}">`));
 });
 
+test('os dezesseis Livros Históricos compartilham a unção de Davi sob 2 Macabeus', () => {
+  const livros = janelas.find(p => p.id === 'historicos').groups[0].books;
+  assert.equal(livros.length, 16);
+  assert.equal(livros.at(-1).id, '2-macabeus');
+  assert.ok(livros.every(livro => !temCena(livro.id)));
+});
+
 test('os seis livros dos Profetas Maiores compartilham a inicial de Isaías', async () => {
   const profetas = janelas.find(p => p.id === 'maiores').groups[0].books;
   assert.equal(profetas.length, 6);
@@ -89,6 +96,7 @@ test('as catorze Epístolas Paulinas compartilham o retrato de São Paulo', () =
 
 test('as reproduções sob demanda têm o mesmo enquadramento dos desenhos', async () => {
   for (const [id, arquivo, sobreLosangos] of [
+    ['historicos', 'historicos.webp'],
     ['maiores', 'profetas-maiores.webp'],
     ['evangelhos', 'evangelhos.webp', true],
     ['atos-dos-apostolos', 'atos.webp', true],

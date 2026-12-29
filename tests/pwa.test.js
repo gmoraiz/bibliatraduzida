@@ -108,6 +108,8 @@ test('os evangelistas, os vitrais e as iluminuras ficam fora da instalação e s
     '/_astro/atos.pwa.webp': 'pentecostes',
     '/_astro/paulinas.pwa.webp': 'paulo',
     '/_astro/pentateuco.pwa.webp': 'criacao',
+    '/_astro/historicos.pwa.webp': 'uncao',
+    '/_astro/friso-samuel.pwa.webp': 'friso',
     '/_astro/profetas-maiores.pwa.webp': 'isaias',
     '/_astro/profetas-menores.pwa.webp': 'iluminura',
   };

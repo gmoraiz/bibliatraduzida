@@ -2,6 +2,7 @@
 // A ordem das peças é a ordem de pintura.
 import { atos } from './atos.js';
 import { evangelhos } from './evangelhos.js';
+import { historicos } from './historicos.js';
 import { maiores } from './isaias.js';
 import { paulinas } from './paulinas.js';
 import { menores } from './profetas.js';
@@ -129,6 +130,6 @@ function apocalipse() {
 }
 
 export const figuras = {
-  poeticos, maiores, menores,
+  historicos, poeticos, maiores, menores,
   evangelhos, 'atos-dos-apostolos': atos, paulinas, catolicas, apocalipse,
 };
