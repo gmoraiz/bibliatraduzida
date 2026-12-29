@@ -10,46 +10,79 @@ const sheet = document.getElementById('book-selector');
 const calm = matchMedia('(prefers-reduced-motion: reduce)');
 
 // ── Cenas ──
-// Só a cena à vista fica no documento. A nova aparece por cima da anterior.
-// Enquanto uma cena é baixada, a janela pode já esperar outra.
+// A arte da janela fica sempre no vidro. A do livro entra por cima dela e, ao sair, só a descobre.
+// Cada cena é desenhada uma vez e guardada. Enquanto uma é baixada, a janela pode já esperar outra.
+const scenes = new Map();
 const awaited = new Map();
+
+function load(id) {
+  if (!scenes.has(id)) scenes.set(id, cena(id).then(drawing => {
+    const scene = document.createElement('div');
+    scene.className = 'cena';
+    scene.dataset.scene = id;
+    scene.innerHTML = drawing;
+    const photo = scene.querySelector('.foto');
+    if (photo) {
+      photo.decoding = 'sync';
+      photo.addEventListener('load', () => photo.animate([{ opacity: 0, offset: 0 }], { duration: 300, easing: 'ease-out' }));
+      // Sem a fotografia em cache, deixa o desenho visível e sem o ícone de imagem quebrada.
+      photo.addEventListener('error', () => {
+        photo.remove();
+        scenes.delete(id);
+      });
+    }
+    return scene;
+  }).catch(() => { scenes.delete(id); }));
+  return scenes.get(id);
+}
+
+// Parte da opacidade em que a cena estiver, para um gesto rápido não causar salto.
+function dissolve(scene, to) {
+  const from = scene.isConnected ? getComputedStyle(scene).opacity : 0;
+  for (const running of scene.getAnimations()) running.cancel();
+  return scene.animate({ opacity: [from, to] }, { duration: 260, easing: 'ease-out', fill: 'forwards' });
+}
+
 async function show(pane, id) {
   if (!temCena(id)) id = pane.dataset.window;
+  if (awaited.get(pane) === id) return;
   awaited.set(pane, id);
   const glass = pane.querySelector('.home-glass');
-  const shown = () => glass.lastElementChild?.dataset.scene === id;
-  if (shown()) return;
-  const drawing = await cena(id).catch(() => null);
-  if (!drawing || shown() || awaited.get(pane) !== id) return;
-  const scene = document.createElement('div');
-  scene.className = 'cena';
-  scene.dataset.scene = id;
-  scene.innerHTML = drawing;
-  glass.append(scene);
-  const fade = scene.animate({ opacity: [0, 1] }, { duration: calm.matches ? 0 : 320, easing: 'ease-out' });
+  const scene = id === pane.dataset.window ? null : await load(id);
+  if (awaited.get(pane) !== id) return;
+  if (!scene) {
+    for (const book of glass.querySelectorAll('.livro')) dissolve(book, 0).onfinish = () => book.remove();
+    return;
+  }
+  const entering = !scene.isConnected;
+  scene.classList.add('livro');
+  const fade = dissolve(scene, 1);
+  if (scene !== glass.lastElementChild) glass.append(scene);
   fade.onfinish = () => {
-    while (scene.previousElementSibling) scene.previousElementSibling.remove();
+    while (scene.previousElementSibling?.matches('.livro')) scene.previousElementSibling.remove();
   };
+  // A figura sobe de leve do peitoril. Com movimento reduzido, só a cor se dissolve.
+  if (entering && !calm.matches) for (const part of scene.querySelectorAll('.figura, .foto')) {
+    part.animate({ transform: ['translateY(6px)', 'none'] }, { duration: 420, easing: 'cubic-bezier(.2, .7, .2, 1)' });
+  }
 }
 
 // ── Luz ──
 // O ponteiro, o foco, o painel de capítulos e o botão “Continue lendo” podem manter uma janela acesa.
-const lights = {};
-const timers = new Map();
+// Se mais de um indicar um livro, vale o primeiro desta ordem. Sem livro, volta a arte da janela.
+const lights = { pointer: null, focus: null, sheet: null, resume: null };
 
 function light(source, target) {
   const previous = lights[source];
+  if (previous === target) return;
   lights[source] = target;
-  if (target?.dataset.bookId) show(target.closest('.home-window'), target.dataset.bookId);
   for (const pane of new Set([previous, target].map(el => el?.closest('.home-window')))) {
     if (!pane) continue;
-    const lit = Object.values(lights).some(el => pane.contains(el ?? null));
-    pane.classList.toggle('lit', lit);
+    const inside = Object.values(lights).filter(el => pane.contains(el ?? null));
+    pane.classList.toggle('lit', inside.length > 0);
     // Depois de acesa, a janela continua com a fotografia do vitral, mesmo ao apagar.
-    if (lit) pane.classList.add('seen');
-    clearTimeout(timers.get(pane));
-    // A figura do livro continua à vista enquanto a luz se apaga.
-    if (!lit) timers.set(pane, setTimeout(show, 520, pane));
+    if (inside.length) pane.classList.add('seen');
+    show(pane, inside.find(el => el.dataset.bookId)?.dataset.bookId);
   }
   for (const link of books.querySelectorAll('.marked')) link.classList.remove('marked');
   for (const link of [lights.sheet, lights.resume]) link?.classList.add('marked');
@@ -57,14 +90,9 @@ function light(source, target) {
 
 const bookOf = event => event.target.closest('[data-book-id]');
 for (const pane of panes) {
-  pane.addEventListener('pointerenter', () => {
-    adiantar(pane.dataset.window);
-    light('pointer', pane);
-  });
+  pane.addEventListener('pointerenter', () => adiantar(pane.dataset.window));
+  pane.addEventListener('pointerover', event => light('pointer', bookOf(event) ?? pane));
   pane.addEventListener('pointerleave', () => light('pointer', null));
-  pane.addEventListener('pointerover', event => {
-    if (bookOf(event)) light('pointer', bookOf(event));
-  });
 }
 books.addEventListener('focusin', event => {
   if (event.target.matches(':focus-visible')) light('focus', bookOf(event));
@@ -97,7 +125,7 @@ resume.addEventListener('blur', endPreview);
 // Uma janela por quadro, para a página já responder enquanto os vidros são desenhados.
 function mount([pane, ...others]) {
   if (!pane) return;
-  if (!pane.querySelector('.cena')) show(pane);
+  load(pane.dataset.window).then(scene => { if (scene) pane.querySelector('.home-glass').prepend(scene); });
   requestAnimationFrame(() => mount(others));
 }
 requestAnimationFrame(() => mount(panes));

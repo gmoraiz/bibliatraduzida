@@ -5,6 +5,8 @@
 .dark-mode .home-glass { --fio: #574c40; --chumbo: #0e0b09; }
 
 .home-glass :is(.cena, .campo) { position: absolute; inset: 0; width: 100%; height: 100%; }
+/* A cena de um livro só aparece acesa. Ao sair, dissolve-se com a cor, sem passar pelo traço. */
+.home-glass .livro { --luz: 100%; }
 .home-glass .figura {
   position: absolute;
   inset: calc(var(--names) + 6px) 3% 3px;

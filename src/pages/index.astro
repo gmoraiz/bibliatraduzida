@@ -478,9 +478,6 @@ const homeDataJson = JSON.stringify({ bookTitleMap, editionNameMap });
       --below: linear-gradient(#000 var(--names), transparent calc(var(--names) + 6px));
     }
   }
-  @media (min-width: 64em) and (prefers-reduced-motion: reduce) {
-    .home-window, .home-header > * { transition: none; }
-  }
   @media (min-width: 64em) and (forced-colors: active) {
     .home-masonry, .home-arch, .home-glass { display: none; }
   }
