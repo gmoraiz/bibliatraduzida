@@ -1,5 +1,6 @@
 // Figuras das janelas e de alguns livros, apoiadas no peitoril.
 // A ordem das peças é a ordem de pintura.
+import { atos } from './atos.js';
 import { evangelhos } from './evangelhos.js';
 import { menores } from './profetas.js';
 import { Vitral, chama, circ, escama, espelhar, f, folha, mover, pena, polar, poli, ret, setor } from './vidro.js';
@@ -175,33 +176,6 @@ function maiores() {
 }
 
 // ── Novo Testamento ──
-// O Espírito desce em doze línguas de fogo.
-function atos() {
-  const v = new Vitral(186, 37);
-  for (const [r, giros] of [[47, [-42, 0, 42]], [76, [-34, -11.4, 11.4, 34]], [104, [-24, -12, 0, 12, 24]]]) for (const g of giros) {
-    const [x, y] = polar(50, 66, r, 180 - g);
-    const sentido = g < 0 ? -1 : 1;
-    v.vidro('ru', chama(x, y + 15, 30, 14, sentido)).vidro('ou', chama(x, y + 13.4, 18, 7.6, sentido));
-  }
-  // Cauda estreita, separada das asas.
-  for (const [dx, y] of [[8.6, 10.6], [-8.6, 10.6], [4.6, 6], [-4.6, 6], [0, 4]]) v.vidro('br', pena(50 + dx * .3, 40, 50 + dx, y, 6.2, { base: .6, ponta: .35 }));
-  // Asas erguidas. As penas da ponta são as mais longas.
-  const longas = [
-    [24, 57, 4, 55], [23.6, 56, 3.4, 45.6], [23.6, 55, 4.4, 35.6], [24, 54, 7.4, 25.6], [25.4, 53, 12.6, 17],
-    [28, 53, 19.4, 21.4], [31.6, 53.6, 25.6, 28.6], [35.4, 54, 31.4, 35.4], [39.6, 54, 37, 41.4],
-  ];
-  const curtas = [[27.4, 57.6, 13.6, 52.4], [27.6, 56.6, 14.4, 43.6], [29, 55.6, 18, 36], [32, 55, 24, 38.4], [35.6, 55, 30, 42.6], [39.4, 55, 35.6, 46.4]];
-  for (const p of longas) v.par('br', pena(...p, 7.6, { base: .6, ponta: .3 }));
-  for (const p of curtas) v.par('az3', pena(...p, 7, { base: .7, ponta: .35 }));
-  v.par('br1', 'M46 58.6C40.6 65.4 31.4 67 23.6 63.4C18.4 61 17 55 20.8 51.6C26.4 57 36 56.4 44.8 48.6Z');
-  v.vidro('br3', 'M46.4 62C42 54.6 41.4 45 45.4 36H54.6C58.6 45 58 54.6 53.6 62Z').tinta('M47.6 40C46.4 45 46.6 51 47.8 55', 'M52.4 40C53.6 45 53.4 51 52.2 55');
-  halo(v, 50, 67, 14.5, { anel: ['ou', 'br'] });
-  for (const g of [90, 180, 270]) v.vidro('ru', setor(50, 67, 4, 14.5, g - 12, g + 12));
-  v.vidro('br3', 'M46.2 55C44.2 61.6 44.6 69.4 50 74.8C55.4 69.4 55.8 61.6 53.8 55Z');
-  v.vidro('ou1', 'M47.8 72.8L50 79L52.2 72.8C50.8 74.4 49.2 74.4 47.8 72.8Z').cheio(circ(47.6, 66, 1), circ(52.4, 66, 1));
-  return v;
-}
-
 // A espada e o livro.
 function paulinas() {
   const v = new Vitral(54, 29);

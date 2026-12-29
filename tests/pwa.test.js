@@ -99,24 +99,28 @@ test('instalação limpa abre Gênesis 1 e Literata sem rede antes de qualquer v
   assert.deepEqual(requests, []);
 });
 
-test('os evangelistas e a iluminura ficam fora da instalação e são guardados no primeiro uso', async t => {
+test('os evangelistas, os vitrais e a iluminura ficam fora da instalação e são guardados no primeiro uso', async t => {
   const { publish } = site(t);
   const requests = [];
+  const obras = {
+    '/_astro/evangelistas.pwa.js': 'vitrais',
+    '/_astro/evangelhos.pwa.webp': 'evangelhos',
+    '/_astro/atos.pwa.webp': 'pentecostes',
+    '/_astro/profetas-menores.pwa.webp': 'iluminura',
+  };
   const read = await publish('pwa', request => {
     requests.push(new URL(request.url).pathname);
     return new Response('vitrais');
   }, {
     '/_astro/arcade.pwa.js': 'arcada',
-    '/_astro/evangelistas.pwa.js': 'vitrais',
-    '/_astro/profetas-menores.pwa.webp': 'iluminura',
+    ...obras,
   });
   assert.equal(await (await read('/_astro/arcade.pwa.js')).text(), 'arcada');
   assert.deepEqual(requests, []);
   for (let i = 0; i < 2; i++) {
-    assert.equal(await (await read('/_astro/evangelistas.pwa.js')).text(), 'vitrais');
-    assert.equal(await (await read('/_astro/profetas-menores.pwa.webp')).text(), 'vitrais');
+    for (const path of Object.keys(obras)) assert.equal(await (await read(path)).text(), 'vitrais');
   }
-  assert.deepEqual(requests, ['/_astro/evangelistas.pwa.js', '/_astro/profetas-menores.pwa.webp']);
+  assert.deepEqual(requests, Object.keys(obras));
 });
 
 test('uma instalação anterior recebe o manifesto e os ícones versionados mesmo ao reabrir offline', async t => {

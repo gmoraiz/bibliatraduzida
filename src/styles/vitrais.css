@@ -74,17 +74,20 @@
   background-repeat: no-repeat;
 }
 
-/* Saint-Bernard de la Chapelle. As figuras vão de uma borda à outra do vidro da coluna.
-   O traço e a fotografia têm o mesmo quadro. */
-.home-glass [data-scene="evangelhos"] :is(.figura, .foto) {
+/* Evangelhos e Pentecostes. O traço e a fotografia ocupam o mesmo quadro. */
+.home-glass :is([data-scene="evangelhos"], [data-scene="atos-dos-apostolos"]) :is(.figura, .foto) {
   position: absolute;
-  inset: calc(var(--names) + 4px) 4% 0;
-  width: 92%;
+  inset: calc(var(--names) + 4px) var(--recuo, 4%) 0;
+  width: calc(100% - 2 * var(--recuo, 4%));
   height: calc(100% - var(--names) - 4px);
 }
 .home-glass [data-scene="evangelhos"] .figura :is(path, .contorno) { stroke-width: 3.4; }
 .home-glass [data-scene="evangelhos"] .figura .liso { stroke-width: 0; }
 .home-glass [data-scene="evangelhos"] .figura .tinta { stroke-width: 2.2; }
+/* As laterais da cena do Porto encostam nas colunas douradas do nicho. */
+.home-glass [data-scene="atos-dos-apostolos"] { --recuo: 14%; }
+.home-glass [data-scene="atos-dos-apostolos"] .figura { stroke-width: 3.5; }
+.home-glass [data-scene="atos-dos-apostolos"] .figura .tinta { stroke-width: 2; }
 .home-glass .foto { display: none; object-fit: contain; object-position: bottom; opacity: var(--luz); }
 .home-window.seen .foto { display: block; }
 

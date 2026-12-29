@@ -146,13 +146,7 @@ function menores() {
   return cercadura(v, ['ve', 'ru']);
 }
 
-// A glória de onde descem as línguas de fogo, em Atos.
-function atos() {
-  const v = gloria(new Vitral(500, 26), 366, ['az', 'az', 'vi'], [22, 60, 100, 146, 200, 264, 340, 430]);
-  return cercadura(v, ['az', 've']);
-}
-
-// O nicho dos Evangelhos e de cada evangelista, como em Colônia: colunas douradas, losangos e piso de pedra.
+// O mesmo nicho para os Evangelhos, cada evangelista e Atos, com colunas douradas, losangos e piso de pedra.
 // Os losangos são azul-claros, com poucas peças rosadas e douradas, para a figura e os nomes continuarem à frente.
 export function nicho() {
   const v = new Vitral(500, 30);
@@ -237,5 +231,5 @@ function apocalipse() {
 
 export const campos = {
   pentateuco, historicos, poeticos, maiores, menores,
-  evangelhos: nicho, 'atos-dos-apostolos': atos, paulinas, catolicas, apocalipse,
+  evangelhos: nicho, 'atos-dos-apostolos': nicho, paulinas, catolicas, apocalipse,
 };

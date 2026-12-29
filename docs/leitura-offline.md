@@ -33,16 +33,17 @@ com o texto instalado. O acesso à CNBB requer internet.
 
 - `biblia-traduzida-app-<versão>` guarda a página inicial, os ícones, o manifesto,
   o CSS, o JavaScript e o índice de revisões. O build calcula a versão a partir
-  dos arquivos publicados. Os evangelistas, a fotografia do vitral dos
-  Evangelhos e a reprodução da iluminura dos Profetas Menores ficam fora da
-  instalação. Os traços vetoriais das duas imagens vêm com a arcada.
+  dos arquivos publicados. Os evangelistas, as fotografias dos vitrais dos
+  Evangelhos e de Atos e a iluminura dos Profetas Menores ficam fora da
+  instalação. Os traços vetoriais das três imagens vêm com a arcada.
 - `biblia-traduzida-leituras` permanece entre versões. Ao abrir uma leitura,
   o serviço confere a assinatura do arquivo salvo. Se mudou, tenta baixar a
   revisão nova. Se a conexão falhar ou a resposta divergir do índice, mantém a
   cópia anterior. As páginas antigas ainda podem usar o CSS e o JavaScript
   identificados pelo nome original do Astro. O serviço guarda a iluminura quando
-  carrega a arcada. Guarda os evangelistas e a fotografia do vitral ao apontar
-  ou focar a janela deles.
+  carrega a arcada. Guarda os evangelistas e a fotografia dos Evangelhos ao
+  apontar ou focar a janela deles. A fotografia de Pentecostes só é solicitada
+  quando aparece a cena de Atos dos Apóstolos.
 - A atualização migra as leituras reconhecidas dos caches antigos do site.
   Preserva outros caches, inclusive os reservados a downloads. Os PDFs e as
   imagens do acervo continuam dependendo da internet.

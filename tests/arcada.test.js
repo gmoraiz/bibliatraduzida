@@ -50,11 +50,26 @@ test('o contorno dos Profetas Menores tem o mesmo enquadramento da iluminura', a
   assert.match(await cena('menores'), /<svg class="figura"[^>]*preserveAspectRatio="xMidYMax meet"/);
 });
 
-test('o traço dos Evangelhos tem o quadro da fotografia, baixada só quando a janela acende', async () => {
-  const { larg, alt, foto } = figuras.evangelhos();
-  const { width, height } = await sharp(readFileSync(new URL(foto))).metadata();
-  assert.ok(Math.abs(width * alt / larg - height) < 1, 'o traço e a fotografia não se sobrepõem');
-  assert.match(await cena('evangelhos'), /<img class="foto" alt="" loading="lazy" src="[^"]+">$/);
+test('Atos mantém o mesmo vidro dos Evangelhos e dos quatro evangelistas', async () => {
+  const fundo = async id => (await cena(id)).split('</svg>', 1)[0];
+  const atos = await fundo('atos-dos-apostolos');
+  assert.match(atos, /^<svg class="campo"/);
+  for (const id of ['evangelhos', ...Object.keys(evangelistas)]) {
+    assert.equal(await fundo(id), atos, id);
+  }
+});
+
+test('Evangelhos e Atos têm fotografias próprias com o enquadramento do desenho, baixadas sob demanda', async () => {
+  for (const [id, arquivo] of [['evangelhos', 'evangelhos.webp'], ['atos-dos-apostolos', 'atos.webp']]) {
+    const { larg, alt, foto } = figuras[id]();
+    assert.equal(foto, new URL('../src/vitrais/' + arquivo, import.meta.url).href);
+    const { width, height, hasAlpha } = await sharp(readFileSync(new URL(foto))).metadata();
+    assert.ok(hasAlpha, id + ' deve deixar o vidro de losangos à vista');
+    assert.ok(Math.abs(width * alt / larg - height) < 1, id + ' tem enquadramentos diferentes');
+    const html = await cena(id);
+    assert.ok(html.includes(`<svg class="figura" viewBox="0 0 ${larg} ${alt}"`), id);
+    assert.ok(html.endsWith(`<img class="foto" alt="" loading="lazy" src="${foto}">`), id);
+  }
   const css = readFileSync(new URL('../src/styles/vitrais.css', import.meta.url), 'utf8');
   assert.match(css, /\.foto \{ display: none;/);
   assert.match(css, /\.seen \.foto \{ display: block;/);
