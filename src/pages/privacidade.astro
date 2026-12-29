@@ -16,6 +16,7 @@ import Base from '../layouts/Base.astro';
 
     <h1>Política de privacidade</h1>
     <p class="date">Aplicativo para Android · <time datetime="2026-12-28">28 de dezembro de 2026</time></p>
+    <a class="request" href="#exclusao">Solicitar exclusão de dados</a>
     <p>
       No app Bíblia Traduzida, você pode ler as quatro edições da Bíblia e consultar a
       liturgia diária sem internet e sem criar uma conta. Não exibimos anúncios, não
@@ -28,7 +29,7 @@ import Base from '../layouts/Base.astro';
       Quando você pede um arquivo pela internet, o site recebe o endereço da sua conexão
       e sabe qual arquivo foi pedido. Peça ajuda a um adulto antes de abrir outro site,
       compartilhar um trecho ou escrever para nós. Evite enviar informações pessoais.
-      Pais e responsáveis podem usar o contato no fim desta página para pedir informações
+      Pais e responsáveis podem usar o e-mail indicado nesta página para pedir informações
       ou a exclusão de dados.
     </p>
 
@@ -67,9 +68,30 @@ import Base from '../layouts/Base.astro';
       externos que você abre, como o Wikisource, seguem suas próprias políticas.
     </p>
 
-    <h2>Como apagar os dados</h2>
+    <h2 id="exclusao" tabindex="-1">Como solicitar a exclusão de dados</h2>
+    <ol>
+      <li>Escreva ao responsável pelo app Bíblia Traduzida em
+        <a href="mailto:gmoraizsilva@gmail.com">gmoraizsilva@gmail.com</a>,
+        mesmo que já tenha desinstalado o app.</li>
+      <li>Indique quais mensagens ou dados deseja excluir. Para identificar uma conversa,
+        informe o assunto ou a data aproximada. Evite enviar documentos ou dados sensíveis.</li>
+    </ol>
     <p>
-      Em <strong>Textos e atualizações</strong>, escolha <strong>Remover atualizações</strong>
+      <strong>Mensagens de atendimento.</strong> Usamos seu e-mail e suas mensagens apenas
+      para atender ao pedido. Depois do atendimento, só mantemos os dados necessários
+      para cumprir obrigações legais, pelo prazo previsto em lei. Você também pode usar esse e-mail para tirar dúvidas,
+      pedir acesso ou corrigir dados.
+    </p>
+    <p>
+      <strong>Registros de acesso.</strong> O GitHub Pages administra os registros da
+      hospedagem, inclusive o endereço IP. A exclusão e o prazo de retenção desses
+      registros seguem a política do GitHub indicada acima.
+    </p>
+
+    <h2>Como apagar os dados do aparelho</h2>
+    <p>
+      O pedido por e-mail não altera os dados no aparelho. Em
+      <strong>Textos e atualizações</strong>, escolha <strong>Remover atualizações</strong>
       para voltar aos textos originais da instalação. Essa opção preserva suas preferências.
       Os PDFs consultados e os arquivos preparados para compartilhar ficam no cache temporário.
     </p>
@@ -78,16 +100,6 @@ import Base from '../layouts/Base.astro';
       <strong>Bíblia Traduzida</strong> na lista de aplicativos e limpe o cache. Para apagar
       também as preferências e os textos baixados, limpe o armazenamento do app ou desinstale-o.
       Isso não apaga cópias em backups do sistema ou em outros aplicativos.
-    </p>
-
-    <h2>Contato</h2>
-    <p>
-      Para tirar dúvidas ou solicitar acesso, correção ou exclusão de dados, escreva ao
-      responsável pelo app Bíblia Traduzida em
-      <a href="mailto:gmoraizsilva@gmail.com">gmoraizsilva@gmail.com</a>.
-      Se você entrar em contato, usamos seu endereço de e-mail e sua mensagem para atender
-      ao pedido e os conservamos pelo tempo necessário ao atendimento e ao cumprimento de
-      obrigações legais.
     </p>
   </main>
 </Base>
@@ -106,7 +118,10 @@ import Base from '../layouts/Base.astro';
   h1, h2 { line-height: 1.3; text-wrap: balance; font-weight: 600; }
   h1 { font-size: 1.8rem; margin-top: 1.6rem; }
   h2 { font-size: 1.375rem; margin-top: 2rem; }
-  p { margin-top: .8em; }
+  .request { display: inline-flex; align-items: center; min-height: 48px; font-weight: 600; }
+  #exclusao { scroll-margin-top: 1rem; }
+  ol { padding-inline-start: 1.5em; }
+  p, li { margin-top: .8em; }
   strong { font-weight: 600; }
   .date { color: var(--muted); font-size: .9375rem; margin-top: .5rem; }
 </style>
