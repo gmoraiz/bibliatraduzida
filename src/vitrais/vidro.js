@@ -91,11 +91,6 @@ export function escama(cx, y, l, a) {
   const P = (u, v) => f(cx + l * u) + ' ' + f(y + a * v);
   return `M${P(-.5, 0)}L${P(-.5, .45)}C${P(-.5, .85)} ${P(-.2, 1)} ${P(0, 1)}C${P(.2, 1)} ${P(.5, .85)} ${P(.5, .45)}L${P(.5, 0)}Z`;
 }
-// Mecha, como a escama, mas pontuda.
-export function mecha(cx, y, l, a) {
-  const P = (u, v) => f(cx + l * u) + ' ' + f(y + a * v);
-  return `M${P(-.5, 0)}C${P(-.56, .5)} ${P(-.2, .74)} ${P(0, 1)}C${P(.2, .74)} ${P(.56, .5)} ${P(.5, 0)}Z`;
-}
 
 // O sorteio parte sempre da mesma semente, para o vidro ter a mesma variação de tom.
 function sorteio(semente) {
@@ -113,9 +108,10 @@ let recortes = 0;
 
 // Junta as peças de um desenho. Os métodos aceitam caminhos soltos ou em listas.
 // Cores: az azul, ru rubi, la laranja, ou ouro, ve verde, br branco, ma marrom,
-// vi violeta e pe pele. Um dígito no fim fixa um dos três tons.
+// vi violeta, pe pele e gr cinza-claro. Um dígito no fim fixa um dos três tons.
 export class Vitral {
   #pecas = [];
+  #juntas = null;
   #sortear;
 
   constructor(alt, semente) {
@@ -123,7 +119,18 @@ export class Vitral {
     this.#sortear = sorteio(semente);
   }
   #riscar(classe, ds) {
-    this.#pecas.push(`<path class="${classe}" d="${ds.flat().join('')}"/>`);
+    const d = ds.flat().join('');
+    if (this.#juntas) this.#juntas.set(classe, (this.#juntas.get(classe) ?? '') + d);
+    else this.#pecas.push(`<path class="${classe}" d="${d}"/>`);
+    return this;
+  }
+  // Um caminho só por cor, para pesar menos na página. Serve quando nenhuma peça cobre outra.
+  juntar(desenhar) {
+    this.#juntas = new Map();
+    desenhar();
+    const juntas = this.#juntas;
+    this.#juntas = null;
+    for (const [classe, d] of juntas) this.#riscar(classe, [d]);
     return this;
   }
   vidro(cor, ...ds) {
@@ -134,6 +141,8 @@ export class Vitral {
     for (const d of ds.flat()) this.vidro(cor, d, espelhar(d));
     return this;
   }
+  // Tom dentro de uma peça, sem contorno de chumbo.
+  liso(cor, ...ds) { return this.#riscar(cor + ' liso', ds); }
   tinta(...ds) { return this.#riscar('tinta', ds); }
   parTinta(...ds) { return this.tinta(ds.flat().flatMap(d => [d, espelhar(d)])); }
   cheio(...ds) { return this.#riscar('cheio', ds); }

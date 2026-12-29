@@ -78,6 +78,8 @@ export function buildPwa(output, mediaRoot = output) {
 
   for (const file of readdirSync(output, { recursive: true }).sort()) {
     const path = '/' + file.split(sep).join('/');
+    // Só o desktop usa os evangelistas da página inicial, e só ao apontar a janela deles.
+    if (path.startsWith('/_astro/evangelistas.')) continue;
     if (/^\/icons\/[^/]+\.(png|svg)$/.test(path) || (path.startsWith('/_astro/') && /\.(css|js|ttf)$/.test(path))) {
       shell.push(path);
     } else if (path.startsWith('/edicoes/') && path.endsWith('.json')) {

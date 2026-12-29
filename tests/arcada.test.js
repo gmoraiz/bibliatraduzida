@@ -6,6 +6,7 @@ import { buildArcade } from '../src/data/arcade.js';
 import { CANONICAL_BOOK_CATALOG } from '../src/data/catalog.js';
 import { campos } from '../src/vitrais/campos.js';
 import { cena, temCena } from '../src/vitrais/cenas.js';
+import { evangelistas } from '../src/vitrais/evangelistas.js';
 import { figuras } from '../src/vitrais/figuras.js';
 
 const testamentos = buildArcade(CANONICAL_BOOK_CATALOG);
@@ -35,7 +36,7 @@ test('toda janela tem um vitral e toda cena pertence a uma janela ou a um livro'
   const ids = janelas.map(p => p.id);
   assert.equal(new Set(ids).size, 8);
   for (const id of ids) assert.ok(temCena(id), 'Janela sem vitral: ' + id);
-  for (const id of Object.keys({ ...campos, ...figuras })) {
+  for (const id of Object.keys({ ...campos, ...figuras, ...evangelistas })) {
     assert.ok(ids.includes(id) || livros.includes(id), 'Vitral sem uso: ' + id);
     assert.ok(temCena(id), 'Figura sem cena: ' + id);
   }
@@ -49,12 +50,31 @@ test('o contorno dos Profetas Menores tem o mesmo enquadramento da iluminura', a
   assert.match(await cena('menores'), /<svg class="figura"[^>]*preserveAspectRatio="xMidYMax meet"/);
 });
 
-test('os vitrais têm medidas válidas, estilos existentes e recortes sem conflito', () => {
+test('o traço dos Evangelhos tem o quadro da fotografia, baixada só quando a janela acende', async () => {
+  const { larg, alt, foto } = figuras.evangelhos();
+  const { width, height } = await sharp(readFileSync(new URL(foto))).metadata();
+  assert.ok(Math.abs(width * alt / larg - height) < 1, 'o traço e a fotografia não se sobrepõem');
+  assert.match(await cena('evangelhos'), /<img class="foto" alt="" loading="lazy" src="[^"]+">$/);
+  const css = readFileSync(new URL('../src/styles/vitrais.css', import.meta.url), 'utf8');
+  assert.match(css, /\.foto \{ display: none;/);
+  assert.match(css, /\.seen \.foto \{ display: block;/);
+});
+
+test('cada evangelista tem o próprio vitral, baixado só quando a janela é apontada', () => {
+  const doGrupo = CANONICAL_BOOK_CATALOG.filter(b => b.grupo === 'Evangelhos').map(b => b.id);
+  assert.deepEqual(Object.keys(evangelistas), doGrupo);
+  for (const arquivo of ['../src/scripts/arcade.js', '../src/vitrais/cenas.js']) {
+    const codigo = readFileSync(new URL(arquivo, import.meta.url), 'utf8');
+    assert.doesNotMatch(codigo, /from '[^']*evangelistas\.js'/, arquivo + ' põe os evangelistas na abertura da página');
+  }
+});
+
+test('os vitrais têm medidas válidas, estilos existentes e recortes sem conflito', async () => {
   const css = readFileSync(new URL('../src/styles/vitrais.css', import.meta.url), 'utf8');
   const estilos = new Set([...css.matchAll(/\.([a-z]+\d?)\b/g)].map(m => m[1]));
   const recortes = new Set();
   for (const id of [...janelas.map(p => p.id), ...livros].filter(temCena)) {
-    const svg = cena(id);
+    const svg = await cena(id);
     assert.doesNotMatch(svg, /NaN|undefined|null|Infinity/, id);
     for (const [, classes] of svg.matchAll(/class="([^"]*)"/g)) {
       for (const classe of classes.split(' ')) assert.ok(estilos.has(classe), id + ' usa um estilo ausente: ' + classe);

@@ -9,10 +9,11 @@ const MIOLO = `M${X0} 0H${X1}V500H${X0}Z`;
 
 // Vidros compridos dos dois lados, separados por contas.
 function cercadura(v, [a, b]) {
-  for (let y = 500, i = 0; y > 0; y -= 20, i++) {
-    v.par(i % 2 ? b : a, ret(4, y - 16, X0 - 4, 16)).par('br', ret(4, y - 20, X0 - 4, 4));
-  }
-  return v;
+  return v.juntar(() => {
+    for (let y = 500, i = 0; y > 0; y -= 20, i++) {
+      v.par(i % 2 ? b : a, ret(4, y - 16, X0 - 4, 16)).par('br', ret(4, y - 20, X0 - 4, 4));
+    }
+  });
 }
 
 const fora = pontos => pontos.every(([x]) => x < X0) || pontos.every(([x]) => x > X1) ||
@@ -145,10 +146,48 @@ function menores() {
   return cercadura(v, ['ve', 'ru']);
 }
 
-// A glória do Cristo e dos quatro viventes. As duas cores mudam com o livro.
-function evangelhos(a = 'ru', b = 'la') {
-  const v = gloria(new Vitral(500, 26), 366, [a, a, b], [22, 60, 100, 146, 200, 264, 340, 430]);
+// A glória de onde descem as línguas de fogo, em Atos.
+function atos() {
+  const v = gloria(new Vitral(500, 26), 366, ['az', 'az', 'vi'], [22, 60, 100, 146, 200, 264, 340, 430]);
   return cercadura(v, ['az', 've']);
+}
+
+// O nicho dos Evangelhos e de cada evangelista, como em Colônia: colunas douradas, losangos e piso de pedra.
+// Os losangos são azul-claros, com poucas peças rosadas e douradas, para a figura e os nomes continuarem à frente.
+export function nicho() {
+  const v = new Vitral(500, 30);
+  const x0 = 15;
+  const x1 = 100 - x0;
+  const l = (x1 - x0) / 5;
+  const a = 20;
+  const piso = 482;
+  v.liso('ce2', MIOLO).juntar(() => {
+    for (let j = 0; piso - j * a / 2 > -a; j++) for (let i = 0; i < 6; i++) {
+      const x = x0 + (i + (j % 2 ? 0 : .5)) * l;
+      const y = piso - j * a / 2;
+      if (x > x1) continue;
+      const lado = Math.round(Math.abs(x - 50) / l * 2); // distância do eixo, em meios losangos
+      const cor = j % 12 === 6 && !(lado % 4) ? 'ro2' : j % 12 === 0 && lado === 2 ? 'am2' : ['ce1', 'ce2', 'ce3', 'ce2'][(j + lado) / 2 % 4];
+      if (cor !== 'ce2') v.liso(cor, poli([x, y - a / 2], [x + l / 2, y], [x, y + a / 2], [x - l / 2, y]));
+    }
+  });
+  // Cada linha da malha sobe em zigue-zague, de uma coluna à outra.
+  const malha = [];
+  for (let i = 0; i <= 5; i++) for (const s of [-1, 1]) {
+    let losangos = s > 0 ? 5 - i : i;
+    if (!losangos) continue;
+    let d = `M${f(x0 + i * l)} ${piso}`;
+    for (let y = piso, lado = s; y > 0; losangos = 5, lado = -lado) {
+      y -= losangos * a;
+      d += `L${lado > 0 ? x1 : x0} ${f(y)}`;
+    }
+    malha.push(d);
+  }
+  v.tinta(malha);
+  v.vidro('gr3', ret(X0, piso, L, 500 - piso)).tinta(`M37 ${piso}L35 500`, `M63 ${piso}L65 500`);
+  for (const x of [X0, x1]) v.liso('ou2', ret(x, 0, 5.4, 490)).liso('br3', ret(x, 0, 1.8, 490)).liso('ma3', ret(x + 4.2, 0, 1.2, 490));
+  v.parTinta(`M${x0} 0V487`).par('ou', ret(X0, 487, 6.2, 3.4), ret(X0, 490.4, 7.2, 9.6));
+  return cercadura(v, ['ve', 'ru']);
 }
 
 // A luz do caminho de Damasco, que vem do alto.
@@ -196,4 +235,7 @@ function apocalipse() {
   return cercadura(v, ['ru', 've']);
 }
 
-export const campos = { pentateuco, historicos, poeticos, maiores, menores, evangelhos, paulinas, catolicas, apocalipse };
+export const campos = {
+  pentateuco, historicos, poeticos, maiores, menores,
+  evangelhos: nicho, 'atos-dos-apostolos': atos, paulinas, catolicas, apocalipse,
+};

@@ -1,7 +1,8 @@
 // Figuras das janelas e de alguns livros, apoiadas no peitoril.
 // A ordem das peças é a ordem de pintura.
+import { evangelhos } from './evangelhos.js';
 import { menores } from './profetas.js';
-import { Vitral, chama, circ, elip, escama, espelhar, f, folha, mecha, mover, pena, polar, poli, ret, setor } from './vidro.js';
+import { Vitral, chama, circ, escama, espelhar, f, folha, mover, pena, polar, poli, ret, setor } from './vidro.js';
 
 // ── Peças comuns ──
 function halo(v, x, y, r, { anel = ['br', 'ru'], n = 16 } = {}) {
@@ -10,28 +11,6 @@ function halo(v, x, y, r, { anel = ['br', 'ru'], n = 16 } = {}) {
   for (let i = 0; i < n; i++) v.vidro(anel[i % 2], setor(x, y, r * .8, r, i * passo, (i + 1) * passo));
 }
 
-// Asas recolhidas em três fileiras: remígias, cobertas e braço.
-function asas(v, [longas, curtas, braco]) {
-  const remigias = [
-    [8.2, 52, 8.6, 146], [12.4, 46, 14.2, 156], [17.2, 44, 20, 160], [22.4, 46, 25.8, 158],
-    [27.6, 51, 31.4, 151], [32.4, 58, 36.6, 141], [36.6, 66, 41.2, 129],
-  ];
-  const cobertas = [[8.4, 48, 92], [13.6, 42, 101], [19, 41, 104], [24.4, 44, 103], [29.8, 51, 99], [34.8, 60, 93]];
-  for (const p of remigias) v.par(longas, pena(...p, 7, { base: .7 }));
-  cobertas.forEach(([x, y, fim], i) => v.par(curtas, pena(x, y, x + .4 + i * .35, fim, 7, { base: .8 })));
-  v.par(braco, 'M41 66C39 46 31 26 18 23.5C9.5 22 5.4 32 5.6 52C5.7 57 7 60 8.6 61C9.5 50 12.5 42.5 18.5 43C26 43.8 32.5 55 35.4 71C38.6 71.4 41 69.4 41 66Z');
-  v.parTinta('M9.6 40C11.5 33.5 15 31 19 32.4C27 35 34 47 37.4 62');
-}
-
-// Livro fechado, com encadernação de losango.
-function livro(v, x, y, l, a, cor) {
-  const cx = x + l / 2;
-  const cy = y + a / 2;
-  const w = l / 2 - 3.6;
-  const h = a / 2 - 3.6;
-  v.vidro(cor, ret(x, y, l, a)).vidro('ou', ret(x + 2.6, y + 2.6, l - 5.2, a - 5.2));
-  v.vidro(cor, poli([cx, cy - h], [cx + w, cy], [cx, cy + h], [cx - w, cy])).vidro('br', circ(cx, cy, Math.min(h, w) * .42));
-}
 // Livro aberto, visto de frente. (cx, y) é o alto da lombada.
 function livroAberto(v, cx, y, l, a, capa) {
   const w = l / 2;
@@ -196,149 +175,6 @@ function maiores() {
 }
 
 // ── Novo Testamento ──
-// A cruz gloriosa sobre o monte de onde descem quatro rios.
-function evangelhos() {
-  const v = new Vitral(186, 3);
-  v.vidro('ve', 'M4 186C10 168 28 156 50 156C72 156 90 168 96 186Z');
-  for (const [a, c, d] of [[43.6, 8, 20], [47.4, 30, 41]]) {
-    v.par('az', `M${a} 158C${a - 4} 166 ${c + (a - c) * .42} 170 ${c} 186L${d} 186C${d + (a - d) * .5} 176 ${a + 1} 168 ${a + 3.4} 158Z`);
-  }
-  v.parTinta('M44 162C39 169 26 174 17 184', 'M48.4 163C46 171 40 177 36.6 184');
-  // Resplendor entre os braços.
-  for (let i = 0; i < 32; i++) v.vidro(i % 2 ? 'ou' : 'br', setor(50, 62, 24, 30, i * 11.25, (i + 1) * 11.25));
-  for (const g of [45, 135, 225, 315]) for (const d of [-22, 0, 22]) v.vidro(d ? 'la' : 'ou', setor(50, 62, 8, 24, g + d - 11, g + d + 11));
-  // Cruz com pedras.
-  v.vidro('ou', 'M44.4 68L39.6 158H60.4L55.6 68L90 73.4C92.6 66 92.6 58 90 50.6L55.6 56L59.8 13.4C53.4 10.6 46.6 10.6 40.2 13.4L44.4 56L10 50.6C7.4 58 7.4 66 10 73.4Z');
-  v.vidro('az', 'M46.8 72L43.4 154.8H56.6L53.2 72Z', 'M46.8 52L43.4 16C47.6 14.4 52.4 14.4 56.6 16L53.2 52Z');
-  v.par('az', 'M40 58.8L12.4 54.6C11.2 59.4 11.2 64.6 12.4 69.4L40 65.2Z');
-  const oval = (x, y, a, b) => v.vidro('br', elip(x, y, a, b));
-  const losango = (x, y, a, b) => v.vidro('ru', poli([x, y - b], [x + a, y], [x, y + b], [x - a, y]));
-  losango(50, 24, 4, 5.4);
-  oval(50, 37, 2.6, 4);
-  [88, 102.5, 117, 131.5, 146].forEach((y, i) => i % 2 ? oval(50, y, 3, 4.4) : losango(50, y, 4.2, 6));
-  for (const s of [-1, 1]) {
-    losango(50 + s * 31.6, 62, 5, 4.4);
-    oval(50 + s * 19.4, 62, 3.8, 2.4);
-  }
-  // Monograma de Cristo no cruzamento.
-  v.vidro('ru', circ(50, 62, 13.4)).vidro('br3', circ(50, 62, 10.6));
-  v.contorno('M50 53.4V71', 'M50 53.6C56.4 52.4 56.4 61 50 60.4', 'M44 56.6L56 68.6', 'M56 56.6L44 68.6');
-  // Alfa e ômega.
-  v.tinta('M26 72V84', 'M74 72V84');
-  v.vidro('ou', 'M24 84H28L36.4 108H31.6L30 102.6H22L20.4 108H15.6ZM26 90.6L23.4 98.6H28.6Z');
-  v.vidro('ou', 'M64.4 108V103.6H68.6C64.6 100.6 62.6 97 62.8 93.2C63.2 87.4 67.8 83.8 74 83.8C80.2 83.8 84.8 87.4 85.2 93.2C85.4 97 83.4 100.6 79.4 103.6H83.6V108' +
-    'H75.6V103C79 100.4 80.8 97.4 80.6 93.8C80.4 90.2 77.8 88 74 88C70.2 88 67.6 90.2 67.4 93.8C67.2 97.4 69 100.4 72.4 103V108Z');
-  return v;
-}
-
-// Mateus: o homem alado.
-function mateus() {
-  const v = new Vitral(186, 9);
-  asas(v, ['az', 'br', 'ou']);
-  // Pés e túnica em pregas.
-  for (const x of [43.4, 56.6]) v.vidro('ma', `M${x - 5.4} 178C${x - 5.6} 185.6 ${x + 5.6} 185.6 ${x + 5.4} 178Z`);
-  const cintura = [33, 38, 42.6, 47.4, 52.6, 57.4, 62, 67];
-  const barra = [25.4, 32, 39, 46.4, 53.6, 61, 68, 74.6];
-  for (let i = 0; i < 7; i++) {
-    const [a, b, c, d] = [cintura[i], cintura[i + 1], barra[i], barra[i + 1]];
-    v.vidro('ve', `M${a} 104L${b} 104C${f(b + (d - b) * .3)} 130 ${d} 156 ${d} 177.6C${f(d - 1.6)} 181 ${f(c + 2)} 181.6 ${c} 177.6` +
-      `C${c} 156 ${f(a + (c - a) * .3)} 130 ${a} 104Z`);
-  }
-  v.vidro('ve', 'M42 62H58L64 108H36Z');
-  // Manto, dos ombros à cintura, com a ponta caída à frente.
-  v.par('ru', 'M46.4 58.4C39.4 60 33.6 64 32.2 72C30.4 84 29.4 98 30.4 110C31 122 29 134 26.4 144L34.6 151C38.6 138 40.6 124 40.2 110C39.8 94 42 76 48 63.4Z');
-  v.parTinta('M37 68C34.6 82 34.4 98 35 110C35.2 122 33.6 132 31 142');
-  v.vidro('ru', 'M36.6 116C44 122 58 122 64.6 113C66 124 62 137 54.6 147C49 137 41.6 126.4 36.6 116Z');
-  v.tinta('M42 120.4C48 127 52 133 54.4 141', 'M50 121.4C54 126 56 131 56.6 137');
-  livro(v, 37.4, 80, 25.2, 32, 'vi');
-  v.par('pe', 'M34.6 97C33.4 103 35.6 109 41.4 110.4C43.4 110 43.6 107.6 41.8 106.4C43.8 105.6 43.8 103.2 41.8 102.4C43.4 101.2 43 98.8 40.8 98.4C38.6 98.2 36.4 97.8 34.6 97Z');
-  halo(v, 50, 42, 20);
-  rosto(v);
-  return v;
-}
-
-// Corpo e patas sobre o livro, para o leão e o boi.
-function corpoAlado(v, patas, capa) {
-  v.vidro('ma', 'M32 88C30 116 32 140 36 158H64C68 140 70 116 68 88Z');
-  v.par(patas, 'M36 92C32.6 108 33.6 130 35.4 150L46.8 150C46.2 134 47.4 118 48.8 104Z');
-  v.parTinta('M40.6 108C39.6 122 40 136 40.8 148');
-  livroAberto(v, 50, 157, 46, 24, capa);
-}
-
-// Marcos: o leão alado.
-function marcos() {
-  const v = new Vitral(186, 13);
-  asas(v, ['ve', 'az', 'ou']);
-  corpoAlado(v, 'ou', 'ru');
-  v.par('ou', 'M32.8 152C30.8 158.6 33.4 162.6 40.6 162.6C47.8 162.6 50 158.6 47.8 151.6C44 148.4 36.6 148.6 32.8 152Z');
-  v.parTinta('M37.6 155.4V161.8', 'M43 155.2V161.8');
-  // Juba no peito, de baixo para cima.
-  for (const [y, n, l] of [[98, 1, 10], [89, 2, 10], [80, 3, 10], [71, 4, 9.6], [62, 5, 9.2]]) {
-    for (let i = 0; i < n; i++) v.vidro(n % 2 ? 'la' : 'ma', mecha(50 + (i - (n - 1) / 2) * l, y, l, 20));
-  }
-  halo(v, 50, 46, 25, { n: 20 });
-  for (let i = 0; i < 18; i++) {
-    const g = i * 20 + 10;
-    v.vidro(i % 2 ? 'la' : 'ma', folha(...polar(50, 47, 8, g), ...polar(50, 47, 19, g + 7), 7.8));
-  }
-  v.par('ma', 'M43.6 38.6C39 39.6 35.4 36.4 36.4 31.4C40.6 30.6 44.8 33 45.6 37Z');
-  v.vidro('ou2', 'M50 33.6C43.6 32.8 38.8 36.4 38.6 42.6C38.6 47.8 40.6 51.6 42 55.6C43.4 60.8 46.2 64 50 64C53.8 64 56.6 60.8 58 55.6C59.4 51.6 61.4 47.8 61.4 42.6C61.2 36.4 56.4 32.8 50 33.6Z');
-  v.parTinta('M41 42C43.4 39.2 47 39.8 47.6 43.4L46.4 52.4', 'M50 58.4C48.6 60.8 45.4 60.6 44.2 58', 'M48 34.6C47.6 36.6 47.8 38 48.6 39.4');
-  v.vidro('ru', 'M45.6 52.2C47 51.4 53 51.4 54.4 52.2L50 57Z').tinta('M50 57V58.6');
-  v.par('br', elip(44.4, 45.4, 2.3, 1.6));
-  v.cheio(circ(44.8, 45.4, 1.1), circ(55.2, 45.4, 1.1), circ(45.6, 55.4, .5), circ(44.4, 56.6, .5), circ(54.4, 55.4, .5), circ(55.6, 56.6, .5));
-  return v;
-}
-
-// Lucas: o boi alado.
-function lucas() {
-  const v = new Vitral(186, 17);
-  asas(v, ['vi', 'az', 'ou']);
-  corpoAlado(v, 'ma', 've');
-  v.par('br', 'M34.4 149C32.2 154 31.8 159 32.6 162.4H40.4L41 157L41.8 162.4H49.4C49.8 158 49 153 47.4 149C43 147 38.6 147 34.4 149Z');
-  // Pescoço e barbela.
-  v.vidro('ma2', 'M37.4 54C31.6 66 30.6 82 34 96C38 108 44 116 50 121C56 116 62 108 66 96C69.4 82 68.4 66 62.6 54Z');
-  v.par('ma', 'M42 72C38.6 84 41 100 50 112V121C42.6 115 37 106 34 96C31.6 86 32 72 35 62Z');
-  v.parTinta('M44.6 78C43.4 87 45.6 96 50 103', 'M46.8 79C46.6 85 47.8 90 50 94');
-  halo(v, 50, 44, 21.5, { n: 18 });
-  // Chifres e orelhas.
-  v.par('br', 'M42.6 35.4C34.4 37.4 27.6 32.6 26.6 23.4C26 17.6 28.4 13 32 10.6C31 18.6 34.4 27 45 29.6Z');
-  v.parTinta('M29 20.6L31.6 19.8', 'M30.6 26L33.4 24', 'M35 31.4L37 28.4');
-  v.par('ma', 'M41.6 39.6C36 35.8 28.8 37.4 24.4 43.4C30.6 47.6 37.8 47.6 42 44.8Z').parTinta('M39 41.6C34.6 40.6 31 41.4 28.2 43.4');
-  v.vidro('ma3', 'M50 29.6C43.4 29 39.4 32.6 39.6 38.6C39.8 47 43 55 43.6 63C44.2 69.4 46.4 72.4 50 72.4C53.6 72.4 55.8 69.4 56.4 63C57 55 60.2 47 60.4 38.6C60.6 32.6 56.6 29 50 29.6Z');
-  v.vidro('pe1', 'M43.4 61C44.6 58.4 55.4 58.4 56.6 61C57.8 66 55.4 72.6 50 72.6C44.6 72.6 42.2 66 43.4 61Z');
-  for (const x of [45.2, 54.8, 50]) v.vidro('la', mecha(x, 28.4, 6.6, 9.6));
-  v.par('br', elip(44.6, 43.2, 2.2, 1.6));
-  v.parTinta('M42 40.4C43.6 39 46 39.2 47.4 40.8', 'M47.4 45C47 50 47 54 47.6 58').tinta('M46.4 68.8C48.6 70 51.4 70 53.6 68.8');
-  v.cheio(circ(45, 43.2, 1.1), circ(55, 43.2, 1.1), elip(47, 63.6, 1.2, .8), elip(53, 63.6, 1.2, .8));
-  return v;
-}
-
-// João: a águia.
-function joao() {
-  const v = new Vitral(186, 4);
-  asas(v, ['az', 've', 'ou']);
-  for (const [dx, y] of [[18, 170], [-18, 170], [9.4, 178], [-9.4, 178], [0, 182]]) v.vidro('az', pena(50 + dx * .22, 118, 50 + dx, y, 10.4, { base: .5 }));
-  const corpo = 'M42.6 55C36.4 62 33.4 74 34.4 87C35.4 101 42.6 114 50 121C57.4 114 64.6 101 65.6 87C66.6 74 63.6 62 57.4 55Z';
-  v.vidro('ma2', corpo).recorte(corpo, () => {
-    for (let k = 8; k >= 0; k--) for (let i = -3; i <= 3; i++) {
-      v.vidro(k % 3 === 1 ? 'ou' : 'ma', escama(50 + i * 8.4 + (k % 2 ? 4.2 : 0), 52 + k * 7.2, 8.4, 11));
-    }
-  }).contorno(corpo);
-  halo(v, 50, 43, 18);
-  v.vidro('ma2', 'M43.8 34.2C48.6 30.6 55.6 31.6 59 36.6C62.6 42 62.6 51 60 59.6L56.6 65.6L54 61.4L50.2 67L46.8 61.4L43.4 65.6L40.4 59C42.6 55.4 44.2 51 43.6 46.4C42.4 42.6 42.4 37.8 43.8 34.2Z');
-  v.vidro('ou1', 'M44 34C39 32.8 33 35.4 31.4 42.8C31 45.2 31.6 47.2 32.8 48.2C33 45.6 34.8 44 37.4 44C38.6 46.4 41 47.4 44.2 47C42.8 42.8 42.8 38 44 34Z');
-  v.tinta('M37.4 44L42.8 43.6', 'M36.6 38.6L38 38.2');
-  v.tinta('M43.6 38.4L51 36.2', 'M57.6 42C58.8 47 58 52.4 56.2 57', 'M53.6 44.6C54.6 49 54 53.6 52.6 58', 'M49.6 47C50.4 50.6 50 54.6 49 58', 'M46.4 50C46.6 53 46 55.6 45 58');
-  v.cheio(circ(47.8, 39.8, 1.5));
-  livro(v, 32, 127, 36, 25, 'ru');
-  for (const x of [41, 59]) {
-    v.vidro('ou1', poli([x - 3, 112], [x + 3, 112], [x + 3.4, 123], [x - 3.4, 123]));
-    for (const d of [-3.9, 0, 3.9]) v.vidro('ou1', pena(x + d * .7, 120, x + d, 131.5, 4.1, { base: .8 }));
-  }
-  return v;
-}
-
 // O Espírito desce em doze línguas de fogo.
 function atos() {
   const v = new Vitral(186, 37);
@@ -450,5 +286,5 @@ function apocalipse() {
 
 export const figuras = {
   pentateuco, poeticos, maiores, menores,
-  evangelhos, mateus, marcos, lucas, joao, 'atos-dos-apostolos': atos, paulinas, catolicas, apocalipse,
+  evangelhos, 'atos-dos-apostolos': atos, paulinas, catolicas, apocalipse,
 };
