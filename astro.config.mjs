@@ -1,23 +1,18 @@
 import { defineConfig } from 'astro/config';
 import sitemap from '@astrojs/sitemap';
 import { buildPwa } from './scripts/pwa.mjs';
+import { createLastmodSerializer } from './scripts/sitemap.mjs';
+import { copyEditions } from './scripts/pdfs.mjs';
 
 function copyEdicoesIntegration() {
   return {
     name: 'copy-edicoes',
     hooks: {
       'astro:build:done': async ({ dir }) => {
-        const { cpSync, existsSync } = await import('fs');
         const { fileURLToPath } = await import('url');
-        const { join } = await import('path');
-        const src = 'edicoes';
         const output = fileURLToPath(dir);
-        const dest = join(output, 'edicoes');
-        if (existsSync(src)) {
-          cpSync(src, dest, { recursive: true });
-          console.log('✓ edicoes/ → dist/edicoes/');
-        }
-        buildPwa(output);
+        await copyEditions(process.cwd(), output, process.env.BIBLIA_PDFS || 'local');
+        buildPwa(output, process.cwd());
       }
     }
   };
@@ -50,7 +45,10 @@ function serveEdicoesPlugin() {
 
 export default defineConfig({
   site: 'https://bibliatraduzida.com',
-  integrations: [sitemap({ filter: page => !page.endsWith('/leitura/') }), copyEdicoesIntegration()],
+  integrations: [sitemap({
+    filter: page => !page.endsWith('/leitura/'),
+    serialize: createLastmodSerializer(),
+  }), copyEdicoesIntegration()],
   output: 'static',
   trailingSlash: 'ignore',
   vite: {

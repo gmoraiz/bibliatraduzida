@@ -1,4 +1,5 @@
 import { getChapterAssets, getEditionStartUrl } from '../utils/chapter.js';
+import { chapterTitle } from '../utils/seo.js';
 import { renderChapterHtml, renderChapterSummary, renderChapterTitleNote } from '../utils/render.js';
 
 function link(href, text) {
@@ -37,7 +38,7 @@ export function populateReader(root, path) {
   });
   if (root === document) {
     document.documentElement.lang = current.idioma || 'pt-BR';
-    document.title = `${index.titulo} — Capítulo ${chapter} | Bíblia ${current.edicao} | Bíblia Traduzida`;
+    document.title = chapterTitle(index, current, chapter);
   }
   find('.edition-current span').textContent = current.edicao;
   for (const e of editions) {

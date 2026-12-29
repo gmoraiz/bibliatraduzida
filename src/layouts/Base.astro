@@ -3,6 +3,7 @@ export interface Props {
   title: string;
   description?: string;
   canonical?: string;
+  noindex?: boolean;
   lang?: string;
   hreflang?: Array<{lang: string; href: string}>;
   jsonLd?: Record<string, unknown>;
@@ -14,6 +15,7 @@ const {
   title,
   description,
   canonical,
+  noindex = false,
   lang = 'pt-BR',
   hreflang = [],
   jsonLd,
@@ -31,6 +33,7 @@ import '../styles/reader.css';
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>{title}</title>
+  {noindex && <meta name="robots" content="noindex" />}
   {description && <meta name="description" content={description} />}
   {canonical && <link rel="canonical" href={canonical} />}
   {hreflang.map(h => <link rel="alternate" hreflang={h.lang} href={h.href} />)}
@@ -41,7 +44,7 @@ import '../styles/reader.css';
   {description && <meta property="og:description" content={description} />}
   {canonical && <meta property="og:url" content={canonical} />}
   <meta property="og:image" content={ogImage} />
-  <meta property="og:locale" content="pt_BR" />
+  {lang !== 'la' && <meta property="og:locale" content={lang === 'en' ? 'en_GB' : lang === 'pt' ? 'pt_PT' : 'pt_BR'} />}
   <meta property="og:site_name" content="Bíblia Traduzida" />
   <!-- Twitter Card -->
   <meta name="twitter:card" content="summary" />

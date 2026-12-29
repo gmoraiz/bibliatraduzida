@@ -11,7 +11,7 @@ function revision(bytes) {
   return createHash('sha256').update(bytes).digest('hex').slice(0, 24);
 }
 
-export function buildPackages(output, read, revisions, publication) {
+export function buildPackages(output, read, revisions, publication, mediaRoot = output) {
   const directory = join(output, 'pacotes');
   mkdirSync(directory, { recursive: true });
   const packages = [];
@@ -50,7 +50,7 @@ export function buildPackages(output, read, revisions, publication) {
       const pdf = shared || '/edicoes/' + id + '/introducao.pdf';
       const { introducao, ...metadata } = book;
       livros.push({ ...metadata, nomeIndice: labels[book.id], temIntroducao: !!intro.trim(),
-        pdfIntroducao: (!shared || intro.length > 4000) && existsSync(join(output, pdf)) ? pdf : '' });
+        pdfIntroducao: (!shared || intro.length > 4000) && existsSync(join(mediaRoot, pdf)) ? pdf : '' });
       const paths = ['/' + file, ...book.capitulos.map(n => `/edicoes/${id}/${n}.json`)];
       if (paths.some(path => !revisions[path])) throw new Error('Livro incompleto: ' + id);
       pack(id, edition.edicao + ' · ' + (book.tituloIndice || book.titulo), paths, book.capitulos);
@@ -67,7 +67,7 @@ export function buildPackages(output, read, revisions, publication) {
   return url;
 }
 
-export function buildPwa(output) {
+export function buildPwa(output, mediaRoot = output) {
   const read = path => readFileSync(join(output, path));
   const worker = buildSync({
     entryPoints: [fileURLToPath(new URL('../public/service-worker.js', import.meta.url))],
@@ -89,7 +89,8 @@ export function buildPwa(output) {
     }
   }
 
-  const packagesUrl = revisions['/edicoes/index.json'] && buildPackages(output, read, revisions);
+  // A presença do fac-símile no catálogo Android independe de onde o PDF é servido.
+  const packagesUrl = revisions['/edicoes/index.json'] && buildPackages(output, read, revisions, undefined, mediaRoot);
   if (packagesUrl) shell.push(packagesUrl);
 
   // A primeira leitura acompanha a instalação. A rota do capítulo permanece

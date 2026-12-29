@@ -18,17 +18,23 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+          filter: blob:none
       - uses: actions/setup-node@v4
         with:
-          node-version: 20
+          node-version: 24
           cache: npm
       - run: npm ci
       - run: node --test tests/*.test.js
       - run: npm run build
+        env:
+          BIBLIA_PDFS: ${{ vars.BIBLIA_PDFS || 'auto' }}
       - name: Preparar Android App Links
         env:
           ANDROID_APP_CERT_SHA256: ${{ vars.ANDROID_APP_CERT_SHA256 }}
         run: node scripts/assetlinks.mjs
+      - run: npm run verificar:site
       - uses: actions/upload-pages-artifact@v3
         with:
           path: dist

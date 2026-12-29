@@ -7,6 +7,11 @@
     "dev": "astro dev",
     "build": "astro build",
     "preview": "astro preview",
+    "pdfs:preparar": "node scripts/pdfs.mjs preparar",
+    "pdfs:login": "npx --yes wrangler@4.177.0 login",
+    "pdfs:publicar": "npm run pdfs:preparar && npx --yes wrangler@4.177.0 deploy --config infra/pdfs/wrangler.jsonc && npm run pdfs:verificar",
+    "pdfs:verificar": "node scripts/pdfs.mjs verificar",
+    "verificar:site": "node scripts/verificar-site.mjs",
     "extrair": "python scripts/recortar_pdf.py"
   },
   "dependencies": {

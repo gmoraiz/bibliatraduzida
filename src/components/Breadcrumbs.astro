@@ -21,8 +21,7 @@ if (capitulo) {
   trail.push({ name: `${unit} ${capitulo}`, path: `/${edicao}/${livro}/${capitulo}/` });
 }
 
-// Os capítulos já têm dados estruturados próprios. Evita repetir a lista em milhares de páginas.
-const schema = !capitulo && {
+const schema = {
   '@context': 'https://schema.org',
   '@type': 'BreadcrumbList',
   itemListElement: trail.map(({ name, path }, i) => ({
@@ -35,4 +34,4 @@ const schema = !capitulo && {
     ? <span aria-current="page">{name}</span>
     : <a href={path}>{name}</a>)}
 </nav>
-{schema && <script type="application/ld+json" set:html={JSON.stringify(schema)}></script>}
+<script type="application/ld+json" set:html={JSON.stringify(schema)}></script>

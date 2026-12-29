@@ -1,0 +1,17 @@
+{
+  "name": "bibliatraduzida-pdfs",
+  "main": "./worker.js",
+  "compatibility_date": "2026-01-15",
+  "workers_dev": false,
+  "preview_urls": false,
+  "routes": [
+    { "pattern": "https://bibliatraduzida.com/edicoes/figueiredo*", "zone_name": "bibliatraduzida.com" }
+  ],
+  "assets": {
+    "directory": "../../.pdfs/cloudflare",
+    "binding": "ASSETS",
+    "html_handling": "none",
+    "not_found_handling": "none",
+    "run_worker_first": true
+  }
+}

@@ -48,7 +48,8 @@ posição no versículo. Sem histórico válido, começa em Gênesis 1 de 1950.
 A consulta à liturgia e aos índices preserva a posição. Um link direto abre
 seu próprio destino. No desktop, a casinha abre a página inicial do PWA (`/#inicio`),
 inclusive sem rede. Na página inicial, **Continuar lendo** oferece os quatro
-livros recentes. O histórico fica separado do cache.
+livros recentes em telas menores. No desktop, o botão **Continue lendo** abre
+a última leitura. O histórico fica separado do cache.
 
 O navegador ou o usuário ainda podem remover os dados do site. Uma entrada no histórico, por si
 só, não confirma que o capítulo esteja salvo.

@@ -174,6 +174,9 @@ export function initBookPicker(page) {
   const intro = sheet.querySelector('.intro-link');
   const tabs = [...sheet.querySelectorAll('[role=tab]')];
   const current = sheet.querySelector('.current-book');
+  // A primeira página do livro já entrega os links no HTML. Reutilize-os na
+  // abertura do seletor, inclusive depois de consultar outro livro.
+  const initialLinks = [...grid.children];
   let fromList, lastBook, listScroll;
 
   function select(tab) {
@@ -231,8 +234,8 @@ export function initBookPicker(page) {
     heading.textContent = (link.querySelector('span') || link).textContent.trim();
     document.getElementById('book-index-link').href = base;
     intro.hidden = !active || !document.getElementById('intro-content')?.textContent.trim();
-    grid.replaceChildren(...nums.map(n => {
-      const a = document.createElement('a');
+    grid.replaceChildren(...nums.map((n, i) => {
+      const a = (active && initialLinks[i]) || document.createElement('a');
       a.href = base + n + '/' + target.search;
       a.textContent = String(n);
       if (active && n === page.chapter) {

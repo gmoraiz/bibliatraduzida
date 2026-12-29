@@ -2,7 +2,10 @@
 import ReaderSheet from './ReaderSheet.astro';
 import { CANONICAL_BOOK_CATALOG } from '../data/catalog.js';
 const { chapters, home = false } = Astro.props;
-const { edicao, livro } = Astro.params;
+const { edicao, livro, capitulo } = Astro.params;
+// O início já aponta para o primeiro capítulo. Incluir a grade real nessa
+// página liga cada livro aos capítulos internos sem repetir a grade em todos.
+const initialGrid = livro && chapters[livro]?.[0] === Number(capitulo) ? chapters[livro] : [];
 const groups = new Map();
 if (!home) for (const book of CANONICAL_BOOK_CATALOG) {
   if (!groups.has(book.testamento)) groups.set(book.testamento, new Map());
@@ -27,7 +30,7 @@ if (!home) for (const book of CANONICAL_BOOK_CATALOG) {
           <section class="book-group">
             <h3>{name}</h3>
             {books.map(book => (
-              <a data-book-id={book.id} href={`/${edicao}/${book.id}/1/`}
+              <a data-book-id={book.id} href={edicao ? `/${edicao}/${book.id}/1/` : undefined}
                 class:list={[{ 'current-book': book.id === livro }]}>
                 <span>{book.tituloIndice}</span><small>{chapters[book.id]?.length}</small>
               </a>
@@ -39,10 +42,15 @@ if (!home) for (const book of CANONICAL_BOOK_CATALOG) {
   </div>}
   <div id="book-chapters" hidden>
     <nav aria-label="Sobre o livro">
-      <a id="book-index-link">Índice do livro</a>
+      <a id="book-index-link" href={livro ? `/${edicao}/${livro}/` : undefined}>Índice do livro</a>
       <button class="intro-link" type="button" hidden>Introdução</button>
     </nav>
-    <div class="chapter-links book-chapter-grid" id="book-chapter-grid"></div>
+    <div class="chapter-links book-chapter-grid" id="book-chapter-grid">
+      {initialGrid.map(n => (
+        <a href={`/${edicao}/${livro}/${n}/`} class:list={{ current: n === Number(capitulo) }}
+          aria-current={n === Number(capitulo) ? 'page' : undefined}>{n}</a>
+      ))}
+    </div>
   </div>
 </ReaderSheet>
 <script id="book-chapters-data" type="application/json" set:html={JSON.stringify(chapters)}></script>

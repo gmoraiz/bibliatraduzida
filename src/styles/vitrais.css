@@ -1,0 +1,57 @@
+/* Vidro das janelas da página inicial no desktop. Os desenhos são gerados em src/vitrais.
+   --luz vai de 0% (vidro sem cor) a 100% (aceso). Sem @property, a troca é imediata. */
+@property --luz { syntax: '<percentage>'; inherits: true; initial-value: 0%; }
+.home-glass { --fio: #cdc2b2; --chumbo: #3a322b; }
+.dark-mode .home-glass { --fio: #574c40; --chumbo: #0e0b09; }
+
+.home-glass :is(.cena, .campo) { position: absolute; inset: 0; width: 100%; height: 100%; }
+.home-glass .figura {
+  position: absolute;
+  inset: calc(var(--names) + 6px) 3% 3px;
+  width: 94%;
+  height: calc(100% - var(--names) - 9px);
+}
+
+/* Traço: apagado, o fundo fica mais fraco que a figura. */
+.home-glass svg {
+  --risco: var(--fio);
+  color: color-mix(in srgb, var(--chumbo) var(--luz), var(--risco));
+  stroke: currentColor;
+  stroke-width: 1;
+  stroke-linejoin: round;
+  stroke-linecap: round;
+}
+.home-glass .campo { --risco: color-mix(in srgb, var(--fio) 62%, var(--paper)); }
+.home-glass path { fill: color-mix(in srgb, var(--cor) var(--luz), var(--paper)); }
+.home-glass .tinta { fill: none; stroke-width: .7; }
+.home-glass .contorno { fill: none; stroke-width: 1.2; }
+.home-glass .cheio { fill: currentColor; stroke: none; }
+
+/* Três tons por cor, como em chapas de vidro diferentes. */
+.home-glass .az1 { --cor: #2f5b98; }
+.home-glass .az2 { --cor: #3f70af; }
+.home-glass .az3 { --cor: #5586c0; }
+.home-glass .ru1 { --cor: #9a2f1f; }
+.home-glass .ru2 { --cor: #b03c2b; }
+.home-glass .ru3 { --cor: #c4523d; }
+.home-glass .la1 { --cor: #d3702a; }
+.home-glass .la2 { --cor: #de8339; }
+.home-glass .la3 { --cor: #e8974c; }
+.home-glass .ou1 { --cor: #dfa437; }
+.home-glass .ou2 { --cor: #e9b84f; }
+.home-glass .ou3 { --cor: #f1ca70; }
+.home-glass .ve1 { --cor: #3f7a57; }
+.home-glass .ve2 { --cor: #548f69; }
+.home-glass .ve3 { --cor: #6fa580; }
+.home-glass .br1 { --cor: #f6efdf; }
+.home-glass .br2 { --cor: #efe5d0; }
+.home-glass .br3 { --cor: #fbf6ea; }
+.home-glass .ma1 { --cor: #8a5a3a; }
+.home-glass .ma2 { --cor: #a06e49; }
+.home-glass .ma3 { --cor: #b4835b; }
+.home-glass .vi1 { --cor: #644675; }
+.home-glass .vi2 { --cor: #7a5a8c; }
+.home-glass .vi3 { --cor: #93729f; }
+.home-glass .pe1 { --cor: #eccba6; }
+.home-glass .pe2 { --cor: #f0d3b1; }
+.home-glass .pe3 { --cor: #e6c19a; }

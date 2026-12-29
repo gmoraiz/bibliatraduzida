@@ -28,7 +28,7 @@ const editionUrl = edicao && `/${edicao}/${newTestament ? '#testamento-1' : ''}`
         {canCompare && <button type="button" data-shortcut="compact" data-sheet="compare-picker" aria-haspopup="dialog"><Icon name="compare" />Comparar edições</button>}
         {sources && <button type="button" data-shortcut="compact" data-sheet="action-bar" aria-haspopup="dialog"><Icon name="document" />Fontes do capítulo</button>}
         {chapter && <><button type="button" id="share-chapter" data-shortcut="chapter"><Icon name="share" /><span>Compartilhar<span class="long"> capítulo</span></span></button><hr /></>}
-        {!chapter && <a href="/" data-resume data-shortcut={mode === 'index' ? undefined : mode === 'liturgia' ? 'navigation' : 'bar'}><Icon name="book" />{mode === 'home' ? 'Abrir a leitura' : 'Voltar à Bíblia'}</a>}
+        {!chapter && <a href="/" data-resume data-shortcut={mode === 'liturgia' ? 'navigation' : undefined}><Icon name="book" />{mode === 'home' ? 'Abrir a leitura' : 'Voltar à Bíblia'}</a>}
         {chapter && <a href={livro && `/${edicao}/${livro}/`} data-book-index data-shortcut="chapter"><Icon name="list" />Índice do livro</a>}
         {(chapter || livro) && <a href={editionUrl} data-edition-index data-shortcut={chapter ? 'edition' : undefined}><Icon name="library" />Índice da edição</a>}
         {mode !== 'home' && <a href="/" class="home-link" data-shortcut><Icon name="home" />Página inicial</a>}

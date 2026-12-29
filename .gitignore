@@ -3,6 +3,7 @@
 __pycache__/
 
 .pdfs/
+.wrangler/
 edicoes/figueiredo/*/index.pdf
 edicoes/figueiredo-original/*/index.pdf
 node_modules/

@@ -42,7 +42,12 @@ const { edicao, livro } = Astro.params;
 const book = CANONICAL_BOOK_CATALOG.find(book => book.id === livro);
 const name = book?.tituloIndice || bookIndex.titulo;
 const title = `${bookIndex.titulo} — ${edition.edicao} | Bíblia Traduzida`;
-const description = `Capítulos de ${bookIndex.titulo} na tradução ${edition.edicao}. Bíblia Traduzida.`;
+const count = bookIndex.capitulos.length;
+const description = edition.idioma === 'en'
+  ? `${bookIndex.titulo} · ${edition.edicao}. Read ${count === 1 ? 'the chapter' : 'all ' + count + ' chapters'} and compare with the Latin Vulgate and the Portuguese editions.`
+  : edition.idioma === 'la'
+    ? `${bookIndex.titulo} · ${edition.edicao}. ${livro === 'salmos' ? 'Psalmi' : count === 1 ? 'Caput' : 'Capita'} 1${count > 1 ? '–' + count : ''}.`
+    : `${bookIndex.titulo} · ${edition.edicao}. Leia ${count === 1 ? 'o capítulo' : 'os ' + count + (livro === 'salmos' ? ' salmos' : ' capítulos')} com notas e fac-símiles e compare as quatro edições.`;
 const path = `/${edicao}/${livro}/`;
 const canonical = new URL(path, Astro.site).href;
 const directory = `edicoes${path}`;
@@ -108,7 +113,7 @@ const heading = single ? `${unit} único` : `${entries.length} ${unit.toLowerCas
             <li>
               {single
                 ? <a href={`${path}${n}/`}>Ler capítulo único</a>
-                : <a href={`${path}${n}/`} aria-label={`${unit} ${n}`}>{n}</a>}
+                : <a href={`${path}${n}/`} aria-label={`${name}, ${unit.toLowerCase()} ${n}`}>{n}</a>}
               {(summary || section?.title || section?.summary) && (
                 <div lang={edition.idioma}>
                   <span class:list={{ caps }} set:html={summary} />

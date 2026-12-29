@@ -1,0 +1,61 @@
+import assert from 'node:assert/strict';
+import { readFileSync } from 'node:fs';
+import test from 'node:test';
+import { buildArcade } from '../src/data/arcade.js';
+import { CANONICAL_BOOK_CATALOG } from '../src/data/catalog.js';
+import { campos } from '../src/vitrais/campos.js';
+import { cena, temCena } from '../src/vitrais/cenas.js';
+import { figuras } from '../src/vitrais/figuras.js';
+
+const testamentos = buildArcade(CANONICAL_BOOK_CATALOG);
+const janelas = testamentos.flatMap(t => t.panes);
+const livros = CANONICAL_BOOK_CATALOG.map(b => b.id);
+
+test('a Arcada traz cada livro uma vez, em ordem canônica', () => {
+  const colunas = testamentos.map(t => t.panes.flatMap(p => p.groups.flatMap(g => g.books)));
+  assert.deepEqual(testamentos.map(t => t.name), ['Antigo Testamento', 'Novo Testamento']);
+  assert.deepEqual(colunas.map(c => c.length), [46, 27]);
+  assert.deepEqual(colunas.flat().map(b => b.id), livros);
+  for (const { id, rows, groups } of janelas) {
+    const linhas = groups.flatMap(g => g.books).reduce((soma, b) => soma + b.lines, 0);
+    assert.equal(rows, linhas + 1.5 * (groups.length - 1), id);
+  }
+});
+
+test('Atos e Apocalipse têm rubrica própria na janela do grupo anterior', () => {
+  const divididas = janelas.filter(p => p.groups.length > 1);
+  assert.deepEqual(divididas.map(p => p.groups.map(g => [g.label, g.books.length])), [
+    [['Evangelhos', 4], ['Livro histórico', 1]],
+    [['Epístolas Católicas', 7], ['Livro profético', 1]],
+  ]);
+});
+
+test('toda janela tem um vitral e toda cena pertence a uma janela ou a um livro', () => {
+  const ids = janelas.map(p => p.id);
+  assert.equal(new Set(ids).size, 8);
+  for (const id of ids) assert.ok(temCena(id), 'Janela sem vitral: ' + id);
+  for (const id of Object.keys({ ...campos, ...figuras })) {
+    assert.ok(ids.includes(id) || livros.includes(id), 'Vitral sem uso: ' + id);
+    assert.ok(temCena(id), 'Figura sem cena: ' + id);
+  }
+});
+
+test('os vitrais têm medidas válidas, estilos existentes e recortes sem conflito', () => {
+  const css = readFileSync(new URL('../src/styles/vitrais.css', import.meta.url), 'utf8');
+  const estilos = new Set([...css.matchAll(/\.([a-z]+\d?)\b/g)].map(m => m[1]));
+  const recortes = new Set();
+  for (const id of [...janelas.map(p => p.id), ...livros].filter(temCena)) {
+    const svg = cena(id);
+    assert.doesNotMatch(svg, /NaN|undefined|null|Infinity/, id);
+    for (const [, classes] of svg.matchAll(/class="([^"]*)"/g)) {
+      for (const classe of classes.split(' ')) assert.ok(estilos.has(classe), id + ' usa um estilo ausente: ' + classe);
+    }
+    // Duas janelas ficam no documento ao mesmo tempo, então os nomes não podem se repetir.
+    const nomes = [...svg.matchAll(/\bid="([^"]+)"/g)].map(m => m[1]);
+    for (const nome of nomes) {
+      assert.ok(!recortes.has(nome), id + ' repete o recorte ' + nome);
+      recortes.add(nome);
+    }
+    for (const [, nome] of svg.matchAll(/url\(#([^)]+)\)/g)) assert.ok(nomes.includes(nome), id + ' sem o recorte ' + nome);
+  }
+});

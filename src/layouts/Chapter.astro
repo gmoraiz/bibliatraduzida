@@ -49,7 +49,7 @@ const pageDataJson = JSON.stringify({
   nextBookId,
 });
 ---
-<Base {title} {description} {canonical} lang={edition.idioma} {hreflang} {jsonLd} themeFab={false}>
+<Base {title} {description} {canonical} noindex={offline} lang={edition.idioma} {hreflang} {jsonLd} themeFab={false}>
 
 <div id="install-popup" class="install-popup" role="dialog" aria-live="polite" aria-label="Instalar aplicativo" hidden>
   <div class="install-popup-content">

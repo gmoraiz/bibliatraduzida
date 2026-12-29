@@ -2,6 +2,8 @@
 import { readFileSync } from 'fs';
 import Chapter from '../../../layouts/Chapter.astro';
 import { getEditionStartUrl } from '../../../utils/chapter.js';
+import { chaptersByBook } from '../../../utils/books.js';
+import { chapterMetadata } from '../../../utils/seo.js';
 
 export async function getStaticPaths() {
   const editions = JSON.parse(readFileSync('edicoes/index.json', 'utf-8'));
@@ -77,7 +79,7 @@ export async function getStaticPaths() {
 }
 
 const { bookIndex, edition, allEditions, bookFile } = Astro.props;
-const { edicao, livro, capitulo } = Astro.params;
+const { capitulo } = Astro.params;
 
 const bookDir = bookFile.replace('/index.json', '');
 let chapterData;
@@ -87,35 +89,10 @@ try {
   chapterData = { num: parseInt(capitulo), sumario: '', versiculos: [], notas: {} };
 }
 
-const title = `${bookIndex.titulo} — Capítulo ${capitulo} | Bíblia ${edition.edicao} | Bíblia Traduzida`;
-const summaryText = (chapterData.sumario || '').replace(/<\/?(?:em|strong|i|b)>/g, '');
-const description = summaryText.slice(0, 160) || `${bookIndex.titulo}, capítulo ${capitulo} — ${edition.edicao}.`;
-
-const canonical = `https://bibliatraduzida.com/${edicao}/${livro}/${capitulo}/`;
-
-
-const hreflang = allEditions
-  .filter(e => e.hasBook && e.id !== edition.id)
-  .map(e => ({ lang: e.idioma, href: `https://bibliatraduzida.com/${e.id}/${livro}/${capitulo}/` }));
-
-const jsonLd = {
-  '@context': 'https://schema.org',
-  '@type': 'Chapter',
-  'name': `${bookIndex.titulo} — Capítulo ${capitulo}`,
-  'description': description,
-  'inLanguage': edition.idioma,
-  'position': parseInt(capitulo),
-  'url': canonical,
-  'isPartOf': {
-    '@type': 'Book',
-    'name': bookIndex.titulo,
-    'inLanguage': edition.idioma,
-    ...(edition.id === 'figueiredo' ? {
-      'author': { '@type': 'Person', 'name': 'Pe. Antônio Pereira de Figueiredo' },
-      'description': 'Primeira tradução da Vulgata Clementina para o português',
-    } : {}),
-  },
-};
+const metadata = chapterMetadata({
+  site: Astro.site, book: bookIndex, edition, number: Number(capitulo),
+  chapter: chapterData, editions: allEditions, chaptersByBook,
+});
 
 ---
-<Chapter {...Astro.props} {bookDir} {chapterData} {title} {description} {canonical} {hreflang} {jsonLd} />
+<Chapter {...Astro.props} {bookDir} {chapterData} {...metadata} />

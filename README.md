@@ -40,7 +40,9 @@ A [Douay-Rheims de 1 Samuel](edicoes/douay-rheims/1-samuel/index.json) tem 31 ca
 
 ## Leitor local
 
-Com Node.js e npm instalados, execute `npm ci` e `npm run dev`. O comando `npm run build` gera o site estático em `dist/`. Os fac-símiles já publicados em `edicoes/` continuam nos endereços usados pelo leitor.
+Com Node.js 24 e npm instalados, execute `npm ci` e `npm run dev`. O comando `npm run build` gera o site estático em `dist/`, incluindo os PDFs por padrão. Execute `npm run verificar:site` para conferir o tamanho, os links e a [indexação dos capítulos](docs/indexacao.md).
+
+O [guia de publicação dos fac-símiles](docs/hospedagem-pdfs.md) explica a configuração da Cloudflare, o envio dos PDFs e a volta ao GitHub Pages. Os links do leitor e do Android permanecem iguais nas duas configurações.
 
 Para testar o PWA, execute `npm run build` e `npm run preview`. O [guia de leitura sem internet](docs/leitura-offline.md) explica como baixar as quatro edições e atualizar os livros no aparelho.
 

@@ -5,13 +5,15 @@ import ReaderTopbar from '../components/ReaderTopbar.astro';
 import EditionSheet from '../components/EditionSheet.astro';
 import BookPicker from '../components/BookPicker.astro';
 import Icon from '../components/ReaderIcon.astro';
+import { buildArcade } from '../data/arcade.js';
 import { CANONICAL_BOOK_CATALOG } from '../data/catalog.js';
 import { chaptersByBook } from '../utils/books.js';
+import '../styles/vitrais.css';
 
 const editions = JSON.parse(readFileSync('edicoes/index.json', 'utf-8'));
 
 const title = 'Bíblia Pe. Figueiredo — Tradução da Vulgata Clementina em Português';
-const description = 'Leia a Bíblia Sagrada na tradução do Pe. Antônio Pereira de Figueiredo (1750-1816), a primeira e mais fiel tradução da Vulgata Clementina para o português, com texto integral de todos os livros canônicos.';
+const description = 'Leia a Bíblia do Padre Figueiredo nas edições original e de 1950, com notas e fac-símiles. Compare os capítulos com a Vulgata Clementina e a Douay-Rheims.';
 
 const jsonLd = {
   '@context': 'https://schema.org',
@@ -31,15 +33,8 @@ const jsonLd = {
   },
 };
 
-const booksByTestament = new Map();
-for (const book of CANONICAL_BOOK_CATALOG) {
-  const t = book.testamento;
-  const g = book.grupo;
-  if (!booksByTestament.has(t)) booksByTestament.set(t, new Map());
-  const groups = booksByTestament.get(t);
-  if (!groups.has(g)) groups.set(g, []);
-  groups.get(g).push(book);
-}
+// No desktop cada janela reúne um ou dois grupos. Nas telas menores os grupos seguem em sequência.
+const testaments = buildArcade(CANONICAL_BOOK_CATALOG);
 
 // Dados do índice e do histórico de leitura
 const bookTitleMap = Object.fromEntries(CANONICAL_BOOK_CATALOG.map(b => [b.id, b.tituloIndice]));
@@ -51,13 +46,18 @@ const homeDataJson = JSON.stringify({ bookTitleMap, editionNameMap });
     <button class="home-editions" type="button" data-sheet="edition-sheet" aria-haspopup="dialog">
       <Icon name="library" />Edições
     </button>
+    <a class="icon-btn home-resume" href="/figueiredo/genesis/1/" data-resume>
+      <Icon name="book" size={26} /><span>Continue lendo</span>
+    </a>
     <a class="home-liturgy" href="/liturgia/"><Icon name="calendar" />Liturgia de hoje</a>
   </ReaderTopbar>
   <EditionSheet />
 <div id="home-page">
+  <svg class="home-masonry" aria-hidden="true"></svg>
   <header class="home-header">
     <h1>Bíblia Traduzida</h1>
     <p>Tradução do Padre Antônio Pereira de Figueiredo</p>
+    <div class="home-last" aria-hidden="true"><strong></strong><span></span></div>
   </header>
 
   <main>
@@ -67,23 +67,31 @@ const homeDataJson = JSON.stringify({ bookTitleMap, editionNameMap });
     </section>
     <section class="home-books">
       <div class="testament-tabs segmented-nav" role="tablist" aria-label="Testamentos" hidden>
-        {Array.from(booksByTestament.keys()).map((name, i) => (
+        {testaments.map(({ name }, i) => (
           <button type="button" role="tab" id={`tab-${i}`} aria-controls={`testament-${i}`}>{name}</button>
         ))}
       </div>
-      {Array.from(booksByTestament.entries()).map(([testamento, groups], i) => (
-        <div class="home-testament" id={`testament-${i}`}>
-          <h2>{testamento}</h2>
-          {Array.from(groups.entries()).map(([grupo, books]) => (
-            <div class="home-group">
-              <h3>{grupo}</h3>
-              <ul class="home-book-list">
-                {books.map(book => (
-                  <li class:list={{ 'long-title': book.tituloIndice.length > 13 }}>
-                    <a href={`/figueiredo/${book.id}/1/`} data-book-id={book.id}>{book.tituloIndice}</a>
-                  </li>
-                ))}
-              </ul>
+      {testaments.map(({ name, panes }, i) => (
+        <div class="home-testament" id={`testament-${i}`} style={{ '--panes': panes.length }}>
+          <h2>{name}</h2>
+          {panes.map(({ id, groups, rows, width, wide }) => (
+            <div class="home-window" data-window={id} style={{ '--rows': rows, '--width': width, '--wide': wide }}>
+              <svg class="home-arch" aria-hidden="true"></svg>
+              <div class="home-glass" aria-hidden="true"></div>
+              {groups.map(({ name, label, books }) => (
+                <div class="home-group">
+                  <h3>
+                    {label === name ? name : <><span class="list-label">{name}</span><span class="pane-label">{label}</span></>}
+                  </h3>
+                  <ul class="home-book-list">
+                    {books.map(book => (
+                      <li class:list={{ 'two-lines': book.lines > 1, tight: book.lines === 1 && book.name.length > 16 }}>
+                        <a href={`/figueiredo/${book.id}/1/`} data-book-id={book.id}>{book.name}</a>
+                      </li>
+                    ))}
+                  </ul>
+                </div>
+              ))}
             </div>
           ))}
         </div>
@@ -91,6 +99,73 @@ const homeDataJson = JSON.stringify({ bookTitleMap, editionNameMap });
     </section>
   </main>
 </div>
+<script is:inline>
+  // Pedras da Arcada, traçadas nas medidas reais da janela para não se deformarem.
+  (() => {
+    const page = document.getElementById('home-page');
+    const masonry = page.querySelector('.home-masonry');
+    const panes = [...page.querySelectorAll('.home-window')];
+    const desktop = matchMedia('(min-width: 64em)');
+
+    const path = (d, kind = '', more = '') => `<path class="${kind}" d="${d}" ${more}/>`;
+    const strip = (kind, d, width, stones) => path(d, kind, `stroke-width="${width}" pathLength="${stones}"`);
+    const arch = (r, rise, inset) => {
+      const [rx, ry] = [r - 1 - inset, rise - inset];
+      return `M${r - rx} ${rise}A${rx} ${ry} 0 0 1 ${r + rx} ${rise}`;
+    };
+    const column = (x, y, h) => `<g transform="translate(${x} ${y})">` +
+      path(`M-3.5 14V${h - 9}H3.5V14Z`) + path('M-8 0H8V3H-8Z') + path('M-7 3C-7 8 -4 9 -4 14H4C4 9 7 8 7 3Z') +
+      path('M0 14V6M-2.2 14C-2.2 9 -4.4 8.6 -4.6 5.4M2.2 14C2.2 9 4.4 8.6 4.6 5.4', 'line') +
+      path(`M-5 ${h - 9}H5V${h - 6}H-5Z`) + path(`M-7 ${h - 6}H7V${h}H-7Z`) + '</g>';
+    const flower = (x, y, r) => {
+      const petal = `a${r * .3} ${r * .3} 0 1 1 `;
+      const step = r * .56;
+      return path(`M${x - r} ${y}a${r} ${r} 0 1 1 ${2 * r} 0a${r} ${r} 0 1 1 ${-2 * r} 0Z`) +
+        path(`M${x - step / 2} ${y - step / 2}${petal}${step} 0${petal}0 ${step}${petal}${-step} 0${petal}0 ${-step}Z`);
+    };
+
+    function draw() {
+      if (!desktop.matches) return;
+      const area = masonry.getBoundingClientRect();
+      const boxes = panes.map(pane => pane.getBoundingClientRect());
+      const rise = panes[0].querySelector('.home-arch').getBoundingClientRect().height;
+      const spring = boxes[0].top - area.top + rise;
+      const floor = boxes[0].bottom - area.top;
+      const { width, height } = area;
+
+      // Arco maior e pilastras, com a parede entre ele e os menores.
+      const rx = width * .45;
+      const vault = i => `${i} ${spring}A${rx - i} ${spring - i} 0 0 1 ${rx} ${i}H${width - rx}` +
+        `A${rx - i} ${spring - i} 0 0 1 ${width - i} ${spring}`;
+      let art = path(`M${vault(0)}Z`, 'wall') + path(`M5.5 ${floor}L${vault(5.5)}V${floor}`, 'band', 'stroke-width="11"') +
+        strip('joints', `M${vault(5.5)}`, 11, 45);
+      for (const i of [.5, 11]) art += path(`M${i} ${floor}L${vault(i)}V${floor}`, 'line');
+      for (let i = 1; i < 9; i++) {
+        const y = spring + (floor - spring) * i / 9;
+        art += path(`M.5 ${y}H11M${width - 11} ${y}H${width - .5}`, 'line');
+      }
+
+      boxes.forEach((box, i) => {
+        const before = boxes[i - 1];
+        const joined = before && box.left - before.right < 2;
+        if (!joined) art += column(box.left - area.left, spring, floor - spring);
+        art += column(box.right - area.left, spring, floor - spring);
+        if (before) {
+          const x = (before.right + box.left) / 2 - area.left;
+          art += joined ? flower(x, spring - rise * .66, 10) : flower(x, spring - rise * .56, 13);
+        }
+        // Arco menor, de treze pedras. As ímpares acendem com a janela.
+        const r = box.width / 2;
+        const thick = Math.max(6, r * .11);
+        const middle = arch(r, rise, thick / 2);
+        panes[i].querySelector('.home-arch').innerHTML = path(arch(r, rise, 0) + 'Z') +
+          strip('lights', middle, thick, 13) + strip('joints', middle, thick, 13) + path(arch(r, rise, thick) + 'Z');
+      });
+      masonry.innerHTML = art + path(`M-4 ${floor}H${width + 4}v5H-4Z`) + path(`M-9 ${floor + 5}H${width + 9}V${height + 4}H-9Z`);
+    }
+    new ResizeObserver(draw).observe(page);
+  })();
+</script>
 <BookPicker home chapters={chaptersByBook('figueiredo')} />
 <script id="home-data" type="application/json" set:html={homeDataJson}></script>
 <script>
@@ -126,10 +201,30 @@ const homeDataJson = JSON.stringify({ bookTitleMap, editionNameMap });
         link.append(edition);
         return link;
       }));
+      // O botão do desktop diz o que o próprio endereço de retomada vai abrir.
+      const [, lastEdition, lastBook, lastChapter] = resumeHref().split('/');
+      const label = entries.length ? 'Continue lendo' : 'Comece a ler';
+      const reading = bookTitleMap[lastBook] + ' ' + lastChapter;
+      const editionName = editionNameMap[lastEdition];
+      const resume = document.querySelector<HTMLElement>('.home-resume')!;
+      resume.dataset.lastBook = lastBook;
+      resume.setAttribute('aria-label', `${label}: ${reading}, ${editionName}`);
+      resume.querySelector('span')!.textContent = label;
+      const preview = document.querySelector('.home-last')!;
+      preview.querySelector('strong')!.textContent = reading;
+      preview.querySelector('span')!.textContent = (entries.length ? 'Última leitura' : 'Comece pelo início') + ' · ' + editionName;
     }
     refresh();
     window.addEventListener('pageshow', refresh);
     window.addEventListener('storage', refresh);
+
+    // Os vitrais são só do desktop. Telas menores não os carregam.
+    const desktop = window.matchMedia('(min-width: 64em)');
+    function openArcade() {
+      if (desktop.matches && CSS.supports('color', 'color-mix(in srgb, red, blue)')) import('../scripts/arcade.js');
+    }
+    openArcade();
+    desktop.addEventListener('change', openArcade);
   }
 </script>
 
@@ -150,6 +245,8 @@ const homeDataJson = JSON.stringify({ bookTitleMap, editionNameMap });
   .home-editions { margin-right: auto; }
   .home-liturgy { margin-inline: 12px; }
   .home-liturgy:hover, .home-editions:hover { text-decoration: underline; }
+  .home-resume.icon-btn, .home-masonry, .home-last, .home-arch, .home-glass, .pane-label { display: none; }
+  .home-window { display: contents; }
   .home-header { text-align: center; margin: 0 auto 24px; color: var(--accent); }
   .home-header h1 { font: 600 clamp(1.75rem, 4vw, 2.25rem)/1.4 var(--font-text); }
   .home-header p { color: var(--ink-soft); margin: 6px auto 0; font: italic 1rem/1.56 var(--font-text); text-wrap: balance; }
@@ -201,48 +298,184 @@ const homeDataJson = JSON.stringify({ bookTitleMap, editionNameMap });
   }
   #continue-cards :global(a:hover) { border-color: var(--accent); }
   #continue-cards :global(small) { display: block; font-weight: 400; color: var(--muted); }
+  /* ── Arcada ──
+     No desktop cada grupo ocupa uma janela, como nas tábuas de cânones dos códices.
+     As medidas acompanham a tela, para os 73 livros caberem sem rolagem. Os mínimos em rem
+     prevalecem com a letra ampliada ou em janelas muito baixas, e então a página rola. */
   @media (min-width: 64em) {
-    #home-page { padding-bottom: 10px; }
-    .home-header, #continue-reading { margin-bottom: clamp(8px, 5vh - 28px, 20px); }
-    .home-header p { margin-top: 0; }
-    #continue-cards :global(a) { padding-block: 4px; }
-    .home-books {
+    .home-editions, .home-liturgy { padding-inline: 12px; border-radius: 8px; }
+    .home-editions { margin-left: -12px; }
+    .home-liturgy { margin-inline: 0; }
+    .home-editions:hover, .home-liturgy:hover { background: var(--accent-soft); text-decoration: none; }
+    .home-resume.icon-btn { display: inline-flex; }
+    #continue-reading, .list-label { display: none; }
+    .pane-label { display: inline; }
+
+    #home-page {
+      --edge: clamp(12px, 1.7vw, 24px);
+      --gap: clamp(14px, 1.8vw, 26px);
+      --pane: calc((min(100vw, var(--app-width)) - 40px - 2 * var(--edge) - var(--gap)) / 8);
+      --rise: min(var(--pane) / 2, max(10.2svh, 3.9rem));
+      --row: clamp(1.125rem, 3.4svh, 2.125rem);
+      --pad: clamp(4px, 1.1svh, 10px);
+      position: relative;
       display: grid;
-      grid-template-columns: 3fr 2fr;
-      gap: clamp(24px, 3vw, 48px);
+      grid-template: clamp(5.25rem, 14svh, 7.625rem) auto / 100%;
+      align-content: center;
+      min-height: calc(100svh - max(64px, 3.625rem));
+      padding-block: 0 4px;
     }
-    .home-testament { min-width: 0; --columns: 6; }
-    .home-testament + .home-testament { --columns: 4; }
-    .home-testament h2 {
-      padding: .5rem;
-      border-radius: 10px;
-      background: var(--accent-soft);
+
+    /* Pedra */
+    .home-masonry, .home-arch { display: block; position: absolute; width: 100%; overflow: visible; }
+    .home-masonry { grid-area: 1 / 1 / 3 / 2; height: 100%; }
+    .home-arch { height: var(--rise); }
+    :is(.home-masonry, .home-arch) :global(path) { fill: var(--paper); stroke: var(--rule-strong); }
+    :is(.home-masonry, .home-arch) :global(:is(.line, .band, .joints, .lights)) { fill: none; }
+    .home-masonry :global(.wall) { fill: var(--accent-soft); stroke: none; }
+    .home-masonry :global(.band) { stroke: var(--paper); }
+    .home-masonry :global(.joints) { stroke-dasharray: .035 .965; }
+    .home-arch :global(.joints) { stroke-dasharray: .065 .935; }
+    .home-arch :global(.lights) { stroke: var(--accent); stroke-dasharray: 1; opacity: var(--luz); }
+
+    /* Título. A última leitura aparece no lugar dele ao apontar “Continue lendo”. */
+    .home-header, .home-last {
+      display: flex;
+      flex-direction: column-reverse;
+      justify-content: center;
+      padding-top: clamp(12px, 2.4svh, 20px);
+    }
+    .home-header { position: relative; margin: 0; }
+    .home-last { position: absolute; inset: 0; }
+    .home-header :is(h1, strong) { color: var(--ink); font: 600 clamp(1.6rem, 4.4svh, 2.25rem)/1.25 var(--font-text); }
+    .home-header :is(p, span) {
+      margin: 0;
       color: var(--accent);
-      font: 600 1rem/1.4 var(--font-text);
+      font: 600 clamp(.7rem, 1.02vw, .8125rem)/1.615 var(--font-text);
+      letter-spacing: .11em;
+      text-transform: uppercase;
+    }
+    .home-header > * { transition: opacity .2s; }
+    .home-last, .previewing > * { opacity: 0; }
+    .previewing > .home-last { opacity: 1; }
+
+    /* Janelas */
+    .home-books {
+      position: relative;
+      display: flex;
+      gap: var(--gap);
+      padding-inline: var(--edge);
+      font-size: min((var(--pane) - 17px) / 7.1, max(2.12svh, .9375rem));
       text-align: center;
     }
-    .home-group { margin-top: clamp(6px, 6vh - 36px, 20px); }
-    .home-group h3 { margin-bottom: 0; }
-    #continue-reading h2 { margin-bottom: 2px; }
-    .home-book-list {
-      grid-template-columns: repeat(var(--columns), 1fr);
-      column-gap: .5rem;
+    .home-testament {
+      display: grid;
+      grid-template: 1fr calc(1.5625rem + clamp(7px, 1.4svh, 13px)) / repeat(var(--panes), minmax(0, 1fr));
+      flex: var(--panes) 1 0;
     }
+    .home-testament h2 {
+      grid-area: 2 / 1 / 3 / -1;
+      align-self: end;
+      color: var(--muted);
+      font: italic 1rem/1.5 var(--font-text);
+    }
+    .home-window {
+      --luz: 0%;
+      --names: calc(var(--rows) * var(--row) + var(--pad));
+      display: block;
+      position: relative;
+      padding-bottom: var(--pad);
+      transition: --luz .5s ease;
+    }
+    .home-window.lit { --luz: 100%; }
+    .home-group { position: relative; margin: 0; }
+    .home-group h3 {
+      justify-content: center;
+      align-items: flex-end;
+      height: var(--rise);
+      margin-bottom: var(--pad);
+      padding: 0 12% calc(var(--rise) * .32 - .75rem);
+      font: 600 clamp(.6875rem, .86vw, .75rem)/1.35 var(--font-text);
+      letter-spacing: clamp(.036em, .17vw - 1.3px, .083em);
+    }
+    .home-group h3::after { content: none; }
+    /* Atos e Apocalipse ficam abaixo de uma travessa, com a rubrica que diz o que são. */
+    .home-group + .home-group h3 {
+      height: calc(1.5 * var(--row));
+      margin: 0;
+      padding: 0 0 1px;
+      font-size: min(.6875rem, (var(--pane) - 12px) / 10);
+      letter-spacing: .035em;
+      white-space: nowrap;
+    }
+    .home-group + .home-group h3::before {
+      content: '';
+      position: absolute;
+      inset: calc(.26 * var(--row)) 3.5px auto;
+      height: 5px;
+      border-block: 1px solid var(--rule-strong);
+      background: var(--paper);
+    }
+
+    /* Nomes, com um halo de papel que os separa do vidro */
+    .home-book-list { display: block; }
+    .home-book-list li { height: var(--row); }
+    .home-book-list .two-lines { height: calc(2 * var(--row)); }
     .home-book-list a {
-      font-size: 1rem;
-      overflow-wrap: normal;
-      min-height: clamp(26px, 6vh - 14px, 48px);
+      justify-content: center;
+      height: 100%;
+      min-height: 0;
+      font-size: inherit;
+      line-height: 1.2;
+      white-space: nowrap;
+      text-shadow: 0 0 2px var(--paper), 0 0 3px var(--paper), 0 0 5px var(--paper);
     }
-    .home-book-list .long-title { grid-column: span 2; }
-    .home-book-list li:only-child { grid-column: 1 / -1; }
+    .home-book-list .two-lines a { padding-inline: 14%; white-space: normal; }
+    .home-book-list .tight a { font-size: .92em; letter-spacing: -.02em; }
+    .home-book-list a:is(:hover, .marked) { color: var(--accent); text-decoration: none; }
+    .home-book-list a:focus-visible { outline: 2px solid var(--accent); outline-offset: -3px; }
+    /* O vermelho precisa de mais claridade em volta que o preto. */
+    .home-book-list a:is(:hover, .marked), .home-group + .home-group h3 {
+      text-shadow: 0 0 2px var(--paper), 0 0 2px var(--paper), 0 0 3px var(--paper), 0 0 3px var(--paper),
+        0 0 4px var(--paper), 0 0 4px var(--paper), 0 0 6px var(--paper), 0 0 6px var(--paper),
+        0 0 9px var(--paper), 0 0 9px var(--paper);
+    }
+
+    /* Vidro */
+    .home-glass {
+      display: block;
+      position: absolute;
+      inset: var(--rise) 0 0;
+      overflow: hidden;
+      isolation: isolate;
+      pointer-events: none;
+      border-top: 1px solid var(--rule-strong);
+    }
+    /* O véu clareia o vidro atrás dos nomes. Some onde eles terminam, embaixo e dos lados,
+       e só alarga na altura de --wide, onde os nomes vão de borda a borda. */
+    .home-glass::after {
+      --below: linear-gradient(#000 calc(var(--names) - .2 * var(--row)), transparent calc(var(--names) + 1.3 * var(--row)));
+      --half: calc(var(--width) / 2);
+      --column: linear-gradient(90deg, transparent calc(45% - var(--half)), #000 calc(50% - var(--half)),
+        #000 calc(50% + var(--half)), transparent calc(55% + var(--half)));
+      --line: calc(var(--wide, -9) * var(--row) + var(--pad));
+      --band: linear-gradient(transparent calc(var(--line) - 1.7 * var(--row)), #000 calc(var(--line) - .9 * var(--row)),
+        #000 calc(var(--line) + .9 * var(--row)), transparent calc(var(--line) + 1.7 * var(--row)));
+      content: '';
+      position: absolute;
+      inset: 0;
+      z-index: 1;
+      opacity: .74;
+      background: var(--paper);
+      mask: var(--below), var(--band), var(--column);
+      mask-composite: intersect, add;
+    }
   }
-  @media (min-width: 64em) and (max-width: 75em) {
-    .home-testament { --columns: 5; }
-    .home-testament + .home-testament { --columns: 3; }
-    .home-book-list a { min-height: clamp(24px, 5vh - 12px, 44px); }
+  @media (min-width: 64em) and (prefers-reduced-motion: reduce) {
+    .home-window, .home-header > * { transition: none; }
   }
-  @media (min-width: 64em) and (max-height: 50em) {
-    .home-header { margin-top: -42px; width: fit-content; max-width: 50%; position: relative; z-index: 41; }
+  @media (min-width: 64em) and (forced-colors: active) {
+    .home-masonry, .home-arch, .home-glass { display: none; }
   }
   @media (max-width: 600px) {
     #home-page { padding-inline: 16px; }
