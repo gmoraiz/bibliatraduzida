@@ -413,24 +413,13 @@ body:has(dialog[open]) { overflow: hidden; }
 }
 #compare-done:focus-visible { outline-color: var(--paper); outline-offset: -5px; }
 .compare-options input { width: 20px; height: 20px; accent-color: var(--accent); flex: none; }
-.book-back, #book-chapters nav > * {
-  min-height: 48px;
-  padding: 6px 12px;
-  font: 600 .875rem/1.45 var(--font-text);
-  color: var(--accent);
-  background: none;
-  border: 0;
-  text-decoration: none;
-}
-#book-chapters nav { display: flex; align-items: center; justify-content: space-evenly; }
-#book-index-link { display: inline-flex; align-items: center; }
 .book-chapter-grid {
   display: grid;
   grid-template-columns: repeat(auto-fill, minmax(max(48px, 3rem), 1fr));
   gap: 6px;
-  padding: 8px 16px 16px;
+  padding: 16px;
 }
-.book-chapter-grid a {
+.book-chapter-grid > :not([hidden]) {
   display: grid;
   place-items: center;
   border-radius: 10px;
@@ -438,6 +427,19 @@ body:has(dialog[open]) { overflow: hidden; }
   background: var(--paper);
   color: var(--ink-soft);
   text-decoration: none;
+}
+/* As células com palavras ocupam duas colunas. */
+.book-chapter-grid > :is(.grid-label, .grid-named) { grid-column: span 2; }
+.book-chapter-grid > .grid-label {
+  padding: 6px 0;
+  border: 0;
+  font: inherit;
+  text-align: center;
+  white-space: nowrap;
+  cursor: pointer;
+}
+@media (min-width: 13rem) {
+  .book-chapter-grid > .book-back { grid-column: span 3; }
 }
 #book-list-content { container-type: inline-size; }
 #book-list-content .segmented-nav { margin: 10px 12px; }

@@ -183,7 +183,7 @@ class NavigationUiTest {
         tap("open-chapters")
         compose.onNodeWithTag("chapter-118").assertIsSelected().assertIsDisplayed()
         capture("grade-salmos")
-        tap("picker-books")
+        choose("chapter-grid", "picker-books")
         tap("testament-new")
         choose("book-list", "book-judas")
         waitFor("Capítulo 1")

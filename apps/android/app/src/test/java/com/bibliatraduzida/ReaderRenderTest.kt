@@ -23,6 +23,7 @@ import androidx.compose.ui.test.assertIsSelected
 import androidx.compose.ui.test.click
 import androidx.compose.ui.test.getUnclippedBoundsInRoot
 import androidx.compose.ui.test.hasTestTag
+import androidx.compose.ui.test.hasText
 import androidx.compose.ui.test.isDisplayed
 import androidx.compose.ui.test.junit4.createAndroidComposeRule
 import androidx.compose.ui.test.onAllNodesWithTag
@@ -679,8 +680,46 @@ class ReaderRenderTest {
         compose.onNodeWithText("Capítulo 1").assertIsNotDisplayed()
         capture("390-retorno")
         compose.onNodeWithTag("open-chapters").performClick()
-        compose.onNodeWithTag("picker-books").performClick()
+        choose("chapter-grid", "picker-books")
         compose.onNodeWithTag("book-list").assertIsDisplayed()
+    }
+
+    @Test
+    fun chapterGridStartsWithShortcutsAndEndsWithBooks() {
+        fun left(tag: String) = compose.onNodeWithTag(tag).getUnclippedBoundsInRoot().left
+        fun top(tag: String) = compose.onNodeWithTag(tag).getUnclippedBoundsInRoot().top
+        compose.onNodeWithTag("open-chapters").performClick()
+        waitForTag("chapter-grid")
+        compose.onNodeWithText("Índice").assertIsDisplayed()
+        compose.onNodeWithText("Introdução").assertIsDisplayed()
+        assertTrue(left("picker-index") < left("picker-intro") && left("picker-intro") < left("chapter-1"))
+        assertEquals(top("picker-index"), top("chapter-1"))
+        compose.onNodeWithTag("chapter-1").assertIsSelected()
+        compose.onNode(hasTestTag("chapter-1") and hasText("1")).assertIsDisplayed()
+        capture("390-grade")
+        choose("chapter-grid", "picker-books")
+        compose.onNodeWithTag("book-list").assertIsDisplayed()
+        choose("book-list", "book-salmos")
+        waitForTag("chapter-grid")
+        compose.onNode(hasTestTag("chapter-1") and hasText("Salmo 1")).assertIsDisplayed()
+        capture("390-grade-outro-livro")
+        compose.onNodeWithTag("chapter-grid").performScrollToNode(hasTestTag("picker-books"))
+        compose.onNodeWithText("Outros livros").assertIsDisplayed()
+        capture("390-grade-fim")
+    }
+
+    @Test
+    @Config(qualifiers = "w320dp-h640dp-port-mdpi")
+    fun chapterGridWithLargeText() {
+        toggleTheme(dark = true)
+        RuntimeEnvironment.setFontScale(2f)
+        compose.activityRule.scenario.recreate()
+        waitForChapter()
+        compose.onNodeWithTag("open-chapters").performClick()
+        waitForTag("chapter-grid")
+        capture("320-grade-ampliada")
+        compose.onNodeWithTag("chapter-grid").performScrollToNode(hasTestTag("picker-books"))
+        capture("320-grade-ampliada-fim")
     }
 
     @Test

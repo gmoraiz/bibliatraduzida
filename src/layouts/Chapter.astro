@@ -7,7 +7,7 @@ import ReaderTopbar from '../components/ReaderTopbar.astro';
 import Breadcrumbs from '../components/Breadcrumbs.astro';
 import { getChapterAssets, renderChapterHtml, renderChapterSummary, renderChapterTitleNote } from '../utils/render.js';
 import { CANONICAL_BOOK_CATALOG } from '../data/catalog.js';
-import { chaptersByBook } from '../utils/books.js';
+import { booksWithIntroduction, chaptersByBook } from '../utils/books.js';
 
 const { offline = false, bookIndex, edition, allEditions, bookDir, chapterData,
   prevBookId, nextBookId, prevCap, nextCap, title, description, canonical, hreflang, jsonLd } = Astro.props;
@@ -209,7 +209,7 @@ const pageDataJson = JSON.stringify({
   </p>
 </div>
 
-<BookPicker {chapters} />
+<BookPicker {chapters} introductions={offline ? [] : booksWithIntroduction(edition.id)} />
 
 <aside id="lit-invitation" lang="pt-BR" hidden>
   <svg class="lit-progress" width="100%" height="100%" aria-hidden="true">

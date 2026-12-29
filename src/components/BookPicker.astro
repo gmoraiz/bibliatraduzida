@@ -1,7 +1,7 @@
 ---
 import ReaderSheet from './ReaderSheet.astro';
 import { CANONICAL_BOOK_CATALOG } from '../data/catalog.js';
-const { chapters, home = false } = Astro.props;
+const { chapters, introductions = [], home = false } = Astro.props;
 const { edicao, livro, capitulo } = Astro.params;
 // O início já aponta para o primeiro capítulo. Incluir a grade real nessa
 // página liga cada livro aos capítulos internos sem repetir a grade em todos.
@@ -15,7 +15,6 @@ if (!home) for (const book of CANONICAL_BOOK_CATALOG) {
 }
 ---
 <ReaderSheet id="book-selector" title="Escolher livro">
-  {!home && <button slot="header" class="book-back" type="button" hidden>Livros</button>}
   {!home && <div id="book-list-content">
     <div class="segmented-nav" role="tablist" aria-label="Testamentos">
       {Array.from(groups.keys()).map((name, i) => (
@@ -41,15 +40,14 @@ if (!home) for (const book of CANONICAL_BOOK_CATALOG) {
     ))}
   </div>}
   <div id="book-chapters" hidden>
-    <nav aria-label="Sobre o livro">
-      <a id="book-index-link" href={livro ? `/${edicao}/${livro}/` : undefined}>Índice do livro</a>
-      <button class="intro-link" type="button" hidden>Introdução</button>
-    </nav>
-    <div class="chapter-links book-chapter-grid" id="book-chapter-grid">
+    <div class="chapter-links book-chapter-grid" id="book-chapter-grid" data-introductions={introductions.join(' ')}>
+      <a id="book-index-link" class="grid-label" href={livro ? `/${edicao}/${livro}/` : undefined} aria-label="Índice do livro">Índice</a>
+      <a id="book-intro-link" class="grid-label" href={livro ? `/${edicao}/${livro}/#introducao` : undefined} hidden>Introdução</a>
       {initialGrid.map(n => (
-        <a href={`/${edicao}/${livro}/${n}/`} class:list={{ current: n === Number(capitulo) }}
+        <a data-chapter href={`/${edicao}/${livro}/${n}/`} class:list={{ current: n === Number(capitulo) }}
           aria-current={n === Number(capitulo) ? 'page' : undefined}>{n}</a>
       ))}
+      {!home && <button class="book-back grid-label" type="button">Outros livros</button>}
     </div>
   </div>
 </ReaderSheet>

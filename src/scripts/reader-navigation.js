@@ -171,12 +171,14 @@ export function initBookPicker(page) {
   const grid = document.getElementById('book-chapter-grid');
   const heading = document.getElementById('book-selector-title');
   const back = sheet.querySelector('.book-back');
-  const intro = sheet.querySelector('.intro-link');
+  const indexLink = document.getElementById('book-index-link');
+  const intro = document.getElementById('book-intro-link');
+  const introductions = grid.dataset.introductions.split(' ');
   const tabs = [...sheet.querySelectorAll('[role=tab]')];
   const current = sheet.querySelector('.current-book');
   // A primeira página do livro já entrega os links no HTML. Reutilize-os na
   // abertura do seletor, inclusive depois de consultar outro livro.
-  const initialLinks = [...grid.children];
+  const initialLinks = [...grid.querySelectorAll('[data-chapter]')];
   let fromList, lastBook, listScroll;
 
   function select(tab) {
@@ -202,7 +204,6 @@ export function initBookPicker(page) {
     const returning = sheet.open && fromList;
     list.hidden = false;
     numbers.hidden = true;
-    back.hidden = true;
     heading.textContent = 'Escolher livro';
     if (!sheet.open) sheet.showModal();
     if (returning) {
@@ -229,23 +230,37 @@ export function initBookPicker(page) {
     lastBook = link;
     listScroll = sheet.scrollTop;
     if (list) list.hidden = true;
-    if (back) back.hidden = false;
     numbers.hidden = false;
     heading.textContent = (link.querySelector('span') || link).textContent.trim();
-    document.getElementById('book-index-link').href = base;
-    intro.hidden = !active || !document.getElementById('intro-content')?.textContent.trim();
-    grid.replaceChildren(...nums.map((n, i) => {
+    indexLink.href = base;
+    // A introdução do livro aberto já está na página. As demais abrem no índice do livro.
+    const introHere = active && Boolean(document.getElementById('intro-content')?.textContent.trim());
+    intro.hidden = !introHere && !introductions.includes(bookId);
+    intro.href = base + '#introducao';
+    intro.onclick = event => {
+      if (!introHere || event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
+      event.preventDefault();
+      sheet.close();
+      window.openIntro();
+    };
+    // Com o livro em leitura, os números bastam. Nos demais, o primeiro indica que são capítulos.
+    const unit = bookId === 'salmos' ? 'Salmo ' : 'Capítulo ';
+    const links = nums.map((n, i) => {
       const a = (active && initialLinks[i]) || document.createElement('a');
       a.href = base + n + '/' + target.search;
-      a.textContent = String(n);
+      a.dataset.chapter = '';
+      const named = !active && i === 0;
+      a.textContent = named ? unit + n : String(n);
+      if (named) a.className = 'grid-named';
       if (active && n === page.chapter) {
         a.className = 'current';
         a.setAttribute('aria-current', 'page');
       }
       return a;
-    }));
+    });
+    grid.replaceChildren(indexLink, intro, ...links, ...(back ? [back] : []));
     if (!sheet.open) sheet.showModal();
-    const selected = grid.querySelector('.current') || grid.firstElementChild;
+    const selected = grid.querySelector('.current') || links[0];
     selected.focus({ preventScroll: true });
     sheet.scrollTop = Math.max(0, selected.offsetTop - sheet.clientHeight / 2);
     return true;
@@ -263,7 +278,6 @@ export function initBookPicker(page) {
         showBooks();
       }
     });
-    intro.onclick = () => { sheet.close(); window.openIntro(); };
   }
   document.addEventListener('click', event => {
     const link = event.target.closest('a[data-book-id]');

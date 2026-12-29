@@ -16,6 +16,8 @@ import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.lazy.LazyColumn
 import androidx.compose.foundation.lazy.LazyListState
 import androidx.compose.foundation.lazy.grid.GridCells
+import androidx.compose.foundation.lazy.grid.GridItemSpan
+import androidx.compose.foundation.lazy.grid.LazyGridItemSpanScope
 import androidx.compose.foundation.lazy.grid.LazyVerticalGrid
 import androidx.compose.foundation.lazy.grid.items
 import androidx.compose.foundation.lazy.grid.rememberLazyGridState
@@ -124,11 +126,6 @@ internal fun PickerSheet(
                 verticalAlignment = Alignment.CenterVertically,
             ) {
                 Text(title, Modifier.weight(1f).semantics { heading() }, style = MaterialTheme.typography.titleMedium)
-                if (gridBook != null) {
-                    TextButton(onClick = { gridId = null }, modifier = Modifier.testTag("picker-books").heightIn(min = 48.dp)) {
-                        Text(stringResource(R.string.picker_all_books), style = MaterialTheme.typography.labelLarge)
-                    }
-                }
                 IconButton(onClick = close, modifier = Modifier.testTag("picker-close")) {
                     Icon(painterResource(R.drawable.ic_close), stringResource(R.string.picker_close))
                 }
@@ -160,24 +157,7 @@ internal fun PickerSheet(
                         }
                     }
                 } else {
-                    val fullLabel = stringResource(R.string.book_index)
-                    val compact = gridBook.hasIntroduction &&
-                        window.width < with(LocalDensity.current) { 14.sp.toDp() * 13.5f + 52.dp }
-                    Row(Modifier.fillMaxWidth().focusGroup(), horizontalArrangement = Arrangement.SpaceEvenly,
-                        verticalAlignment = Alignment.CenterVertically) {
-                        TextButton({ onIndex(gridBook, false) }, Modifier.testTag("picker-index")
-                            .heightIn(min = 48.dp).semantics { contentDescription = fullLabel }) {
-                            Text(if (compact) stringResource(R.string.picker_index) else fullLabel,
-                                textAlign = TextAlign.Center, style = MaterialTheme.typography.labelLarge)
-                        }
-                        if (gridBook.hasIntroduction) {
-                            TextButton({ onIndex(gridBook, true) }, Modifier.testTag("picker-intro").heightIn(min = 48.dp)) {
-                                Text(stringResource(R.string.introduction), textAlign = TextAlign.Center,
-                                    style = MaterialTheme.typography.labelLarge)
-                            }
-                        }
-                    }
-                    ChapterGrid(gridBook, current) { number ->
+                    ChapterGrid(gridBook, current, openIndex = { onIndex(gridBook, it) }, openBooks = { gridId = null }) { number ->
                         onChoose(Location(edition.id, gridBook.id, number))
                     }
                 }
@@ -288,10 +268,18 @@ private fun BookList(groups: Map<String, List<Book>>, state: LazyListState, curr
 internal fun chapterCellSize() = maxOf(48.dp, with(LocalDensity.current) { 16.sp.toDp() * 2.25f } + 12.dp)
 
 @Composable
-private fun ChapterGrid(book: Book, current: Location, choose: (Int) -> Unit) {
+private fun ChapterGrid(
+    book: Book,
+    current: Location,
+    openIndex: (Boolean) -> Unit,
+    openBooks: () -> Unit,
+    choose: (Int) -> Unit,
+) {
     val active = current.number.takeIf { book.id == current.bookId }
     val position = active?.let { book.chapters.indexOf(it) } ?: 0
-    val state = rememberLazyGridState(initialFirstVisibleItemIndex = position.coerceAtLeast(0))
+    // Os atalhos vêm antes dos capítulos. No primeiro, a grade abre com eles à vista.
+    val shortcuts = if (book.hasIntroduction) 2 else 1
+    val state = rememberLazyGridState(initialFirstVisibleItemIndex = if (position > 0) position + shortcuts else 0)
     val label = if (book.id == "salmos") book.indexTitle else stringResource(R.string.picker_chapters, book.indexTitle)
     val cell = chapterCellSize()
     LazyVerticalGrid(
@@ -302,14 +290,51 @@ private fun ChapterGrid(book: Book, current: Location, choose: (Int) -> Unit) {
         horizontalArrangement = Arrangement.spacedBy(6.dp),
         verticalArrangement = Arrangement.spacedBy(6.dp),
     ) {
-        items(book.chapters, key = { it }) { number ->
-            ChapterNumber(book, number, active == number, inSheet = true) { choose(number) }
+        item(key = "index", span = { wideCell() }) {
+            GridShortcut(stringResource(R.string.picker_index), "picker-index",
+                description = stringResource(R.string.book_index)) { openIndex(false) }
+        }
+        if (book.hasIntroduction) {
+            item(key = "introduction", span = { wideCell() }) {
+                GridShortcut(stringResource(R.string.introduction), "picker-intro") { openIndex(true) }
+            }
+        }
+        // Com o livro em leitura, os números bastam. Nos demais, o primeiro indica que são capítulos.
+        val named = book.chapters.first().takeIf { active == null }
+        items(book.chapters, key = { it }, span = { if (it == named) wideCell() else GridItemSpan(1) }) { number ->
+            ChapterNumber(book, number, active == number, inSheet = true, named = number == named) { choose(number) }
+        }
+        item(key = "books", span = { wideCell(3) }) {
+            GridShortcut(stringResource(R.string.picker_all_books), "picker-books", onClick = openBooks)
         }
     }
 }
 
+// Células com palavras ocupam duas colunas e Outros livros ocupa três, como na grade do site.
+private fun LazyGridItemSpanScope.wideCell(columns: Int = 2) = GridItemSpan(minOf(columns, maxLineSpan))
+
 @Composable
-internal fun ChapterNumber(book: Book, number: Int, selected: Boolean = false, inSheet: Boolean = false, onClick: () -> Unit) {
+private fun GridShortcut(label: String, tag: String, description: String = label, onClick: () -> Unit) {
+    val colors = MaterialTheme.colorScheme
+    Box(
+        Modifier.fillMaxWidth().heightIn(min = 48.dp).clip(RoundedCornerShape(10.dp)).background(colors.background)
+            .testTag(tag).semantics { contentDescription = description }
+            .clickable(role = Role.Button, onClick = onClick).padding(horizontal = 6.dp),
+        contentAlignment = Alignment.Center,
+    ) {
+        Text(label, color = colors.onSurface, textAlign = TextAlign.Center, style = MaterialTheme.typography.titleMedium)
+    }
+}
+
+@Composable
+internal fun ChapterNumber(
+    book: Book,
+    number: Int,
+    selected: Boolean = false,
+    inSheet: Boolean = false,
+    named: Boolean = false,
+    onClick: () -> Unit,
+) {
     val colors = MaterialTheme.colorScheme
     val chapter = stringResource(if (book.id == "salmos") R.string.psalm else R.string.chapter, number)
     Box(
@@ -321,7 +346,8 @@ internal fun ChapterNumber(book: Book, number: Int, selected: Boolean = false, i
         contentAlignment = Alignment.Center,
     ) {
         Text(
-            number.toString(), color = if (selected) colors.background else colors.onSurface,
+            if (named) chapter else number.toString(), textAlign = TextAlign.Center,
+            color = if (selected) colors.background else colors.onSurface,
             style = MaterialTheme.typography.titleMedium.copy(fontFeatureSettings = "lnum, tnum"),
         )
     }
