@@ -80,7 +80,8 @@ export function buildPwa(output, mediaRoot = output) {
     const path = '/' + file.split(sep).join('/');
     // Só o desktop usa os evangelistas da página inicial, e só ao apontar a janela deles.
     if (path.startsWith('/_astro/evangelistas.')) continue;
-    if (/^\/icons\/[^/]+\.(png|svg)$/.test(path) || (path.startsWith('/_astro/') && /\.(css|js|ttf)$/.test(path))) {
+    if (/^\/icons\/[^/]+\.(png|svg)$/.test(path) || (path.startsWith('/_astro/') && /\.(css|js|woff2)$/.test(path))) {
+      // A fonte completa, em TTF, só serve a outros alfabetos e é guardada no primeiro uso.
       shell.push(path);
     } else if (path.startsWith('/edicoes/') && path.endsWith('.json')) {
       revisions[path] = revision(read(file));

@@ -48,7 +48,7 @@ function site(t) {
       '/icons/icon-180.png': '', '/icons/icon-192.png': 'retrato', '/icons/icon-512.png': '',
       '/icons/maskable-512.png': 'retrato',
       ['/_astro/' + version + '.css']: version,
-      ['/_astro/literata_regular.' + version + '.ttf']: version,
+      ['/_astro/literata_regular.' + version + '.woff2']: version,
       [chapter + 'index.html']: version, [json]: '{}',
       '/edicoes/test.pdf': '', '/edicoes/test.png': '', ...files,
     })) {
@@ -91,7 +91,7 @@ test('instalação limpa abre Gênesis 1 e Literata sem rede antes de qualquer v
   assert.equal(await (await read('/#inicio')).text(), 'pwa');
   assert.equal(await (await read('/icons/icon-192.png')).text(), 'retrato');
   assert.equal(await (await read('/icons/maskable-512.png')).text(), 'retrato');
-  assert.equal(await (await read('/_astro/literata_regular.pwa.ttf')).text(), 'pwa');
+  assert.equal(await (await read('/_astro/literata_regular.pwa.woff2')).text(), 'pwa');
   assert.equal(await (await read(chapter + '#retomar')).text(), 'pwa');
   assert.equal(await (await read(chapter + 'index.html?v=2')).text(), 'pwa');
   assert.equal(await (await read(chapter.slice(0, -1))).text(), 'pwa');
@@ -99,10 +99,11 @@ test('instalação limpa abre Gênesis 1 e Literata sem rede antes de qualquer v
   assert.deepEqual(requests, []);
 });
 
-test('os evangelistas, os vitrais e as iluminuras ficam fora da instalação e são guardados no primeiro uso', async t => {
+test('a fonte completa, os evangelistas, os vitrais e as iluminuras ficam fora da instalação e são guardados no primeiro uso', async t => {
   const { publish } = site(t);
   const requests = [];
   const obras = {
+    '/_astro/literata_regular.pwa.ttf': 'grego',
     '/_astro/evangelistas.pwa.js': 'vitrais',
     '/_astro/evangelhos.pwa.webp': 'evangelhos',
     '/_astro/atos.pwa.webp': 'pentecostes',
@@ -115,6 +116,7 @@ test('os evangelistas, os vitrais e as iluminuras ficam fora da instalação e s
     '/_astro/pentateuco.pwa.webp': 'criacao',
     '/_astro/historicos.pwa.webp': 'uncao',
     '/_astro/friso-samuel.pwa.webp': 'friso',
+    '/_astro/poeticos.pwa.webp': 'harpa',
     '/_astro/profetas-maiores.pwa.webp': 'isaias',
     '/_astro/profetas-menores.pwa.webp': 'iluminura',
   };
@@ -193,7 +195,7 @@ test('atualização preserva leituras, versões de CSS ainda usadas e downloads 
   assert.ok(caches.open('biblia-traduzida-downloads').match('/livro'));
   assert.equal(await (await updated('/')).text(), 'b');
   assert.equal(await (await updated('/_astro/a.css')).text(), 'a');
-  assert.equal(await (await updated('/_astro/literata_regular.a.ttf')).text(), 'a');
+  assert.equal(await (await updated('/_astro/literata_regular.a.woff2')).text(), 'a');
   assert.equal(await (await updated(json)).text(), '{}');
   assert.deepEqual(requests, []);
   assert.equal(await (await updated(chapter + '?compare=vulgata')).text(), 'a');

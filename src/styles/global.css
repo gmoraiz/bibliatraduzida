@@ -1,10 +1,13 @@
-/* Mesmos arquivos OFL do APK, inclusive no primeiro acesso sem rede. */
+/* A Literata completa é o mesmo arquivo OFL do APK. Só é baixada se a página tiver outros alfabetos,
+   como o grego de algumas notas. As letras latinas vêm do recorte de scripts/gerar_fontes.py, com a
+   mesma faixa. Onde as faixas se sobrepõem, vale a última declarada. */
 @font-face {
   font-family: Literata;
   src: url('../../apps/android/app/src/main/res/font/literata_regular.ttf') format('truetype');
   font-weight: 400;
   font-style: normal;
   font-display: swap;
+  unicode-range: U+180-52F, U+1E00-1FFF, U+2100-2122, U+2126-218F, U+2200-22FF, U+25A0-25FF;
 }
 @font-face {
   font-family: Literata;
@@ -12,6 +15,7 @@
   font-weight: 600;
   font-style: normal;
   font-display: swap;
+  unicode-range: U+180-52F, U+1E00-1FFF, U+2100-2122, U+2126-218F, U+2200-22FF, U+25A0-25FF;
 }
 @font-face {
   font-family: Literata;
@@ -19,6 +23,31 @@
   font-weight: 400;
   font-style: italic;
   font-display: swap;
+  unicode-range: U+180-52F, U+1E00-1FFF, U+2100-2122, U+2126-218F, U+2200-22FF, U+25A0-25FF;
+}
+@font-face {
+  font-family: Literata;
+  src: url('../fontes/literata_regular.woff2') format('woff2');
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+  unicode-range: U+0-17F, U+1FC-1FD, U+259, U+2BB-2DD, U+300-304, U+1EBC-1EBD, U+2000-209F, U+20AC, U+2116, U+2122, U+2190-2193, U+2212, U+FB01-FB02;
+}
+@font-face {
+  font-family: Literata;
+  src: url('../fontes/literata_semibold.woff2') format('woff2');
+  font-weight: 600;
+  font-style: normal;
+  font-display: swap;
+  unicode-range: U+0-17F, U+1FC-1FD, U+259, U+2BB-2DD, U+300-304, U+1EBC-1EBD, U+2000-209F, U+20AC, U+2116, U+2122, U+2190-2193, U+2212, U+FB01-FB02;
+}
+@font-face {
+  font-family: Literata;
+  src: url('../fontes/literata_italic.woff2') format('woff2');
+  font-weight: 400;
+  font-style: italic;
+  font-display: swap;
+  unicode-range: U+0-17F, U+1FC-1FD, U+259, U+2BB-2DD, U+300-304, U+1EBC-1EBD, U+2000-209F, U+20AC, U+2116, U+2122, U+2190-2193, U+2212, U+FB01-FB02;
 }
 
 *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }

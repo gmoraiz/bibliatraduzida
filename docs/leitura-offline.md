@@ -22,7 +22,9 @@ consultados na comparação. A primeira visita por link direto também é salva
 quando o serviço offline assume o controle. A instalação precisa terminar com
 internet. O modo de desenvolvimento do Astro não registra o serviço.
 
-A instalação inclui a fonte Literata, Gênesis 1 de 1950, `/liturgia/` e seu índice de leituras. Para consultar um
+A instalação inclui as letras latinas da fonte Literata, Gênesis 1 de 1950, `/liturgia/` e seu índice de leituras.
+A fonte completa só é baixada, e então guardada, quando aparece outro alfabeto, como ao abrir a nota em grego de
+1 Macabeus 1 na edição original. Sem ela, essas palavras aparecem na fonte do aparelho. Para consultar um
 dia ainda não aberto sem internet, conclua o download dos livros antes de
 desconectar. A liturgia usa Pe. Figueiredo (1950) mesmo com outra edição
 no histórico. Com o serviço ativo, cada consulta salva os capítulos lidos,
@@ -40,10 +42,10 @@ com o texto instalado. O acesso à CNBB requer internet.
   o serviço confere a assinatura do arquivo salvo. Se mudou, tenta baixar a
   revisão nova. Se a conexão falhar ou a resposta divergir do índice, mantém a
   cópia anterior. As páginas antigas ainda podem usar o CSS e o JavaScript
-  identificados pelo nome original do Astro. O serviço guarda a iluminura dos
-  Profetas Menores quando carrega a arcada. Ao acender cada janela, guarda as
-  iluminuras do Pentateuco, dos Livros Históricos, dos Profetas Maiores e das
-  Epístolas Paulinas, os frisos dos Livros Históricos, os evangelistas, a fotografia dos Evangelhos e os quatro retratos das Epístolas Católicas.
+  identificados pelo nome original do Astro. Ao acender cada janela, o serviço
+  guarda as iluminuras do Pentateuco, dos Livros Históricos, dos Poéticos e Sapienciais,
+  dos Profetas Maiores e Menores e das Epístolas Paulinas, os frisos dos Livros Históricos,
+  os evangelistas, a fotografia dos Evangelhos e os quatro retratos das Epístolas Católicas.
   As cartas do mesmo autor usam o mesmo arquivo. As fotografias de Pentecostes
   e da Nova Jerusalém só são solicitadas quando aparecem as cenas de Atos dos
   Apóstolos e do Apocalipse, respectivamente.
@@ -56,8 +58,8 @@ posição no versículo. Sem histórico válido, começa em Gênesis 1 de 1950.
 A consulta à liturgia e aos índices preserva a posição. Um link direto abre
 seu próprio destino. No desktop, a casinha abre a página inicial do PWA (`/#inicio`),
 inclusive sem rede. Na página inicial, **Continuar lendo** oferece os quatro
-livros recentes em telas menores. No desktop, o botão **Continue lendo** abre
-a última leitura. O histórico fica separado do cache.
+livros recentes em telas menores. No desktop, o atalho **Continuar lendo** da
+barra abre a última leitura. O histórico fica separado do cache.
 
 O navegador ou o usuário ainda podem remover os dados do site. Uma entrada no histórico, por si
 só, não confirma que o capítulo esteja salvo.

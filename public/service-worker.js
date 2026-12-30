@@ -44,7 +44,7 @@ async function retireCache(name, readings) {
     const url = new URL(request.url);
     if (url.origin !== self.location.origin) continue;
     const path = url.pathname;
-    const asset = path.startsWith('/_astro/') && /\.(js|css|ttf)$/.test(path);
+    const asset = path.startsWith('/_astro/') && /\.(js|css|ttf|woff2)$/.test(path);
     const reading = legacy && index[path];
     if (!reading && !(asset && !build.shell.includes(path))) continue;
     if (await readings.match(path)) continue;
@@ -73,7 +73,7 @@ async function matchesRevision(response, revision) {
 function offlinePage() {
   // A raiz do aplicativo instalado tentaria abrir esta mesma página.
   // Recarregar mantém a consulta e o fragmento, que não chega ao worker.
-  const font = build.shell.find(path => path.includes('literata_regular') && path.endsWith('.ttf'));
+  const font = build.shell.find(path => path.includes('literata_regular') && path.endsWith('.woff2'));
   return new Response(`<!doctype html><html lang="pt-BR"><head><meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <title>Leitura sem internet | Bíblia Traduzida</title>
