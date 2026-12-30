@@ -14,8 +14,8 @@ import { populateReader } from './offline-reader.js';
 import { showLoading, skeleton } from './loading.js';
 
 const THEME_STORAGE_KEY = 'biblia:theme';
-const THEME_ICON_MOON = '<svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.5 13.2A8.5 8.5 0 1 1 10.8 3.5a6.6 6.6 0 0 0 9.7 9.7z"/></svg>';
-const THEME_ICON_SUN = '<svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2.5v2M12 19.5v2M4.6 4.6l1.4 1.4M18 18l1.4 1.4M2.5 12h2M19.5 12h2M4.6 19.4L6 18M18 6l1.4-1.4"/></svg>';
+const THEME_ICON_MOON = '<svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.8 14.5A9 9 0 1 1 9.5 3.2A8.5 8.5 0 0 0 20.8 14.5Z"/></svg>';
+const THEME_ICON_SUN = '<svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" aria-hidden="true"><path d="M17 12A5 5 0 1 1 7 12A5 5 0 1 1 17 12M12 2V4M12 20V22M2 12H4M20 12H22M5 5L6.4 6.4M17.6 17.6L19 19M5 19L6.4 17.6M17.6 6.4L19 5"/></svg>';
 const INSTALL_POPUP_STORAGE_KEY = 'biblia:hide-install-popup-until';
 const INSTALL_POPUP_DISMISS_DAYS = 7;
 const INSTALL_POPUP_MODE_NATIVE = 'native';
@@ -55,7 +55,8 @@ function applyTheme(theme) {
   const label = isDark ? 'Ativar tema claro' : 'Ativar tema escuro';
   btn.innerHTML = (isDark ? THEME_ICON_SUN : THEME_ICON_MOON) + (btn.closest('#topbar') ? label : '');
   document.querySelector('meta[name="theme-color"]').content = getComputedStyle(document.body).getPropertyValue('--paper').trim();
-  btn.setAttribute('aria-pressed', String(isDark));
+  // Na barra o próprio nome diz a ação. Informar também o estado contradiz o leitor de tela.
+  if (btn.hasAttribute('aria-pressed')) btn.setAttribute('aria-pressed', String(isDark));
   btn.title = label;
 }
 
@@ -1055,9 +1056,10 @@ function initToolMenus() {
 // No celular, livros e introdução abrem como painel inferior: arrastar para baixo fecha.
 function initSheetDrag(panel, close) {
   if (!panel) return;
+  const scroller = panel.querySelector('.sheet-body') || panel;
   let drag = null;
   panel.addEventListener('touchstart', event => {
-    if (!window.matchMedia('(max-width: 1024px)').matches || panel.scrollTop > 0 || event.touches.length !== 1) return;
+    if (!window.matchMedia('(max-width: 1024px)').matches || scroller.scrollTop > 0 || event.touches.length !== 1) return;
     if (event.target.closest('[data-pending]')) return;
     drag = { startY: event.touches[0].clientY, distance: 0 };
   }, { passive: true });

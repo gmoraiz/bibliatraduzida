@@ -1,6 +1,6 @@
 import assert from 'node:assert/strict';
 import test from 'node:test';
-import { readingCatalog, resumeHref, trackReading } from '../src/scripts/reading-position.js';
+import { lastReading, readingCatalog, resumeHref, trackReading } from '../src/scripts/reading-position.js';
 
 const catalog = readingCatalog([{ id: 'figueiredo' }, { id: 'vulgata' }, { id: 'douay-rheims' }],
   () => ({ genesis: [1, 2, 3], salmos: [1, 3], judas: [1] }));
@@ -73,6 +73,16 @@ test('instalação limpa, histórico indisponível, capítulos ausentes e caminh
   assert.equal(resumeHref(), start);
   localStorage.getItem = () => { throw new Error('Sem acesso'); };
   assert.equal(resumeHref(), start);
+});
+
+test('o atalho mostra a última leitura e distingue quem ainda não começou', t => {
+  reader(t, [{ ...entry, bookId: 'salmos', chapter: 3 }]);
+  assert.deepEqual(lastReading(),
+    { href: '/vulgata/salmos/3/#retomar', started: true, edition: 'vulgata', book: 'salmos', chapter: '3' });
+  for (const saved of [[], [{ ...entry, chapter: 4 }]]) {
+    localStorage.setItem('biblia:last-navigation', JSON.stringify(saved));
+    assert.deepEqual(lastReading(), { href: start, started: false, edition: 'figueiredo', book: 'genesis', chapter: '1' });
+  }
 });
 
 test('retoma a ocorrência na comparação após o carregamento e ajusta o deslocamento na rotação', async t => {

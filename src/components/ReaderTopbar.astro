@@ -1,6 +1,7 @@
 ---
 import Downloads from './Downloads.astro';
 import Icon from './ReaderIcon.astro';
+import ReadingLink from './ReadingLink.astro';
 import editions from '../../edicoes/index.json';
 import { chaptersByBook } from '../utils/books.js';
 import { readingCatalog } from '../scripts/reading-position.js';
@@ -8,42 +9,47 @@ import { CANONICAL_BOOK_CATALOG } from '../data/catalog.js';
 
 const { mode = 'chapter', canCompare, sources } = Astro.props;
 const { edicao, livro } = Astro.params;
+const home = mode === 'home';
 const chapter = mode === 'chapter';
+const liturgy = mode === 'liturgia';
 const newTestament = CANONICAL_BOOK_CATALOG.find(b => b.id === livro)?.testamento === 'Novo Testamento';
 const editionUrl = edicao && `/${edicao}/${newTestament ? '#testamento-1' : ''}`;
+const bookTitles = Object.fromEntries(CANONICAL_BOOK_CATALOG.map(b => [b.id, b.tituloIndice]));
 ---
+<a class="skip-link" href={chapter ? '#nav' : '#conteudo'} lang="pt-BR">Ir para o conteúdo</a>
 <header id="topbar" class="chapter-topbar" data-mode={mode} lang="pt-BR">
   <div class="topbar-content">
+    {!home && <a class="icon-btn home-link" href="/" aria-label="Página inicial" title="Página inicial"><Icon name="home" /></a>}
     <slot />
-    {mode === 'index' && <a class="icon-btn" href="/" data-resume aria-label="Voltar à Bíblia" title="Voltar à Bíblia"><Icon name="book" size={26} /><span>Voltar à Bíblia</span></a>}
-    {chapter && <>
-      <button class="icon-btn" id="open-chapters" type="button" aria-label="Escolher capítulo" aria-haspopup="dialog" title="Escolher capítulo"><Icon name="grid" /><span>Capítulos</span></button>
-      {canCompare && <button id="compare-count" class="icon-btn" type="button" data-sheet="compare-picker" aria-haspopup="dialog" title="Comparar edições" hidden><span></span></button>}
-    </>}
+    {canCompare && <button id="compare-count" class="icon-btn" type="button" data-sheet="compare-picker" aria-haspopup="dialog" title="Comparar edições" hidden><span></span></button>}
+    {chapter && <button class="icon-btn" id="open-chapters" type="button" aria-label="Escolher capítulo" aria-haspopup="dialog" title="Escolher capítulo"><Icon name="grid" /><span></span><Icon name="chevron" size={18} /></button>}
+    <nav class="topbar-links" aria-label="Atalhos de leitura">
+      {!chapter && <ReadingLink to="bible" />}
+      {!liturgy && <ReadingLink to="liturgy" />}
+    </nav>
+    <slot name="actions" />
     <div class="desktop-tools"></div>
     <details id="reader-menu" class="tool-menu">
       <summary class="icon-btn" aria-label="Menu" title="Menu"><Icon name="menu" size={24} /></summary>
       <nav aria-label="Menu principal">
-        {mode !== 'liturgia' && <a class="featured" href="/liturgia/" data-shortcut={mode !== 'home' ? 'navigation' : undefined}><Icon name="calendar" />Liturgia diária</a>}
+        {!chapter && <ReadingLink to="bible" class="featured" />}
+        {!liturgy && !home && <ReadingLink to="liturgy" class="featured" />}
         {canCompare && <button type="button" data-shortcut="compact" data-sheet="compare-picker" aria-haspopup="dialog"><Icon name="compare" />Comparar edições</button>}
         {sources && <button type="button" data-shortcut="compact" data-sheet="action-bar" aria-haspopup="dialog"><Icon name="document" />Fontes do capítulo</button>}
         {chapter && <><button type="button" id="share-chapter" data-shortcut="chapter"><Icon name="share" /><span>Compartilhar<span class="long"> capítulo</span></span></button><hr /></>}
-        {!chapter && <a href="/" data-resume data-shortcut={mode === 'liturgia' ? 'navigation' : undefined}><Icon name="book" />{mode === 'home' ? 'Abrir a leitura' : 'Voltar à Bíblia'}</a>}
         {chapter && <a href={livro && `/${edicao}/${livro}/`} data-book-index data-shortcut="chapter"><Icon name="list" />Índice do livro</a>}
         {(chapter || livro) && <a href={editionUrl} data-edition-index data-shortcut={chapter ? 'edition' : undefined}><Icon name="library" />Índice da edição</a>}
-        {mode !== 'home' && <a href="/" class="home-link" data-shortcut><Icon name="home" />Página inicial</a>}
-        {mode === 'index' && <button type="button" data-top data-shortcut><Icon name="up" />Topo da página</button>}
+        {!home && <a href="/" class="home-link"><Icon name="home" />Página inicial</a>}
+        {mode === 'index' && <button type="button" data-top><Icon name="up" />Topo da página</button>}
         <hr />
-        <button id="download-toggle" data-shortcut type="button" aria-haspopup="dialog" aria-controls="downloads">
-          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-            <path d="M12 3v12m-5-5 5 5 5-5M4 15v4a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-4" />
-          </svg>
-          Textos e atualizações
-        </button>
-        <button id="theme-toggle-btn" data-shortcut type="button" onclick="toggleDarkMode()" aria-pressed="false">Ativar tema escuro</button>
+        <button id="download-toggle" data-shortcut type="button" aria-haspopup="dialog" aria-controls="downloads"><Icon name="download" />Textos e atualizações</button>
+        <button id="theme-toggle-btn" data-shortcut type="button" onclick="toggleDarkMode()">Ativar tema escuro</button>
       </nav>
     </details>
   </div>
 </header>
 <Downloads />
-{!chapter && <script id="reading-catalog" type="application/json" set:html={JSON.stringify(readingCatalog(editions, chaptersByBook))} />}
+{!chapter && <>
+  <script id="reading-catalog" type="application/json" set:html={JSON.stringify(readingCatalog(editions, chaptersByBook))} />
+  <script id="book-titles" type="application/json" set:html={JSON.stringify(bookTitles)} />
+</>}

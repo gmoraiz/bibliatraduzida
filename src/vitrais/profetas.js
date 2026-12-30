@@ -90,16 +90,7 @@ function cristo(v) {
 
 export function menores() {
   const v = new Vitral(590, 25);
-  v.vidro('br1', ret(2, 2, 392, 586)).vidro('ru2', ret(32, 37, 332, 518));
-  // Friso de folhas, reduzido ao traço que ainda se distingue na janela.
-  for (let i = 0; i < 10; i++) {
-    const y = 35 + 52 * i;
-    for (const x of [17, 379]) v.tinta(`M${x} ${y}q23 26 0 52q-23 -26 0 -52Z`);
-  }
-  for (let i = 0; i < 6; i++) {
-    const x = 30 + 56 * i;
-    for (const y of [19, 572]) v.tinta(`M${x} ${y}q28 -25 56 0q-28 25 -56 0Z`);
-  }
+  v.vidro('ru2', ret(38, 40, 320, 511));
   profetas(v);
   cristo(v);
   return { larg: 396, alt: v.alt, svg: v.svg };

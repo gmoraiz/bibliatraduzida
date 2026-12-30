@@ -79,7 +79,13 @@ function poeticos() {
       v.vidro('ru', poli([x, no - 3.4], [x + 3, no], [x, no + 3.4], [x - 3, no]));
     }
   });
-  return cercadura(v, ['ru', 'az']);
+  // Filetes dourados e losangos sobre o azul do trono.
+  v.par('ou2', ret(4, 0, 6.5, 500)).par('az1', ret(5, 0, 4.5, 500));
+  return v.juntar(() => {
+    for (let y = 10; y < 500; y += 20) {
+      v.par('ou3', losango(7.25, y, 2.25, 5.5)).par('br2', circ(7.25, y + 10, 1.2));
+    }
+  });
 }
 
 // As rodas de Ezequiel ficam como marca-d'água no pergaminho de Isaías.

@@ -52,7 +52,7 @@ body:has(dialog[open]) { overflow: hidden; }
   background: none;
   text-align: left;
 }
-.edition-picker svg { color: var(--accent); }
+.edition-picker svg, #open-chapters svg { color: var(--accent); }
 .edition-current { min-width: 0; overflow-wrap: anywhere; }
 .past-title .edition-current::before {
   content: attr(data-reference);
@@ -70,6 +70,38 @@ body:has(dialog[open]) { overflow: hidden; }
   text-overflow: ellipsis;
   white-space: nowrap;
 }
+/* Atalhos de leitura, na barra e no menu. */
+.reading-link { display: flex; align-items: center; min-width: 0; text-decoration: none; }
+.reading-link > span { display: grid; min-width: 0; }
+.reading-link strong { font-weight: 600; }
+.reading-link small { color: var(--muted); font: italic 400 .8125rem/1.4 var(--font-text); }
+.reading-link small:empty::before { content: '\200b'; }
+/* Sem espaço, a segunda linha é cortada antes que o nome da edição quebre. */
+.topbar-links { display: flex; flex-shrink: 9999; min-width: min(11.5rem, 45%); }
+.topbar-links .reading-link {
+  gap: 10px;
+  min-height: 48px;
+  padding: 4px 12px;
+  border-radius: 8px;
+  color: var(--accent);
+  font: 600 .9375rem/1.35 var(--font-text);
+}
+/* A passagem é curta. Só o título da liturgia cede espaço. */
+.topbar-links [data-resume] { flex: none; }
+.topbar-links .reading-link:hover { background: var(--accent-soft); }
+.topbar-links small { max-width: 17rem; padding-right: 2px; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.skip-link {
+  position: absolute;
+  top: 8px;
+  left: 8px;
+  z-index: 50;
+  padding: 12px 16px;
+  border-radius: 8px;
+  background: var(--accent);
+  color: var(--paper);
+  font: 600 1rem/1.5 var(--font-text);
+}
+.skip-link:not(:focus) { clip-path: inset(50%); }
 #compare-count { width: auto; min-width: 48px; }
 #compare-count[hidden] { display: none; }
 #compare-count span {
@@ -125,7 +157,7 @@ body:has(dialog[open]) { overflow: hidden; }
   font-weight: 600;
   outline-color: currentColor;
 }
-#reader-menu .featured svg { color: inherit; }
+#reader-menu .featured :is(svg, small) { color: inherit; }
 #reader-menu hr { border: 0; border-top: 1px solid var(--rule); }
 .installed #reader-menu .home-link { display: none; }
 #reader-menu:has(.pending) summary::after, #download-toggle.pending::after {
@@ -151,37 +183,53 @@ body:has(dialog[open]) { overflow: hidden; }
 }
 
 /* A largura útil da barra diminui quando o fac-símile está aberto. */
-.desktop-tools, .icon-btn[data-resume] span, #open-chapters span, .hint-edition { display: none; }
+.desktop-tools, .topbar-content > .home-link, #open-chapters span, #open-chapters svg:last-child, .hint-edition { display: none; }
+@container topbar (width < 48rem) {
+  .topbar-links .reading-link { gap: 8px; padding-inline: 8px; }
+}
+@container topbar (width < 37.5rem) {
+  /* No celular os atalhos ficam no menu. O índice conserva o ícone da leitura,
+     e o início, a liturgia de hoje. */
+  :is([data-mode=chapter], [data-mode=liturgia]) .topbar-links, [data-mode=index] [data-liturgy] { display: none; }
+  [data-mode=home] .topbar-links .reading-link { font-size: .875rem; }
+  [data-mode=index] .topbar-links { min-width: 0; }
+  [data-mode=index] .topbar-links .reading-link { width: 48px; padding: 0; justify-content: center; }
+  [data-mode=index] .topbar-links span { position: absolute; width: 1px; overflow: hidden; clip-path: inset(50%); }
+}
 @container topbar (min-width: 37.5rem) {
   .edition-picker { margin-right: .5rem; }
-  [data-mode=chapter] .desktop-tools { margin-left: auto; }
-  .chapter-topbar:not([data-mode=home]) .desktop-tools {
-    display: flex;
-    min-height: 48px;
-  }
-  .icon-btn[data-resume] span { display: inline; }
-  .icon-btn[data-resume], .desktop-tools [data-shortcut=navigation] {
-    display: inline-flex;
-    align-items: center;
-    width: auto;
-    gap: 8px;
-    min-height: 48px;
-    padding-inline: 12px;
-    border-radius: 8px;
-    color: var(--accent);
-    text-decoration: none;
-    font: 600 .9375rem/1.35 var(--font-text);
-  }
-  .desktop-tools [data-shortcut=navigation]:hover { background: var(--accent-soft); }
+  [data-mode=chapter] .topbar-links { margin-left: auto; }
+  [data-mode=index] .topbar-links { min-width: min(23.25rem, 60%); }
+}
+@media (width < 64em) {
+  /* As leituras recentes já estão na própria página. */
+  [data-mode=home] .topbar-links [data-resume] { display: none; }
 }
 @media (min-width: 64em) {
   #reader-menu, .desktop-tools .long, .hint-menu,
   #compare-count:not([hidden]) ~ .desktop-tools [data-sheet="compare-picker"] { display: none; }
   .hint-edition { display: inline; }
-  .edition-picker { margin-right: 1rem; }
-  #open-chapters { width: auto; }
-  #open-chapters span { display: inline; }
-  [data-mode=chapter] .desktop-tools { margin-left: auto; }
+  .topbar-content { padding-inline: 8px; }
+  .topbar-content > .home-link { display: inline-flex; }
+  .index-context, .lit-edicao { margin-left: 10px; }
+  .topbar-links { gap: 4px; }
+  /* A edição e a passagem são dois seletores iguais. A passagem só aparece
+     depois que o título do capítulo sai da tela. */
+  .edition-picker, #open-chapters {
+    gap: 6px;
+    margin-right: 0;
+    padding: 4px 10px;
+    border-radius: 8px;
+    font: 600 1rem/1.44 var(--font-text);
+  }
+  .edition-picker:hover { background: var(--accent-soft); }
+  .past-title .edition-current::before { content: none; }
+  .past-title .edition-current span { font: inherit; color: inherit; white-space: normal; }
+  #open-chapters { display: none; width: auto; color: inherit; }
+  #open-chapters:focus-visible, .past-title #open-chapters { display: inline-flex; }
+  #open-chapters span, #open-chapters svg:last-child { display: inline; }
+  #open-chapters svg:first-child { display: none; }
+  .chapter-topbar[data-mode=chapter].past-title { box-shadow: 0 1px var(--rule); }
   .desktop-tools {
     display: flex;
     align-items: center;
@@ -200,19 +248,13 @@ body:has(dialog[open]) { overflow: hidden; }
     text-decoration: none;
     font-size: 0;
   }
-  #open-chapters {
-    gap: 8px;
-    padding-inline: 12px;
-    font: 600 .9375rem/1.35 var(--font-text);
-  }
   .desktop-tools :is(button, a):hover { background: var(--accent-soft); }
   .desktop-tools svg { width: 22px; height: 22px; }
   #download-toggle.downloading::after { inset: 4px; }
   @container topbar (width < 58rem) {
     .topbar-content { flex-wrap: wrap; }
     .desktop-tools { flex-wrap: wrap; justify-content: flex-end; }
-    .desktop-tools .featured { font-size: 0; gap: 0; }
-    .edition-picker { flex: 1 0 12rem; }
+    .topbar-links small { max-width: 11rem; }
   }
   @container topbar (width < 48rem) {
     [data-mode=chapter] .desktop-tools { flex-basis: 100%; justify-content: space-between; }
@@ -357,6 +399,7 @@ body:has(dialog[open]) { overflow: hidden; }
 
 /* Título e ornamento do capítulo. */
 .chapter-nav {
+  scroll-margin-top: 4rem;
   max-width: var(--measure);
   margin-inline: auto;
   padding-top: 20px;
@@ -378,7 +421,10 @@ body:has(dialog[open]) { overflow: hidden; }
   text-transform: uppercase;
   letter-spacing: .125rem;
 }
-.book-switch .chev { margin-left: 4px; }
+:is(.book-switch, #chapter-picker) .chev { margin-left: 4px; }
+#chapter-picker .chev { display: none; color: var(--accent); }
+/* No desktop o título é o seletor de capítulo no topo da página. */
+@media (min-width: 64em) { #chapter-picker .chev { display: inline; } }
 .book-switch:hover span { text-decoration: underline; text-underline-offset: .25em; }
 .chapter-heading .reading-title button:hover { color: var(--accent); }
 .chapter-heading { display: flex; align-items: center; justify-content: center; gap: 6px; }
@@ -407,26 +453,32 @@ body:has(dialog[open]) { overflow: hidden; }
 .chapter-nav:not(:has(.nav-summary)) ~ #main-area #content > .section-rule { display: none; }
 #main-area .verse { scroll-margin-top: 8px; }
 
-/* Folhas de seleção com título fixo. */
+/* Folhas de seleção com título fixo. Só o corpo rola, para a barra não cobrir os cantos do título. */
 .reader-sheet {
   width: min(640px, 100%);
   max-width: 100%;
   max-height: min(86dvh, 50rem);
-  padding: 0 0 calc(12px + env(safe-area-inset-bottom));
+  padding: 0;
   margin: auto auto 0;
+  overflow: hidden;
   border: none;
   border-radius: 24px 24px 0 0;
   color: var(--ink);
   background: var(--surface);
   font: 400 1rem/1.55 var(--font-text);
-  overscroll-behavior: contain;
   overflow-wrap: anywhere;
+}
+.reader-sheet[open] { display: flex; flex-direction: column; }
+.sheet-body {
+  min-height: 0;
+  padding-bottom: calc(12px + env(safe-area-inset-bottom));
+  overflow-y: auto;
+  overscroll-behavior: contain;
 }
 .reader-sheet::backdrop { background: rgb(0 0 0 / 32%); }
 .sheet-heading {
-  position: sticky;
-  top: 0;
-  z-index: 1;
+  position: relative;
+  flex: none;
   display: flex;
   align-items: center;
   padding: 24px 8px 6px 20px;

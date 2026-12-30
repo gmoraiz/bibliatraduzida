@@ -1,4 +1,6 @@
-import { resumeHref } from './reading-position.js';
+import { calcularCalendario } from '../../scripts/liturgia/calendario.mjs';
+import { dataLocal, tituloCelebracao } from '../utils/liturgia.js';
+import { lastReading } from './reading-position.js';
 import { shareLink } from './share-link.js';
 
 // Mover os próprios controles mantém os eventos e o progresso do download.
@@ -14,25 +16,42 @@ function initShortcuts(bar, menu) {
   });
   let layout;
   const observer = new ResizeObserver(() => {
-    let next = 'menu';
-    if (tools.offsetHeight) {
-      next = menu.offsetHeight ? 'tablet' : actions?.offsetWidth ? 'corner' : 'bar';
-    }
+    const next = !tools.offsetHeight ? 'menu' : actions?.offsetWidth ? 'corner' : 'bar';
     if (layout === next) return;
     layout = next;
     menu.open = false;
     for (const { button, slot } of shortcuts) {
       const target = button.dataset.shortcut;
-      if (layout === 'menu' || (layout === 'tablet' && target !== 'navigation') ||
-          (layout === 'corner' && target === 'compact')) slot.after(button);
+      if (layout === 'menu' || (layout === 'corner' && target === 'compact')) slot.after(button);
       else if (target === 'edition') edition.append(button);
       else if (layout === 'corner' && target === 'chapter') actions.append(button);
       else tools.append(button);
     }
   });
   observer.observe(tools);
-  observer.observe(menu);
   if (actions) observer.observe(actions);
+}
+
+// Segunda linha dos atalhos, com a última passagem e a celebração do dia.
+function refreshReadingLinks() {
+  const resume = document.querySelectorAll('[data-resume]');
+  if (resume.length) {
+    const titles = JSON.parse(document.getElementById('book-titles').textContent);
+    const { href, started, book, chapter } = lastReading();
+    for (const link of resume) {
+      link.href = href;
+      link.querySelector('strong').textContent = started ? 'Continuar lendo' : 'Começar a ler';
+      link.querySelector('small').textContent = titles[book] + ' ' + chapter;
+    }
+  }
+  // O calendário basta para o título. O índice das leituras só é baixado na liturgia.
+  try {
+    const title = tituloCelebracao(calcularCalendario(dataLocal()));
+    for (const link of document.querySelectorAll('[data-liturgy]')) {
+      link.title = title;
+      link.querySelector('small').textContent = title;
+    }
+  } catch { /* Com o relógio fora do calendário, o atalho continua sem o título. */ }
 }
 
 export function initReaderNavigation(page) {
@@ -42,7 +61,7 @@ export function initReaderNavigation(page) {
   initShortcuts(bar, menu);
 
   if (document.documentElement.classList.contains('installed')) {
-    bar.querySelector('.home-link')?.setAttribute('href', '/#inicio');
+    for (const link of bar.querySelectorAll('.home-link')) link.href = '/#inicio';
     if (Math.min(screen.width, screen.height) < 600) {
       // Nem todo navegador permite controlar a orientação em modo instalado.
       screen.orientation?.lock?.('portrait-primary').catch(() => {});
@@ -56,12 +75,11 @@ export function initReaderNavigation(page) {
       location.assign(link.dataset.start);
     });
   }
-  function refreshResume() {
-    for (const link of document.querySelectorAll('[data-resume]')) link.href = resumeHref();
-  }
-  refreshResume();
-  window.addEventListener('pageshow', refreshResume);
-  window.addEventListener('storage', refreshResume);
+  refreshReadingLinks();
+  window.addEventListener('pageshow', refreshReadingLinks);
+  window.addEventListener('storage', refreshReadingLinks);
+  // Uma aba deixada aberta de um dia para o outro atualiza a celebração.
+  document.addEventListener('visibilitychange', () => { if (!document.hidden) refreshReadingLinks(); });
 
   // Devolver o foco ao controle visível antes de abrir outra folha.
   menu.addEventListener('click', event => {
@@ -77,7 +95,7 @@ export function initReaderNavigation(page) {
       opener.closest('dialog')?.close();
       const sheet = document.getElementById(opener.dataset.sheet);
       sheet.showModal();
-      sheet.scrollTop = 0;
+      sheet.querySelector('.sheet-body').scrollTop = 0;
     });
   }
   for (const sheet of document.querySelectorAll('.reader-sheet')) {
@@ -92,7 +110,7 @@ export function initReaderNavigation(page) {
     top.addEventListener('click', event => {
       event.preventDefault();
       window.scrollTo(0, 0);
-      bar.querySelector('button, a, summary')?.focus({ preventScroll: true });
+      [...bar.querySelectorAll('button, a, summary')].find(el => el.offsetWidth)?.focus({ preventScroll: true });
     });
   }
   if (!page.chapter) return;
@@ -136,8 +154,11 @@ export function initReaderNavigation(page) {
 
   const title = document.getElementById('chapter-picker');
   const book = document.querySelector('.current-book span')?.textContent || page.bookTitulo;
-  bar.querySelector('.edition-current').dataset.reference = book + ' ' + page.chapter;
-  document.getElementById('open-chapters').setAttribute('aria-label', 'Capítulos de ' + book);
+  const reference = book + ' ' + page.chapter;
+  bar.querySelector('.edition-current').dataset.reference = reference;
+  const chapters = document.getElementById('open-chapters');
+  chapters.querySelector('span').textContent = reference;
+  chapters.setAttribute('aria-label', reference + ', escolher capítulo');
   let lastY = window.scrollY;
   function scroll() {
     const y = Math.max(0, window.scrollY);
@@ -165,6 +186,7 @@ export function initReaderNavigation(page) {
 export function initBookPicker(page) {
   const sheet = document.getElementById('book-selector');
   if (!sheet) return;
+  const body = sheet.querySelector('.sheet-body');
   const chapters = JSON.parse(document.getElementById('book-chapters-data').textContent);
   const list = document.getElementById('book-list-content');
   const numbers = document.getElementById('book-chapters');
@@ -187,7 +209,7 @@ export function initBookPicker(page) {
       item.tabIndex = item === tab ? 0 : -1;
       document.getElementById(item.getAttribute('aria-controls')).hidden = item !== tab;
     }
-    sheet.scrollTop = 0;
+    body.scrollTop = 0;
   }
   for (const tab of tabs) {
     tab.onclick = () => select(tab);
@@ -207,12 +229,12 @@ export function initBookPicker(page) {
     heading.textContent = 'Escolher livro';
     if (!sheet.open) sheet.showModal();
     if (returning) {
-      sheet.scrollTop = listScroll;
+      body.scrollTop = listScroll;
       lastBook.focus({ preventScroll: true });
     } else {
       select(tabs.find(tab => tab.getAttribute('aria-controls') === current?.closest('[role=tabpanel]')?.id) || tabs[0]);
       const group = current?.closest('.book-group');
-      if (group) sheet.scrollTop = Math.max(0, group.offsetTop - 160);
+      if (group) body.scrollTop = Math.max(0, group.offsetTop - 160);
       tabs.find(t => t.tabIndex === 0).focus({ preventScroll: true });
     }
   }
@@ -228,7 +250,7 @@ export function initBookPicker(page) {
     const active = page.book === bookId && page.edition === editionId;
     fromList = list && !direct;
     lastBook = link;
-    listScroll = sheet.scrollTop;
+    listScroll = body.scrollTop;
     if (list) list.hidden = true;
     numbers.hidden = false;
     heading.textContent = (link.querySelector('span') || link).textContent.trim();
@@ -262,7 +284,7 @@ export function initBookPicker(page) {
     if (!sheet.open) sheet.showModal();
     const selected = grid.querySelector('.current') || links[0];
     selected.focus({ preventScroll: true });
-    sheet.scrollTop = Math.max(0, selected.offsetTop - sheet.clientHeight / 2);
+    body.scrollTop = Math.max(0, selected.offsetTop - sheet.clientHeight / 2);
     return true;
   }
 

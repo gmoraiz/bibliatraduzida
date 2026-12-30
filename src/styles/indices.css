@@ -24,8 +24,10 @@
 .reading-index a { text-decoration-thickness: 1px; text-decoration-color: var(--rule-strong); }
 .reading-index a:hover { text-decoration-color: currentColor; }
 .reading-index .index-back { margin-left: -12px; color: var(--accent); }
+/* No desktop a página inicial ocupa o lugar da seta, e o navegador já tem Voltar. */
+@media (min-width: 64em) { .reading-index .index-back { display: none; } }
 .index-context {
-  flex: 1;
+  flex: 1 1 auto;
   min-width: 0;
   display: flex;
   align-items: center;

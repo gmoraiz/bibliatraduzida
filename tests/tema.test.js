@@ -1,5 +1,5 @@
 import assert from 'node:assert/strict';
-import { readFileSync } from 'node:fs';
+import { readdirSync, readFileSync } from 'node:fs';
 import test from 'node:test';
 
 const read = path => readFileSync(new URL(path, import.meta.url), 'utf8');
@@ -20,6 +20,16 @@ test('o corpo do leitor usa a família tipográfica compartilhada', () => {
   const font = property(':root', '--font-text').split(',')[0].trim().replace(/['"]/g, '');
   assert.equal(font, theme.font);
   assert.equal(property('body', 'font-family'), 'var(--font-text)');
+});
+
+test('o site abre claro e só escurece por escolha do leitor', () => {
+  const src = new URL('../src/', import.meta.url);
+  const sources = readdirSync(src, { recursive: true }).filter(name => /\.(astro|css|js)$/.test(name));
+  assert.ok(sources.length);
+  for (const name of sources) {
+    const text = readFileSync(new URL(name.replaceAll('\\', '/'), src), 'utf8');
+    assert.ok(!text.includes('prefers-color-scheme'), name + ' consulta o tema do aparelho');
+  }
 });
 
 for (const mode of ['light', 'dark']) {

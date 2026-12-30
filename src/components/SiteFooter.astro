@@ -1,0 +1,32 @@
+---
+const page = Astro.url.pathname.replace(/\/$/, '');
+---
+<footer class="site-footer" lang="pt-BR">
+  {page !== '/creditos' && <a href="/creditos/">Créditos e licenças</a>}
+  {page !== '/privacidade' && <a href="/privacidade/">Privacidade do app</a>}
+</footer>
+
+<style>
+  .site-footer {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    column-gap: 1.5rem;
+    padding: 0 12px env(safe-area-inset-bottom);
+    font-size: .8125rem;
+    line-height: 1.45;
+    text-align: center;
+  }
+  a {
+    display: flex;
+    align-items: center;
+    min-height: 48px;
+    color: var(--muted);
+    text-decoration: none;
+    overflow-wrap: anywhere;
+  }
+  a:is(:hover, :focus-visible) {
+    color: var(--accent);
+    text-decoration: underline;
+  }
+</style>

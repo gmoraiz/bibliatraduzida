@@ -1,0 +1,14 @@
+---
+// Os dois atalhos de leitura têm a mesma forma. O navegador completa a segunda linha
+// com a última passagem ou com a celebração do dia.
+import Icon from './ReaderIcon.astro';
+
+interface Props { to: 'bible' | 'liturgy'; class?: string }
+const { to, class: className } = Astro.props;
+const bible = to === 'bible';
+const data = { [bible ? 'data-resume' : 'data-liturgy']: '' };
+---
+<a class:list={['reading-link', className]} href={bible ? '/figueiredo/genesis/1/' : '/liturgia/'} {...data}>
+  <Icon name={bible ? 'book' : 'calendar'} size={bible ? 26 : 24} />
+  <span><strong>{bible ? 'Continuar lendo' : 'Liturgia de hoje'}</strong><small></small></span>
+</a>

@@ -10,6 +10,7 @@ export interface Props {
   ogImage?: string;
   ogType?: string;
   themeFab?: boolean;
+  chapterFooter?: boolean;
 }
 const {
   title,
@@ -22,8 +23,10 @@ const {
   ogImage = 'https://bibliatraduzida.com/icons/icon-512.png',
   ogType = 'website',
   themeFab = true,
+  chapterFooter = false,
 } = Astro.props;
 
+import SiteFooter from '../components/SiteFooter.astro';
 import '../styles/global.css';
 import '../styles/reader.css';
 ---
@@ -75,6 +78,7 @@ import '../styles/reader.css';
     try { if (localStorage.getItem('biblia:theme') === 'dark') document.body.classList.add('dark-mode'); } catch {}
   </script>
   <slot />
+  {!chapterFooter && <SiteFooter />}
   {themeFab && (
     <!-- Botão flutuante de modo noturno (páginas sem barra própria) -->
     <button id="theme-toggle-btn" class="theme-fab" onclick="toggleDarkMode()" aria-pressed="false" title="Ativar modo noturno" aria-label="Alternar modo noturno"></button>

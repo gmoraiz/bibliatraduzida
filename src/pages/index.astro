@@ -36,31 +36,23 @@ const jsonLd = {
 // No desktop cada janela reúne um ou dois grupos. Nas telas menores os grupos seguem em sequência.
 const testaments = buildArcade(CANONICAL_BOOK_CATALOG);
 
-// Dados do índice e do histórico de leitura
-const bookTitleMap = Object.fromEntries(CANONICAL_BOOK_CATALOG.map(b => [b.id, b.tituloIndice]));
-const editionNameMap = Object.fromEntries(editions.map(e => [e.id, e.edicao]));
-const homeDataJson = JSON.stringify({ bookTitleMap, editionNameMap });
+const editionNames = JSON.stringify(Object.fromEntries(editions.map(e => [e.id, e.edicao])));
 ---
 <Base {title} {description} canonical="https://bibliatraduzida.com/" {jsonLd} themeFab={false}>
   <ReaderTopbar mode="home">
     <button class="home-editions" type="button" data-sheet="edition-sheet" aria-haspopup="dialog">
       <Icon name="library" />Edições
     </button>
-    <a class="icon-btn home-resume" href="/figueiredo/genesis/1/" data-resume>
-      <Icon name="book" size={26} /><span>Continue lendo</span>
-    </a>
-    <a class="home-liturgy" href="/liturgia/"><Icon name="calendar" />Liturgia de hoje</a>
   </ReaderTopbar>
   <EditionSheet />
 <div id="home-page">
   <svg class="home-masonry" aria-hidden="true"></svg>
   <header class="home-header">
-    <h1>Bíblia Traduzida</h1>
-    <p>Tradução do Padre Antônio Pereira de Figueiredo</p>
+    <h1>Bíblia traduzida por Padre Antônio Pereira de Figueiredo</h1>
     <div class="home-last" aria-hidden="true"><strong></strong><span></span></div>
   </header>
 
-  <main>
+  <main id="conteudo">
     <section id="continue-reading" hidden>
       <h2>Continuar lendo</h2>
       <div id="continue-cards"></div>
@@ -167,17 +159,18 @@ const homeDataJson = JSON.stringify({ bookTitleMap, editionNameMap });
   })();
 </script>
 <BookPicker home chapters={chaptersByBook('figueiredo')} introductions={booksWithIntroduction('figueiredo')} />
-<script id="home-data" type="application/json" set:html={homeDataJson}></script>
+<script id="edition-names" type="application/json" set:html={editionNames}></script>
 <script>
   import '../scripts/testament-tabs.js';
-  import { resumeHref } from '../scripts/reading-position.js';
+  import { lastReading, resumeHref } from '../scripts/reading-position.js';
 
   // A raiz retoma a leitura. A casinha do PWA pede explicitamente o índice.
   if (document.documentElement.classList.contains('installed') && location.hash !== '#inicio') {
     location.replace(resumeHref());
   } else {
     interface Reading { chapter: number; bookId: string; editionId: string; compare?: string[] }
-    const { bookTitleMap, editionNameMap } = JSON.parse(document.getElementById('home-data')!.textContent!);
+    const [bookTitleMap, editionNameMap] = ['book-titles', 'edition-names']
+      .map(id => JSON.parse(document.getElementById(id)!.textContent!));
     const key = 'biblia:last-navigation';
     function refresh() {
       let entries: Reading[] = [];
@@ -201,18 +194,12 @@ const homeDataJson = JSON.stringify({ bookTitleMap, editionNameMap });
         link.append(edition);
         return link;
       }));
-      // O botão do desktop diz o que o próprio endereço de retomada vai abrir.
-      const [, lastEdition, lastBook, lastChapter] = resumeHref().split('/');
-      const label = entries.length ? 'Continue lendo' : 'Comece a ler';
-      const reading = bookTitleMap[lastBook] + ' ' + lastChapter;
-      const editionName = editionNameMap[lastEdition];
-      const resume = document.querySelector<HTMLElement>('.home-resume')!;
-      resume.dataset.lastBook = lastBook;
-      resume.setAttribute('aria-label', `${label}: ${reading}, ${editionName}`);
-      resume.querySelector('span')!.textContent = label;
+      // Ao apontar o atalho, o título mostra a passagem que ele vai abrir e a edição.
+      const last = lastReading();
+      document.querySelector<HTMLElement>('.topbar-links [data-resume]')!.dataset.lastBook = last.book;
       const preview = document.querySelector('.home-last')!;
-      preview.querySelector('strong')!.textContent = reading;
-      preview.querySelector('span')!.textContent = (entries.length ? 'Última leitura' : 'Comece pelo início') + ' · ' + editionName;
+      preview.querySelector('strong')!.textContent = bookTitleMap[last.book] + ' ' + last.chapter;
+      preview.querySelector('span')!.textContent = (last.started ? 'Última leitura' : 'Comece pelo início') + ' · ' + editionNameMap[last.edition];
     }
     refresh();
     window.addEventListener('pageshow', refresh);
@@ -229,8 +216,8 @@ const homeDataJson = JSON.stringify({ bookTitleMap, editionNameMap });
 </script>
 
 <style>
-  #home-page { max-width: var(--app-width); margin: auto; padding: 0 20px 48px; }
-  .home-editions, .home-liturgy {
+  #home-page { max-width: var(--app-width); margin: auto; padding: 0 20px 12px; }
+  .home-editions {
     display: flex;
     align-items: center;
     gap: 8px;
@@ -243,13 +230,15 @@ const homeDataJson = JSON.stringify({ bookTitleMap, editionNameMap });
     overflow-wrap: anywhere;
   }
   .home-editions { margin-right: auto; }
-  .home-liturgy { margin-inline: 12px; }
-  .home-liturgy:hover, .home-editions:hover { text-decoration: underline; }
-  .home-resume.icon-btn, .home-masonry, .home-last, .home-arch, .home-glass, .pane-label { display: none; }
+  .home-editions:hover { text-decoration: underline; }
+  .home-masonry, .home-last, .home-arch, .home-glass, .pane-label { display: none; }
   .home-window { display: contents; }
-  .home-header { text-align: center; margin: 0 auto 24px; color: var(--accent); }
-  .home-header h1 { font: 600 clamp(1.75rem, 4vw, 2.25rem)/1.4 var(--font-text); }
-  .home-header p { color: var(--ink-soft); margin: 6px auto 0; font: italic 1rem/1.56 var(--font-text); text-wrap: balance; }
+  .home-header { text-align: center; margin: 8px auto 24px; color: var(--accent); }
+  .home-header h1 {
+    font: 600 clamp(1.25rem, 3vw, 1.75rem)/1.4 var(--font-text);
+    text-wrap: balance;
+    overflow-wrap: anywhere;
+  }
   .testament-tabs { max-width: 33rem; margin: auto; }
   .home-testament[role=tabpanel] > h2 { display: none; }
   .home-group { margin-top: 24px; }
@@ -303,11 +292,8 @@ const homeDataJson = JSON.stringify({ bookTitleMap, editionNameMap });
      As medidas acompanham a tela, para os 73 livros caberem sem rolagem. Os mínimos em rem
      prevalecem com a letra ampliada ou em janelas muito baixas, e então a página rola. */
   @media (min-width: 64em) {
-    .home-editions, .home-liturgy { padding-inline: 12px; border-radius: 8px; }
-    .home-editions { margin-left: -12px; }
-    .home-liturgy { margin-inline: 0; }
-    .home-editions:hover, .home-liturgy:hover { background: var(--accent-soft); text-decoration: none; }
-    .home-resume.icon-btn { display: inline-flex; }
+    .home-editions { padding-inline: 12px; border-radius: 8px; }
+    .home-editions:hover { background: var(--accent-soft); text-decoration: none; }
     #continue-reading, .list-label { display: none; }
     .pane-label { display: inline; }
 
@@ -321,9 +307,10 @@ const homeDataJson = JSON.stringify({ bookTitleMap, editionNameMap });
       --pad: clamp(4px, 1.1svh, 10px);
       position: relative;
       display: grid;
-      grid-template: clamp(5.25rem, 14svh, 7.625rem) auto / 100%;
+      grid-template: minmax(clamp(5rem, 14svh - 18px, 7.625rem), auto) auto / 100%;
       align-content: center;
-      min-height: calc(100svh - max(64px, 3.625rem));
+      /* A barra de leitura e os links abaixo da arcada completam a tela. */
+      min-height: calc(100svh - max(64px, 3.625rem) - 48px);
       padding-block: 0 4px;
     }
 
@@ -339,18 +326,24 @@ const homeDataJson = JSON.stringify({ bookTitleMap, editionNameMap });
     .home-arch :global(.joints) { stroke-dasharray: .065 .935; }
     .home-arch :global(.lights) { stroke: var(--accent); stroke-dasharray: 1; opacity: var(--luz); }
 
-    /* Título. A última leitura aparece no lugar dele ao apontar “Continue lendo”. */
+    /* Título. A última leitura aparece no lugar dele ao apontar “Continuar lendo”. */
     .home-header, .home-last {
       display: flex;
       flex-direction: column-reverse;
       justify-content: center;
-      padding-top: clamp(12px, 2.4svh, 20px);
     }
-    .home-header { position: relative; margin: 0; }
-    .home-last { position: absolute; inset: 0; }
-    .home-header :is(h1, strong) { color: var(--ink); font: 600 clamp(1.6rem, 4.4svh, 2.25rem)/1.25 var(--font-text); }
-    .home-header :is(p, span) {
-      margin: 0;
+    .home-header { position: relative; margin: 0; padding-top: clamp(22px, 3.2svh, 32px); }
+    .home-header h1 {
+      width: 65%;
+      margin-inline: auto;
+      font-size: clamp(.875rem, 1.4vw, 1.125rem);
+      line-height: 1.45;
+      text-transform: uppercase;
+      letter-spacing: .125rem;
+    }
+    .home-last { position: absolute; inset: 0; padding-top: clamp(12px, 2.4svh, 20px); }
+    .home-last strong { color: var(--ink); font: 600 clamp(1.6rem, 4.4svh, 2.25rem)/1.25 var(--font-text); }
+    .home-last span {
       color: var(--accent);
       font: 600 clamp(.7rem, 1.02vw, .8125rem)/1.615 var(--font-text);
       letter-spacing: .11em;
@@ -398,7 +391,10 @@ const homeDataJson = JSON.stringify({ bookTitleMap, editionNameMap });
     /* Dar mais altura à iluminura sem reduzir os alvos nas telas de toque. */
     @media (pointer: fine) {
       .home-window[data-window="historicos"] { --row: clamp(1.125rem, 2.6svh, 1.75rem); }
-      .home-window[data-window="menores"] { --row: clamp(1.125rem, 2.87svh, 1.8rem); }
+      .home-window[data-window="menores"] {
+        /* Das dezesseis linhas de altura, reservar a cena de friso a friso. */
+        --row: clamp(1.125rem, (16 * var(--row-base) - var(--pane) * var(--proporcao-profetas)) / var(--rows), 1.8rem);
+      }
       .home-window[data-window="paulinas"] { --row: clamp(1.125rem, 2.56svh, 1.75rem); }
       .home-window[data-window="catolicas"] { --row: clamp(1.125rem, 2.95svh, 1.875rem); }
     }
@@ -450,7 +446,8 @@ const homeDataJson = JSON.stringify({ bookTitleMap, editionNameMap });
     .home-book-list a:is(:hover, .marked) { color: var(--accent); text-decoration: none; }
     .home-book-list a:focus-visible { outline: 2px solid var(--accent); outline-offset: -3px; }
     /* O vermelho precisa de mais claridade em volta que o preto. */
-    .home-book-list a:is(:hover, .marked), .home-group + .home-group h3 {
+    .home-book-list a:is(:hover, .marked), .home-window[data-window="pentateuco"] a:focus-visible,
+    .home-group + .home-group h3 {
       text-shadow: 0 0 2px var(--paper), 0 0 2px var(--paper), 0 0 3px var(--paper), 0 0 3px var(--paper),
         0 0 4px var(--paper), 0 0 4px var(--paper), 0 0 6px var(--paper), 0 0 6px var(--paper),
         0 0 9px var(--paper), 0 0 9px var(--paper);
@@ -489,35 +486,40 @@ const homeDataJson = JSON.stringify({ bookTitleMap, editionNameMap });
       inset-inline: 9.6%;
       mask: linear-gradient(#000 var(--names), transparent calc(var(--names) + 4px));
     }
-    /* O traço do Pentateuco fica à vista. O véu aparece só com a cor. */
+    /* O halo das letras mantém a iluminura à vista sob um véu leve. */
     .home-window[data-window="pentateuco"] .home-glass::after {
       --below: linear-gradient(#000 var(--names), transparent calc(var(--names) + 5px));
-      --column: linear-gradient(90deg, transparent 5%, #000 11% 89%, transparent 95%);
-      background: color-mix(in srgb, #d3a05c 20%, var(--paper));
-      opacity: calc(.45 * var(--luz));
+      --column: linear-gradient(90deg, transparent 4%, #000 12% 88%, transparent 96%);
+      opacity: calc(.2 * var(--luz));
     }
-    /* O véu suaviza os ramos em repouso e o pergaminho ao acender,
-       sem cobrir os frisos ou a inicial. */
-    .home-window[data-window="historicos"] .home-glass::after {
+    .home-window[data-window="pentateuco"] .home-book-list a:focus-visible { color: var(--accent); }
+    /* O véu suaviza os ramos e lírios em repouso e sai ao acender o pergaminho. */
+    .home-window:is([data-window="historicos"], [data-window="poeticos"]) .home-glass::after {
       inset-inline: 11%;
       mask: linear-gradient(#000 var(--names), transparent calc(var(--names) + 3px));
-      opacity: calc(20% + .48 * var(--luz));
+      opacity: calc(20% - .2 * var(--luz));
+    }
+    .home-window[data-window="poeticos"] .home-glass::after {
+      mask: linear-gradient(#000 calc(var(--names) - .4 * var(--row)), transparent calc(var(--names) + 4px));
     }
     /* O pergaminho já dá contraste aos nomes. Ao acender, o véu e o halo largo
        cedem lugar à textura até o friso da iluminura. */
     .home-window:is([data-window="maiores"], [data-window="menores"], [data-window="paulinas"]) .home-glass::after {
       --below: linear-gradient(#000 var(--names), transparent calc(var(--names) + 6px));
-      opacity: calc(74% - .74 * var(--luz));
+      opacity: calc(var(--veu, .74) * (100% - var(--luz)));
     }
-    .home-window:is([data-window="historicos"], [data-window="maiores"], [data-window="menores"], [data-window="paulinas"]) .home-book-list a {
+    .home-window:is([data-window="historicos"], [data-window="poeticos"], [data-window="maiores"], [data-window="menores"], [data-window="paulinas"]) .home-book-list a {
       --halo: color-mix(in srgb, transparent var(--luz), var(--paper));
       text-shadow: 0 0 2px var(--paper), 0 0 3px var(--halo), 0 0 5px var(--halo);
     }
-    .home-window:is([data-window="historicos"], [data-window="maiores"], [data-window="menores"], [data-window="paulinas"]) .home-book-list a:is(:hover, .marked) {
+    .home-window:is([data-window="historicos"], [data-window="poeticos"], [data-window="maiores"], [data-window="menores"], [data-window="paulinas"]) .home-book-list a:is(:hover, .marked) {
       text-shadow: 0 0 2px var(--paper), 0 0 2px var(--paper), 0 0 5px var(--paper);
     }
-    /* As duas cartas aos Tessalonicenses ficam entre os filetes do vitral. */
-    .home-window[data-window="paulinas"] .home-glass::after { inset-inline: 9.6%; }
+    /* O véu mais leve deixa os raios à vista entre os filetes do vitral. */
+    .home-window[data-window="paulinas"] .home-glass::after {
+      --veu: .42;
+      inset-inline: 9.6%;
+    }
     .home-window[data-window="paulinas"] .home-book-list .tight a {
       font-size: min(.92em, var(--pane) / 10);
       letter-spacing: -.04em;
@@ -528,9 +530,8 @@ const homeDataJson = JSON.stringify({ bookTitleMap, editionNameMap });
   }
   @media (max-width: 600px) {
     #home-page { padding-inline: 16px; }
-    .home-header p { max-width: 18rem; }
     .home-book-list { grid-template-columns: repeat(2, minmax(0, 1fr)); }
-    .home-liturgy, .home-editions { font-size: .875rem; }
+    .home-editions { font-size: .875rem; }
   }
 </style>
 </Base>

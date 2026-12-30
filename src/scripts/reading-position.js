@@ -28,21 +28,33 @@ function positiveInteger(value) {
 }
 
 // Nunca use um endereço fornecido pelo armazenamento como destino da abertura.
-export function resumeHref(entry = historyEntries()[0]) {
+function savedHref(entry) {
   const { editionId, bookId, chapter, compare } = entry || {};
   const number = positiveInteger(chapter);
-  if (!number || typeof editionId !== 'string' || typeof bookId !== 'string') return START;
+  if (!number || typeof editionId !== 'string' || typeof bookId !== 'string') return null;
   const data = document.getElementById('reading-catalog');
-  if (!data) return START;
+  if (!data) return null;
   const catalog = JSON.parse(data.textContent);
-  if (!Object.hasOwn(catalog, editionId) || !Object.hasOwn(catalog[editionId], bookId)) return START;
+  if (!Object.hasOwn(catalog, editionId) || !Object.hasOwn(catalog[editionId], bookId)) return null;
   const chapters = catalog[editionId][bookId];
-  if (Array.isArray(chapters) ? !chapters.includes(number) : number > chapters) return START;
+  if (Array.isArray(chapters) ? !chapters.includes(number) : number > chapters) return null;
 
   const extras = Object.keys(catalog).filter(id => id !== editionId &&
     Array.isArray(compare) && compare.includes(id));
   const query = extras.length ? '?compare=' + extras.join(',') : '';
   return `/${editionId}/${bookId}/${number}/${query}#retomar`;
+}
+
+export function resumeHref(entry = historyEntries()[0]) {
+  return savedHref(entry) ?? START;
+}
+
+// O que o atalho de retomada vai abrir. Sem leitura válida, propõe o início da Bíblia.
+export function lastReading() {
+  const saved = savedHref(historyEntries()[0]);
+  const href = saved ?? START;
+  const [, edition, book, chapter] = href.split('/');
+  return { href, started: saved !== null, edition, book, chapter };
 }
 
 function saveEntry(entry) {

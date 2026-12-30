@@ -38,6 +38,7 @@ async function fetchPreview(path) {
   page.append(...source.querySelectorAll('#topbar, #nav, #col-primary, #bottomnav'));
   page.querySelectorAll('.tool-menu > nav, .fn-popup, .pdf-fallback-header > :not(.summary), script, iframe, dialog')
     .forEach(node => node.remove());
+  page.querySelector('.topbar-links')?.replaceWith(document.querySelector('.topbar-links').cloneNode(true));
   page.querySelectorAll('[id], [name]').forEach(node => {
     node.removeAttribute('id');
     node.removeAttribute('name');

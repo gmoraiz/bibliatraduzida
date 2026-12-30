@@ -95,6 +95,11 @@ for (const path of ['/leitura/', ...sitemap]) {
   checkPdfs(html, path);
   const head = html.split('</head>', 1)[0];
   const markup = html.replace(/<script\b[^>]*>[\s\S]*?<\/script>/g, '');
+  const footer = markup.match(/<footer\b[^>]*class="site-footer"[^>]*>([\s\S]*?)<\/footer>/)?.[1];
+  assert(footer, path + ' sem rodapé do site');
+  for (const target of ['/creditos/', '/privacidade/']) {
+    if (target !== path) assert(footer.includes('href="' + target + '"'), path + ' sem link no rodapé para ' + target);
+  }
   const ids = new Set();
   for (const [, id] of markup.matchAll(/\sid="([^"]*)"/g)) {
     assert(id && !/\s/.test(id) && !ids.has(id), path + ' ID inválido ou repetido: ' + id);

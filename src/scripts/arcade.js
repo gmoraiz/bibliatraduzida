@@ -5,7 +5,7 @@ const page = document.getElementById('home-page');
 const panes = [...page.querySelectorAll('.home-window')];
 const books = page.querySelector('.home-books');
 const header = page.querySelector('.home-header');
-const resume = document.querySelector('.home-resume');
+const resume = document.querySelector('.topbar-links [data-resume]');
 const sheet = document.getElementById('book-selector');
 const calm = matchMedia('(prefers-reduced-motion: reduce)');
 
@@ -67,7 +67,7 @@ async function show(pane, id) {
 }
 
 // ── Luz ──
-// O ponteiro, o foco, o painel de capítulos e o botão “Continue lendo” podem manter uma janela acesa.
+// O ponteiro, o foco, o painel de capítulos e o atalho “Continuar lendo” podem manter uma janela acesa.
 // Se mais de um indicar um livro, vale o primeiro desta ordem. Sem livro, volta a arte da janela.
 const lights = { pointer: null, focus: null, sheet: null, resume: null };
 
@@ -104,8 +104,8 @@ books.addEventListener('click', event => { chosen = bookOf(event); }, true);
 new MutationObserver(() => light('sheet', sheet.open ? chosen : null))
   .observe(sheet, { attributeFilter: ['open'] });
 
-// ── Continue lendo ──
-// Ao apontar o botão, a página mostra onde a leitura parou.
+// ── Continuar lendo ──
+// Ao apontar o atalho, a página mostra onde a leitura parou.
 let wait;
 function preview() {
   header.classList.add('previewing');

@@ -21,7 +21,7 @@ A [camada adaptativa](../../apps/android/app/src/main/res/mipmap-anydpi-v26/ic_l
 
 ## Origem e manutenção
 
-O [retrato oval do site](../../public/pe.figueiredo.png), de 292 × 417 px, serviu como referência para a edição por IA. A imagem ampliada reconstitui detalhes da gravura e prolonga os ombros. Para consulta histórica, use o original. O [livro do Android anterior](historico/ic_bible.xml) está preservado aqui. O site e o PWA usam [public/icons](../../public/icons/). A aba do navegador usa o mesmo retrato de 192 px do PWA, com fundo amarelo. Os PNGs de 180, 192 e 512 px seguem o recorte do Google Play. A versão `maskable-512.png` tem margem adicional para as máscaras do sistema.
+A [ficha do Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Padre_Ant%C3%B3nio_Pereira_de_Figueiredo.png) identifica o retrato como obra anônima do século XVIII em domínio público e cita Cândido dos Santos (2005). O [retrato oval do site](../../public/pe.figueiredo.png), de 292 × 417 px, serviu como referência para a edição por IA. A imagem ampliada reconstitui detalhes da gravura e prolonga os ombros. Para consulta histórica, use o original. O [livro do Android anterior](historico/ic_bible.xml) está preservado aqui. O site e o PWA usam [public/icons](../../public/icons/). A aba do navegador usa o mesmo retrato de 192 px do PWA, com fundo amarelo. Os PNGs de 180, 192 e 512 px seguem o recorte do Google Play. A versão `maskable-512.png` tem margem adicional para as máscaras do sistema.
 
 Para refazer os recursos a partir do PNG e do SVG, na raiz do monorepo com as dependências do npm instaladas, execute
 

@@ -17,13 +17,13 @@ const edition = editions.find(e => e.id === 'figueiredo')!;
         <h1>Liturgia diária<span id="ciclo"></span></h1>
         <span><span class="visually-hidden">Edição </span>{edition.edicao}</span>
       </div>
-      <button type="button" class="icon-btn" id="compartilhar-liturgia" hidden
+      <button slot="actions" type="button" class="icon-btn" id="compartilhar-liturgia" hidden
         aria-label="Compartilhar link da liturgia" title="Compartilhar link da liturgia">
-        <Icon name="share" size={24} />
+        <Icon name="share" />
       </button>
     </ReaderTopbar>
   </div>
-  <main class="liturgia">
+  <main id="conteudo" class="liturgia">
     <div role="status">
       <a id="novo-dia" href="/liturgia/" hidden>A data mudou. Ver as leituras de hoje →</a>
     </div>

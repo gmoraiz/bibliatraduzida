@@ -64,6 +64,14 @@ test('os dezesseis Livros Históricos compartilham a unção de Davi sob 2 Macab
   assert.ok(livros.every(livro => !temCena(livro.id)));
 });
 
+test('os sete Poéticos e Sapienciais compartilham Davi com a harpa sob Eclesiástico', async () => {
+  const livros = janelas.find(p => p.id === 'poeticos').groups[0].books;
+  assert.equal(livros.length, 7);
+  assert.equal(livros.at(-1).id, 'eclesiastico');
+  assert.ok(livros.every(livro => !temCena(livro.id)));
+  assert.match(await cena('poeticos'), /<svg class="florao"/);
+});
+
 test('os seis livros dos Profetas Maiores compartilham a inicial de Isaías', async () => {
   const profetas = janelas.find(p => p.id === 'maiores').groups[0].books;
   assert.equal(profetas.length, 6);
@@ -118,6 +126,7 @@ test('as sete Epístolas Católicas usam os quatro medalhões da janela, um por 
 test('as reproduções sob demanda têm o mesmo enquadramento dos desenhos', async () => {
   for (const [id, arquivo, sobreLosangos] of [
     ['historicos', 'historicos.webp'],
+    ['poeticos', 'poeticos.webp'],
     ['maiores', 'profetas-maiores.webp'],
     ['evangelhos', 'evangelhos.webp', true],
     ['atos-dos-apostolos', 'atos.webp', true],
@@ -138,9 +147,22 @@ test('as reproduções sob demanda têm o mesmo enquadramento dos desenhos', asy
   assert.match(css, /\.seen \.foto \{ display: block;/);
 });
 
+test('nenhuma reprodução pesa na abertura: o CSS só as pede na janela já apontada', () => {
+  const css = readFileSync(new URL('../src/styles/vitrais.css', import.meta.url), 'utf8').replace(/\/\*[\s\S]*?\*\//g, '');
+  const regras = [...css.matchAll(/([^{}]+)\{([^{}]*)\}/g)].filter(([, , corpo]) => /url\([^)]*\.webp/.test(corpo));
+  assert.ok(regras.length);
+  for (const [, seletor] of regras) {
+    for (const parte of seletor.split(',')) assert.match(parte, /\.home-window\.seen /, parte.trim() + ' baixa a imagem ao abrir a página');
+  }
+});
+
 test('cada evangelista tem o próprio vitral, baixado só quando a janela é apontada', () => {
   const doGrupo = CANONICAL_BOOK_CATALOG.filter(b => b.grupo === 'Evangelhos').map(b => b.id);
   assert.deepEqual(Object.keys(evangelistas), doGrupo);
+  for (const id of doGrupo) {
+    assert.match(evangelistas[id], /<path\b/, id + ' precisa do desenho vetorial');
+    assert.doesNotMatch(evangelistas[id], /<(image|img)\b/, id + ' não deve depender de uma fotografia');
+  }
   for (const arquivo of ['../src/scripts/arcade.js', '../src/vitrais/cenas.js']) {
     const codigo = readFileSync(new URL(arquivo, import.meta.url), 'utf8');
     assert.doesNotMatch(codigo, /from '[^']*evangelistas\.js'/, arquivo + ' põe os evangelistas na abertura da página');

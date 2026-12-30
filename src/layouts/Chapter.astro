@@ -1,4 +1,5 @@
 ---
+import SiteFooter from '../components/SiteFooter.astro';
 import Icon from '../components/ReaderIcon.astro';
 import ReaderSheet from '../components/ReaderSheet.astro';
 import BookPicker from '../components/BookPicker.astro';
@@ -49,7 +50,7 @@ const pageDataJson = JSON.stringify({
   nextBookId,
 });
 ---
-<Base {title} {description} {canonical} noindex={offline} lang={edition.idioma} {hreflang} {jsonLd} themeFab={false}>
+<Base chapterFooter {title} {description} {canonical} noindex={offline} lang={edition.idioma} {hreflang} {jsonLd} themeFab={false}>
 
 <div id="install-popup" class="install-popup" role="dialog" aria-live="polite" aria-label="Instalar aplicativo" hidden>
   <div class="install-popup-content">
@@ -100,6 +101,7 @@ const pageDataJson = JSON.stringify({
     <h1 class="reading-title">
       <button id="chapter-picker" type="button" aria-haspopup="dialog" title="Escolher capítulo">
         <span id="chapter-unit">{livro === 'salmos' ? 'Salmo' : 'Capítulo'}</span> <span id="nav-ch-num">{capitulo}</span>
+        <svg class="chev" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="6 9 12 15 18 9"/></svg>
       </button>
     </h1>
     <Fragment set:html={renderChapterTitleNote(chapterData, 'main')} />
@@ -224,6 +226,7 @@ const pageDataJson = JSON.stringify({
     {offline && <><a class="home-link" href="/">Página inicial</a><span aria-hidden="true"> · </span></>}
     <a href="mailto:gmoraizsilva@gmail.com">Reportar um problema</a>
   </p>
+  <SiteFooter />
 </div>
 
 <BookPicker {chapters} introductions={offline ? [] : booksWithIntroduction(edition.id)} />

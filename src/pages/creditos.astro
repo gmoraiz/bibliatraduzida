@@ -1,7 +1,15 @@
 ---
+import volumes from '../data/volumes.json';
+import literata from '../../apps/android/app/src/main/assets/licenses/Literata-OFL.txt?raw';
+import apache from '../../apps/android/app/src/main/assets/licenses/Apache-2.0.txt?raw';
+import ambo from '../../shared/liturgia/fontes/LICENCA-ambo.txt?raw';
+import astro from '../../node_modules/astro/LICENSE?raw';
+import david from '../licencas/David-Libre-OFL.txt?raw';
+import colonia from '../vitrais/evangelistas.webp?url';
 import Base from '../layouts/Base.astro';
 import criacao from '../vitrais/pentateuco.webp?url';
 import uncao from '../vitrais/historicos.webp?url';
+import davi from '../vitrais/poeticos.webp?url';
 import isaias from '../vitrais/profetas-maiores.webp?url';
 import paulo from '../vitrais/paulinas.webp?url';
 import tiago from '../vitrais/carta-tiago.webp?url';
@@ -11,8 +19,8 @@ import judas from '../vitrais/carta-judas.webp?url';
 import apocalipse from '../vitrais/apocalipse.webp?url';
 ---
 <Base
-  title="Créditos dos vitrais · Bíblia Traduzida"
-  description="Conheça as obras, os autores e as fotografias que deram origem aos vitrais da página inicial da Bíblia Traduzida."
+  title="Créditos e licenças · Bíblia Traduzida"
+  description="Fontes das imagens e dos textos, autores dos vitrais e licenças das fontes tipográficas, dos dados e do software da Bíblia Traduzida."
   canonical="https://bibliatraduzida.com/creditos/"
   themeFab={false}
 >
@@ -23,10 +31,17 @@ import apocalipse from '../vitrais/apocalipse.webp?url';
         aria-pressed="false" aria-label="Tema escuro"></button>
     </header>
 
-    <h1>Créditos dos vitrais</h1>
+    <h1>Créditos e licenças</h1>
+    <nav aria-label="Nesta página">
+      <a href="#pentateuco">Vitrais</a>
+      <a href="#icones">Ícones</a>
+      <a href="#edicoes">Edições</a>
+      <a href="#liturgia">Liturgia</a>
+      <a href="#licencas">Fontes e software</a>
+    </nav>
     <p>
-      No computador, as janelas da página inicial acendem quando você aponta um livro.
-      Aqui estão as fontes das imagens usadas nesses vitrais. Os demais desenhos são próprios do site.
+      Os vitrais aparecem na página inicial em telas grandes. Cada obra tem sua própria
+      indicação de autoria e de uso. Os links levam às fichas das imagens e aos termos das licenças.
     </p>
 
     <section aria-labelledby="pentateuco">
@@ -82,6 +97,33 @@ import apocalipse from '../vitrais/apocalipse.webp?url';
         </dl>
         <img src={uncao} width="596" height="584" loading="lazy"
           alt="Dentro da letra D, Samuel derrama óleo sobre a cabeça de Davi, que se inclina de mãos postas." />
+      </div>
+    </section>
+
+    <section aria-labelledby="poeticos">
+      <h2 id="poeticos">Poéticos e Sapienciais</h2>
+      <div class="iluminura">
+        <dl>
+          <dt>Obra</dt>
+          <dd>
+            Davi tocando harpa, do
+            <a href="https://searcharchives.bl.uk/catalog/040-002105811" hreflang="en">Saltério de Westminster</a>.
+            Inglaterra, por volta de 1200. Iluminura sobre pergaminho.
+          </dd>
+          <dt>Imagem</dt>
+          <dd>
+            British Library, Royal MS 2 A XXII, fólio 14v.
+            <a href="https://commons.wikimedia.org/wiki/File:Westminster_Psalter_David.jpg" hreflang="en">Reprodução em domínio público</a>.
+          </dd>
+          <dt>Adaptação</dt>
+          <dd>
+            No manuscrito, Davi toca a harpa sob quatro sinos, na página em frente ao
+            <a href="/figueiredo/salmos/1/">Salmo 1</a>. Na janela, a cena fica abaixo de
+            Eclesiástico. Os lírios entre os losangos aludem ao Cântico dos Cânticos.
+          </dd>
+        </dl>
+        <img src={davi} width="497" height="750" loading="lazy"
+          alt="Davi coroado, sentado num trono azul, toca uma harpa dourada sob quatro sinos." />
       </div>
     </section>
 
@@ -166,21 +208,30 @@ import apocalipse from '../vitrais/apocalipse.webp?url';
       <dl>
         <dt>Obra</dt>
         <dd>
-          Janela central das cinco <a href="https://de.wikipedia.org/wiki/Bayernfenster" hreflang="de">janelas bávaras</a>
-          da Catedral de Colônia, na Alemanha
+          <a href="https://www.koelner-dom.de/kunstwerke/bayernfenster/beweinungsfenster" hreflang="de">Janela da Lamentação</a>,
+          na Catedral de Colônia, Alemanha. Os quatro evangelistas ocupam a base desse vitral,
+          instalado em 1848.
         </dd>
         <dt>Autores</dt>
-        <dd>Heinrich Maria von Hess e Joseph Anton Fischer, de 1846 a 1848. Domínio público.</dd>
+        <dd>Heinrich Maria von Hess e Joseph Anton Fischer. Domínio público.</dd>
+        <dt>Figuras dos evangelistas</dt>
+        <dd>
+          Redesenhamos os rostos, as vestes e os livros com base em uma reprodução da janela
+          fornecida ao projeto. Simplificamos os traços e as cores para a leitura em tela.
+          A autoria e a licença da fotografia de referência ainda não foram identificadas.
+        </dd>
         <dt>Anjo, leão, boi e águia</dt>
         <dd>
-          Adaptados da <a href="https://commons.wikimedia.org/wiki/File:Koelner_Dom_-_Bayernfenster_08.jpg">fotografia</a>
-          © Raimond Spekking / <a href="https://creativecommons.org/licenses/by-sa/4.0/deed.pt-br" rel="license">CC BY-SA 4.0</a>
-          (via Wikimedia Commons). Simplificamos os tons, clareamos as sombras, completamos as
-          bordas e retiramos a moldura. Os quatro desenhos seguem a mesma licença da fotografia.
+          Os quatro símbolos foram redesenhados a partir dos medalhões da
+          <a href="https://commons.wikimedia.org/wiki/File:Koelner_Dom_-_Bayernfenster_08.jpg">fotografia de Colônia</a>, © Raimond Spekking,
+          via Wikimedia Commons. Clareamos as sombras, simplificamos as cores e retiramos as molduras
+          para colocar cada símbolo junto aos pés do evangelista. A fotografia abaixo e as adaptações
+          dos símbolos seguem a licença
+          <a href="https://creativecommons.org/licenses/by-sa/4.0/deed.pt-br" rel="license">CC BY-SA 4.0</a>.
         </dd>
-        <dt>Santos</dt>
-        <dd>Redesenhados de outra fotografia da mesma janela, de autoria não identificada.</dd>
       </dl>
+      <img class="colonia" src={colonia} width="1600" height="1022" loading="lazy"
+        alt="Na janela de Colônia, da esquerda para a direita, Marcos, Mateus, Lucas e João." />
     </section>
 
     <section aria-labelledby="atos-dos-apostolos">
@@ -278,6 +329,91 @@ import apocalipse from '../vitrais/apocalipse.webp?url';
           alt="São João escreve com uma pena. Atrás dele, um anjo aponta para a cidade iluminada sobre as nuvens." />
       </div>
     </section>
+    <section aria-labelledby="icones">
+      <h2 id="icones">Retrato e ícones</h2>
+      <div class="iluminura">
+        <p>
+          O <a href="https://commons.wikimedia.org/wiki/File:Padre_Ant%C3%B3nio_Pereira_de_Figueiredo.png">retrato do padre Antônio Pereira de Figueiredo</a>
+          é obra de autor desconhecido do século XVIII, em domínio público. A ficha do Wikimedia Commons
+          cita Cândido dos Santos, <cite>Padre António Pereira Figueiredo — Erudição e Polémica na Segunda Metade do Século XVIII</cite>
+          (Roma Editora, 2005). Para os ícones do site, usamos inteligência artificial
+          para ampliar o retrato e prolongar os ombros. Acrescentamos o fundo amarelo e adaptamos o enquadramento.
+        </p>
+        <img src="/pe.figueiredo.png" width="292" height="417" loading="lazy" alt="Retrato oval do padre Figueiredo antes da adaptação." />
+      </div>
+      <p>Os ícones dos controles de leitura, a textura de pergaminho e as tramas geométricas dos vitrais são desenhos do projeto.</p>
+    </section>
+
+    <section aria-labelledby="edicoes">
+      <h2 id="edicoes">Textos, fac-símiles e notas</h2>
+      <dl>
+        <dt>Tradução do padre Figueiredo</dt>
+        <dd>
+          Os textos, as páginas em PDF, os diagramas e os recortes de trechos danificados
+          vêm dos <a href="https://drive.google.com/drive/folders/1mvO_FCFjprnPMe1lRw9zQQ5FbRCMVkFC">volumes da edição original</a>
+          e da <a href="https://alexandriacatolica.blogspot.com/2021/01/colecao-biblia-vulgata-pe-figueiredo.html">coleção de 1950 na Alexandria Católica</a>.
+          A coleção de 1950 credita as ilustrações a Gustave Doré e a organização dos comentários
+          ao padre Santos Farinha. Os estudos adicionais tiveram supervisão do padre Antonio Charbel.
+          O PDF de cada capítulo permite consultar a página impressa. Não identificamos uma licença
+          explícita de redistribuição das digitalizações nem dos acréscimos editoriais de 1950.
+        </dd>
+        <dt>Volumes digitalizados</dt>
+        <dd>
+          {Object.entries(volumes).map(([edicao, livros]) => (
+            <details>
+              <summary>{edicao} · {livros.length} volumes</summary>
+              <ul>
+                {livros.map(({ nome, url }) => <li><a href={url}>{nome}</a></li>)}
+              </ul>
+            </details>
+          ))}
+        </dd>
+        <dt>Wikisource</dt>
+        <dd>
+          A <a href="https://la.wikisource.org/wiki/Vulgata_Clementina">Vulgata Clementina</a> e a
+          <a href="https://en.wikisource.org/wiki/Bible_(Douay-Rheims,_Challoner)">Douay-Rheims, revisão de Challoner</a>
+          foram organizadas por capítulo e versículo. O link de cada capítulo leva à fonte, onde o histórico
+          identifica os colaboradores. Para contribuições protegidas do Wikisource, observe a
+          <a href="https://creativecommons.org/licenses/by-sa/4.0/deed.pt-br" rel="license">CC BY-SA 4.0</a>
+          e os avisos da página de origem. As adaptações dessas contribuições mantêm a mesma licença.
+        </dd>
+      </dl>
+    </section>
+
+    <section aria-labelledby="liturgia">
+      <h2 id="liturgia">Liturgia diária</h2>
+      <p>
+        A seleção das passagens usa referências da <a href="https://diocesedeuberlandia.org.br/liturgia/2026-12-27/">Diocese de Uberlândia</a>,
+        o <a href="https://www.cnbb.org.br/missal-romano-calendario-proprio-dos-santos-brasil/">calendário próprio da CNBB</a>
+        e consultas complementares ao <a href="https://liturgia.pt/leccionarios/lec_Santoral.php">Secretariado Nacional de Liturgia de Portugal</a>
+        e ao <a href="https://www.catholic-resources.org/Lectionary/2002USL-Sanctoral.htm">catálogo de Felix Just</a>.
+        As leituras são apresentadas na tradução de Figueiredo de 1950.
+      </p>
+      <p>
+        Usamos os dados de <a href="https://github.com/igorlaguiar/ambo-liturgical-calendars/tree/af4a22a4014e9a46cadafc4c2ede4aa784f5a6f2">Ambo Liturgical Calendars</a>,
+        de Igor Aguiar, para comparação.
+      </p>
+      <details><summary>Ambo · MIT</summary><pre>{ambo}</pre></details>
+    </section>
+
+    <section aria-labelledby="licencas">
+      <h2 id="licencas">Fontes tipográficas e software</h2>
+      <p>
+        O site usa <a href="https://github.com/googlefonts/literata">Literata</a>,
+        nos estilos regular, seminegrito e itálico. A versão anterior do site usava
+        <a href="https://github.com/google/fonts/tree/main/ofl/davidlibre">David Libre</a>.
+      </p>
+      <details><summary>Literata · SIL Open Font License 1.1</summary><pre>{literata}</pre></details>
+      <details><summary>David Libre · SIL Open Font License 1.1</summary><pre>{david}</pre></details>
+      <p>
+        O site é gerado com <a href="https://github.com/withastro/astro">Astro</a>.
+        Para exibir os fac-símiles, o leitor web carrega
+        <a href="https://github.com/mozilla/pdf.js/tree/v3.11.174">PDF.js 3.11.174</a>
+        (© 2023 Mozilla Foundation) pelo cdnjs.
+      </p>
+      <details><summary>Astro · MIT</summary><pre>{astro}</pre></details>
+      <details><summary>PDF.js · Apache 2.0</summary><pre>{apache}</pre></details>
+    </section>
   </main>
 </Base>
 
@@ -285,9 +421,16 @@ import apocalipse from '../vitrais/apocalipse.webp?url';
   main {
     width: min(var(--measure), 100% - 2rem);
     margin: 0 auto;
-    padding: 1rem 0 4rem;
+    padding: 1rem 0 1.5rem;
     overflow-wrap: anywhere;
   }
+  nav { display: flex; flex-wrap: wrap; gap: 0 1rem; margin-top: .65rem; }
+  details li { list-style: none; }
+  nav a, details li a { display: flex; align-items: center; min-height: 48px; }
+  summary { min-height: 48px; padding-block: .6rem; color: var(--accent); cursor: pointer; }
+  details { border-bottom: 1px solid var(--rule); }
+  pre { white-space: pre-wrap; font: inherit; font-size: .875rem; margin: .5rem 0 1rem; }
+  .colonia { width: 100%; height: auto; margin-top: 1rem; }
   header, header a { display: flex; align-items: center; gap: .5rem; }
   header { justify-content: space-between; border-bottom: 1px solid var(--rule); padding-bottom: .5rem; }
   header a { min-height: 48px; font-weight: 600; text-decoration: none; line-height: 1.3; }
@@ -300,13 +443,13 @@ import apocalipse from '../vitrais/apocalipse.webp?url';
   .iluminura > img { width: min(25%, 7rem); height: auto; margin-top: 1rem; }
   .retratos { display: grid; grid-template-columns: 1fr 1fr; flex: 0 0 34%; gap: 3px; margin-top: 1rem; }
   .retratos img { width: 100%; height: auto; }
-  :is(#historicos, #profetas-maiores, #paulinas) + .iluminura img { width: 32%; }
+  :is(#historicos, #poeticos, #profetas-maiores, #paulinas) + .iluminura img { width: 32%; }
   #profetas-maiores + .iluminura img { clip-path: polygon(0 0, 100% 0, 100% 16%, 95.5% 100%, 0 100%); }
   @media (max-width: 32rem) {
     .iluminura { display: block; }
     .iluminura > img { width: 8rem; display: block; margin-inline: auto; }
     .retratos { width: min(100%, 18rem); margin-inline: auto; }
-    :is(#historicos, #profetas-maiores, #paulinas) + .iluminura img { width: min(100%, 15rem); }
+    :is(#historicos, #poeticos, #profetas-maiores, #paulinas) + .iluminura img { width: min(100%, 15rem); }
   }
   dt { margin-top: 1.1em; color: var(--muted); font-size: .9375rem; }
   dd { margin: .15em 0 0; }

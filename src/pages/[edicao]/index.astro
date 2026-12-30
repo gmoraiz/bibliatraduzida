@@ -68,7 +68,7 @@ const start = getEditionStartUrl(edition);
 <Base title={`${details.title} | Bíblia Traduzida`} description={details.description} canonical={new URL(`/${edition.id}/`, Astro.site).href} themeFab={false}>
   <div id="inicio" class="reading-index edition-index">
     <IndexBar name={edition.edicao} />
-    <main class="index-content">
+    <main id="conteudo" class="index-content">
       <header class="index-title">
         <p class="rubric">{details.caption}</p>
         <h1>{details.heading}</h1>

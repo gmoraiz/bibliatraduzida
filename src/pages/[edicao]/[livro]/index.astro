@@ -72,7 +72,7 @@ const heading = single ? `${unit} único` : `${entries.length} ${unit.toLowerCas
 <Base {title} {description} {canonical} lang={edition.idioma} themeFab={false}>
   <div id="inicio" class="reading-index book-index" lang="pt-BR">
     <IndexBar name={edition.edicao} testament={book?.testamento} />
-    <main class="index-content">
+    <main id="conteudo" class="index-content">
       <header class="index-title">
         <p class="rubric">{book?.grupo}</p>
         <h1 lang={edition.idioma}>{bookIndex.titulo}</h1>
