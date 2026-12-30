@@ -5,7 +5,8 @@ import apache from '../../apps/android/app/src/main/assets/licenses/Apache-2.0.t
 import ambo from '../../shared/liturgia/fontes/LICENCA-ambo.txt?raw';
 import astro from '../../node_modules/astro/LICENSE?raw';
 import david from '../licencas/David-Libre-OFL.txt?raw';
-import colonia from '../vitrais/evangelistas.webp?url';
+import mateusMarcos from '../vitrais/evangelistas-mateus-marcos.webp?url';
+import lucasJoao from '../vitrais/evangelistas-lucas-joao.webp?url';
 import Base from '../layouts/Base.astro';
 import criacao from '../vitrais/pentateuco.webp?url';
 import uncao from '../vitrais/historicos.webp?url';
@@ -208,30 +209,29 @@ import apocalipse from '../vitrais/apocalipse.webp?url';
       <dl>
         <dt>Obra</dt>
         <dd>
-          <a href="https://www.koelner-dom.de/kunstwerke/bayernfenster/beweinungsfenster" hreflang="de">Janela da Lamentação</a>,
-          na Catedral de Colônia, Alemanha. Os quatro evangelistas ocupam a base desse vitral,
-          instalado em 1848.
+          Vitrais da Igreja de São Lourenço em Cincinnati, Ohio, Estados Unidos,
+          da oficina Emil Frei Art Glass Co.
         </dd>
-        <dt>Autores</dt>
-        <dd>Heinrich Maria von Hess e Joseph Anton Fischer. Domínio público.</dd>
-        <dt>Figuras dos evangelistas</dt>
+        <dt>Fotografias</dt>
         <dd>
-          Redesenhamos os rostos, as vestes e os livros com base em uma reprodução da janela
-          fornecida ao projeto. Simplificamos os traços e as cores para a leitura em tela.
-          A autoria e a licença da fotografia de referência ainda não foram identificadas.
+          <a href="https://commons.wikimedia.org/wiki/File:Saint_Lawrence_Church_(Cincinnati,_Ohio)_-_stained_glass,_clerestory,_St._Matthew_and_St._Mark.jpg">Mateus e Marcos</a> e
+          <a href="https://commons.wikimedia.org/wiki/File:Saint_Lawrence_Church_(Cincinnati,_Ohio)_-_stained_glass,_clerestory,_St._Luke_and_St._John.jpg">Lucas e João</a>.
+          Nheyob, via Wikimedia Commons,
+          <a href="https://creativecommons.org/publicdomain/zero/1.0/deed.pt-br" rel="license">CC0</a>.
         </dd>
-        <dt>Anjo, leão, boi e águia</dt>
+        <dt>Adaptação</dt>
         <dd>
-          Os quatro símbolos foram redesenhados a partir dos medalhões da
-          <a href="https://commons.wikimedia.org/wiki/File:Koelner_Dom_-_Bayernfenster_08.jpg">fotografia de Colônia</a>, © Raimond Spekking,
-          via Wikimedia Commons. Clareamos as sombras, simplificamos as cores e retiramos as molduras
-          para colocar cada símbolo junto aos pés do evangelista. A fotografia abaixo e as adaptações
-          dos símbolos seguem a licença
-          <a href="https://creativecommons.org/licenses/by-sa/4.0/deed.pt-br" rel="license">CC BY-SA 4.0</a>.
+          Ao apontar um Evangelho ou selecioná-lo pelo teclado, você vê o medalhão do autor.
+          Ajustamos a forma dos aros e a luminosidade dos retratos. Na falta da fotografia,
+          aparece o desenho do evangelista. Os lírios dos vitrais inspiraram os florões e a trama do vidro.
         </dd>
       </dl>
-      <img class="colonia" src={colonia} width="1600" height="1022" loading="lazy"
-        alt="Na janela de Colônia, da esquerda para a direita, Marcos, Mateus, Lucas e João." />
+      <div class="duplas">
+        <img src={mateusMarcos} width="960" height="540" loading="lazy"
+          alt="Mateus com uma pena na mão e Marcos lendo um livro aberto." />
+        <img src={lucasJoao} width="960" height="600" loading="lazy"
+          alt="Lucas e João com penas e livros, em medalhões dourados." />
+      </div>
     </section>
 
     <section aria-labelledby="atos-dos-apostolos">
@@ -430,7 +430,8 @@ import apocalipse from '../vitrais/apocalipse.webp?url';
   summary { min-height: 48px; padding-block: .6rem; color: var(--accent); cursor: pointer; }
   details { border-bottom: 1px solid var(--rule); }
   pre { white-space: pre-wrap; font: inherit; font-size: .875rem; margin: .5rem 0 1rem; }
-  .colonia { width: 100%; height: auto; margin-top: 1rem; }
+  .duplas { display: grid; grid-template-columns: 1fr 1fr; gap: .75rem; margin-top: 1rem; }
+  .duplas img { width: 100%; height: auto; align-self: center; }
   header, header a { display: flex; align-items: center; gap: .5rem; }
   header { justify-content: space-between; border-bottom: 1px solid var(--rule); padding-bottom: .5rem; }
   header a { min-height: 48px; font-weight: 600; text-decoration: none; line-height: 1.3; }
@@ -446,6 +447,7 @@ import apocalipse from '../vitrais/apocalipse.webp?url';
   :is(#historicos, #poeticos, #profetas-maiores, #paulinas) + .iluminura img { width: 32%; }
   #profetas-maiores + .iluminura img { clip-path: polygon(0 0, 100% 0, 100% 16%, 95.5% 100%, 0 100%); }
   @media (max-width: 32rem) {
+    .duplas { grid-template-columns: 1fr; }
     .iluminura { display: block; }
     .iluminura > img { width: 8rem; display: block; margin-inline: auto; }
     .retratos { width: min(100%, 18rem); margin-inline: auto; }

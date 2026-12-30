@@ -427,6 +427,11 @@ const editionNames = JSON.stringify(Object.fromEntries(editions.map(e => [e.id, 
       border-block: 1px solid var(--rule-strong);
       background: var(--paper);
     }
+    /* A rubrica de Atos cabe entre os dois frisos, inclusive com a fonte ampliada. */
+    .home-window[data-window="evangelhos"] .home-group + .home-group h3 {
+      font-size: min(.6875rem, var(--pane) / 12.5);
+      letter-spacing: .015em;
+    }
 
     /* Nomes, com um halo de papel que os separa do vidro */
     .home-book-list { display: block; }
@@ -482,9 +487,12 @@ const editionNames = JSON.stringify(Object.fromEntries(editions.map(e => [e.id, 
       mask: var(--below), var(--band), var(--column);
       mask-composite: intersect, add;
     }
-    .home-window[data-window="catolicas"] .home-glass::after {
+    .home-window:is([data-window="evangelhos"], [data-window="catolicas"]) .home-glass::after {
       inset-inline: 9.6%;
-      mask: linear-gradient(#000 var(--names), transparent calc(var(--names) + 4px));
+      mask: linear-gradient(#000 var(--names), transparent calc(var(--names) + var(--fade, 4px)));
+    }
+    .home-window[data-window="evangelhos"] .home-glass::after {
+      --fade: calc(.6 * var(--row));
     }
     /* O halo das letras mantém a iluminura à vista sob um véu leve. */
     .home-window[data-window="pentateuco"] .home-glass::after {

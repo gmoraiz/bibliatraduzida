@@ -105,6 +105,8 @@ test('a fonte completa, os evangelistas, os vitrais e as iluminuras ficam fora d
   const obras = {
     '/_astro/literata_regular.pwa.ttf': 'grego',
     '/_astro/evangelistas.pwa.js': 'vitrais',
+    '/_astro/evangelistas-mateus-marcos.pwa.webp': 'mateus e marcos',
+    '/_astro/evangelistas-lucas-joao.pwa.webp': 'lucas e joao',
     '/_astro/evangelhos.pwa.webp': 'evangelhos',
     '/_astro/atos.pwa.webp': 'pentecostes',
     '/_astro/paulinas.pwa.webp': 'paulo',

@@ -3,7 +3,7 @@ import { campos, nicho } from './campos.js';
 import { apostolos, medalhao } from './catolicas.js';
 import { figuras } from './figuras.js';
 
-// Os evangelistas têm muito mais traços que as outras figuras. Só chegam quando a janela deles é apontada.
+// Os traços chegam ao entrar na janela. Cada foto só é pedida ao exibir um dos dois retratos.
 const EVANGELISTAS = ['mateus', 'marcos', 'lucas', 'joao'];
 const baixar = () => import('./evangelistas.js');
 export function adiantar(janela) {
@@ -23,8 +23,8 @@ const fotografia = fonte => fonte ? `<img class="foto" alt="" loading="lazy" src
 
 export async function cena(id) {
   if (EVANGELISTAS.includes(id)) {
-    const { LARGURA, ALTURA, evangelistas } = await baixar();
-    return quadro('campo', 'slice', nicho()) + quadro('figura santo', 'meet', { larg: LARGURA, alt: ALTURA, svg: evangelistas[id] });
+    const { retrato } = await baixar();
+    return quadro('campo', 'slice', nicho()) + quadro('figura evangelista', 'meet', retrato(id));
   }
   const autor = porCarta.get(id);
   if (id === 'catolicas' || autor) {

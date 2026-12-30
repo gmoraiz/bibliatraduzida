@@ -39,16 +39,31 @@
   --risco: color-mix(in srgb, var(--fio) 74%, var(--paper));
 }
 
-/* Evangelistas: as peças já vêm com a cor, e o vidro todo acende de uma vez. */
-.home-glass .santo {
-  --chumbo: #17110d;
-  bottom: 0;
-  height: calc(100% - var(--names) - 6px);
-  stroke: none;
+/* São Lourenço. A mesma trama por trás dos retratos, de Cristo e de Pentecostes. */
+[data-window="evangelhos"] .cena { container-type: size; }
+[data-window="evangelhos"] .campo { stroke-width: .55; }
+[data-window="evangelhos"] .campo .ce1 { --cor: #96b6b4; }
+[data-window="evangelhos"] .campo .ce2 { --cor: #e6d5ac; }
+[data-window="evangelhos"] .campo .ce3 { --cor: #c1d2c6; }
+[data-window="evangelhos"] .campo .az1 { --cor: #233965; }
+[data-window="evangelhos"] .campo .ou2 { --cor: #d4ae68; }
+[data-window="evangelhos"] .campo .ru2 { --cor: #932e41; }
+.dark-mode [data-window="evangelhos"] .campo .ce1 { --cor: #355e61; }
+.dark-mode [data-window="evangelhos"] .campo .ce2 { --cor: #776442; }
+.dark-mode [data-window="evangelhos"] .campo .ce3 { --cor: #50736f; }
+.dark-mode [data-window="evangelhos"] .campo .br2 { --cor: #bca980; }
+.home-glass .figura.evangelista {
+  inset: calc(var(--names) + 4px) 0 4px;
+  margin: auto;
+  width: min(80%, (100cqh - var(--names) - 8px) * 380 / 580);
+  height: auto;
+  aspect-ratio: 380 / 580;
+  stroke-width: 3.5;
 }
-.home-glass .vidros { opacity: var(--luz); }
-.home-glass .base { --cor: var(--chumbo); stroke: currentColor; stroke-width: 7; }
-.home-glass .sombra { fill: currentColor; }
+.home-glass .evangelista :is(.tinta, .contorno) { stroke-width: 3; }
+.home-glass :is([data-scene="marcos"], [data-scene="lucas"], [data-scene="joao"]) .foto {
+  filter: brightness(1.18);
+}
 
 /* A inicial do Pentateuco sobe do peitoril por trás dos cinco nomes. O quadro
    mede a área livre abaixo deles para encaixar medalhões inteiros. */
@@ -264,15 +279,13 @@
 /* Evangelhos e Pentecostes. O traço e a fotografia ocupam o mesmo quadro. */
 .home-glass :is([data-scene="evangelhos"], [data-scene="atos-dos-apostolos"]) :is(.figura, .foto) {
   position: absolute;
-  inset: calc(var(--names) + 4px) var(--recuo, 4%) 0;
-  width: calc(100% - 2 * var(--recuo, 4%));
+  inset: calc(var(--names) + 4px) 9.6% 0;
+  width: 80.8%;
   height: calc(100% - var(--names) - 4px);
 }
 .home-glass [data-scene="evangelhos"] .figura :is(path, .contorno) { stroke-width: 3.4; }
 .home-glass [data-scene="evangelhos"] .figura .liso { stroke-width: 0; }
 .home-glass [data-scene="evangelhos"] .figura .tinta { stroke-width: 2.2; }
-/* As laterais da cena do Porto encostam nas colunas douradas do nicho. */
-.home-glass [data-scene="atos-dos-apostolos"] { --recuo: 14%; }
 .home-glass [data-scene="atos-dos-apostolos"] .figura { stroke-width: 3.5; }
 .home-glass [data-scene="atos-dos-apostolos"] .figura .tinta { stroke-width: 2; }
 .home-glass .foto { display: none; object-fit: contain; object-position: bottom; opacity: var(--luz); }
@@ -425,13 +438,11 @@
 .home-glass .ce1 { --cor: #9fc4e2; }
 .home-glass .ce2 { --cor: #b9d4ea; }
 .home-glass .ce3 { --cor: #d3e4f0; }
-.home-glass .ro2 { --cor: #efc3bd; }
 .home-glass .am2 { --cor: #f2dda6; }
 .home-glass .gr3 { --cor: #bcc4b9; }
 /* No tema escuro o vidro claro baixa de tom, para não ofuscar nem tirar contraste dos nomes. */
 .dark-mode .home-glass .ce1 { --cor: #5f86a6; }
 .dark-mode .home-glass .ce2 { --cor: #7597b1; }
 .dark-mode .home-glass .ce3 { --cor: #93afc2; }
-.dark-mode .home-glass .ro2 { --cor: #a97b77; }
 .dark-mode .home-glass .am2 { --cor: #ad9660; }
 .dark-mode .home-glass .gr3 { --cor: #7d857c; }

@@ -61,7 +61,7 @@ async function show(pane, id) {
     while (scene.previousElementSibling?.matches('.livro')) scene.previousElementSibling.remove();
   };
   // A figura sobe de leve do peitoril. Com movimento reduzido, só a cor se dissolve.
-  if (entering && !calm.matches) for (const part of scene.querySelectorAll('.figura, .foto')) {
+  if (entering && !calm.matches) for (const part of scene.querySelectorAll('.figura, .foto:not(.figura .foto)')) {
     part.animate({ transform: ['translateY(6px)', 'none'] }, { duration: 420, easing: 'cubic-bezier(.2, .7, .2, 1)' });
   }
 }

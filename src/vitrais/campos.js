@@ -1,4 +1,4 @@
-// Vidro de fundo de cada janela. Salvo a iluminura do Pentateuco, tem 500 de altura.
+// Vidro de fundo de cada janela, em geral com 500 de altura.
 // A parte de cima é cortada conforme a altura da tela.
 import { pentateuco } from './pentateuco.js';
 import { Vitral, circ, f, mover, poli, polar, ret, setor } from './vidro.js';
@@ -132,42 +132,36 @@ function menores() {
   return cercadura(v, ['ve', 'ru']);
 }
 
-// O mesmo nicho para os Evangelhos, cada evangelista e Atos, com colunas douradas, losangos e piso de pedra.
-// Os losangos são azul-claros, com poucas peças rosadas e douradas, para a figura e os nomes continuarem à frente.
+// Os losangos com lírios de São Lourenço acompanham as seis cenas dos Evangelhos.
+// Uma trança dourada sobre azul contorna os rubis e as pérolas dos dois frisos.
 export function nicho() {
-  const v = new Vitral(500, 30);
-  const x0 = 15;
-  const x1 = 100 - x0;
-  const l = (x1 - x0) / 5;
-  const a = 20;
-  const piso = 482;
-  v.liso('ce2', MIOLO).juntar(() => {
-    for (let j = 0; piso - j * a / 2 > -a; j++) for (let i = 0; i < 6; i++) {
-      const x = x0 + (i + (j % 2 ? 0 : .5)) * l;
-      const y = piso - j * a / 2;
-      if (x > x1) continue;
-      const lado = Math.round(Math.abs(x - 50) / l * 2); // distância do eixo, em meios losangos
-      const cor = j % 12 === 6 && !(lado % 4) ? 'ro2' : j % 12 === 0 && lado === 2 ? 'am2' : ['ce1', 'ce2', 'ce3', 'ce2'][(j + lado) / 2 % 4];
-      if (cor !== 'ce2') v.liso(cor, poli([x, y - a / 2], [x + l / 2, y], [x, y + a / 2], [x - l / 2, y]));
+  // A 1024 px com fonte a 200%, a altura chega a seis vezes a largura.
+  // O encaixe por baixo precisa de trama extra no alto para não cortar os frisos.
+  const v = new Vitral(620, 30);
+  const passo = L / 4;
+  v.vidro('ce2', ret(X0, 0, L, v.alt));
+  v.juntar(() => {
+    for (let j = 0; j * 24 < v.alt; j++) {
+      const y = v.alt - 12 - j * 24;
+      for (let i = 0; i < 4; i++) {
+        const x = X0 + passo * (i + .5);
+        v.vidro((i + j) % 2 ? 'ce1' : 'ce3', losango(x, y, passo / 2, 12));
+        if ((i + j) % 2) v.vidro('br2', mover(LIRIO, { x, y, s: .54 }));
+      }
+      for (let i = 1; i < 4; i++) {
+        v.vidro('ou2', losango(X0 + passo * i, y, 1.8, 2.6));
+      }
     }
   });
-  // Cada linha da malha sobe em zigue-zague, de uma coluna à outra.
-  const malha = [];
-  for (let i = 0; i <= 5; i++) for (const s of [-1, 1]) {
-    let losangos = s > 0 ? 5 - i : i;
-    if (!losangos) continue;
-    let d = `M${f(x0 + i * l)} ${piso}`;
-    for (let y = piso, lado = s; y > 0; losangos = 5, lado = -lado) {
-      y -= losangos * a;
-      d += `L${lado > 0 ? x1 : x0} ${f(y)}`;
+  v.par('ou2', ret(4, 0, 5.6, v.alt)).par('az1', ret(4.7, 0, 4.2, v.alt));
+  v.juntar(() => {
+    const fita = 'M6.8 0Q1.8 -5 6.8 -10Q11.8 -15 6.8 -20Q9.2 -15 6.8 -10Q4.4 -5 6.8 0Z';
+    for (let y = v.alt; y > 0; y -= 20) {
+      v.par('ou3', mover(fita, { y }), mover(fita, { y, espelho: true, cx: 6.8 }));
+      v.par('ru2', losango(6.8, y - 5, 1.5, 3.1)).par('br2', circ(6.8, y - 15, 1.35));
     }
-    malha.push(d);
-  }
-  v.tinta(malha);
-  v.vidro('gr3', ret(X0, piso, L, 500 - piso)).tinta(`M37 ${piso}L35 500`, `M63 ${piso}L65 500`);
-  for (const x of [X0, x1]) v.liso('ou2', ret(x, 0, 5.4, 490)).liso('br3', ret(x, 0, 1.8, 490)).liso('ma3', ret(x + 4.2, 0, 1.2, 490));
-  v.parTinta(`M${x0} 0V487`).par('ou', ret(X0, 487, 6.2, 3.4), ret(X0, 490.4, 7.2, 9.6));
-  return cercadura(v, ['ve', 'ru']);
+  });
+  return v;
 }
 
 // A luz do caminho de Damasco fica como marca-d'água no pergaminho.

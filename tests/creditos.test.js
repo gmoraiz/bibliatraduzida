@@ -4,13 +4,15 @@ import { readdirSync, readFileSync } from 'node:fs';
 
 const pagina = readFileSync(new URL('../src/pages/creditos.astro', import.meta.url), 'utf8');
 
-test('os créditos tratam do site e distinguem as referências dos santos e dos símbolos', () => {
+test('os créditos do site identificam os dois pares de evangelistas de São Lourenço', () => {
   const conteudo = pagina.split('<main>')[1].split('</main>')[0];
   assert.doesNotMatch(conteudo, /Android|Kotlin|Jetpack|WorkManager/i);
   const janela = conteudo.split('aria-labelledby="evangelistas"')[1].split('</section>')[0];
-  assert.match(janela, /koelner-dom\.de\/kunstwerke\/bayernfenster\/beweinungsfenster/);
-  assert.match(janela, /Raimond Spekking/);
-  assert.match(janela, /CC BY-SA 4\.0/);
+  assert.match(janela, /Emil Frei Art Glass Co\./);
+  assert.match(janela, /Saint_Lawrence_Church_.*Matthew_and_St\._Mark\.jpg/);
+  assert.match(janela, /Saint_Lawrence_Church_.*Luke_and_St\._John\.jpg/);
+  assert.match(janela, /Nheyob/);
+  assert.match(janela, /CC0/);
 });
 
 test('cada imagem dos vitrais tem uma seção com fonte e indicação de uso', () => {
@@ -22,7 +24,7 @@ test('cada imagem dos vitrais tem uma seção com fonte e indicação de uso', (
       assert.match(secoes.get('icones'), /textura de pergaminho/);
       continue;
     }
-    const id = nome.replace(/\.[^.]+$/, '').replace(/^carta-.+$/, 'catolicas')
+    const id = nome.replace(/\.[^.]+$/, '').replace(/^carta-.+$/, 'catolicas').replace(/^evangelistas-.+$/, 'evangelistas')
       .replace(/^friso-samuel$/, 'historicos').replace(/^atos$/, 'atos-dos-apostolos');
     const texto = secoes.get(id);
     assert.ok(texto, 'Falta identificar a fonte de ' + nome);

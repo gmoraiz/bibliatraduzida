@@ -156,13 +156,26 @@ test('nenhuma reprodução pesa na abertura: o CSS só as pede na janela já apo
   }
 });
 
-test('cada evangelista tem o próprio vitral, baixado só quando a janela é apontada', () => {
+test('cada evangelista tem desenho próprio e usa a fotografia da sua dupla sob demanda', async () => {
   const doGrupo = CANONICAL_BOOK_CATALOG.filter(b => b.grupo === 'Evangelhos').map(b => b.id);
   assert.deepEqual(Object.keys(evangelistas), doGrupo);
+  const desenhos = new Set();
   for (const id of doGrupo) {
-    assert.match(evangelistas[id], /<path\b/, id + ' precisa do desenho vetorial');
-    assert.doesNotMatch(evangelistas[id], /<(image|img)\b/, id + ' não deve depender de uma fotografia');
+    const dupla = ['mateus', 'marcos'].includes(id) ? 'mateus-marcos' : 'lucas-joao';
+    const foto = new URL(`../src/vitrais/evangelistas-${dupla}.webp`, import.meta.url);
+    const html = await cena(id);
+    const desenho = html.split('class="figura evangelista"')[1].split('<clipPath id="aro-')[0];
+    assert.match(desenho, /<path\b/, id);
+    desenhos.add(desenho.replaceAll(/recorte-\d+/g, 'recorte'));
+    assert.equal(html.match(/<image /g)?.length, 1);
+    assert.ok(html.includes(`<image class="foto" href="${foto.href}"`), id);
+    const [x, y, largura, altura] = evangelistas[id].aro;
+    const { width, height } = await sharp(readFileSync(foto)).metadata();
+    assert.equal(width, 960);
+    assert.ok(x >= 0 && y >= 0 && x + largura <= width && y + altura <= height, id);
+    assert.equal(x < width / 2, id === 'mateus' || id === 'lucas', id);
   }
+  assert.equal(desenhos.size, doGrupo.length);
   for (const arquivo of ['../src/scripts/arcade.js', '../src/vitrais/cenas.js']) {
     const codigo = readFileSync(new URL(arquivo, import.meta.url), 'utf8');
     assert.doesNotMatch(codigo, /from '[^']*evangelistas\.js'/, arquivo + ' põe os evangelistas na abertura da página');
