@@ -4,6 +4,10 @@
 
 O identificador é `com.bibliatraduzida`. A primeira versão para a loja é a 1.0.0, código 10. Os códigos anteriores foram usados nas compilações de desenvolvimento. O app é gratuito, em português do Brasil, na categoria Livros e referências. Contato de suporte [gmoraizsilva@gmail.com](mailto:gmoraizsilva@gmail.com).
 
+## Versão 1.0.1 · código 11
+
+Os fac-símiles usam a rota `/pdfs/`. Antes de distribuir, confira a [publicação dos PDFs](../../../docs/hospedagem-pdfs.md) e as [notas da atualização](pt-BR/changelogs/11.txt).
+
 ## Página da loja
 
 [Nome](pt-BR/title.txt) · [Descrição curta](pt-BR/short_description.txt) · [Descrição completa](pt-BR/full_description.txt) · [Notas da versão](pt-BR/changelogs/10.txt) · [Capturas e textos alternativos](pt-BR/capturas.md)
