@@ -1,5 +1,5 @@
-const manifest = '/edicoes/figueiredo-pdfs.json';
-const pdf = /^\/edicoes\/figueiredo(?:-original)?\/[a-z0-9-]+\/[a-z0-9-]+\.pdf$/;
+const manifest = '/pdfs/manifesto.json';
+const pdf = /^\/pdfs\/figueiredo(?:-original)?\/[a-z0-9-]+\/[a-z0-9-]+\.pdf$/;
 
 function error(status, headers = {}) {
   return new Response(null, { status, headers: { 'Cache-Control': 'no-store', ...headers } });
@@ -140,11 +140,7 @@ async function serve(request, url, env) {
 export default {
   async fetch(request, env) {
     const url = new URL(request.url);
-    if (url.pathname !== manifest && !pdf.test(url.pathname)) {
-      // Na rota de produção, JSONs e fotos continuam no GitHub Pages.
-      // Em wrangler dev, não reenviar a requisição ao próprio servidor.
-      return url.hostname === 'bibliatraduzida.com' ? fetch(request) : error(404);
-    }
+    if (url.pathname !== manifest && !pdf.test(url.pathname)) return error(404);
     try {
       return await serve(request, url, env);
     } catch {

@@ -52,7 +52,7 @@ class SourcesUiTest {
     // Isolar a pasta inteira para que o limite do cache não descarte PDFs anteriores.
     private fun withPdf(path: String, run: () -> Unit) {
         val context = instrumentation.targetContext
-        val file = cachedPdf(context, "https://bibliatraduzida.com/edicoes/$path")
+        val file = cachedPdf(context, "https://bibliatraduzida.com/pdfs/$path")
         val directory = requireNotNull(file.parentFile)
         val backup = File(context.cacheDir, "saved-pdf-" + UUID.randomUUID())
         val existed = directory.exists()

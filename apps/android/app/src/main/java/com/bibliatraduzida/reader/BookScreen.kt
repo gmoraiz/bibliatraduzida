@@ -96,7 +96,7 @@ internal fun BookScreen(
                     jump(3 + i)
                 }
             }
-            link.startsWith("/edicoes/") -> source("https://bibliatraduzida.com$link")
+            link.startsWith("/pdfs/") -> source("https://bibliatraduzida.com$link")
             else -> {
                 val target = editions.readingLink("https://bibliatraduzida.com$link")
                 if (target is ReadingLink.Passage) read(target.location, target.verse)
@@ -249,7 +249,7 @@ private fun IntroText(
     val style = when {
         p.heading -> type.bodyLarge.copy(textAlign = TextAlign.Center, fontWeight = FontWeight.SemiBold,
             lineBreak = LineBreak.Heading, letterSpacing = if (position == 0) .8.sp else 0.sp)
-        p.footnote || p.text.calls.any { it.key.startsWith("/edicoes/") } ->
+        p.footnote || p.text.calls.any { it.key.startsWith("/pdfs/") } ->
             type.bodyMedium.copy(color = colors.onSurfaceVariant)
         else -> type.bodyLarge.copy(textIndent = if (indent) TextIndent(firstLine = 1.35.em) else TextIndent.None)
     }

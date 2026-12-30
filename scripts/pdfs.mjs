@@ -1,12 +1,12 @@
 import { createHash } from 'node:crypto';
-import { copyFileSync, cpSync, mkdirSync, readFileSync, readdirSync, writeFileSync } from 'node:fs';
+import { copyFileSync, cpSync, mkdirSync, readFileSync, readdirSync, statSync, writeFileSync } from 'node:fs';
 import { dirname, join, relative, resolve, sep } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { isDeepStrictEqual } from 'node:util';
 
 const site = 'https://bibliatraduzida.com';
-export const inventoryPath = '/edicoes/figueiredo-pdfs.json';
-const keyPattern = /^\/edicoes\/figueiredo(?:-original)?\/[a-z0-9-]+\/[a-z0-9-]+\.pdf$/;
+export const inventoryPath = '/pdfs/manifesto.json';
+export const keyPattern = /^\/pdfs\/figueiredo(?:-original)?\/[a-z0-9-]+\/[a-z0-9-]+\.pdf$/;
 const sha256 = data => createHash('sha256').update(data).digest('hex');
 const mb = bytes => (bytes / 1e6).toFixed(2) + ' MB';
 
@@ -21,13 +21,13 @@ function filePaths(folder) {
 
 // Mesmo caminho do leitor, do Android e dos links externos. O fragmento #page
 // fica no navegador. O diretório material/ nunca é uma fonte de publicação.
-export function pdfInventory(root) {
+export function pdfInventory(root, folder = 'edicoes') {
   const files = {};
-  for (const path of filePaths(join(root, 'edicoes'))) {
+  for (const path of filePaths(join(root, folder))) {
     if (!path.toLowerCase().endsWith('.pdf')) continue;
-    const key = '/edicoes/' + path;
+    const key = '/pdfs/' + path;
     if (!keyPattern.test(key)) throw new Error('Caminho de PDF inesperado: ' + key);
-    const data = readFileSync(join(root, key));
+    const data = readFileSync(join(root, folder, path));
     if (!data.subarray(0, 5).equals(Buffer.from('%PDF-'))) throw new Error('PDF sem assinatura: ' + key);
     files[key] = { size: data.length, sha256: sha256(data) };
   }
@@ -36,7 +36,7 @@ export function pdfInventory(root) {
 }
 
 export function stagePdfs(root) {
-  const dest = join(root, '.pdfs', 'cloudflare');
+  const dest = join(root, '.pdfs', 'worker');
   const inventory = pdfInventory(root);
   const entries = Object.entries(inventory.files);
   if (entries.length + 1 > 20000) throw new Error('Mais de 20.000 arquivos para o Workers Free.');
@@ -52,9 +52,9 @@ export function stagePdfs(root) {
   for (const [path] of entries) {
     const target = join(dest, path);
     mkdirSync(dirname(target), { recursive: true });
-    copyFileSync(join(root, path), target);
+    copyFileSync(join(root, 'edicoes', path.slice('/pdfs/'.length)), target);
   }
-  if (!isDeepStrictEqual(pdfInventory(dest), inventory)) throw new Error('Os PDFs preparados divergem da fonte');
+  if (!isDeepStrictEqual(pdfInventory(dest, 'pdfs'), inventory)) throw new Error('Os PDFs preparados divergem da fonte');
   writeFileSync(join(dest, inventoryPath), JSON.stringify(inventory) + '\n');
   console.log('✓', entries.length, 'PDFs conferidos em', dest,
     '· total', mb(entries.reduce((sum, [, f]) => sum + f.size, 0)), '· maior', mb(largest[1].size), largest[0]);
@@ -89,8 +89,8 @@ export async function verifyCloud(root, { mode = 'nuvem', request = fetch, origi
     throw new Error('Inventário publicado divergente. Execute npm run pdfs:publicar. ' + different.slice(0, 5).join(', '));
   }
 
-  const sample = ['/edicoes/figueiredo/genesis/1.pdf', '/edicoes/figueiredo-original/genesis/1.pdf',
-    '/edicoes/figueiredo/isaias/introducao.pdf'];
+  const sample = ['/pdfs/figueiredo/genesis/1.pdf', '/pdfs/figueiredo-original/genesis/1.pdf',
+    '/pdfs/figueiredo/isaias/introducao.pdf'];
   for (const path of sample) {
     const expected = local.files[path];
     const head = await get(path, { method: 'HEAD' });
@@ -118,7 +118,11 @@ export async function copyEditions(root, output, mode, request = fetch) {
   const external = mode !== 'local' && await verifyCloud(root, { mode, request });
   cpSync(join(root, 'edicoes'), join(output, 'edicoes'), {
     recursive: true,
-    filter: path => !/\.md$/i.test(path) && !(external && /\.pdf$/i.test(path)),
+    filter: path => !/\.(md|pdf)$/i.test(path),
+  });
+  if (!external) cpSync(join(root, 'edicoes'), join(output, 'pdfs'), {
+    recursive: true,
+    filter: path => statSync(path).isDirectory() || /\.pdf$/i.test(path),
   });
   console.log('✓ Edições copiadas. PDFs em', external ? 'Cloudflare' : 'GitHub Pages');
 }

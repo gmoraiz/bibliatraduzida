@@ -20,7 +20,7 @@ data class IndexEntry(
     val notes: Map<String, Note> = emptyMap(),
 )
 
-/** Nas introduções, cada chamada conserva o href original, inclusive a âncora. */
+/** Nas introduções, as chamadas de PDF conservam a âncora da página. */
 data class IntroParagraph(
     val text: RichText,
     val heading: Boolean,

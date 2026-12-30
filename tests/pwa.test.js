@@ -250,7 +250,7 @@ test('migra o cache antigo e deixa fac-símiles e fotos fora do acervo offline',
   });
   assert.equal(await (await read(chapter)).text(), 'anterior');
   assert.ok(!caches.keys().includes('biblia-traduzida-ab4f7c0'));
-  for (const path of ['/edicoes/test.pdf', '/edicoes/test.png']) {
+  for (const path of ['/pdfs/test.pdf', '/edicoes/test.pdf', '/edicoes/test.png']) {
     assert.equal(await (await read(path)).text(), 'online');
     assert.ok(!caches.open('biblia-traduzida-leituras').match(path));
   }

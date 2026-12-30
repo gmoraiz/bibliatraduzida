@@ -1,5 +1,6 @@
 ---
 import { existsSync, readFileSync } from 'node:fs';
+import { pdfLinks } from '../../../utils/chapter.js';
 import Base from '../../../layouts/Base.astro';
 import IndexBar from '../../../components/IndexBar.astro';
 import Breadcrumbs from '../../../components/Breadcrumbs.astro';
@@ -82,10 +83,10 @@ const heading = single ? `${unit} único` : `${entries.length} ${unit.toLowerCas
         <details class="introduction" id="introducao">
           <summary>Introdução</summary>
           <div class="intro-links">
-            {showPdf && <a href={introPdf}><Icon name="document" size={18} />Fac-símile (PDF)</a>}
+            {showPdf && <a href={pdfLinks(introPdf)}><Icon name="document" size={18} />Fac-símile (PDF)</a>}
             <a href="#capitulos">Ir ao índice <Icon name="up" size={17} /></a>
           </div>
-          <div class:list={['intro-text', { 'intro-titled': startsWithTitle }]} lang={edition.idioma} set:html={intro} />
+          <div class:list={['intro-text', { 'intro-titled': startsWithTitle }]} lang={edition.idioma} set:html={pdfLinks(intro)} />
           <div class="intro-links">
             <a href="#introducao">Início da introdução</a>
             <button type="button" hidden>Recolher</button>

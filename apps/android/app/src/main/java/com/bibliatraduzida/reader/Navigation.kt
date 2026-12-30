@@ -50,7 +50,7 @@ fun parseNavigation(json: String): List<Edition> {
                 List(chapters.length()) { chapters.getInt(it) },
                 indexTitle = book.optString("nomeIndice", shortTitle),
                 hasIntroduction = book.optBoolean("temIntroducao"),
-                introductionPdf = book.optString("pdfIntroducao"),
+                introductionPdf = publicPdfPath(book.optString("pdfIntroducao")),
             )
         })
     }

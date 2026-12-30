@@ -32,7 +32,7 @@ private const val MAX_FILES = 32
 private const val MAX_PIXELS = 4 * 1024 * 1024
 private const val MAX_EDGE = 4096
 private val pdfAddress = Regex(
-    """https://bibliatraduzida\.com/edicoes/(figueiredo(?:-original)?)/([a-z0-9-]+)/([a-z0-9-]+\.pdf)""",
+    """https://bibliatraduzida\.com/pdfs/(figueiredo(?:-original)?)/([a-z0-9-]+)/([a-z0-9-]+\.pdf)""",
 )
 private val cacheLock = Mutex()
 

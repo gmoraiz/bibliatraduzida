@@ -121,7 +121,7 @@ abstract class PrepareReaderAssets : DefaultTask() {
                 bookList += book.filterKeys { it in fields } + mapOf(
                     "nomeIndice" to (titles[bookId] ?: error("Livro sem nome no catálogo de navegação: $bookId")),
                     "temIntroducao" to intro.isNotBlank(),
-                    "pdfIntroducao" to if (pdf in available && (shared == null || intro.length > 4000)) pdf else "",
+                    "pdfIntroducao" to if (pdf in available && (shared == null || intro.length > 4000)) pdf.replaceFirst("/edicoes/", "/pdfs/") else "",
                 )
                 val summaries = mutableMapOf<String, Map<String, Any>>()
                 for (number in numbers) {

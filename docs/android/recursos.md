@@ -99,6 +99,8 @@ Referências no [seletor](../../src/utils/comparison.js), em `renderCompareGrid`
 | M03 | Wikisource só aparece se houver `link` no capítulo. No celular abre fora, na tela maior usa painel. Mídia indisponível avisa que requer internet. | Wikisource no navegador em qualquer largura quando o capítulo contém o link. Aviso sem rede. Os dois diagramas da nota 5 de Lucas 3,23 abrem e ampliam offline. |
 | M04 | Existe uma tela alternativa para capítulo português sem transcrição, com seleção dos dois PDFs. Oculta comparação e gesto de troca. | Falha da edição principal oferece repetir, voltar ao índice e consultar os dois PDFs em português. Sem comparação ou gesto de troca. A recuperação após falha do atualizador faz parte da etapa 5.2. Todos os capítulos da revisão analisada têm texto. |
 
+Em M01, os dois leitores abrem os fac-símiles em `/pdfs/` mesmo quando o texto baixado aponta para `/edicoes/`.
+
 Referências nos [caminhos de PDF](../../src/utils/chapter.js) e [controles](../../src/scripts/client.js).
 
 ## Instalação e textos offline

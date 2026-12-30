@@ -251,7 +251,7 @@ if (build) {
     const url = new URL(request.url);
     if (request.method !== 'GET' || url.origin !== self.location.origin) return;
     const path = url.pathname;
-    if ((path.startsWith('/edicoes/') && !path.endsWith('.json')) || path === '/pe.figueiredo.png') {
+    if (path.startsWith('/pdfs/') || (path.startsWith('/edicoes/') && !path.endsWith('.json')) || path === '/pe.figueiredo.png') {
       // Fac-símiles e fotografias editoriais ficam fora do armazenamento offline.
       event.respondWith(fetch(request, { cache: 'no-store' }));
       return;

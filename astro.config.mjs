@@ -2,7 +2,7 @@ import { defineConfig } from 'astro/config';
 import sitemap from '@astrojs/sitemap';
 import { buildPwa } from './scripts/pwa.mjs';
 import { createLastmodSerializer } from './scripts/sitemap.mjs';
-import { copyEditions } from './scripts/pdfs.mjs';
+import { copyEditions, keyPattern } from './scripts/pdfs.mjs';
 
 function copyEdicoesIntegration() {
   return {
@@ -23,11 +23,12 @@ function serveEdicoesPlugin() {
     name: 'serve-edicoes',
     configureServer(server) {
       server.middlewares.use(async (req, res, next) => {
-        if (!req.url?.startsWith('/edicoes/')) return next();
+        const urlPath = req.url?.split('?')[0] || '';
+        const pdf = keyPattern.test(urlPath);
+        if (!pdf && !urlPath.startsWith('/edicoes/')) return next();
         const { statSync, createReadStream } = await import('fs');
         const { join, extname } = await import('path');
-        const urlPath = req.url.split('?')[0];
-        const filePath = join(process.cwd(), urlPath.slice(1));
+        const filePath = pdf ? join('edicoes', urlPath.slice('/pdfs/'.length)) : urlPath.slice(1);
         try {
           if (statSync(filePath).isFile()) {
             const ext = extname(filePath);

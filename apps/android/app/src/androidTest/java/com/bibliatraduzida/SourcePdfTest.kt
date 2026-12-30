@@ -46,7 +46,7 @@ class SourcePdfTest {
     private val context = object : ContextWrapper(app) {
         override fun getCacheDir() = cache
     }
-    private val url = "https://bibliatraduzida.com/edicoes/figueiredo/genesis/1.pdf"
+    private val url = "https://bibliatraduzida.com/pdfs/figueiredo/genesis/1.pdf"
 
     @After
     fun removeTestCache() {
@@ -138,7 +138,7 @@ class SourcePdfTest {
 
     @Test
     fun onlyCanonicalPortugueseEditionPathsCanStartADownload() = runBlocking {
-        val root = "https://bibliatraduzida.com/edicoes/"
+        val root = "https://bibliatraduzida.com/pdfs/"
         assertEquals("figueiredo_genesis_introducao.pdf",
             cachedPdf(context, root + "figueiredo/genesis/introducao.pdf").name)
         assertEquals("figueiredo-original_romanos_6-indice.pdf",

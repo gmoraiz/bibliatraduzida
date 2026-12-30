@@ -19,8 +19,8 @@ class ChapterSourcesTest {
         val state = ReaderState(editions, location, pages, ids)
         val links = state.sourceLinks()
         assertEquals(printedEditions.reversed() + listOf("vulgata", "douay-rheims"), links.keys.toList())
-        assertEquals("https://bibliatraduzida.com/edicoes/figueiredo-original/genesis/1.pdf", links[location.editionId])
-        assertEquals("https://bibliatraduzida.com/edicoes/figueiredo/genesis/1.pdf", links["figueiredo"])
+        assertEquals("https://bibliatraduzida.com/pdfs/figueiredo-original/genesis/1.pdf", links[location.editionId])
+        assertEquals("https://bibliatraduzida.com/pdfs/figueiredo/genesis/1.pdf", links["figueiredo"])
         for (id in listOf("vulgata", "douay-rheims")) {
             val source = pages.getValue(location.copy(editionId = id)).sourceLink
             assertTrue(source!!.contains(".wikisource.org/"))
@@ -39,13 +39,22 @@ class ChapterSourcesTest {
         val recent = editions.first { it.id == "figueiredo" }
         // A introdução breve de 1950 já termina com o vínculo. Não duplicar a ação.
         assertEquals("", recent.book("genesis").introductionPdf)
-        assertEquals("/edicoes/figueiredo-original/genesis/introducao.pdf", original.book("genesis").introductionPdf)
+        assertEquals("/pdfs/figueiredo-original/genesis/introducao.pdf", original.book("genesis").introductionPdf)
         for (edition in editions) for (book in edition.books) {
             val pdf = book.introductionPdf
             if (pdf.isEmpty()) continue
             assertTrue(pdf, book.hasIntroduction && edition.id in printedEditions)
-            assertTrue(pdf, File(root, pdf.removePrefix("/edicoes/")).isFile)
+            assertTrue(pdf, File(root, pdf.removePrefix("/pdfs/")).isFile)
         }
+    }
+
+    @Test
+    fun legacyLinksKeepThePageAndDoNotMovePhotosOrOtherSites() {
+        val pdf = "/pdfs/figueiredo-original/romanos/6.pdf#page=6"
+        assertEquals(pdf, publicPdfPath("/edicoes/figueiredo-original/romanos/6.pdf#page=6"))
+        assertTrue(isSourcePdf("https://bibliatraduzida.com" + pdf))
+        for (link in listOf(pdf, "/edicoes/figueiredo/lucas/mapa.png", "#nota", "https://example.org/edicoes/1.pdf"))
+            assertEquals(link, publicPdfPath(link))
     }
 
     @Test

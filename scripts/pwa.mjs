@@ -1,3 +1,4 @@
+import { pdfLinks } from '../src/utils/chapter.js';
 import { buildSync } from 'esbuild';
 import { fileURLToPath } from 'node:url';
 import { gzipSync } from 'node:zlib';
@@ -50,7 +51,7 @@ export function buildPackages(output, read, revisions, publication, mediaRoot = 
       const pdf = shared || '/edicoes/' + id + '/introducao.pdf';
       const { introducao, ...metadata } = book;
       livros.push({ ...metadata, nomeIndice: labels[book.id], temIntroducao: !!intro.trim(),
-        pdfIntroducao: (!shared || intro.length > 4000) && existsSync(join(mediaRoot, pdf)) ? pdf : '' });
+        pdfIntroducao: (!shared || intro.length > 4000) && existsSync(join(mediaRoot, pdf)) ? pdfLinks(pdf) : '' });
       const paths = ['/' + file, ...book.capitulos.map(n => `/edicoes/${id}/${n}.json`)];
       if (paths.some(path => !revisions[path])) throw new Error('Livro incompleto: ' + id);
       pack(id, edition.edicao + ' · ' + (book.tituloIndice || book.titulo), paths, book.capitulos);

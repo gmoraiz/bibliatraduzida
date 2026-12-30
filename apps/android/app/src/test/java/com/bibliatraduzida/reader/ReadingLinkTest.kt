@@ -75,7 +75,7 @@ class ReadingLinkTest {
     @Test
     fun invalidRoutesCannotAddressArbitraryFiles() {
         for (url in listOf(
-            "$site/edicoes/figueiredo/genesis/1.pdf", "$site/edicoes/figueiredo/romanos/6-versiculo-1.png",
+            "$site/pdfs/figueiredo/genesis/1.pdf", "$site/edicoes/figueiredo/genesis/1.pdf", "$site/edicoes/figueiredo/romanos/6-versiculo-1.png",
             "$site/inexistente/",
             "https://bibliatraduzida.com.exemplo.org/figueiredo/", "https://user@bibliatraduzida.com/",
             "file:///figueiredo/genesis/1/", "https:foo", "$site/%xx",

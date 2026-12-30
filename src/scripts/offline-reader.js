@@ -1,4 +1,4 @@
-import { getChapterAssets, getEditionStartUrl } from '../utils/chapter.js';
+import { pdfLinks, getChapterAssets, getEditionStartUrl } from '../utils/chapter.js';
 import { chapterTitle } from '../utils/seo.js';
 import { renderChapterHtml, renderChapterSummary, renderChapterTitleNote } from '../utils/render.js';
 
@@ -14,7 +14,7 @@ export function populateReader(root, path) {
   const find = selector => root.querySelector(selector);
   const script = find('#page-data');
   if (!script?.textContent.startsWith('{"offline":')) return;
-  const { catalog, index, chapterData, chapters } = JSON.parse(script.textContent);
+  const { catalog, index, chapterData, chapters } = JSON.parse(pdfLinks(script.textContent));
   const [, edition, book, number] = new URL(path, location.href).pathname.split('/');
   const chapter = Number(number);
   const bookDir = `edicoes/${edition}/${book}`;

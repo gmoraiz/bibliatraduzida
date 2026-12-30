@@ -1,4 +1,5 @@
 ---
+import { pdfLinks } from '../utils/chapter.js';
 import SiteFooter from '../components/SiteFooter.astro';
 import Icon from '../components/ReaderIcon.astro';
 import ReaderSheet from '../components/ReaderSheet.astro';
@@ -31,7 +32,7 @@ const nextLabel = nextCap !== null ? `Capítulo ${nextCap}` : nextBookId ? bookN
 
 const sources = offline || Boolean(!isPdfFallback && (chapterData.link || hasPdf));
 
-const pageDataJson = JSON.stringify({
+const pageDataJson = pdfLinks(JSON.stringify({
   edition: edition.id,
   book: livro,
   chapter: parseInt(capitulo),
@@ -48,7 +49,7 @@ const pageDataJson = JSON.stringify({
   nextCap,
   prevBookId,
   nextBookId,
-});
+}));
 ---
 <Base chapterFooter {title} {description} {canonical} noindex={offline} lang={edition.idioma} {hreflang} {jsonLd} themeFab={false}>
 
@@ -246,7 +247,7 @@ const pageDataJson = JSON.stringify({
   <div id="intro-panel">
     <button class="close-btn" aria-label="Fechar introdução" onclick="closeIntro()">&#x2715;</button>
     <div id="intro-content">
-      {bookIndex.introducao && <Fragment set:html={bookIndex.introducao} />}
+      {bookIndex.introducao && <Fragment set:html={pdfLinks(bookIndex.introducao)} />}
     </div>
   </div>
 </div>

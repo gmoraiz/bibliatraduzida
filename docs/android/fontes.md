@@ -12,6 +12,8 @@ As introduções curtas que já contêm a remissão conservam o link em linha. O
 
 ## Rede e armazenamento
 
+Os PDFs usam HTTPS em `bibliatraduzida.com/pdfs/`, sem redirecionamento. O leitor converte caminhos de PDF nos livros já instalados e conserva `#page=N`. Fotos e JSONs continuam em `/edicoes/`. Veja a [ordem de publicação](../hospedagem-pdfs.md).
+
 - O APK de leitura inclui os dois diagramas de Lucas 3,23 em 1950, com 52.720 bytes no total. A prévia adapta a tinta ao tema. O diagrama ampliado e o impresso preservam as cores da fonte. As descrições continuam disponíveis para acessibilidade e caso a imagem falhe.
 - [SourcePdf](../../apps/android/app/src/main/java/com/bibliatraduzida/reader/SourcePdf.kt) aceita os caminhos públicos dos PDFs em português, com limite de 32 MiB por arquivo. O download fica em arquivo temporário até validar tamanho, início, fim e abertura pelo `PdfRenderer`. Cancelar ou falhar descarta o arquivo parcial. Só a página em uso é renderizada, até 4.194.304 pixels e 4.096 pixels por dimensão.
 - O cache privado mantém no máximo 32 PDFs ou 64 MiB, descartando primeiro os menos recentes. O Android também pode liberar esse espaço. É possível reabrir sem rede enquanto a cópia permanecer no aparelho. O PDF gerado para compartilhar uma passagem é um recurso [separado](compartilhamento.md).

@@ -3,9 +3,9 @@ import assert from 'node:assert/strict';
 import worker from '../infra/pdfs/worker.js';
 
 const origin = 'https://bibliatraduzida.com';
-const chapter = '/edicoes/figueiredo/genesis/1.pdf';
-const appendix = '/edicoes/figueiredo-original/romanos/6-indice.pdf';
-const manifest = '/edicoes/figueiredo-pdfs.json';
+const chapter = '/pdfs/figueiredo/genesis/1.pdf';
+const appendix = '/pdfs/figueiredo-original/romanos/6-indice.pdf';
+const manifest = '/pdfs/manifesto.json';
 const bytes = new TextEncoder().encode('%PDF-1.4\nTeste\n%%EOF');
 const modified = 'Sat, 12 Dec 2026 00:00:00 GMT';
 const earlier = 'Fri, 11 Dec 2026 00:00:00 GMT';
@@ -49,7 +49,7 @@ function site({ length = true, etag = true, inventory = true } = {}) {
 
 test('preserva GET integral para o app e HEAD para o iframe, nas duas edições', async () => {
   const { read, requests } = site();
-  for (const path of [chapter, appendix, '/edicoes/figueiredo-original/romanos/6-indice.pdf?revisao=1#page=3']) {
+  for (const path of [chapter, appendix, '/pdfs/figueiredo-original/romanos/6-indice.pdf?revisao=1#page=3']) {
     for (const method of ['GET', 'HEAD']) {
       const response = await read(path, { 'Accept-Encoding': 'identity' }, method);
       assert.equal(response.status, 200);
@@ -142,7 +142,7 @@ test('respeita validadores do documento, inclusive a precedência do ETag sobre 
 test('uma ausência, erro de origem ou método inválido nunca vira um PDF 200', async () => {
   const { read } = site({ length: false, inventory: false });
   assert.equal((await read(manifest)).status, 404);
-  assert.equal((await read('/edicoes/figueiredo/genesis/999.pdf')).status, 404);
+  assert.equal((await read('/pdfs/figueiredo/genesis/999.pdf')).status, 404);
   assert.equal((await read(chapter)).status, 502);
   const result = await read(chapter, {}, 'POST');
   assert.equal(result.status, 405);
@@ -154,13 +154,14 @@ test('uma ausência, erro de origem ou método inválido nunca vira um PDF 200',
   assert.equal((await worker.fetch(request, { ASSETS: { fetch: () => { throw new Error(); } } })).status, 502);
 });
 
-test('JSONs e imagens continuam na origem, sem chamada recursiva no desenvolvimento', async t => {
+test('Worker isolado não atende nem encaminha JSONs, fotos ou caminhos antigos', async t => {
   const proxy = t.mock.method(globalThis, 'fetch', async req => new Response(req.url));
   const { read, requests } = site();
-  for (const path of ['/edicoes/figueiredo/genesis/1.json', '/edicoes/figueiredo-original/romanos/6-versiculo-1.png']) {
-    assert.equal(await (await read(path)).text(), origin + path);
+  for (const path of ['/pdfs/figueiredo/genesis/1.json', '/edicoes/figueiredo/genesis/1.pdf',
+    '/edicoes/figueiredo/genesis/1.json', '/edicoes/figueiredo-original/romanos/6-versiculo-1.png']) {
+    assert.equal((await read(path)).status, 404);
   }
   assert.equal((await read('http://localhost:8787/edicoes/figueiredo/genesis/1.json')).status, 404);
-  assert.equal(proxy.mock.callCount(), 2);
+  assert.equal(proxy.mock.callCount(), 0);
   assert.deepEqual(requests, []);
 });

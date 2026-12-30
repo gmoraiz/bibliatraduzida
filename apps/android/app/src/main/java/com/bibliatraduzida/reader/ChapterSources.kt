@@ -26,9 +26,15 @@ import com.bibliatraduzida.R
 internal val printedEditions = listOf("figueiredo", "figueiredo-original")
 
 internal fun Location.chapterPdf(id: String) =
-    "https://bibliatraduzida.com/edicoes/$id/$bookId/$number.pdf"
+    "https://bibliatraduzida.com/pdfs/$id/$bookId/$number.pdf"
 
-internal fun isSourcePdf(url: String) = url.startsWith("https://bibliatraduzida.com/edicoes/") &&
+// Os livros já instalados podem manter o caminho editorial. A âncora
+// identifica a página na tela e permanece intacta até abrir o documento.
+internal fun publicPdfPath(path: String): String =
+    if (path.startsWith("/edicoes/") && path.substringBefore('#').endsWith(".pdf"))
+        path.replaceFirst("/edicoes/", "/pdfs/") else path
+
+internal fun isSourcePdf(url: String) = url.startsWith("https://bibliatraduzida.com/pdfs/") &&
     url.substringBefore('#').endsWith(".pdf")
 
 internal fun Context.hasNetwork(): Boolean {

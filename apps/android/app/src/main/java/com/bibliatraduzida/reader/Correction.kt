@@ -27,7 +27,8 @@ data class Correction(
 }
 
 private fun mediaUrl(path: String) =
-    if (path.startsWith("/edicoes/")) "https://bibliatraduzida.com$path" else ""
+    if (path.startsWith("/edicoes/") || path.startsWith("/pdfs/"))
+        "https://bibliatraduzida.com${publicPdfPath(path)}" else ""
 
 private fun correction(data: JSONObject): Correction {
     val source = data.optJSONObject("fonte")

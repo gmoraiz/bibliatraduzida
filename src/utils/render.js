@@ -1,3 +1,5 @@
+import { pdfLinks } from './chapter.js';
+
 function correctionButton({ marker, id, direct, item, note }) {
   const label = escapeHtmlAttr(marker);
   if (direct) {
@@ -20,10 +22,10 @@ function renderCorrection(correction, id, directNote) {
   const { sugestao, imagem, pdf, local, descricao, explicacao, fonte } = correction;
   const imageUrl = escapeHtmlAttr(imagem);
   const sourceTitle = escapeHtmlAttr(fonte?.titulo);
-  const source = /^(?:https?:\/\/|\/edicoes\/)/i.test(fonte?.url) ? `<a href="${escapeHtmlAttr(fonte.url)}" target="_blank" rel="noopener noreferrer">${sourceTitle}</a>` : sourceTitle;
-  const page = pdf ? `<a href="${escapeHtmlAttr(pdf)}" target="_blank" rel="noopener">Ver página no PDF</a> · ` : '';
+  const source = /^(?:https?:\/\/|\/(?:edicoes|pdfs)\/)/i.test(fonte?.url) ? `<a href="${escapeHtmlAttr(pdfLinks(fonte.url))}" target="_blank" rel="noopener noreferrer">${sourceTitle}</a>` : sourceTitle;
+  const page = pdf ? `<a href="${escapeHtmlAttr(pdfLinks(pdf))}" target="_blank" rel="noopener">Ver página no PDF</a> · ` : '';
   const title = sugestao ? `Sugestão editorial [${escapeHtmlAttr(sugestao)}]` : 'Trecho apagado';
-  const context = directNote?.texto && directNote.texto !== explicacao ? `<span>${directNote.texto}</span>` : '';
+  const context = directNote?.texto && directNote.texto !== explicacao ? `<span>${pdfLinks(directNote.texto)}</span>` : '';
   return `<span class="${directNote ? 'fn-popup' : 'fn-editorial'}" id="${id}" role="region" aria-labelledby="${id}_titulo" ${directNote ? '' : 'hidden'}>
     <span class="fn-editorial-heading"><strong id="${id}_titulo">${title}</strong><button type="button" class="${directNote ? 'fn-close' : 'fn-editorial-close'}" aria-label="Fechar imagem do trecho danificado">✕</button></span>
     <span class="fn-evidence${directNote ? ' fn-body' : ''}"><img src="${imageUrl}" alt="${escapeHtmlAttr(descricao)}" loading="lazy">
@@ -58,7 +60,7 @@ export function renderFootnote(note, label, popupId, inline = false, passageRefs
   passageRefs.push(...refs);
   const remaining = [...refs];
   const heading = linkCorrections(note.rotulo, remaining);
-  const body = linkCorrections(note.texto, remaining);
+  const body = linkCorrections(pdfLinks(note.texto), remaining);
   // When the bracket is in the verse, also offer its photograph from the editorial note.
   const otherLinks = remaining.map(ref => ' ' + correctionButton(ref)).join('');
   const panels = refs.map(ref => renderCorrection(ref.item, ref.id)).join('');
@@ -164,7 +166,7 @@ export function renderChapterHtml(chapter, prefix = 'main') {
   const bios = chapter.versiculos.filter(item => item.tipo === 'bio');
   return [
     ...verses.map(item => `<p class="verse" id="v-${item.n}" data-v="${item.n}">${renderVerseHtml(item, notes, numbered, prefix)}</p>`),
-    ...bios.map(item => `<div class="bio"><div class="bio-title">${escapeHtmlAttr(item.titulo)}</div><p>${item.texto}</p></div>`),
+    ...bios.map(item => `<div class="bio"><div class="bio-title">${escapeHtmlAttr(item.titulo)}</div><p>${pdfLinks(item.texto)}</p></div>`),
   ].join('\n');
 }
 

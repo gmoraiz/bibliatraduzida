@@ -63,7 +63,10 @@ class BookIndexTest {
                     .replace(tags, "").replace("&amp;", "&").replace("&nbsp;", "\u00a0")
                 assertEquals(path, visible, blocks.joinToString("") { it.text.text })
                 val hrefs = blocks.flatMap { it.text.calls }.map { it.key }
-                assertEquals(path, links.findAll(html).map { it.groupValues[1] }.toList(), hrefs)
+                assertEquals(path, links.findAll(html).map {
+                    val href = it.groupValues[1]
+                    if (href.substringBefore("#").endsWith(".pdf")) href.replaceFirst("/edicoes/", "/pdfs/") else href
+                }.toList(), hrefs)
                 for (href in hrefs.filter { it.startsWith("#") }) {
                     assertEquals(path, 1, blocks.count { it.id == href.drop(1) && it.footnote })
                 }
@@ -74,7 +77,7 @@ class BookIndexTest {
         assertTrue(genesis[1].text.italics.isNotEmpty())
         val joel = read("figueiredo-original/joel").introduction.flatMap { it.text.calls }
         assertTrue(joel.single { it.key.endsWith("prefacao.png") }.correction)
-        assertTrue(joel.any { it.key.endsWith("introducao.pdf#page=1") })
+        assertTrue(joel.any { it.key.startsWith("/pdfs/") && it.key.endsWith("introducao.pdf#page=1") })
         val psalms = read("figueiredo-original/salmos").introduction
         assertTrue(psalms.first().heading)
         assertTrue(psalms.first().text.bold.isNotEmpty())

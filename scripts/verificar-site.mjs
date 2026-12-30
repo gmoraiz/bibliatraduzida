@@ -22,14 +22,16 @@ console.log('Total em', dist, files.size, 'arquivos,', total, 'bytes');
 if (total > 900_000_000) console.warn('::warning::O site descompactado excede 900 MB. Confira a margem no GitHub Pages.');
 
 const originals = new Set(readdirSync('edicoes', { recursive: true })
-  .filter(file => file.endsWith('.pdf')).map(file => '/edicoes/' + file.split(sep).join('/')));
-const bundled = [...files].filter(file => file.endsWith('.pdf') && file.startsWith('/edicoes/'));
+  .filter(file => file.endsWith('.pdf')).map(file => '/pdfs/' + file.split(sep).join('/')));
+const bundled = [...files].filter(file => file.endsWith('.pdf') && file.startsWith('/pdfs/'));
 assert(!bundled.length || (bundled.length === originals.size && bundled.every(path => originals.has(path))),
   'Publicação parcial dos PDFs. Confira o diretório de saída.');
 assert(![...files].some(file => /^\/edicoes\/.*\.md$/i.test(file)), 'Revisão editorial incluída no site');
+assert(![...files].some(file => /^\/edicoes\/.*\.pdf$/i.test(file)), 'PDF na pasta de textos');
 const referenced = new Set();
 function checkPdfs(html, page) {
-  for (const [path] of html.matchAll(/\/edicoes\/[\w/-]+\.pdf\b/g)) {
+  assert(!/\/edicoes\/[\w/-]+\.pdf\b/.test(html), page + ' aponta para PDF legado');
+  for (const [path] of html.matchAll(/\/pdfs\/[\w/-]+\.pdf\b/g)) {
     assert(originals.has(path), page + ' aponta para um PDF ausente: ' + path);
     referenced.add(path);
   }

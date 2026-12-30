@@ -28,7 +28,7 @@ class CorrectionTest {
             assertTrue("Rm 6:1" in detail.location)
             assertTrue(detail.sourceTitle.isNotEmpty() && detail.sourceUrl.startsWith("https://archive.org/"))
             assertEquals("https://bibliatraduzida.com/edicoes/figueiredo-original/romanos/6-versiculo-1.png", detail.image)
-            assertTrue(detail.pdf.endsWith("6.pdf#page=1"))
+            assertTrue(detail.pdf.contains("/pdfs/") && detail.pdf.endsWith("6.pdf#page=1"))
         }
         assertNull(chapter.notes.resolveNote("ed6_1:3"))
         assertNull(chapter.notes.resolveNote("ed6_1:-1"))
@@ -49,7 +49,7 @@ class CorrectionTest {
         assertNull(note.initialCorrection)
         assertEquals("0", note.text.calls.single().target)
         assertEquals("[o]", note.corrections.single().marker)
-        assertTrue(note.corrections.single().sourceUrl.endsWith("/romanos/6.pdf#page=6"))
+        assertTrue(note.corrections.single().sourceUrl.endsWith("/pdfs/figueiredo-original/romanos/6.pdf#page=6"))
 
         val chronicles = read("figueiredo-original/1-cronicas/27")
         val verse = chronicles.verses.single { it.number == 24 }

@@ -5,10 +5,10 @@
   "workers_dev": false,
   "preview_urls": false,
   "routes": [
-    { "pattern": "https://bibliatraduzida.com/edicoes/figueiredo*", "zone_name": "bibliatraduzida.com" }
+    { "pattern": "https://bibliatraduzida.com/pdfs/*", "zone_name": "bibliatraduzida.com" }
   ],
   "assets": {
-    "directory": "../../.pdfs/cloudflare",
+    "directory": "../../.pdfs/worker",
     "binding": "ASSETS",
     "html_handling": "none",
     "not_found_handling": "none",

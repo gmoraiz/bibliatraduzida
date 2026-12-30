@@ -327,7 +327,7 @@ internal fun parseText(
             tag.startsWith("<a href=") -> {
                 val href = if (introduction) requireNotNull(introLink.matchEntire(tag)) { "Link inválido: $tag" }
                     .groupValues[1] else null
-                stack.addLast(OpenTag("a", text.length, href))
+                stack.addLast(OpenTag("a", text.length, href?.let(::publicPdfPath)))
             }
             else -> {
                 val key = noteTag.matchEntire(tag)?.groupValues?.get(1)
