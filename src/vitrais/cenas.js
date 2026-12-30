@@ -3,7 +3,7 @@ import { campos, nicho } from './campos.js';
 import { apostolos, medalhao } from './catolicas.js';
 import { figuras } from './figuras.js';
 
-// Os traços chegam ao entrar na janela. Cada foto só é pedida ao exibir um dos dois retratos.
+// A arcada pode adiantar os retratos depois que a página abrir.
 const EVANGELISTAS = ['mateus', 'marcos', 'lucas', 'joao'];
 const baixar = () => import('./evangelistas.js');
 export function adiantar(janela) {
@@ -18,8 +18,8 @@ export const temCena = id => porCarta.has(id) || EVANGELISTAS.includes(id) || Ob
 const quadro = (classe, encaixe, { larg = 100, alt, svg }) =>
   `<svg class="${classe}" viewBox="0 0 ${larg} ${alt}" preserveAspectRatio="xMidYMax ${encaixe}">${svg}</svg>`;
 
-// A fotografia fica fora do layout até a janela acender. Só então o navegador a baixa.
-const fotografia = fonte => fonte ? `<img class="foto" alt="" loading="lazy" src="${fonte}">` : '';
+// Montar o traço ainda não dispara o download.
+const fotografia = fonte => fonte ? `<img class="foto" alt="" data-src="${fonte}">` : '';
 
 export async function cena(id) {
   if (EVANGELISTAS.includes(id)) {

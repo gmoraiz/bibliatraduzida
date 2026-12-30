@@ -78,7 +78,7 @@ export function buildPwa(output, mediaRoot = output) {
 
   for (const file of readdirSync(output, { recursive: true }).sort()) {
     const path = '/' + file.split(sep).join('/');
-    // Só o desktop usa os evangelistas da página inicial, e só ao apontar a janela deles.
+    // Os retratos são carregados pela arcada no desktop, fora da instalação.
     if (path.startsWith('/_astro/evangelistas.')) continue;
     if (/^\/icons\/[^/]+\.(png|svg)$/.test(path) || (path.startsWith('/_astro/') && /\.(css|js|woff2)$/.test(path))) {
       // A fonte completa, em TTF, só serve a outros alfabetos e é guardada no primeiro uso.
@@ -107,6 +107,7 @@ export function buildPwa(output, mediaRoot = output) {
   writeFileSync(join(output, indexUrl), index);
   const assets = shell.map(path => [path, revision(read(path === '/' ? 'index.html' : path))]);
   const version = revision(JSON.stringify([worker, assets, indexUrl]));
-  const build = { version, shell, indexUrl, packagesUrl, firstChapter };
+  const homeRevision = assets.find(([path]) => path === '/')[1];
+  const build = { version, homeRevision, shell, indexUrl, packagesUrl, firstChapter };
   writeFileSync(join(output, 'service-worker.js'), `self.BIBLIA_BUILD = ${JSON.stringify(build)};\n${worker}`);
 }

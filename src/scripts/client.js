@@ -208,7 +208,15 @@ async function registerPwaServiceWorker() {
     setTimeout(() => notice.remove(), 6000);
   });
   try {
-    await workers.register('/service-worker.js', { scope: '/' });
+    const registration = await workers.register('/service-worker.js', { scope: '/', updateViaCache: 'none' });
+    if (document.getElementById('home-page')) {
+      const check = () => registration.update().catch(() => {});
+      window.addEventListener('online', check);
+      window.addEventListener('pageshow', event => { if (event.persisted) check(); });
+      document.addEventListener('visibilitychange', () => {
+        if (!document.hidden && navigator.onLine) check();
+      });
+    }
   } catch (e) {
     console.warn('SW registration failed:', e);
   }

@@ -93,7 +93,7 @@ export function retrato(id) {
   const disco = `<clipPath id="aro-${id}"><circle cx="190" cy="290" r="190"/></clipPath>
     <g clip-path="url(#aro-${id})">
       <svg y="100" width="380" height="380" viewBox="${aro.join(' ')}" preserveAspectRatio="none">
-        <image class="foto" href="${foto}"/>
+        <image class="foto" data-src="${foto}"/>
       </svg>
     </g>`;
   return { larg: v.larg, alt: v.alt, svg: v.svg + disco };

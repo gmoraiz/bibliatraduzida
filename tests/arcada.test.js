@@ -3,6 +3,7 @@ import { readFileSync } from 'node:fs';
 import test from 'node:test';
 import sharp from 'sharp';
 import { buildArcade } from '../src/data/arcade.js';
+import { prepare } from '../src/scripts/arcade-images.js';
 import { CANONICAL_BOOK_CATALOG } from '../src/data/catalog.js';
 import { campos } from '../src/vitrais/campos.js';
 import { cena, idCena, temCena } from '../src/vitrais/cenas.js';
@@ -12,6 +13,39 @@ import { figuras } from '../src/vitrais/figuras.js';
 const testamentos = buildArcade(CANONICAL_BOOK_CATALOG);
 const janelas = testamentos.flatMap(t => t.panes);
 const livros = CANONICAL_BOOK_CATALOG.map(b => b.id);
+
+test('a fila e o foco compartilham o pedido e uma falha permite tentar de novo', async t => {
+  let attempts = 0;
+  class Photo extends EventTarget {
+    dataset = { src: '/pentateuco.webp' };
+    classList = new Set();
+    closest() { return null; }
+    setAttribute(key, value) { this[key] = value; }
+    removeAttribute(key) { delete this[key]; }
+    async decode() {
+      if (++attempts === 1) throw new Error('offline');
+    }
+  }
+  globalThis.Image = globalThis.HTMLImageElement = Photo;
+  t.after(() => {
+    delete globalThis.Image;
+    delete globalThis.HTMLImageElement;
+  });
+  const photo = new Photo();
+  photo.classList.contains = photo.classList.has;
+  photo.classList.remove = photo.classList.delete;
+  const scene = { dataset: { scene: 'pentateuco' }, querySelectorAll: () => [photo] };
+  assert.deepEqual(await Promise.all([prepare(scene, 'low'), prepare(scene)]), [false, false]);
+  assert.equal(attempts, 1);
+  assert.equal(photo.src, undefined);
+  assert.equal(await prepare(scene), true);
+  assert.equal(photo.src, photo.dataset.src);
+  assert.ok(photo.classList.contains('pronta'));
+  photo.dispatchEvent(new Event('error'));
+  assert.equal(photo.src, undefined);
+  assert.equal(await prepare(scene), true);
+  assert.equal(attempts, 3);
+});
 
 test('a Arcada traz cada livro uma vez, em ordem canônica', () => {
   const colunas = testamentos.map(t => t.panes.flatMap(p => p.groups.flatMap(g => g.books)));
@@ -54,7 +88,7 @@ test('os cinco livros do Pentateuco compartilham a mesma iluminura de fundo', as
   const html = await cena('pentateuco');
   assert.ok(html.startsWith(`<svg class="campo" viewBox="0 0 ${larg} ${alt}" preserveAspectRatio="xMidYMax slice">`));
   assert.equal(html.match(/<img /g)?.length, 1);
-  assert.ok(html.endsWith(`<img class="foto" alt="" loading="lazy" src="${foto}">`));
+  assert.ok(html.endsWith(`<img class="foto" alt="" data-src="${foto}">`));
 });
 
 test('os dezesseis Livros Históricos compartilham a unção de Davi sob 2 Macabeus', () => {
@@ -107,7 +141,7 @@ test('as sete Epístolas Católicas usam os quatro medalhões da janela, um por 
   const autores = ['tiago', 'pedro', 'pedro', 'joao', 'joao', 'joao', 'judas'];
   const janela = await cena('catolicas');
   const fundo = html => html.split('</svg>', 1)[0];
-  const fotos = html => [...html.matchAll(/<img class="foto" alt="" loading="lazy" src="([^"]+)"/g)].map(m => m[1]);
+  const fotos = html => [...html.matchAll(/<img class="foto" alt="" data-src="([^"]+)"/g)].map(m => m[1]);
   const foto = nome => new URL(`../src/vitrais/carta-${nome}.webp`, import.meta.url).href;
   assert.deepEqual(fotos(janela), [...new Set(autores)].map(foto));
   assert.equal(cartas.length, autores.length);
@@ -140,19 +174,18 @@ test('as reproduções sob demanda têm o mesmo enquadramento dos desenhos', asy
     assert.ok(Math.abs(width * alt / larg - height) < 1, id + ' tem enquadramentos diferentes');
     const html = await cena(id);
     assert.ok(html.includes(`<svg class="figura" viewBox="0 0 ${larg} ${alt}"`), id);
-    assert.ok(html.endsWith(`<img class="foto" alt="" loading="lazy" src="${foto}">`), id);
+    assert.ok(html.endsWith(`<img class="foto" alt="" data-src="${foto}">`), id);
   }
   const css = readFileSync(new URL('../src/styles/vitrais.css', import.meta.url), 'utf8');
   assert.match(css, /\.foto \{ display: none;/);
-  assert.match(css, /\.seen \.foto \{ display: block;/);
+  assert.match(css, /\.foto\.pronta \{ display: block;/);
 });
 
-test('nenhuma reprodução pesa na abertura: o CSS só as pede na janela já apontada', () => {
+test('montar a arcada não dispara pedidos antes do preparo das imagens', async () => {
   const css = readFileSync(new URL('../src/styles/vitrais.css', import.meta.url), 'utf8').replace(/\/\*[\s\S]*?\*\//g, '');
-  const regras = [...css.matchAll(/([^{}]+)\{([^{}]*)\}/g)].filter(([, , corpo]) => /url\([^)]*\.webp/.test(corpo));
-  assert.ok(regras.length);
-  for (const [, seletor] of regras) {
-    for (const parte of seletor.split(',')) assert.match(parte, /\.home-window\.seen /, parte.trim() + ' baixa a imagem ao abrir a página');
+  assert.doesNotMatch(css, /url\([^)]*\.webp/);
+  for (const { id } of janelas) {
+    assert.doesNotMatch(await cena(id), /<(?:img|image)\b[^>]*\s(?:src|href)=/, id);
   }
 });
 
@@ -168,7 +201,7 @@ test('cada evangelista tem desenho próprio e usa a fotografia da sua dupla sob 
     assert.match(desenho, /<path\b/, id);
     desenhos.add(desenho.replaceAll(/recorte-\d+/g, 'recorte'));
     assert.equal(html.match(/<image /g)?.length, 1);
-    assert.ok(html.includes(`<image class="foto" href="${foto.href}"`), id);
+    assert.ok(html.includes(`<image class="foto" data-src="${foto.href}"`), id);
     const [x, y, largura, altura] = evangelistas[id].aro;
     const { width, height } = await sharp(readFileSync(foto)).metadata();
     assert.equal(width, 960);

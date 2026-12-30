@@ -41,7 +41,7 @@ function site(t) {
     },
   };
   let output;
-  async function publish(version, fetch, files = {}) {
+  async function publish(version, fetch, files = {}, windows = [], stale = {}) {
     output = join(root, version);
     for (const [path, body] of Object.entries({
       '/index.html': version, '/manifest.webmanifest': '{}',
@@ -57,9 +57,10 @@ function site(t) {
       writeFileSync(target, body);
     }
     buildPwa(output);
+    for (const [path, body] of Object.entries(stale)) writeFileSync(join(output, path), body);
     const events = {};
     const self = {
-      location: new URL(origin), clients: { claim() {} }, skipWaiting() {},
+      location: new URL(origin), clients: { claim() {}, matchAll: () => windows }, skipWaiting() {},
       addEventListener(type, fn) { events[type] = fn; },
     };
     runInNewContext(readFileSync(join(output, 'service-worker.js'), 'utf8'), {
@@ -135,6 +136,34 @@ test('a fonte completa, os evangelistas, os vitrais e as iluminuras ficam fora d
     for (const path of Object.keys(obras)) assert.equal(await (await read(path)).text(), 'vitrais');
   }
   assert.deepEqual(requests, Object.keys(obras));
+});
+
+test('só a troca do HTML do início reabre a home, mantendo o endereço e a leitura em outra aba', async t => {
+  const { publish } = site(t);
+  const reopened = [];
+  const tabs = ['/?aba=nt#inicio', '/index.html', chapter + '?v=2', '/liturgia/', '/creditos/']
+    .map(path => ({ url: origin + path, navigate: async url => reopened.push(url) }));
+  const offline = () => { throw new Error('offline'); };
+  await publish('a', offline, {}, tabs);
+  await publish('b', offline, { '/index.html': 'a' }, tabs);
+  assert.deepEqual(reopened, []);
+  const read = await publish('c', offline, {}, tabs);
+  assert.deepEqual(reopened, [tabs[0].url, tabs[1].url]);
+  assert.equal(await (await read('/?aba=nt#inicio')).text(), 'c');
+});
+
+test('o serviço confirma a versão da home antes de substituir a cópia offline', async t => {
+  const { publish } = site(t);
+  const old = await publish('antiga');
+  const stale = { '/index.html': 'antiga' };
+  await assert.rejects(publish('incompleta', () => new Response('antiga'), {}, [], stale), /inicial divergente/);
+  assert.equal(await (await old('/')).text(), 'antiga');
+  const read = await publish('nova', (path, options) => {
+    assert.match(path, /^\/\?rev=[a-f0-9]+$/);
+    assert.equal(options.cache, 'no-store');
+    return new Response('nova');
+  }, {}, [], stale);
+  assert.equal(await (await read('/')).text(), 'nova');
 });
 
 test('uma instalação anterior recebe o manifesto e os ícones versionados mesmo ao reabrir offline', async t => {

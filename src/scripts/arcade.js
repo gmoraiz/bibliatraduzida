@@ -1,5 +1,6 @@
 // Vitrais da página inicial no desktop. Só é baixado quando a janela comporta a Arcada.
 import { adiantar, cena, idCena, temCena } from '../vitrais/cenas.js';
+import { canPreload, prepare } from './arcade-images.js';
 
 const page = document.getElementById('home-page');
 const panes = [...page.querySelectorAll('.home-window')];
@@ -21,15 +22,6 @@ function load(id) {
     scene.className = 'cena';
     scene.dataset.scene = id;
     scene.innerHTML = drawing;
-    for (const photo of scene.querySelectorAll('.foto')) {
-      photo.decoding = 'sync';
-      photo.addEventListener('load', () => photo.animate([{ opacity: 0, offset: 0 }], { duration: 300, easing: 'ease-out' }));
-      // Sem a fotografia em cache, deixa o desenho visível e sem o ícone de imagem quebrada.
-      photo.addEventListener('error', () => {
-        photo.remove();
-        scenes.delete(id);
-      });
-    }
     return scene;
   }).catch(() => { scenes.delete(id); }));
   return scenes.get(id);
@@ -42,17 +34,27 @@ function dissolve(scene, to) {
   return scene.animate({ opacity: [from, to] }, { duration: 260, easing: 'ease-out', fill: 'forwards' });
 }
 
-async function show(pane, id) {
-  id = temCena(id) ? idCena(id) : pane.dataset.window;
-  if (awaited.get(pane) === id) return;
-  awaited.set(pane, id);
-  const glass = pane.querySelector('.home-glass');
-  const scene = id === pane.dataset.window ? null : await load(id);
-  if (awaited.get(pane) !== id) return;
-  if (!scene) {
-    for (const book of glass.querySelectorAll('.livro')) dissolve(book, 0).onfinish = () => book.remove();
-    return;
+function hideBooks(pane) {
+  for (const book of pane.querySelectorAll('.home-glass .livro')) {
+    dissolve(book, 0).onfinish = () => book.remove();
   }
+}
+
+async function show(pane, target, retry = true) {
+  const { id } = target;
+  const scene = await load(id);
+  // A luz começa quando a reprodução já pode aparecer. Se a rede falhar,
+  // acendemos o desenho e tentamos outra vez enquanto a janela estiver ativa.
+  const ready = scene && await prepare(scene);
+  if (awaited.get(pane) !== target) return;
+  if (!ready && retry && navigator.onLine) {
+    target.timer = setTimeout(() => {
+      if (awaited.get(pane) === target) show(pane, target, false);
+    }, 1000);
+  }
+  pane.classList.add('lit');
+  const glass = pane.querySelector('.home-glass');
+  if (!scene || id === pane.dataset.window) return hideBooks(pane);
   const entering = !scene.isConnected;
   scene.classList.add('livro');
   const fade = dissolve(scene, 1);
@@ -78,10 +80,20 @@ function light(source, target) {
   for (const pane of new Set([previous, target].map(el => el?.closest('.home-window')))) {
     if (!pane) continue;
     const inside = Object.values(lights).filter(el => pane.contains(el ?? null));
-    pane.classList.toggle('lit', inside.length > 0);
-    // Depois de acesa, a janela continua com a fotografia do vitral, mesmo ao apagar.
-    if (inside.length) pane.classList.add('seen');
-    show(pane, inside.find(el => el.dataset.bookId)?.dataset.bookId);
+    const book = inside.find(el => el.dataset.bookId)?.dataset.bookId;
+    const id = temCena(book) ? idCena(book) : pane.dataset.window;
+    const current = awaited.get(pane);
+    if (inside.length && current?.id === id) continue;
+    clearTimeout(current?.timer);
+    if (!inside.length) {
+      awaited.delete(pane);
+      pane.classList.remove('lit');
+      hideBooks(pane);
+    } else {
+      const target = { id };
+      awaited.set(pane, target);
+      show(pane, target);
+    }
   }
   for (const link of books.querySelectorAll('.marked')) link.classList.remove('marked');
   for (const link of [lights.sheet, lights.resume]) link?.classList.add('marked');
@@ -128,3 +140,46 @@ function mount([pane, ...others]) {
   requestAnimationFrame(() => mount(others));
 }
 requestAnimationFrame(() => mount(panes));
+
+// Primeiro as oito janelas, depois as cenas individuais. Uma cena em segundo
+// plano por vez, sem atrasar a escolha de quem já apontou um livro.
+const queue = [...new Set([
+  ...panes.map(pane => pane.dataset.window),
+  ...[...books.querySelectorAll('[data-book-id]')].map(link => link.dataset.bookId).filter(temCena).map(idCena),
+])];
+let warming = false;
+function warm() {
+  if (warming || !queue.length || !canPreload()) return;
+  warming = true;
+  const idle = window.requestIdleCallback ?? (fn => setTimeout(fn, 100));
+  idle(async () => {
+    if (canPreload()) {
+      const scene = await load(queue.shift());
+      if (scene) await prepare(scene, 'low');
+    }
+    warming = false;
+    warm();
+  });
+}
+
+window.addEventListener('online', () => {
+  for (const [pane, current] of awaited) {
+    clearTimeout(current.timer);
+    const target = { id: current.id };
+    awaited.set(pane, target);
+    show(pane, target);
+  }
+  warm();
+});
+document.addEventListener('visibilitychange', warm);
+matchMedia('(min-width: 64em)').addEventListener('change', warm);
+// Na primeira instalação, dar ao serviço offline tempo para assumir a página
+// e guardar também as imagens adiantadas.
+function start() {
+  if (import.meta.env.PROD && navigator.serviceWorker && !navigator.serviceWorker.controller) {
+    navigator.serviceWorker.addEventListener('controllerchange', warm, { once: true });
+    setTimeout(warm, 3000);
+  } else warm();
+}
+if (document.readyState === 'complete') start();
+else window.addEventListener('load', start, { once: true });

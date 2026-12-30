@@ -12,6 +12,15 @@ async function install() {
   const cache = await appCache();
   const paths = [...build.shell, build.indexUrl];
   await cache.addAll(paths.map(path => new Request(path, { cache: 'reload' })));
+  // Durante a publicação, o CDN pode entregar a raiz da versão anterior.
+  // Conferir o HTML antes de substituir o serviço que ainda funciona offline.
+  if (!await matchesRevision(await cache.match('/'), build.homeRevision)) {
+    const fresh = await fetch('/?rev=' + build.homeRevision, { cache: 'no-store' });
+    if (!fresh.ok || !await matchesRevision(fresh, build.homeRevision)) {
+      throw new Error('Página inicial divergente');
+    }
+    await cache.put('/', fresh);
+  }
   for (const path of [build.indexUrl, build.packagesUrl].filter(Boolean)) {
     if (!await matchesRevision(await cache.match(path), path.split('.').at(-2))) {
       throw new Error('Índice de leitura divergente');
@@ -56,14 +65,29 @@ async function retireCache(name, readings) {
 
 async function activate() {
   const readings = await caches.open(READINGS);
+  let changed = false;
   for (const name of (await caches.keys()).reverse()) {
     if (name === APP_PREFIX + build.version) continue;
     if (!name.startsWith(APP_PREFIX) && !LEGACY.test(name)) continue;
     // Se a migração falhar, a versão anterior permanece disponível para outra tentativa.
-    try { await retireCache(name, readings); }
-    catch (error) { console.warn('Cache anterior preservado', name, error); }
+    try {
+      const cache = await caches.open(name);
+      const previous = await cache.match('/') || await cache.match('/index.html');
+      if (previous && !await matchesRevision(previous, build.homeRevision)) changed = true;
+      await retireCache(name, readings);
+    } catch (error) { console.warn('Cache anterior preservado', name, error); }
   }
   await self.clients.claim();
+  // A página antiga ainda roda o JS antigo. Ela não sabe pedir uma atualização.
+  // Reabrir apenas a raiz já aberta, sem interromper capítulos ou comparações.
+  if (changed) {
+    const windows = await self.clients.matchAll({ type: 'window' });
+    for (const client of windows) {
+      const { pathname } = new URL(client.url);
+      if (pathname !== '/' && pathname !== '/index.html') continue;
+      client.navigate(client.url).catch(() => {}); // a aba pode já ter fechado
+    }
+  }
 }
 
 async function matchesRevision(response, revision) {

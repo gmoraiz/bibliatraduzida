@@ -135,14 +135,10 @@
   inset: 0 89% 0 4%;
   z-index: 1;
   border-inline: 1px solid #bc8d46;
-  background: #233c63 center bottom / 100% auto repeat-y;
+  background: #233c63 var(--friso, none) center bottom / 100% auto repeat-y;
   opacity: var(--luz);
 }
 .home-glass [data-scene="historicos"]::after { inset-inline: 89% 4%; transform: scaleX(-1); }
-.home-window.seen [data-scene="historicos"]::before,
-.home-window.seen [data-scene="historicos"]::after {
-  background-image: url('../vitrais/friso-samuel.webp');
-}
 .home-glass [data-scene="historicos"] :is(.figura, .foto) {
   position: absolute;
   inset: calc(var(--names) + 3px) 0 0;
@@ -240,14 +236,9 @@
 .home-glass [data-scene="menores"]::after {
   content: '';
   position: absolute;
-  background: center bottom / 100% auto repeat-y;
+  background: var(--friso, none) center bottom / 100% auto repeat-y;
   opacity: var(--luz);
   filter: contrast(1.2) brightness(1.14);
-}
-/* Como as outras reproduções, só é baixada quando a janela é apontada. */
-.home-window.seen [data-scene="menores"]::before,
-.home-window.seen [data-scene="menores"]::after {
-  background-image: url('../vitrais/profetas-menores.webp');
 }
 .home-glass [data-scene="menores"]::before {
   inset: 0 4%;
@@ -289,7 +280,7 @@
 .home-glass [data-scene="atos-dos-apostolos"] .figura { stroke-width: 3.5; }
 .home-glass [data-scene="atos-dos-apostolos"] .figura .tinta { stroke-width: 2; }
 .home-glass .foto { display: none; object-fit: contain; object-position: bottom; opacity: var(--luz); }
-.home-window.seen .foto { display: block; }
+.home-glass .foto.pronta { display: block; }
 
 /* São Galo, HB II 54. A folha vai de filete a filete. A reprodução e o
    desenho encolhem juntos quando a altura sob Hebreus limita o retrato. */
