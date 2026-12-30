@@ -4,6 +4,11 @@ import criacao from '../vitrais/pentateuco.webp?url';
 import uncao from '../vitrais/historicos.webp?url';
 import isaias from '../vitrais/profetas-maiores.webp?url';
 import paulo from '../vitrais/paulinas.webp?url';
+import tiago from '../vitrais/carta-tiago.webp?url';
+import pedro from '../vitrais/carta-pedro.webp?url';
+import joao from '../vitrais/carta-joao.webp?url';
+import judas from '../vitrais/carta-judas.webp?url';
+import apocalipse from '../vitrais/apocalipse.webp?url';
 ---
 <Base
   title="Créditos dos vitrais · Bíblia Traduzida"
@@ -220,6 +225,59 @@ import paulo from '../vitrais/paulinas.webp?url';
           alt="São Paulo sentado, com a folha apoiada na mão esquerda, escreve com a direita." />
       </div>
     </section>
+
+    <section aria-labelledby="catolicas">
+      <h2 id="catolicas">Epístolas Católicas</h2>
+      <div class="iluminura">
+        <dl>
+          <dt>Obra</dt>
+          <dd>Vitrais da Igreja de São José em Macon, Geórgia, Estados Unidos.</dd>
+          <dt>Fotografias</dt>
+          <dd>
+            <a href="https://commons.wikimedia.org/wiki/File:Saint_Joseph_Church_(Macon,_GA)_-_stained_glass,_crossing_clerestory,_Ss._James_the_Less_%26_Thaddeus.jpg">Tiago Menor e Judas Tadeu</a>,
+            <a href="https://commons.wikimedia.org/wiki/File:Saint_Joseph_Church_(Macon,_GA)_-_stained_glass,_crossing_clerestory,_Ss._Peter_%26_Paul.jpg">Pedro e Paulo</a> e
+            <a href="https://commons.wikimedia.org/wiki/File:Saint_Joseph_Church_(Macon,_GA)_-_stained_glass,_crossing_clerestory,_Ss._John_%26_Andrew.jpg">João e André</a>.
+            Nheyob, via Wikimedia Commons,
+            <a href="https://creativecommons.org/publicdomain/zero/1.0/deed.pt-br" rel="license">CC0</a>.
+          </dd>
+          <dt>Adaptação</dt>
+          <dd>
+            Reunimos os quatro autores em medalhões sobre vidro verde com rosetas.
+            Ao apontar uma carta ou selecioná-la pelo teclado, você vê em destaque
+            o retrato do autor. Os contornos seguem as fotografias.
+          </dd>
+        </dl>
+        <div class="retratos">
+          <img src={tiago} width="360" height="454" loading="lazy" alt="Tiago com um livro vermelho e um ramo." />
+          <img src={pedro} width="360" height="454" loading="lazy" alt="Pedro com as chaves." />
+          <img src={joao} width="360" height="454" loading="lazy" alt="João com o cálice e um livro aberto." />
+          <img src={judas} width="360" height="454" loading="lazy" alt="Judas Tadeu com um bastão e a mão erguida." />
+        </div>
+      </div>
+    </section>
+
+    <section aria-labelledby="apocalipse">
+      <h2 id="apocalipse">Apocalipse</h2>
+      <div class="iluminura">
+        <dl>
+          <dt>Obra</dt>
+          <dd>
+            A revelação a São João, vitral da Basílica de São Fidélis em Victoria, Kansas, Estados Unidos.
+            O anjo mostra a João a Nova Jerusalém, como em
+            <a href="/figueiredo/apocalipse/21/?v=10">Apocalipse 21,10</a>.
+          </dd>
+          <dt>Imagem e desenho</dt>
+          <dd>
+            Recortamos a <a href="https://commons.wikimedia.org/wiki/File:Basilica_of_Saint_Fidelis_(Victoria,_Kansas)_-_stained-glass,_Revelation_to_St._John.jpg">fotografia de Nheyob</a>
+            (Wikimedia Commons) pelo arco do vitral, ajustamos a luz e o contraste e traçamos
+            a cena para a leitura sem conexão. A fotografia, o recorte e o desenho seguem a licença
+            <a href="https://creativecommons.org/licenses/by-sa/4.0/deed.pt-br" rel="license">CC BY-SA 4.0</a>.
+          </dd>
+        </dl>
+        <img src={apocalipse} loading="lazy" width="360" height="738"
+          alt="São João escreve com uma pena. Atrás dele, um anjo aponta para a cidade iluminada sobre as nuvens." />
+      </div>
+    </section>
   </main>
 </Base>
 
@@ -239,12 +297,15 @@ import paulo from '../vitrais/paulinas.webp?url';
   h2 { font-size: 1.375rem; margin-top: 2rem; }
   p, dl { margin-top: .8em; }
   .iluminura { display: flex; align-items: center; gap: 1.25rem; }
-  .iluminura img { width: min(25%, 7rem); height: auto; margin-top: 1rem; }
+  .iluminura > img { width: min(25%, 7rem); height: auto; margin-top: 1rem; }
+  .retratos { display: grid; grid-template-columns: 1fr 1fr; flex: 0 0 34%; gap: 3px; margin-top: 1rem; }
+  .retratos img { width: 100%; height: auto; }
   :is(#historicos, #profetas-maiores, #paulinas) + .iluminura img { width: 32%; }
   #profetas-maiores + .iluminura img { clip-path: polygon(0 0, 100% 0, 100% 16%, 95.5% 100%, 0 100%); }
   @media (max-width: 32rem) {
     .iluminura { display: block; }
-    .iluminura img { width: 8rem; display: block; margin-inline: auto; }
+    .iluminura > img { width: 8rem; display: block; margin-inline: auto; }
+    .retratos { width: min(100%, 18rem); margin-inline: auto; }
     :is(#historicos, #profetas-maiores, #paulinas) + .iluminura img { width: min(100%, 15rem); }
   }
   dt { margin-top: 1.1em; color: var(--muted); font-size: .9375rem; }

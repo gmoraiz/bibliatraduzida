@@ -43,9 +43,10 @@ com o texto instalado. O acesso à CNBB requer internet.
   identificados pelo nome original do Astro. O serviço guarda a iluminura dos
   Profetas Menores quando carrega a arcada. Ao acender cada janela, guarda as
   iluminuras do Pentateuco, dos Livros Históricos, dos Profetas Maiores e das
-  Epístolas Paulinas, os frisos dos Livros Históricos, os evangelistas e a
-  fotografia dos Evangelhos. A fotografia de Pentecostes só é solicitada
-  quando aparece a cena de Atos dos Apóstolos.
+  Epístolas Paulinas, os frisos dos Livros Históricos, os evangelistas, a fotografia dos Evangelhos e os quatro retratos das Epístolas Católicas.
+  As cartas do mesmo autor usam o mesmo arquivo. As fotografias de Pentecostes
+  e da Nova Jerusalém só são solicitadas quando aparecem as cenas de Atos dos
+  Apóstolos e do Apocalipse, respectivamente.
 - A atualização migra as leituras reconhecidas dos caches antigos do site.
   Preserva outros caches, inclusive os reservados a downloads. Os PDFs e as
   imagens do acervo continuam dependendo da internet.

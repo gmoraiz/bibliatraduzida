@@ -1,5 +1,5 @@
 // Vitrais da página inicial no desktop. Só é baixado quando a janela comporta a Arcada.
-import { adiantar, cena, temCena } from '../vitrais/cenas.js';
+import { adiantar, cena, idCena, temCena } from '../vitrais/cenas.js';
 
 const page = document.getElementById('home-page');
 const panes = [...page.querySelectorAll('.home-window')];
@@ -21,8 +21,7 @@ function load(id) {
     scene.className = 'cena';
     scene.dataset.scene = id;
     scene.innerHTML = drawing;
-    const photo = scene.querySelector('.foto');
-    if (photo) {
+    for (const photo of scene.querySelectorAll('.foto')) {
       photo.decoding = 'sync';
       photo.addEventListener('load', () => photo.animate([{ opacity: 0, offset: 0 }], { duration: 300, easing: 'ease-out' }));
       // Sem a fotografia em cache, deixa o desenho visível e sem o ícone de imagem quebrada.
@@ -44,7 +43,7 @@ function dissolve(scene, to) {
 }
 
 async function show(pane, id) {
-  if (!temCena(id)) id = pane.dataset.window;
+  id = temCena(id) ? idCena(id) : pane.dataset.window;
   if (awaited.get(pane) === id) return;
   awaited.set(pane, id);
   const glass = pane.querySelector('.home-glass');

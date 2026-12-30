@@ -400,6 +400,7 @@ const homeDataJson = JSON.stringify({ bookTitleMap, editionNameMap });
       .home-window[data-window="historicos"] { --row: clamp(1.125rem, 2.6svh, 1.75rem); }
       .home-window[data-window="menores"] { --row: clamp(1.125rem, 2.87svh, 1.8rem); }
       .home-window[data-window="paulinas"] { --row: clamp(1.125rem, 2.56svh, 1.75rem); }
+      .home-window[data-window="catolicas"] { --row: clamp(1.125rem, 2.95svh, 1.875rem); }
     }
     .home-group { position: relative; margin: 0; }
     .home-group h3 {
@@ -483,6 +484,10 @@ const homeDataJson = JSON.stringify({ bookTitleMap, editionNameMap });
       background: var(--paper);
       mask: var(--below), var(--band), var(--column);
       mask-composite: intersect, add;
+    }
+    .home-window[data-window="catolicas"] .home-glass::after {
+      inset-inline: 9.6%;
+      mask: linear-gradient(#000 var(--names), transparent calc(var(--names) + 4px));
     }
     /* O traço do Pentateuco fica à vista. O véu aparece só com a cor. */
     .home-window[data-window="pentateuco"] .home-glass::after {

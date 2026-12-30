@@ -278,6 +278,59 @@
   mask-composite: intersect;
 }
 
+/* Epístolas Católicas. As rosetas de vidro ficam no mesmo lugar ao passar
+   dos quatro medalhões de Macon a um retrato ou à visão de João. */
+[data-window="catolicas"] .cena {
+  container-type: size;
+  --livre: calc(100cqh - var(--names) - 8px);
+}
+[data-window="catolicas"] .campo { stroke-width: .62; }
+[data-window="catolicas"] .campo .ce1 { --cor: #74ad9c; }
+[data-window="catolicas"] .campo .ce2 { --cor: #bdd6bf; }
+[data-window="catolicas"] .campo .ce3 { --cor: #92bfaa; }
+[data-window="catolicas"] .campo .ve1 { --cor: #20574e; }
+[data-window="catolicas"] .campo .ru2 { --cor: #932e41; }
+.dark-mode [data-window="catolicas"] .campo .ce1 { --cor: #30695f; }
+.dark-mode [data-window="catolicas"] .campo .ce2 { --cor: #587d70; }
+.dark-mode [data-window="catolicas"] .campo .ce3 { --cor: #457567; }
+.home-glass .apostolos {
+  position: absolute;
+  inset: calc(var(--names) + 5px) 0 3px;
+  width: min(80%, var(--livre) * 360 / 454);
+  height: fit-content;
+  margin: auto;
+  display: grid;
+}
+.home-glass [data-scene="catolicas"] .apostolos { grid-template-columns: repeat(2, 1fr); }
+.home-glass .medalhao { position: relative; aspect-ratio: 360 / 454; }
+.home-glass .medalhao :is(.figura, .foto) {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+}
+.home-glass .medalhao .figura { stroke-width: 4; }
+.home-glass .medalhao .figura :is(.tinta, .contorno) { stroke-width: 3; }
+.home-glass .medalhao .foto {
+  /* Seguir os lóbulos da moldura sem trazer a janela vizinha ou as legendas. */
+  clip-path: polygon(30% 12%, 34% 7%, 40% 4%, 50% 2%, 60% 4%, 66% 7%, 70% 12%,
+    81% 12%, 81% 18%, 90% 21%, 95% 25%, 97% 30%, 97% 70%, 95% 75%, 90% 79%,
+    81% 82%, 81% 88%, 70% 88%, 66% 93%, 60% 96%, 50% 98%, 40% 96%, 34% 93%,
+    30% 88%, 19% 88%, 19% 82%, 10% 79%, 5% 75%, 3% 70%, 3% 30%, 5% 25%,
+    10% 21%, 19% 18%, 19% 12%);
+}
+.home-glass [data-scene="apocalipse"] :is(.figura, .foto) {
+  position: absolute;
+  inset: calc(var(--names) + 4px) 0 0;
+  width: min(80%, (var(--livre) + 4px) * 360 / 738);
+  height: auto;
+  margin: auto;
+  border-radius: 50% 50% 0 0 / 21% 21% 0 0;
+}
+.home-glass [data-scene="apocalipse"] .figura { stroke-width: 4; }
+.home-glass [data-scene="apocalipse"] .tinta { stroke-width: 3; }
+.home-glass [data-scene="apocalipse"] .foto { filter: contrast(1.22) brightness(.94); }
+
 /* Três tons por cor, como em chapas de vidro diferentes. */
 .home-glass .az1 { --cor: #2f5b98; }
 .home-glass .az2 { --cor: #3f70af; }

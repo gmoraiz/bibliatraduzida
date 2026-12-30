@@ -7,6 +7,7 @@ const X0 = 9.6;
 const X1 = 90.4;
 const L = X1 - X0;
 const MIOLO = `M${X0} 0H${X1}V500H${X0}Z`;
+const losango = (x, y, l, a) => poli([x, y - a], [x + l, y], [x, y + a], [x - l, y]);
 
 // Vidros compridos dos dois lados, separados por contas.
 function cercadura(v, [a, b]) {
@@ -15,28 +16,6 @@ function cercadura(v, [a, b]) {
       v.par(i % 2 ? b : a, ret(4, y - 16, X0 - 4, 16)).par('br', ret(4, y - 20, X0 - 4, 4));
     }
   });
-}
-
-const fora = pontos => pontos.every(([x]) => x < X0) || pontos.every(([x]) => x > X1) ||
-  pontos.every(([, y]) => y < 0) || pontos.every(([, y]) => y > 500);
-
-// Glória com 14 raios largos e um fio de luz entre eles, em anéis em torno de (50, cy).
-function gloria(v, cy, cores, aneis) {
-  const passo = 360 / 14;
-  const fio = passo * .1;
-  v.recorte(MIOLO, () => {
-    for (let j = 0; j < aneis.length - 1; j++) for (let i = 0; i < 14; i++) {
-      const g = 12.86 + i * passo;
-      const raio = [g - passo / 2 + fio, g + passo / 2 - fio, cores[(i + j) % cores.length]];
-      const luz = [g + passo / 2 - fio, g + passo / 2 + fio, 'ou'];
-      for (const [a, b, cor] of [raio, luz]) {
-        const cantos = [aneis[j], aneis[j + 1]].flatMap(r => [a, (a + b) / 2, b].map(x => polar(50, cy, r, x)));
-        if (!fora(cantos)) v.vidro(cor, setor(50, cy, aneis[j], aneis[j + 1], a, b));
-      }
-    }
-    v.vidro('ou', circ(50, cy, aneis[0]));
-  });
-  return v;
 }
 
 // A árvore de Jessé. Duas cepas sobem pelos lados, com parras, uvas e as coroas dos reis.
@@ -90,7 +69,6 @@ const LIRIO = 'M-1.1 9L-1.7 2.6C-4 3.6 -7 1.6 -6.6 -1.6C-6.2 -4.2 -3 -4.4 -2.6 -
   'C2.2 -6.4 2.4 -3.8 2.6 -2C3 -4.4 6.2 -4.2 6.6 -1.6C7 1.6 4 3.6 1.7 2.6L1.1 9Z';
 function poeticos() {
   const v = new Vitral(500, 23);
-  const losango = (x, y, l, a) => poli([x, y - a], [x + l, y], [x, y + a], [x - l, y]);
   v.recorte(MIOLO, () => {
     for (let j = -1; j < 23; j++) for (let i = -1; i < 3; i++) {
       const x = X0 + L / 4 + i * L / 2 + (j % 2 ? L / 4 : 0);
@@ -218,34 +196,41 @@ function paulinas() {
   return v;
 }
 
-// A rede dos pescadores.
+// Losangos de vidro verde e rosetas de quatro pétalas, comuns às cartas e à visão de João.
 function catolicas() {
   const v = new Vitral(500, 28);
-  const malha = L / 3;
-  function porMalha(desenhar) {
-    for (let j = 0; j < 25; j++) for (let i = -1; i < 4; i++) {
-      desenhar(X0 + i * malha + (j % 2 ? malha / 2 : 0), 500 - j * 22, i + j);
+  const passo = L / 4;
+  v.vidro('ce2', MIOLO);
+  v.juntar(() => {
+    for (let j = 0; j < 22; j++) {
+      const y = 500 - 24 * j;
+      for (let i = 0; i < 4; i++) {
+        const x = X0 + passo * (i + .5);
+        v.vidro((i + j) % 2 ? 'ce1' : 'ce3', losango(x, y - 12, passo / 2, 12));
+      }
+      for (let i = 1; i < 4; i++) {
+        const x = X0 + passo * i;
+        if ((i + j) % 2) v.vidro('ou2', losango(x, y - 12, 1.8, 2.5));
+        else {
+          for (const [dx, dy] of [[0, -2.6], [2.6, 0], [0, 2.6], [-2.6, 0]]) {
+            v.vidro('br2', circ(x + dx, y - 12 + dy, 1.8));
+          }
+          v.vidro('ru2', circ(x, y - 12, 1.35));
+        }
+      }
     }
-  }
-  v.recorte(MIOLO, () => {
-    v.vidro('az1', MIOLO);
-    porMalha((x, y, n) => {
-      const P = (t, a) => f(x + malha * t) + ' ' + f(y + 22 * a);
-      v.vidro(['az', 'az', 've'][(n + 30) % 3],
-        `M${P(0, -1)}C${P(0, -.2)} ${P(.22, .1)} ${P(.5, .34)}C${P(.78, .1)} ${P(1, -.2)} ${P(1, -1)}Z`);
-    });
-    porMalha((x, y) => v.vidro('ou', circ(x + malha / 2, y + 6.6, 1.7)));
   });
-  return cercadura(v, ['ru', 'az']);
-}
-
-// A glória do Cordeiro.
-function apocalipse() {
-  const v = gloria(new Vitral(500, 29), 404, ['vi', 'az', 'vi'], [20, 58, 98, 144, 198, 262, 338, 430]);
-  return cercadura(v, ['ru', 've']);
+  v.par('ou2', ret(7.6, 0, 2, 500));
+  v.juntar(() => {
+    for (let y = 500; y > 0; y -= 20) {
+      v.par('ve1', ret(4, y - 20, 3.6, 20));
+      v.par('ru2', losango(5.8, y - 10, 1.8, 5));
+    }
+  });
+  return v;
 }
 
 export const campos = {
   pentateuco, historicos, poeticos, maiores, menores,
-  evangelhos: nicho, 'atos-dos-apostolos': nicho, paulinas, catolicas, apocalipse,
+  evangelhos: nicho, 'atos-dos-apostolos': nicho, paulinas, catolicas, apocalipse: catolicas,
 };

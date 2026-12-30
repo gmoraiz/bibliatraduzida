@@ -6,21 +6,8 @@ import { historicos } from './historicos.js';
 import { maiores } from './isaias.js';
 import { paulinas } from './paulinas.js';
 import { menores } from './profetas.js';
-import { Vitral, circ, escama, f, mover, poli, ret, setor } from './vidro.js';
-
-// ── Peças comuns ──
-function halo(v, x, y, r, { anel = ['br', 'ru'], n = 16 } = {}) {
-  const passo = 360 / n;
-  v.vidro('ou2', circ(x, y, r));
-  for (let i = 0; i < n; i++) v.vidro(anel[i % 2], setor(x, y, r * .8, r, i * passo, (i + 1) * passo));
-}
-
-// Ondas em escamas, com três arcos concêntricos.
-function ondas(v, y, desvio) {
-  for (let x = desvio; x <= 110; x += 20) for (const [k, cor] of [[10, 'az'], [6.8, 'br'], [3.6, 'az']]) {
-    v.vidro(cor, `M${f(x - k)} ${f(y)}A${f(k)} ${f(k)} 0 0 1 ${f(x + k)} ${f(y)}Z`);
-  }
-}
+import { apocalipse } from './apocalipse.js';
+import { Vitral, circ, f, mover, poli } from './vidro.js';
 
 // ── Antigo Testamento ──
 // A harpa e a coroa de Davi.
@@ -56,80 +43,7 @@ function poeticos() {
   return v;
 }
 
-// ── Novo Testamento ──
-// A barca, com as chaves de Pedro na vela.
-const CHAVE = [
-  'M-1.7 -22H10.4V-18H7V-15H10.4V-11H1.7V13H-1.7Z',
-  'M-6.4 18.4A6.4 6.4 0 1 1 6.4 18.4A6.4 6.4 0 1 1 -6.4 18.4ZM-3 18.4A3 3 0 1 0 3 18.4A3 3 0 1 0 -3 18.4Z',
-];
-function catolicas() {
-  const v = new Vitral(142, 31);
-  v.tinta('M50 14L9 84', 'M50 14L91 84');
-  v.vidro('ma', ret(48.3, 12, 3.4, 82)).vidro('ou', 'M48.4 0H51.6V4.6H56.4V7.8H51.6V14H48.4V7.8H43.6V4.6H48.4Z');
-  // Vela inflada, em cinco panos.
-  const alto = t => [16 + 68 * t, 24.6 - 2.6 * Math.sin(t * Math.PI)];
-  const baixo = t => [15 + 70 * t, 79 + 6 * Math.sin(t * Math.PI)];
-  const barriga = t => 8 * (1 - 2 * t);
-  for (let i = 0; i < 5; i++) {
-    const [p, q] = [i / 5, (i + 1) / 5];
-    const P = ([x, y]) => f(x) + ' ' + f(y);
-    v.vidro('ru', `M${P(alto(p))}C${f(alto(p)[0] + barriga(p))} 40 ${f(baixo(p)[0] + barriga(p))} 62 ${P(baixo(p))}` +
-      `L${P(baixo(q))}C${f(baixo(q)[0] + barriga(q))} 62 ${f(alto(q)[0] + barriga(q))} 40 ${P(alto(q))}Z`);
-  }
-  v.vidro('ma', 'M11.4 21.4C30 17.4 70 17.4 88.6 21.4V25.4C70 21.6 30 21.6 11.4 25.4Z');
-  for (const [cor, espelho] of [['br', true], ['ou', false]]) for (const d of CHAVE) {
-    v.vidro(cor, mover(mover(d, { espelho }), { x: 50, y: 52, g: espelho ? -38 : 38, s: 1.08 }));
-  }
-  ondas(v, 124, 0);
-  v.vidro('ma', 'M4 80C8 101 24 118 50 118C76 118 92 101 96 80C91 86 85 90 78 92C60 96 40 96 22 92C15 90 9 86 4 80Z');
-  v.vidro('ou', 'M4 80C9 86 15 90 22 92C40 96 60 96 78 92C85 90 91 86 96 80L95 85.6C90.6 90.6 85 94 78 96C60 100 40 100 22 96C15 94 9.4 90.6 5 85.6Z');
-  v.tinta('M9.4 96.6C20 106 34 109.4 50 109.4C66 109.4 80 106 90.6 96.6');
-  for (const x of [26, 38, 50, 62, 74]) v.vidro('ru', circ(x, 103.4 - Math.abs(x - 50) * .1, 2.7));
-  v.par('ou', circ(4.8, 77.6, 3.6)).parTinta('M4.8 77.6C5.8 76.4 7 77.6 6 79');
-  ondas(v, 133, 10);
-  ondas(v, 142, 0);
-  return v;
-}
-
-// O Cordeiro de pé sobre o livro dos sete selos.
-function apocalipse() {
-  const v = new Vitral(144, 41);
-  v.vidro('br', ret(13, 108, 74, 7)).tinta('M15 110.4H85', 'M15 112.8H85');
-  v.vidro('ou', ret(10, 104.6, 80, 4.4)).vidro('vi', ret(10, 115, 80, 27)).vidro('ou', ret(10, 138.6, 80, 4.4));
-  for (let x = 18.5; x < 87; x += 10.5) {
-    v.vidro('ou', ret(x - 1.4, 104.6, 2.8, 18)).vidro('ru', circ(x, 126, 4.4));
-    v.tinta(`M${x} 123.6V128.4M${f(x - 2.4)} 126H${f(x + 2.4)}`);
-  }
-  // Estandarte.
-  v.vidro('ou', poli([22.6, 104.6], [25.4, 104.6], [60.4, 7], [57.8, 6]));
-  v.vidro('br3', 'M57.4 11.4C67 7 75 15.6 85 11L95.6 14.6L88 21L93.8 28.6C80.6 32 70 24.6 51 30Z');
-  v.vidro('ru', 'M66.6 9.8L71 10.8L67 27.6L62.4 27.6Z', 'M55 17.8C66 14.6 77 22 89 18.6L88 21L89.6 23C77 26.4 66 18.8 53.6 22.4Z');
-  v.vidro('ou', 'M58.4 -.6L61.2 .4L60 3.8L63.4 5L62.4 7.8L58.9 6.6L57.8 9.8L55 8.8L56.2 5.6L52.8 4.4L53.8 1.6L57.2 2.8Z');
-  // Patas, cauda e lã.
-  v.vidro('br1', 'M63.4 88H70.4C70.8 94 69.6 98 70 104.6H65C65 99 63.6 94 63.4 88Z', 'M72 86L81 84C81.6 91 79.8 96 80.4 104.6H75.2C75.2 98 73 93 72 86Z',
-    'M42 88L48.8 89C48.2 95 48.4 99 48.4 104.6H43.6C43.8 99 42 94 42 88Z');
-  v.vidro('br2', 'M82.6 66C90 67.4 92.6 77 89 86C85.4 84 83 78 82 72Z');
-  function la(contorno, linhas, porLinha, x, y, l) {
-    v.vidro('br', contorno).recorte(contorno, () => {
-      for (let k = linhas - 1; k >= 0; k--) for (let i = 0; i < porLinha; i++) {
-        v.vidro('br', escama(x + i * l + (k % 2 ? l / 2 : 0), y + k * 7.4, l, 10.6));
-      }
-    }).contorno(contorno);
-  }
-  la('M34 62C42 54 60 53 72 57C81 60 86.4 68 85 77C83.8 85 79 90 73 91.4C62 93.6 52 93.6 42 91.4C34 89.4 29.6 82 30 74C30.4 69 31.6 65 34 62Z', 6, 8, 32, 50, 8);
-  // Pata que segura a haste.
-  v.vidro('br3', 'M33.6 77C31 83 27 85.4 21 85L20.4 90C26 91.4 28.4 90.8 31.6 89.6C36 88 39.6 85.6 42 82Z').tinta('M23.6 85.2L23 90.4');
-  halo(v, 32, 46, 17, { anel: ['ou', 'br'] });
-  for (const g of [0, 90, 270]) v.vidro('ru', setor(32, 46, 4, 17, g - 12, g + 12));
-  la('M30.6 76C26.6 68 26 60 28.4 51L42.6 47C47.4 54 48.4 62 45.6 70C42 77 35.6 79.6 30.6 76Z', 4, 4, 26, 48, 7.6);
-  v.vidro('br3', 'M37.6 38.6C32.4 36 26.4 37.8 21.8 43C18.8 46.6 15.6 49.4 16.2 52.6C17.2 56 22 55.8 26.2 55C31 56 36.6 55 39.4 50.6C41.4 46.4 41 41 37.6 38.6Z');
-  v.vidro('br1', 'M36 40.4C41.6 38.6 46.8 42 49 47.8C44 49.4 38.4 47.6 35.8 43.8Z');
-  v.tinta('M38.6 42.8C41.6 42.8 44.2 44.2 46 46.4', 'M16.8 51.6C18.8 52.6 21.4 52.2 23.4 50.6', 'M25.6 41.6C27.4 40.4 29.6 40.4 31 41.4');
-  v.cheio(circ(28.6, 44.4, 1.45), circ(18.6, 48.8, .6));
-  return v;
-}
-
 export const figuras = {
   historicos, poeticos, maiores, menores,
-  evangelhos, 'atos-dos-apostolos': atos, paulinas, catolicas, apocalipse,
+  evangelhos, 'atos-dos-apostolos': atos, paulinas, apocalipse,
 };

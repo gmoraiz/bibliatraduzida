@@ -5,7 +5,7 @@ import sharp from 'sharp';
 import { buildArcade } from '../src/data/arcade.js';
 import { CANONICAL_BOOK_CATALOG } from '../src/data/catalog.js';
 import { campos } from '../src/vitrais/campos.js';
-import { cena, temCena } from '../src/vitrais/cenas.js';
+import { cena, idCena, temCena } from '../src/vitrais/cenas.js';
 import { evangelistas } from '../src/vitrais/evangelistas.js';
 import { figuras } from '../src/vitrais/figuras.js';
 
@@ -94,6 +94,27 @@ test('as catorze Epístolas Paulinas compartilham o retrato de São Paulo', () =
   assert.ok(cartas.every(carta => !temCena(carta.id)));
 });
 
+test('as sete Epístolas Católicas usam os quatro medalhões da janela, um por autor', async () => {
+  const cartas = janelas.find(p => p.id === 'catolicas').groups[0].books;
+  const autores = ['tiago', 'pedro', 'pedro', 'joao', 'joao', 'joao', 'judas'];
+  const janela = await cena('catolicas');
+  const fundo = html => html.split('</svg>', 1)[0];
+  const fotos = html => [...html.matchAll(/<img class="foto" alt="" loading="lazy" src="([^"]+)"/g)].map(m => m[1]);
+  const foto = nome => new URL(`../src/vitrais/carta-${nome}.webp`, import.meta.url).href;
+  assert.deepEqual(fotos(janela), [...new Set(autores)].map(foto));
+  assert.equal(cartas.length, autores.length);
+  for (const [i, { id }] of cartas.entries()) {
+    assert.ok(temCena(id), id);
+    const html = await cena(id);
+    assert.equal(fundo(html), fundo(janela), id);
+    assert.deepEqual(fotos(html), [foto(autores[i])], id);
+    assert.equal(idCena(id), cartas[autores.indexOf(autores[i])].id, id);
+    const { width, height } = await sharp(readFileSync(new URL(foto(autores[i])))).metadata();
+    assert.ok(html.includes(`<svg class="figura" viewBox="0 0 ${width} ${height}"`), id);
+  }
+  assert.equal(fundo(await cena('apocalipse')), fundo(janela));
+});
+
 test('as reproduções sob demanda têm o mesmo enquadramento dos desenhos', async () => {
   for (const [id, arquivo, sobreLosangos] of [
     ['historicos', 'historicos.webp'],
@@ -101,6 +122,7 @@ test('as reproduções sob demanda têm o mesmo enquadramento dos desenhos', asy
     ['evangelhos', 'evangelhos.webp', true],
     ['atos-dos-apostolos', 'atos.webp', true],
     ['paulinas', 'paulinas.webp'],
+    ['apocalipse', 'apocalipse.webp'],
   ]) {
     const { larg, alt, foto } = figuras[id]();
     assert.equal(foto, new URL('../src/vitrais/' + arquivo, import.meta.url).href);
