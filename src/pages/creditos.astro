@@ -5,6 +5,7 @@ import apache from '../../apps/android/app/src/main/assets/licenses/Apache-2.0.t
 import ambo from '../../shared/liturgia/fontes/LICENCA-ambo.txt?raw';
 import astro from '../../node_modules/astro/LICENSE?raw';
 import david from '../licencas/David-Libre-OFL.txt?raw';
+import cristo from '../vitrais/evangelhos.webp?url';
 import mateusMarcos from '../vitrais/evangelistas-mateus-marcos.webp?url';
 import lucasJoao from '../vitrais/evangelistas-lucas-joao.webp?url';
 import Base from '../layouts/Base.astro';
@@ -182,26 +183,32 @@ import apocalipse from '../vitrais/apocalipse.webp?url';
 
     <section aria-labelledby="evangelhos">
       <h2 id="evangelhos">Evangelhos</h2>
-      <dl>
-        <dt>Obra</dt>
-        <dd>
-          Cristo e os quatro evangelistas, janela central do coro da
-          <a href="https://artculturefoi.paris/decouvrir-les-eglises-de-paris/saint-bernard-de-la-chapelle/" hreflang="fr">igreja de Saint-Bernard de la Chapelle</a>,
-          em Paris
-        </dd>
-        <dt>Autor</dt>
-        <dd>Eugène Oudinot (1827 a 1889). Domínio público.</dd>
-        <dt>Imagem e desenho</dt>
-        <dd>
-          Adaptados da <a href="https://commons.wikimedia.org/wiki/File:Paris_Saint-Bernard_de_la_Chapelle66.JPG">fotografia</a>
-          © GFreihalter / <a href="https://creativecommons.org/licenses/by-sa/3.0/deed.pt-br" rel="license">CC BY-SA 3.0</a>
-          (via Wikimedia Commons). Corrigimos a perspectiva, recortamos as figuras, retiramos a
-          moldura e aproximamos os evangelistas de Cristo. Aumentamos Cristo, o anjo e os animais,
-          ajustamos os tons e apagamos emendas do vidro. As figuras foram contornadas no desenho que
-          aparece antes de a janela acender. A imagem e o desenho seguem a mesma licença da
-          fotografia.
-        </dd>
-      </dl>
+      <div class="iluminura">
+        <dl>
+          <dt>Obra</dt>
+          <dd>
+            Cristo em majestade, do
+            <a href="https://searcharchives.bl.uk/catalog/040-002105811" hreflang="en">Saltério de Westminster</a>.
+            Inglaterra, por volta de 1200. No verso da mesma folha está
+            <a href="#poeticos">Davi tocando harpa</a>.
+          </dd>
+          <dt>Imagem</dt>
+          <dd>
+            British Library, Royal MS 2 A XXII, fólio 14r.
+            <a href="https://commons.wikimedia.org/wiki/File:13th-century_painters_-_Westminster_Psalter_-_WGA15751.jpg" hreflang="en">Reprodução em domínio público</a>
+            da Web Gallery of Art, via Wikimedia Commons.
+          </dd>
+          <dt>Adaptação</dt>
+          <dd>
+            A cena aparece sob Atos dos Apóstolos, sem as faixas superior e inferior. Nos cantos, o anjo representa
+            Mateus, a águia representa João, o leão representa Marcos e o boi representa Lucas.
+            Prolongamos a folhagem azul das duas margens até o arco da janela. As cores da
+            iluminura inspiraram a cruz sobre o título e o vidro de lírios.
+          </dd>
+        </dl>
+        <img src={cristo} width="390" height="588" loading="lazy"
+          alt="Cristo abençoa com a mão direita e segura um livro aberto na esquerda. Nos cantos, o anjo, a águia, o leão e o boi." />
+      </div>
     </section>
 
     <section aria-labelledby="evangelistas">

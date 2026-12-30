@@ -24,7 +24,7 @@ const fotografia = fonte => fonte ? `<img class="foto" alt="" data-src="${fonte}
 export async function cena(id) {
   if (EVANGELISTAS.includes(id)) {
     const { retrato } = await baixar();
-    return quadro('campo', 'slice', nicho()) + quadro('figura evangelista', 'meet', retrato(id));
+    return quadro('campo', 'slice', nicho(id)) + quadro('figura evangelista', 'meet', retrato(id));
   }
   const autor = porCarta.get(id);
   if (id === 'catolicas' || autor) {
@@ -33,7 +33,7 @@ export async function cena(id) {
     ).join('');
     return quadro('campo', 'slice', campos.catolicas()) + `<div class="apostolos">${retratos}</div>`;
   }
-  const campo = campos[id]();
+  const campo = campos[id](id);
   const figura = figuras[id]?.();
   const florao = figura?.florao ? quadro('florao', 'meet', figura.florao) : '';
   const foto = fotografia(figura?.foto ?? campo.foto);

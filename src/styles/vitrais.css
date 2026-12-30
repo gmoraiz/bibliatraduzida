@@ -32,36 +32,46 @@
 
 /* O traço fino perde contraste nessas duas janelas. A mistura com o chumbo
    continua chegando à mesma cor quando a luz atinge 100%. */
-.home-glass :is([data-scene="evangelhos"], [data-scene="catolicas"]) .figura {
+.home-glass [data-scene="catolicas"] .figura {
   --risco: color-mix(in srgb, var(--fio), var(--ink) 13%);
 }
-.home-glass :is([data-scene="evangelhos"], [data-scene="catolicas"]) .campo {
+.home-glass [data-scene="catolicas"] .campo {
   --risco: color-mix(in srgb, var(--fio) 74%, var(--paper));
 }
 
-/* São Lourenço. A mesma trama por trás dos retratos, de Cristo e de Pentecostes. */
+/* Westminster. A moldura do fólio sobe dos dois lados do vidro de lírios. */
 [data-window="evangelhos"] .cena { container-type: size; }
-[data-window="evangelhos"] .campo { stroke-width: .55; }
-[data-window="evangelhos"] .campo .ce1 { --cor: #96b6b4; }
-[data-window="evangelhos"] .campo .ce2 { --cor: #e6d5ac; }
-[data-window="evangelhos"] .campo .ce3 { --cor: #c1d2c6; }
-[data-window="evangelhos"] .campo .az1 { --cor: #233965; }
-[data-window="evangelhos"] .campo .ou2 { --cor: #d4ae68; }
-[data-window="evangelhos"] .campo .ru2 { --cor: #932e41; }
-.dark-mode [data-window="evangelhos"] .campo .ce1 { --cor: #355e61; }
-.dark-mode [data-window="evangelhos"] .campo .ce2 { --cor: #776442; }
-.dark-mode [data-window="evangelhos"] .campo .ce3 { --cor: #50736f; }
-.dark-mode [data-window="evangelhos"] .campo .br2 { --cor: #bca980; }
+.home-glass [data-scene="evangelhos"] .campo { --risco: var(--fio); }
+[data-window="evangelhos"] .campo { --chumbo: #846038; stroke-width: .5; }
+[data-window="evangelhos"] .campo .ce1 { --cor: #efdbb3; }
+[data-window="evangelhos"] .campo .ce2 { --cor: #e6c994; }
+[data-window="evangelhos"] .campo .ce3 { --cor: #f8eacb; }
+[data-window="evangelhos"] .campo .az1 { --cor: #2c345b; }
+[data-window="evangelhos"] .campo .ou3 { --cor: #dab16a; }
+[data-window="evangelhos"] .campo .ru2 { --cor: #9a3024; }
+.dark-mode [data-window="evangelhos"] .campo .ce1 { --cor: #312941; }
+.dark-mode [data-window="evangelhos"] .campo .ce2 { --cor: #271c29; }
+.dark-mode [data-window="evangelhos"] .campo .ce3 { --cor: #202037; }
+.dark-mode [data-window="evangelhos"] .campo .ou3 { --cor: #a17a44; }
+.home-glass [data-scene="evangelhos"] .figura {
+  --risco: color-mix(in srgb, var(--fio), var(--ink) 26%);
+  inset: auto 0 0;
+  margin: auto;
+  width: min(77%, (100cqh - var(--names) - 3px) * 460 / 754);
+  height: auto;
+  stroke-width: 5;
+}
+.home-glass [data-scene="evangelhos"] .figura .tinta { stroke-width: 3.5; }
 .home-glass .figura.evangelista {
   inset: calc(var(--names) + 4px) 0 4px;
   margin: auto;
-  width: min(80%, (100cqh - var(--names) - 8px) * 380 / 580);
+  width: min(77%, (100cqh - var(--names) - 8px) * 380 / 580);
   height: auto;
   aspect-ratio: 380 / 580;
   stroke-width: 3.5;
 }
 .home-glass .evangelista :is(.tinta, .contorno) { stroke-width: 3; }
-.home-glass :is([data-scene="marcos"], [data-scene="lucas"], [data-scene="joao"]) .foto {
+.home-glass :is([data-scene="marcos"], [data-scene="lucas"], [data-scene="joao"]) .figura .foto {
   filter: brightness(1.18);
 }
 
@@ -267,16 +277,13 @@
     4% 40%, 8% 38%, 6% 36%, 6% 33%, 9.5% 30%);
 }
 
-/* Evangelhos e Pentecostes. O traço e a fotografia ocupam o mesmo quadro. */
-.home-glass :is([data-scene="evangelhos"], [data-scene="atos-dos-apostolos"]) :is(.figura, .foto) {
+/* Pentecostes. O traço e a fotografia ocupam o mesmo quadro. */
+.home-glass [data-scene="atos-dos-apostolos"] > :is(.figura, .foto) {
   position: absolute;
-  inset: calc(var(--names) + 4px) 9.6% 0;
-  width: 80.8%;
+  inset: calc(var(--names) + 4px) 11.5% 0;
+  width: 77%;
   height: calc(100% - var(--names) - 4px);
 }
-.home-glass [data-scene="evangelhos"] .figura :is(path, .contorno) { stroke-width: 3.4; }
-.home-glass [data-scene="evangelhos"] .figura .liso { stroke-width: 0; }
-.home-glass [data-scene="evangelhos"] .figura .tinta { stroke-width: 2.2; }
 .home-glass [data-scene="atos-dos-apostolos"] .figura { stroke-width: 3.5; }
 .home-glass [data-scene="atos-dos-apostolos"] .figura .tinta { stroke-width: 2; }
 .home-glass .foto { display: none; object-fit: contain; object-position: bottom; opacity: var(--luz); }
@@ -352,9 +359,9 @@
   --livre: calc(100cqh - var(--names) - 8px);
 }
 [data-window="catolicas"] .campo { stroke-width: .62; }
-[data-window="catolicas"] .campo .ce1 { --cor: #74ad9c; }
-[data-window="catolicas"] .campo .ce2 { --cor: #bdd6bf; }
-[data-window="catolicas"] .campo .ce3 { --cor: #92bfaa; }
+[data-window="catolicas"] .campo .ce1 { --cor: #a2c7bc; }
+[data-window="catolicas"] .campo .ce2 { --cor: #d2e2d2; }
+[data-window="catolicas"] .campo .ce3 { --cor: #b6d3c4; }
 [data-window="catolicas"] .campo .ve1 { --cor: #20574e; }
 [data-window="catolicas"] .campo .ru2 { --cor: #932e41; }
 .dark-mode [data-window="catolicas"] .campo .ce1 { --cor: #30695f; }

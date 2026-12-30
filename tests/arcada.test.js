@@ -121,13 +121,18 @@ test('o contorno dos Profetas Menores tem o mesmo enquadramento da iluminura', a
   assert.match(await cena('menores'), /<svg class="figura"[^>]*preserveAspectRatio="xMidYMax meet"/);
 });
 
-test('Atos mantém o mesmo vidro dos Evangelhos e dos quatro evangelistas', async () => {
-  const fundo = async id => (await cena(id)).split('</svg>', 1)[0];
-  const atos = await fundo('atos-dos-apostolos');
-  assert.match(atos, /^<svg class="campo"/);
-  for (const id of ['evangelhos', ...Object.keys(evangelistas)]) {
-    assert.equal(await fundo(id), atos, id);
+test('a folhagem do Saltério e os lírios permanecem nas seis cenas dos Evangelhos', async () => {
+  const foto = new URL('../src/vitrais/evangelhos.webp', import.meta.url);
+  const fundos = new Set();
+  for (const id of ['evangelhos', ...Object.keys(evangelistas), 'atos-dos-apostolos']) {
+    const fundo = (await cena(id)).split('</svg>', 1)[0];
+    assert.match(fundo, /^<svg class="campo"/);
+    assert.ok(fundo.includes(`<pattern id="folhas-${id}"`));
+    assert.ok(fundo.includes(`<image class="foto" data-src="${foto.href}"`));
+    assert.ok(fundo.includes(`fill="url(#folhas-${id})"`));
+    fundos.add(fundo.replaceAll('folhas-' + id, 'folhas'));
   }
+  assert.equal(fundos.size, 1);
 });
 
 test('as catorze Epístolas Paulinas compartilham o retrato de São Paulo', () => {
@@ -157,12 +162,21 @@ test('as sete Epístolas Católicas usam os quatro medalhões da janela, um por 
   assert.equal(fundo(await cena('apocalipse')), fundo(janela));
 });
 
+test('a iluminura mantém os quatro símbolos entre os frisos, sem as faixas horizontais', async () => {
+  const { larg, alt, svg } = figuras.evangelhos();
+  const arquivo = new URL('../src/vitrais/evangelhos.webp', import.meta.url);
+  const { width, height } = await sharp(readFileSync(arquivo)).metadata();
+  assert.ok(Math.abs(width * 874 / 580 - height) < 1);
+  assert.deepEqual([larg, alt], [460, 754]);
+  assert.match(svg, /^<g transform="translate\(-60 -62\)">/);
+  assert.ok(svg.includes(`<image class="foto" data-src="${arquivo.href}" width="580" height="874"/>`));
+});
+
 test('as reproduções sob demanda têm o mesmo enquadramento dos desenhos', async () => {
   for (const [id, arquivo, sobreLosangos] of [
     ['historicos', 'historicos.webp'],
     ['poeticos', 'poeticos.webp'],
     ['maiores', 'profetas-maiores.webp'],
-    ['evangelhos', 'evangelhos.webp', true],
     ['atos-dos-apostolos', 'atos.webp', true],
     ['paulinas', 'paulinas.webp'],
     ['apocalipse', 'apocalipse.webp'],
@@ -200,7 +214,7 @@ test('cada evangelista tem desenho próprio e usa a fotografia da sua dupla sob 
     const desenho = html.split('class="figura evangelista"')[1].split('<clipPath id="aro-')[0];
     assert.match(desenho, /<path\b/, id);
     desenhos.add(desenho.replaceAll(/recorte-\d+/g, 'recorte'));
-    assert.equal(html.match(/<image /g)?.length, 1);
+    assert.equal(html.split('class="figura evangelista"')[1].match(/<image /g)?.length, 1);
     assert.ok(html.includes(`<image class="foto" data-src="${foto.href}"`), id);
     const [x, y, largura, altura] = evangelistas[id].aro;
     const { width, height } = await sharp(readFileSync(foto)).metadata();

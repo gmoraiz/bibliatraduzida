@@ -69,6 +69,15 @@ const editionNames = JSON.stringify(Object.fromEntries(editions.map(e => [e.id, 
           {panes.map(({ id, groups, rows, width, wide }) => (
             <div class="home-window" data-window={id} style={{ '--rows': rows, '--width': width, '--wide': wide }}>
               <svg class="home-arch" aria-hidden="true"></svg>
+              {id === 'evangelhos' && (
+                <svg class="home-cross" aria-hidden="true" viewBox="0 0 100 40">
+                  <path class="scroll" d="M42 30C31 30 33 10 20 14S17 30 22 24C16 26 17 17 23 19S26 34 39 34Z
+                    M58 30C69 30 67 10 80 14S83 30 78 24C84 26 83 17 77 19S74 34 61 34Z" />
+                  <path d="M43 2H57L53 15L66 11V25L53 21L57 38H43L47 21L34 25V11L47 15Z
+                    M20 31Q10 37 3 27Q11 24 20 31ZM80 31Q90 37 97 27Q89 24 80 31Z" />
+                  <circle cx="50" cy="18" r="3.5" />
+                </svg>
+              )}
               <div class="home-glass" aria-hidden="true"></div>
               {groups.map(({ name, label, books }) => (
                 <div class="home-group">
@@ -231,7 +240,7 @@ const editionNames = JSON.stringify(Object.fromEntries(editions.map(e => [e.id, 
   }
   .home-editions { margin-right: auto; }
   .home-editions:hover { text-decoration: underline; }
-  .home-masonry, .home-last, .home-arch, .home-glass, .pane-label { display: none; }
+  .home-masonry, .home-last, .home-arch, .home-cross, .home-glass, .pane-label { display: none; }
   .home-window { display: contents; }
   .home-header { text-align: center; margin: 8px auto 24px; color: var(--accent); }
   .home-header h1 {
@@ -325,6 +334,25 @@ const editionNames = JSON.stringify(Object.fromEntries(editions.map(e => [e.id, 
     .home-masonry :global(.joints) { stroke-dasharray: .035 .965; }
     .home-arch :global(.joints) { stroke-dasharray: .065 .935; }
     .home-arch :global(.lights) { stroke: var(--accent); stroke-dasharray: 1; opacity: var(--luz); }
+    /* O azul da folhagem continua nas pedras do arco. */
+    .home-window[data-window="evangelhos"] .home-arch :global(.lights) { stroke: #34365c; }
+    .home-window[data-window="evangelhos"] .home-arch :global(path:first-child) {
+      fill: color-mix(in srgb, #e7be68 var(--luz), var(--paper));
+    }
+    .home-cross {
+      display: block;
+      position: absolute;
+      inset: calc(var(--rise) * .15) 0 auto;
+      margin-inline: auto;
+      height: calc(var(--rise) * .34);
+      --contorno: color-mix(in srgb, var(--rule-strong), var(--ink) 12%);
+      stroke: color-mix(in srgb, #78501e var(--luz), var(--contorno));
+      stroke-width: 1.45;
+      stroke-linejoin: round;
+      fill: color-mix(in srgb, #e7be68 var(--luz), var(--paper));
+    }
+    .home-cross .scroll { fill: color-mix(in srgb, #404478 var(--luz), var(--paper)); }
+    .home-cross circle { fill: color-mix(in srgb, #ab3121 var(--luz), var(--paper)); }
 
     /* Título. A última leitura aparece no lugar dele ao apontar “Continuar lendo”. */
     .home-header, .home-last {
@@ -429,8 +457,13 @@ const editionNames = JSON.stringify(Object.fromEntries(editions.map(e => [e.id, 
     }
     /* A rubrica de Atos cabe entre os dois frisos, inclusive com a fonte ampliada. */
     .home-window[data-window="evangelhos"] .home-group + .home-group h3 {
-      font-size: min(.6875rem, var(--pane) / 12.5);
+      font-size: min(.6875rem, var(--pane) / 13);
       letter-spacing: .015em;
+    }
+    .home-window[data-window="evangelhos"] .home-group + .home-group h3::before {
+      inset-inline: 11.5%;
+      border-color: color-mix(in srgb, #a77c37 var(--luz), var(--rule-strong));
+      background: color-mix(in srgb, #42416d var(--luz), var(--paper));
     }
 
     /* Nomes, com um halo de papel que os separa do vidro */
@@ -487,13 +520,18 @@ const editionNames = JSON.stringify(Object.fromEntries(editions.map(e => [e.id, 
       mask: var(--below), var(--band), var(--column);
       mask-composite: intersect, add;
     }
-    .home-window:is([data-window="evangelhos"], [data-window="catolicas"]) .home-glass::after {
+    .home-window[data-window="catolicas"] .home-glass::after {
       inset-inline: 9.6%;
-      mask: linear-gradient(#000 var(--names), transparent calc(var(--names) + var(--fade, 4px)));
+      mask: linear-gradient(#000 var(--names), transparent calc(var(--names) + 4px));
     }
-    .home-window[data-window="evangelhos"] .home-glass::after {
-      --fade: calc(.6 * var(--row));
+    /* O verde mais claro no alto se dissolve até o fim de Apocalipse. */
+    :global(body:not(.dark-mode)) .home-window[data-window="catolicas"] .home-glass::after {
+      background: #edf9ef;
+      opacity: calc(.48 * var(--luz));
+      mask: linear-gradient(#000, #0009 calc(.65 * var(--names)), transparent var(--names));
     }
+    /* Nos Evangelhos, só o halo das letras separa os nomes do vidro. */
+    .home-window[data-window="evangelhos"] .home-glass::after { content: none; }
     /* O halo das letras mantém a iluminura à vista sob um véu leve. */
     .home-window[data-window="pentateuco"] .home-glass::after {
       --below: linear-gradient(#000 var(--names), transparent calc(var(--names) + 5px));
@@ -534,7 +572,7 @@ const editionNames = JSON.stringify(Object.fromEntries(editions.map(e => [e.id, 
     }
   }
   @media (min-width: 64em) and (forced-colors: active) {
-    .home-masonry, .home-arch, .home-glass { display: none; }
+    .home-masonry, .home-arch, .home-cross, .home-glass { display: none; }
   }
   @media (max-width: 600px) {
     #home-page { padding-inline: 16px; }

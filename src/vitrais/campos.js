@@ -1,5 +1,6 @@
 // Vidro de fundo de cada janela, em geral com 500 de altura.
 // A parte de cima é cortada conforme a altura da tela.
+import { frisos } from './evangelhos.js';
 import { pentateuco } from './pentateuco.js';
 import { Vitral, circ, f, mover, poli, polar, ret, setor } from './vidro.js';
 
@@ -132,36 +133,36 @@ function menores() {
   return cercadura(v, ['ve', 'ru']);
 }
 
-// Os losangos com lírios de São Lourenço acompanham as seis cenas dos Evangelhos.
-// Uma trança dourada sobre azul contorna os rubis e as pérolas dos dois frisos.
-export function nicho() {
-  // A 1024 px com fonte a 200%, a altura chega a seis vezes a largura.
-  // O encaixe por baixo precisa de trama extra no alto para não cortar os frisos.
+// A trama dos lírios é comum a Cristo, aos evangelistas e a Pentecostes.
+// Os filetes interiores do fólio ficam a 11,5% das margens da janela.
+export function nicho(id = 'evangelhos') {
   const v = new Vitral(620, 30);
-  const passo = L / 4;
-  v.vidro('ce2', ret(X0, 0, L, v.alt));
+  const passo = 77 / 4;
+  // Cinco fileiras têm a altura da cena. Os lírios terminam antes da iluminura.
+  const altura = 77 * 754 / 460 / 5;
+  v.vidro('ce2', ret(11.5, 0, 77, v.alt));
   v.juntar(() => {
-    for (let j = 0; j * 24 < v.alt; j++) {
-      const y = v.alt - 12 - j * 24;
+    for (let j = 0; j * altura < v.alt; j++) {
+      const y = v.alt - (j + .5) * altura;
       for (let i = 0; i < 4; i++) {
-        const x = X0 + passo * (i + .5);
-        v.vidro((i + j) % 2 ? 'ce1' : 'ce3', losango(x, y, passo / 2, 12));
-        if ((i + j) % 2) v.vidro('br2', mover(LIRIO, { x, y, s: .54 }));
+        const x = 11.5 + passo * (i + .5);
+        v.vidro((i + j) % 2 ? 'ce1' : 'ce3', losango(x, y, passo / 2, altura / 2));
+        if ((i + j) % 2) v.vidro('ou3', mover(LIRIO, { x, y, s: .5 }));
       }
       for (let i = 1; i < 4; i++) {
-        v.vidro('ou2', losango(X0 + passo * i, y, 1.8, 2.6));
+        v.vidro('ru2', losango(11.5 + passo * i, y, 1.35, 2));
       }
     }
   });
-  v.par('ou2', ret(4, 0, 5.6, v.alt)).par('az1', ret(4.7, 0, 4.2, v.alt));
+  // As folhas em espiral continuam em traço se a reprodução não estiver disponível.
+  v.par('ou2', ret(4, 0, 7.5, v.alt)).par('az1', ret(4.6, 0, 6.3, v.alt));
   v.juntar(() => {
-    const fita = 'M6.8 0Q1.8 -5 6.8 -10Q11.8 -15 6.8 -20Q9.2 -15 6.8 -10Q4.4 -5 6.8 0Z';
+    const folha = 'M4.9 0C4.9 -4 10 -3 9.8 -6Q9.7 -8.8 7.3 -7.4Q5.2 -6.4 7.4 -5.4Q6.6 -4 5.5 -5.1Q3.6 -8 9.9 -10Q11 -3 4.9 0Z';
     for (let y = v.alt; y > 0; y -= 20) {
-      v.par('ou3', mover(fita, { y }), mover(fita, { y, espelho: true, cx: 6.8 }));
-      v.par('ru2', losango(6.8, y - 5, 1.5, 3.1)).par('br2', circ(6.8, y - 15, 1.35));
+      v.par('br2', mover(folha, { y }), mover(folha, { y: y - 10, espelho: true, cx: 7.75 }));
     }
   });
-  return v;
+  return { alt: v.alt, svg: v.svg + frisos(id) };
 }
 
 // A luz do caminho de Damasco fica como marca-d'água no pergaminho.
