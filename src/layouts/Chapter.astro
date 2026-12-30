@@ -122,11 +122,28 @@ const pageDataJson = JSON.stringify({
     <form method="dialog"><button id="compare-done" type="submit">Voltar à Bíblia</button></form>
   </ReaderSheet>
 )}
-<div class="chapter-tools" role="group" aria-label="Ações do capítulo" lang="pt-BR">
+<div class="tools-dock" lang="pt-BR">
+<script is:inline>
+  // Antes da primeira pintura, para o painel não saltar a cada capítulo.
+  try {
+    const { side, x, edge, y, min } = JSON.parse(localStorage.getItem('biblia:chapter-tools'));
+    const dock = document.currentScript.parentElement;
+    Object.assign(dock.dataset, { side, edge });
+    dock.style.cssText = `--x: ${Number(x)}px; --y: ${Number(y)}px`;
+    dock.classList.toggle('minimized', min === true);
+  } catch {}
+</script>
+<div class="chapter-tools" role="group" aria-label="Ações do capítulo">
+  <div class="tools-bar">
+    <button type="button" class="tools-grip" aria-label="Mover com as setas do teclado" title="Arraste para mover. Leve até a lateral para minimizar."></button>
+    <button type="button" class="tools-minimize" aria-label="Minimizar" title="Minimizar"><Icon name="minimize" size={18} /></button>
+  </div>
   {canCompare && <button type="button" data-sheet="compare-picker" aria-haspopup="dialog">
     <Icon name="compare" size={20} />Comparar
   </button>}
   {sources && <template id="source-shortcut"><button type="button"><Icon name="document" size={20} /></button></template>}
+</div>
+<button type="button" class="tools-tab" aria-label="Abrir ações do capítulo" title="Abrir ações do capítulo"><Icon name="chevron" size={18} /></button>
 </div>
 {sources && (
   <ReaderSheet id="action-bar" title="Fontes do capítulo">

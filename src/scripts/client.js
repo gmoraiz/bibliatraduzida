@@ -7,6 +7,7 @@ import { bindFootnotes, getChapterAssets, numberedNotes, readingVerses, renderCh
 
 import { addRemoveComparisonButton, configureComparisonPicker, parseComparison } from '../utils/comparison.js';
 import { initChapterSwipe } from './chapter-swipe.js';
+import { initFloatingTools } from './floating-tools.js';
 import { initBookPicker, initReaderNavigation } from './reader-navigation.js';
 import { readingPosition, restorePosition, trackReading } from './reading-position.js';
 import { populateReader } from './offline-reader.js';
@@ -1101,6 +1102,7 @@ function runInit() {
   bindFootnotes();
   try { initToolMenus(); } catch (_) {}
   initReaderNavigation(pageData);
+  initFloatingTools();
   initBookPicker(pageData);
   try {
     for (const sheet of document.querySelectorAll('.reader-sheet')) {
