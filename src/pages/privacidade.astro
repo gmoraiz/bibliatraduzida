@@ -25,37 +25,37 @@ import Base from '../layouts/Base.astro';
 
     <h2 id="uso" tabindex="-1">Estatísticas de uso</h2>
     <p>
-      A participação é opcional, só para adultos e começa desligada. Se você aceitar,
-      usamos o Google Analytics no site e o Google Analytics para Firebase no Android
+      Usamos o Google Analytics no site e o Google Analytics para Firebase no Android
       para descobrir quais ferramentas as pessoas encontram e onde a navegação falha.
-      Recusar não altera a leitura.
+      A coleta começa ligada no site e no app a partir da versão 1.0.3.
+      Se você já recusou, mantemos sua escolha. Na versão 1.0.2, a coleta só começa após o aceite.
     </p>
     <p>
-      Enviamos ao Google o tipo de tela, os controles visíveis e as ações realizadas,
-      como abrir uma nota, comparar edições ou tentar um download. Informamos também
-      se uma operação terminou ou falhou. Nesses eventos omitimos a passagem, o conteúdo
-      lido ou compartilhado, a data da liturgia e os endereços dos arquivos.
+      Informamos a categoria da tela, os controles visíveis, as ações e os resultados,
+      como abrir uma nota ou concluir um download. Omitimos a passagem, o texto
+      compartilhado, a data da liturgia e os endereços dos arquivos nesses eventos.
+      Guardamos no aparelho o dia da última visita para informar apenas a faixa de tempo
+      desde a anterior. Não usamos esses dados para publicidade.
     </p>
     <p>
-      O Google recebe dados técnicos, como tipo de aparelho, sistema, sessões, duração de uso
-      e endereço IP da conexão, que pode indicar a região aproximada. Para distinguir visitas,
-      o site usa cookies de análise por até 90 dias e o aplicativo usa um identificador da
-      instalação. Não vinculamos esses dados a uma conta de leitor nem os usamos para publicidade.
+      O Google recebe informações técnicas da conexão, como o IP, que pode indicar
+      a região aproximada. Configuramos o site e o app 1.0.3 para enviar eventos sem
+      cookies de análise nem identificador persistente de instalação do Analytics.
+      A versão 1.0.2 usa esse identificador quando autorizada.
       Consulte a <a href="https://policies.google.com/privacy?hl=pt-BR">política do Google</a>.
     </p>
     <p>
-      A escolha vale apenas para este navegador ou instalação. No Android, abra
-      <strong>Menu → Estatísticas de uso</strong>. No site, volte aqui pelo link
-      <strong>Privacidade</strong> no rodapé. Desativar interrompe a coleta e remove
-      os identificadores de análise locais. Os dados já enviados não são apagados por essa ação.
+      Para desligar a coleta no Android, abra <strong>Menu → Estatísticas de uso</strong>.
+      No site, use o botão abaixo. A escolha vale para este navegador ou instalação
+      e não afeta a leitura. Desativar não apaga os dados já enviados.
     </p>
     <p id="estado-estatisticas" role="status"></p>
-    <button type="button" id="preferencia-estatisticas" hidden>Escolher se quero participar</button>
+    <button type="button" id="preferencia-estatisticas" hidden>Desativar estatísticas</button>
 
     <h2>Para crianças e responsáveis</h2>
     <p>
       Você pode ler sem dizer seu nome ou sua idade. Se você é menor de idade,
-      escolha <strong>Não participar</strong>. O app lembra onde você parou.
+      peça ajuda a um responsável para escolher se quer participar das estatísticas. O app lembra onde você parou.
       Quando você pede um arquivo pela internet, o site recebe o endereço da sua conexão
       e sabe qual arquivo foi pedido. Peça ajuda a um adulto antes de abrir outro site,
       compartilhar um trecho ou escrever para nós. Evite enviar informações pessoais.

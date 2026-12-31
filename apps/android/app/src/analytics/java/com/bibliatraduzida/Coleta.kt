@@ -12,25 +12,47 @@ internal fun criarConsentimento(context: Context): Consentimento {
     // A escolha é local a esta instalação. Não restaurar o aceite de um backup.
     return Consentimento(File(context.noBackupFilesDir, "estatisticas-v1")) {
         checkNotNull(FirebaseApp.initializeApp(context))
-        ColetaFirebase(FirebaseAnalytics.getInstance(context))
+        ColetaFirebase(FirebaseAnalytics.getInstance(context), File(context.noBackupFilesDir, "ultimo-dia"))
     }
 }
 
-private class ColetaFirebase(private val ga: FirebaseAnalytics) : Coletor {
-    private fun consentimento(armazenamento: ConsentStatus) = mapOf(
-        ConsentType.ANALYTICS_STORAGE to armazenamento,
+private class ColetaFirebase(private val ga: FirebaseAnalytics, private val arquivo: File) : Coletor {
+    private fun semIdentificadores() = mapOf(
+        ConsentType.ANALYTICS_STORAGE to ConsentStatus.DENIED,
         ConsentType.AD_STORAGE to ConsentStatus.DENIED,
         ConsentType.AD_USER_DATA to ConsentStatus.DENIED,
         ConsentType.AD_PERSONALIZATION to ConsentStatus.DENIED,
     )
 
     init {
-        ga.setConsent(consentimento(ConsentStatus.GRANTED))
+        ga.setConsent(semIdentificadores())
         ga.setAnalyticsCollectionEnabled(true)
+    }
+
+    private var verificado = -1L
+
+    // O dia fica no aparelho. Somente o intervalo categorizado vai ao GA4.
+    @Synchronized
+    private fun retorno() {
+        val dia = System.currentTimeMillis() / 86400000
+        if (dia == verificado) return
+        verificado = dia
+        val anterior = runCatching { arquivo.readText().toLong() }.getOrNull()
+        if (anterior == dia) return
+        val faixa = when {
+            anterior == null || anterior > dia -> "primeira"
+            dia - anterior == 1L -> "ontem"
+            dia - anterior <= 7 -> "semana"
+            dia - anterior <= 30 -> "mes"
+            else -> "mais_de_mes"
+        }
+        arquivo.writeText(dia.toString())
+        ga.logEvent("visita_diaria", bundleOf("recurso" to "retorno", "etapa" to faixa, "origem" to "app"))
     }
 
     override fun registrar(evento: String, recurso: String, etapa: String, origem: String) {
         if (evento == "tela_aberta") {
+            runCatching { retorno() }
             ga.logEvent(FirebaseAnalytics.Event.SCREEN_VIEW, bundleOf(
                 FirebaseAnalytics.Param.SCREEN_NAME to recurso,
                 FirebaseAnalytics.Param.SCREEN_CLASS to "Leitor",
@@ -41,7 +63,8 @@ private class ColetaFirebase(private val ga: FirebaseAnalytics) : Coletor {
 
     override fun revogar() {
         ga.setAnalyticsCollectionEnabled(false)
-        ga.setConsent(consentimento(ConsentStatus.DENIED))
+        ga.setConsent(semIdentificadores())
         ga.resetAnalyticsData()
+        arquivo.delete()
     }
 }

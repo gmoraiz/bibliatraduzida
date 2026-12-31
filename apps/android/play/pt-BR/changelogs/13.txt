@@ -1,0 +1,1 @@
+Atualizamos os links dos PDFs do Padre Figueiredo. O leitor abre direto, sem pergunta inicial. As estatísticas do Google Analytics começam ligadas e ajudam a entender o uso das ferramentas e as falhas de navegação. Não enviamos as passagens lidas. Para desligar a coleta, abra Menu → Estatísticas de uso. Respeitamos a escolha de quem já recusou.

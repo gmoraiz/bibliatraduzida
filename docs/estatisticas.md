@@ -4,8 +4,10 @@ Os dois fluxos pertencem à propriedade **bibliatraduzida** (572069795). A [conf
 
 | Fluxo | Identificação | Ativação |
 | --- | --- | --- |
-| Web e PWA | 16659535672 · G-LRWY5EXZW4 | Build de produção do Astro em `https://bibliatraduzida.com`. O site pede uma escolha antes de carregar a tag. A política pode ser lida sem responder. |
-| Android | 16659593355 · com.bibliatraduzida | Somente release com `-PestatisticasProducao=true` e o JSON local. Seguir o [roteiro de distribuição](../apps/android/play/README.md#pacote-para-envio). A coleta depende do aceite no aplicativo. |
+| Web e PWA | 16659535672 · G-LRWY5EXZW4 | Build de produção do Astro em `https://bibliatraduzida.com`. Inicia automaticamente sem diálogo. Desativar em Privacidade. |
+| Android | 16659593355 · com.bibliatraduzida | Somente release com `-PestatisticasProducao=true` e o JSON local. Seguir o [roteiro de distribuição](../apps/android/play/README.md#pacote-para-envio). A partir da 1.0.3, desativar pelo menu. |
+
+A coleta usa exclusivamente GA4, com armazenamento de análise e publicidade negados. O Google pode usar os sinais sem identificador para modelagem, sem necessariamente mostrar cada evento nos relatórios. O dia UTC da última visita fica no aparelho. Em **Eventos**, filtre `visita_diaria` e use a dimensão **Etapa do fluxo**. As categorias são `primeira` (sem registro), `ontem`, `semana` (2 a 7 dias), `mes` (8 a 30) e `mais_de_mes`. Reinstalar, limpar os dados ou trocar de aparelho pode reiniciar a contagem.
 
 ## Ler os dados
 
@@ -34,7 +36,7 @@ Em **Analisar**, use as dimensões de evento **Recurso** (`recurso`), **Etapa do
 
 ### Limites
 
-As estatísticas representam apenas adultos que optaram por participar. Bloqueadores e uso sem rede podem reduzir a amostra. Não há fila própria de navegação offline no site. O SDK Android pode transmitir depois de recuperar a conexão. A web deduplica exposições por recurso e posição na página. O app considera a visita ou abertura do menu. Use usuários em funis com passos ordenados, evitando dividir cliques repetidos por exposições únicas. Ausência de eventos pode indicar falta de amostra, indisponibilidade do recurso ou uma ação sem instrumento. Reproduza a dificuldade antes de mudar a interface.
+A coleta inicia automaticamente, respeitando recusas anteriores. O modo sem armazenamento do Analytics limita a atribuição, a contagem de usuários e a modelagem de jornadas. Priorize contagens de eventos e a origem das transições. Bloqueadores e uso sem rede podem reduzir a amostra. Não há fila própria de navegação offline no site. O SDK Android pode transmitir depois de recuperar a conexão. A web deduplica exposições por recurso e posição na página. O app considera a visita ou abertura do menu. Não divida cliques repetidos por exposições únicas. Ausência de eventos pode indicar falta de amostra, indisponibilidade do recurso ou uma ação sem instrumento. Reproduza a dificuldade antes de mudar a interface.
 
 O [inventário](android/recursos.md) documenta diferenças, como a arcada e os créditos na web e os lembretes de liturgia no app. Na web, a leitura usa a rota analítica genérica `/leitura/`, inclusive quando o endereço público identifica a passagem. Os eventos personalizados omitem a referência bíblica. Os registros técnicos de hospedagem são separados.
 
@@ -42,4 +44,4 @@ O [inventário](android/recursos.md) documenta diferenças, como a arcada e os c
 
 - Mantenha a medição otimizada desligada no fluxo web. Não há eventos de lead, publicidade, ID de usuário ou vínculo de contas. O [aviso de privacidade](../src/pages/privacidade.astro) descreve os identificadores técnicos e como revogar a escolha.
 - Rode `node --test tests/*.test.js` com Node 24, `npm run build` e `npm run verificar:site`. Os [testes do coletor](../tests/estatisticas.test.js) usam uma janela em memória, inclusive para simular o endereço de produção. O preview local não carrega a tag. No Android, rode os [testes sem Firebase](../apps/android/README.md).
-- Após publicar as duas versões, confira separadamente os primeiros acessos consentidos em **Tempo real**. Em **Eventos**, filtre o fluxo e confira os nomes na tabela. Em **Páginas e telas**, procure os nomes genéricos. Se surgirem URLs com parâmetros, títulos de capítulos ou textos livres, suspenda a coleta e confira a configuração antes de retomar.
+- Após publicar as duas versões, confira separadamente os primeiros acessos reais em **Tempo real**. Em **Eventos**, filtre o fluxo e confira os nomes na tabela. Em **Páginas e telas**, procure os nomes genéricos. Se surgirem URLs com parâmetros, títulos de capítulos ou textos livres, suspenda a coleta e confira a configuração antes de retomar.

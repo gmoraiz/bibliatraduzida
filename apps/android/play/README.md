@@ -6,7 +6,7 @@ O identificador é `com.bibliatraduzida`. A primeira versão para a loja é a 1.
 
 ## Versão 1.0.2 · código 12
 
-Inclui [estatísticas opcionais](../../../docs/estatisticas.md) e mantém os novos caminhos dos PDFs. Veja as [notas da versão](pt-BR/changelogs/12.txt).
+Inclui [estatísticas desativáveis](../../../docs/estatisticas.md) e mantém os novos caminhos dos PDFs. Veja as [notas da versão](pt-BR/changelogs/12.txt).
 
 ## Versão 1.0.1 · código 11
 
@@ -27,7 +27,7 @@ O ícone é uma cópia do [arquivo oficial do projeto](../../../shared/icones/go
 
 Na pasta `apps/android/`, use o [ambiente de compilação](../README.md#compilar-e-testar). Se o site estiver compilado, aponte `ANDROID_TEXT_PACKAGES` para o caminho absoluto de `dist/` para habilitar o teste de equivalência dos livros. O Gradle grava a data do commit atual como revisão inicial dos textos.
 
-Somente para a distribuição de produção com [estatísticas opcionais](../../../docs/estatisticas.md), instale o JSON do app `com.bibliatraduzida` em `app/src/release/google-services.json` fora do Git. Antes de distribuir, publique a política atualizada, confira a ficha de Segurança dos dados e as declarações de público no Play Console, incluindo a [coleta do SDK do Firebase](https://firebase.google.com/docs/android/play-data-disclosure) e as [políticas para famílias](https://support.google.com/googleplay/android-developer/answer/9893335?hl=pt-BR). Para testes internos, omita `-PestatisticasProducao=true`.
+Somente para a distribuição de produção com [estatísticas desativáveis](../../../docs/estatisticas.md), instale o JSON do app `com.bibliatraduzida` em `app/src/release/google-services.json` fora do Git. Antes de distribuir, publique a política atualizada, confira a ficha de Segurança dos dados e as declarações de público no Play Console, incluindo a [coleta do SDK do Firebase](https://firebase.google.com/docs/android/play-data-disclosure) e as [políticas para famílias](https://support.google.com/googleplay/android-developer/answer/9893335?hl=pt-BR). Para testes internos, omita `-PestatisticasProducao=true`.
 
 ```powershell
 .\gradlew.bat -PgooglePlay=true -PestatisticasProducao=true :app:bundleRelease :app:testDebugUnitTest :app:lintRelease

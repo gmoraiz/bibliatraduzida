@@ -21,28 +21,21 @@ class ConsentimentoTest {
     }
 
     @Test
-    fun noInitializationUntilConsentAndNoReplay() {
+    fun automaticWithPersistentOptOutAndNoReplay() {
         val first = open()
-        assertTrue(first.aberta)
+        assertFalse(first.aberta)
+        assertTrue(first.ativo)
         first.registrar("tela_aberta", "leitura", "exibida", "direto")
+        first.abrir()
         first.fechar()
+        assertTrue(first.ativo)
+        first.escolher(false)
         val next = open()
-        assertFalse(next.aberta)
         assertFalse(next.ativo)
-        next.abrir()
-        next.escolher(true)
         next.registrar("painel_aberto", "nota", "exibido", "leitura")
-        assertEquals(listOf("iniciar", "painel_aberto nota exibido leitura"), events)
-        val afterRestart = open()
-        assertTrue(afterRestart.ativo)
-        assertFalse(afterRestart.aberta)
-        afterRestart.abrir()
-        afterRestart.fechar()
-        assertTrue(afterRestart.ativo)
-        afterRestart.escolher(false)
-        afterRestart.registrar("tela_aberta", "liturgia", "exibida", "direto")
-        assertFalse(open().ativo)
-        assertEquals(listOf("iniciar", "painel_aberto nota exibido leitura", "iniciar", "revogar"), events)
+        next.escolher(true)
+        assertTrue(next.ativo)
+        assertEquals(listOf("iniciar", "tela_aberta leitura exibida direto", "revogar", "iniciar"), events)
     }
 
     @Test

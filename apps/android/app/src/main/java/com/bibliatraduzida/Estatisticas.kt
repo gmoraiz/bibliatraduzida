@@ -14,20 +14,21 @@ internal interface Coletor {
 internal class Consentimento(private val arquivo: File, private val iniciar: () -> Coletor) {
     private var coletor by mutableStateOf<Coletor?>(null)
     val ativo get() = coletor != null
-    var escolha by mutableStateOf(runCatching { arquivo.readText().toBooleanStrict() }.getOrNull())
+    var escolha by mutableStateOf(runCatching {
+        if (arquivo.exists()) arquivo.readText().toBooleanStrict() else null
+    }.getOrDefault(false))
         private set
-    var aberta by mutableStateOf(escolha == null)
+    var aberta by mutableStateOf(false)
         private set
 
     fun abrir() { aberta = true }
 
     fun fechar() {
-        if (escolha == null) escolher(false)
         aberta = false
     }
 
     init {
-        if (escolha == true) coletor = runCatching(iniciar).getOrNull()
+        if (escolha != false) coletor = runCatching(iniciar).getOrNull()
     }
 
     fun escolher(permitir: Boolean) {
@@ -37,7 +38,7 @@ internal class Consentimento(private val arquivo: File, private val iniciar: () 
             runCatching { anterior?.revogar() }
         }
         val salvo = runCatching { arquivo.writeText(permitir.toString()) }.isSuccess
-        if (!salvo) runCatching { arquivo.delete() }
+        if (!salvo) runCatching { arquivo.writeText("false") }
         escolha = permitir && salvo
         if (escolha == true && !ativo) coletor = runCatching(iniciar).getOrNull()
         aberta = false

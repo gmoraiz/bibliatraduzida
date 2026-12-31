@@ -202,8 +202,9 @@ class ReaderRenderTest {
                 ReaderTheme(dark) { ComEstatisticas(choice) { Library(reader, state, dark) } }
             }
         }
+        compose.onNodeWithTag("statistics-decline").assertDoesNotExist()
+        compose.runOnIdle { choice.abrir() }
         waitForTag("statistics-decline")
-        compose.onNodeWithTag("liturgy-invitation").assertDoesNotExist()
         capture("$width-estatisticas")
         compose.onNodeWithTag("statistics-decline").performScrollTo().assertIsDisplayed().performClick()
         assertEquals(false, choice.escolha)
@@ -215,7 +216,7 @@ class ReaderRenderTest {
         assertTrue(choice.ativo)
         compose.onNodeWithTag("open-menu").performClick()
         compose.onNodeWithTag("usage-statistics").performScrollTo().performClick()
-        compose.onNodeWithText("Parar de participar").performScrollTo().assertIsDisplayed().performClick()
+        compose.onNodeWithText("Desativar estatísticas").performScrollTo().assertIsDisplayed().performClick()
         assertEquals(false, choice.ativo)
         compose.onNodeWithTag("chapter").assertIsDisplayed()
     }

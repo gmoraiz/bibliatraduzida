@@ -31,7 +31,7 @@ function ambiente(path = '/figueiredo/genesis/1/?v=3#ler-3', origem = site) {
     createElement: () => ({ remove() { tags.pop(); } }),
   });
   Object.defineProperty(janela.document, 'cookie', { set(value) { cookies.push(value); } });
-  janela.localStorage = { getItem: k => dados.get(k) ?? null, setItem: (k, v) => dados.set(k, v) };
+  janela.localStorage = { getItem: k => dados.get(k) ?? null, setItem: (k, v) => dados.set(k, v), removeItem: k => dados.delete(k) };
   const eventos = () => (janela.dataLayer || []).filter(([tipo]) => tipo === 'event').map(e => e[1]);
   return { janela, dialogo, alterar, dados, tags, cookies, eventos };
 }
@@ -59,33 +59,38 @@ test('telas canônicas e nenhum nome de livro, número ou caminho desconhecido',
   })) assert.equal(telaDaPagina(path), tela);
 });
 
-test('sem aceite, fechar ou recusar não carrega tag nem enfileira eventos', () => {
-  for (const resposta of ['', 'nao']) {
-    const { janela, dialogo, dados, tags } = ambiente();
+test('recusa anterior ou armazenamento bloqueado impede a inicialização', () => {
+  for (const modo of ['recusa','bloqueio']) {
+    const { janela, dados, tags } = ambiente();
+    if (modo === 'recusa') dados.set(chave, 'nao');
+    else janela.localStorage.getItem = () => { throw Error(); };
     iniciarEstatisticas(janela, true);
-    assert.equal(dialogo.aberto, true);
-    dialogo.responder(resposta);
-    assert.equal(dados.get(chave), 'nao');
-    registrar('painel_aberto', 'nota', 'exibido');
-    assert.equal(janela.dataLayer, undefined);
+    registrar('tela_aberta','inicio','exibida');
     assert.equal(tags.length, 0);
+    assert.equal(janela.dataLayer, undefined);
   }
-  const { janela, tags } = ambiente();
-  janela.localStorage.getItem = () => { throw Error('bloqueado'); };
-  iniciarEstatisticas(janela, true);
-  assert.equal(tags.length, 0);
 });
 
-test('aceite inicia uma vez, usa rótulos fixos e revogação em outra aba encerra a coleta', () => {
+test('retorno por intervalo, uma vez por dia, sem transmitir a data', () => {
+  const { janela, dados, eventos } = ambiente();
+  const dia = Math.floor(Date.now() / 86400000) - 4;
+  dados.set('biblia:ultimo-dia',String(dia));
+  iniciarEstatisticas(janela, true);
+  iniciarEstatisticas(janela, true);
+  assert.equal(eventos().filter(e => e === 'visita_diaria').length, 1);
+  assert.equal(janela.dataLayer.find(e => e[1] === 'visita_diaria')[2].etapa, 'semana');
+});
+
+test('GA4 automático sem diálogo e sem armazenamento analítico, com revogação em outra aba', () => {
   const { janela, dialogo, dados, tags, cookies, eventos } = ambiente();
   let observando = false;
   iniciarEstatisticas(janela, true, () => { observando = true; return () => { observando = false; }; });
-  registrar('painel_aberto', 'menu', 'exibido');
-  dialogo.responder('sim');
+  assert.equal(dialogo.aberto, false);
   assert.equal(observando, true);
   assert.equal(tags.length, 1);
   assert.equal(tags[0].referrerPolicy, 'no-referrer');
   const [consent, , config] = janela.dataLayer;
+  assert.equal(consent[2].analytics_storage, 'denied');
   assert.equal(consent[2].ad_storage, 'denied');
   assert.equal(consent[2].ad_user_data, 'denied');
   assert.equal(consent[2].ad_personalization, 'denied');
@@ -98,7 +103,7 @@ test('aceite inicia uma vez, usa rótulos fixos e revogação em outra aba encer
   registrar('acao_recurso', 'nota', 'texto privado');
   registrar('erro_fluxo', 'pdf', 'falha', janela.location.href);
   registrar('navegacao', 'leitura', 'proximo', 'gesto');
-  assert.deepEqual(eventos(), ['page_view', 'tela_aberta', 'navegacao']);
+  assert.deepEqual(eventos(), ['page_view', 'tela_aberta', 'visita_diaria', 'navegacao']);
   assert.doesNotMatch(JSON.stringify(janela.dataLayer), /genesis|Gênesis|mateus|figueiredo|privado|\?v=|#ler-/i);
   dados.set(chave, 'nao');
   janela.dispatchEvent(Object.assign(new Event('storage'), { key: chave }));
@@ -107,15 +112,14 @@ test('aceite inicia uma vez, usa rótulos fixos e revogação em outra aba encer
   assert.equal(cookies.length, 2);
   assert.ok(cookies.every(v => v.includes('Max-Age=0')));
   registrar('painel_aberto', 'nota', 'exibido');
-  assert.equal(eventos().length, 3);
+  assert.equal(eventos().length, 4);
 });
 
 test('política sempre acessível, permite ativar e desativar sem sair da página', () => {
   const { janela, dialogo, alterar, tags, dados } = ambiente('/privacidade/');
   iniciarEstatisticas(janela, true);
   assert.equal(dialogo.aberto, false);
-  alterar.onclick();
-  dialogo.responder('sim');
+  assert.equal(alterar.textContent, 'Desativar estatísticas');
   assert.equal(tags.length, 1);
   alterar.onclick();
   assert.equal(tags.length, 0);
@@ -132,7 +136,7 @@ test('a abertura automática do PWA só conta o destino e um bloqueador não que
   iniciarEstatisticas(janela, true);
   tags[0].onerror();
   registrar('painel_aberto', 'nota', 'exibido');
-  assert.deepEqual(eventos(), ['page_view', 'tela_aberta']);
+  assert.deepEqual(eventos(), ['page_view', 'tela_aberta', 'visita_diaria']);
 });
 
 test('uma exposição por recurso e origem, só com metade visível e na aba ativa', t => {
@@ -159,8 +163,7 @@ test('uma exposição por recurso e origem, só com metade visível e na aba ati
     delete globalThis.IntersectionObserver;
   });
   iniciarEstatisticas(janela, true, observarRecursos);
-  assert.equal(notificar, undefined);
-  dialogo.responder('sim');
+  assert.equal(typeof notificar, "function");
   const ver = razao => notificar([{ target: controle, intersectionRatio: razao }]);
   const exposicoes = () => janela.dataLayer.filter(args => args[1] === 'recurso_visivel').map(args => args[2].origem);
   ver(.49);
@@ -177,7 +180,7 @@ test('uma exposição por recurso e origem, só com metade visível e na aba ati
   registrar('tela_aberta', 'comparacao', 'exibida', 'menu');
   registrar('painel_aberto', 'nota', 'exibido', 'comparacao');
   assert.equal(janela.dataLayer.at(-1)[2].page_location, site + '/comparacao/');
-  dados.clear();
+  dados.set(chave, "nao");
   janela.dispatchEvent(Object.assign(new Event('storage'), { key: null }));
   assert.equal(encerrado, true);
 });
