@@ -75,6 +75,7 @@ internal fun BookScreen(
     val single = index.entries.size == 1
     val intro = index.introduction
     var expanded by rememberSaveable { mutableStateOf(expand && intro.isNotEmpty()) }
+    if (expanded) PanelView("introducao", "indice_livro")
     var summaries by rememberSaveable { mutableStateOf(index.hasSummaries) }
     // O cálculo de colunas e o conteúdo devem usar a mesma versão do modo.
     val showSummaries = summaries
@@ -185,7 +186,10 @@ internal fun BookScreen(
                         if (index.hasSummaries) Box(Modifier.widthIn(max = 420.dp).padding(top = 14.dp)) {
                             Segments(listOf(stringResource(R.string.summaries), stringResource(R.string.numbers)),
                                 listOf("summaries", "numbers"), if (summaries) 0 else 1,
-                                icons = listOf(R.drawable.ic_list, R.drawable.ic_grid)) { summaries = it == 0 }
+                                icons = listOf(R.drawable.ic_list, R.drawable.ic_grid)) {
+                                summaries = it == 0
+                                Usage.action("indice_livro", if (summaries) "sumarios" else "numeros", "abas")
+                            }
                         }
                     }
                 }

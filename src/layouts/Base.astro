@@ -27,6 +27,7 @@ const {
 } = Astro.props;
 
 import SiteFooter from '../components/SiteFooter.astro';
+import Estatisticas from '../components/Estatisticas.astro';
 import '../styles/global.css';
 import '../styles/reader.css';
 ---
@@ -77,6 +78,7 @@ import '../styles/reader.css';
   <script is:inline>
     try { if (localStorage.getItem('biblia:theme') === 'dark') document.body.classList.add('dark-mode'); } catch {}
   </script>
+  <Estatisticas />
   <slot />
   {!chapterFooter && <SiteFooter />}
   {themeFab && (

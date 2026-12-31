@@ -125,9 +125,11 @@ private fun CorrectionPhoto(url: String) {
                     Modifier.testTag("show-photo")
                         .clickable(role = Role.Button, onClickLabel = stringResource(R.string.photo_request)) {
                             loading = true
+                            Usage.action("foto", "abrir", "correcao")
                             scope.launch {
                                 photo = withContext(Dispatchers.IO) { readCorrectionPhoto(url)?.asImageBitmap() }
                                 failed = photo == null
+                                if (failed) Usage.error("foto", "correcao") else Usage.success("foto", "correcao")
                                 loading = false
                             }
                         }

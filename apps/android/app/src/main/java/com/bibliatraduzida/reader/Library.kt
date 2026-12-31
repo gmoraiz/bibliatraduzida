@@ -35,6 +35,8 @@ import androidx.compose.ui.Modifier
 import androidx.compose.ui.res.stringResource
 import androidx.lifecycle.compose.collectAsStateWithLifecycle
 import com.bibliatraduzida.R
+import com.bibliatraduzida.Estatisticas
+import com.bibliatraduzida.LocalConsentimento
 import kotlinx.coroutines.CancellationException
 
 // Apenas o caminho desta atividade. Uma virada de página nunca cria outra tela.
@@ -51,6 +53,15 @@ internal val LocalOpenLiturgy = compositionLocalOf<(() -> Unit)?> { null }
 
 @Composable
 internal fun Library(reader: ReaderViewModel, state: ReaderState, dark: Boolean) {
+    val visit = reader.path.last()
+    val screen = visit.screen.usageName(state.compared.isNotEmpty())
+    val enabled = Estatisticas.ativas
+    val visible = rememberSaveable(visit.id, state.location, enabled) { arrayListOf<String>() }
+    // Observar o destino uma vez, fora de AnimatedContent e das prévias de virada.
+    LaunchedEffect(enabled, visit, screen, state.linkId, state.location, state.editions.isNotEmpty(),
+        state.location in state.pages, state.comparison != null, state.failed) {
+        reader.visits.observe(enabled, visit, state)
+    }
     var updates by rememberSaveable { mutableStateOf(false) }
     val progress by TextUpdates.progress.collectAsStateWithLifecycle()
     val installed = progress.status?.installed
@@ -67,7 +78,8 @@ internal fun Library(reader: ReaderViewModel, state: ReaderState, dark: Boolean)
     }
     val menu = remember(pending) { TextMenu(pending) { updates = true } }
     Surface(color = MaterialTheme.colorScheme.background) {
-        CompositionLocalProvider(LocalTextMenu provides menu) {
+        CompositionLocalProvider(LocalTextMenu provides menu, LocalUsageScreen provides screen,
+            LocalFeatureViews provides visible) {
             LibraryContent(reader, state, dark)
         }
     }
@@ -76,6 +88,7 @@ internal fun Library(reader: ReaderViewModel, state: ReaderState, dark: Boolean)
 @Composable
 private fun LibraryContent(reader: ReaderViewModel, state: ReaderState, dark: Boolean) {
     val path = reader.path
+    val source = LocalUsageScreen.current
     val holder = rememberSaveableStateHolder()
     var showEditions by rememberSaveable { mutableStateOf(false) }
     val editions = { showEditions = true }
@@ -96,6 +109,8 @@ private fun LibraryContent(reader: ReaderViewModel, state: ReaderState, dark: Bo
     fun liturgy() = open(Screen.Liturgy())
     fun toReader() = replace(listOf(reading))
     fun back() {
+        val target = path.getOrNull(path.lastIndex - 1) ?: reading
+        Usage.navigate(target.screen.usageName(state.compared.isNotEmpty()), "voltar", source)
         if (path.size > 1) replace(path.dropLast(1)) else toReader()
     }
     fun catalog(edition: String) {
@@ -104,12 +119,14 @@ private fun LibraryContent(reader: ReaderViewModel, state: ReaderState, dark: Bo
     }
     fun contents(edition: String, book: String, expand: Boolean) = open(Screen.Contents(edition, book, expand))
     fun read(location: Location, anchor: VerseAnchor? = null) {
+        Usage.navigate("leitura", "escolher", source)
         holder.removeState(reading.id)
         val comparisons = if (path.last().screen is Screen.Liturgy) emptyList() else state.compared
         reader.navigate(location, anchor, highlight = anchor != null, compared = comparisons)
         replace(path.filterNot { it == reading } + reading)
     }
     fun compareFromIndex(location: Location, other: String) {
+        Usage.navigate("comparacao", "abrir", "indice_edicao")
         holder.removeState(reading.id)
         reader.navigate(location, null, compared = listOf(other))
         replace(path.filterNot { it == reading } + reading)
@@ -123,6 +140,7 @@ private fun LibraryContent(reader: ReaderViewModel, state: ReaderState, dark: Bo
                 return@SourceLayout
             }
             if (showEditions) {
+                PanelView("edicoes", "menu")
                 EditionSheet(state.editions, { showEditions = false }) {
                     showEditions = false
                     catalog(it)
@@ -137,7 +155,7 @@ private fun LibraryContent(reader: ReaderViewModel, state: ReaderState, dark: Bo
                 },
                 label = "Navegação",
             ) { visit ->
-                holder.SaveableStateProvider(visit.id) {
+                holder.VisitContent(visit, visit == path.last()) {
                     val toggle = { reader.setDark(!dark) }
                     when (val screen = visit.screen) {
                         is Screen.Liturgy -> LiturgyScreen(
@@ -182,7 +200,10 @@ private fun LibraryContent(reader: ReaderViewModel, state: ReaderState, dark: Bo
                                     }
                                     reader.compare(ids, anchor)
                                 }
-                                if (comparing) ComparisonPicker(state, ::change) { comparing = false }
+                                if (comparing) {
+                                    PanelView("comparacao")
+                                    ComparisonPicker(state, ::change) { comparing = false }
+                                }
                                 val edition = state.editions.first { it.id == location.editionId }
                                 if (state.failed && chapter == null) {
                                     MissingChapter(location, edition, reader::load) {
@@ -208,7 +229,8 @@ private fun LibraryContent(reader: ReaderViewModel, state: ReaderState, dark: Bo
                     }
                 }
             }
-            if (path.last() == reading && state.pages[state.location] != null) {
+            // O prazo do convite só começa quando o leitor puder vê-lo.
+            if (path.last() == reading && state.pages[state.location] != null && LocalConsentimento.current?.aberta != true) {
                 reader.invitation?.let { invitation ->
                     key(invitation) {
                         LiturgyInvitation(invitation.date, reader.liturgy, ::liturgy) { forToday ->
@@ -234,6 +256,7 @@ private fun LoadBookIndex(reader: ReaderViewModel, edition: Edition, book: Book,
             throw cancelled
         } catch (failure: Exception) {
             Log.e("Reader", "Falha ao abrir ${edition.id}/${book.id}", failure)
+            Usage.error("indice_livro", "acervo")
             failed = true
         }
     }

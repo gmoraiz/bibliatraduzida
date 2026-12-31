@@ -71,7 +71,10 @@ internal fun ComparisonHeading(reading: ParallelReading, columns: Boolean) {
         }
         if (!columns) {
             val description = stringResource(if (expanded) R.string.expanded else R.string.collapsed)
-            TextButton({ expanded = !expanded }, Modifier.heightIn(min = 48.dp).testTag("comparison-details")
+            TextButton({
+                expanded = !expanded
+                Usage.action("sumarios", if (expanded) "abrir" else "fechar", "comparacao")
+            }, Modifier.heightIn(min = 48.dp).testTag("comparison-details")
                 .semantics { stateDescription = description }) {
                 Text(stringResource(R.string.compare_details), style = MaterialTheme.typography.labelLarge)
                 Icon(painterResource(R.drawable.ic_chevron), null, Modifier.padding(start = 8.dp)

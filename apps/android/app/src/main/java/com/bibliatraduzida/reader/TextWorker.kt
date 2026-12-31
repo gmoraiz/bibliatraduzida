@@ -73,6 +73,7 @@ internal object TextUpdates {
     }
 
     fun pause(context: Context) {
+        Usage.action("atualizacoes", "pausar", "painel")
         WorkManager.getInstance(context).cancelUniqueWork(WORK)
     }
 
@@ -115,6 +116,12 @@ class TextWorker(context: Context, params: WorkerParameters) : CoroutineWorker(c
             val store = TextUpdates.store(applicationContext)
             val flow = TextUpdates.progress
             val initial = store.status()
+            val step = when (action) {
+                TextAction.CHECK -> "verificar"
+                TextAction.INSTALL -> if (initial.validated.isEmpty()) "atualizar" else "retomar"
+                TextAction.REMOVE -> "remover"
+            }
+            Usage.action("atualizacoes", step, "painel")
             flow.value = TextProgress(initial, action, initial.validated.size, initial.changes.size)
             var error: Int? = null
             var cancelled = false
@@ -132,12 +139,19 @@ class TextWorker(context: Context, params: WorkerParameters) : CoroutineWorker(c
                     )
                     TextAction.REMOVE -> store.remove()
                 }
+                Usage.success("atualizacoes", step)
                 Result.success()
             } catch (stop: CancellationException) {
                 cancelled = true
                 throw stop
             } catch (failure: Exception) {
                 error = updateError(action, failure) { applicationContext.hasNetwork() }
+                Usage.error("atualizacoes", step, when (error) {
+                    R.string.text_offline -> "sem_rede"
+                    R.string.text_space -> "sem_espaco"
+                    R.string.text_no_catalog, R.string.text_missing_book -> "indisponivel"
+                    else -> "falha"
+                })
                 Result.failure()
             } finally {
                 val status = store.status()

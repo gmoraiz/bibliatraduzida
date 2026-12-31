@@ -187,6 +187,55 @@ class ReaderRenderTest {
 
     private val model get() = ViewModelProvider(compose.activity)[ReaderViewModel::class.java]
 
+    private fun statisticsChoice(width: Int, dark: Boolean) {
+        // Fluxo real com destino local. O teste nunca inicializa o Firebase.
+        val choice = Consentimento(File(compose.activity.cacheDir, "choice-$width").apply { delete() }) {
+            object : Coletor {
+                override fun registrar(evento: String, recurso: String, etapa: String, origem: String) = Unit
+                override fun revogar() = Unit
+            }
+        }
+        val reader = model
+        compose.runOnIdle {
+            compose.activity.setContent {
+                val state = reader.state.collectAsStateWithLifecycle().value
+                ReaderTheme(dark) { ComEstatisticas(choice) { Library(reader, state, dark) } }
+            }
+        }
+        waitForTag("statistics-decline")
+        compose.onNodeWithTag("liturgy-invitation").assertDoesNotExist()
+        capture("$width-estatisticas")
+        compose.onNodeWithTag("statistics-decline").performScrollTo().assertIsDisplayed().performClick()
+        assertEquals(false, choice.escolha)
+        compose.onNodeWithTag("open-menu").performClick()
+        val item = compose.onNodeWithTag("usage-statistics").performScrollTo().assertIsDisplayed()
+        capture("$width-menu-estatisticas")
+        item.performClick()
+        compose.onNodeWithTag("statistics-accept").performScrollTo().assertIsDisplayed().performClick()
+        assertTrue(choice.ativo)
+        compose.onNodeWithTag("open-menu").performClick()
+        compose.onNodeWithTag("usage-statistics").performScrollTo().performClick()
+        compose.onNodeWithText("Parar de participar").performScrollTo().assertIsDisplayed().performClick()
+        assertEquals(false, choice.ativo)
+        compose.onNodeWithTag("chapter").assertIsDisplayed()
+    }
+
+    @Test
+    fun statisticsPhone() = statisticsChoice(390, false)
+
+    @Test
+    @Config(qualifiers = "w800dp-h1024dp-port-mdpi")
+    fun statisticsDarkTablet() = statisticsChoice(800, true)
+
+    @Test
+    @Config(qualifiers = "w1280dp-h800dp-land-mdpi")
+    fun statisticsLargeText() {
+        RuntimeEnvironment.setFontScale(2f)
+        compose.activityRule.scenario.recreate()
+        waitForChapter()
+        statisticsChoice(1280, false)
+    }
+
     // Um novo leitor, sem a sessão salva da Activity, com as preferências da mesma instalação.
     private fun reopenReader(key: String) {
         compose.runOnIdle {

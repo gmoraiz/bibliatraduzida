@@ -1,3 +1,5 @@
+import { registrar } from './estatisticas.js';
+
 const NAV_KEY = 'biblia:last-navigation';
 const START = '/figueiredo/genesis/1/#retomar';
 
@@ -148,6 +150,7 @@ export async function trackReading(pageData, getComparison, ready) {
   if (saved) {
     await document.fonts?.ready;
     restorePosition(saved, getComparison(), bar);
+    registrar('resultado_fluxo', 'retomada', 'sucesso', 'leitura');
   }
   save();
   window.addEventListener('scroll', schedule, { passive: true });

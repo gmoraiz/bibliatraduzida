@@ -73,6 +73,8 @@ internal fun NoteSheet(note: Note, editionName: String? = null, onDismiss: () ->
     var detail by rememberSaveable(note) { mutableStateOf<Int?>(null) }
     val correction = (note.initialCorrection ?: detail)?.let { note.corrections.getOrNull(it) }
     val nested = note.initialCorrection == null && correction != null
+    if (note.initialCorrection == null) PanelView("nota")
+    if (correction != null) PanelView("correcao", if (nested) "nota" else LocalUsageScreen.current)
     val label = if (correction == null) note.label else RichText(
         stringResource(if (correction.suggestion.isEmpty()) R.string.erased_passage else R.string.editorial_suggestion),
     )

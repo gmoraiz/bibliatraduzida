@@ -113,6 +113,7 @@ internal fun CatalogScreen(
                             Segments(names, listOf("testament-old", "testament-new"), selected,
                                 listOf(stringResource(R.string.picker_old), stringResource(R.string.picker_new))) {
                                 if (scrolled) list.requestScrollToItem(1)
+                                Usage.action("testamento", "trocar", "indice_edicao")
                                 selected = it
                             }
                         }
@@ -130,7 +131,10 @@ internal fun CatalogScreen(
                         }
                     }
                     items(books, key = { it.id }, contentType = { "book" }) { book ->
-                        BookLink(book, Modifier.animateItem(placementSpec = null)) { index(book) }
+                        BookLink(book, Modifier.animateItem(placementSpec = null)) {
+                            Usage.navigate("indice_livro", "escolher", "indice_edicao")
+                            index(book)
+                        }
                     }
                 }
                 item("source", span = { GridItemSpan(maxLineSpan) }) { EditionSource(edition, first, details, top) }

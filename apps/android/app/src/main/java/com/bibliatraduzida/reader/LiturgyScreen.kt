@@ -136,6 +136,7 @@ internal fun LiturgyScreen(
     }
     fun previous() {
         val last = history.lastOrNull() ?: return back()
+        Usage.navigate("liturgia", "voltar", "historico")
         history = history.dropLast(1)
         date = last.getString("date")!!
         followToday = last.getBoolean("today")
@@ -154,7 +155,7 @@ internal fun LiturgyScreen(
         val commit by rememberUpdatedState<(Int) -> Unit> { step ->
             (if (step < 0) before else after)?.let { change(it) }
         }
-        remember { PageTurn(scope) { commit(it) } }
+        remember { PageTurn(scope, "liturgia") { commit(it) } }
     }
     val target = when (turn.direction) {
         -1 -> before
@@ -168,6 +169,15 @@ internal fun LiturgyScreen(
         key(page) { rememberReadings(reader, page, attempts) }
     }
     val loaded = pages[current]?.getOrNull()
+    // As páginas vizinhas carregam durante o gesto, mesmo que o leitor o cancele.
+    val ready = pages[current]?.isSuccess
+    var measured by rememberSaveable(current, attempts) { mutableStateOf(false) }
+    LaunchedEffect(current, attempts, ready) {
+        if (ready != null && !measured) {
+            measured = true
+            if (ready) Usage.success("liturgia", "acervo") else Usage.error("liturgia", "acervo")
+        }
+    }
     val day = loaded?.day
     val notice = when {
         dateError && (request.date?.take(4)?.toIntOrNull() ?: 1970) < 1970 -> R.string.liturgy_error_minimum
@@ -176,14 +186,31 @@ internal fun LiturgyScreen(
         else -> null
     }
     val close = { panel = null }
-    val retry: () -> Unit = { attempts++ }
-    if (panel == LiturgyPanel.DATE) LiturgyDatePicker(date, today, close) { change(it) }
+    val retry: () -> Unit = {
+        Usage.action("liturgia", "tentar_novamente", "leituras")
+        attempts++
+    }
+    panel?.let {
+        PanelView(when (it) {
+            LiturgyPanel.DATE -> "calendario"
+            LiturgyPanel.CELEBRATIONS -> "celebracao"
+            LiturgyPanel.MASSES -> "missa"
+            LiturgyPanel.SECTIONS -> "leituras"
+        }, "liturgia")
+    }
+    if (panel == LiturgyPanel.DATE) LiturgyDatePicker(date, today, close) {
+        Usage.navigate("liturgia", if (it == today) "hoje" else "escolher", "calendario")
+        change(it)
+    }
     if (loaded != null) {
         when (panel) {
             LiturgyPanel.CELEBRATIONS -> LiturgyChoices(stringResource(R.string.liturgy_celebrations),
                 loaded.day.options, loaded.day.celebration, close) {
                 close()
-                if (it != loaded.day.celebration) change(date, it)
+                if (it != loaded.day.celebration) {
+                    Usage.action("celebracao", "escolher", "liturgia")
+                    change(date, it)
+                }
             }
             LiturgyPanel.MASSES -> {
                 val label = if ("procissao" in loaded.day.masses) R.string.liturgy_ceremonies else R.string.liturgy_masses
@@ -191,6 +218,7 @@ internal fun LiturgyScreen(
                     loaded.mass, close) {
                     close()
                     if (it != loaded.mass) {
+                        Usage.action("missa", "escolher", "liturgia")
                         mass = it
                         list.requestScrollToItem(0)
                     }
@@ -229,19 +257,28 @@ internal fun LiturgyScreen(
                     LiturgyBar(page.date, data?.day, edition, dark, toggle, editions, toReader)
                     LiturgyHeading(page.date, data?.day, data?.mass ?: "dia", wide,
                         !peek && followToday && date != today, notice.takeUnless { peek },
-                        { change(it) }, { change(today) }) { panel = it }
+                        {
+                            Usage.navigate("liturgia", if (it > date) "proximo" else "anterior", "barra")
+                            change(it)
+                        }, {
+                            Usage.navigate("liturgia", "hoje", "barra")
+                            change(today)
+                        }) { panel = it }
                 }
             }
             Box(layer, contentAlignment = Alignment.TopCenter) {
-                if (data != null) {
-                    LiturgyBody(data, if (peek) rememberLazyListState() else list, edition, wide, column, heading,
-                        read, retry, section.takeUnless { peek }, { section = null },
-                        !peek && panel == LiturgyPanel.SECTIONS, { panel = LiturgyPanel.SECTIONS }, close,
-                        turn.takeUnless { peek })
-                } else if (result?.isFailure == true) LazyColumn(column) {
-                    item { heading() }
-                    item { LiturgyNotice(stringResource(R.string.liturgy_error_readings), retry) }
-                } else CircularProgressIndicator(Modifier.align(Alignment.Center))
+                val features = if (peek) null else LocalFeatureViews.current
+                CompositionLocalProvider(LocalFeatureViews provides features) {
+                    if (data != null) {
+                        LiturgyBody(data, if (peek) rememberLazyListState() else list, edition, wide, column, heading,
+                            read, retry, section.takeUnless { peek }, { section = null },
+                            !peek && panel == LiturgyPanel.SECTIONS, { panel = LiturgyPanel.SECTIONS }, close,
+                            turn.takeUnless { peek })
+                    } else if (result?.isFailure == true) LazyColumn(column) {
+                        item { heading() }
+                        item { LiturgyNotice(stringResource(R.string.liturgy_error_readings), retry) }
+                    } else CircularProgressIndicator(Modifier.align(Alignment.Center))
+                }
             }
         }
     }
@@ -257,7 +294,7 @@ private fun LiturgyReference(title: String, modifier: Modifier) {
 private fun ChapterLink(title: String, action: String, tag: String, open: () -> Unit) {
     val colors = MaterialTheme.colorScheme
     Row(
-        Modifier.testTag(tag).semantics { heading() }
+        Modifier.testTag(tag).featureView("leitura", "liturgia").semantics { heading() }
             .clickable(role = Role.Button, onClickLabel = action, onClick = open)
             .heightIn(min = 48.dp),
         verticalAlignment = Alignment.CenterVertically,
@@ -301,6 +338,7 @@ private fun LiturgyBody(
         }
     }
     fun jump(i: Int) {
+        Usage.action("leituras", "escolher", if (choosing) "lista" else "abas")
         hidden = false
         scope.launch {
             if (coroutineContext[MotionDurationScale]?.scaleFactor == 0f) list.scrollToItem(data.starts[i], -barHeight)

@@ -32,7 +32,7 @@ import kotlin.math.max
 import kotlin.math.sin
 
 @Stable
-internal class PageTurn(private val scope: CoroutineScope, val onTurn: (Int) -> Unit) {
+internal class PageTurn(private val scope: CoroutineScope, private val screen: String, val onTurn: (Int) -> Unit) {
     val motionEnabled get() = scope.coroutineContext[MotionDurationScale]?.scaleFactor != 0f
     // O SelectionContainer ganha foco ao selecionar uma palavra. As alças de
     // seleção têm janela própria. O próximo toque na página encerra a seleção.
@@ -43,7 +43,7 @@ internal class PageTurn(private val scope: CoroutineScope, val onTurn: (Int) -> 
     var settling by mutableStateOf(false)
         private set
 
-    fun finish(commit: Boolean) {
+    fun finish(commit: Boolean, source: String = "gesto") {
         if (direction == 0 || settling) return
         settling = true
         scope.launch {
@@ -54,8 +54,10 @@ internal class PageTurn(private val scope: CoroutineScope, val onTurn: (Int) -> 
                     progress = value
                 }
             }
-            if (commit) onTurn(direction)
-            else {
+            if (commit) {
+                Usage.navigate(screen, if (direction > 0) "proximo" else "anterior", source)
+                onTurn(direction)
+            } else {
                 progress = 0f
                 direction = 0
                 settling = false
@@ -63,10 +65,10 @@ internal class PageTurn(private val scope: CoroutineScope, val onTurn: (Int) -> 
         }
     }
 
-    fun step(delta: Int) {
+    fun step(delta: Int, source: String = "atalho") {
         if (direction != 0) return
         direction = delta
-        finish(true)
+        finish(true, source)
     }
 }
 

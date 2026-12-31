@@ -70,6 +70,7 @@ internal fun chapterSources(state: ReaderState): (() -> Unit)? {
     val open = openSource()
     var visible by rememberSaveable { mutableStateOf(false) }
     if (visible) {
+        PanelView("fontes", "menu")
         val title = stringResource(R.string.chapter_sources)
         val colors = MaterialTheme.colorScheme
         val type = MaterialTheme.typography

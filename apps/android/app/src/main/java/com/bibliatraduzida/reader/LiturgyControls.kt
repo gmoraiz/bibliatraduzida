@@ -55,7 +55,8 @@ internal fun LiturgyBar(
             LiturgyReminderButton()
             if (day != null) IconButton({
                 val choice = if (day.options.isNotEmpty()) "&celebracao=${day.celebration}" else ""
-                context.shareText(day.title, "https://bibliatraduzida.com/liturgia/?data=$date$choice")
+                Usage.action("compartilhar", "iniciar", "liturgia")
+                context.shareText(day.title, "https://bibliatraduzida.com/liturgia/?data=$date$choice", "liturgia")
             }) {
                 Icon(painterResource(R.drawable.ic_share), stringResource(R.string.liturgy_share), tint = colors.primary)
             }
@@ -109,7 +110,7 @@ internal fun LiturgyHeading(
                 Icon(painterResource(R.drawable.ic_chevron), stringResource(R.string.liturgy_previous),
                     Modifier.size(24.dp).rotate(90f), if (previous == null) colors.outline else colors.primary)
             }
-            Box(Modifier.weight(1f).clip(RoundedCornerShape(10.dp)).testTag("liturgy-date")
+            Box(Modifier.weight(1f).clip(RoundedCornerShape(10.dp)).testTag("liturgy-date").featureView("calendario", "liturgia")
                 .clickable(role = Role.Button, onClickLabel = stringResource(R.string.liturgy_choose_date)) {
                     panel(LiturgyPanel.DATE)
                 }.heightIn(min = 48.dp), contentAlignment = Alignment.Center) {
@@ -165,7 +166,13 @@ internal fun LiturgySource(label: String, url: String = "https://liturgiadiaria.
 
 @Composable
 private fun ChoiceButton(title: String, tag: String, action: () -> Unit) {
-    TextButton(action, Modifier.testTag(tag).heightIn(min = 48.dp), contentPadding = PaddingValues(8.dp)) {
+    val feature = when (tag) {
+        "liturgy-others" -> "celebracao"
+        "liturgy-mass" -> "missa"
+        else -> "leituras"
+    }
+    TextButton(action, Modifier.testTag(tag).heightIn(min = 48.dp).featureView(feature, "liturgia"),
+        contentPadding = PaddingValues(8.dp)) {
         Text(title, Modifier.weight(1f, fill = false), style = MaterialTheme.typography.titleMedium, textAlign = TextAlign.Center)
         Icon(painterResource(R.drawable.ic_chevron), null, Modifier.padding(start = 4.dp))
     }

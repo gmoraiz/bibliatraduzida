@@ -106,6 +106,7 @@ internal fun LiturgyInvitation(
         }
         dismiss(false)
     }
+    if (visible) PanelView("convite", "leitura")
     val colors = MaterialTheme.colorScheme
     val type = MaterialTheme.typography
     Box(Modifier.fillMaxSize().padding(14.dp), contentAlignment = Alignment.BottomEnd) {
@@ -117,7 +118,10 @@ internal fun LiturgyInvitation(
                 Row(Modifier.padding(end = 4.dp), verticalAlignment = Alignment.CenterVertically) {
                     Row(Modifier.weight(1f).testTag("liturgy-invitation")
                         .semantics { liveRegion = LiveRegionMode.Polite }
-                        .clickable(role = Role.Button, onClickLabel = stringResource(R.string.liturgy_open), onClick = open)
+                        .clickable(role = Role.Button, onClickLabel = stringResource(R.string.liturgy_open)) {
+                            Usage.navigate("liturgia", "abrir", "convite")
+                            open()
+                        }
                         .padding(start = 14.dp, top = 12.dp, bottom = 12.dp, end = 4.dp),
                         horizontalArrangement = Arrangement.spacedBy(12.dp),
                         verticalAlignment = Alignment.CenterVertically) {
@@ -129,7 +133,10 @@ internal fun LiturgyInvitation(
                             Text(title.orEmpty(), style = type.bodyMedium, maxLines = 2, overflow = TextOverflow.Ellipsis)
                         }
                     }
-                    IconButton({ dismiss(true) }, Modifier.testTag("liturgy-dismiss")) {
+                    IconButton({
+                        Usage.action("convite", "dispensar", "liturgia")
+                        dismiss(true)
+                    }, Modifier.testTag("liturgy-dismiss")) {
                         Icon(painterResource(R.drawable.ic_close), stringResource(R.string.liturgy_close),
                             tint = colors.secondary)
                     }

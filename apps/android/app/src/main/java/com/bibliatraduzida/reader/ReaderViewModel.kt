@@ -48,6 +48,7 @@ class ReaderViewModel(application: Application, savedState: SavedStateHandle) : 
     internal var saved: ReadingPosition? = null
         private set
     internal var path by mutableStateOf(listOf(reading))
+    internal val visits = ScreenVisits()
     internal var serial = 0L
     private val session = savedState.get<Bundle>("session")
     internal val liturgy = LiturgyCalendar { application.assets.open(it) }
@@ -174,6 +175,7 @@ class ReaderViewModel(application: Application, savedState: SavedStateHandle) : 
                 throw cancelled
             } catch (failure: Exception) {
                 Log.e("Reader", "Falha ao abrir o catálogo", failure)
+                Usage.error("catalogo", "inicio")
                 current.update { it.copy(failed = true) }
             }
         }
@@ -195,6 +197,12 @@ class ReaderViewModel(application: Application, savedState: SavedStateHandle) : 
     }
 
     private fun enter(link: ReadingLink) {
+        val target = when (link) {
+            is ReadingLink.Index -> link.screen.usageName(false)
+            is ReadingLink.Passage -> Screen.Reading.usageName(link.compared.isNotEmpty())
+            ReadingLink.Resume -> "retomada"
+        }
+        Usage.navigate(target, "abrir", "link")
         dismissInvitation(forToday = false)
         // Descartar seletores e notas da visita anterior inclusive no mesmo capítulo.
         path = if (link is ReadingLink.Index) listOf(reading, Visit(++serial, link.screen)) else listOf(reading)
@@ -223,6 +231,12 @@ class ReaderViewModel(application: Application, savedState: SavedStateHandle) : 
         val state = current.value
         val compared = state.editions.comparisonIds(state.location.editionId, ids)
         if (compared == state.compared) return
+        Usage.action("comparacao", when {
+            compared.isEmpty() -> "encerrar"
+            compared.size < state.compared.size -> "remover"
+            compared.size == state.editions.size - 1 -> "todas"
+            else -> "adicionar"
+        }, "comparacao")
         // A última célula da linha pode sair junto com uma edição (Dt 21,20).
         // Manter a âncora para retomar no vizinho sem destacar outro versículo.
         val marked = state.marked?.takeIf { target ->
@@ -237,6 +251,7 @@ class ReaderViewModel(application: Application, savedState: SavedStateHandle) : 
     }
 
     fun retryComparison() {
+        Usage.action("comparacao", "tentar_novamente", "leitura")
         current.update { it.copy(comparison = null) }
         reload()
     }
@@ -284,7 +299,14 @@ class ReaderViewModel(application: Application, savedState: SavedStateHandle) : 
             current.update {
                 it.copy(pages = cache + pages, comparison = comparison, failed = destination !in pages)
             }
-            if (destination !in pages) return
+            if (destination !in pages) {
+                if (path.last() == reading) Usage.error("leitura", "acervo")
+                return
+            }
+            if (comparison != null && path.last() == reading) {
+                if (comparison.chapters.size == targets.size) Usage.success("comparacao", "leitura")
+                else Usage.error("comparacao", "leitura", "incompleta")
+            }
         }
         // As prévias durante o gesto continuam usando apenas a edição principal.
         for (page in neighbors) {
@@ -315,6 +337,7 @@ class ReaderViewModel(application: Application, savedState: SavedStateHandle) : 
     }
 
     fun setDark(dark: Boolean) {
+        Usage.action("tema", if (dark) "escuro" else "claro", "menu")
         current.update { it.copy(dark = dark) }
         preferences.edit { putBoolean("dark", dark) }
     }

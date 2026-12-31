@@ -12,6 +12,8 @@ import { initBookPicker, initReaderNavigation } from './reader-navigation.js';
 import { readingPosition, restorePosition, trackReading } from './reading-position.js';
 import { populateReader } from './offline-reader.js';
 import { showLoading, skeleton } from './loading.js';
+import { shareLink } from './share-link.js';
+import { registrar } from './estatisticas.js';
 
 const THEME_STORAGE_KEY = 'biblia:theme';
 const THEME_ICON_MOON = '<svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.8 14.5A9 9 0 1 1 9.5 3.2A8.5 8.5 0 0 0 20.8 14.5Z"/></svg>';
@@ -131,14 +133,16 @@ function setInstallPopupVisibility(visible) {
 function showInstallPopup(mode) {
   setInstallPopupContent(mode);
   setInstallPopupVisibility(true);
+  registrar('painel_aberto', 'instalacao', 'exibido', mode === INSTALL_POPUP_MODE_NATIVE ? 'nativo' : 'manual');
 }
 
 async function promptInstallApp() {
   if (!deferredInstallPrompt) return;
   try {
     await deferredInstallPrompt.prompt();
-    await deferredInstallPrompt.userChoice;
-  } catch (_) {}
+    const choice = await deferredInstallPrompt.userChoice;
+    if (choice.outcome === 'dismissed') registrar('resultado_fluxo', 'instalacao', 'cancelar', 'nativo');
+  } catch { registrar('erro_fluxo', 'instalacao', 'falha', 'nativo'); }
   deferredInstallPrompt = null;
   setInstallPopupVisibility(false);
 }
@@ -154,6 +158,7 @@ function initInstallPopup() {
 
   installBtn.addEventListener('click', () => {
     const mode = popup.dataset.installMode || INSTALL_POPUP_MODE_NATIVE;
+    registrar('acao_recurso', 'instalacao', mode === INSTALL_POPUP_MODE_NATIVE ? 'iniciar' : 'entendi', 'convite');
     if (mode === INSTALL_POPUP_MODE_IOS_MANUAL) {
       dismissInstallPopupForDays(1);
       setInstallPopupVisibility(false);
@@ -163,6 +168,7 @@ function initInstallPopup() {
   });
 
   closeBtn.addEventListener('click', () => {
+    registrar('acao_recurso', 'instalacao', 'dispensar', 'convite');
     const mode = popup.dataset.installMode || INSTALL_POPUP_MODE_NATIVE;
     dismissInstallPopupForDays(mode === INSTALL_POPUP_MODE_IOS_MANUAL ? 3650 : INSTALL_POPUP_DISMISS_DAYS);
     setInstallPopupVisibility(false);
@@ -177,6 +183,7 @@ function initInstallPopup() {
   });
 
   window.addEventListener('appinstalled', () => {
+    registrar('resultado_fluxo', 'instalacao', 'sucesso', 'nativo');
     deferredInstallPrompt = null;
     setInstallPopupVisibility(false);
     dismissInstallPopupForDays(3650);
@@ -256,15 +263,7 @@ async function onVerseNumberClick(e, verseNumber) {
   const section = verse?.secao ? ` (${verse.secao})` : '';
   const ref = `${bookTitle} ${pageData.chapter}${section}, ${verse?.numeroImpresso ?? n}`;
   const shareText = text ? `${ref} — ${text}` : ref;
-  const shareUrl = window.location.href;
-
-  if (navigator.share) {
-    try { await navigator.share({ title: 'Bíblia Sagrada', text: shareText, url: shareUrl }); return; } catch (err) { if (err?.name === 'AbortError') return; }
-  }
-  if (navigator.clipboard?.writeText) {
-    try { await navigator.clipboard.writeText(`${shareText}\n\n${shareUrl}`); return; } catch (_) {}
-  }
-  window.prompt('Copie o versículo:', `${shareText}\n\n${shareUrl}`);
+  return shareLink('Bíblia Sagrada', window.location.href, 'versiculo', shareText);
 }
 
 // ── EDITION SELECTOR ──────────────────────────────────────────
@@ -281,6 +280,7 @@ function onEditionChange(editionId) {
     const { verse } = readingPosition(compareEditionIds);
     if (verse) url.hash = 'ler-' + verse;
   }
+  registrar('navegacao', 'leitura', 'trocar_edicao', 'edicao');
   window.location.href = url.href;
 }
 
@@ -425,6 +425,7 @@ async function loadCompareChapter() {
   if (selection !== compareEditionIds) return;
   renderCompareGrid(ch1, bookDir1, compareEntries);
   checkEvidenceImages(grid);
+  return Boolean(ch1 && compareEntries.every(entry => entry.ch));
 }
 
 function focusComparison() {
@@ -433,7 +434,7 @@ function focusComparison() {
 }
 
 function removeComparison(id) {
-  setComparison(compareEditionIds.filter(selected => selected !== id));
+  setComparison(compareEditionIds.filter(selected => selected !== id), 'cabecalho');
   focusComparison();
 }
 
@@ -447,7 +448,12 @@ function updateComparisonLayout() {
 }
 
 let comparisonAnchor;
-async function setComparison(ids) {
+async function setComparison(ids, origem = 'seletor') {
+  if (origem !== 'link') {
+    const etapa = !ids.length ? 'encerrar' : ids.length === pageData.editions.length - 1 ? 'todas'
+      : ids.length > compareEditionIds.length ? 'adicionar' : 'remover';
+    registrar('acao_recurso', 'comparacao', etapa, origem);
+  }
   // A grade é reconstruída a cada seleção. Conserve o ponto da leitura mesmo
   // se a próxima opção for marcada antes de a anterior terminar de carregar.
   comparisonAnchor ??= readingPosition(compareEditionIds);
@@ -478,9 +484,20 @@ async function setComparison(ids) {
     link.href = target.pathname + target.search;
   }
 
-  if (ids.length) await loadCompareChapter();
-  else document.getElementById('compare-grid').replaceChildren();
-  if (ids !== compareEditionIds) return;
+  if (ids.length) {
+    const carregada = await loadCompareChapter();
+    // Mudanças rápidas descartam a resposta anterior. Contar apenas a grade atual.
+    if (ids !== compareEditionIds) return;
+    if (carregada) {
+      if (!area.hasAttribute('data-comparacao-exibida')) registrar('tela_aberta', 'comparacao', 'exibida', origem);
+      area.setAttribute('data-comparacao-exibida', '');
+      registrar('resultado_fluxo', 'comparacao', 'sucesso', origem);
+    } else registrar('erro_fluxo', 'comparacao', 'incompleta', origem);
+  } else {
+    document.getElementById('compare-grid').replaceChildren();
+    if (area.hasAttribute('data-comparacao-exibida')) registrar('tela_aberta', 'leitura', 'exibida', 'comparacao');
+    area.removeAttribute('data-comparacao-exibida');
+  }
   if (comparisonAnchor.y) restorePosition(comparisonAnchor, ids);
   comparisonAnchor = null;
 }
@@ -539,6 +556,7 @@ function updatePdfViewerToolbar(viewerKey) {
 }
 
 function setPdfViewerStatus(viewerKey, text, isError = false) {
+  if (isError) registrar('erro_fluxo', 'pdf', 'falha', 'visualizador');
   const dom = getPdfViewerDom(viewerKey);
   if (!dom || !dom.status) return;
   if (text && !isError) showLoading(dom.status, text, 12);
@@ -687,6 +705,7 @@ async function renderPdfViewerDocument(viewerKey, options = {}) {
       }
     }
     setPdfViewerStatus(viewerKey, '');
+    if (!hasExplicitCenter) registrar('resultado_fluxo', 'pdf', 'sucesso', 'visualizador');
     if (hasExplicitCenter) {
       requestAnimationFrame(() => restorePdfViewerScrollCenter(viewerKey, options.preserveCenter));
     }
@@ -702,6 +721,7 @@ function setPdfViewerScale(viewerKey, scale) {
   const next = Math.max(0.7, Math.min(3, scale));
   if (!Number.isFinite(next)) return;
   if (Math.abs(next - (viewer.scale || 0)) < 0.01) { updatePdfViewerToolbar(viewerKey); return; }
+  registrar('acao_recurso', 'pdf', 'zoom', 'visualizador');
   viewer.scale = next;
   updatePdfViewerToolbar(viewerKey);
   if (viewer.pdfDoc) {
@@ -826,15 +846,26 @@ function requiresInternet() {
 }
 
 async function openPdfPanel(url, label, panelType = 'pdf') {
-  if (!navigator.onLine) return requiresInternet();
+  const recurso = panelType === 'link' ? 'wikisource' : 'pdf';
+  const origem = document.querySelector('#action-bar[open]') ? 'fontes' : compareEditionIds.length ? 'comparacao' : 'atalho';
+  registrar('acao_recurso', recurso, 'abrir', origem);
+  const falha = () => {
+    registrar('erro_fluxo', recurso, navigator.onLine ? 'falha' : 'sem_rede', origem);
+    requiresInternet();
+  };
+  if (!navigator.onLine) return falha();
   if (panelType !== 'link' && window.innerWidth >= 768) {
     try {
       const response = await fetch(url, { method: 'HEAD', cache: 'no-store' });
-      if (!response.ok) return requiresInternet();
-    } catch { return requiresInternet(); }
+      if (!response.ok) return falha();
+    } catch { return falha(); }
   }
   if (window.innerWidth < 768) {
-    if (panelType === 'link') { window.open(url, '_blank'); return; }
+    if (panelType === 'link') {
+      registrar('navegacao', 'wikisource', 'abrir', origem);
+      window.open(url, '_blank');
+      return;
+    }
     openPdfModal(url, label);
     return;
   }
@@ -845,6 +876,7 @@ async function openPdfPanel(url, label, panelType = 'pdf') {
   frame.src = url;
   const fromShortcut = document.activeElement.closest('.chapter-tools');
   panel.classList.add('open');
+  registrar('painel_aberto', recurso, 'exibido', 'lateral');
   if (fromShortcut) document.getElementById('pdf-panel-close').focus({ preventScroll: true });
 }
 
@@ -868,6 +900,7 @@ function openPdfModal(url, label) {
     pdfModalHistoryActive = true;
   }
   modal.classList.add('open');
+  registrar('painel_aberto', 'pdf', 'exibido', 'modal');
   document.body.classList.add('pdf-modal-open');
   loadPdfInViewer('modal', url, { scale: MOBILE_PDF_INITIAL_SCALE });
 }
@@ -893,6 +926,7 @@ function closePdfModalOverlay(e) {
 
 function openIntro() {
   document.getElementById('intro-modal')?.classList.add('open');
+  registrar('painel_aberto', 'introducao', 'exibido', 'capitulos');
 }
 
 function closeIntro() {
@@ -926,6 +960,7 @@ window.addEventListener('popstate', () => {
  * Chamado pelos botões "Ver PDF 1950" / "Ver PDF original".
  */
 function switchInlinePdfFallback(type) {
+  registrar('acao_recurso', 'pdf', 'abrir', 'sem_transcricao');
   if (!navigator.onLine) return requiresInternet();
   const nextUrl = type === 'original' ? pageData.pdfOldUrl : pageData.pdfUrl;
   if (!nextUrl) return;
@@ -1016,6 +1051,7 @@ async function initVerseAndCompareFromUrl() {
       const verse = event.target.closest('.compare-verse');
       if (!verse || event.target.closest('button, a, .fn-popup') || !window.getSelection()?.isCollapsed) return;
       const mark = !verse.matches('.highlighted, .verse-marked');
+      registrar('acao_recurso', 'comparacao', mark ? 'marcar' : 'desmarcar', 'linha');
       for (const other of grid.querySelectorAll('.compare-verse')) {
         other.classList.toggle('highlighted', mark && verse.dataset.v === other.dataset.v);
       }
@@ -1025,7 +1061,7 @@ async function initVerseAndCompareFromUrl() {
     summary.onclick = () => summary.setAttribute('aria-expanded', String(summary.getAttribute('aria-expanded') !== 'true'));
     const editions = pageData.editions.filter(edition => edition.id !== pageData.edition);
     syncComparisonPicker = configureComparisonPicker(picker, editions, setComparison);
-    if (params.has('compare')) await setComparison(parseComparison(params.get('compare'), editions));
+    if (params.has('compare')) await setComparison(parseComparison(params.get('compare'), editions), 'link');
   }
 
   const reading = location.hash.match(/^#ler-(\d+)$/);
@@ -1034,6 +1070,10 @@ async function initVerseAndCompareFromUrl() {
   if (!Number.isFinite(verse) || verse <= 0) return;
   const container = compareEditionIds.length ? '#compare-grid' : '#content';
   const element = document.querySelector(`${container} .verse[data-v="${verse}"]`);
+  if (!reading) {
+    if (element) registrar('resultado_fluxo', 'passagem', 'sucesso', 'link');
+    else registrar('erro_fluxo', 'passagem', 'indisponivel', 'link');
+  }
   if (element) {
     if (!reading) highlightSelectedVerses(verse);
     await document.fonts?.ready;

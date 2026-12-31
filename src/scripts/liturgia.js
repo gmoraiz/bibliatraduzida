@@ -6,6 +6,7 @@ import { criarCalendario } from './calendario-liturgia.js';
 import { bindPageSwipe, showPageTurn } from './chapter-swipe.js';
 import { shareLink } from './share-link.js';
 import { showLoading, skeleton } from './loading.js';
+import { registrar } from './estatisticas.js';
 
 const livros = new Map(CANONICAL_BOOK_CATALOG.map(l => [l.id, l.tituloIndice]));
 const porId = id => document.getElementById(id);
@@ -73,6 +74,7 @@ function seguirLeitura(event) {
   const link = event.target.closest('a');
   if (!link || event.button || event.ctrlKey || event.metaKey || event.shiftKey || event.altKey) return;
   event.preventDefault();
+  registrar('acao_recurso', 'leituras', 'escolher', painel.open ? 'lista' : 'abas');
   painel.close();
   if (location.hash !== link.hash) history.pushState(null, '', link.hash);
   irParaLeitura(porId(link.hash.slice(1)));
@@ -149,7 +151,10 @@ function conferirData() {
   porId('novo-dia').hidden = !outra || explicita;
 }
 window.addEventListener('popstate', () => {
-  if (location.search !== consulta) abrirDia();
+  if (location.search !== consulta) {
+    registrar('navegacao', 'liturgia', 'restaurar', 'historico');
+    abrirDia();
+  }
 });
 window.addEventListener('pageshow', conferirData);
 document.addEventListener('visibilitychange', conferirData);
@@ -294,7 +299,9 @@ async function preencher(corpo, bloco, nome, varios) {
         const repetir = elemento('button', 'Tentar novamente');
         repetir.onclick = async () => {
           repetir.disabled = true;
-          await preencher(corpo, bloco, nome, varios);
+          registrar('acao_recurso', 'liturgia', 'tentar_novamente', 'leituras');
+          const ok = await preencher(corpo, bloco, nome, varios);
+          if (corpo.isConnected) registrarCarga(ok, 'repetir');
           corpo.focus({ preventScroll: true });
         };
         caixa.append(repetir);
@@ -317,6 +324,12 @@ async function preencher(corpo, bloco, nome, varios) {
     corpo.append(p);
   }
   corpo.removeAttribute('aria-busy');
+  return !linhas.some(linha => linha.erro);
+}
+
+function registrarCarga(ok, origem) {
+  if (ok) registrar('resultado_fluxo', 'liturgia', 'sucesso', origem);
+  else registrar('erro_fluxo', 'liturgia', navigator.onLine ? 'falha' : 'sem_rede', origem);
 }
 
 function exibir(dia) {
@@ -328,7 +341,7 @@ function exibir(dia) {
   atalhos.hidden = false;
   atalhos.classList.remove('recolhida');
   escolherLeitura.textContent = 'Ir para uma das ' + blocos.length + ' leituras';
-  escolherLeitura.onclick = () => abrirEscolha(escolherLeitura.textContent, Array.from(abas.children, (aba, i) => {
+  escolherLeitura.onclick = () => abrirEscolha('leituras', escolherLeitura.textContent, Array.from(abas.children, (aba, i) => {
     const opcao = aba.cloneNode(false);
     const nome = elemento('span', nomes[i]);
     nome.append(elemento('small', leituras.children[i].querySelector('.lit-referencia').textContent));
@@ -370,8 +383,11 @@ function exibir(dia) {
   });
   medirBarra();
   showLoading(estado, 'Carregando leituras…');
-  Promise.all(tarefas).then(() => {
-    if (dia.data !== data || blocos !== dia.formularios[missa.value]) return;
+  const primeira = leituras.firstElementChild;
+  Promise.all(tarefas).then(resultados => {
+    if (dia.data !== data || blocos !== dia.formularios[missa.value] || primeira !== leituras.firstElementChild) return;
+    // Uma medição por conjunto efetivamente mostrado, sem contar prévias do gesto.
+    registrarCarga(resultados.every(Boolean), 'acervo');
     estado.textContent = '';
     if (location.hash.startsWith('#leitura-')) {
       cancelarRolagem();
@@ -394,10 +410,14 @@ async function iniciar() {
   try {
     indice = await json('/liturgia/indice.json');
   } catch {
+    registrar('erro_fluxo', 'calendario', navigator.onLine ? 'falha' : 'sem_rede', 'liturgia');
     estado.textContent = navigator.onLine ? 'Não foi possível consultar o calendário desta data. ' :
       'O calendário não está disponível neste aparelho. Conecte-se à internet. ';
     const repetir = elemento('button', 'Tentar novamente');
-    repetir.onclick = iniciar;
+    repetir.onclick = () => {
+      registrar('acao_recurso', 'calendario', 'tentar_novamente', 'liturgia');
+      iniciar();
+    };
     estado.append(repetir);
     return;
   }
@@ -409,10 +429,11 @@ const painel = porId('escolha-liturgia');
 porId('fechar-escolha').onclick = () => painel.close();
 painel.onclick = event => { if (event.target === painel) painel.close(); };
 
-function abrirEscolha(titulo, opcoes) {
+function abrirEscolha(recurso, titulo, opcoes) {
   porId('titulo-escolha').textContent = titulo;
   porId('opcoes-liturgia').replaceChildren(...opcoes);
   painel.showModal();
+  registrar('painel_aberto', recurso, 'exibido', 'liturgia');
   painel.scrollTop = 0;
 }
 
@@ -436,7 +457,7 @@ function mostrarCelebracoes(dia) {
   }
   memoria.hidden = !notas.length;
   celebracoes.hidden = false;
-  celebracoes.onclick = () => abrirEscolha('Celebrações', dia.opcoes.map(opcao => {
+  celebracoes.onclick = () => abrirEscolha('celebracao', 'Celebrações', dia.opcoes.map(opcao => {
     const link = elemento('a');
     const nome = elemento('span', opcao.titulo);
     const detalhe = [opcao.somenteConsulta && 'Para consulta', opcao.ambito].filter(Boolean).join(' · ');
@@ -452,6 +473,7 @@ function mostrarCelebracoes(dia) {
       event.preventDefault();
       painel.close();
       if (opcao.id === dia.id) return;
+      registrar('acao_recurso', 'celebracao', 'escolher', 'liturgia');
       history.pushState(null, '', url);
       abrirDia();
       celebracoes.focus();
@@ -471,13 +493,14 @@ function mostrarMissas(dia, quinta) {
   missa.hidden = false;
   missa.textContent = rotulos.dia;
   const titulo = formularios.includes('procissao') ? 'Celebrações do dia' : 'Missas do dia';
-  missa.onclick = () => abrirEscolha(titulo, formularios.map(id => {
+  missa.onclick = () => abrirEscolha('missa', titulo, formularios.map(id => {
     const botao = elemento('button', rotulos[id]);
     botao.type = 'button';
     if (id === missa.value) botao.setAttribute('aria-current', 'true');
     botao.onclick = () => {
       painel.close();
       if (id === missa.value) return;
+      registrar('acao_recurso', 'missa', 'escolher', 'liturgia');
       missa.value = id;
       missa.textContent = rotulos[id];
       history.replaceState(null, '', location.pathname + location.search);
@@ -492,7 +515,7 @@ function compartilharDia(dia) {
   const destino = new URL('/liturgia/', location.origin);
   destino.searchParams.set('data', dia.data);
   if (dia.opcoes) destino.searchParams.set('celebracao', dia.id);
-  shareLink(dia.titulo, destino.href, 'da liturgia');
+  shareLink(dia.titulo, destino.href, 'liturgia');
 }
 
 function abrirDia() {
@@ -509,6 +532,7 @@ function abrirDia() {
   missa.hidden = true;
   missa.value = 'dia';
   if (!valida && indice) {
+    registrar('erro_fluxo', 'calendario', 'data_invalida', 'link');
     const motivo = Number(pedido.slice(0, 4)) < ANO_MINIMO && /^\d{4}-/.test(pedido) ?
       'O calendário começa em 1º de janeiro de ' + ANO_MINIMO + '.' : 'Data inválida.';
     avisos.append(elemento('p', motivo + ' Exibindo as leituras de hoje.', 'lit-aviso'));
@@ -529,12 +553,14 @@ function abrirDia() {
     if (escolha && dia.opcoes?.some(o => o.id === escolha)) {
       dia = consultarData(data, indice, { celebracao: escolha });
     } else if (escolha) {
+      registrar('erro_fluxo', 'celebracao', 'indisponivel', 'link');
       avisos.append(elemento('p', 'A celebração escolhida não está disponível nesta data. Exibindo a celebração do dia.', 'lit-aviso'));
       url.searchParams.delete('celebracao');
       history.replaceState(null, '', url);
       consulta = location.search;
     }
   } catch {
+    registrar('erro_fluxo', 'liturgia', 'indisponivel', 'calendario');
     atualizarCalendario(data);
     porId('celebracao').textContent = '';
     leituras.replaceChildren();

@@ -1,6 +1,8 @@
 import { inventory, removeTexts, savePackage } from '../utils/offline-store.js';
 import { downloadSize, downloadState } from '../utils/downloads.js';
 import { showLoading } from './loading.js';
+import { registrar } from './estatisticas.js';
+import { origemControle } from './eventos-interface.js';
 
 const toggle = document.querySelector('#download-toggle');
 const panel = document.querySelector('#downloads');
@@ -23,6 +25,8 @@ let refreshId = 0;
 
 toggle.addEventListener('click', () => {
   panel.showModal();
+  registrar('painel_aberto', 'atualizacoes', 'exibido', origemControle(toggle));
+  if (!supported) registrar('erro_fluxo', 'atualizacoes', 'sem_suporte', 'verificar');
   panel.scrollTop = 0;
   refresh();
 });
@@ -92,7 +96,11 @@ function showPending(pending) {
     return li;
   }));
 }
-details.ontoggle = () => { if (details.open) showPending(downloadState(packages, saved).pending); };
+details.ontoggle = () => {
+  if (!details.open) return;
+  showPending(downloadState(packages, saved).pending);
+  registrar('acao_recurso', 'atualizacoes', 'ver_livros', 'painel');
+};
 
 async function packageList(query, signal) {
   const response = await fetch('/pwa-pacotes.json' + query, { signal, cache: 'no-store' });
@@ -111,6 +119,8 @@ async function refresh(message) {
     render(message);
   } catch {
     if (id !== refreshId) return;
+    // Atualizações de fundo não representam tentativas de uso do painel.
+    if (panel.open) registrar('erro_fluxo', 'atualizacoes', navigator.onLine ? 'falha' : 'sem_rede', 'verificar');
     toggle.classList.remove('pending', 'downloading');
     toggle.title = 'Leitura sem internet';
     toggle.setAttribute('aria-label', 'Downloads · ' + toggle.title);
@@ -153,9 +163,13 @@ async function download(signal) {
 
 async function change(clear = false) {
   if (controller) {
+    registrar('acao_recurso', 'atualizacoes', 'pausar', 'painel');
     controller.abort();
     return;
   }
+  const operacao = clear ? 'remover' : downloadState(packages, saved).state === 'update' ? 'atualizar'
+    : saved.size ? 'retomar' : 'baixar';
+  registrar('acao_recurso', 'atualizacoes', operacao, 'painel');
   controller = new AbortController();
   refreshId++;
   if (clear) {
@@ -171,7 +185,12 @@ async function change(clear = false) {
         message = 'Outra aba está gerenciando os textos.';
       });
     } else await run();
+    if (message) registrar('erro_fluxo', 'atualizacoes', 'outra_aba', operacao);
+    else registrar('resultado_fluxo', 'atualizacoes', 'sucesso', operacao);
   } catch (error) {
+    if (error.name === 'AbortError') registrar('resultado_fluxo', 'atualizacoes', 'pausado', operacao);
+    else registrar('erro_fluxo', 'atualizacoes', error.name === 'QuotaExceededError' ? 'sem_espaco'
+      : navigator.onLine ? 'falha' : 'sem_rede', operacao);
     message = clear ? 'Não foi possível remover os textos.' :
       error.name === 'QuotaExceededError' ? 'Espaço insuficiente. Libere espaço e tente novamente.' :
       error.name === 'AbortError' ? 'Download pausado' :

@@ -32,7 +32,7 @@ import java.util.Locale
 @Composable
 internal fun LiturgyReminderButton() {
     var open by rememberSaveable { mutableStateOf(false) }
-    IconButton({ open = true }, Modifier.testTag("liturgy-reminder")) {
+    IconButton({ open = true }, Modifier.testTag("liturgy-reminder").featureView("lembrete", "liturgia")) {
         Icon(painterResource(R.drawable.ic_reminder), stringResource(R.string.reminder_title),
             tint = MaterialTheme.colorScheme.primary)
     }
@@ -41,6 +41,7 @@ internal fun LiturgyReminderButton() {
 
 @Composable
 private fun ReminderSettings(close: () -> Unit) {
+    PanelView("lembrete", "liturgia")
     val context = LocalContext.current
     val reminder = remember(context) { LiturgyReminder(context) }
     var enabled by remember { mutableStateOf(reminder.enabled) }
@@ -55,12 +56,18 @@ private fun ReminderSettings(close: () -> Unit) {
     }
     fun save(active: Boolean, time: Int) {
         reminder.save(active, time)
+        Usage.action("lembrete", when {
+            active == enabled -> "alterar_horario"
+            active -> "ativar"
+            else -> "desativar"
+        }, "liturgia")
         enabled = active
         minutes = time
         allowed = reminder.allowed()
     }
     val permission = rememberLauncherForActivityResult(ActivityResultContracts.RequestPermission()) { granted ->
         denied = !granted
+        if (!granted) Usage.error("lembrete", "liturgia", "sem_permissao")
         if (granted) save(true, minutes)
     }
     if (choosing) DisposableEffect(context) {

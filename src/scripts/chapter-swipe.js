@@ -1,4 +1,5 @@
 import { populateReader } from './offline-reader.js';
+import { registrar } from './estatisticas.js';
 
 const EDGE = 32;
 const DURATION = 280;
@@ -134,7 +135,10 @@ export function initChapterSwipe() {
       });
       return showPageTurn(previous, label, '#nav, #main-area, #bottomnav', top);
     },
-    open(link) { window.location.assign(link.href); },
+    open(link) {
+      registrar('navegacao', 'leitura', link === links.prev ? 'anterior' : 'proximo', 'gesto');
+      window.location.assign(link.href);
+    },
   });
 }
 

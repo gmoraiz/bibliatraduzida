@@ -2,8 +2,8 @@
 import Base from '../layouts/Base.astro';
 ---
 <Base
-  title="Política de privacidade · Bíblia Traduzida para Android"
-  description="Veja o que o app Bíblia Traduzida guarda no aparelho, quando usa a internet e como remover dados ou falar com o responsável."
+  title="Política de privacidade · Bíblia Traduzida"
+  description="Saiba como o site e o app Bíblia Traduzida usam os dados, como escolher se quer participar das estatísticas e como solicitar a exclusão de dados."
   canonical="https://bibliatraduzida.com/privacidade/"
   themeFab={false}
 >
@@ -15,17 +15,47 @@ import Base from '../layouts/Base.astro';
     </header>
 
     <h1>Política de privacidade</h1>
-    <p class="date">Aplicativo para Android · <time datetime="2026-12-28">28 de dezembro de 2026</time></p>
+    <p class="date">Site e aplicativo para Android · <time datetime="2026-12-30">30 de dezembro de 2026</time></p>
     <a class="request" href="#exclusao">Solicitar exclusão de dados</a>
     <p>
-      No app Bíblia Traduzida, você pode ler as quatro edições da Bíblia e consultar a
-      liturgia diária sem internet e sem criar uma conta. Não exibimos anúncios, não
-      vendemos dados e não usamos ferramentas de rastreamento de leitura.
+      Você pode ler as quatro edições da Bíblia e consultar a liturgia diária sem criar
+      uma conta. Não exibimos anúncios nem vendemos dados. No Android, a leitura já
+      funciona sem internet. No site, você pode baixar textos para ler sem conexão.
     </p>
+
+    <h2 id="uso" tabindex="-1">Estatísticas de uso</h2>
+    <p>
+      A participação é opcional, só para adultos e começa desligada. Se você aceitar,
+      usamos o Google Analytics no site e o Google Analytics para Firebase no Android
+      para descobrir quais ferramentas as pessoas encontram e onde a navegação falha.
+      Recusar não altera a leitura.
+    </p>
+    <p>
+      Enviamos ao Google o tipo de tela, os controles visíveis e as ações realizadas,
+      como abrir uma nota, comparar edições ou tentar um download. Informamos também
+      se uma operação terminou ou falhou. Nesses eventos omitimos a passagem, o conteúdo
+      lido ou compartilhado, a data da liturgia e os endereços dos arquivos.
+    </p>
+    <p>
+      O Google recebe dados técnicos, como tipo de aparelho, sistema, sessões, duração de uso
+      e endereço IP da conexão, que pode indicar a região aproximada. Para distinguir visitas,
+      o site usa cookies de análise por até 90 dias e o aplicativo usa um identificador da
+      instalação. Não vinculamos esses dados a uma conta de leitor nem os usamos para publicidade.
+      Consulte a <a href="https://policies.google.com/privacy?hl=pt-BR">política do Google</a>.
+    </p>
+    <p>
+      A escolha vale apenas para este navegador ou instalação. No Android, abra
+      <strong>Menu → Estatísticas de uso</strong>. No site, volte aqui pelo link
+      <strong>Privacidade</strong> no rodapé. Desativar interrompe a coleta e remove
+      os identificadores de análise locais. Os dados já enviados não são apagados por essa ação.
+    </p>
+    <p id="estado-estatisticas" role="status"></p>
+    <button type="button" id="preferencia-estatisticas" hidden>Escolher se quero participar</button>
 
     <h2>Para crianças e responsáveis</h2>
     <p>
-      Você pode ler sem dizer seu nome ou sua idade. O app lembra onde você parou.
+      Você pode ler sem dizer seu nome ou sua idade. Se você é menor de idade,
+      escolha <strong>Não participar</strong>. O app lembra onde você parou.
       Quando você pede um arquivo pela internet, o site recebe o endereço da sua conexão
       e sabe qual arquivo foi pedido. Peça ajuda a um adulto antes de abrir outro site,
       compartilhar um trecho ou escrever para nós. Evite enviar informações pessoais.
@@ -34,6 +64,11 @@ import Base from '../layouts/Base.astro';
     </p>
 
     <h2>O que fica no aparelho</h2>
+    <p>
+      O navegador guarda o tema, a escolha sobre estatísticas, as leituras recentes,
+      a posição no texto, os arquivos consultados e os downloads. Você pode removê-los
+      apagando os dados de bibliatraduzida.com nas configurações do navegador.
+    </p>
     <p>
       Para retomar a leitura, o app guarda a última passagem, a posição no texto, as edições
       em comparação e o tema. Também lembra as dicas e os avisos que você dispensou.
@@ -47,7 +82,7 @@ import Base from '../layouts/Base.astro';
       <strong>Receber todos os dias</strong>.
     </p>
 
-    <h2>Quando o app usa a internet</h2>
+    <h2>Conexão com o site</h2>
     <p>
       Ao verificar ou baixar atualizações dos textos, abrir um PDF ainda não salvo ou pedir
       uma foto do impresso, o app consulta bibliatraduzida.com por uma conexão criptografada
@@ -57,7 +92,9 @@ import Base from '../layouts/Base.astro';
     <p>
       Para entregar os arquivos e proteger o serviço, a hospedagem recebe o endereço IP,
       a data e a hora do acesso, o arquivo solicitado e informações técnicas do sistema.
-      O GitHub Pages registra o IP por segurança. A retenção desses registros segue a
+      Isso também acontece sem participação nas estatísticas. O tráfego passa pela
+      <a href="https://www.cloudflare.com/pt-br/privacypolicy/">Cloudflare</a>.
+      O GitHub Pages registra o IP por segurança. A retenção no GitHub segue a
       <a href="https://docs.github.com/pt/site-policy/privacy-policies/github-general-privacy-statement">política de privacidade do GitHub</a>.
     </p>
 
@@ -70,7 +107,7 @@ import Base from '../layouts/Base.astro';
 
     <h2 id="exclusao" tabindex="-1">Como solicitar a exclusão de dados</h2>
     <ol>
-      <li>Escreva ao responsável pelo app Bíblia Traduzida em
+      <li>Escreva ao responsável pelo projeto Bíblia Traduzida em
         <a href="mailto:gmoraizsilva@gmail.com">gmoraizsilva@gmail.com</a>,
         mesmo que já tenha desinstalado o app.</li>
       <li>Indique quais mensagens ou dados deseja excluir. Para identificar uma conversa,
@@ -83,9 +120,8 @@ import Base from '../layouts/Base.astro';
       pedir acesso ou corrigir dados.
     </p>
     <p>
-      <strong>Registros de acesso.</strong> O GitHub Pages administra os registros da
-      hospedagem, inclusive o endereço IP. A exclusão e o prazo de retenção desses
-      registros seguem a política do GitHub indicada acima.
+      <strong>Registros de acesso.</strong> A exclusão e o prazo de retenção dos
+      registros de hospedagem seguem as políticas da Cloudflare e do GitHub indicadas acima.
     </p>
 
     <h2>Como apagar os dados do aparelho</h2>
@@ -119,7 +155,19 @@ import Base from '../layouts/Base.astro';
   h1 { font-size: 1.8rem; margin-top: 1.6rem; }
   h2 { font-size: 1.375rem; margin-top: 2rem; }
   .request { display: inline-flex; align-items: center; min-height: 48px; font-weight: 600; }
-  #exclusao { scroll-margin-top: 1rem; }
+  #exclusao, #uso { scroll-margin-top: 1rem; }
+  #estado-estatisticas:empty { display: none; }
+  #preferencia-estatisticas {
+    margin-top: .75rem;
+    padding: .5rem 1rem;
+    min-height: 48px;
+    border-radius: 8px;
+    font: inherit;
+    color: var(--accent);
+    background: var(--surface);
+    border: 1px solid var(--accent);
+    cursor: pointer;
+  }
   ol { padding-inline-start: 1.5em; }
   p, li { margin-top: .8em; }
   strong { font-weight: 600; }

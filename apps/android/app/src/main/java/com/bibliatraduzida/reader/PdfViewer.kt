@@ -60,22 +60,32 @@ internal fun sourcePage(url: String, count: Int): Int {
 
 @Composable
 private fun PdfViewer(url: String, dismiss: () -> Unit) = key(url) {
+    PanelView("pdf")
     val context = LocalContext.current
     val colors = MaterialTheme.colorScheme
     val title = stringResource(pdfTitle(url))
     var attempt by remember { mutableIntStateOf(0) }
     var document by remember(attempt) { mutableStateOf<SourcePdf?>(null) }
     var error by remember(attempt) { mutableIntStateOf(0) }
+    var measured by rememberSaveable(attempt) { mutableStateOf(false) }
     LaunchedEffect(attempt) {
         try {
             SourcePdf.open(context, url.substringBefore('#')).use {
                 document = it
+                if (!measured) {
+                    measured = true
+                    Usage.success("pdf", "fontes")
+                }
                 awaitCancellation()
             }
         } catch (cancelled: CancellationException) {
             throw cancelled
         } catch (_: Exception) {
             error = if (context.hasNetwork()) R.string.pdf_error else R.string.pdf_offline
+            if (!measured) {
+                measured = true
+                Usage.error("pdf", "fontes", if (error == R.string.pdf_offline) "sem_rede" else "falha")
+            }
         }
     }
     val pdf = document
@@ -86,7 +96,10 @@ private fun PdfViewer(url: String, dismiss: () -> Unit) = key(url) {
             verticalAlignment = Alignment.CenterVertically) {
             Text(title, Modifier.weight(1f).semantics { heading() }, style = MaterialTheme.typography.titleMedium)
             if (pdf != null && error == 0) {
-                PageButtons(page, pdf.pageCount) { selected = it }
+                PageButtons(page, pdf.pageCount) {
+                    Usage.navigate("pdf", if (it > page) "proximo" else "anterior", "barra")
+                    selected = it
+                }
             }
             IconButton(dismiss, Modifier.testTag("pdf-close")) {
                 Icon(painterResource(R.drawable.ic_close), stringResource(R.string.pdf_close), tint = colors.primary)
@@ -94,9 +107,15 @@ private fun PdfViewer(url: String, dismiss: () -> Unit) = key(url) {
         }
         HorizontalDivider(color = colors.outlineVariant)
         if (pdf == null || error != 0) {
-            PdfStatus(error) { attempt++ }
+            PdfStatus(error) {
+                Usage.action("pdf", "tentar_novamente", "fontes")
+                attempt++
+            }
         } else {
-            PageContent(pdf, page) { error = R.string.pdf_error }
+            PageContent(pdf, page) {
+                Usage.error("pdf", "fontes", "renderizar")
+                error = R.string.pdf_error
+            }
         }
     }
 }

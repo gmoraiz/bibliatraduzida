@@ -20,6 +20,14 @@ O terceiro comando requer um dispositivo Android ou emulador iniciado. Em Linux 
 
 Os testes locais de interface usam Robolectric e geram imagens em `app/build/screenshots/`. Para refazer as capturas mesmo sem alterações, execute `.\gradlew.bat :app:testDebugUnitTest --rerun`. As dependências de teste não entram no aplicativo.
 
+### Estatísticas opcionais de uso
+
+Debug, benchmark e release local funcionam sem Firebase. Para o pacote de produção, baixe o `google-services.json` do aplicativo Android `com.bibliatraduzida` no Firebase e guarde-o em `app/src/release/`, fora do Git. Siga o [roteiro da loja](play/README.md#pacote-para-envio) ou, para um APK de produção ainda sem assinatura, execute `.\gradlew.bat -PestatisticasProducao=true :app:assembleRelease`. Passe o parâmetro somente ao empacotar a distribuição. Sem o arquivo, esse comando de produção falha e explica o que falta.
+
+Na primeira abertura, só quem confirma ser adulto e aceita a participação ativa o Google Analytics. Fechar o aviso mantém a coleta desligada. Para mudar a escolha, abra **Menu → Estatísticas de uso**. Parar de participar desliga a coleta, descarta os dados locais do Analytics e reinicia o identificador da instância. A escolha fica fora do backup. A recusa preserva a leitura, o histórico local, o lembrete e as atualizações.
+
+Os testes `ConsentimentoTest`, `ReaderUsageTest` e `ReaderRenderTest.statistics*` usam destinos simulados. As capturas em `app/build/screenshots/*estatisticas.png` mostram o aviso e o menu em diferentes larguras. Não instale o pacote de produção para esses testes.
+
 ### Liturgia diária
 
 Toque no aviso **Liturgia de hoje** ao abrir o aplicativo ou na primeira opção do menu, **Liturgia diária**. Toque na data para escolher um dia no calendário e confirmar com **OK**. Use as setas ou deslize para a esquerda para avançar um dia e para a direita para voltar. Use **Outras celebrações** e o nome da missa quando houver alternativas. A liturgia usa Pe. Figueiredo (1950) e funciona em modo avião.

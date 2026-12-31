@@ -21,10 +21,12 @@ internal fun Context.copyPassage(label: String, value: String) {
     }
 }
 
-internal fun Context.shareText(title: String, message: String) {
+internal fun Context.shareText(title: String, message: String, source: String) {
     try {
         startActivity(Intent.createChooser(textIntent(title, message), null))
+        Usage.success("compartilhar", source, "abrir_seletor")
     } catch (_: ActivityNotFoundException) {
         copyPassage(title, message)
+        Usage.success("compartilhar", source, "copiar")
     }
 }

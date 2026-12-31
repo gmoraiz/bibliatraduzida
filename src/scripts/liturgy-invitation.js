@@ -1,5 +1,6 @@
 import { consultarData } from '../../scripts/liturgia/lecionario.mjs';
 import { dataLocal, tituloCelebracao } from '../utils/liturgia.js';
+import { registrar } from './estatisticas.js';
 
 // A consulta é independente da posição no capítulo. O X vale só para o dia local.
 export async function offerLiturgy() {
@@ -14,6 +15,7 @@ export async function offerLiturgy() {
   } catch { /* Mesmo sem o calendário em cache, o atalho continua disponível. */ }
   if (document.hidden || document.querySelector('dialog[open]')) return;
   card.hidden = false;
+  registrar('painel_aberto', 'convite', 'exibido', 'leitura');
   // O retângulo SVG começa depois do canto arredondado. Desloque o início até o centro.
   const edge = card.querySelector('rect');
   const start = (edge.getBoundingClientRect().width / 2 - 18) * 100 / edge.getTotalLength();

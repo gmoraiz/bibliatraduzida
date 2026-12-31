@@ -1,5 +1,7 @@
 import groovy.json.JsonOutput
 import groovy.json.JsonSlurper
+import com.google.gms.googleservices.GoogleServicesPlugin
+import com.google.gms.googleservices.GoogleServicesPlugin.GoogleServicesPluginConfig
 import javax.inject.Inject
 import java.security.MessageDigest
 import java.util.HexFormat
@@ -11,6 +13,18 @@ plugins {
 
 val repository = rootProject.layout.projectDirectory.dir("../..")
 val chapterFile = repository.file("edicoes/figueiredo/genesis/1.json")
+
+// Aplicar somente no empacotamento de produção. O arquivo fica fora do Git.
+val productionAnalytics = providers.gradleProperty("estatisticasProducao").orNull == "true"
+if (productionAnalytics) {
+    check(file("src/release/google-services.json").isFile) {
+        "Para publicar com estatísticas, instale app/src/release/google-services.json."
+    }
+    apply(plugin = "com.google.gms.google-services")
+    extensions.configure<GoogleServicesPluginConfig> {
+        missingGoogleServicesStrategy = GoogleServicesPlugin.MissingGoogleServicesStrategy.IGNORE
+    }
+}
 
 abstract class PrepareReaderAssets : DefaultTask() {
     @get:Input abstract val revision: Property<Long>
@@ -222,8 +236,8 @@ android {
         // A Proteção Automática do Google Play exige API 24. O APK direto ainda aceita a 23.
         minSdk = if (providers.gradleProperty("googlePlay").orNull == "true") 24 else 23
         targetSdk = 37
-        versionCode = 11
-        versionName = "1.0.1"
+        versionCode = 12
+        versionName = "1.0.2"
         testInstrumentationRunner = "androidx.test.runner.AndroidJUnitRunner"
     }
 
@@ -248,6 +262,13 @@ android {
             signingConfig = signingConfigs.getByName("debug")
             applicationIdSuffix = ".benchmark"
             matchingFallbacks += "release"
+        }
+    }
+    sourceSets {
+        for (type in listOf("debug", "benchmark", "release")) {
+            val analytics = type == "release" && productionAnalytics
+            getByName(type).kotlin.directories.add(if (analytics) "src/analytics/java" else "src/noAnalytics/java")
+            if (analytics) getByName(type).manifest.srcFile("src/analytics/AndroidManifest.xml")
         }
     }
 }
@@ -302,6 +323,11 @@ tasks.withType<Test>().configureEach {
 }
 
 dependencies {
+    if (productionAnalytics) {
+        // A série 35 exige API 24. O APK de distribuição direta suporta a 23.
+        add("releaseImplementation", platform("com.google.firebase:firebase-bom:34.19.0"))
+        add("releaseImplementation", "com.google.firebase:firebase-analytics")
+    }
     val composeBom = platform("androidx.compose:compose-bom:2026.03.00")
     implementation(composeBom)
     implementation("androidx.work:work-runtime:2.10.5")

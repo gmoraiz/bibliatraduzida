@@ -36,6 +36,7 @@ import androidx.compose.material3.TopAppBarDefaults
 import androidx.compose.material3.TopAppBarScrollBehavior
 import androidx.compose.material3.TopAppBarState
 import androidx.compose.runtime.Composable
+import androidx.compose.runtime.CompositionLocalProvider
 import androidx.compose.runtime.LaunchedEffect
 import androidx.compose.runtime.getValue
 import androidx.compose.runtime.key
@@ -117,6 +118,7 @@ internal fun ChapterReader(
     var sharing by rememberSaveable { mutableStateOf<String?>(null) }
     var selected by rememberSaveable { mutableStateOf<IntArray?>(null) }
     fun openShare(id: String, range: PassageRange?) {
+        if (sharing == null) Usage.action("compartilhar", "iniciar", if (range == null) "capitulo" else "versiculo")
         clearMark()
         selected = range?.let { intArrayOf(it.first, it.start, it.last, it.end) }
         sharing = id
@@ -146,7 +148,7 @@ internal fun ChapterReader(
     scroll.Track(location, { bar.heightOffset }, { bar.collapsedFraction in 0.001f..0.999f }, savePosition)
     val scope = rememberCoroutineScope()
     val turn = remember {
-        PageTurn(scope) { direction ->
+        PageTurn(scope, "leitura") { direction ->
             (if (direction > 0) next else previous)?.let { navigate(it, null) }
         }
     }
@@ -156,6 +158,7 @@ internal fun ChapterReader(
         val chosen = state.editions.first { it.id == id }
         source(id).toSharedPassage(chosen, location.copy(editionId = id), range, location, state.compared)?.let {
             context.copyPassage(it.reference, if (withReference) it.citation else it.text)
+            Usage.success("compartilhar", "selecao", "copiar")
         }
     }, share = { openShare(selection.editionId ?: edition.id, it) })
     var picker by rememberSaveable { mutableStateOf<Picker?>(null) }
@@ -171,7 +174,10 @@ internal fun ChapterReader(
     val parallel = comparison?.let { grid ->
         ParallelReading(grid, location, selection, markedVerse, showNote,
             share = { id, index -> openShare(id, source(id).fullVerseRange(index)) },
-            toggle = { if (it == markedVerse) clearMark() else mark(it) },
+            toggle = {
+                Usage.action("comparacao", if (it == markedVerse) "desmarcar" else "marcar", "linha")
+                if (it == markedVerse) clearMark() else mark(it)
+            },
             remove = { changeComparison(state.compared - it) }, retry = retryComparison)
     }
 
@@ -198,7 +204,10 @@ internal fun ChapterReader(
     }) {
         if (sharedBar) {
             ReaderBar(edition, location, false, behavior, menu, openPicker)
-            if (hint) BooksHint(Modifier.align(Alignment.CenterHorizontally)) { hint = false }
+            if (hint) BooksHint(Modifier.align(Alignment.CenterHorizontally)) {
+                Usage.action("dica", "dispensar", "leitura")
+                hint = false
+            }
         }
         Box(Modifier.fillMaxSize().clipToBounds()
             .pageGestures(turn, LocalFocusManager.current, previous != null, next != null, clearMark)) {
@@ -210,7 +219,7 @@ internal fun ChapterReader(
             if (target != null && turn.motionEnabled) {
                 val preview = state.pages[target]
                 Box(Modifier.fillMaxSize().pageLayer(turn, true, Color.Black).clearAndSetSemantics { }) {
-                    if (preview != null) {
+                    if (preview != null) CompositionLocalProvider(LocalFeatureViews provides null) {
                         ChapterPage(edition, target, preview, rememberLazyListState(),
                             TopAppBarDefaults.enterAlwaysScrollBehavior(), sharedBar, menu, {}, {})
                     } else {
@@ -244,15 +253,22 @@ internal fun ChapterReader(
         PickerSheet(panel, state.editions, location, onChoose = { destination ->
             picker = null
             if (location != destination) {
+                if (location.editionId != destination.editionId) Usage.navigate("leitura", "trocar_edicao", "edicao")
+                else Usage.navigate("leitura", "escolher", "capitulos")
                 val anchor = if (destination.bookId == location.bookId && destination.number == location.number) {
                     scroll.verseAt(list.firstVisibleItemIndex)
                 } else null
                 navigate(destination, anchor)
             }
         }, onDismiss = { picker = null }, onIndex = { book, expand ->
+            Usage.navigate(if (expand) "introducao" else "indice_livro", "abrir", "capitulos")
             picker = null
             openIndex(book, expand)
-        }, onCompare = { picker = null; compare() })
+        }, onCompare = {
+            Usage.action("comparacao", "abrir", "edicao")
+            picker = null
+            compare()
+        })
     }
 }
 
@@ -351,7 +367,7 @@ private fun ChapterPage(
                     }
                     item(key = "end") {
                         Ornament()
-                        Footer(edition, location, { turn?.step(it) }) {
+                        Footer(edition, location, { turn?.step(it, "rodape") }) {
                             scope.launch {
                                 list.animateScrollToItem(0)
                                 behavior.state.heightOffset = 0f
@@ -473,7 +489,7 @@ private fun ReaderBar(
     TopAppBar(
         title = {
             Row(
-                Modifier.testTag("open-editions")
+                Modifier.testTag("open-editions").featureView("edicao", "barra")
                     .clickable(role = Role.Button, onClickLabel = stringResource(R.string.picker_editions)) { pick(Picker.Editions) }
                     .heightIn(min = 48.dp),
                 verticalAlignment = Alignment.CenterVertically,
@@ -494,7 +510,8 @@ private fun ReaderBar(
             }
         },
         actions = {
-            IconButton(onClick = { pick(Picker.Chapters) }, modifier = Modifier.testTag("open-chapters")) {
+            IconButton(onClick = { pick(Picker.Chapters) },
+                modifier = Modifier.testTag("open-chapters").featureView("capitulos", "barra")) {
                 Icon(
                     painterResource(R.drawable.ic_grid),
                     stringResource(R.string.picker_chapters, edition.book(location.bookId).shortTitle),
@@ -520,7 +537,7 @@ private fun ChapterHeading(
     val colors = MaterialTheme.colorScheme
     Column(Modifier.fillMaxWidth(), horizontalAlignment = Alignment.CenterHorizontally) {
         Row(
-            Modifier.testTag("open-books")
+            Modifier.testTag("open-books").featureView("livros", "titulo")
                 .clickable(role = Role.Button, onClickLabel = stringResource(R.string.picker_books)) { pick(Picker.Books) }
                 .padding(horizontal = 8.dp).heightIn(min = 48.dp),
             verticalAlignment = Alignment.CenterVertically,
@@ -536,7 +553,7 @@ private fun ChapterHeading(
             Text(
                 stringResource(title, chapter.number), style = MaterialTheme.typography.headlineMedium,
                 textAlign = TextAlign.Center,
-                modifier = Modifier.weight(1f, fill = false).semantics { heading() }
+                modifier = Modifier.weight(1f, fill = false).semantics { heading() }.featureView("capitulos", "titulo")
                     .clickable(role = Role.Button, onClickLabel = stringResource(R.string.picker_chapters, book.shortTitle)) { pick(Picker.Chapters) }
                     .heightIn(min = 48.dp),
             )
@@ -573,7 +590,9 @@ private fun Footer(edition: Edition, location: Location, step: (Int) -> Unit, to
             Box(Modifier.weight(1f), contentAlignment = if (forward) Alignment.CenterEnd else Alignment.CenterStart) {
                 if (destination != null) {
                     Column(
-                        Modifier.testTag(if (forward) "next" else "previous").clickable(role = Role.Button) { step(delta) }
+                        Modifier.testTag(if (forward) "next" else "previous")
+                            .featureView(if (forward) "proximo" else "anterior", "rodape")
+                            .clickable(role = Role.Button) { step(delta) }
                             .heightIn(min = 48.dp).padding(6.dp),
                         horizontalAlignment = if (forward) Alignment.End else Alignment.Start,
                     ) {

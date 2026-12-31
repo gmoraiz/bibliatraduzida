@@ -2,6 +2,15 @@ import { calcularCalendario } from '../../scripts/liturgia/calendario.mjs';
 import { dataLocal, tituloCelebracao } from '../utils/liturgia.js';
 import { lastReading } from './reading-position.js';
 import { shareLink } from './share-link.js';
+import { registrar } from './estatisticas.js';
+import { origemControle } from './eventos-interface.js';
+
+const paineis = new Map([
+  ['edition-picker', 'edicao'],
+  ['edition-sheet', 'edicoes'],
+  ['compare-picker', 'comparacao'],
+  ['action-bar', 'fontes'],
+]);
 
 // Mover os próprios controles mantém os eventos e o progresso do download.
 function initShortcuts(bar, menu) {
@@ -40,6 +49,7 @@ function refreshReadingLinks() {
     const { href, started, book, chapter } = lastReading();
     for (const link of resume) {
       link.href = href;
+      link.toggleAttribute('data-start', !started);
       link.querySelector('strong').textContent = started ? 'Continuar lendo' : 'Começar a ler';
       link.querySelector('small').textContent = titles[book] + ' ' + chapter;
     }
@@ -72,6 +82,7 @@ export function initReaderNavigation(page) {
     link.addEventListener('click', event => {
       if (navigator.onLine || event.ctrlKey || event.metaKey || event.shiftKey || event.altKey) return;
       event.preventDefault();
+      registrar('navegacao', 'leitura', 'iniciar', 'edicoes');
       location.assign(link.dataset.start);
     });
   }
@@ -95,6 +106,8 @@ export function initReaderNavigation(page) {
       opener.closest('dialog')?.close();
       const sheet = document.getElementById(opener.dataset.sheet);
       sheet.showModal();
+      const recurso = paineis.get(sheet.id);
+      if (recurso) registrar('painel_aberto', recurso, 'exibido', origemControle(opener));
       sheet.querySelector('.sheet-body').scrollTop = 0;
     });
   }
@@ -120,6 +133,7 @@ export function initReaderNavigation(page) {
       if (!localStorage.getItem('biblia:last-navigation') && !localStorage.getItem('biblia:reader-hint')) {
         localStorage.setItem('biblia:reader-hint', '1');
         hint.hidden = false;
+        registrar('painel_aberto', 'dica', 'exibido', 'leitura');
         const dismiss = () => { hint.hidden = true; };
         hint.querySelector('button').onclick = dismiss;
         document.querySelector('.book-switch').addEventListener('click', dismiss, { once: true });
@@ -149,7 +163,7 @@ export function initReaderNavigation(page) {
     const link = new URL(location.href);
     link.searchParams.delete('v');
     link.hash = '';
-    shareLink(document.title, link.href, 'do capítulo');
+    shareLink(document.title, link.href, 'capitulo');
   });
 
   const title = document.getElementById('chapter-picker');
@@ -203,7 +217,8 @@ export function initBookPicker(page) {
   const initialLinks = [...grid.querySelectorAll('[data-chapter]')];
   let fromList, lastBook, listScroll;
 
-  function select(tab) {
+  function select(tab, user = true) {
+    if (user && tab.getAttribute('aria-selected') !== 'true') registrar('acao_recurso', 'testamento', 'trocar', 'livros');
     for (const item of tabs) {
       item.setAttribute('aria-selected', String(item === tab));
       item.tabIndex = item === tab ? 0 : -1;
@@ -223,32 +238,34 @@ export function initBookPicker(page) {
   }
 
   function showBooks() {
+    const origem = sheet.open ? 'capitulos' : 'leitura';
     const returning = sheet.open && fromList;
     list.hidden = false;
     numbers.hidden = true;
     heading.textContent = 'Escolher livro';
     if (!sheet.open) sheet.showModal();
+    registrar('painel_aberto', 'livros', 'exibido', origem);
     if (returning) {
       body.scrollTop = listScroll;
       lastBook.focus({ preventScroll: true });
     } else {
-      select(tabs.find(tab => tab.getAttribute('aria-controls') === current?.closest('[role=tabpanel]')?.id) || tabs[0]);
+      select(tabs.find(tab => tab.getAttribute('aria-controls') === current?.closest('[role=tabpanel]')?.id) || tabs[0], false);
       const group = current?.closest('.book-group');
       if (group) body.scrollTop = Math.max(0, group.offsetTop - 160);
       tabs.find(t => t.tabIndex === 0).focus({ preventScroll: true });
     }
   }
 
-  function showChapters(link, direct = false) {
+  function showChapters(link, opener) {
     if (!link) return false;
     const bookId = link.dataset.bookId;
     const nums = chapters[bookId];
-    if (!nums?.length || (!direct && nums.length === 1)) return false;
+    if (!nums?.length || (!opener && nums.length === 1)) return false;
     const target = new URL(link.href);
     const editionId = target.pathname.split('/')[1];
     const base = '/' + editionId + '/' + bookId + '/';
     const active = page.book === bookId && page.edition === editionId;
-    fromList = list && !direct;
+    fromList = list && !opener;
     lastBook = link;
     listScroll = body.scrollTop;
     if (list) list.hidden = true;
@@ -282,6 +299,7 @@ export function initBookPicker(page) {
     });
     grid.replaceChildren(indexLink, intro, ...links, ...(back ? [back] : []));
     if (!sheet.open) sheet.showModal();
+    registrar('painel_aberto', 'capitulos', 'exibido', origemControle(opener || link));
     const selected = grid.querySelector('.current') || links[0];
     selected.focus({ preventScroll: true });
     body.scrollTop = Math.max(0, selected.offsetTop - sheet.clientHeight / 2);
@@ -292,7 +310,7 @@ export function initBookPicker(page) {
     back.onclick = showBooks;
     document.querySelector('.book-switch').onclick = showBooks;
     for (const id of ['open-chapters', 'chapter-picker']) {
-      document.getElementById(id).onclick = () => showChapters(current, true);
+      document.getElementById(id).onclick = event => showChapters(current, event.currentTarget);
     }
     sheet.addEventListener('cancel', event => {
       if (!numbers.hidden && fromList) {

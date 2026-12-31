@@ -49,9 +49,14 @@ class MainActivity : ComponentActivity() {
     }
 
     override fun onCreate(savedInstanceState: Bundle?) {
+        // Reservar a URL para o leitor. Os callbacks de criação da Activity não
+        // precisam da passagem nem de parâmetros de campanha do link externo.
+        val incoming = intent
+        if (incoming.action == Intent.ACTION_VIEW) setIntent(Intent(incoming).setData(null))
         super.onCreate(savedInstanceState)
+        Estatisticas.preparar(applicationContext)
         // A recriação conserva a rolagem atual, mesmo que a entrada original tenha sido um link.
-        if (savedInstanceState == null) openLink(intent)
+        if (savedInstanceState == null) openLink(incoming)
         // Usar a tela inteira para que um tablet em janela dividida continue a girar.
         val shortestSide = if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.R) {
             val bounds = windowManager.maximumWindowMetrics.bounds
@@ -73,7 +78,9 @@ class MainActivity : ComponentActivity() {
                 )
             }
             ReaderTheme(dark) {
-                key(state.linkId) { Library(reader, state, dark) }
+                ComEstatisticas(Estatisticas.consentimento) {
+                    key(state.linkId) { Library(reader, state, dark) }
+                }
             }
         }
     }

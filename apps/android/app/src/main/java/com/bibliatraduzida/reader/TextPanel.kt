@@ -33,6 +33,7 @@ internal fun TextPanel(
     revision: Long, progress: TextProgress, apply: (TextSnapshot) -> Unit, close: () -> Unit,
 ) {
     val status = progress.status ?: return
+    PanelView("atualizacoes", "menu")
     val context = LocalContext.current
     val colors = MaterialTheme.colorScheme
     val type = MaterialTheme.typography
@@ -128,7 +129,11 @@ internal fun TextPanel(
                     Button(onClick = {
                         when {
                             transferring -> TextUpdates.pause(context)
-                            ready -> { apply(status.installed); close() }
+                            ready -> {
+                                Usage.action("atualizacoes", "aplicar", "painel")
+                                apply(status.installed)
+                                close()
+                            }
                             offer -> start(TextAction.INSTALL)
                             else -> start(TextAction.CHECK)
                         }

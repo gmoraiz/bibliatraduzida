@@ -1,4 +1,5 @@
 import { dataLocal, deslocarData } from '../utils/liturgia.js';
+import { registrar } from './estatisticas.js';
 
 const porId = id => document.getElementById(id);
 const nomeMes = new Intl.DateTimeFormat('pt-BR', { month: 'long', timeZone: 'UTC' });
@@ -52,14 +53,16 @@ export function criarCalendario(escolher) {
     const inicio = new Date(Date.UTC(Number(ano.value), Number(mes.value) + delta, 1));
     mostrarMes(inicio.toISOString().slice(0, 10));
   }
-  function confirmar(data) {
+  function confirmar(data, etapa = 'escolher') {
     painel.close();
+    registrar('navegacao', 'liturgia', etapa, 'calendario');
     escolher(data);
   }
 
   abrir.onclick = () => {
     mostrarMes(selecionada);
     painel.showModal();
+    registrar('painel_aberto', 'calendario', 'exibido', 'liturgia');
     grade.querySelector('[tabindex="0"]').focus();
   };
   porId('fechar-calendario').onclick = () => painel.close();
@@ -68,7 +71,7 @@ export function criarCalendario(escolher) {
     const r = painel.getBoundingClientRect();
     if (event.clientX < r.left || event.clientX > r.right || event.clientY < r.top || event.clientY > r.bottom) painel.close();
   };
-  porId('ir-hoje').onclick = () => confirmar(dataLocal());
+  porId('ir-hoje').onclick = () => confirmar(dataLocal(), 'hoje');
   porId('mes-anterior').onclick = () => trocarMes(-1);
   porId('mes-seguinte').onclick = () => trocarMes(1);
   mes.onchange = () => trocarMes(0);
@@ -97,7 +100,11 @@ export function criarCalendario(escolher) {
       const vizinha = deslocarData(data, delta);
       const botao = porId(id);
       botao.disabled = !vizinha;
-      botao.onclick = () => escolher(vizinha);
+      botao.onclick = event => {
+        // O gesto concluído é a única chamada programática de click() nas setas.
+        registrar('navegacao', 'liturgia', delta < 0 ? 'anterior' : 'proximo', event.isTrusted ? 'barra' : 'gesto');
+        escolher(vizinha);
+      };
     }
   };
 }

@@ -84,6 +84,11 @@ internal fun PickerSheet(
     var gridId by rememberSaveable { mutableStateOf(current.bookId.takeIf { initial == Picker.Chapters }) }
     var fromList by rememberSaveable { mutableStateOf(false) }
     val gridBook = edition.books.firstOrNull { it.id == gridId }
+    PanelView(when {
+        initial == Picker.Editions -> "edicao"
+        gridBook != null -> "capitulos"
+        else -> "livros"
+    })
     val title = when {
         initial == Picker.Editions -> stringResource(R.string.picker_editions)
         gridBook != null -> gridBook.indexTitle
@@ -147,7 +152,10 @@ internal fun PickerSheet(
                     rememberLazyListState(initialFirstVisibleItemIndex = start)
                 }
                 if (gridBook == null) {
-                    TestamentTabs(testaments.keys, testament) { testament = it }
+                    TestamentTabs(testaments.keys, testament) {
+                        Usage.action("testamento", "trocar", "livros")
+                        testament = it
+                    }
                     BookList(groups, list, currentBook) { book ->
                         if (book.chapters.size == 1) {
                             onChoose(Location(edition.id, book.id, book.chapters.single()))

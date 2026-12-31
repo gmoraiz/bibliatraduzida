@@ -1,3 +1,5 @@
+import { registrar } from './estatisticas.js';
+
 // Ações do canto da leitura: arrastar, lembrar o lugar e recolher na lateral.
 // O CSS posiciona o painel pelas bordas mais próximas. Assim ele acompanha a
 // janela e o lugar escolhido volta quando ela cresce de novo.
@@ -68,6 +70,7 @@ export function initFloatingTools() {
     try { show(readPlace(localStorage.getItem(KEY))); } catch {}
   }
   function setMinimized(min) {
+    registrar('acao_recurso', 'atalhos', min ? 'minimizar' : 'expandir', 'leitura');
     save({ ...(place || anchorTo(dock.getBoundingClientRect(), tools.getBoundingClientRect())), min });
     (min ? tab : minimize).focus({ preventScroll: true });
   }
@@ -100,8 +103,10 @@ export function initFloatingTools() {
     if (dock.hasPointerCapture(id)) dock.releasePointerCapture(id);
     const before = tools.getBoundingClientRect();
     dock.classList.remove('dragging');
-    if (event.type === 'pointerup') save({ ...place, x: Math.max(0, place.x) });
-    else show(start);
+    if (event.type === 'pointerup') {
+      save({ ...place, x: Math.max(0, place.x) });
+      registrar('acao_recurso', 'atalhos', place.min ? 'minimizar' : 'mover', 'gesto');
+    } else show(start);
     const after = tools.getBoundingClientRect();
     if (place?.min || reduced.matches) return;
     tools.animate({ translate: [`${before.left - after.left}px ${before.top - after.top}px`, '0 0'] },

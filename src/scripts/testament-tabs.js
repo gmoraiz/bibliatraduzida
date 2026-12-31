@@ -1,3 +1,5 @@
+import { registrar } from './estatisticas.js';
+
 // Antes da ativação das abas, o HTML contém os dois índices completos.
 function initTestaments(bar) {
   const tabs = [...bar.querySelectorAll('[role=tab]')];
@@ -40,6 +42,7 @@ function initTestaments(bar) {
       const dock = bar.closest('.testament-dock');
       const pinned = dock && dock.parentElement.getBoundingClientRect().top < dock.getBoundingClientRect().top;
       select(i);
+      registrar('acao_recurso', 'testamento', 'trocar', home ? 'inicio' : 'indice_edicao');
       // Preserva a aba desta visita ao voltar de um livro, inclusive sem bfcache.
       const url = fromHash() >= 0 ? '#' + panels[i].id : location.href;
       history.replaceState({ ...history.state, testament: tab.id }, '', url);

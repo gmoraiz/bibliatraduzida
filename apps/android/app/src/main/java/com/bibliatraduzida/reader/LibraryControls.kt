@@ -59,6 +59,7 @@ import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
 import androidx.core.net.toUri
 import com.bibliatraduzida.R
+import com.bibliatraduzida.LocalConsentimento
 
 @Composable
 internal fun LibraryMenu(
@@ -75,6 +76,8 @@ internal fun LibraryMenu(
     sources: (() -> Unit)? = null,
 ) {
     var expanded by remember { mutableStateOf(false) }
+    if (expanded) PanelView("menu")
+    val visible = remember(expanded) { arrayListOf<String>() }
     val updates = LocalTextMenu.current
     val liturgy = LocalOpenLiturgy.current
     val open = openSource()
@@ -83,8 +86,11 @@ internal fun LibraryMenu(
         val description = pluralStringResource(R.plurals.compare_count, extras, extras)
         // Em 200% o número precisa de mais largura que o ícone de tamanho fixo.
         Box(
-            Modifier.testTag("compare-count").semantics { contentDescription = description }
-                .clip(RoundedCornerShape(50)).clickable(role = Role.Button, onClick = compare)
+            Modifier.testTag("compare-count").featureView("comparacao", "contador").semantics { contentDescription = description }
+                .clip(RoundedCornerShape(50)).clickable(role = Role.Button) {
+                    Usage.action("comparacao", "abrir", "contador")
+                    compare()
+                }
                 .sizeIn(minWidth = 48.dp, minHeight = 48.dp),
             contentAlignment = Alignment.Center,
         ) {
@@ -95,7 +101,7 @@ internal fun LibraryMenu(
     }
     Box {
         val notice = stringResource(R.string.text_notice)
-        IconButton({ expanded = true }, Modifier.testTag("open-menu").semantics {
+        IconButton({ expanded = true }, Modifier.testTag("open-menu").featureView("menu", "barra").semantics {
             if (updates.pending) stateDescription = notice
         }) {
             Icon(painterResource(R.drawable.ic_menu), stringResource(R.string.menu), tint = colors.primary)
@@ -112,6 +118,21 @@ internal fun LibraryMenu(
             @Composable
             fun action(label: Int, drawable: Int, tag: String, click: () -> Unit, featured: Boolean = false) {
                 val title = stringResource(label)
+                val feature = when (tag) {
+                    "go-liturgy" -> "liturgia"
+                    "go-reader" -> "leitura"
+                    "go-book" -> "indice_livro"
+                    "go-edition" -> "indice_edicao"
+                    "go-editions" -> "edicoes"
+                    "go-top" -> "topo"
+                    "compare" -> "comparacao"
+                    "sources" -> "fontes"
+                    "share-chapter" -> "compartilhar"
+                    "text-updates" -> "atualizacoes"
+                    "change-theme" -> "tema"
+                    "privacy-policy" -> "privacidade"
+                    else -> null
+                }
                 val modifier = if (featured) Modifier.padding(start = 8.dp, end = 8.dp, bottom = 4.dp)
                     .clip(RoundedCornerShape(10.dp)).background(colors.primary) else Modifier
                 DropdownMenuItem(
@@ -123,8 +144,18 @@ internal fun LibraryMenu(
                         leadingIconColor = if (featured) colors.surface else colors.primary,
                     ),
                     contentPadding = if (featured) PaddingValues(horizontal = 8.dp) else MenuDefaults.DropdownMenuItemContentPadding,
-                    modifier = modifier.heightIn(min = 48.dp).testTag(tag).semantics { contentDescription = title },
-                    onClick = { expanded = false; click() },
+                    modifier = modifier.heightIn(min = 48.dp).testTag(tag).semantics { contentDescription = title }
+                        .featureView(feature, "menu", if (expanded) visible else null),
+                    onClick = {
+                        expanded = false
+                        when (feature) {
+                            "liturgia", "indice_livro", "indice_edicao" -> Usage.navigate(feature, "abrir", "menu")
+                            "leitura" -> Usage.navigate(feature, "retomar", "menu")
+                            "topo" -> Usage.navigate(feature, "voltar", "menu")
+                            "comparacao" -> Usage.action(feature, "abrir", "menu")
+                        }
+                        click()
+                    },
                 )
             }
             if (liturgy != null) action(R.string.liturgy_daily, R.drawable.ic_calendar, "go-liturgy", liturgy, featured = true)
@@ -141,6 +172,9 @@ internal fun LibraryMenu(
             action(R.string.text_updates, R.drawable.ic_update, "text-updates", updates.open)
             action(if (dark) R.string.light_theme else R.string.dark_theme,
                 if (dark) R.drawable.ic_sun else R.drawable.ic_moon, "change-theme", toggleTheme)
+            LocalConsentimento.current?.let {
+                action(R.string.usage_statistics, R.drawable.ic_statistics, "usage-statistics", it::abrir)
+            }
             action(R.string.privacy_policy, R.drawable.ic_external, "privacy-policy",
                 { open("https://bibliatraduzida.com/privacidade/") })
         }
@@ -170,7 +204,10 @@ internal fun IndexBar(
             if (edition != null) Icon(painterResource(R.drawable.ic_chevron), null,
                 Modifier.padding(start = 4.dp).rotate(-90f), colors.primary)
         }
-        IconButton(reader, Modifier.testTag("index-reader")) {
+        IconButton({
+            Usage.navigate("leitura", "retomar", "barra")
+            reader()
+        }, Modifier.testTag("index-reader").featureView("leitura", "barra")) {
             Icon(painterResource(R.drawable.ic_book), stringResource(R.string.to_reader), tint = colors.primary)
         }
         LibraryMenu(dark, toggleTheme, editions, reader, edition, top = top)
@@ -253,13 +290,23 @@ internal fun openSource(): (String) -> Unit {
     val pdf = LocalOpenPdf.current
     return remember(context, pdf) {
         { url ->
-            if (isSourcePdf(url)) {
+            val target = when {
+                isSourcePdf(url) -> "pdf"
+                url == "https://bibliatraduzida.com/privacidade/" -> "privacidade"
+                url.startsWith("https://en.wikisource.org/") || url.startsWith("https://la.wikisource.org/") -> "wikisource"
+                else -> "link_externo"
+            }
+            val source = if (target == "privacidade") "menu" else "fontes"
+            Usage.navigate(target, "abrir", source)
+            if (target == "pdf") {
                 pdf(url)
             } else if (!context.hasNetwork()) {
+                Usage.error(target, source, "sem_rede")
                 Toast.makeText(context, R.string.source_offline, Toast.LENGTH_LONG).show()
             } else try {
                 context.startActivity(Intent(Intent.ACTION_VIEW, url.toUri()))
             } catch (_: ActivityNotFoundException) {
+                Usage.error(target, source, "indisponivel")
                 Toast.makeText(context, R.string.external_unavailable, Toast.LENGTH_LONG).show()
             }
         }

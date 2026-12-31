@@ -44,6 +44,8 @@ Com Node.js 24 e npm instalados, execute `npm ci` e `npm run dev`. O comando `np
 
 O [guia de publicação dos fac-símiles](docs/hospedagem-pdfs.md) explica a configuração da Cloudflare, o envio dos PDFs e a volta ao GitHub Pages. O leitor e o Android acessam os PDFs em `/pdfs/` nas duas configurações. Veja a ordem da migração no guia antes de publicar.
 
+O [guia de estatísticas de uso](docs/estatisticas.md) explica a participação opcional em produção, os eventos de navegação e a análise de descoberta de recursos no site e no Android.
+
 Para testar o PWA, execute `npm run build` e `npm run preview`. O [guia de leitura sem internet](docs/leitura-offline.md) explica como baixar as quatro edições e atualizar os livros no aparelho.
 
 ## Android

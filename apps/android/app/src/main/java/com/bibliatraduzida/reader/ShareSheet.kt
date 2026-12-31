@@ -37,11 +37,11 @@ import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.launch
 import kotlinx.coroutines.withContext
 
-private enum class ShareFormat(val label: Int, val tag: String) {
-    Pdf(R.string.share_pdf, "share-pdf"),
-    Text(R.string.share_text, "share-text"),
-    Image(R.string.share_picture, "share-image"),
-    Link(R.string.share_link, "share-link"),
+private enum class ShareFormat(val label: Int, val tag: String, val metric: String) {
+    Pdf(R.string.share_pdf, "share-pdf", "pdf"),
+    Text(R.string.share_text, "share-text", "texto"),
+    Image(R.string.share_picture, "share-image", "imagem"),
+    Link(R.string.share_link, "share-link", "link"),
 }
 
 @OptIn(ExperimentalMaterial3Api::class)
@@ -61,6 +61,7 @@ internal fun ShareSheet(
         LaunchedEffect(Unit) { dismiss() }
         return
     }
+    PanelView("compartilhar", if (range == null) "capitulo" else "versiculo")
     val canExtend = range != null && range == chapter.fullVerseRange(range.first, range.last)
     val height = LocalWindowInfo.current.containerDpSize.height
     val dark = colors.background == darkColors.background
@@ -91,6 +92,7 @@ internal fun ShareSheet(
         } catch (cancel: CancellationException) {
             throw cancel
         } catch (_: Exception) {
+            Usage.error("compartilhar", format.metric, "previa")
             error = true
         }
     }
@@ -135,7 +137,12 @@ internal fun ShareSheet(
                 Spacer(Modifier.height(16.dp))
                 Segments(
                     formats.map { stringResource(it.label) }, formats.map { it.tag }, formats.indexOf(format),
-                ) { if (!busy) format = formats[it] }
+                ) {
+                    if (!busy) {
+                        format = formats[it]
+                        Usage.action("compartilhar", "formato", format.metric)
+                    }
+                }
                 Spacer(Modifier.height(14.dp))
                 if (file) {
                     val bitmap = preview
@@ -230,6 +237,7 @@ internal fun ShareSheet(
                     if (!file) {
                         TextButton({
                             context.copyPassage(title, message)
+                            Usage.success("compartilhar", format.metric, "copiar")
                             dismiss()
                         }, Modifier.heightIn(min = 48.dp).testTag("share-copy")) {
                             Text(stringResource(R.string.share_copy), style = type.titleMedium)
@@ -238,7 +246,7 @@ internal fun ShareSheet(
                     Button(
                         onClick = {
                             if (!file) {
-                                context.shareText(passage.edition, message)
+                                context.shareText(passage.edition, message, format.metric)
                             } else {
                                 val art = artwork ?: return@Button
                                 error = false
@@ -248,9 +256,11 @@ internal fun ShareSheet(
                                         val intent = if (pdf) context.pdfIntent(art, title) { completed = it }
                                         else context.imageIntent(art, title, if (allPages) null else page) { completed = it }
                                         context.startActivity(Intent.createChooser(intent, null))
+                                        Usage.success("compartilhar", format.metric, "abrir_seletor")
                                     } catch (cancel: CancellationException) {
                                         throw cancel
                                     } catch (_: Exception) {
+                                        Usage.error("compartilhar", format.metric, "exportar")
                                         error = true
                                     } finally {
                                         completed = -1
