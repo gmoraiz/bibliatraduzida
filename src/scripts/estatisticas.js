@@ -4,7 +4,7 @@ const site = 'https://bibliatraduzida.com';
 const chave = 'biblia:estatisticas:v1';
 const eventos = new Set([
   'tela_aberta', 'painel_aberto', 'recurso_visivel', 'acao_recurso',
-  'navegacao', 'resultado_fluxo', 'erro_fluxo', 'visita_diaria',
+  'navegacao', 'resultado_fluxo', 'erro_fluxo', 'visita_diaria', 'liturgia_secao',
 ]);
 
 // Só categorias de telas. Nunca usar a URL, o título ou o referenciador reais

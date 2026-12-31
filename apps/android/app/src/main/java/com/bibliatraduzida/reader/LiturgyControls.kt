@@ -57,7 +57,7 @@ internal fun LiturgyBar(
                 val choice = if (day.options.isNotEmpty()) "&celebracao=${day.celebration}" else ""
                 Usage.action("compartilhar", "iniciar", "liturgia")
                 context.shareText(day.title, "https://bibliatraduzida.com/liturgia/?data=$date$choice", "liturgia")
-            }) {
+            }, Modifier.featureView("compartilhar", "liturgia")) {
                 Icon(painterResource(R.drawable.ic_share), stringResource(R.string.liturgy_share), tint = colors.primary)
             }
             CompositionLocalProvider(LocalOpenLiturgy provides null) {
@@ -157,7 +157,10 @@ internal fun LiturgyNotice(message: String, retry: (() -> Unit)? = null) {
 @Composable
 internal fun LiturgySource(label: String, url: String = "https://liturgiadiaria.edicoescnbb.com.br/") {
     val open = openSource()
-    TextButton({ open(url) }, Modifier.heightIn(min = 48.dp)) {
+    TextButton({
+        Usage.action("fonte_liturgia", "abrir", "liturgia")
+        open(url)
+    }, Modifier.heightIn(min = 48.dp).featureView("fonte_liturgia", "liturgia")) {
         Text(label, Modifier.weight(1f, fill = false), style = MaterialTheme.typography.labelLarge,
             textAlign = TextAlign.Center)
         Icon(painterResource(R.drawable.ic_external), null, Modifier.padding(start = 6.dp).size(17.dp))
@@ -194,7 +197,8 @@ internal fun ReadingShortcuts(titles: List<String>, active: Int, more: () -> Uni
                     val selected = active == i
                     Box(Modifier.weight(label.length.coerceAtLeast(6).toFloat()).clip(RoundedCornerShape(10.dp))
                         .then(if (selected) Modifier.background(colors.primary) else Modifier)
-                        .testTag("liturgy-tab-$i").selectable(selected, role = Role.Tab) { jump(i) }
+                        .testTag("liturgy-tab-$i").featureView(sectionName(titles[i]), "abas")
+                        .selectable(selected, role = Role.Tab) { jump(i) }
                         .heightIn(min = 48.dp).padding(vertical = 4.dp), contentAlignment = Alignment.Center) {
                         Text(label, style = MaterialTheme.typography.labelLarge, textAlign = TextAlign.Center,
                             color = if (selected) colors.background else colors.onSurfaceVariant)

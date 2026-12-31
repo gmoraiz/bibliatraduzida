@@ -4,7 +4,8 @@ import org.junit.Assert.assertEquals
 import org.junit.Test
 
 class ReaderUsageTest {
-    private val visits = ScreenVisits()
+    private val groups = mutableListOf<Pair<String, String>>()
+    private val visits = ScreenVisits { group, screen -> groups += group to screen }
     private val events = mutableListOf<Pair<String, String>>()
     private val chapter = Chapter(1, RichText("texto privado"), emptyList(), emptyMap())
     private val edition = Edition("edicao_teste", "nome", "pt", emptyList())
@@ -15,6 +16,35 @@ class ReaderUsageTest {
 
     private fun show(state: ReaderState, visit: Visit = reading, enabled: Boolean = true) {
         visits.observe(enabled, visit, state) { screen, source -> events += screen to source }
+    }
+
+    @Test
+    fun countOnlyDisplayedChaptersWithBroadGroups() {
+        val book = Book(page.bookId, "privado", "privado", "Pentateuco", "AT", listOf(1, 2))
+        val ready = initial.copy(editions = listOf(edition.copy(books = listOf(book))))
+        show(ready, enabled = false)
+        show(ready.copy(pages = emptyMap(), failed = true))
+        show(ready.copy(pages = emptyMap()))
+        show(ready, Visit(1, Screen.Liturgy()))
+        assertEquals(0, groups.size)
+        show(ready)
+        show(ready.copy(dark = true))
+        val compare = ready.copy(compared = listOf("outra"),
+            comparison = Comparison(listOf(edition), mapOf(edition.id to chapter)))
+        show(compare)
+        val next = page.copy(number = 2)
+        show(compare.copy(location = next, pages = mapOf(next to chapter)))
+        assertEquals(listOf("pentateuco" to "leitura", "pentateuco" to "comparacao"), groups)
+    }
+
+    @Test
+    fun unknownAndSingleBookCategoriesNeverRevealTitles() {
+        assertEquals(null, readingGroup("livro_privado"))
+        assertEquals(null, readingGroup(null))
+        assertEquals("evangelhos_atos", readingGroup("Atos"))
+        assertEquals(readingGroup("Evangelhos"), readingGroup("Atos"))
+        assertEquals("epistolas_catolicas_apocalipse", readingGroup("Apocalipse"))
+        assertEquals(readingGroup("Epístolas Católicas"), readingGroup("Apocalipse"))
     }
 
     @Test

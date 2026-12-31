@@ -96,10 +96,10 @@ private fun CalendarDialog(localized: Context, date: String, today: String, onDi
         },
         dismissButton = {
             Row {
-                TextButton({ onSelect(today) }, Modifier.testTag("liturgy-today")) {
+                TextButton({ Usage.action("calendario", "hoje", "liturgia"); onSelect(today) }, Modifier.testTag("liturgy-today")) {
                     Text(stringResource(R.string.liturgy_go_today))
                 }
-                TextButton(onDismiss) { Text(stringResource(R.string.text_cancel)) }
+                TextButton({ Usage.action("calendario", "cancelar", "liturgia"); onDismiss() }) { Text(stringResource(R.string.text_cancel)) }
             }
         },
     ) {

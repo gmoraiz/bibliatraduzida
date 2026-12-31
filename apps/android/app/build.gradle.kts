@@ -236,8 +236,8 @@ android {
         // A Proteção Automática do Google Play exige API 24. O APK direto ainda aceita a 23.
         minSdk = if (providers.gradleProperty("googlePlay").orNull == "true") 24 else 23
         targetSdk = 37
-        versionCode = 13
-        versionName = "1.0.3"
+        versionCode = 14
+        versionName = "1.0.4"
         testInstrumentationRunner = "androidx.test.runner.AndroidJUnitRunner"
     }
 

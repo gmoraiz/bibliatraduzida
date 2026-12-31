@@ -11,7 +11,7 @@ A coleta usa exclusivamente GA4, com armazenamento de análise e publicidade neg
 
 ## Ler os dados
 
-Abra a [exploração privada de descoberta e uso dos recursos](https://analytics.google.com/analytics/web/#/analysis/a422245337p572069795/edit/ggRrgE66SxSCfn1qceZXsA) com a conta que a criou. Cada linha mostra um recurso, evento, etapa e origem. As colunas comparam as plataformas. A tabela filtra os sete eventos abaixo e mostra até 250 linhas. Para estudar uma única ferramenta, filtre **Recurso** pelo nome dela.
+Abra a [exploração privada de descoberta e uso dos recursos](https://analytics.google.com/analytics/web/#/analysis/a422245337p572069795/edit/ggRrgE66SxSCfn1qceZXsA) com a conta que a criou. Cada linha mostra um recurso, evento, etapa e origem. As colunas comparam as plataformas. A tabela filtra os eventos desejados e mostra até 250 linhas. Para estudar uma única ferramenta, filtre **Recurso** pelo nome dela.
 
 Em **Relatórios → Páginas e telas**, use o título da página e o nome da tela para ver a distribuição das visitas. O GA recebe `page_view` na web e `screen_view` no app. O evento comum `tela_aberta` permite analisar os dois fluxos com os mesmos filtros. Contabilize uma dessas formas por vez.
 
@@ -39,6 +39,14 @@ Em **Analisar**, use as dimensões de evento **Recurso** (`recurso`), **Etapa do
 A coleta inicia automaticamente, respeitando recusas anteriores. O modo sem armazenamento do Analytics limita a atribuição, a contagem de usuários e a modelagem de jornadas. Priorize contagens de eventos e a origem das transições. Bloqueadores e uso sem rede podem reduzir a amostra. Não há fila própria de navegação offline no site. O SDK Android pode transmitir depois de recuperar a conexão. A web deduplica exposições por recurso e posição na página. O app considera a visita ou abertura do menu. Não divida cliques repetidos por exposições únicas. Ausência de eventos pode indicar falta de amostra, indisponibilidade do recurso ou uma ação sem instrumento. Reproduza a dificuldade antes de mudar a interface.
 
 O [inventário](android/recursos.md) documenta diferenças, como a arcada e os créditos na web e os lembretes de liturgia no app. Na web, a leitura usa a rota analítica genérica `/leitura/`, inclusive quando o endereço público identifica a passagem. Os eventos personalizados omitem a referência bíblica. Os registros técnicos de hospedagem são separados.
+
+## Liturgia e grupos de livros
+
+Na web e no Android 1.0.4, filtre o evento `liturgia_secao` por **Recurso**, **Etapa do fluxo** e **Origem da ação**. Remova filtros antigos que só aceitam sete eventos. Para contar toques, use `selecionar` e separe `abas` de `lista`. O evento geral de escolha da leitura continua disponível, portanto não some os dois. Os recursos são `primeira_leitura`, `segunda_leitura`, `salmo`, `cantico`, `evangelho`, `epistola` e `outra_leitura`.
+
+As etapas `exibida`, `metade_visivel` e `fim_visivel` medem linhas na tela após a rolagem parar. Um bloco curto pode exibir tudo de uma vez. Os gestos `rolar_baixo` e `rolar_cima` são contados uma vez por direção e seção exibida. Saltos animados pelas abas não são gestos. Há ainda `abrir_capitulo` e `abrir_nota`. Para medir a abertura da Liturgia use `tela_aberta` com recurso `liturgia`. O sucesso de carregamento aparece em `resultado_fluxo` com recurso `liturgia`.
+
+Apenas no Android, `grupo_leitura` registra em **Recurso** o grupo da passagem aberta no leitor, sem título ou número. Atos integra `evangelhos_atos` e Apocalipse integra `epistolas_catolicas_apocalipse`. Alternar comparação no mesmo trecho não conta novamente. Abrir outro capítulo do mesmo grupo conta outra exibição. A liturgia não envia grupos por conta própria.
 
 ## Verificar uma publicação
 

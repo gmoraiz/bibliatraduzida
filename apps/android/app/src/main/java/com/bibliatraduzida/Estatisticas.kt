@@ -53,7 +53,7 @@ internal class Consentimento(private val arquivo: File, private val iniciar: () 
 
     private companion object {
         val eventos = setOf("tela_aberta", "painel_aberto", "recurso_visivel", "acao_recurso", "navegacao",
-            "resultado_fluxo", "erro_fluxo")
+            "resultado_fluxo", "erro_fluxo", "grupo_leitura", "liturgia_secao")
         val rotulo = Regex("[a-z][a-z0-9_]{0,39}")
     }
 }

@@ -317,8 +317,19 @@ private fun LiturgyBody(
     var barHeight by remember { mutableIntStateOf(0) }
     var hidden by rememberSaveable { mutableStateOf(false) }
     val scope = rememberCoroutineScope()
-    val connection = remember(list) {
+    val measuring = turn != null && LocalFeatureViews.current != null && com.bibliatraduzida.Estatisticas.ativas
+    val seen = rememberSaveable(data.mass, measuring) { arrayListOf<String>() }
+    val usage = remember(data, measuring) { if (measuring) LiturgyUsage(data.titles, seen) else null }
+    val connection = remember(list, usage) {
         object : NestedScrollConnection {
+            override fun onPostScroll(consumed: Offset, available: Offset, source: NestedScrollSource): Offset {
+                if (usage != null && source == NestedScrollSource.UserInput && consumed.y != 0f) {
+                    val index = data.starts.indexOfLast { it <= list.firstVisibleItemIndex }
+                    usage.scroll(index.coerceAtLeast(0), consumed.y)
+                }
+                return Offset.Zero
+            }
+
             override fun onPreScroll(available: Offset, source: NestedScrollSource): Offset {
                 if (source == NestedScrollSource.UserInput && available.y != 0f) hidden = available.y < 0f
                 return Offset.Zero
@@ -338,7 +349,9 @@ private fun LiturgyBody(
         }
     }
     fun jump(i: Int) {
-        Usage.action("leituras", "escolher", if (choosing) "lista" else "abas")
+        val source = if (choosing) "lista" else "abas"
+        Usage.action("leituras", "escolher", source)
+        usage?.action(i, "selecionar", source)
         hidden = false
         scope.launch {
             if (coroutineContext[MotionDurationScale]?.scaleFactor == 0f) list.scrollToItem(data.starts[i], -barHeight)
@@ -350,6 +363,29 @@ private fun LiturgyBody(
             val start = data.starts.getOrNull(section - 1)
             if (start != null) list.scrollToItem(start, -barHeight)
             if (start == null || barHeight > 0) consumed()
+        }
+    }
+    // Só computar linhas que ficaram na tela ao parar. O cabeçalho fixo
+    // pode cobrir parte do texto e a animação de salto cruza outras seções.
+    if (usage != null) LaunchedEffect(usage, list, section) {
+        snapshotFlow {
+            if (list.isScrollInProgress || section != null || barHeight == 0) null
+            else list.layoutInfo to if (collapse) 0 else barHeight
+        }.collect { frame ->
+            if (frame == null) return@collect
+            val (layout, top) = frame
+            for (item in layout.visibleItemsInfo) {
+                val index = data.starts.indexOfLast { it < item.index }
+                if (index < 0) continue
+                val line = item.index - data.starts[index]
+                val lines = data.readings[index].lines
+                if (lines.getOrNull(line - 1)?.verse == null) continue
+                val bottom = item.offset + item.size
+                val visible = minOf(bottom, layout.viewportEndOffset) - maxOf(top, item.offset)
+                if (visible > 0 && visible * 2 >= minOf(item.size, layout.viewportEndOffset - top)) {
+                    usage.visible(index, line, lines.size, bottom <= layout.viewportEndOffset)
+                }
+            }
         }
     }
     // Ao saltar, o LazyColumn salva o fim do item anterior sob a faixa fixa.
@@ -401,6 +437,7 @@ private fun LiturgyBody(
                 }
                 ChapterLink(title, stringResource(R.string.liturgy_chapter, name, chapter),
                     "liturgy-open-$index-$chapter") {
+                    usage?.action(index, "abrir_capitulo", "referencia")
                     val anchor = reading.chapters[chapter]?.let { VerseAnchor(it, 1) }
                     read(Location(edition.id, reading.book, chapter), anchor)
                 }
@@ -440,7 +477,10 @@ private fun LiturgyBody(
                     } else SelectionContainer(Modifier.padding(start = inset, end = inset, bottom = 6.dp,
                         top = if (line.stanza && i > 0) 14.dp else 0.dp)
                         .onFocusChanged { if (it.isFocused) turn?.textSelected = true }) {
-                        VerseRow(line.verse, body, { note = "$index/$i/$it" }, turn, gutter, null,
+                        VerseRow(line.verse, body, {
+                            usage?.action(index, "abrir_nota", "nota")
+                            note = "$index/$i/$it"
+                        }, turn, gutter, null,
                             marked = false, share = null, selection = null, index = i,
                             prefix = "lit-$index-$i-", showHeading = false, preview = turn == null)
                     }
@@ -453,7 +493,11 @@ private fun LiturgyBody(
         }
         item {
             Column(Modifier.fillMaxWidth().padding(22.dp), horizontalAlignment = Alignment.CenterHorizontally) {
-                BackToTop { hidden = false; scope.launch { list.animateScrollToItem(0) } }
+                BackToTop {
+                    Usage.action("topo", "voltar", "liturgia")
+                    hidden = false
+                    scope.launch { list.animateScrollToItem(0) }
+                }
                 Text(stringResource(R.string.liturgy_footer), style = MaterialTheme.typography.bodyMedium,
                     color = MaterialTheme.colorScheme.secondary, textAlign = TextAlign.Center)
                 LiturgySource(stringResource(R.string.liturgy_cnbb))

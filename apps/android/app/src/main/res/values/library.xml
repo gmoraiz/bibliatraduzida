@@ -3,7 +3,7 @@
     <string name="menu">Abrir menu</string>
     <string name="privacy_policy">Política de privacidade</string>
     <string name="usage_statistics">Estatísticas de uso</string>
-    <string name="statistics_intro">Usamos o Google Analytics para contar telas, ações, falhas e retornos por intervalo. Não enviamos a passagem lida nem o texto compartilhado.</string>
+    <string name="statistics_intro">Usamos o Google Analytics para contar telas, ações, falhas, retornos e grupos de livros, como o Pentateuco. Não enviamos o livro, o capítulo nem o texto compartilhado.</string>
     <string name="statistics_choice">A coleta começa ligada, sem publicidade nem identificador de instalação para análise. O Google recebe dados técnicos da conexão. Você pode mudar esta opção quando quiser.</string>
     <string name="statistics_accept">Ativar estatísticas</string>
     <string name="statistics_stop">Desativar estatísticas</string>

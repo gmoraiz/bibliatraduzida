@@ -68,7 +68,11 @@ internal fun Modifier.featureView(
 
 // O ViewModel sobrevive à rotação. A referência serve só para distinguir duas páginas
 // sucessivas da mesma tela, em memória. Não é enviada nem gravada em preferências.
-internal class ScreenVisits {
+internal class ScreenVisits(
+    private val emitGroup: (String, String) -> Unit = { group, screen ->
+        Estatisticas.registrar("grupo_leitura", group, "exibida", screen)
+    },
+) {
     private data class View(val name: String, val visit: Long, val link: Long, val page: Location?)
     private var previous: View? = null
 
@@ -93,8 +97,31 @@ internal class ScreenVisits {
         val current = View(name, visit.id, state.linkId, state.location.takeIf { reader })
         if (previous == current) return
         emit(current.name, previous?.name ?: "direto")
+        // Trocar apenas o modo de comparação não abre uma nova passagem.
+        val last = previous
+        if (reader && name != "leitura_indisponivel" &&
+            (last == null || last.page != current.page || last.visit != current.visit ||
+                last.link != current.link || last.name == "leitura_indisponivel")) {
+            val location = state.location
+            val group = state.editions.firstOrNull { it.id == location.editionId }
+                ?.books?.firstOrNull { it.id == location.bookId }?.group
+            readingGroup(group)?.let { emitGroup(it, name) }
+        }
         previous = current
     }
+}
+
+// Lista fechada. Os dois grupos unitários do catálogo não podem sair isolados.
+internal fun readingGroup(group: String?): String? = when (group) {
+    "Pentateuco" -> "pentateuco"
+    "Livros Históricos" -> "historicos"
+    "Livros Poéticos e Sapienciais" -> "poeticos_sapienciais"
+    "Profetas Maiores" -> "profetas_maiores"
+    "Profetas Menores" -> "profetas_menores"
+    "Evangelhos", "Atos" -> "evangelhos_atos"
+    "Epístolas Paulinas" -> "epistolas_paulinas"
+    "Epístolas Católicas", "Apocalipse" -> "epistolas_catolicas_apocalipse"
+    else -> null
 }
 
 // Chamar apenas nos painéis realmente abertos, fora das listas que reciclam os itens.

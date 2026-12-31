@@ -7,6 +7,7 @@ import { bindPageSwipe, showPageTurn } from './chapter-swipe.js';
 import { shareLink } from './share-link.js';
 import { showLoading, skeleton } from './loading.js';
 import { registrar } from './estatisticas.js';
+import { acompanharSecoes, nomeSecao } from './uso-liturgia.js';
 
 const livros = new Map(CANONICAL_BOOK_CATALOG.map(l => [l.id, l.tituloIndice]));
 const porId = id => document.getElementById(id);
@@ -23,6 +24,9 @@ const compartilhar = porId('compartilhar-liturgia');
 let alturaBarra = 0;
 let origemRolagem = 0;
 let animacao = 0;
+const secoesMedidas = new WeakMap();
+const medir = import.meta.env.PROD && location.origin === 'https://bibliatraduzida.com'
+  ? acompanharSecoes(leituras, abas, secoesMedidas, () => animacao, registrar) : null;
 
 function cancelarRolagem() {
   if (!animacao) return;
@@ -74,7 +78,9 @@ function seguirLeitura(event) {
   const link = event.target.closest('a');
   if (!link || event.button || event.ctrlKey || event.metaKey || event.shiftKey || event.altKey) return;
   event.preventDefault();
-  registrar('acao_recurso', 'leituras', 'escolher', painel.open ? 'lista' : 'abas');
+  const origem = painel.open ? 'lista' : 'abas';
+  registrar('acao_recurso', 'leituras', 'escolher', origem);
+  medir?.selecionar(porId(link.hash.slice(1)), origem);
   painel.close();
   if (location.hash !== link.hash) history.pushState(null, '', link.hash);
   irParaLeitura(porId(link.hash.slice(1)));
@@ -352,6 +358,7 @@ function exibir(dia) {
   const tarefas = blocos.map((bloco, i) => {
     const secao = elemento('section');
     secao.id = 'leitura-' + bloco.ordem;
+    secoesMedidas.set(secao, nomeSecao(nomes[i]));
     secao.tabIndex = -1;
     const { livro, referencia, refrao } = bloco;
     const citacao = refrao ? referencia.replace(refrao, '').trim() : referencia;
@@ -394,6 +401,7 @@ function exibir(dia) {
       porId(location.hash.slice(1))?.scrollIntoView({ behavior: 'instant' });
       origemRolagem = window.scrollY;
     }
+    medir?.agendar();
   });
 }
 

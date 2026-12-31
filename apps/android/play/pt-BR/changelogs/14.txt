@@ -1,0 +1,1 @@
+As estatísticas agora incluem grupos de livros, como o Pentateuco, e o uso das abas e da rolagem na Liturgia. O app não envia o livro, o capítulo ou os versículos ao Google Analytics. Para desligar a coleta, abra Menu → Estatísticas de uso. Sua escolha anterior continua valendo.
