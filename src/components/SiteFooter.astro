@@ -3,9 +3,9 @@ import PlayBadge from './PlayBadge.astro';
 const page = Astro.url.pathname.replace(/\/$/, '');
 ---
 <footer class="site-footer" lang="pt-BR">
-  <PlayBadge />
   {page !== '/creditos' && <a href="/creditos/">Créditos e licenças</a>}
   {page !== '/privacidade' && <a href="/privacidade/">Privacidade</a>}
+  <PlayBadge />
 </footer>
 
 <style>

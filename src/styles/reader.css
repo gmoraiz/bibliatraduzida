@@ -207,7 +207,9 @@ body:has(dialog[open]) { overflow: hidden; }
   [data-mode=home] .topbar-links [data-resume] { display: none; }
 }
 @media (min-width: 64em) {
-  #home-page ~ .site-footer .play-badge,
+  /* Os links completam a primeira tela. O selo fica na linha seguinte. */
+  #home-page ~ .site-footer { display: grid; grid-template-columns: auto auto; }
+  #home-page ~ .site-footer .play-badge { grid-column: 1 / -1; justify-self: center; }
   #reader-menu, .desktop-tools .long, .hint-menu,
   #compare-count:not([hidden]) ~ .desktop-tools [data-sheet="compare-picker"] { display: none; }
   .hint-edition { display: inline; }

@@ -148,6 +148,13 @@ async function promptInstallApp() {
   setInstallPopupVisibility(false);
 }
 
+function showPlayBadges(selector, onClick) {
+  for (const template of document.querySelectorAll(selector)) {
+    if (onClick) template.content.querySelector('a').addEventListener('click', onClick);
+    template.replaceWith(template.content);
+  }
+}
+
 function initInstallPopup() {
   const installBtn = document.getElementById('install-popup-install');
   const closeBtn = document.getElementById('install-popup-close');
@@ -171,16 +178,19 @@ function initInstallPopup() {
     popup.querySelector('.install-popup-text').innerHTML = 'Baixe o app <strong>Bíblia Traduzida</strong> no Google Play e leia as quatro edições sem internet.';
     installBtn.hidden = true;
     closeBtn.addEventListener('click', () => hide('dispensar'));
-    // Manter o selo fora da página e da navegação por teclado nas outras plataformas.
-    for (const template of document.querySelectorAll('template[data-play-badge]')) {
-      template.content.querySelector('a').addEventListener('click', () => hide('iniciar'));
-      template.replaceWith(template.content);
-    }
+    showPlayBadges('template[data-play-badge]', () => hide('iniciar'));
     window.addEventListener('online', refresh);
     window.addEventListener('offline', refresh);
     window.addEventListener('pageshow', refresh);
     refresh();
     return;
+  }
+
+  // No computador o leitor pode enviar o app para o celular. O iPad também
+  // pode se identificar como Mac, por isso conferimos o toque em isIOSMobile.
+  const ios = isIOSMobile();
+  if (!ios && !navigator.userAgentData?.mobile && /Windows|Macintosh|X11|CrOS/i.test(navigator.userAgent)) {
+    showPlayBadges('.site-footer template[data-play-badge]');
   }
 
   // Nas demais plataformas, manter o convite do navegador apenas nos capítulos.
@@ -206,7 +216,7 @@ function initInstallPopup() {
     setInstallPopupVisibility(false);
   });
 
-  if (isIOSMobile() && canShowInstallPopup()) showInstallPopup(INSTALL_POPUP_MODE_IOS_MANUAL);
+  if (ios && canShowInstallPopup()) showInstallPopup(INSTALL_POPUP_MODE_IOS_MANUAL);
 
   window.addEventListener('beforeinstallprompt', (event) => {
     event.preventDefault();
