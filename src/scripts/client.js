@@ -189,7 +189,7 @@ function initInstallPopup() {
   // No computador o leitor pode enviar o app para o celular. O iPad também
   // pode se identificar como Mac, por isso conferimos o toque em isIOSMobile.
   const ios = isIOSMobile();
-  if (!ios && !navigator.userAgentData?.mobile && /Windows|Macintosh|X11|CrOS/i.test(navigator.userAgent)) {
+  if (!ios && !document.getElementById('home-page') && !navigator.userAgentData?.mobile && /Windows|Macintosh|X11|CrOS/i.test(navigator.userAgent)) {
     showPlayBadges('.site-footer template[data-play-badge]');
   }
 
