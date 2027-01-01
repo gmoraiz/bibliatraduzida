@@ -1,4 +1,5 @@
 ---
+import PlayBadge from './PlayBadge.astro';
 import Downloads from './Downloads.astro';
 import Icon from './ReaderIcon.astro';
 import ReadingLink from './ReadingLink.astro';
@@ -44,6 +45,7 @@ const bookTitles = Object.fromEntries(CANONICAL_BOOK_CATALOG.map(b => [b.id, b.t
         <hr />
         <button id="download-toggle" data-shortcut type="button" aria-haspopup="dialog" aria-controls="downloads"><Icon name="download" />Textos e atualizações</button>
         <button id="theme-toggle-btn" data-shortcut type="button" onclick="toggleDarkMode()">Ativar tema escuro</button>
+        <PlayBadge />
       </nav>
     </details>
   </div>

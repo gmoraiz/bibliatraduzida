@@ -19,6 +19,7 @@ const THEME_STORAGE_KEY = 'biblia:theme';
 const THEME_ICON_MOON = '<svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.8 14.5A9 9 0 1 1 9.5 3.2A8.5 8.5 0 0 0 20.8 14.5Z"/></svg>';
 const THEME_ICON_SUN = '<svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" aria-hidden="true"><path d="M17 12A5 5 0 1 1 7 12A5 5 0 1 1 17 12M12 2V4M12 20V22M2 12H4M20 12H22M5 5L6.4 6.4M17.6 17.6L19 19M5 19L6.4 17.6M17.6 6.4L19 5"/></svg>';
 const INSTALL_POPUP_STORAGE_KEY = 'biblia:hide-install-popup-until';
+const PLAY_STORAGE_KEY = 'biblia:hide-google-play-until';
 const INSTALL_POPUP_DISMISS_DAYS = 7;
 const INSTALL_POPUP_MODE_NATIVE = 'native';
 const INSTALL_POPUP_MODE_IOS_MANUAL = 'ios-manual';
@@ -88,17 +89,17 @@ function isRunningStandaloneMode() {
   );
 }
 
-function parseInstallDismissUntil() {
+function parseInstallDismissUntil(key = INSTALL_POPUP_STORAGE_KEY) {
   try {
-    const raw = localStorage.getItem(INSTALL_POPUP_STORAGE_KEY);
+    const raw = localStorage.getItem(key);
     const n = Number.parseInt(raw || '', 10);
     return Number.isFinite(n) ? n : 0;
   } catch (_) { return 0; }
 }
 
-function dismissInstallPopupForDays(days = INSTALL_POPUP_DISMISS_DAYS) {
+function dismissInstallPopupForDays(days, key = INSTALL_POPUP_STORAGE_KEY) {
   try {
-    localStorage.setItem(INSTALL_POPUP_STORAGE_KEY, String(Date.now() + (Math.max(1, days) * 86400000)));
+    localStorage.setItem(key, String(Date.now() + (Math.max(1, days) * 86400000)));
   } catch (_) {}
 }
 
@@ -153,6 +154,37 @@ function initInstallPopup() {
   const popup = document.getElementById('install-popup');
   if (!installBtn || !closeBtn || !popup) return;
 
+  // A oferta da loja independe da instalação e da dispensa do PWA.
+  if (navigator.userAgentData?.platform === 'Android' || /Android/i.test(navigator.userAgent)) {
+    window.addEventListener('beforeinstallprompt', event => event.preventDefault());
+    const hide = action => {
+      registrar('acao_recurso', 'instalacao', action, 'google_play');
+      dismissInstallPopupForDays(INSTALL_POPUP_DISMISS_DAYS, PLAY_STORAGE_KEY);
+      popup.hidden = true;
+    };
+    const refresh = () => {
+      const visible = navigator.onLine && parseInstallDismissUntil(PLAY_STORAGE_KEY) < Date.now();
+      if (visible && popup.hidden) registrar('painel_aberto', 'instalacao', 'exibido', 'google_play');
+      popup.hidden = !visible;
+    };
+    popup.dataset.installMode = 'play';
+    popup.querySelector('.install-popup-text').innerHTML = 'Baixe o app <strong>Bíblia Traduzida</strong> no Google Play e leia as quatro edições sem internet.';
+    installBtn.hidden = true;
+    closeBtn.addEventListener('click', () => hide('dispensar'));
+    // Manter o selo fora da página e da navegação por teclado nas outras plataformas.
+    for (const template of document.querySelectorAll('template[data-play-badge]')) {
+      template.content.querySelector('a').addEventListener('click', () => hide('iniciar'));
+      template.replaceWith(template.content);
+    }
+    window.addEventListener('online', refresh);
+    window.addEventListener('offline', refresh);
+    window.addEventListener('pageshow', refresh);
+    refresh();
+    return;
+  }
+
+  // Nas demais plataformas, manter o convite do navegador apenas nos capítulos.
+  if (!document.querySelector('.chapter-page')) return;
   setInstallPopupContent(INSTALL_POPUP_MODE_NATIVE);
   setInstallPopupVisibility(false);
 
@@ -1172,7 +1204,7 @@ function runInit() {
     initChapterSwipe();
     const resuming = location.hash === '#retomar';
     trackReading(pageData, () => compareEditionIds, initVerseAndCompareFromUrl());
-    if (resuming && isRunningStandaloneMode()) {
+    if (resuming && isRunningStandaloneMode() && !document.querySelector('#install-popup:not([hidden])')) {
       import('./liturgy-invitation.js').then(({ offerLiturgy }) => offerLiturgy());
     }
   }

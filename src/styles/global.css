@@ -243,6 +243,17 @@ a { color: var(--accent); text-underline-offset: .15em; }
   gap: 12px;
 }
 
+.install-popup[data-install-mode="play"] .install-popup-actions {
+  flex-wrap: wrap;
+  justify-content: space-between;
+  flex-shrink: 1;
+}
+
+.install-popup[data-install-mode="play"] .install-popup-btn {
+  min-height: 48px;
+  font-size: .875rem;
+}
+
 .install-popup-text {
   color: var(--ink-soft);
   font-size: 14px;

@@ -145,6 +145,7 @@ body:has(dialog[open]) { overflow: hidden; }
   background: none;
   border: 0;
 }
+#reader-menu .play-badge { justify-content: center; }
 #reader-menu nav svg { color: var(--accent); width: 22px; height: 22px; }
 #reader-menu :is(button,a):hover { background: var(--accent-soft); }
 #reader-menu a.featured {
@@ -206,6 +207,7 @@ body:has(dialog[open]) { overflow: hidden; }
   [data-mode=home] .topbar-links [data-resume] { display: none; }
 }
 @media (min-width: 64em) {
+  #home-page ~ .site-footer .play-badge,
   #reader-menu, .desktop-tools .long, .hint-menu,
   #compare-count:not([hidden]) ~ .desktop-tools [data-sheet="compare-picker"] { display: none; }
   .hint-edition { display: inline; }
@@ -715,6 +717,8 @@ body:has(dialog[open]) { overflow: hidden; }
 }
 
 /* Convite temporário na abertura pelo ícone do aplicativo. */
+/* A conexão pode voltar com o cartão da liturgia já aberto no PWA. */
+#install-popup:not([hidden]) ~ #page-layout #lit-invitation { display: none; }
 #lit-invitation:not([hidden]) {
   display: flex;
   position: fixed;
