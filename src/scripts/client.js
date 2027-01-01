@@ -14,6 +14,7 @@ import { populateReader } from './offline-reader.js';
 import { showLoading, skeleton } from './loading.js';
 import { shareLink } from './share-link.js';
 import { registrar } from './estatisticas.js';
+import { watchPwaUpdates } from './pwa.js';
 
 const THEME_STORAGE_KEY = 'biblia:theme';
 const THEME_ICON_MOON = '<svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.8 14.5A9 9 0 1 1 9.5 3.2A8.5 8.5 0 0 0 20.8 14.5Z"/></svg>';
@@ -234,7 +235,7 @@ function initInstallPopup() {
 
 // ── SERVICE WORKER ────────────────────────────────────────────
 
-async function registerPwaServiceWorker() {
+function registerPwaServiceWorker() {
   if (import.meta.env.DEV || !('serviceWorker' in navigator)) return;
   const workers = navigator.serviceWorker;
   let controlled = Boolean(workers.controller);
@@ -256,19 +257,7 @@ async function registerPwaServiceWorker() {
     document.body.append(notice);
     setTimeout(() => notice.remove(), 6000);
   });
-  try {
-    const registration = await workers.register('/service-worker.js', { scope: '/', updateViaCache: 'none' });
-    if (document.getElementById('home-page')) {
-      const check = () => registration.update().catch(() => {});
-      window.addEventListener('online', check);
-      window.addEventListener('pageshow', event => { if (event.persisted) check(); });
-      document.addEventListener('visibilitychange', () => {
-        if (!document.hidden && navigator.onLine) check();
-      });
-    }
-  } catch (e) {
-    console.warn('SW registration failed:', e);
-  }
+  watchPwaUpdates(window);
 }
 
 // ── VERSE CLICK ───────────────────────────────────────────────

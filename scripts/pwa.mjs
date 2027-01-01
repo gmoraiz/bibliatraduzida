@@ -108,7 +108,9 @@ export function buildPwa(output, mediaRoot = output) {
   writeFileSync(join(output, indexUrl), index);
   const assets = shell.map(path => [path, revision(read(path === '/' ? 'index.html' : path))]);
   const version = revision(JSON.stringify([worker, assets, indexUrl]));
-  const homeRevision = assets.find(([path]) => path === '/')[1];
-  const build = { version, homeRevision, shell, indexUrl, packagesUrl, firstChapter };
+  const pages = Object.fromEntries(assets.filter(([path]) =>
+    path === '/' || path.endsWith('/index.html') || path === '/liturgia/indice.json'));
+  const build = { version, pages, shell, indexUrl, packagesUrl, firstChapter };
+  writeFileSync(join(output, 'pwa-versao.json'), JSON.stringify({ version }));
   writeFileSync(join(output, 'service-worker.js'), `self.BIBLIA_BUILD = ${JSON.stringify(build)};\n${worker}`);
 }

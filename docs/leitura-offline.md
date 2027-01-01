@@ -1,5 +1,31 @@
 # Leitura sem internet
 
+## Atualização do site e do PWA
+
+Ao abrir uma página, voltar a uma aba ou recuperar a conexão, o leitor
+consulta `/pwa-versao.json` sem usar o cache HTTP. O serviço ativo acrescenta
+sua própria versão à resposta. Se houver diferença, o navegador pede
+`/service-worker.js?rev=<versão publicada>` no mesmo escopo `/`. Assim, mesmo
+que a CDN ainda tenha a cópia anterior do JavaScript, a atualização usa uma
+chave nova. Uma aba antiga não escolhe a versão com base no próprio HTML.
+
+O serviço confere a página inicial, Gênesis 1, o leitor dos livros baixados,
+a liturgia e os índices antes de ativar. Se uma página vier de outra publicação,
+repete a consulta com a revisão esperada. Se ainda houver divergência, a
+instalação anterior continua ativa. Quando o início muda, só as abas abertas
+nele são reabertas. Uma leitura em curso recebe a interface nova ao navegar.
+Histórico, tema, livros baixados e preferências de estatísticas permanecem.
+
+**Primeira migração.** Mantenha o arquivo em `/service-worker.js`. Os PWAs
+antigos consultam diretamente esse endereço ao navegar com internet. Depois
+de publicar no Pages, confira se `version` em `/pwa-versao.json` coincide com
+`self.BIBLIA_BUILD.version` no início de `/service-worker.js`. Se a CDN ainda
+servir a versão anterior, invalide apenas `https://bibliatraduzida.com/service-worker.js`
+na Cloudflare. Uma regra de cache **Bypass cache** para esse caminho evita
+a espera nas próximas publicações. Não é preciso limpar os dados do leitor.
+Um aparelho desconectado só poderá atualizar quando voltar a acessar o site
+com rede.
+
 ## Atualização do ícone instalado
 
 Mantenha o endereço `/manifest.webmanifest`, o escopo e a URL de início.

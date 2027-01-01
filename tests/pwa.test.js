@@ -156,7 +156,7 @@ test('o serviço confirma a versão da home antes de substituir a cópia offline
   const { publish } = site(t);
   const old = await publish('antiga');
   const stale = { '/index.html': 'antiga' };
-  await assert.rejects(publish('incompleta', () => new Response('antiga'), {}, [], stale), /inicial divergente/);
+  await assert.rejects(publish('incompleta', () => new Response('antiga'), {}, [], stale), /Página divergente: \/$/);
   assert.equal(await (await old('/')).text(), 'antiga');
   const read = await publish('nova', (path, options) => {
     assert.match(path, /^\/\?rev=[a-f0-9]+$/);
@@ -164,6 +164,49 @@ test('o serviço confirma a versão da home antes de substituir a cópia offline
     return new Response('nova');
   }, {}, [], stale);
   assert.equal(await (await read('/')).text(), 'nova');
+});
+
+test('a versão publicada é consultada sem cache e comparada com o serviço ativo', async t => {
+  const { publish, bytes } = site(t);
+  const path = '/pwa-versao.json';
+  let requests = 0;
+  const read = await publish('ativa', (request, options) => {
+    assert.equal(request.url, origin + path);
+    assert.equal(options.cache, 'no-store');
+    requests++;
+    return new Response(bytes(path));
+  });
+  const { version: installed } = JSON.parse(bytes(path));
+  assert.match(installed, /^[a-f0-9]{24}$/);
+  assert.deepEqual(await (await read(path)).json(), { version: installed, installed });
+
+  // Uma tentativa interrompida pode já ter criado o cache da nova versão.
+  await assert.rejects(publish('outra', () => new Response('antiga'), {}, [], {
+    [chapter + 'index.html']: 'antiga',
+  }), /Página divergente/);
+  const { version } = JSON.parse(bytes(path));
+  assert.notEqual(version, installed);
+  assert.deepEqual(await (await read(path)).json(), { version, installed });
+  assert.equal(requests, 2);
+});
+
+test('a instalação recupera Gênesis 1, leitor e liturgia quando a CDN mistura versões', async t => {
+  const { publish } = site(t);
+  const pages = [chapter + 'index.html', '/leitura/index.html', '/liturgia/index.html', '/liturgia/indice.json'];
+  const files = Object.fromEntries(pages.map(path => [path, 'nova ' + path]));
+  const stale = Object.fromEntries(pages.map(path => [path, 'antiga']));
+  const requests = [];
+  const read = await publish('nova', (url, options) => {
+    assert.equal(options.cache, 'no-store');
+    const { pathname, search } = new URL(url, origin);
+    assert.match(search, /^\?rev=[a-f0-9]{24}$/);
+    requests.push(pathname);
+    return new Response(files[pathname]);
+  }, files, [], stale);
+  assert.deepEqual(requests.sort(), pages.sort());
+  assert.equal(await (await read(chapter)).text(), files[chapter + 'index.html']);
+  assert.equal(await (await read('/liturgia/')).text(), files['/liturgia/index.html']);
+  assert.equal(await (await read('/liturgia/indice.json')).text(), files['/liturgia/indice.json']);
 });
 
 test('uma instalação anterior recebe o manifesto e os ícones versionados mesmo ao reabrir offline', async t => {
@@ -182,6 +225,22 @@ test('uma instalação anterior recebe o manifesto e os ícones versionados mesm
   assert.deepEqual(await Promise.all(icons.map(async ({ src }) => (await read('/' + src)).text())),
     ['retrato', 'grande', 'retrato']);
   assert.equal(await (await read('/icons/icon-180.png?v=nova')).text(), 'Apple');
+});
+
+test('um capítulo visitado recupera o HTML novo por revisão e o mantém sem rede', async t => {
+  const { publish } = site(t);
+  const path = '/figueiredo/genesis/2/';
+  const old = await publish('antes', () => new Response('anterior'), { [path + 'index.html']: 'anterior' });
+  await old(path);
+  const requests = [];
+  const read = await publish('depois', (url, options) => {
+    requests.push([url, options.cache]);
+    return new Response(url === path ? 'anterior' : 'atual');
+  }, { [path + 'index.html']: 'atual' });
+  assert.equal(await (await read(path + '?v=3')).text(), 'atual');
+  assert.equal(await (await read(path + '?compare=vulgata')).text(), 'atual');
+  const revision = createHash('sha256').update('atual').digest('hex').slice(0, 24);
+  assert.deepEqual(requests, [[path, 'no-cache'], [path + '?rev=' + revision, 'no-store']]);
 });
 
 test('uma retomada sem cópia oferece Gênesis 1 e permite repetir sem redirecionar à raiz', async t => {
@@ -209,8 +268,12 @@ test('uma retomada sem cópia oferece Gênesis 1 e permite repetir sem redirecio
 
 test('atualização preserva leituras, versões de CSS ainda usadas e downloads pessoais', async t => {
   const { caches, publish } = site(t);
-  const initial = await publish('a', path => new Response(path === json ? '{}' : 'a'));
+  const second = '/figueiredo/genesis/2/';
+  const initial = await publish('a', path => new Response(path === json ? '{}' : 'a'), {
+    [second + 'index.html']: 'a',
+  });
   await initial(chapter + '?v=2');
+  await initial(second);
   await initial(json);
   caches.open('biblia-traduzida-downloads').put('/livro', new Response('salvo'));
   caches.open('outro-app');
@@ -220,7 +283,7 @@ test('atualização preserva leituras, versões de CSS ainda usadas e downloads 
     requests.push(path);
     if (!serverText) throw new Error('offline');
     return new Response(serverText);
-  });
+  }, { [second + 'index.html']: 'b' });
   assert.equal(caches.keys().filter(k => k.startsWith('biblia-traduzida-app-')).length, 1);
   assert.ok(caches.keys().includes('outro-app'));
   assert.ok(caches.open('biblia-traduzida-downloads').match('/livro'));
@@ -229,26 +292,31 @@ test('atualização preserva leituras, versões de CSS ainda usadas e downloads 
   assert.equal(await (await updated('/_astro/literata_regular.a.woff2')).text(), 'a');
   assert.equal(await (await updated(json)).text(), '{}');
   assert.deepEqual(requests, []);
-  assert.equal(await (await updated(chapter + '?compare=vulgata')).text(), 'a');
+  // Gênesis 1 também vem com o serviço novo. A visita antiga não deve se sobrepor.
+  assert.equal(await (await updated(chapter + '?compare=vulgata')).text(), 'b');
+  assert.deepEqual(requests, []);
+  assert.equal(await (await updated(second + '?compare=vulgata')).text(), 'a');
   serverText = 'publicação incompleta';
-  assert.equal(await (await updated(chapter + 'index.html')).text(), 'a');
+  assert.equal(await (await updated(second + 'index.html')).text(), 'a');
   serverText = 'b';
-  assert.equal(await (await updated(chapter)).text(), 'b');
-  assert.equal(await (await updated(chapter + '?v=5')).text(), 'b');
-  assert.deepEqual(requests, [chapter, chapter, chapter]);
+  assert.equal(await (await updated(second)).text(), 'b');
+  assert.equal(await (await updated(second + '?v=5')).text(), 'b');
+  const revision = createHash('sha256').update('b').digest('hex').slice(0, 24);
+  assert.deepEqual(requests, [second, second, second + '?rev=' + revision, second]);
 });
 
 test('migra o cache antigo e deixa fac-símiles e fotos fora do acervo offline', async t => {
   const { caches, publish } = site(t);
   const old = caches.open('biblia-traduzida-ab4f7c0');
-  old.put(chapter + '?v=1', new Response('anterior'));
+  const second = '/figueiredo/genesis/2/';
+  old.put(second + '?v=1', new Response('anterior'));
   old.put('/edicoes/test.pdf', new Response('pdf'));
   const read = await publish('nova', (request, options) => {
     if (typeof request === 'string') return new Response('', { status: 503 });
     assert.equal(options.cache, 'no-store');
     return new Response('online');
-  });
-  assert.equal(await (await read(chapter)).text(), 'anterior');
+  }, { [second + 'index.html']: 'nova' });
+  assert.equal(await (await read(second)).text(), 'anterior');
   assert.ok(!caches.keys().includes('biblia-traduzida-ab4f7c0'));
   for (const path of ['/pdfs/test.pdf', '/edicoes/test.pdf', '/edicoes/test.png']) {
     assert.equal(await (await read(path)).text(), 'online');
@@ -373,5 +441,5 @@ test('o download preserva a última revisão completa e substitui apenas o livro
   assert.equal((await inventory()).size, 0);
   assert.equal(downloadState(next, await inventory()).state, 'new');
   assert.deepEqual(await readFiles([file, index, json]), [undefined, undefined, undefined]);
-  assert.equal(await (await updated(chapter)).text(), 'HTML anterior');
+  assert.equal(await (await updated(chapter)).text(), 'dois');
 });

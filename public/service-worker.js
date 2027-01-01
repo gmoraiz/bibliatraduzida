@@ -12,23 +12,18 @@ async function install() {
   const cache = await appCache();
   const paths = [...build.shell, build.indexUrl];
   await cache.addAll(paths.map(path => new Request(path, { cache: 'reload' })));
-  // Durante a publicação, o CDN pode entregar a raiz da versão anterior.
-  // Conferir o HTML antes de substituir o serviço que ainda funciona offline.
-  if (!await matchesRevision(await cache.match('/'), build.homeRevision)) {
-    const fresh = await fetch('/?rev=' + build.homeRevision, { cache: 'no-store' });
-    if (!fresh.ok || !await matchesRevision(fresh, build.homeRevision)) {
-      throw new Error('Página inicial divergente');
-    }
-    await cache.put('/', fresh);
+  // Estes caminhos fixos podem vir de publicações diferentes na CDN.
+  // Só trocar a interface quando também o leitor dos livros baixados conferir.
+  for (const [path, revision] of Object.entries(build.pages)) {
+    if (await matchesRevision(await cache.match(path), revision)) continue;
+    const fresh = await fetchRevision(path, revision);
+    if (!fresh) throw new Error('Página divergente: ' + path);
+    await cache.put(path, fresh);
   }
   for (const path of [build.indexUrl, build.packagesUrl].filter(Boolean)) {
     if (!await matchesRevision(await cache.match(path), path.split('.').at(-2))) {
       throw new Error('Índice de leitura divergente');
     }
-  }
-  const first = await cache.match(build.firstChapter + 'index.html');
-  if (first && !await matchesRevision(first, (await getRevisions())[build.firstChapter])) {
-    throw new Error('Revisão divergente no primeiro capítulo');
   }
   await self.skipWaiting();
 }
@@ -73,7 +68,7 @@ async function activate() {
     try {
       const cache = await caches.open(name);
       const previous = await cache.match('/') || await cache.match('/index.html');
-      if (previous && !await matchesRevision(previous, build.homeRevision)) changed = true;
+      if (previous && !await matchesRevision(previous, build.pages['/'])) changed = true;
       await retireCache(name, readings);
     } catch (error) { console.warn('Cache anterior preservado', name, error); }
   }
@@ -91,7 +86,12 @@ async function activate() {
 }
 
 async function matchesRevision(response, revision) {
-  return await signature(await response.clone().arrayBuffer()) === revision;
+  return response?.ok && await signature(await response.clone().arrayBuffer()) === revision;
+}
+
+async function fetchRevision(path, revision) {
+  const response = await fetch(path + '?rev=' + revision, { cache: 'no-store' });
+  if (await matchesRevision(response, revision)) return response;
 }
 
 function offlinePage() {
@@ -129,7 +129,7 @@ async function readContent(path, revision) {
   // não deve apagar a última cópia nem impedir a leitura da resposta recebida.
   let response;
   try {
-    if (!saved && path === build.firstChapter) {
+    if (path === build.firstChapter) {
       response = await (await appCache()).match(path + 'index.html');
     }
     response ||= await fetch(path, { cache: 'no-cache' });
@@ -144,7 +144,12 @@ async function readContent(path, revision) {
     return offlinePage();
   }
   // Durante a publicação o servidor ainda pode entregar arquivos de outra versão.
-  if (!response.ok || !await matchesRevision(response, revision)) return saved || response;
+  if (!response.ok) return saved || response;
+  if (!await matchesRevision(response, revision)) {
+    const fresh = await fetchRevision(path, revision).catch(() => null);
+    if (!fresh) return saved || response;
+    response = fresh;
+  }
   try {
     // Um download pode ter terminado enquanto a rede respondia.
     if (!path.endsWith('.json') || !build.packagesUrl || !(await downloaded(path))) {
@@ -206,6 +211,14 @@ async function downloaded(path, visits) {
 }
 
 async function serve(request, path) {
+  if (path === '/pwa-versao.json') {
+    // Apenas o serviço ativo conhece a versão de fato instalada. Um cache
+    // deixado por uma instalação interrompida não comprova a atualização.
+    const response = await fetch(request, { cache: 'no-store' });
+    if (!response.ok) return response;
+    const { version } = await response.json();
+    return Response.json({ version, installed: build.version });
+  }
   if (path.endsWith('/index.html')) path = path.slice(0, -'index.html'.length);
   if (path === '/liturgia/' || path === '/liturgia') path = '/liturgia/index.html';
   if (build.shell.includes(path)) {
