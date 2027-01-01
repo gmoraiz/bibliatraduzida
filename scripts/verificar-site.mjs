@@ -97,6 +97,9 @@ for (const path of ['/leitura/', ...sitemap]) {
   checkPdfs(html, path);
   const head = html.split('</head>', 1)[0];
   const markup = html.replace(/<script\b[^>]*>[\s\S]*?<\/script>/g, '');
+  if (chapters.has(path) || path === '/leitura/') {
+    assert(!/href="mailto:/i.test(markup), path + ' contém e-mail que a Cloudflare pode reescrever e invalidar no PWA');
+  }
   const footer = markup.match(/<footer\b[^>]*class="site-footer"[^>]*>([\s\S]*?)<\/footer>/)?.[1];
   assert(footer, path + ' sem rodapé do site');
   for (const target of ['/creditos/', '/privacidade/']) {

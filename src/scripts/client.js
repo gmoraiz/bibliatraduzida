@@ -1184,6 +1184,10 @@ function checkEvidenceImages(root) {
 }
 
 function runInit() {
+  // No HTML do capítulo, a Cloudflare reescreve o e-mail a cada resposta
+  // e invalida a revisão conferida pelo PWA na instalação de Gênesis 1.
+  const report = document.getElementById('report-problem');
+  if (report) report.href = 'mailto:gmoraizsilva@gmail.com';
   checkEvidenceImages(document);
   document.addEventListener('click', event => {
     if (!navigator.onLine && event.target.closest('.fn-evidence a')) {
